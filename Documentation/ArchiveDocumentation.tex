@@ -1,0 +1,124 @@
+\documentclass[12pt]{article}
+\usepackage[margin=1.0in,nohead, foot=.5in]{geometry}
+\begin{document}
+\title{Problem Set Vault Documentation}
+\author{Created by Ross Hatton, Modified by Larry Hawe}
+\date{Last updated \today}\maketitle
+
+
+
+\section{Introduction}
+The 2.003 Problem Set Archive has been redesigned to put problems into a book format, allowing the user to group questions categorically rather than chronologically. Furthermore, the questions directory structure has been changed to keep question numbers fixed when new problems are added to the archive.
+
+\section{Directory Structure}
+For the script to run properly, the files listed below must be in this file structure. The scripts Archive.pl and ArchiveWithSolutions.pl can be run from any directory but that directory must contain the following subdirectories and files:
+
+\begin{itemize}
+\item{Archive:}
+The directory Archive contains files associated with the scripts Archive.pl and ArchiveWithSolutions.pl. The file ArchiveHeader.tex contains information relating the final Archive formatting such as margins, title, author, date, and several definitions needed for including problems in the file. The file nosolution.tex contains a string used when a problem does not have a solution associated with it. The final output files Archive.pdf and ArchiveWithSolutions.pdf are created in this directory.
+
+\item{Problems:}
+The directory Problems contains all the problems to be included in the Archive. They must be divided into the following directory structure:
+\begin{itemize}
+\item{First Level Directories:}
+The first level directories are the ``chapters'' of the Problem Archive. Each should be a descriptive topic. They should be formatted as follows.
+\begin{verbatim}
+##-This-Is-The-Topic-Name \end{verbatim}
+The \#\# corresponds to the chapter number and spaces are replaced by dashes. There MUST be a chapter number, or the first 3 letters of the Topic Name will be deleted. 
+
+\item{Second Level Directories:}
+The second level directories contain all files for a particular problem in the Archive. They must be formatted as follows
+\begin{verbatim}
+This-Is-The-Problem-Title or ###-This-Is-The-Problem-Title\end{verbatim}
+The \#\#\# corresponds to the problem number and spaces are replaced by dashes. If there is no problem number on the directory, the script will automatically give the directory the next available number to preserve problem numbering.
+\end{itemize}
+
+\item{Documentation:}
+The directory Documentation contains this file and any documentation written in the future.
+
+
+
+\end{itemize}
+
+
+\section{Using the Archive}
+In the Problem Set Archive, the file Archive/Archive.pdf is a searchable, bookmarked and hyperlinked compilation of the problems stored in the Vault.
+
+\begin{description}
+
+\item [New problems] To add a problem to an existing topic in the Vault:
+
+\begin{enumerate}
+
+\item Create a directory containing the source file for the problem and all figures. Be sure to follow the formatting specifications.
+
+\item The user may also place a solution to the problem in the problem directory with the source file. This file should be named ``filename-solution.tex.''
+
+\item Place the problem directory into a topic directory in the Problems folder.
+
+\item Run the script Archive.pl or ArchiveWithSolutions.pl. The Archive.pl script creates a standard archive, and the ArchiveWithSolutions.pl script creates the same archive with problem solutions(if available) appended to the end of the document.
+
+\item If you are running a system which does not have pdflatex, the script will create the .tex version of the Archive but not the PDF. If the system has regular LaTeX, you can comment the line ``\verb!\def\gmode{pdf}!'', uncomment ``\verb!\def\gmode{eps}! '' and substitute ``latex'' for ``pdflatex'' in the example to produce a dvi copy of Archive, though finding a system with pdflatex is probably better in the long run.
+
+\end{enumerate}
+
+
+\item [New topics] To add a new topic in the Vault:
+
+\begin{enumerate}
+
+\item Create a directory in the Vault for the category.
+
+\item Place problems into the topic as above.
+
+\item Run the script Archive.pl or ArchiveWithSolutions.pl.
+
+\item Directory names should not start with `x' as it is a reserved character for directories that are not to be included in the AutoVault files.
+
+\end{enumerate}
+
+\end{description}
+
+\section{Formatting Specifications}
+
+Problem files added to the Vault will not be included properly or may break in the future if certain formatting requirements are not met:
+
+\begin{description}
+
+\item[Files] For the compilation scripts to correctly find the files:
+
+\begin{enumerate}
+\item Problem files should have the same name as the directory they are in: ``foo.tex'' should be in the directory ``foo'', or the directory ``\#\#\#-foo'' if the user chooses to manually number a problem.
+
+\item Solutions can be included in the problem directory. If the problem is ``widget.tex'', the solution file should be named ``widget-solution.tex.''
+\item Figure files for problems should be in the directory for their problem, and should be present as both eps and pdf files, to ensure portability between different platforms.
+\end{enumerate}
+
+\item [Source] In the source:
+
+\begin{enumerate}
+
+\item Document headers and problem numbers should be omitted
+
+\item The first line of the file should be a comment, the contents of which will become the table of contents entry for the problem when it is included in the Vault.
+
+\item Figures can be included with the line \begin{verbatim} \psetfigure{figure-file-name}{sizing}{caption} \end{verbatim} where ``figure-file-name' does not include the extension. This line functions within itself as a figure environment, placing captions and creating figure references for later use.
+
+\item References to figures created with ``psetfigure'' should be made with the command ``psetref'' : \begin{verbatim} \psetref{fig:figure-file-name} \end{verbatim}  ``psetref'' and ``psetlabel'' (which is used by ``psetfigure'') protect against problems arising from two problems having the same figure name.
+
+\item Alternately, figures may be created with the usual commands, provided certain requirements are met:
+
+\begin{enumerate}
+
+\item Graphics must be called so as to work with the graphicx package
+
+\item The location argument for \verb+\includegraphics+ should be: \begin{verbatim} {\problemdir figure-file-name.\gmode}\end{verbatim}. 
+\item The commands ``label'' and ``ref'' should be replaced by ``psetlabel'' and ``psetref'' and used as above.
+
+\item The file extension ``\verb!\gmode!'' is present to provide forward compatibility with and easy migration to future graphics formats.  It is set in the headers of Archive.tex and script-created problem sets.
+
+\end{enumerate}
+\end{enumerate}
+\end{description}
+
+\end{document}
