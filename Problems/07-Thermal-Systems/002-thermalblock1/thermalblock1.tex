@@ -1,0 +1,31 @@
+%The Hot Copper Block 1
+
+This problem considers the thermal dynamics of water and a copper block inside a vacuum bottle. A diagram for the system is shown below in Figure \figref{thermalblockfig}.
+\fig{thermalblockfig}{width=4in}{Copper block and water thermal system}
+
+Initially, a 100 gm copper block is heated outside the bottle in an oven to a temperature of $95^\circ$C. We are not concerned with the heating process. The water in the vacuum bottle has been there for a long time and is equilibrated to the ambient temperature $T_a = 25^\circ$C.\\
+
+At $t=0$, the stopper is removed, the copper block is lowered into the bottle, and the stopper is replaced. Now we would like to develop a model which can describe the temperature dynamics as a function of time.\\
+
+The system parameters are as follows: The copper block has a mass of 100 gm; copper has a specific heat of 0.385 J/gm$^\circ$C$=385$J/kg$^\circ$C. The bottle contains 1 liter of water; water has a specific heat of 4.2 J/gm$^\circ$C$=4200$J/kg$^\circ$C.\\
+
+The temperature of the block is defined as $T_b$. The water is assumed uniform in temperature, with a value of $T_w$.\\
+
+The heat flow from the block to the water is defined as $q_{bw}$ [W]. The heat flow from the water to ambient is defined as $q_{wa}$ [W]. These flows are modeled as passing through thermal resistances $R_{bw}=0.1^\circ$C/W and $R_{wa}=17^\circ$C/W, respectively. {\bf Note: Take a look at the $2^{nd}$ order thermal example on the course web page before attempting this problem.}\\
+
+\begin{itemize}
+
+\item[(a)] Write the governing differential equations for the system in {\it state-space} form as
+\begin{align*}
+\frac{dT_w}{dt} &= f_1(T_w,T_b,T_a)\\
+\frac{dT_b}{dt} &= f_2(T_w,T_b)
+\end{align*}
+where $f_1$ and $f_2$ are linear functions.
+
+\item[(b)] Convert this representation to a $2^{nd}$ order differential equation in $T_w(t)$. You may assume that the ambient temperature is constant, and thus $\frac{dT_a}{dt}=0$.
+\item[(c)] Solve for the response $T_w(t)$ for $t\ge0$. What are the system natural frequencies? Plot the system poles on an s-plane plot.
+
+\item[(d)] Use Matlab to plot $T_w(t)$, and its two constituent modes, over an interesting time range. You may need to use two plots with different time scales to capture the dynamics. Explain qualitatively why the plot looks as it does. Can you show us the effect of the system time constants?
+
+\item[(e)] Suppose the block were initially at only $60^\circ$C. Make a sketch on your time response plot of the resulting $T_w(t)$. Explain your reasoning. (Hint: If you exploit linearity, this should require no new calculations.)
+\end{itemize} 
