@@ -1,0 +1,12 @@
+%Op-Amp Differentiator
+
+The circuit in Figure~\figref{opamp1} acts approximately as a differentiator.
+\fig{opamp1}{width=6in}{Op-Amp Differentiator}
+The second amplifier just acts as an inverter to cancel out the inverter associated with the first stage. For the values $R_1=R_2= 100$~k$\Omega$, $R=10$~k$\Omega$, and $C = 20\ \mu$F, and assuming the op-amp is modeled as ideal with infinite gain,
+
+\begin{itemize}
+\item[(a)] Calculate the pole and zero locations.
+\item[(b)] Calculate the magnitude and phase of the transfer function~$V_o(j\omega)/V_i(j\omega)$ as a function of~$\omega$.
+\item[(c)] Use MATLAB to plot the step response of this circuit. Does it act as a differentiator? How is the response non-ideal?
+\item[(d)] Use MATLAB to generate the Bode plot for this transfer function. Indicate the breakpoint frequency on the Bode plot. How is this related to the pole location? 
+\end{itemize}
