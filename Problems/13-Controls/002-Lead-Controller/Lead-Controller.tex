@@ -1,0 +1,22 @@
+%Lead Controller
+
+We now extend the laboratory system to consider position control, and the design of a {\em lead} controller.  The system transfer functions used in the lab all refer to the motor output shaft angle~$\theta_m$.  We will define the potentiometer shaft angle as~$\theta_p$. The potentiometer is geared down from the motor by 6:1. That is, $n_d = 6 n_p$, and thus $6\theta_p = ~\theta_m$. Further, the potentiometer outputs $V_{pot}=\pm 10$~V for a potentiometer shaft rotation of~$\theta_p=\pm \pi$~rad. 
+\begin{itemize}
+\item[(a)]
+    Show that the relationships above imply that $V_{pot} = K_{pot} \theta_p$, where~$K_{pot} = 10/\pi$~V/rad. Note that we have defined~$K_{pot}$ as depending linearly upon~$\theta_p$.
+
+\item[(b)]
+Modify the block diagram of Fig.~2 of the prelab to include the motor angle~$\theta_m$, the potentiometer angle~$\theta_p$, and the potentiometer gain~$K_{pot}$. Use this modified block diagram to calculate the transfer function~$V_{pot}/V_{in}$. (Recall that $V_{in}$ is the amplifier input voltage as shown in the prelab.) Sketch the poles of this transfer function as well as its Bode plot.
+
+\item[(c)]
+Now assume that the motor position controller is a lead controller of the form
+$$
+{V_{in}(s)\over E(s)} = K {{10 \tau s + 1}\over{\tau s + 1}}.
+$$
+Here $E(s) = R(s) - V_{pot}(s)$, where~$R(s)$ is a position reference voltage, and~$E(s)$ is thus the position error. The controller is embedded in the position feedback loop as shown in Figure~\figref{poslooplab}.
+
+\fig{poslooplab}{width=5.5in}{Block Diagram}
+
+Choose the controller parameters~$K$ and~$\tau$ to achieve a loop crossover frequency~$\omega_c = 100$~rad/sec, and phase margin~$\phi \ge 45^\circ$. Explain how you developed a design satisfying these design values. Include a Bode plot of the negative of the loop transmission which shows that you have achieved these design values. Also include a plot of the closed-loop pole locations.
+
+\end{itemize} 
