@@ -1,0 +1,24 @@
+\begin{itemize}
+\item[(a)] Using the voltage divider relationship:
+\begin{align*}
+V_o(s) &= \frac{Z_{eq}}{Z_{total}}V_i(s) = \frac{\frac{1}{Cs}}{R + Ls + \frac{1}{Cs} }V_i(s)\\
+\frac{V_o(s)}{V_i(s)} &= \frac{1}{LCs^2 + RCs + 1}
+\end{align*}
+\item[(b)]
+\begin{align*}
+C &= \frac{1}{\omega_n^2 L} = 10^{-8} \textrm{ [F]}\\
+R &= \frac{2 \zeta}{\omega_n C} = 100 \textrm{ [$\Omega$]}
+\end{align*}
+The characteristic equation is $10^{-10} s^2+ 10^{-6}s + 1=0$. The roots (and therefore the poles) are
+\begin{equation*}
+s_{1,2} = -5000 \pm 99875i
+\end{equation*}
+In polar form, these poles become
+\begin{equation*}
+s_{1,2} = 10^5 \angle \pi \pm 1.52077
+\end{equation*}
+\fig{lrcpoles}{width=4in}{System Poles}
+\item[(c)] The step response for this system with values is shown in Figure~\figref{lrcstep}.
+\fig{lrcstep}{width=6in}{Step Response}
+\item[(d)] This solution is not available.
+\end{itemize} 
