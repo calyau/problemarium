@@ -1,0 +1,31 @@
+
+\begin{itemize}
+\item[(a)]The differential equation for the system is
+\begin{equation*}
+m \ddot{x} +b \dot{x}+k x=F + b \dot r + kr
+\end{equation*}
+Take the Laplace transform of this equation
+\begin{align*}
+m s^2 X(s) - m s x(0) &- m \dot x(0) +b s X(s) - bx(0)+k x =F + b sR(s) - b r(0) + k R(s)\\
+X(s) \left(m s^2 + bs + k \right) &= F + R(s) (bs + k) - br(0) + (ms + b)x(0) + m \dot x(0)\\
+X(s) &= \frac{F + R(s) (bs + k) - br(0) + (ms + b)x(0) + m \dot x(0)}{\left(m s^2 + bs + k \right)}\\
+X(s) &= \frac{1}{s} \frac{\frac{b}{m} s + \frac{k}{m}}{s^2 + \frac{b}{m} s + \frac{k}{m}} + \frac{(s + \frac{b}{m})x(0)}{s^2 + \frac{b}{m} s + \frac{k}{m}} + \frac{\dot x(0)}{s^2 + \frac{b}{m} s + \frac{k}{m}}\tag{1}\label{eq:1}
+\end{align*}
+Equation \eqref{eq:1} is in a standard form. The characteristic equation, that is to say the denominator of these equations is of the form $s^2 + 2 \zeta \omega_n s + \omega_n^2$ with
+\begin{equation*}
+\omega_n = \sqrt{\frac{k}{m}} \textrm{ and } \zeta = \frac{b}{2 \sqrt{k m}}
+\end{equation*}
+\begin{itemize}
+	\item[i.]Plugging these initial conditions into \eqref{eq:1}:
+	\begin{align*}
+	X(s) &= \frac{1}{s} \frac{\frac{b}{m} s + \frac{k}{m}}{s^2 + \frac{b}{m} s + \frac{k}{m}}\\
+	X(s) &= \frac{1}{s} \frac{\frac{b}{m} s}{s^2 + \frac{b}{m} s + \frac{k}{m}} + \frac{1}{s} \frac{\frac{k}{m}}{s^2 + \frac{b}{m} s + \frac{k}{m}}
+	\end{align*}
+	This is now in a standard form and we can look up the answer in a table of Laplace Transforms.
+	\begin{equation*}
+	x(t) = \frac{1}{\sqrt{1-\zeta^2}}e^{- \zeta \omega_n t}\sin{\left(\omega_n\sqrt{1 - \zeta^2}t\right)} + \frac{\frac{b}{k}}{\sqrt{1-\zeta^2}}e^{- \zeta \omega_n t}\sin{\left(\omega_n\sqrt{1 - \zeta^2}t + \phi\right)} + 1
+	\end{equation*}
+	where $\phi = \tan^{-1}\frac{\sqrt{1-\zeta^2}}{\zeta}+\pi$.
+	
+	\end{itemize}
+\end{itemize}
