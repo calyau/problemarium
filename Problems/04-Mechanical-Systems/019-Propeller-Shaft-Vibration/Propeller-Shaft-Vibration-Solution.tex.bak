@@ -1,0 +1,141 @@
+
+Torsional vibration of coupler shaft between engine and propellor. Moment of
+inertia of propellor is estimated as $I = mL^2/12$, where $m$ is the mass of an
+aluminum rod, 2 inches (0.0508 meters) in diameter  and six feet (1.829 meters) in
+length. The density of aluminum is 2720 kg/m$^3$, so
+$$
+m = \rho\pi r^2 L = 2720 \pi (0.0254)^2(1.829) = 10.08\mbox{ kg}
+$$
+and
+$$
+I = \frac{mL^2}{12} = \frac{(10.08)(1.829)^2}{12} = 2.811\mbox{ kg-m}^2
+$$
+
+\fig{2_003HW_9Sol_4_1}{scale=0.6}{Torsional Vibration of Propellor Shaft}
+
+% \begin{figure}[h!]
+%  \begin{center}   \includegraphics[scale=0.6,angle=0]{2.003HW_9Sol_4_1.eps}
+%            \caption{Torsional Vibration of Propellor Shaft}
+%     \end{center}
+%                \end{figure}
+
+\begin{itemize}
+\item [(a)] The input is the given angular displacement of the engine end of the shaft
+$$
+\theta_e = \Omega t + \epsilon\sin\frac{\Omega}{2}t
+$$
+Take the output to be the angular displacement $\theta_p$ and angular velocity
+$\omega_p = d\theta_p/dt$ of the propellor end of the shaft. Assume that the
+that the torque $T_{shaft}$ transmitted to the propellor from the shaft and the
+torque $T_{fric}$ applied to the propellor by the air resistance can be modelled by
+the {\em linear} relations
+$$
+T_{shaft} = K(\theta_p - \theta_e) \qquad \mbox{and} \qquad T_{fric} = B\theta_p
+$$
+The torque balance requirement is
+$$
+-T_{shaft} -T_{fric} = T_I = I\frac{d\omega_p}{dt}
+$$
+These relations can be combined in the standard form for a state-determined system
+$$
+\frac{d}{dt} \left \{\begin{array}{c}
+\theta_p \\[2ex] \omega_p
+\end{array} \right \} =
+\left [\begin{array}{cc}
+0 & 1 \\[2ex]
+-K/I & - B/I
+\end{array} \right ] \left \{\begin{array}{c} \theta_p \\[2ex] \omega_p
+\end{array} \right \} +
+\left \{\begin{array}{c}
+0 \\[2ex] 1
+\end{array} \right \} \frac{K}{I}(\Omega t + \epsilon\sin\frac{\Omega}{2}t)
+$$
+or in the form of a single second-order equation
+$$
+I\frac{d^2\theta_p}{dt^2} + B\frac{d\theta_p}{dt} + K\theta_p = K(\Omega t +
+\epsilon\sin\frac{\Omega}{2}t)
+$$
+The input motion consists of  a uniform rotation at angular rate
+$\Omega$ plus a sinusoidal oscillation at frequency $\Omega/2$. Because the equation
+is {\em linear} the steady-state responses to these two inputs can be obtained
+separately and superposed to obtain the complete solution. For the uniform rotation,
+try a response of the form
+$$
+\theta_{p,unif} = \Omega t + \mbox{Constant}
+$$
+and find that it satisfies
+$$
+I\frac{d^2\theta_{p,unif}}{dt^2} + B\frac{d\theta_{p,unif}}{dt} + K\theta_{p,unif} =
+K\Omega t
+$$
+if the Constant = $-B\Omega/K$.
+this means that, after an initial transient,  uniform  engine speed results
+in a uniform propellor speed with a  constant twist in the shaft just large enough
+for the shaft torque to balance the friction torque.  For the sinusoidal
+oscillation, the response $\theta_{p,osc} = \psi(t)$ must satisfy the equation
+$$
+I\frac{d^2\psi}{dt^2} + B\frac{d\psi}{dt} + K\psi = K\epsilon\sin\frac{\Omega}{2}t
+$$
+
+A solution is sought in the form
+$$
+\psi = \mbox{Im}\{ A \mbox{ exp}(i\frac{\Omega}{2} t)\}
+$$
+The complex amplitude $A$ must satisfy the relation
+$$
+\frac{A}{\epsilon} = \frac{\frac{K}{I} }{\frac{K}{I} -\frac{\Omega^2}{4}
++i\frac{B\Omega}{2I}} = \frac{\omega_o^2}{\omega_o^2 -\frac{\Omega^2}{4}
++i\zeta\omega_o\Omega}
+$$
+where
+$$
+\omega_o^2 = \frac{K}{I} \qquad \mbox{and} \qquad 2\zeta\omega_o = \frac{B}{I}
+$$
+This result is very similar to the result obtained in Problem \probref{Engine Block Vibration 1}, with the exception
+that here the firing frequency $\Omega/2$ plays the role of the driving frequency
+$\Omega$ in Problem \probref{Engine Block Vibration}. The ratio of the complex amplitude at frequency $\Omega/2$ to
+the response when $\Omega \rightarrow 0$ is
+$$
+Z = \frac{A(\Omega/2)}{A(0)} = \frac{1}{[1 - \frac{(\Omega/2)^2}{\omega_o^2}] +
+i2\zeta\frac{(\Omega/2)}{\omega_o}}
+$$
+The peak value of $|Z|$ is
+$$
+|Z|_{peak} = \frac{1}{2\zeta\sqrt{1-\zeta^2}}
+$$
+and that the peak amplitude is realized when the forcing frequency is
+$$
+\Omega_{peak} = \omega_o\sqrt{1-2\zeta^2}
+$$
+\item [(b)] To use the results of Problem \probref{Engine Block Vibration}, we need the ratio, $|Z|_{peak}$, of
+the peak response to the zero-frequency response and the magnitude of the forcing
+frequency which produces the peak response. Here we know that peak response occurs
+when the engine speed is 2200 rpm. The corresponding forcing frequency is $\Omega/2 =
+1100$ rpm or  115.2 rad/sec. We do not know the zero-frequency response, but we do
+know that the ratio of the peak response, at 2200 rpm, to the response at 500 rpm is
+4. We also know from Fig.2 that the response magnitude for low frequencies, well
+below the natural frequency, is not much greater than the zero-frequency response.
+Therefor we can take the given ratio of 4 as an estimate of the ratio $|Z|_{peak}$.
+With these estimates, we can use the results of Problem \probref{Engine Block Vibration} to obtain estimates of the
+behavioral parameters $\omega_o$ and $\zeta$.
+$$
+\omega_o = \frac{\Omega_{peak}}{\sqrt{1 -2\zeta^2}} =\frac{115.2}{\sqrt{1 -2\zeta^2}}
+\qquad \mbox{and}
+\qquad |Z|_{peak} = 4 =
+\frac{1}{2\zeta\sqrt{1 - \zeta^2}}
+$$
+The solution of these equations yields the estimates
+$$
+\zeta = 0.1260 \qquad \mbox{and} \qquad \omega_o = 117.1\mbox{ rad/sec}
+$$
+from which follow
+$$
+K = I\omega_o^2 = 2.811(117.1)^2 = 38,500\mbox{ N-m/radian}
+$$
+and
+$$
+B = 2\zeta\omega_o I= 2(0.126)(117.1)(2.811) = 83.0 \mbox{ N-m/rad/sec}
+$$
+as estimates of the model parameters.
+
+\end{itemize} 
