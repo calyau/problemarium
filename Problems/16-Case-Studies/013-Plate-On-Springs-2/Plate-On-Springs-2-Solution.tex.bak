@@ -1,0 +1,47 @@
+\noindent
+The unloaded plate system here is the same as that considered in Problem \probref{Plate On Springs 1}. The mass of
+the plate is $m$ and the effective stiffness of the four springs is $k$. The natural frequency
+of the unloaded system is $\omega_o$ where $\omega^2 = k/m$. When the book of mass $m/2$ is
+attached to the plate, the resulting system has mass $3m/2$ and stiffness $k$, and its natural
+frequency of free oscillation is $\omega_1$ where $\omega_1^2 = 2k/3m$. The oscillations in
+both Case I and Case II involve motions with the book attached to the plate. The difference
+between Cases I and II lies in the initial conditions, not in the basic system.
+\begin{itemize}
+\item [(a)] The ratio of frequencies of Case I oscillations to unloaded plate oscillations is
+$ \omega_1/\omega_o = \sqrt{2/3} = 0.816$.
+\item [(b)] The ratio of frequencies of Case II oscillations to unloaded plate oscillations is
+$ \omega_1/\omega_o = \sqrt{2/3} = 0.816$.
+\item [(c)] In the (book + plate) system there is an additional gravity load of $mg/2$, so the
+equilibrium position of the (book + plate) system is beneath the equilibrium position of the
+unloaded plate by a distance of $\Delta = mg/2k$.
+\item [(d)] In Case I the system starts from rest at the equilibrium position of the unloaded
+plate. Viewed from the equilibrium position of the (book + plate) system, the initial
+displacement $y_k(0) = \Delta$, and the initial velocity  is $dy_k/dt(0) = 0$.
+\item [(e)] In Case II there is an initial velocity $dy_k/dt(0) = -v_1$ imparted by the impact
+of the book upon the plate. This initial velocity can be determined by applying conservation of
+linear momentum to the impact. Immediately before the impact the plate has no momentum while
+the book has a downward momentum of $1/2 mv_o$. Immediately after the impact the (book +
+plate) has the downward momentum $3mv_1/2$. For these two momenta to be equal it is necessary
+that $ v_1 = v_o/3$. The initial conditions for Case II are thus: $y_k(0) = \Delta $ and
+$dy_k/dt(0) = -v_o/3$.
+\item [(f)] The general solution for both Case I and Case II is the same as the general
+solution for Problem \probref{Plate On Springs}, except that $\omega_o$ is everywhere replaced by $\omega_1$. For Case
+I, the initial conditions require
+$$
+y_k(0) = \Delta = C_1 \qquad \mbox{and} \qquad \frac{dy_k}{dt}(0) = 0 = C_2\omega_1
+$$
+so that
+$$
+y_k(t) = \Delta \cos\omega_1 t
+$$
+where $\Delta = mg/2k$, and $\omega_1^2 = 2k/3m$.\\
+For Case II, the initial conditions require
+$$
+y_k (0) = \Delta = C_1 \qquad \mbox{and} \qquad \frac{dy_k}{dt}(0) = -v_1 = C_2\omega_1
+$$
+so that
+$$
+y_k(t) = \Delta \cos\omega_1 t - \frac{ v_1 }{\omega_1}\sin\omega_1 t
+$$
+where $\Delta = mg/2k$, $v_1 = v_o/3$,  and $\omega_1^2 = 2k/3m$
+\end{itemize} 
