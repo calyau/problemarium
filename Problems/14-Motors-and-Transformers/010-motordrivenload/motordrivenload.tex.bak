@@ -1,0 +1,18 @@
+%Motor Driving Inertia Through Gear Train
+This problem focuses on the motor connected to a load shown below. The motor is driven by an input voltage $V$ in series with a coil resistance $R$. The motor is assumed ideal, with no energy storage or losses inside the motor. The motor is connected to a load inertia $J>0$ and rotational damper $b \ge 0$. The motor shaft and load rotate at angular velocity~$\omega$. The motor applies a torque to the load $\tau = K i$ in the direction of~$\omega$; correspondingly, the back emf is $e = K \omega$. \\
+
+\fig{motorload}{width=4.5in}{Motor driving a rotational inertia and damper.}
+
+\begin{itemize}
+\item[(a)] Write a differential equation describing the system in terms of the input voltage~$V(t)$ and the output speed~$\omega(t)$. Write an equivalent differential equation with input $V(t)$ and output $i(t)$.
+
+
+\item[(b)] Assume that the system is initially at rest, and that at $t=0$ the input voltage takes a step $V(t) = V_0 u_s(t)$. Solve for the resulting transient in $i(t)$ and $\omega(t)$, and make a plot of these two quantities as a function of time.
+
+\item[(c)] What are the steady-state values of $i$ and $\omega$? In steady-state, write an expression for the power being dissipated on the mechanical side in the load damper $b$, and on the electrical side in the resistor~$R$. How much power is being supplied in steady-state by the voltage source? Is this in balance with the dissipation? In this steady-state, how much kinetic energy is stored in the load inertia $J$?
+
+\item[(d)] Make a plot of steady-state load power dissipation as a function of load damping $b$ for $b \ge 0$. What value of $b$ results in maximum power dissipation in the load? How does this compare with the electrical equivalent damping term $K^2/R$? For this maximum power value of $b$, how much power is being dissipated in the resistor $R$?
+
+\item[(e)] Finally, suppose we allow negative values of the load damping. Note that a negative damper will {\em supply} power to the load. For what range of $b<0$ will the system be stable? For what range of $b<0$ will the system be unstable?
+
+\end{itemize} 
