@@ -1,0 +1,18 @@
+%Laplace Transform Practice
+
+A signal has a Laplace transform
+\[
+X(s) = b+\frac{a}{s(s+a)}
+\]
+where $a$, $b>0$ and with a region of convergence of $\vert s \vert >0$. Find $x(t)$, $t>0$.
+\vspace{1.in}
+
+A signal $x(t)$ is given by
+\[
+x(t)=(e^{-t}-e^{-1})\left( u_s (t)-u_s (t-1)\right)
+\]
+\begin{itemize}
+    \item[(a)] Sketch this signal as a function of time.
+    \item[(b)] Calculate $X(s)$. Clearly show the steps in your calculation.
+
+\end{itemize} 
