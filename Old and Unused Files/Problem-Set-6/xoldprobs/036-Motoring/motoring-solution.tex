@@ -1,0 +1,39 @@
+
+\psetfigure{motorfig2}{width=4in}{Free body diagram and circuit diagram}
+\begin{itemize}
+\item[(a)] Figure~\ref{fig:motorfig2} shows the free body diagram. Note: I have applied all of the torques in the positive
+direction. Based on this freebody diagram
+\begin{eqnarray*}
+J\dot\omega&=&\tau_{in}+\tau_m\\
+\tau_m&=&Ki_m\\
+J\dot\omega&=&\tau_{in}+Ki_m
+\end{eqnarray*}
+\item[(b)] Evaluating the circuit results in
+\begin{eqnarray*}
+0&=&V_m+V_c\:\rightarrow\:V_m=-V_c\\
+q&=&\int i_m dt\\
+V_c&=&\frac{q}{C}\:\rightarrow\:V_c=\frac{1}{C}\int i_m dt\\
+V_m&=&K\omega\\
+-\frac{1}{C}\int i_m dt&=&K\omega\:\rightarrow\:\frac{i_m}{C}=-K\dot\omega\\
+i_m&=&-KC\dot\omega
+\end{eqnarray*}
+\item[(c)] 
+\begin{eqnarray*}
+J\dot\omega&=&\tau_{in}-K^2C\dot\omega\\
+\left(J+K^2C\right)\dot\omega&=&\tau_{in}
+\end{eqnarray*}
+\item[(d)]  The equivalent mechanical model would be
+$J_{eq}\dot\omega=\tau_{in}$ where \\
+$J_{eq}=J+R^2C$. This is true because the capacitor acts to
+increase the apparent inertia of the motor rotor.
+
+\item[(e)] \begin{eqnarray*}
+{\cal L}\left\{\left(J+K^2C\right)\dot\omega\right\}&=&
+\Omega(s)\left(J+K^2C\right)+\left(J+K^2C\right)\omega(0)\\
+\omega(0)&=&0\\
+{\cal L}\left\{u(t)\right\}&=&\frac{1}{s}\\
+\frac{\Omega(s)}{\tau(s)}&=&\frac{1}{\left(J+K^2C\right)s^2}\\
+{\cal
+L}^{-1}\left\{\frac{\Omega(s)}{\tau(s)}\right\}&=&\frac{t}{\left(J+K^2C\right)}
+\end{eqnarray*}
+\end{itemize}
