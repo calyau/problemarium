@@ -1,0 +1,1 @@
+% Second order response for quiz 1% DL Trumper 10/9/01zeta = 0.05;omega_n = 62.8;num = 5*omega_n^2;den = [1 2*zeta*omega_n omega_n^2];t=[0:.001:1];sys = tf(num,den);figure(1)impulse(sys,t)figure(2)t2=[0:.001:.1];impulse(sys,t2)
