@@ -1,0 +1,30 @@
+%Wind Induced Building Vibrations
+
+Tall buildings are often subject to noticeable "sway" or horizontal motion at the upper floors. This sway is
+driven by wind pressure variations on the building. The building itself is an interconnected set of columns
+and beams, all with continuously distributed mass and elasticity. Assume that we want to create a simple,
+lumped parameter model of this building to capture the sway motion dynamics.\\
+A measurement was made of this motion along with wind velocity, and the data is shown in Figures~\figref{windinput}
+and~\figref{buildingsway}.
+\begin{itemize}
+\item[(a)] Propose a mechanical model to describe the motion that would lead to the equation:
+\[
+\ddot x + a\dot x + bx = cu
+\]
+where $x$ is the sway motion of the building and $u$ is the force from the wind.
+Be sure to provide a simple sketch of your equivalent mechanical model and the resulting free body
+diagram.
+\item[(b)] From the data, which of the parameters of the equation ($a$, $b$ and $c$) could you determine? (Or in
+other words, why can't you determine all three?)
+\item[(c)] For this data, determine: $\omega_n$, $\zeta$, $\sigma$, and $\omega_d$.
+
+\item[(d)] Plot the roots of the characteristic equation for this system on an s-plane.
+A highly paid consultant has said that she can double the damping of the building with a feedback control
+system.
+\item[(e)] On the s-plane plot from d) show where the new roots would end up if she succeeds.
+\item[(f)] Describe how the building would have reacted to the increased damping, and sketch the
+response on a plot with scales similar to Fig. 2. Please make your description in terms of 2nd order system
+transient characteristics.
+\end{itemize}
+\fig{windinput}{width=4.0in}{Wind pressure versus time. (Note the wind stops suddenly at $t=50$.)}
+\fig{buildingsway}{width=4.0in}{Building Motion ($x(t)$) vs. time.} 
