@@ -1,0 +1,974 @@
+%!PS-Adobe-2.0 EPSF-1.2
+%%Creator: MATLAB, The Mathworks, Inc.
+%%Title: hw3_prob1.eps
+%%CreationDate: 09/27/2001  15:01:18
+%%DocumentNeededFonts: Helvetica
+%%DocumentProcessColors: Cyan Magenta Yellow Black
+%%Pages: 1
+%%BoundingBox:    58   199   549   589
+%%EndComments
+
+%%BeginProlog
+% MathWorks dictionary
+/MathWorks 160 dict begin
+% definition operators
+/bdef {bind def} bind def
+/ldef {load def} bind def
+/xdef {exch def} bdef
+/xstore {exch store} bdef
+% operator abbreviations
+/c  /clip ldef
+/cc /concat ldef
+/cp /closepath ldef
+/gr /grestore ldef
+/gs /gsave ldef
+/mt /moveto ldef
+/np /newpath ldef
+/cm /currentmatrix ldef
+/sm /setmatrix ldef
+/rm /rmoveto ldef
+/rl /rlineto ldef
+/s {show newpath} bdef
+/sc {setcmykcolor} bdef
+/sr /setrgbcolor ldef
+/sg /setgray ldef
+/w /setlinewidth ldef
+/j /setlinejoin ldef
+/cap /setlinecap ldef
+/rc {rectclip} bdef
+/rf {rectfill} bdef
+% page state control
+/pgsv () def
+/bpage {/pgsv save def} bdef
+/epage {pgsv restore} bdef
+/bplot /gsave ldef
+/eplot {stroke grestore} bdef
+% orientation switch
+/portraitMode 0 def /landscapeMode 1 def /rotateMode 2 def
+% coordinate system mappings
+/dpi2point 0 def
+% font control
+/FontSize 0 def
+/FMS {/FontSize xstore findfont [FontSize 0 0 FontSize neg 0 0]
+  makefont setfont} bdef
+/ISOLatin1Encoding where {pop /WindowsLatin1Encoding 256 array bdef
+ISOLatin1Encoding WindowsLatin1Encoding copy pop
+/.notdef/.notdef/quotesinglbase/florin/quotedblbase/ellipsis/dagger
+/daggerdbl/circumflex/perthousand/Scaron/guilsinglleft/OE/.notdef/.notdef
+/.notdef/.notdef/quoteleft/quoteright/quotedblleft/quotedblright/bullet
+/endash/emdash/tilde/trademark/scaron/guilsinglright/oe/.notdef/.notdef
+/Ydieresis WindowsLatin1Encoding 128 32 getinterval astore pop}
+{/WindowsLatin1Encoding StandardEncoding bdef} ifelse
+/reencode {exch dup where {pop load} {pop StandardEncoding} ifelse
+  exch dup 3 1 roll findfont dup length dict begin
+  { 1 index /FID ne {def}{pop pop} ifelse } forall
+  /Encoding exch def currentdict end definefont pop} bdef
+/isroman {findfont /CharStrings get /Agrave known} bdef
+/FMSR {3 1 roll 1 index dup isroman {reencode} {pop pop} ifelse
+  exch FMS} bdef
+/csm {1 dpi2point div -1 dpi2point div scale neg translate
+ dup landscapeMode eq {pop -90 rotate}
+  {rotateMode eq {90 rotate} if} ifelse} bdef
+% line types: solid, dotted, dashed, dotdash
+/SO { [] 0 setdash } bdef
+/DO { [.5 dpi2point mul 4 dpi2point mul] 0 setdash } bdef
+/DA { [6 dpi2point mul] 0 setdash } bdef
+/DD { [.5 dpi2point mul 4 dpi2point mul 6 dpi2point mul 4
+  dpi2point mul] 0 setdash } bdef
+% macros for lines and objects
+/L {lineto stroke} bdef
+/MP {3 1 roll moveto 1 sub {rlineto} repeat} bdef
+/AP {{rlineto} repeat} bdef
+/PDlw -1 def
+/W {/PDlw currentlinewidth def setlinewidth} def
+/PP {closepath eofill} bdef
+/DP {closepath stroke} bdef
+/MR {4 -2 roll moveto dup  0 exch rlineto exch 0 rlineto
+  neg 0 exch rlineto closepath} bdef
+/FR {MR stroke} bdef
+/PR {MR fill} bdef
+/L1i {{currentfile picstr readhexstring pop} image} bdef
+/tMatrix matrix def
+/MakeOval {newpath tMatrix currentmatrix pop translate scale
+0 0 1 0 360 arc tMatrix setmatrix} bdef
+/FO {MakeOval stroke} bdef
+/PO {MakeOval fill} bdef
+/PD {currentlinewidth 2 div 0 360 arc fill
+   PDlw -1 eq not {PDlw w /PDlw -1 def} if} def
+/FA {newpath tMatrix currentmatrix pop translate scale
+  0 0 1 5 -2 roll arc tMatrix setmatrix stroke} bdef
+/PA {newpath tMatrix currentmatrix pop	translate 0 0 moveto scale
+  0 0 1 5 -2 roll arc closepath tMatrix setmatrix fill} bdef
+/FAn {newpath tMatrix currentmatrix pop translate scale
+  0 0 1 5 -2 roll arcn tMatrix setmatrix stroke} bdef
+/PAn {newpath tMatrix currentmatrix pop translate 0 0 moveto scale
+  0 0 1 5 -2 roll arcn closepath tMatrix setmatrix fill} bdef
+/vradius 0 def /hradius 0 def /lry 0 def
+/lrx 0 def /uly 0 def /ulx 0 def /rad 0 def
+/MRR {/vradius xdef /hradius xdef /lry xdef /lrx xdef /uly xdef
+  /ulx xdef newpath tMatrix currentmatrix pop ulx hradius add uly
+  vradius add translate hradius vradius scale 0 0 1 180 270 arc 
+  tMatrix setmatrix lrx hradius sub uly vradius add translate
+  hradius vradius scale 0 0 1 270 360 arc tMatrix setmatrix
+  lrx hradius sub lry vradius sub translate hradius vradius scale
+  0 0 1 0 90 arc tMatrix setmatrix ulx hradius add lry vradius sub
+  translate hradius vradius scale 0 0 1 90 180 arc tMatrix setmatrix
+  closepath} bdef
+/FRR {MRR stroke } bdef
+/PRR {MRR fill } bdef
+/MlrRR {/lry xdef /lrx xdef /uly xdef /ulx xdef /rad lry uly sub 2 div def
+  newpath tMatrix currentmatrix pop ulx rad add uly rad add translate
+  rad rad scale 0 0 1 90 270 arc tMatrix setmatrix lrx rad sub lry rad
+  sub translate rad rad scale 0 0 1 270 90 arc tMatrix setmatrix
+  closepath} bdef
+/FlrRR {MlrRR stroke } bdef
+/PlrRR {MlrRR fill } bdef
+/MtbRR {/lry xdef /lrx xdef /uly xdef /ulx xdef /rad lrx ulx sub 2 div def
+  newpath tMatrix currentmatrix pop ulx rad add uly rad add translate
+  rad rad scale 0 0 1 180 360 arc tMatrix setmatrix lrx rad sub lry rad
+  sub translate rad rad scale 0 0 1 0 180 arc tMatrix setmatrix
+  closepath} bdef
+/FtbRR {MtbRR stroke } bdef
+/PtbRR {MtbRR fill } bdef
+/stri 6 array def /dtri 6 array def
+/smat 6 array def /dmat 6 array def
+/tmat1 6 array def /tmat2 6 array def /dif 3 array def
+/asub {/ind2 exch def /ind1 exch def dup dup
+  ind1 get exch ind2 get sub exch } bdef
+/tri_to_matrix {
+  2 0 asub 3 1 asub 4 0 asub 5 1 asub
+  dup 0 get exch 1 get 7 -1 roll astore } bdef
+/compute_transform {
+  dmat dtri tri_to_matrix tmat1 invertmatrix 
+  smat stri tri_to_matrix tmat2 concatmatrix } bdef
+/ds {stri astore pop} bdef
+/dt {dtri astore pop} bdef
+/db {2 copy /cols xdef /rows xdef mul dup string
+  currentfile exch readhexstring pop
+  /bmap xdef pop pop} bdef
+/it {gs np dtri aload pop moveto lineto lineto cp c
+  cols rows 8 compute_transform 
+  {bmap} image gr}bdef
+/il {newpath moveto lineto stroke}bdef
+currentdict end def
+%%EndProlog
+
+%%BeginSetup
+MathWorks begin
+
+0 cap
+
+end
+%%EndSetup
+
+%%Page: 1 1
+%%BeginPageSetup
+%%PageBoundingBox:    58   199   549   589
+MathWorks begin
+bpage
+%%EndPageSetup
+
+%%BeginObject: obj1
+bplot
+
+/dpi2point 12 def
+portraitMode 0216 7344 csm
+
+  480   274  5899  4682 MR c np
+85 dict begin %Colortable dictionary
+/c0 { 0 0 0 sr} bdef
+/c1 { 1 1 1 sr} bdef
+/c2 { 1 0 0 sr} bdef
+/c3 { 0 1 0 sr} bdef
+/c4 { 0 0 1 sr} bdef
+/c5 { 1 1 0 sr} bdef
+/c6 { 1 0 1 sr} bdef
+/c7 { 0 1 1 sr} bdef
+c0
+1 j
+1 sg
+   0    0 6919 5187 PR
+6 w
+0 4227 5362 0 0 -4227 899 4616 4 MP
+PP
+-5362 0 0 4227 5362 0 0 -4227 899 4616 5 MP stroke
+4 w
+DO
+SO
+6 w
+0 sg
+ 899  389 mt 6261  389 L
+ 899 4616 mt 6261 4616 L
+6261 4616 mt 6261  389 L
+ 899 4616 mt  899  389 L
+ 899 4616 mt 6261 4616 L
+ 899 4616 mt  899  389 L
+ 899 4616 mt  899 4562 L
+ 899  389 mt  899  442 L
+%%IncludeResource: font Helvetica
+/Helvetica /WindowsLatin1Encoding 120 FMSR
+
+ 866 4761 mt 
+(0) s
+1792 4616 mt 1792 4562 L
+1792  389 mt 1792  442 L
+1709 4761 mt 
+(0.5) s
+2686 4616 mt 2686 4562 L
+2686  389 mt 2686  442 L
+2653 4761 mt 
+(1) s
+3580 4616 mt 3580 4562 L
+3580  389 mt 3580  442 L
+3497 4761 mt 
+(1.5) s
+4473 4616 mt 4473 4562 L
+4473  389 mt 4473  442 L
+4440 4761 mt 
+(2) s
+5367 4616 mt 5367 4562 L
+5367  389 mt 5367  442 L
+5284 4761 mt 
+(2.5) s
+6261 4616 mt 6261 4562 L
+6261  389 mt 6261  442 L
+6228 4761 mt 
+(3) s
+ 899 4616 mt  952 4616 L
+6261 4616 mt 6207 4616 L
+ 798 4660 mt 
+(0) s
+ 899 4087 mt  952 4087 L
+6261 4087 mt 6207 4087 L
+ 698 4131 mt 
+(0.2) s
+ 899 3559 mt  952 3559 L
+6261 3559 mt 6207 3559 L
+ 698 3603 mt 
+(0.4) s
+ 899 3030 mt  952 3030 L
+6261 3030 mt 6207 3030 L
+ 698 3074 mt 
+(0.6) s
+ 899 2502 mt  952 2502 L
+6261 2502 mt 6207 2502 L
+ 698 2546 mt 
+(0.8) s
+ 899 1974 mt  952 1974 L
+6261 1974 mt 6207 1974 L
+ 798 2018 mt 
+(1) s
+ 899 1445 mt  952 1445 L
+6261 1445 mt 6207 1445 L
+ 698 1489 mt 
+(1.2) s
+ 899  917 mt  952  917 L
+6261  917 mt 6207  917 L
+ 698  961 mt 
+(1.4) s
+ 899  389 mt  952  389 L
+6261  389 mt 6207  389 L
+ 698  433 mt 
+(1.6) s
+ 899  389 mt 6261  389 L
+ 899 4616 mt 6261 4616 L
+6261 4616 mt 6261  389 L
+ 899 4616 mt  899  389 L
+gs 899 389 5363 4228 MR c np
+18 1 18 0 18 1 18 1 18 0 18 1 18 1 17 0 
+18 1 18 0 18 0 18 1 18 0 18 0 18 0 17 0 
+18 0 18 0 18 0 18 -1 18 0 18 -1 18 0 17 -1 
+18 -1 18 -1 18 -1 18 -1 18 -1 18 -1 18 -1 17 -2 
+18 -1 18 -1 18 -2 18 -1 18 -1 18 -1 18 -1 17 -1 
+18 -1 18 -1 18 -1 18 -1 18 0 18 0 18 -1 17 0 
+18 1 18 0 18 0 18 1 18 1 18 1 18 1 17 2 
+18 1 18 2 18 2 18 2 18 2 18 2 18 3 17 2 
+18 2 18 3 18 2 18 3 18 2 18 2 18 2 17 2 
+18 2 18 2 18 1 18 2 18 0 18 1 17 1 18 0 
+18 -1 18 0 18 -1 18 -2 18 -1 18 -2 17 -3 18 -2 
+18 -3 18 -4 18 -3 18 -4 18 -4 18 -4 17 -5 18 -4 
+18 -5 18 -4 18 -5 4491 1998 100 MP stroke
+18 -4 18 -5 18 -4 17 -4 18 -4 18 -4 18 -3 18 -2 
+18 -3 18 -2 18 -1 17 -1 18 0 18 1 18 1 18 2 
+18 2 18 3 18 4 17 4 18 5 18 6 18 6 18 7 
+18 7 18 8 18 8 17 8 18 9 18 8 18 9 18 9 
+18 9 18 8 18 8 17 8 18 7 18 7 18 6 18 5 
+18 5 18 3 18 3 17 1 18 1 18 -1 18 -2 18 -4 
+18 -4 18 -6 17 -7 18 -8 18 -10 18 -10 18 -12 18 -13 
+18 -14 18 -14 17 -15 18 -16 18 -16 18 -17 18 -16 18 -17 
+18 -16 18 -17 17 -15 18 -15 18 -14 18 -13 18 -11 18 -10 
+18 -9 18 -7 17 -5 18 -2 18 -1 18 1 18 4 18 6 
+18 9 18 10 17 14 18 15 18 18 18 20 18 22 18 24 
+18 26 18 28 17 28 18 30 18 31 18 31 18 32 18 32 
+18 31 18 30 17 30 2722 1722 100 MP stroke
+18 28 18 27 18 24 18 22 18 20 18 16 18 13 17 10 
+18 6 18 1 18 -2 18 -7 18 -11 18 -16 18 -20 17 -25 
+18 -30 18 -33 18 -38 18 -42 18 -45 18 -49 18 -52 17 -54 
+18 -57 18 -58 18 -60 18 -60 18 -60 18 -59 17 -59 18 -56 
+18 -54 18 -50 18 -47 18 -42 18 -37 18 -32 17 -25 18 -19 
+18 -11 18 -4 18 4 18 13 18 20 18 30 17 38 18 46 
+18 56 18 63 18 71 18 79 18 86 18 92 17 99 18 103 
+18 107 18 110 18 113 18 114 18 114 18 113 17 111 18 107 
+18 103 18 96 18 89 18 81 18 72 18 60 17 49 18 36 
+18 23 18 8 18 -7 18 -23 18 -38 18 -55 17 -71 18 -88 
+18 -103 18 -120 18 -134 18 -149 18 -162 18 -175 17 -186 18 -195 
+18 -203 18 -210 18 -214 18 -216 18 -217 18 -215 17 -210 18 -204 
+18 -195 18 -184 18 -171 952 4208 100 MP stroke
+18 -154 18 -137 17 -117 899 4616 4 MP stroke
+gr
+
+24 W
+899 4616 PD
+24 W
+916 4125 PD
+24 W
+934 3704 PD
+24 W
+952 3344 PD
+24 W
+970 3036 PD
+24 W
+988 2775 PD
+24 W
+1006 2554 PD
+24 W
+1024 2367 PD
+24 W
+1041 2211 PD
+24 W
+1059 2081 PD
+24 W
+1077 1974 PD
+24 W
+1095 1886 PD
+24 W
+1113 1814 PD
+24 W
+1131 1758 PD
+24 W
+1149 1713 PD
+24 W
+1167 1679 PD
+24 W
+1184 1654 PD
+24 W
+1202 1636 PD
+24 W
+1220 1624 PD
+24 W
+1238 1618 PD
+24 W
+1256 1616 PD
+24 W
+1274 1618 PD
+24 W
+1292 1622 PD
+24 W
+1310 1629 PD
+24 W
+1327 1638 PD
+24 W
+1345 1648 PD
+24 W
+1363 1660 PD
+24 W
+1381 1672 PD
+24 W
+1399 1684 PD
+24 W
+1417 1697 PD
+24 W
+1435 1711 PD
+24 W
+1453 1724 PD
+24 W
+1470 1737 PD
+24 W
+1488 1750 PD
+24 W
+1506 1762 PD
+24 W
+1524 1774 PD
+24 W
+1542 1786 PD
+24 W
+1560 1797 PD
+24 W
+1578 1808 PD
+24 W
+1596 1819 PD
+24 W
+1613 1828 PD
+24 W
+1631 1838 PD
+24 W
+1649 1847 PD
+24 W
+1667 1855 PD
+24 W
+1685 1863 PD
+24 W
+1703 1871 PD
+24 W
+1721 1878 PD
+24 W
+1739 1885 PD
+24 W
+1756 1891 PD
+24 W
+1774 1897 PD
+24 W
+1792 1902 PD
+24 W
+1810 1908 PD
+24 W
+1828 1912 PD
+24 W
+1846 1917 PD
+24 W
+1864 1921 PD
+24 W
+1882 1925 PD
+24 W
+1899 1929 PD
+24 W
+1917 1932 PD
+24 W
+1935 1935 PD
+24 W
+1953 1938 PD
+24 W
+1971 1941 PD
+24 W
+1989 1943 PD
+24 W
+2007 1946 PD
+24 W
+2025 1948 PD
+24 W
+2042 1950 PD
+24 W
+2060 1952 PD
+24 W
+2078 1953 PD
+24 W
+2096 1955 PD
+24 W
+2114 1957 PD
+24 W
+2132 1958 PD
+24 W
+2150 1959 PD
+24 W
+2168 1960 PD
+24 W
+2185 1961 PD
+24 W
+2203 1962 PD
+24 W
+2221 1963 PD
+24 W
+2239 1964 PD
+24 W
+2257 1965 PD
+24 W
+2275 1966 PD
+24 W
+2293 1966 PD
+24 W
+2310 1967 PD
+24 W
+2328 1967 PD
+24 W
+2346 1968 PD
+24 W
+2364 1968 PD
+24 W
+2382 1969 PD
+24 W
+2400 1969 PD
+24 W
+2418 1970 PD
+24 W
+2436 1970 PD
+24 W
+2453 1970 PD
+24 W
+2471 1971 PD
+24 W
+2489 1971 PD
+24 W
+2507 1971 PD
+24 W
+2525 1971 PD
+24 W
+2543 1971 PD
+24 W
+2561 1972 PD
+24 W
+2579 1972 PD
+24 W
+2596 1972 PD
+24 W
+2614 1972 PD
+24 W
+2632 1972 PD
+24 W
+2650 1972 PD
+24 W
+2668 1972 PD
+24 W
+2686 1973 PD
+24 W
+2704 1973 PD
+24 W
+2722 1973 PD
+24 W
+2739 1973 PD
+24 W
+2757 1973 PD
+24 W
+2775 1973 PD
+24 W
+2793 1973 PD
+24 W
+2811 1973 PD
+24 W
+2829 1973 PD
+24 W
+2847 1973 PD
+24 W
+2865 1973 PD
+24 W
+2882 1973 PD
+24 W
+2900 1973 PD
+24 W
+2918 1973 PD
+24 W
+2936 1973 PD
+24 W
+2954 1973 PD
+24 W
+2972 1973 PD
+24 W
+2990 1973 PD
+24 W
+3008 1973 PD
+24 W
+3025 1973 PD
+24 W
+3043 1973 PD
+24 W
+3061 1973 PD
+24 W
+3079 1973 PD
+24 W
+3097 1973 PD
+24 W
+3115 1974 PD
+24 W
+3133 1974 PD
+24 W
+3151 1974 PD
+24 W
+3168 1974 PD
+24 W
+3186 1974 PD
+24 W
+3204 1974 PD
+24 W
+3222 1974 PD
+24 W
+3240 1974 PD
+24 W
+3258 1974 PD
+24 W
+3276 1974 PD
+24 W
+3294 1974 PD
+24 W
+3311 1974 PD
+24 W
+3329 1974 PD
+24 W
+3347 1974 PD
+24 W
+3365 1974 PD
+24 W
+3383 1974 PD
+24 W
+3401 1974 PD
+24 W
+3419 1974 PD
+24 W
+3437 1974 PD
+24 W
+3454 1974 PD
+24 W
+3472 1974 PD
+24 W
+3490 1974 PD
+24 W
+3508 1974 PD
+24 W
+3526 1974 PD
+24 W
+3544 1974 PD
+24 W
+3562 1974 PD
+24 W
+3580 1974 PD
+24 W
+3597 1974 PD
+24 W
+3615 1974 PD
+24 W
+3633 1974 PD
+24 W
+3651 1974 PD
+24 W
+3669 1974 PD
+24 W
+3687 1974 PD
+24 W
+3705 1974 PD
+24 W
+3722 1974 PD
+24 W
+3740 1974 PD
+24 W
+3758 1974 PD
+24 W
+3776 1974 PD
+24 W
+3794 1974 PD
+24 W
+3812 1974 PD
+24 W
+3830 1974 PD
+24 W
+3848 1974 PD
+24 W
+3865 1974 PD
+24 W
+3883 1974 PD
+24 W
+3901 1974 PD
+24 W
+3919 1974 PD
+24 W
+3937 1974 PD
+24 W
+3955 1974 PD
+24 W
+3973 1974 PD
+24 W
+3991 1974 PD
+24 W
+4008 1974 PD
+24 W
+4026 1974 PD
+24 W
+4044 1974 PD
+24 W
+4062 1974 PD
+24 W
+4080 1974 PD
+24 W
+4098 1974 PD
+24 W
+4116 1974 PD
+24 W
+4134 1974 PD
+24 W
+4151 1974 PD
+24 W
+4169 1974 PD
+24 W
+4187 1974 PD
+24 W
+4205 1974 PD
+24 W
+4223 1974 PD
+24 W
+4241 1974 PD
+24 W
+4259 1974 PD
+24 W
+4277 1974 PD
+24 W
+4294 1974 PD
+24 W
+4312 1974 PD
+24 W
+4330 1974 PD
+24 W
+4348 1974 PD
+24 W
+4366 1974 PD
+24 W
+4384 1974 PD
+24 W
+4402 1974 PD
+24 W
+4420 1974 PD
+24 W
+4437 1974 PD
+24 W
+4455 1974 PD
+24 W
+4473 1974 PD
+24 W
+4491 1974 PD
+24 W
+4509 1974 PD
+24 W
+4527 1974 PD
+24 W
+4545 1974 PD
+24 W
+4563 1974 PD
+24 W
+4580 1974 PD
+24 W
+4598 1974 PD
+24 W
+4616 1974 PD
+24 W
+4634 1974 PD
+24 W
+4652 1974 PD
+24 W
+4670 1974 PD
+24 W
+4688 1974 PD
+24 W
+4706 1974 PD
+24 W
+4723 1974 PD
+24 W
+4741 1974 PD
+24 W
+4759 1974 PD
+24 W
+4777 1974 PD
+24 W
+4795 1974 PD
+24 W
+4813 1974 PD
+24 W
+4831 1974 PD
+24 W
+4849 1974 PD
+24 W
+4866 1974 PD
+24 W
+4884 1974 PD
+24 W
+4902 1974 PD
+24 W
+4920 1974 PD
+24 W
+4938 1974 PD
+24 W
+4956 1974 PD
+24 W
+4974 1974 PD
+24 W
+4991 1974 PD
+24 W
+5009 1974 PD
+24 W
+5027 1974 PD
+24 W
+5045 1974 PD
+24 W
+5063 1974 PD
+24 W
+5081 1974 PD
+24 W
+5099 1974 PD
+24 W
+5117 1974 PD
+24 W
+5134 1974 PD
+24 W
+5152 1974 PD
+24 W
+5170 1974 PD
+24 W
+5188 1974 PD
+24 W
+5206 1974 PD
+24 W
+5224 1974 PD
+24 W
+5242 1974 PD
+24 W
+5260 1974 PD
+24 W
+5277 1974 PD
+24 W
+5295 1974 PD
+24 W
+5313 1974 PD
+24 W
+5331 1974 PD
+24 W
+5349 1974 PD
+24 W
+5367 1974 PD
+24 W
+5385 1974 PD
+24 W
+5403 1974 PD
+24 W
+5420 1974 PD
+24 W
+5438 1974 PD
+24 W
+5456 1974 PD
+24 W
+5474 1974 PD
+24 W
+5492 1974 PD
+24 W
+5510 1974 PD
+24 W
+5528 1974 PD
+24 W
+5546 1974 PD
+24 W
+5563 1974 PD
+24 W
+5581 1974 PD
+24 W
+5599 1974 PD
+24 W
+5617 1974 PD
+24 W
+5635 1974 PD
+24 W
+5653 1974 PD
+24 W
+5671 1974 PD
+24 W
+5689 1974 PD
+24 W
+5706 1974 PD
+24 W
+5724 1974 PD
+24 W
+5742 1974 PD
+24 W
+5760 1974 PD
+24 W
+5778 1974 PD
+24 W
+5796 1974 PD
+24 W
+5814 1974 PD
+24 W
+5832 1974 PD
+24 W
+5849 1974 PD
+24 W
+5867 1974 PD
+24 W
+5885 1974 PD
+24 W
+5903 1974 PD
+24 W
+5921 1974 PD
+24 W
+5939 1974 PD
+24 W
+5957 1974 PD
+24 W
+5975 1974 PD
+24 W
+5992 1974 PD
+24 W
+6010 1974 PD
+24 W
+6028 1974 PD
+24 W
+6046 1974 PD
+24 W
+6064 1974 PD
+24 W
+6082 1974 PD
+24 W
+6100 1974 PD
+24 W
+6118 1974 PD
+24 W
+6135 1974 PD
+24 W
+6153 1974 PD
+24 W
+6171 1974 PD
+24 W
+6189 1974 PD
+24 W
+6207 1974 PD
+24 W
+6225 1974 PD
+24 W
+6243 1974 PD
+24 W
+6261 1974 PD
+gs 899 389 5363 4228 MR c np
+gr
+
+3304 4904 mt 
+(Time [sec]) s
+ 616 2962 mt  -90 rotate
+(Displacement [m]) s
+90 rotate
+1 sg
+0 299 2153 0 0 -299 4048 748 4 MP
+PP
+-2153 0 0 299 2153 0 0 -299 4048 748 5 MP stroke
+4 w
+DO
+SO
+6 w
+0 sg
+4048  449 mt 6201  449 L
+4048  748 mt 6201  748 L
+6201  748 mt 6201  449 L
+4048  748 mt 4048  449 L
+4048  748 mt 6201  748 L
+4048  748 mt 4048  449 L
+4048  449 mt 6201  449 L
+4048  748 mt 6201  748 L
+6201  748 mt 6201  449 L
+4048  748 mt 4048  449 L
+4381  571 mt 
+(Underdamped Step Response) s
+4381  709 mt 
+(Crtically Damped Step Response) s
+gs 4048 449 2154 300 MR c np
+200 0 4114 531 2 MP stroke
+gs 4141 596 147 147 MR c np
+24 W
+4214 669 PD
+gr
+
+gr
+
+
+end
+
+eplot
+%%EndObject
+
+epage
+end
+
+showpage
+
+%%Trailer
+%%EOF
