@@ -1,0 +1,22 @@
+\begin{itemize}
+\item[(a)]Begin by combining $R_2$ and $C$ into an equivalent impedance $Z_{eq}=R_2+\frac{1}{Cs}$. Sum the currents at the node between $R_1$ and $R_2$
+\begin{align*}
+\frac{V_i(s)-V_o(s)}{R_1} &= \frac{V_o(s)}{R_2+\frac{1}{Cs}}\\
+\frac{V_i(s)}{R_1} &= V_o(s)\left(\frac{1}{R_1}+\frac{1}{R_2+\frac{1}{Cs}}\right)\\
+\frac{V_o(s)}{V_i(s)} &= \frac{\frac{1}{R_1}}{\frac{1}{R_1}+\frac{1}{R_2+\frac{1}{Cs}}}\\
+\frac{V_o(s)}{V_i(s)} &= \frac{R_2Cs+1}{(R_1+R_2)Cs + 1}
+\end{align*}
+This transfer function is an important result. When we find the equivalent impedance, the circuit becomes a voltage divider. In a voltage divider, the voltage drop across any resistor is simply its resistance divided by the total resistance seen at the input terminals multiplied by the input voltage. This is also true for impedances. The voltage we wanted to solve for was across the equivalent impedance $Z_{eq}=R_2+\frac{1}{Cs}$. The total impedance seen by the input voltage source is $Z_{total}=R_1+R_2+\frac{1}{Cs}$. This becomes
+\begin{align*}
+V_o(s) &= \frac{Z_{eq}}{Z_{total}}V_i(s) = \frac{R_2+\frac{1}{Cs}}{R_1+R_2+\frac{1}{Cs}}\\
+\frac{V_o(s)}{V_i(s)} &= \frac{R_2Cs+1}{(R_1+R_2)Cs + 1}
+\end{align*}
+This produces the same transfer function (with much less work).
+\item[(b)]
+\begin{align*}
+z_1 &= -\frac{1}{R_2C} = -8.33\\
+p_1 &= -\frac{1}{(R_1 +R_2)C} = -6.67
+\end{align*}
+\fig{rcpoles}{width=4in}{Pole Zero Plot}
+\item[(c)]This solution is not available.
+\end{itemize} 
