@@ -1,0 +1,4 @@
+%Equivalent Impedance
+
+Calculate the equivalent impedance, $Z_{eq}$, at the indicated terminal pair in Figure~\figref{equivimp}.
+\fig{equivimp}{width=4.5in}{LRC Circuit} 
