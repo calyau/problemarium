@@ -1,0 +1,38 @@
+%RLC Circuit Analysis
+
+
+\begin{itemize}
+\item[(a)]
+\begin{eqnarray*}
+\frac{V_o}{V_i}=\frac{1}{LCs^2+RCs+1}
+\end{eqnarray*}
+\item[(b)] 
+\begin{align*}
+\omega_n&=2*\pi*5000=31,400\:r/s=\frac{1}{\sqrt{LC}}\\
+L&=\frac{1}{\omega_n^2C}=0.001\:H=1\:mH\\
+\frac{R}{L}&=2\zeta\omega_n=2*0.707*31,400\\
+R&=44.4\:\Omega
+\end{align*}
+\item[(c)] There are no zeros, poles at roots of
+\begin{align*}
+s^2+\frac{1000}{0.001}s+\frac{1}{1e-6*1e-3}&=0 \\
+s_1&\approx-1e6\\
+s_2&\approx-1e3\mbox{ dominant pole}\\
+x_{ss}&=1
+\end{align*}
+\fig{step}{width=4.5in}{Step Response for part (c)}
+\item[(d)] The bode plot is shown in Figure~\figref{bode}
+\fig{bode}{width=6in}{Bode plot for part (d)}
+\item[(e)]  $s=-1e3=s_2$
+\item[(f)]
+\begin{itemize}
+\item[(i)]
+\begin{align*}
+\frac{v_o}{v_i}&=\frac{R_2}{R_2LCs^2+(R_1R_2C+L)s+R_1+R_2}
+\end{align*}
+\item[(ii)]
+\begin{align*}
+\frac{v_o}{v_i}&=\frac{R_2Cs+1}{LCs^2+(R_1+R_2)Cs+1}
+\end{align*}
+\end{itemize}
+\end{itemize} 
