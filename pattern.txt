@@ -1,0 +1,8 @@
+\probref{prob:#%#\probref{
+\psetref{fig:#%#\figref{
+\ref{fig:#%#\figref{
+\ref{prob:#%#\probref{
+\psetfigure{#%#\fig{
+Matlab#%#MATLAB
+Figure \#%#Figure~\
+\tan^-1#%#\tan^{-1}
