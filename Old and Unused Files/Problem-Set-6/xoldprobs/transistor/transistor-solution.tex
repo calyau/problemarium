@@ -1,0 +1,73 @@
+\begin{itemize}
+
+\item[(a)]As always, first begin by drawing a figure. In this case, draw the circuit equivalent of this system. The equivalent circuit is shown in Figure \ref{fig:transcir1}.
+\psetfigure{transcir1}{width=4in}{Transistor thermal system equivalent circuit}
+Because this is steady state, we do not need to worry about thermal capacitances at the moment. We need the constitutive relationships for the devices:
+\begin{align*}
+T_d - T_c &= 50 \cdot R_{dc}\\
+T_c - T_s &= 50 \cdot R_{cs}\\
+T_s - T_a &= 50 \cdot R_{sa}
+\end{align*}
+rearranging these equations and plugging in the numerical values leads to
+\begin{align*}
+T_s &= T_a + 50 \cdot R_{sa} = 50^\circ\textrm{C}\\
+T_c &= T_s + 50 \cdot R_{cs} = 60^\circ\textrm{C}\\
+T_d &= T_c + 50 \cdot R_{dc} = 65^\circ\textrm{C}
+\end{align*}
+
+\item[(b)]Now draw another picture with the thermal capacitance of the heat sink added in. This new circuit equivalent is shown in Figure \ref{fig:transcir2}. 
+\psetfigure{transcir2}{width=4in}{Transistor thermal Equivalent circuit with heatsink thermal capacitance}
+Why is the thermal capacitance in parallel with it's associated resistance? Imagine if they were in series. At steady state, there is no heat flow through the capacitance. If they were connected in series, there would be an open circuit with no heat flow, which would be impossible for this thermal system. The thermal capacitance is simply the specific heat times the mass: $C_s=0.90 \cdot 500 = 450$ [J/$^\circ$C] (remember that $^\circ$C = $^\circ$K as far as magnitude is concerned). The constitutive relation for the thermal capacitance is
+\begin{align*}
+q = C_s \frac{dT_s-dT_a}{dt}= C_s \frac{dT_s}{dt}
+\end{align*}
+Write out the node equation at $T_s$
+\begin{align*}
+q_{in} &= C_s \frac{dT_s}{dt} + \frac{T_s - T_a}{R_{sa}}\\
+R_{sa}C_s \frac{dT_s}{dt} + T_s &= R_{sa}q_{in} + T_a
+\end{align*}
+This first order differential equation is the governing equation for the system. The general solution to this equation is
+\begin{align*}
+T_s(t) = Ae^{-t/\tau} + B \textrm{ where } \tau = R_{sa}C_s
+\end{align*}
+First solve for the time $0\le t \le1$. During this time, $q_{in} = 500$ [W]. The initial and final conditions for this time frame are
+\begin{align*}
+T_s(0) &= 50^\circ\textrm{C}\\
+T_s(\infty) &= T_a + 500 \cdot R_{sa} = 275^\circ\textrm{C}\\
+\end{align*}
+These conditions yield $A= -225$ and $B=275$. The solution is
+\begin{align*}
+T_s(t) = -225e^{-t/225} + 275
+\end{align*}
+Plug this solution into the constitutive relationships for the other devices to obtain other equations:
+\begin{align*}
+T_c(t) &= T_s(t) + 500 \cdot R_{cs} = -225e^{-t/225} + 375\\
+T_d(t) &= T_c(t) + 500 \cdot R_{dc} = -225e^{-t/225} + 425
+\end{align*}
+Now, there is something to note here. These equations don't match the initial conditions of their respective steady state values. That is to say, these temperatures seem to ``jump'' from their steady state values to new values, and this doesn't make sense. This happens because we have approximated these thermal capacitances to be zero, and therefore their associated time constants will be zero, and their responses will be infinitely fast. In the real world, we would have to take these capacitances into effect.\\
+
+Now attack the time frame $1\le t\le\infty$. All that will change is the value of $q_{in}$ to 50 [W]. The initial and final conditions will be
+\begin{align*}
+T_s(1) &= -225e^{-1/225} + 275 = 51^\circ\textrm{C}\\
+T_s(\infty) &= T_a + 50 \cdot R_{sa} = 50^\circ\textrm{C}\\
+\end{align*}
+These conditions yield $A= 1$ and $B=50$. The solution is
+\begin{align*}
+T_s(t) = e^{-t/225} + 50
+\end{align*}
+Plug this solution into the constitutive relationships for the other devices to obtain other equations:
+\begin{align*}
+T_c(t) &= T_s(t) + 50 \cdot R_{cs} = e^{-t/225} + 60\\
+T_d(t) &= T_c(t) + 50 \cdot R_{dc} = e^{-t/225} + 65
+\end{align*}
+The peak device temperature happens at $t=1$:
+\begin{align*}
+T_d(1) &= -225e^{-1/225} + 425 = 201^\circ\textrm{C}
+\end{align*}
+This would more than likely fry the transistor. \\
+
+A bigger heatsink would not help in this case. In the limiting case as $C_s \to \infty$, $T_d(t) = 200^\circ$C. This is because there must be a temperature difference that follows the constituent relationship $T_d - T_s = .3 \cdot 500 = 150^\circ$C. The device will fry just as easily at 200 $^\circ$C as it would 201 $^\circ$C, so even the biggest heat sink won't help this chip. Smaller thermal resistances would though. The plots of the temperature transients are shown below.
+
+\psetfigure{transplots}{width=6in}{Plots of Temperature transients}
+
+\end{itemize}
