@@ -1,0 +1,12 @@
+%Zero Step Response 2
+Now assume the following numerical parameters for the systems in Problem \probref{Zero Step Response 1}
+
+\begin{itemize}
+\item[(i)] $J=0.1$ kg-$m^2$; $C_1=10^{-3}$ N-m-s/rad; $C_2=3\times 10^{-3}$ N-m-s/rad.
+
+\item[(ii)] $M=10$kg; $K_1=10^5$N/m; $K_2=8\times 10^5$N/m; $C_1=C_2=300$N-s/m.
+\end{itemize}
+\begin{itemize}
+\item[(a)]For these parameters, write expressions for $\theta(t)$ and $x(t)$ for the zero state response of Problem \probref{Zero Step Response}, and make hand-sketches of these responses.
+\item[(b)]Use Matlab to plot the responses of Part a.
+\end{itemize} 
