@@ -1,0 +1,581 @@
+\documentclass[11pt]{article}
+\usepackage{fancyhdr, amssymb, amsmath, latexsym, color}
+\usepackage[dvips]{graphicx}
+\pagestyle{fancy}
+
+\lhead{\textbf{2.003 Spring 2003}} \rhead{\textbf{Problem Set 3
+Solutions}}
+
+
+\begin{document}
+\thispagestyle{plain}
+
+\begin{center}
+\textsc{Massachusetts Institute of Technology} \\
+Department of Mechanical Engineering \\
+\vspace{0.1in}
+\textbf{2.003 Modeling Dynamics and Control I--Spring 2002} \\
+\vspace{0.1in}
+Problem Set 3 Solutions \\
+\vspace{0.1in}
+Issued: February 21, 2003 \hfill Due: February 28, 2003 \\
+\hrulefill
+\end{center}
+
+\vspace{0.15in} \noindent \textbf{Problem 1} The differential
+equation for the system is
+\begin{equation}
+m \ddot{x} +c \dot{x}+k x=c \dot{x_0} +k x_0
+\label{eqn_prob1_sys},
+\end{equation}
+where $x_0$ stands for the ground waveform input.  For step input,
+the particular solution will be:
+\begin{equation}
+x_p(t)=1.
+\end{equation}
+The homogenous solution has the form:
+\begin{equation}
+x_h(t)=Ae^{-\zeta \omega_n t}sin(\omega _d t)+Be^{-\zeta \omega_n
+t}cos(\omega _d t)
+\end{equation}
+
+To find the initial velocity, integrate
+equation~\ref{eqn_prob1_sys} from $0^-$ to $0^+$,
+\begin{eqnarray}
+m (\dot{x}(0^+)-\dot{x}(0^-))+c(x(0^+)-x(0^-))+k \times 0 =c
+{x_0(0^+)-x_0(0^-)}\\
+m \dot{x}(0^+) =c {x_0(0^+)} \\
+\dot{x}(0^+) =\frac{c}{m} {x_0}(0^+)=\frac{c}{m}
+\end{eqnarray}
+
+Plugging the initial conditions into the full solution
+\begin{eqnarray}
+x(t)=Ae^{-\zeta \omega_n t}sin(\omega _d t)+Be^{-\zeta \omega_n
+t}cos(\omega _d t)+1 \\
+x(0^+)=0=B+1 \Rightarrow B=-1 \\
+\dot {x}(0^+)= \frac{c}{m} = A \omega_d-\zeta \omega_n B
+\Rightarrow A= (\frac{c}{m  \omega_d} - \frac{\zeta \omega_n} {
+\omega_d})
+\end{eqnarray}
+
+For $m=500 $kg, $k=5\times 10^4$N/m and $c=2 \times 10^3$ Ns/m,
+\begin{eqnarray}
+\omega_n=\sqrt{\frac{k}{m}}=10 \\
+\zeta=\frac{c}{2 \sqrt{km}}=0.2\\
+\omega_d=\omega_n \sqrt{1-\zeta^2}=9.8\\
+\sigma=\zeta \omega_n=2; \\
+A=0.2\\
+x(t)=0.2e^{-2 t}sin(9.8 t)-e^{-2t}cos(9.8 t)+1 \label{underdamped
+solution }
+\end{eqnarray}
+The result is plotted in Figure~\ref{fig:prob1:responses}.  The
+passengers will not like this ride because there are too many
+oscillations. when $c=2 \times \sqrt{km}=10000$, the system will
+be critically damped, in this case the complete solution has the
+form:
+\begin{eqnarray}
+x(t)=1+Ae^{-\omega_n t}+Bte^{-\omega_n
+t}\\
+x(0^+)=0=A+1 \Rightarrow A=-1 \\
+\dot {x}(0^+)= \frac{c}{m} = -\omega_n A+ B \Rightarrow B=
+\frac{c}{m}-\omega_n=10 \\
+x(t)=1-e^{-10 t}+10te^{-10 t} \label{critically damped solution}
+\end{eqnarray}
+
+In order to find the acceleration for the under-damped case,
+reformulate equation \ref{underdamped solution },
+\begin{eqnarray}
+x(t)=0.2e^{-2 t}sin(9.8 t)-e^{-2t}cos(9.8 t)+1 \\
+=Re\{ 1-1.02e^{-2t+j(9.8t+0.197)} \} \\
+\ddot{x}(t)=Re \{ -1.02(-2+9.8j)^2 e^{-2t+j(9.8t+0.197)}   \} \\
+\ddot{x}(t)=102e^{-2t}cos(9.8t+0.6)
+\end{eqnarray}
+The maximum acceleration could happen at t=0+ and
+t=$(\pi-0.6)/9.8=0.26$sec,
+\begin{eqnarray}
+\ddot{x}(t=0+)=102cos(0.6)=84 \\
+\ddot{x}(t=0+)=-102e^{-2*0.26}=-60
+\end{eqnarray}
+So the maximum acceleration is 84m/$\it{sec}^2$.
+
+Similarly, for the critically damped case, differentiating
+equation \ref{critically damped solution} twice,
+\begin{eqnarray}
+\ddot{x}(t)=-300e^{-10t}+1000te^{-10t} \\
+\ddot{x}(0+)=-300
+\end{eqnarray}
+
+So the passenger will have bigger acceleration in the critically
+damped case.   From the step response, the 5$\%$ settling time  is
+1.35sec in the under-damped case and 0.4sec  in the
+critically-damped case.
+
+
+\begin{figure}
+\begin{center}
+\includegraphics[width=3.5in]{hw3_prob1.eps}
+\caption{Problem 1:Step Response} \label{fig:prob1:responses}
+\end{center}
+\end{figure}
+
+
+
+
+
+
+\vspace{0.15in} \noindent \textbf{Problem 2 } In this problem, we
+examine the behavior of the three basic mechanical elements when a
+step in velocity is applied.  Assuming zero initial position and
+velocity of the elements, the position can be found by
+integrating.
+\begin{equation}
+x(t)=\int_{-\infty}^t u_s(t) dt=t
+\end{equation}
+Using this relation the force in the spring is
+\begin{equation}
+f_k(t)=kx(t)=kt
+\end{equation}
+The force across the dashpot is given by
+\begin{equation}
+f_c(t)=c \dot{x}=c u_s(t)
+\end{equation}
+The force in the mass is given by
+\begin{equation}
+f_m(t)=m\ddot{x}=m \frac{d}{dt} u_s(t)=m\frac{d}{dt}
+\int_{-\infty}^t
+  \delta (\tau) d\tau=m \delta(t)
+\end{equation}
+Therefore, the force on the mass is $\infty$ at $t=0$ and zero for
+all other times.  In other words, to instantaneously accelerate a
+mass requires infinite force, but the mass will not accelerate or
+decelerate unless acted upon by another force.  The plots of the
+various responses are given in Figure \ref{fig:prob2:responses}.
+
+\begin{figure}
+\begin{center}
+\includegraphics[width=3.5in]{prob2_responses.eps}
+\caption{Problem 2:  (a) Position for an applied step in velocity.
+  (b) Spring force for an applied step in velocity.  (c) Dashpot force
+  for an applied step in velocity.  (d) Force on mass for an applied
+  step in velocity.}
+\label{fig:prob2:responses}
+\end{center}
+\end{figure}
+
+
+
+\vspace{0.15in} \noindent \textbf{Problem 3}
+
+(a) From the figures in the problem set, it can be estimated that
+the period $T=0.1$sec and the time constant $\tau=0.35$sec.
+$\omega_d=2\pi/T=62.8$.  Since the system is slightly damped, the
+estimated damping ratio $\zeta=1/\tau / \omega_n \approx / \tau /
+\omega_d =1/0.35/63=0.045$. Further the natural frequency
+$\omega_n = \omega_d / \sqrt{1-\zeta^2}=62.8$
+
+
+(b) A mechanical mass-spring-damper system will give this
+response. $K=M \omega_n^2$, $C=2\zeta\omega_nM$. For example,
+M=1Kg, K= $62.8^2=3944$ N/m, C= $2*0.045*1=0.09$ N-sec/m.  The
+initial position $x(0)=0$ mm, $v(0) \approx A \omega_n =
+300$mm$*31.4$rad/sec$ = 9420$mm/sec $= 9.4$m/sec, where $A$ is the
+initial amplitude of response.
+
+
+
+\vspace{0.15in} \noindent \textbf{Problem 4}
+
+(i)The homogenous solution of the under-damped system has the
+form:
+\begin{equation}
+x(t)=Ae^{-\sigma t}sin(\omega _d t)+Be^{-\sigma t}cos(\omega _d t)
+\end{equation}
+Plugging the initial conditions,
+\begin{eqnarray}
+x(0)=0=B \Rightarrow B=0 \\
+\dot {x}(0)=1 = A \omega_d \Rightarrow A= (\frac{1}{\omega_d} \\
+x(t)=\frac{1}{\omega_d}e^{-\sigma t}sin(\omega _d t)
+\end{eqnarray}
+
+(ii)The homogenous solution of the critically-damped system has
+the form:
+\begin{equation}
+x(t)=Ae^{-\omega_n t}+Bte^{-\omega_n t}
+\end{equation}
+
+Plugging the initial conditions,
+\begin{eqnarray}
+x(0)=0=A \Rightarrow A=0 \\
+\dot {x}(0)=1 = -A \omega_n+B \Rightarrow B=1 \\
+x(t)=te^{-\omega_n t}
+\end{eqnarray}
+
+
+(iii)The homogenous solution of the critically-damped system has
+the form:
+\begin{equation}
+x(t)=Ae^{s_1 t}+Be^{s_2 t}
+\end{equation}
+Plugging the initial conditions, \begin{eqnarray}
+x(0)=A+B=0 \\
+\dot {x}(0)=1 = As_1+Bs_2 \\
+\Rightarrow A=\frac{1}{s_1-s_2} \ \ \ B=\frac{-1}{s_1-s_2} \\
+x(t)=\frac{1}{s_1-s_2}(e^{s_1t}-e^{s_2t})
+\end{eqnarray}
+From the characteristic equation, we can get
+\begin{eqnarray}
+s_1+s_2=2 \zeta \omega_n \\
+s_1 \times s_2=\omega_n^2 \\
+(s_1-s_2)^2=(s_1+s_2)^2-4s_1 \times s_2=4 \zeta^2
+\omega_n^2-4\omega_n^2\\
+s_1-s_2=2\sqrt{ \zeta^2
+-1}\omega_n\\
+\Rightarrow x(t)=\frac{1}{2\sqrt{ \zeta^2
+-1}\omega_n}(e^{s_1t}-e^{s_2t})
+\end{eqnarray}
+
+
+\vspace{0.15in} \noindent \textbf{Problem 5}
+
+
+(i)The homogenous solution of the under-damped system has the
+form:
+\begin{equation}
+x(t)=Ae^{-\sigma t}sin(\omega _d t)+Be^{-\sigma t}cos(\omega _d t)
+\end{equation}
+Plugging the initial conditions,
+\begin{eqnarray}
+x(0)=1=B \Rightarrow B=1 \\
+\dot{x}(0)=0 = A \omega_d - B \sigma \Rightarrow A=\frac{\sigma}{\omega_d}\\
+x(t)=\frac{\sigma}{\omega_d} e^{-\sigma t} sin(\omega _d
+t)+e^{-\sigma t} cos(\omega _d t)
+\end{eqnarray}
+
+
+
+(ii)The homogenous solution of the critically-damped system has
+the form:
+\begin{equation}
+x(t)=Ae^{-\omega_n t}+Bte^{-\omega_n t}
+\end{equation}
+Plugging the initial conditions,
+\begin{eqnarray}
+x(0)=1=A \Rightarrow A=1 \\
+\dot {x}(0)=0=-A \omega_n+B \Rightarrow B=\omega_n \\
+x(t)=e^{-\omega_n t}+\omega_nte^{-\omega_n t})
+\end{eqnarray}
+
+
+(iii)The homogenous solution of the critically-damped system has
+the form:
+\begin{equation}
+x(t)=Ae^{s_1 t}+Be^{s_2 t}
+\end{equation}
+Plugging the initial conditions,
+
+\begin{eqnarray}
+x(0)=A+B=1 \\
+\dot {x}(0)=0 = As_1+Bs_2 \\
+\Rightarrow A=\frac{-s_2}{s_1-s_2} \ \ \ B=\frac{s_1}{s_1-s_2} \\
+x(t)=\frac{1}{s_1-s_2}(-s_2e^{s_1t}+s_1e^{s_2t})
+\end{eqnarray}
+
+The initial responses are plotted in Figure
+~\ref{prob51},~\ref{prob52} and ~\ref{prob53}.
+
+
+\begin{figure}
+\begin{center}
+\includegraphics[width=4.5in]{hw3_prob51.eps}
+\caption{Problem 5:Initial condition ($x_0$ = 1, $v_0$ = 0)
+response for second-order system with m = 1 kg, k = 1 N/m, and
+four values b = .02, .2, .5, 2 N-sec/m.} \label{prob51}
+\end{center}
+\end{figure}
+
+
+\begin{figure}
+\begin{center}
+\includegraphics[width=4.5in]{hw3_prob52.eps}
+\caption{Problem 5:Initial condition response ($x_0$ = 1, $v_0$ =
+0) for second-order system with k = 1 N/m, b = 2 N-sec/m, and
+where m takes the values m = 1, 5, 50, 500 kg.} \label{prob52}
+\end{center}
+\end{figure}
+
+
+\begin{figure}
+\begin{center}
+\includegraphics[width=4.5in]{hw3_prob53.eps}
+\caption{Problem 5:Initial condition response ($x_0$ = 1, $v_0$ =
+0) for second-order system in the over-damped case, with
+$\omega_n$ = 1 and $\zeta$ = 1, 2, 5, 10.} \label{prob53}
+\end{center}
+\end{figure}
+
+
+
+\vspace{0.15in} \noindent \textbf{Problem 6 }(2 points) In this
+problem, we are asked to consider a system with a transfer
+function
+\begin{equation}
+H(s)=\frac{as+1}{\tau s+1}
+\end{equation}
+The system has pole at $s=-1/ \tau$ and a zero at $s=-1/a$.
+
+\noindent \textbf{(a) }We use the Laplace Transform to analyze the
+response to a unit step input.
+\begin{equation}
+Y(s)=\frac{as+1}{\tau s+1} U(s)=\frac{1}{s} \frac{as+1}{\tau s+1}
+\end{equation}
+Then, we manipulate the form such that we can use a table of
+Laplace Transforms to find $x(t)$.
+\begin{equation}
+Y(s)=\frac{a/ \tau}{s+\frac{1}{\tau}} + \frac{1/\tau}{s \left(
+s+\frac{1}{\tau} \right) }
+\end{equation}
+Then, we obtain
+\begin{equation}
+\boxed{ y(t)= 1+\left( \frac{a}{\tau}-1 \right) e^{-t}{\tau} }
+\end{equation}
+From the equation, we can see \framebox{$x(0)=a/ \tau$} and
+\framebox{$y(\infty)=1$}.  The relations may also be found using
+the Initial Value Theorem
+\begin{equation}
+y(0)=\lim_{s \to \infty} sY(s)
+\end{equation}
+and the Final Value Theorem
+\begin{equation}
+y(\infty)=\lim_{s \to 0} sY(s)
+\end{equation}
+
+\noindent \textbf{(b) } Figures \ref{fig:prob8:1thru3} and
+\ref{fig:prob8:4thru6} give the response and pole-zero plots.
+\begin{figure}
+\begin{center}
+\includegraphics[width=3.5in]{prob8_1thru3.eps}
+\caption{Problem 8: Step response and pole-zero plots for
+$a=$0.05,
+  0.09, 0.11.  (a) Step response for $a=0.05$. (b) Pole-zero plot for
+$a=0.05$. (c) Step response for $a=0.09$. (d) Pole-zero plot for
+$a=0.09$. (e) Step response for $a=0.11$. (f) Pole-zero plot for
+$a=0.11$. } \label{fig:prob8:1thru3}
+\end{center}
+\end{figure}
+
+\begin{figure}
+\begin{center}
+\includegraphics[width=3.5in]{prob8_4thru6.eps}
+\caption{Problem 8: Step response and pole-zero plots for $a=$1,
+-1,
+  -0.1.  (a) Step response for $a=1$. (b) Pole-zero plot for
+  $a=1$. (c) Step response for $a=-1$. (d) Pole-zero plot for
+  $a=-1$. (e) Step response for $a=-0.1$. (f) Pole-zero plot for
+  $a=-0.1$. }
+\label{fig:prob8:4thru6}
+\end{center}
+\end{figure}
+
+\noindent \textbf{(c) } Figure \ref{fig:prob8:partc} shows that as
+$a \to \tau$, $H(s) \to 1$.
+\begin{figure}
+\begin{center}
+\includegraphics[width=3.5in]{prob8_partc.eps}
+\caption{Problem 8: Step response and pole-zero plots for $a \to
+\tau=0.1$.} \label{fig:prob8:partc}
+\end{center}
+\end{figure}
+
+\noindent \textbf{(d) } We want to show that a zero causes certain
+exponential inputs to have zero response.  We consider an
+exponential input of the form $u(t)=e^{s_1t}$.  We begin with
+transfer function
+\begin{equation}
+H(s)=\frac{as+1}{\tau s+1}U(s)
+\end{equation}
+Then, rewrite the equation in the time domain
+\begin{equation}
+\tau \dot{y}+y=a \dot{u}+u
+\end{equation}
+If we desire $y=0$, then $a \dot{u}+u$ must equal zero for all
+time. Therefore, the input must be
+\begin{equation}
+u(t)=Ae^{-t / a}
+\end{equation}
+Comparing this input with $u(t)=e^{s_1t}$, we find that
+\framebox{$s_1=-1/a$}. In the complex plane, the zero and $s_1$
+are in the same location.
+
+
+
+
+
+
+
+
+
+
+\end{document}
+
+
+
+*************************************
+
+
+
+
+\textbf{Problem 1:}
+
+(a) Figure~\ref{fig_prob1_sys} shows the model for inertia and
+damper system. The arrows in the figure show the reference
+directions for the physical variables.  Separating the model into
+parts for each element, we can get the free body diagram as in
+Figure~\ref{fig_prob1_fbd}.  Note the two $T_d$ have equal values
+but opposite directions, because they are a pair of acting force
+and reacting force.
+
+According to Newton's second law, we can derive the differential
+equation for the inertia element:
+\begin{equation}
+I\dot{\omega}=\sum{T}=T_{in}-T_d. \label{eqn_inertia}
+\end{equation}
+
+For the damping, the constitute relation is:
+\begin{equation}
+T_d=C\omega \label{eqn_damper}
+\end{equation}
+Combining equation~\ref{eqn_inertia} and ~\ref{eqn_damper}, we can
+get
+\begin{equation}
+I\dot{\omega}+C\omega=T_{in} \label{eqn_sys}
+\end{equation}
+
+
+\begin{figure}
+\begin{center}
+\includegraphics[width=4in]{ps2_prob1_sys.eps}
+\caption{Problem 1: System Model.} \label{fig_prob1_sys}
+\end{center}
+\end{figure}
+
+
+\begin{figure}
+\begin{center}
+\includegraphics[width=4in]{ps2_prob1_fbd.eps}
+\caption{Problem 2: Free Body Diagram.} \label{fig_prob1_fbd}
+\end{center}
+\end{figure}
+
+(b) The characteristic equation is
+\begin{equation}
+Is + C = 0 \label{cha_eqn}
+\end{equation}
+The solution is $s=-\frac{C}{I}$, so the homogenous solution is
+$\omega_h=Ae^{st}=Ae^{-\frac{C}{I}t}$.  The parameter $A$ will be
+determined by the initial condition.  To get the particular
+solution for input $T_{in}=Ku_s(t)$, we guess that the solution
+has the form $\omega_p=B$. Plugging it into equation
+~\ref{eqn_sys}, we get $B*C=K$. So $B=K/C$, and the particular
+solution is $\omega_p=K/C$.  The complete solution is
+\begin{equation}
+\omega=\frac{K}{C}+Ae^{-\frac{C}{I}t}
+\end{equation}
+With the initial condition, we have
+\begin{equation}
+\omega_0=\frac{K}{C}+A.
+\end{equation}
+\begin{equation}
+A=\omega_0-\frac{K}{C}.
+\end{equation}
+The complete solution is
+\begin{equation}
+\omega=(\omega_0-\frac{K}{C})e^{-\frac{C}{I}t}+\frac{K}{C}.
+\end{equation}
+
+When $\omega_0=\frac{K}{C}$, there will be no transient.  \\  \\
+
+
+(c) For $K=10^{-2}Nm$ , $I=0.000317kg-m^2$ and $c = 0.0011
+N-m-sec/rad$,\\
+(i) when $\omega_o=0rad/sec$,
+$\omega=-9.0909e^{-3.4700t}+9.0909$,\\
+(ii) when $\omega_o=40rad/sec$,
+$\omega=30.9091e^{-3.4700t}+9.0909$. \\
+The result is plotted in
+Figure~\ref{fig_prob1_c}.\\ \\
+
+\begin{figure}
+\begin{center}
+\includegraphics[width=4in]{ps2_prob1_c.eps}
+\caption{Problem 1: Step Response.} \label{fig_prob1_c}
+\end{center}
+\end{figure}
+
+(d)-(i) For cosine input, we guess that the particular solution
+takes the form of $\omega_p=B_1 cos(\Omega t)+B_2 sin(\Omega t)$.
+Plugging it back into the differential equation ~\ref{eqn_sys},
+\begin{eqnarray}
+I*(-\Omega B_1 sin(\Omega t)+\Omega B_2 cos(\Omega t))+C*(B_1
+cos(\Omega t)+B_2 sin(\Omega t))=K cos(\Omega t)   \\
+-\Omega I B_1+C B_2=0  \ \ \Omega I B_2+C B_1=K \\
+B_1=\frac{K C}{C^2+I^2 \Omega^2} \\
+B_2=\frac{K I \Omega }{C^2+I^2 \Omega^2}
+\end{eqnarray}
+
+The complete solution is
+\begin{equation}
+\omega_p=\frac{K C}{C^2+I^2 \Omega^2} cos(\Omega t)+\frac{K I
+\Omega
+}{C^2+I^2 \Omega^2} sin(\Omega t) \\
+\end{equation} \\
+
+(d)-(ii) In complex fomat, the cosine input can be expressed as
+$T_{in}=K cos \Omega t= Re \{ K e^{j \Omega t}  \}$, we guess that
+the particular solution takes the form of $\omega_p= Re \{ B e^{j
+\Omega t}  \}$ . Plugging it back into the differential equation
+~\ref{eqn_sys},
+\begin{eqnarray}
+Re \{ ( B I (j \Omega ) + C B) e^{j \Omega t}  \} = Re \{ K e^{j
+\Omega t}  \} \\
+B=\frac{K}{C+j \Omega I}
+\end{eqnarray}
+
+The complete solution is
+\begin{eqnarray}
+\omega_p= Re \{ \frac{K}{C+j \Omega I} e^{j \Omega t} \} \\
+ =\frac{K C}{C^2+I^2 \Omega^2} cos(\Omega t)+\frac{K I
+\Omega }{C^2+I^2 \Omega^2} sin(\Omega t)
+\end{eqnarray} \\ \\
+
+(e) The complete solution is
+\begin{eqnarray}
+\omega=\omega_h+\omega_p  \\
+=Ae^{-\frac{C}{I}t}+\frac{K C}{C^2+I^2 \Omega^2} cos(\Omega
+t)+\frac{K I \Omega }{C^2+I^2 \Omega^2} sin(\Omega t)
+\end{eqnarray}
+
+For zero initial condition, we can get $A=-\frac{KC}{C^2+I^2
+\Omega^2}$,
+\begin{eqnarray}
+\omega=\frac{K C}{C^2+I^2 \Omega^2} (cos(\Omega
+t)-e^{-\frac{C}{I}t})+\frac{K I \Omega
+}{C^2+I^2 \Omega^2} sin(\Omega t) \\
+\end{eqnarray}
+
+The total solution is plotted in Figure~\ref{fig_prob1_e}. From
+the figure we can see that the output amplitude at
+$\Omega=0.5rad/sec$ is much larger than the output at
+$\Omega=20rad/sec$.  For $\Omega=0.5rad/sec$, the homegeous
+solution have significant effect in the first cycle.  For
+$\Omega=20rad/sec$, the effect of the homegeous solution is
+negligible.  From the total solution expression, at high frequency
+the system significantly attenuate the output sinusoidal magnitude
+, "sin" component will dominate the output and thus the phase
+shift will be 90 degree.
+
+\begin{figure}
+\begin{center}
+\includegraphics[width=4in]{ps2_prob1_e.eps}
+\caption{Problem 1: Sinusoidal Response.} \label{fig_prob1_e}
+\end{center}
+\end{figure}
