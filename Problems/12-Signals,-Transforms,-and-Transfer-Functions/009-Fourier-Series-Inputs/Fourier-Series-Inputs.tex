@@ -1,0 +1,47 @@
+%Fourier Series Input
+A common periodic signal is a triangle wave similar to that shown below. It can be thought of as a series
+of ramps repeating at a frequency of $\omega_o$. The purpose of this problem is to see how different dynamic
+systems, each with a different transfer function $G(s)$, will react to that signal. To do this, we can make use
+of the Fourier series, that states that any periodic function $f(t)$ can be described by an infinite series:
+\[
+f(t)=\frac{1}{2}a_o+\sum_{n=1}^\infty \left [ a_n\cos \left( n\omega_ot \right) + b_n\sin \left( n\omega_ot) \right) \right ]
+\]
+
+where:
+\[
+a_n=\frac{2}{T}\int_{t_1}^{t_1+T}f(t)cos\left(n\omega_ot\right)dt
+\]
+
+\[
+b_n=\frac{2}{T}\int_{t_1}^{t_1+T}f(t)sin\left(n\omega_ot\right)dt
+\]
+where $\omega_o$ is the fundamental frequency of the waveform.
+
+\begin{itemize}
+
+\item[(a)] Using references you might have from 18.01/2/3, determine the appropriate Fourier Series for the
+triangle wave shown below
+
+\item[(b)] For each of the transfer functions below, sketch (not using MATLAB) the Bode diagram.
+$G_1(s)=${\Large $\frac{K}{\tau s+1}$} with $K=10$, $\tau=20$.\\
+$G_2(s)=${\Large $\frac{K}{\left(\tau_1+1\right)\left(\tau_2+1\right)}$} with $K=1$, $\tau_1=5$, and $\tau_2=10$.\\
+$G_3(s)=${\Large $\frac{s\omega_n^2}{s^2+2\zeta\omega_ns+\omega_n^2}$} with $\zeta=0.5$ and $\omega_n=50$.\\
+$G_4(s)=${\Large $\frac{K}{\tau s+1}\frac{s^2+2\zeta_z\omega_{zn}s+\omega_{zn}^2}{s^2+2\zeta\omega_ns+\omega_n^2}$} with $K=1$, $\tau=0.01$, $\zeta=1.0$, $\omega_n=100$, $\zeta_z=0.05$, and $\omega_zn=10$.\\
+\item[(c)] Using the diagram only, write the steady-state output $y(t)$ that would result if the triangle wave $u(t)$ of Figure~\figref{triwave}
+were applied to the input of each transfer function. For this equation, consider only the first 5 terms of the series
+in your answer.
+
+\item[(d)] Using MATLAB, plot 2 full cycles of the following:
+\begin{itemize}
+\item[(i)] u(t)
+\item[(ii)] u(t) with only 3 term in the series included
+\item[(iii)] y(t) for G1 AND G2 based on the series solutions from part C)
+\end{itemize}
+
+\item[(e)] Now consider that we would like to have the output of the transfer function, $y(t)$, be a "pure" sine wave
+of frequency $3*\omega_o$. (In other words we want to "tune in" the frequency $3*\omega_o$ and "tune out" all the others.)
+Propose a transfer function that will come close to this and then check how it does using the above
+procedure.
+\end{itemize}
+
+\fig{triwave}{width=3.75in}{Triangle wave $u(t)$ with $T=0.628$ sec.} 
