@@ -1,0 +1,39 @@
+Use the following formulas for equivalent resistances:
+\begin{equation*}
+R_{eq(series)}=R_1+R_2+\dots+R_n \textrm{ and }\frac{1}{R_{eq(parallel)}}=\frac{1}{R_1}+\frac{1}{R_2}+\dots+\frac{1}{R_n}
+\end{equation*}
+\begin{itemize}
+\item[(a)]Using the above formulas, the equivalent resistance becomes
+\begin{align*}
+R_{eq}&=2R//R'//2R\\
+&=R//R'\\
+&=\frac{RR'}{R+R'}
+\end{align*}
+\item[(b)]This is essentially the same circuit, so simply replace $R'$ with the impedance if the capacitor $Z_c=\frac{1}{Cs}$.
+\begin{align*}
+Z_{eq}&=2R//\frac{1}{Cs}//2R\\
+&=R//\frac{1}{Cs}\\
+&=\frac{R\frac{1}{Cs}}{R+\frac{1}{Cs}}=\frac{R}{RCs+1}
+\end{align*}
+\item[(c)]Begin by finding the Laplace transform $V_t(s)$.
+\begin{align*}
+V_t(s)&=\frac{R}{RCs+1}I_s(s)\\
+&=\frac{R}{RCs+1}\frac{1}{s^2}
+\end{align*}
+Do partial fraction expansion to simplify the transform.
+\begin{align*}
+\frac{R}{(RCs+1)s^2}&=\frac{A}{s}+\frac{B}{s^2}+\frac{D}{(RCs+1)}\\
+R&= As(RCs+1)+B(RCs+1)+Ds^2
+\end{align*}
+Substitute in the roots $s=0$ and $s=-\frac{1}{RC}$ to obtain $B$ and $D$. Plug those values into the main equation to obtain $A$:
+\begin{align*}
+A &= -R^2C\\
+B &= R\\
+D &= R^3C^2
+\end{align*}
+The solution for $t>0$ is then:
+\begin{align*}
+V_t(s) &= \frac{-R^2C}{s}+\frac{R}{s^2}+\frac{R^3C^2}{(RCs+1)}\\
+V_t(t) &= -R^2C + Rt + R^2Ce^{-t/RC}
+\end{align*} 
+\end{itemize}
