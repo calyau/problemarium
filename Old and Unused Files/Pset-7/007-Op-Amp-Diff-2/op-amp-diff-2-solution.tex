@@ -1,0 +1,88 @@
+%Op-Amp Differentiator 2
+
+The op-amp output is $V_{out} = A(s)(V_+ - V_-)$.
+\begin{itemize}
+\item[(a)]Because the op-amps have a low output impedance, we may
+model the system as two blocks cascaded (see Figure \figref{circuitcascade}).
+\fig{circuitcascade}{width=6in}{Cascaded Block Circuit}
+
+First, consider the differentiator block. Using the voltage divider relation
+and the principle of superposition, the voltage at the inverting terminal is
+\begin{equation*}
+V_-=\frac{R_1+\frac{1}{Cs}}{R_1 +R+ \frac{1}{Cs}}V_1 + \frac{R}{R_1 +R+ \frac{1}{Cs}}V_i
+\end{equation*}
+
+The voltage at the non-inverting terminal is zero. The amplifier outputs
+$V_1 = A(s)(-V_-)$. The block diagram for this part of the circuit is given in
+Figure \figref{blockd}.
+\fig{blockd}{width=4.5in}{Block Diagram}
+
+Next, consider the inverting amplifier part of the circuit. The voltage
+input is $V_1$. The voltage at the non-inverting terminal is zero. The voltage
+at the inverting terminal is
+\begin{equation*}
+V_-=\frac{V_o+V_1}{2}
+\end{equation*}
+
+The output voltage of the op-amp is $V_o = -A(s)V_-$. The block diagram is
+shown in Figure \figref{blockinv}.
+\fig{blockinv}{width=4.5in}{Block Diagram for Inverting Amplifier}
+
+To obtain the total block diagram, we simply cascade the two blocks. In
+general, we cannot simply cascade two systems because there will interaction
+between the two systems. With two cascaded blocks, the second block has no
+effect on the first. However, because the op-amps have a very small output
+impedance, we may cascade the two blocks. The total block diagram is
+shown in Figure \figref{blockcascade}.
+\fig{blockcascade}{width=6in}{Block Diagram of Cascaded System}
+
+\item[(b)]Assuming $A(s) = g/s$, the transfer function for the first
+block (practical differentiator) is
+
+\begin{equation*}
+H_1(s)=\frac{-A(s)RCs}{\bigl((R+R_1)Cs + 1\bigr) +A(s)(R_1Cs +1)}
+\end{equation*}
+
+\begin{equation*}
+H_2(s)=\frac{\frac{-A(s)}{2}}{1+\frac{A(s)}{2}}
+\end{equation*}
+
+Substituting $A(s) = g/s$, we obtain
+\begin{equation*}
+H_1(s)=\frac{-gRCs}{s\bigl((R+R_1)Cs + 1\bigr) +g(R_1Cs +1)}
+\end{equation*}
+
+and
+\begin{equation*}
+H_2(s)=\frac{-1}{\frac{2}{g}s+1}
+\end{equation*}
+The total transfer function is
+\begin{equation*}
+\frac{V_o(s)}{V_i(s)}=\frac{1.257\times10^7s}{7.003\times10^{-8}s^3 +2.6s^2 +1.257\times10^7s + 6.283\times10^7}
+\end{equation*}
+\item[(c)]The pole-zero plot is shown in Figure \figref{polezero}. 
+\fig{polezero}{width=4in}{Pole Zero Plot}
+The zero is located
+at $s_z = 0$. The poles are located at $s_p = -0.5, -3.1437 \times 10^7, -5.7096\times10^7$.
+The dominant pole is $s = -0.5$. The transfer function for the dominant
+roots is of the form
+\begin{equation*}
+H(s)=\frac{s}{s+0.5}
+\end{equation*}
+In other words, the approximate transfer function is a non-ideal differentiator. The step response for the approximate system
+is shown in Figure \figref{stepwithoutdynamics}.
+\fig{stepwithoutdynamics}{width=4.5in}{Step response ignoring higher-order dynamics}
+\item[(d)]The step response of the exact transfer function is shown
+in Figure \figref{stepexact}. We see that step response is the same as for the system
+including only the dominant dynamics except for the first .02 seconds. The
+reason that the actual system takes a finite amount of time to approach the
+ideal behavior is because of the high frequency dynamics. As seen from the
+Bode plot (see Figure \figref{bode}), the system has a very small response at high
+frequencies (above 1MHz). The step response excites all frequencies, but
+the contribution to the response is very small when the dynamics of the
+op-amps are considered.
+
+\fig{stepexact}{width=4.5in}{Step response of exact transfer function}
+\fig{bode}{width=4.5in}{Bode Plot of full Transfer Function}
+
+\end{itemize}
