@@ -1,0 +1,38 @@
+%LC Circuit Differential Equations Solution
+
+\begin{itemize}
+    \item[(a)] Using KCL at the node between the inductor and capacitor
+    with the assumed currents both positive into the node gives the following:
+    \begin{equation}
+    i_L+i_C=0
+    \label{eq:first}
+    \end{equation}
+    \[
+    i_L=\frac{1}{L}\int v_L dt \hspace{1in} i_C=C\frac{dv_c}{dt}
+    \]
+
+    Equation~\ref{eq:first} must be differentiated before substituting for the currents
+    and from the direction of our assumed currents, $v_L = v_i-v_o$ and $v_C=0-v_o$. The governing
+    differential equation is then
+    \begin{equation}
+    \frac{d^2v_o}{dt^2}+\frac{v_o}{LC} = \frac{v_i}{LC}
+    \label{eq:second}
+    \end{equation}
+
+    \item[(b)] The Laplace transform of Equation~\ref{eq:second}, with $\omega_n={1}/\sqrt{LC}$, initial rest
+    and some rearranging, is
+    \[
+    v_o(s)=\frac{\omega^2_n}{s^2+\omega^2_n}v_i(s)
+    \]
+    With the input voltage a unit step and after performing partial fraction decomposition
+    \[
+    v_o(s)=\frac{1}{s}-\frac{s}{s^2+\omega^2_n}
+    \]
+    The inverse Laplace transform reveals the output voltage as a function of time after substituting
+    $\omega={1} / \sqrt{LC}$
+    \[
+    v_o(t)=1-cos\frac{t}{\sqrt{LC}}
+    \]
+    Note in the period of the output voltage in Figure~\figref{LCcircsolution}
+    \fig{LCcircsolution}{width=4in}{Labeled plot of the output voltage}
+\end{itemize} 
