@@ -1,0 +1,55 @@
+\psetfigure{circuit5}{width=3in}{LRC Circuit}
+\begin{itemize}
+\item[(a)] The node equations are
+\begin{align}
+0 &= i_s - \frac{v_1}{1\Omega} - i_c - \frac{v_1 - v_2}{1\Omega} \label{eq:1}\\
+0 &= \frac{v_1 - v_2}{1\Omega} - i_L  \label{eq:2}
+\end{align}
+for nodes $v_1$ and $v_2$ respectively. The constituent relationships for the capacitor and inductor are
+\begin{align}
+i_c &= C\frac{dv_c}{dt} = \frac{dv_1}{dt} \label{eq:3}\\
+v_L &= L\frac{di_L}{dt} = v_2 \label{eq:4}
+\end{align}
+These are the 4 main equations that we need to solve this problem. We need to find $v_2$ in terms of $v_1$. Begin by differentiating \eqref{eq:2} and plugging in equation \eqref{eq:4}.
+\begin{align}
+\frac{dv_1}{dt} - \frac{dv_2}{dt} = v_2 \label{eq:5}
+\end{align}
+Substitute equation \eqref{eq:3} into equation \eqref{eq:1} and differentiate
+\begin{align}
+0 &= i_s - v_1 - \frac{dv_1}{dt} - v_1 + v_2 \label{eq:6} \\
+\frac{di_s}{dt} &= \frac{d^2v_1}{dt^2}+2\frac{dv_1}{dt} - \frac{dv_2}{dt} \label{eq:7}
+\end{align}
+plug equation \eqref{eq:5} into \eqref{eq:7}
+\begin{align}
+\frac{di_s}{dt} &= \frac{d^2v_1}{dt^2}+ \frac{dv_1}{dt} + v_2 \notag \\
+v_2 &= \frac{di_s}{dt} - \frac{d^2v_1}{dt^2}- \frac{dv_1}{dt} \label{eq:8}
+\end{align}
+Finally, substitute \eqref{eq:8} into \eqref{eq:6} to obtain the final differential equation.
+\begin{align*}
+\frac{di_s}{dt} + i_s &= \frac{d^2v_1}{dt^2}+ 2\frac{dv_1}{dt} + 2v_1\\
+\end{align*}
+\item[(b)] $i_s=1$ A, $v_1=0.5$ V, $v_2=0$ V, $i_l=0.5$ A, $i_c=0$ A.
+\item[(c)]
+\begin{align*}
+\frac{di_s}{dt} + i_s &= \frac{d^2v_1}{dt^2}+ 2\frac{dv_1}{dt} + 2v_1\\
+I(s)(s + 1)- i_s(0^-) &= V_1(s)\left(s^2 + 2s + 2\right) - s v_1(0^-) - \dot v_1(0^-) - 2 v_1(0^-)\\
+V_1(s) &= \frac{I(s) - i_s(0^-)+ v_1(0^-)(s+2) + \dot v_1(0^-)}{s^2 + 2s + 2}\\
+\end{align*}
+Plug in the initial conditions $i_s(0^-) = 1$, $v_1(0^-) = .5$, and $\dot v_1(0^-) = 0$. Also, $I(s) = 0$.
+\begin{align}
+V_1(s) &= \frac{-1+ .5(s+2)}{s^2 + 2s + 2}\notag\\
+&= \frac{.5s}{s^2 + 2s + 2} \label{eq:9}
+\end{align}
+Equation \eqref{eq:9} does not appear in our Laplace transform table. We must manipulate it until it matches a standard form.
+\begin{align*}
+V_1(s) &= \frac{.5s}{s^2 + 2s + 2} \\
+&= \frac{.5s}{(s+1)^2 + 1^2}\\
+&=.5 \frac{s+1}{(s+1)^2 + 1^2} - .5\frac{1}{(s+1)^2 + 1^2}\\
+\end{align*}
+Now we have the transform in a form available on the table. The final equation is then:
+\begin{align*}
+v_1(t)= \frac{e^{-t}}{2}\left(\cos{t} - \sin{t}\right)
+\end{align*}
+\item[(d)]The plot is shown in Figure \ref{fig:lrc2plot}.
+\psetfigure{lrc2plot}{width=5in}{Plot of $v_1(t)$}
+\end{itemize}
