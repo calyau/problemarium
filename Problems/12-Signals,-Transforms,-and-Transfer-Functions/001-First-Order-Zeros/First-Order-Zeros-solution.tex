@@ -1,0 +1,77 @@
+In this
+problem, we are asked to consider a system with a differential
+equation
+\begin{equation}
+\tau \dot{y}+y=a \dot{u}+u
+\end{equation} The system has pole at $s=-1/ \tau$ and a zero
+at $s=-1/a$.
+\begin{itemize}
+\item[(a)] Integrate the equation from $0^-$ to
+$0^+$, we get
+\begin{eqnarray}
+\int_{t=0^-}^{t=0^+}(\tau \dot{y}+y)dt=\int_{t=0^-}^{t=0^+}(a
+\dot{u}+u)dt \\
+\tau (y(0^+)-y(0^-))= a( u(0^+)-u(0^-)) \\
+y(0^+)= \frac{a}{\tau} u(0^+)=  \frac{a}{\tau}
+\end{eqnarray}
+
+The particular solution and the homogenous solution are:
+\begin{eqnarray}
+y_p(t)=1 \\
+y_h(t)= Ae^{-\frac{t}{\tau}}
+\end{eqnarray}
+
+The complete solution is
+\begin{eqnarray}
+y(t)=y_p(t)+ y_h(t)=1+ Ae^{-\frac{t}{\tau}}
+\end{eqnarray}
+
+Combining the initial condition
+\begin{eqnarray}
+y(0^+)=\frac{a}{\tau}=1+ A\\
+A=\frac{a}{\tau}-1\\
+y(t)=1+ (\frac{a}{\tau}-1)e^{-\frac{t}{\tau}}
+\end{eqnarray}
+
+
+\item[(b)] Figures \figref{first1} and
+\figref{first2} give the response and pole-zero plots.
+
+\fig{first1}{width=4.5in}{Step response and pole-zero plots for
+$a=$0.05,
+0.09, 0.11.  (a) Step response for $a=0.05$. (b) Pole-zero plot for
+$a=0.05$. (c) Step response for $a=0.09$. (d) Pole-zero plot for
+$a=0.09$. (e) Step response for $a=0.11$. (f) Pole-zero plot for
+$a=0.11$. }
+
+
+\fig{first2}{width=4.5in}{Step response and pole-zero plots for $a=$1,
+-1,
+-0.1.  (a) Step response for $a=1$. (b) Pole-zero plot for
+$a=1$. (c) Step response for $a=-1$. (d) Pole-zero plot for
+$a=-1$. (e) Step response for $a=-0.1$. (f) Pole-zero plot for
+$a=-0.1$. }
+
+\item[(c)] Figure \figref{first3} shows that as
+$a \to \tau$, $H(s) \to 1$.
+
+\fig{first3}{width=4.5in}{Step response and pole-zero plots for $a \to
+\tau=0.1$.}
+
+\item[(d)] We want to show that a zero causes certain
+exponential inputs to have zero response.  We consider an
+exponential input of the form $u(t)=e^{s_1t}$.  We begin the
+equation in the time domain
+\begin{equation}
+\tau \dot{y}+y=a \dot{u}+u
+\end{equation}
+If we desire $y=0$, then $a \dot{u}+u$ must equal zero for all
+time. Therefore, the input must be
+\begin{equation}
+u(t)=Ae^{-t / a}
+\end{equation}
+Comparing this input with $u(t)=e^{s_1t}$, we find that
+\framebox{$s_1=-1/a$}. In the complex plane, the zero and $s_1$
+are in the same location.
+\item[(e)] The response is the same as part (a).
+\end{itemize} 
