@@ -1,0 +1,18 @@
+%Bandpass Filter
+
+The circuit shown in Figure \figref{bandpassfilter} acts as a bandpass filter, in that input frequencies will only significantly propagate to the output if they are near the filter resonant frequency. Input components away from the resonant frequency will be attenuated; the degree of attenuation will depend upon the separation between the driving and resonant frequencies.\\
+
+\fig{bandpassfilter}{width=4.5in}{Bandpass Filter Circuit}
+
+An example of the use of such a filter would be at the front end of a radio. Here the filter is used to select a particular radio station carrier frequency for listening, and to attempt to reject other radio station carrier frequencies. In this situation, the current~$i$ would represent current from the antenna attached to the radio, and the output signal~$v_R$ would represent a voltage used in the radio for further processing.\\
+
+In this problem, the numerical values have been selected to tune the filter to a Boston-area FM radio station. We ask you to work out the frequency response function for the filter and then consider how much an adjacent station's signal is attenuated. For the purposes of this problem, assume that radio stations emit a pure sinusoidal signal at their carrier frequency. So, for example, a station such as WBCN operates at 104.1 MHz ($104.1 \times 10^6$~Hz). Although the real signal consists of a band in the vicinity of this frequency, we will assume that the station puts out a pure sine wave at 104.1~MHz, and that this is what the filter is processing. In this problem, be careful to keep track of what frequencies are in Hz and what frequencies are in rad/sec.\\
+
+\begin{itemize}
+\item[(a)] Solve for the differential equation which relates the input current $I_s$ to the output voltage~$v_R$. Show the steps in your derivation.
+\item[(b)] Use the results of a) to derive the transfer function from input~$I(s)$ to output~$V_R(s)$.
+\item[(c)] In terms of the circuit parameters, what are the values of the natural frequency~$\omega_n$ and the damping ratio~$\zeta$? What are the locations of the system poles and zeros?
+\item[(d)] In the following parts of the problem assume the components take the values:$R=50$~k$\Omega$, $C=10^{-11}\ {\rm F} = 10$~pF, and $L=3.14815 \times 10^{-7}$~H. (Caution: The values chosen must be used with all given digits to guarantee a sufficiently accurate answer.) For these parameter values, what are the numerical values of~$\omega_n$ and~$\zeta$?
+\item[(e)]Use the MATLAB {\tt bode} command to plot the frequency response magnitude and phase for this filter. Can you see why it is called a bandpass filter?  What is the center frequency of the filter in MHz? What Boston-area radio station operates at this frequency?
+\item[(f)]In a given area, radio stations are generally spaced in frequency by at least 400~kHz. Use the frequency response function to determine how much attenuation will be experienced by a signal at 400~kHz above the filter resonant frequency. Show this frequency and the resulting attenuation on a Bode plot zoomed in on the relevant frequency region.
+\end{itemize}
