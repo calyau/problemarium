@@ -1,0 +1,28 @@
+%Leadscrew with Translating Stage
+
+When the system is moving, the lead-screw will exert a force $F_1$ retarding the motion of the mass. The mass will in turn exert a torque $T$ on the lead-screw retarding it's motion. The equations of motion for the carriage and lead-screw will be
+
+\begin{align}
+M \ddot x &= F - F_1 - c_2 \dot x - k_2 x \label{eq:motion1}\\
+J \ddot \theta &= T - c_1 \dot \theta - k_1 \theta \label{eq:motion2}
+\end{align}
+
+We need a relationship between $x$ and $\theta$. From the definition of the pitch $p$, each revolution of the lead-screw will advance the carriage $10^{-2}$ [m]. One revolution is $2 \pi$ [rad], therefore
+\begin{align}
+x = \frac{p}{2 \pi} \theta = N \theta \textrm{ where } N = \frac{p}{2 \pi} \label{eq:xtheta}
+\end{align}
+Because the lead-screw is said to be ideal (no friction present), there is 100\% efficiency in power conversion from the linear to the rotational domain. Therefore
+\begin{align}
+F_1 x &= T \theta \notag \\
+F_1 &= \frac{T}{N} \label{eq:forcetorque}
+\end{align}
+Take the Laplace transforms of equations \eqref{eq:motion1} and \eqref{eq:motion2} to get
+\begin{align}
+F(s) - F_1(s) &= \left( Ms^2 + c_2 s + k_2 \right)X(s) \label{eq:lap1}\\
+T(s) &= \left( J s^2 + c_1 s + k_1 \right)\theta(s) \label{eq:lap2}
+\end{align}
+Combine equations \eqref{eq:xtheta} through \eqref{eq:lap2} and solve for the transfer function
+\begin{align*}
+F(s) - \left( J s^2 + c_1 s + k_1 \right) \frac{1}{N^2} X(s) &= \left( Ms^2 + c_2 s + k_2 \right)X(s)\\
+\frac{X(s)}{F(s)} &= \frac{1}{\left(m + \frac{J}{N^2}\right)s^2 + \left(c_2 + \frac{c_1}{N^2}\right)s + \left(k_2 + \frac{k_1}{N^2}\right)}
+\end{align*}
