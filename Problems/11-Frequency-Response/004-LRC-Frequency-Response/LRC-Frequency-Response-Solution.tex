@@ -1,0 +1,51 @@
+%LRC Circuit Frequency Response
+
+%LC Circuit Frequency Response
+
+\begin{itemize}
+
+\item[(a)]It is easiest to use impedances for this problem. Combine the resistor, capacitor and inductor into an equivalent impedance $Z$.
+\begin{align*}
+Z &= R//Ls//\frac{1}{Cs}\\
+\frac{1}{Z} &= \frac{1}{R} +\frac{1}{Ls} + Cs\\
+Z &= \frac{1}{\frac{1}{R} +\frac{1}{Ls} + Cs}\\
+&=\frac{Ls}{LCs^2 + \frac{L}{R}s +1}
+\end{align*}
+The constitutive relationship for this equivalent impedance is $V_z(s) = ZI_z(s)$. By definition, $V_z(s) = V_c(s)$ and $I_z(s) = I_s(s)$. Combine these equations and take the inverse Laplace transform to derive the differential equation.
+\begin{align*}
+V_c(s)&=\frac{Ls}{LCs^2 + \frac{L}{R}s +1}I_s(s)\\
+(LCs^2 + \frac{L}{R}s +1)V_c(s) &= LsI_s(s)\\
+LC \ddot v_c + \frac{L}{R} \dot v_c + v_c &= L \dot I_s
+\end{align*}
+The characteristic equation for this differential equation is $LCs^2 + \frac{L}{R}s +1$. This is of the standard form $\frac{1}{\omega_n^2}s^2 + \frac{2 \zeta}{\omega_n} +1$. This yields
+\begin{align*}
+\omega_n &= \sqrt{\frac{1}{LC}} \textrm{ [rad/sec]}\\
+\zeta &= \frac{L\omega_n}{2R} = \frac{1}{2R}\sqrt{\frac{L}{C}}\\
+\omega_d &= \sqrt{\frac{1}{LC}} \sqrt{1-\left(\frac{1}{2R}\sqrt{\frac{L}{C}}\right)^2} = \sqrt{\frac{1}{LC}-\frac{1}{4R^2C^2}} \textrm{ [rad/sec]}\\
+\sigma &= \zeta \omega_n = \frac{1}{2RC} \textrm{ [1/sec]}
+\end{align*}
+The pole zero plot is shown in Figure~\figref{polezero}
+\fig{polezero}{scale=.7}{Pole Zero Plot}
+\item[(b)]With zero initial conditions, the transfer function of this system is simply the system's equivalent impedance. Substitute $I_s(s) = 1/s$ and take the inverse Laplace transform to find an expression for $v_c(t)$.  
+\begin{align*}
+\frac{V_c(s)}{I_s(s)} &= \frac{Ls}{LCs^2 + \frac{L}{R}s +1}\\
+V_c(s) &= \frac{L}{LCs^2 + \frac{L}{R}s +1}\\
+&= \frac{\frac{1}{C}}{s^2 + \frac{1}{RC}s +\frac{1}{LC}}\\
+&= \frac{1}{C \sqrt{\frac{1}{LC} - \frac{1}{4R^2C^2}}} \frac{\sqrt{\frac{1}{LC} - \frac{1}{4R^2C^2}}}{\left(s +\frac{1}{2RC}\right)^2 + \left(\frac{1}{LC} - \frac{1}{4R^2C^2}\right)}\\
+v_c(t) &= \frac{1}{C \sqrt{\frac{1}{LC} - \frac{1}{4R^2C^2}}} e^{-\frac{t}{2RC}}\sin{\left(\sqrt{\frac{1}{LC} - \frac{1}{4R^2C^2}}t\right)}
+\end{align*}
+This function is plotted in Figure~\figref{stepresponse}
+\fig{stepresponse}{width=4.5in}{Step Response with $v_c(0) = 0$ [V] and $i_L(0) = -1$ [A]}
+\item[(c)]M is simply the magnitude of the transfer function evaluated at $s=j\omega$.
+\begin{align*}
+M=\left|\frac{V_c(s)}{I_s(s)}\right| = \frac{L \omega}{\sqrt{\left(1-LC\omega^2\right)^2 + 
+\left(\frac{L}{R}\omega \right)^2}}
+\end{align*}
+The phase is
+\begin{align*}
+\phi&=\tan^{-1}{\frac{L\omega}{0}} - \tan^{-1}{\frac{\frac{L}{R}\omega}{1-LC\omega^2}}\\
+&=90 - \tan^{-1}{\frac{\frac{L}{R}\omega}{1-LC\omega^2}}
+\end{align*}
+\item[(d)]The plot is shown in Figure~\figref{bode}. The peak frequency occurs when the system is excited at its natural frequency $w_n = \sqrt{\frac{1}{LC}} = 10^5$ [rad/sec]. The peak magnitude is found by plugging in $\omega = 10^5$ into the magnitude expression. This evaluates to $R$.
+\fig{bode}{width=6in}{Bode plot}
+\end{itemize}
