@@ -1,0 +1,22 @@
+%Larry Hawe
+%lhawe2@mit.edu
+
+%Part (b)
+
+L=1
+C=1
+
+%this transfer function works because I divide both the forced
+%and inital response transfer functions by 1/s, so when MATLAB 
+%steps, the transfer function works out. Only for Unit step!!
+H = tf([2*L 0],[L*C 0 1/(L*C)])
+t=[0:.01:40];
+v_c_1=2*L*sin(1/sqrt(L*C)*t);
+subplot(2,1,1)
+step(H)
+figure(3)
+plot(t,v_c_1)
+
+H_2 =tf([L 0],[L*C 0 1])
+figure(2)
+bode(H_2)
