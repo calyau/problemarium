@@ -1,0 +1,37 @@
+\begin{itemize}
+	\item[(a)]This transform is simple enough to be in most tables. However, we can simplify it with partial fractions:
+	\begin{align*}
+	Y(s) &= \frac{1}{(s+a)(s+b)} = \frac{C}{s+a} + \frac{D}{s+b}
+	\end{align*}
+	find the constants $C$ and $D$ by setting $s=-a$ and $s=-b$
+	\begin{align*}
+	\frac{1}{(s+a)(s+b)} &= \frac{C}{s+a} + \frac{D}{s+b}\\
+	1 &= C(s+b) + D(s+a)\\
+	C &= \frac{1}{b-a}\\
+	D &= \frac{1}{a-b}
+	\end{align*}
+	therefore
+	\begin{align*}
+	Y(s) &= \frac{1}{b-a} \frac{1}{s+a} - \frac{1}{b-a} \frac{1}{s+b}
+	\end{align*}
+	By looking up the inverse Laplace Transform of $\frac{1}{s+b}$, we find the total solution $y(t)$
+	\begin{align*}
+	y(t) = \frac{1}{b-a} \left( e^{-at} - e^{-bt} \right)
+	\end{align*}
+	
+	\item[(b)] First, note that the transform is
+	\begin{align*}
+	Y(s) &= \frac{s}{\frac{s^2}{\omega_n^2} + \frac{2 \zeta}{\omega_n} + 1}\\
+	&= s \cdot \frac{\omega_n^2}{s^2 + 2 \zeta \omega_n s + \omega_n^2}
+	\end{align*}	
+	This Laplace Transform is in a standard form, but not on all tables. We will solve this problem using the property 
+	\begin{align*}
+	\frac{df}{dt} = s F(s) - f(0)
+	\end{align*}
+	therefore
+	\begin{align*}
+	y(t) &= \frac{d}{dt} \left( \frac{\omega_n}{\sqrt{1 - \zeta^2}}e^{-\zeta \omega_n t} \sin{\left(\omega_n \sqrt{1 - \zeta^2}t\right)} \right)\\
+	&= \omega_n^2 e^{-\zeta \omega_n t} \cos{\left(\omega_n \sqrt{1 - \zeta^2}t\right)} - \frac{\zeta \omega_n^2}{\sqrt{1 - \zeta^2}}e^{-\zeta \omega_n t} \sin{\left(\omega_n \sqrt{1 - \zeta^2}t\right)}
+	\end{align*}
+	remember that for this form to be correct, $\zeta$ must be less than 1.
+\end{itemize}
