@@ -1,0 +1,69 @@
+% Recitation 2 Problem Solution
+
+\begin{itemize}
+\item[(a)]From class notes the characteristic equation is:
+\begin{align*}
+m \ddot x + b \dot x + k x = 0
+\end{align*}
+The roots/eigenvalues of this equation are at (using a shorter notation than class):
+\begin{align*}
+s_{1,2} = -\frac{b}{2m}\pm \frac{\sqrt{b^2-4mk}}{2m}
+\end{align*}
+A simple check shows that the roots are distinct and imaginary ($b^2-4mk=-4\times10^6$), so we can write the solution in the form:
+\begin{align*}
+x(t)=c_1 e^{s_1t}+c_2 e^{s_2t} = 2e^{-\sigma t}\left(\alpha \cos{\omega_dt} - \beta \sin{\omega_dt} \right)
+\end{align*}       
+Evaluating the homogeneous response at $t=0$ we have:
+\begin{align*}
+x(0) = x_0 = 2\alpha \qquad \textrm{ or } \qquad \alpha = \frac{1}{2}x_0
+\end{align*}
+Differentiating the homogeneous response and evaluating at $t=0$ (see Chapter 1 for all the details):
+\begin{align*}
+\dot x(0) = \dot x_0 = 2(-\sigma \alpha - \beta \omega_d) \qquad \textrm{ or } \qquad \beta = -\frac{\dot x_0 + \sigma x_0}{2\omega_d}
+\end{align*}  
+
+\textbf{Case 1:} $x_0=0$ and $\dot x_0=1$ 
+Plugging in values we get $\alpha=0$ and $\beta=-\frac{1}{2\omega_d}$ which leads to:
+\begin{align*}
+x(t) = \frac{1}{\omega_d} e^{-\sigma t}\sin{\omega_d t}
+\end{align*}
+ 
+\textbf{Case 1:} $x_0=1$ and $\dot x_0=0$ 
+Plugging in values we get $\alpha=.5$ and $\beta=-\frac{\zeta}{2\sqrt{1-\zeta^2}}$ which leads to:
+\begin{align*}
+x(t) =e^{-\sigma t}\left(  \cos{\omega_d t} + \frac{\zeta}{2\sqrt{1-\zeta^2}}\sin{\omega_d t} \right)
+\end{align*}
+ 
+\item[(b)]
+\begin{align*}
+\zeta &= \frac{b}{2\sqrt{km}} = \frac{1}{\sqrt{2}} = .707\\
+\omega_n &= \sqrt{\frac{k}{m}} = 2\sqrt{2} = 2.8242 \textrm{ [rad/sec]}\\
+\omega_d &= \omega_n\sqrt{1-\zeta^2} = 2\sqrt{2}(\sqrt{1-.5}) = 2 \textrm{ [rad/sec]}\\
+\sigma &= \zeta \omega_n = \frac{1}{\sqrt{2}} 2\sqrt{2} = 2 \textrm{ [rad/sec]}\\
+\tau &= \frac{1}{\sigma} = .5 \textrm{ [sec]}\\
+\end{align*}
+
+\fig{figR2s-1}{width=4in}{Nominal case, $x_0=0$, $\dot x_0=1$, $\zeta = 0.707$}
+\fig{figR2s-2}{width=4in}{Close up Nominal case, $x_0=0$, $\dot x_0=1$, $\zeta = 0.707$ show that the initial velocity is equal to the slope}
+\fig{figR2s-3}{width=4in}{Close up Nominal case, $x_0=1$, $\dot x_0=0$, $\zeta = 0.707$ showing non-zero initial position, zero initial velocity}
+ 
+
+\item[(c)]The damping ratio $\zeta=.707$ is between zero and one so by definition the system is underdamped. Professor Dubowsky jokes that the value of .707 is ``just right'' because it is the best compromise between speed of response and overshoot.
+
+\item[(d)]The exponential envelope term is $e^{-\sigma t}$. The attenuation $\sigma$ is always greater than zero, so this decaying exponential is stable and will not increase without bounds, which matches our physical intuition that a shock absorber's purpose is to decrease motion.
+
+\item[(e)]See the following plots, which all have the same mass and spring constant, but different dampers $b$. Initial conditions are $x_0=0$, $\dot x_0=1$. All the following curves are drawn to the same scale.
+
+\fig{figR2s-4}{width=4in}{Nominal case, $x_0=0$, $\dot x_0=1$, $\zeta = 0.707$,  $b=2\times10^3$ [Ns/m]. Replotted to show the same scale as the other plots with varying damper $b$.}
+\fig{figR2s-5}{width=4in}{Smaller damping than nominal case, $x_0=0$, $\dot x_0=1$, $\zeta = 0.18$, $b_{new} = .25b =500$ [Ns/m].}
+\fig{figR2s-6}{width=4in}{Undamped case, $x_0=0$, $\dot x_0=1$, $\zeta = 0$, $b_{new} = 0$ [Ns/m].}
+\fig{figR2s-7}{width=4in}{Critically damped case, $x_0=0$, $\dot x_0=1$, $\zeta = 1$, $b_{critical} = 2\sqrt{km} =2.83 \times 10^3$ [Ns/m].}
+\fig{figR2s-8}{width=4in}{Overdamped case, $x_0=0$, $\dot x_0=1$, $\zeta = 1$, $b_{new} = 2 b_{critical} =5.66 \times 10^3$ [Ns/m].}
+
+\item[(f)]A pothole acts as an impulse, so the forced response is the impulse response.
+
+\item[(g)]
+Sports car: Want a fast response and tight handling.\\
+Grandma's Caddy: Want a soft, cushy ride, could accept slower response.\\
+Pickup Truck: The load (mass) may increase, so pick a damping ratio that still gives a good response if the mass is larger. Could do some calculations...\\
+\end{itemize} 
