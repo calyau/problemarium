@@ -1,0 +1,28 @@
+%Submersible Capsule Hoist System
+
+A submersible capsule requires in case of malfunction a rescue hoist
+system, as shown in Figure \figref{caphoist}.  The capsule
+mass is $M$, and the hoist cable stiffness is assumed constant and
+of value $K$. The drum has inertia $J$, and radius $r$.  The drum is
+driven by a velocity source $w(t)$. The capsule is subject to a drag
+force equal to $F_b=bv(t)$ and to a flotation force $F_w$.
+\textbf{Note}: The system is designed in a way that the hoist cable
+will be always in tension, under normal operation.
+
+\fig{caphoist}{width=3in}{Capsule hoist system}
+
+\item[(a)]
+When the capsule is at rest the cable is extended by an amount $e$.
+Find $e$ as a function of $M$ and $F_w$.
+
+\item[(b)]
+Find the transfer function V(s)/W(s).
+
+\item[(c)]
+Given $M=10 000$ [kg] and the bode plot shown on Figure
+\figref{bodeplothoist}, try to find the values of $J$, $r$, $K$,
+and $B$.  Use the correct units for all values, and indicate what
+value cannot be determined.
+\end{itemize}
+
+\fig{bodeplothoist2}{width=7in}{Bode Plot of $V(s)/W(s)$} 
