@@ -1,0 +1,31 @@
+%Op-Amp Differentiator
+\fig{opamp1}{width=6in}{Op-Amp Differentiator}
+In this problem, we examine a practical differentiator. Notice that the second op-amp circuit is simply a unity gain inverter. The transfer function of
+the circuit is
+\begin{equation*}
+\frac{V_o(s)}{V_i(s)}= \frac{RCs}{R_1Cs + 1}
+\end{equation*}
+\begin{itemize}
+\item[(a)] The zero of the transfer function occurs at $s_z = 0$. The
+pole occurs at $s_p = -1/R_1C=-0.5$rad/s.
+\item[(b)] The magnitude and phase of the transfer function are found
+by evaluating the transfer function at $s = j\omega$. The magnitude is
+\begin{equation*}
+M=\frac{RC\omega}{\sqrt{(R_1C\omega)^2+1}} = \frac{0.2\omega}{\sqrt{(2\omega)^2+1}}
+\end{equation*}
+The phase is
+\begin{equation*}
+\phi=\frac{\pi}{2}-\arctan R_1C\omega= \frac{\pi}{2}-\arctan(2\omega)
+\end{equation*}
+\item[(c)] The step response is given in Figure \figref{stepresponse}. An ideal differentiator
+has a transfer function of $\frac{1}{s}$. This transfer function is not ideal because of
+the resistance $R_1$. An ideal differentiator has no pole, only a zero. The step
+response of an ideal differentiator is an impulse.
+\fig{stepresponse}{width=4.5in}{Step Response}
+\item[(d)] The Bode plot is given in Figure \figref{bode}. The breakpoint frequency, also known as the corner frequency, is identical to the pole location.
+The corner frequency is used for sketching the asymptotes of the magnitude
+portion of the Bode plot. At the corner frequency, the transfer function has
+a value of $10\frac{\sqrt{2}}{2}$. At the corner frequency, actual plot is 3 decibels below the
+asymptote $(20 \log \frac{\sqrt{2}}{2}\approx -3)$.
+\fig{bode}{width=4.5in}{Bode Plot}
+\end{itemize}
