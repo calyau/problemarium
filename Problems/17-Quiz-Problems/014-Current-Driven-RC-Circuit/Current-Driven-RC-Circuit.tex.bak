@@ -1,0 +1,18 @@
+%Current Driven RC Circuit
+
+This problem considers the circuit shown below\\
+\fig{parallelRC}{width=3.0in}{RC circuit driven by current source.}
+
+\begin{itemize}
+\item[(a)]
+Note that the circuit is driven with a current source $I_s(t)$.
+Write a differential equation for this circuit in terms of the capacitor voltage $V_c(t)$, and with input $I_s(t)$. Clearly show the steps in your development.
+
+
+\item[(b)]
+Show that with the values $R = 1\ {\rm k}\Omega$, and $C = 1\ \mu$F, the differential equation becomes
+$$
+10^{-3}\dot{V_c}(t) + V_c(t) = 10^{-3}I_s(t)
+$$
+We assume that the input current takes the form of a 0.1~A step $I_s(t) = 0.1u_s(t)$\ [A], and that the system is initially at rest. Write an expression for the resulting output $V_c(t)$ for $t>0$, and make a properly-dimensioned plot of this response.
+\end{itemize} 
