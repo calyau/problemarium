@@ -1,0 +1,69 @@
+\noindent
+\begin{itemize}
+\item[(a)]The potential energy PE of a mass $m$ elevated a distance $h$ in the gravity field is PE $=
+mgh$. In SI units the 5 ounce mass is $5/16 \mbox{ pounds}$ = $(5/16)(0.4536 \mbox{ kg/pound})$ = $
+0.1418 \mbox{ kg}$. The 3 foot elevation $h = 3(0.3048 \mbox{ meters/foot}) $ = $0.914 \mbox{ meters}$,
+and the acceleration of gravity is $9.81 \mbox{ m/s}^2$. The energy available to move the racecar is 
+$$
+mgh = (0.1418)(9.81)(0.914) = 1.271 \mbox{kg (m/s)}^2 = 1.271 \mbox{newton meters} = 1.271 \mbox{Joules}
+$$
+
+\fig{pinewood-derbyfig}{scale=.75}{Pinewood Derby}
+\noindent
+\item[(b)]If the center of mass is at the front of the car, its elevation is $h = 0.914 \mbox{m}$ and the
+available potential energy is as calculated in (a). When the car is rolling on the level portion of the
+track this energy has been transformed into kinetic energy KE$ = \frac{1}{2}mv^2$, so the maximum
+velocity is
+$$
+v = \sqrt{2 \mbox{PE}/m} = \sqrt{2gh} = \sqrt{2(9.81)(0.914)} = 4.24 \mbox{ m/s}
+$$
+
+\noindent
+\item[(c)]If the center of mass is at the rear of the car its elevation is 
+$$
+h = 0.914 + \frac {6}{12}(0.3048)\sin(\mbox{alpha}) = 0.914 + \frac{6}{12}(0.3048)(\frac{3}{16}) =
+0.943
+\mbox{ m}
+$$
+and the maximum velocity on the level portion of the track is
+$$
+v = \sqrt{2(9.81)(0,943)} = 4.30 \mbox{ m/s}
+$$
+
+\noindent
+a 1.4 \% increase in speed over the case where the mass center is at the front of the car.\\
+
+\noindent
+\item[(d)]The energy relations are silent regarding the time taken to effect the energy transformation. To
+introduce the time variable it is necessary to consider the equation of motion of the car. On the
+sloping section of track the force which accelerates the mass along the track is the component of the
+weight parallel to the track: $mg \sin(\mbox{alpha})$. With no friction, this is the only force, and the
+equation of motion is
+$$
+mg \sin(\mbox{alpha}) = m \frac{dv}{dt}
+$$
+Integrating this equation from the initial condition $v = 0$ at $ t = 0$ yields
+$$
+v = gt \sin(\mbox{alpha}) 
+$$
+Let $s$ represent distance down the track from the starting point, so that $ds/dt = v$. Then integrating
+the equation
+$$
+\frac{ds}{dt} =  gt \sin(\mbox{alpha}) 
+$$
+from $s = 0$ at $t = 0$ to $s = L$ at time $t = T$ yields
+$$
+L = \frac{1}{2}  gT^2 \sin(\mbox{alpha}) 
+$$
+
+\noindent
+from which it follows that
+$$
+T = \sqrt{ \frac{2 L}{g \sin(\mbox{alpha})}}
+$$
+The time $T$ to reach the bottom of the inclined track in case (c) is obtained by substituting $L =
+16.5 \mbox{ feet} = (16.5)(0.3048) \mbox{m} = 5.09 \mbox{m}$ and $ \sin(\mbox{alpha}) = 3/16$ to get
+$$
+T = \sqrt{\frac{ 2(5.09)}{9.81(3/16)}} = 2.35 \mbox{ sec}
+$$
+\end{itemize}
