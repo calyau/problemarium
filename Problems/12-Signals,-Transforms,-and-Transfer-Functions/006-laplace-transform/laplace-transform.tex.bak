@@ -1,0 +1,7 @@
+%Laplace Transform
+
+A signal has a Laplace transform
+\[
+X(s) = b+\frac{a}{s(s+a)}
+\]
+where $a$, $b>0$ and with a region of convergence of $\vert s \vert >0$. Find $x(t)$, $t>0$. 
