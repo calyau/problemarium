@@ -1,0 +1,26 @@
+The transfer function for this system is
+\begin{align*}
+\frac{x(s)}{f(s)}&=\frac{1}{m_{eq}s^2+cs+k}\\
+\omega_n&=\sqrt{\frac{k}{m_{eq}}}\\
+2\zeta\omega_n&=\frac{c}{m_{eq}}
+\end{align*}
+\begin{itemize}
+\item[(a)] From graph, we measure the following
+\begin{align*}
+T&\approx1.0 s\Rightarrow\:\omega_d=\frac{2\pi}{T}=6.28 r/s\\
+\omega_d&=\omega_n\sqrt{1-\zeta^2}\\
+M_p&\approx100\frac{0.75-0.5}{0.5}=50\\
+\zeta&=\frac{A}{\sqrt{\pi^2+A^2}}=0.215\\
+A&=ln\frac{100}{M_p}=0.693\\
+\omega_n&=6.43 r/s\\
+m_{eq}&=\frac{\omega_n^2}{k}=4.8\approx5kg\\
+c&=2\zeta\omega_nm_{eq}=13.8 Ns/m\approx14Ns/m
+\end{align*}
+Alternately, you could determine $\zeta$ using the log decrement
+method.
+\item[(b)]
+\begin{align*}
+m_{eq}&=m+\frac{I}{r^2}\\
+I&=0.5\:kg\:m^2
+\end{align*}
+\end{itemize} 
