@@ -1,0 +1,11 @@
+%Op-Amp Differentiator 2
+
+The circuit in Figure~\figref{opamp1} is the circuit from Problem \probref{Op-Amp Differentiator}.
+\fig{opamp1}{width=6in}{Op-Amp Differentiator}
+The second amplifier just acts as an inverter to cancel out the inverter associated with the first stage. For the values $R_1=R_2= 100$~k$\Omega$, $R=10$~k$\Omega$, and $C = 20\ \mu$F, and assuming the op-amp is modeled as ideal with infinite gain,
+
+\begin{itemize}
+\item[(a)] Draw a block diagram for the circuit of Figure~\figref{opamp1} in which the op amp is modeled as having dynamics. That is, the op-amp output voltage is $V_{out} = A(s)(v_{+} - v_{-})$.
+\item[(b)]Solve for the input-output transfer function for this circuit configuration in the case where $A(s) =g/s$ and $g=2\pi 10^7$, and using the numerical values of the parameters given above.
+\item[(c)]Plot the poles and zeros of the transfer function from part $(b)$. What dynamics can you estimate will dominate the step response? Make a sketch of the step response that would result from these dominant dynamics.
+\item[(d)]Enter the exact transfer function into MATLAB, and thereby plot the exact step response. How does this differ from the response calculated in Problem \probref{Op-Amp Differentiator}? How are the dominant dynamics of part $(c)$ evident in this step response?\end{itemize}
