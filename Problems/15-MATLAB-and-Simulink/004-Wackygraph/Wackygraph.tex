@@ -1,0 +1,59 @@
+%Wackygraph
+
+Your instructor has written a small Matlab m-file called {\tt wackygraph.m} which he claims makes
+interesting plots. This file is listed below, and is available for download from the course web site.
+
+\begin{verbatim}
+% wackygraph
+% DL Trumper 9/9/02
+
+
+r0 = 10;
+r2 = 1;
+N = 10;
+
+g1 = 40;
+g2 = 0.2*r0;
+
+
+theta1 = [0:pi/1000:100*pi];
+theta3 = -g1*theta1;
+
+r1 = r0 + g2*sin(N*theta1);
+
+position = (r0+r1).*exp(j*theta1) + r2*exp(j*theta3);
+figure(1)
+plot(position)
+axis equal
+\end{verbatim}
+
+Unfortunately, the instructor was too lazy to add much in the way of comments when he wrote the
+file. Your job is to look through this file to understand the underlying geometry and
+computations. Specifically, we ask you to:
+\begin{itemize}
+\item[(a)]
+Develop a diagram which explains the geometry which is being computed. Be sure this diagram includes all
+three of the radii $r_0$, $r_1$, and $r_2$, as well as the angles $\theta_1$ and $\theta_3$. What are the
+effects of the parameters~$g_1$, $g_2$, and~$N$?
+
+\item[(b)]
+Write expressions for the real part of the \verb+position+ variable, and the imaginary part of the
+\verb+position+  variable, {\em i.e.}, $\rm Re \{\tt position\}$ and $\rm Im \{\tt position\}$,
+respectively.
+
+\item[(c)]
+Explain the operation of the program and the function of each line of code, by annotating a listing of
+the m-file. Note the use of the \verb+.*+ operator which does element by element multiplication. Why did
+the program use this. What happens if the regular \verb+*+ operator is used?
+
+\item[(d)]
+Run the m-file in Matlab by chosing some values for the parameters in the edit window, saving the
+file, then typing the name {\tt wackygraph} at the Matlab command line. Find some interesting values for
+the choice of parameters and include the resulting plots. Can you explain the essential features of the
+plots on the basis of the chosen parameters?
+
+\item[(e)]
+Rewrite the file as a Matlab function which can be called with the three radii and three parameters as
+arguments (6 total arguments). Include a listing of your function. To find out more about Matlab m-files
+and functions you can use the on-line Matlab help system.
+\end{itemize} 
