@@ -1,0 +1,1 @@
+% First order response for quiz 1% DL Trumper 10/9/01tau = 0.1;num = 5;den = [tau 1];sys = tf(num,den);step(sys)
