@@ -1,0 +1,21 @@
+\begin{itemize}
+\item[(a)]Figure \figref{ladder3} shows the process of collapsing the resistor ladder.
+\psetfigure{ladder3}{width=4.5in}{Collapsing the resistor ladder}
+The first step is to combine the two resistors in parallel at the far right. This equivalent resistance is $R_{eq}=\frac{4R^2}{4R}=R$. Then collapse the two resistors in series to get $R_{eq}=R+R=2R$. Continue in this manner to arrive at the equivalent resistance at the $A-A'$ terminals $R_{eq}=2R$.
+
+\item[(b)]From the equivalent resistances before, we see that the relationship between $V_{in}$ and $v_1$ is a simple symmetric voltage divider. Thus, 
+\begin{align*}
+v_1=\frac{R}{2R}V_{in}=\frac{1}{2}V_{in}
+\end{align*}
+Continuing down the line, the same pattern repeats with symmetric voltage dividers. This leads to
+\begin{align*}
+v_2&=\frac{R}{2R}v_{1}=\frac{1}{2}v_{1}=\frac{1}{4}V_{in}\\
+v_3&=\frac{1}{2}v_{2}=\frac{1}{4}v_{1}=\frac{1}{8}V_{in}
+\end{align*}
+\item[(c)]This is the same ladder, simply elongated. The equivalent resistances will be exactly the same, so the pattern of voltages will continue. Therefore
+\begin{align*}
+v_4&=\frac{1}{16}V_{in}\\
+v_5&=\frac{1}{32}V_{in}\\
+v_6&=\frac{1}{64}V_{in}
+\end{align*}
+\end{itemize}
