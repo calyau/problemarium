@@ -1,0 +1,67 @@
+\noindent
+\begin{itemize}
+\item [(a)] The dimensions of the parameter G are [torque]/[angular velocity], or
+[FLT], or [ML$^2$/T]. In the SI system, the common unit is the Newton-meter per
+radian per second, or N-m-s.
+\item [(b)] Assume that $\omega_{sensed} = \omega_m$, and insert $T_m = G(r
+-\omega_m)$ in the state equation in Problem \probref{CD Player 1}(d) to get
+$$
+\frac{d\omega_m}{dt} = -\frac{B_m + G}{I_{total}}\omega_m + \frac{G}{I_{total}}r
+$$
+as the state equation for the controlled system. Comparing this equation for the
+controlled system with the equation in 1(d) above, note that the input {\bf u} has
+changed from a torque $T_m$ to a speed $r$, and that, {\bf A} has changed from
+$-B_m/I_{total}$ to $-(B_m + G )/I_{total}$, and {\bf B} has changed from $1/I_{total}$
+to $G/I_{total}$. The system is still a first-order dynamic system but its behavior
+can easily be modified by adjusting the gain $G$.
+
+\item [(c)] The steady-state speed corresponding to 4 revolutions/second is
+$\omega_{ss} = 8\pi = 25.1$ radians/second.
+\begin{itemize}
+\item [(i)] For the uncontrolled system, the motor torque required to maintain this
+speed is
+$$
+T_m = B_m\omega_{ss} = (9.04\mbox{e-5})(8\pi) = 2.27\mbox{e-3 N-m}
+$$
+\item [(ii)] For the controlled system, the reference speed required to maintain the
+same speed is
+$$
+r = \frac{B_m + G}{G}\omega_{ss} = \frac{9.04\mbox{e-5} + G }{G }25.1
+$$
+\end{itemize}
+\item [(d)] The decay time-constant for the uncontrolled system is $\tau_u =
+I_{total}/B_m$, while the decay time-constant for the controlled systgem is $\tau_c =
+I_{total}/(B_m + G)$. If the controlled system is to be five times faster than the
+uncontrolled system, it is necessary for $\tau_c = \tau_u/5 $, or
+$$
+\frac{I_{total}}{B_m + G} = \frac{1}{5}\frac{I_{total}}{B_m}
+$$
+from which we obtain
+$$ G = 4B_m = 4 ( 9.04\mbox{e-5}) = 36.2\mbox{e-5 N-m-s}
+$$
+\item [(e)] The scripts for this problem are found below. The symbol
+$v$ in the script stands for the angular velocity $\omega_m$. After the equation is
+integrated to obtain $\omega_m(t)$, the motor torque $T_m$ is constructed from the
+control algorithm
+$$
+T_m = G(r - \omega_m)
+$$
+and plotted.  See Fig. \figref{2_003HW_7Sol_2}.
+
+\fig{2_003HW_7Sol_2}{width=5in}{Transient Motor Torque under Velocity Feedback Control}
+%\begin{figure}[h!]
+% \begin{center}   \includegraphics[scale=0.75,angle=0]{2.003HW_7Sol_2.eps}
+%            \caption{Transient Motor Torque under Velocity Feedback Control}
+%    \end{center}
+%                \end{figure}
+
+Note that the maximum motor torque occurs at $t=0$ when $\omega_m=0$. The magnitude of
+the maximum torque is
+$$
+T_m(0) = Gr = (B_m + G)\omega_{ss} = (B_m + 4B_m) \omega_{ss} = 5 B_m \omega_{ss} =
+11.35\mbox{e-3 N-m}
+$$
+Note that the five-fold increase in response speed is accompanied by a five-fold
+increase in maximum torque.
+\end{itemize}
+
