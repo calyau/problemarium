@@ -1,0 +1,65 @@
+\noindent
+The equation of motion
+$$
+m\frac{d^2y}{dt^2} + b\frac{dy}{dt} + ky = f(t) = f_a\sin\Omega t
+$$
+obtained in Problem \probref{Engine Block Vibration 1} can be rewritten in the standard form for state-determined
+systems by taking $y(t)$ and $v(t) = dy/dt$ as state varibles and writing the state
+equations in matrix form
+$$
+\frac{d}{dt}\left \{ \begin{array}{c}
+y \\[2ex] v
+\end{array} \right \} =
+\left [\begin{array}{cc}
+0 & 1 \\[2ex]
+-\frac{k}{m} & -\frac{b}{m}
+\end{array} \right ] \left \{\begin{array}{c}
+y \\[2ex] v
+\end{array} \right \} +
+\left \{\begin{array}{c}
+0 \\[2ex] 1
+\end{array} \right \}
+\frac{f_a}{m}\sin\Omega t
+$$
+
+\fig{2_003HW_9Sol_3_1}{width=6in}{Engine Start-Up when $\Omega = \Omega_{break}/3$}
+
+% \begin{figure}[h!]
+%  \begin{center}   \includegraphics[scale=0.6,angle=0]{2.003HW_9Sol_3_1.eps}
+%            \caption{Engine Start-Up when $\Omega = \Omega_{break}/3$}
+%    \end{center}
+%                \end{figure}
+
+
+One of the desired outputs is the state variable $y(t)$. The other outputs desired
+are $P_{in} = f(t) * v(t)$; $P_{diss} = bv * v$; and $P_{stored} = P_{in} -
+P_{diss}$. The values of the physical parameters are:
+$$
+\begin{array}{lcl}
+m = 200\mbox{ pounds} & = & 90.7\mbox{ kg}\\
+k = 18,000\mbox{pounds/inch} & = & 3.152e6\mbox{ Newton/meter}\\
+b = 2\mbox{ pounds/inch/second} & = & 350\mbox{ Newtons/meter/second}\\
+f_a = 2\mbox{ pounds} & = & 8.90\mbox{ Newtons}\\
+\Omega_{break}/3 = 62.1\mbox{ rad/sec} &= & 62.1\mbox{ rad/sec}\\
+\Omega_{break} = 186.4\mbox{ rad/sec} & =  & 186.4\mbox{ rad/sec}\\
+3\Omega_{break} = 559\mbox{ rad/sec} & = & 559\mbox{ rad/sec}
+\end{array}
+$$
+The plots shown in Figs. 6-8 were obtained by running the following MATLAB scripts. The input script is
+called `engstartsol.m' and the script called by `engstartsol.m' is called `eqengstartsol.m'.
+\fig{2_003HW_9Sol_3_2}{width=6in}{Engine Start-Up when $\Omega = \Omega_{break}$}
+
+%\begin{figure}[h!]
+% \begin{center}   \includegraphics[scale=0.6,angle=0]{2.003HW_9Sol_3_2.eps}
+%            \caption{Engine Start-Up when $\Omega = \Omega_{break}$}
+%    \end{center}
+%                \end{figure}
+
+
+\fig{2_003HW_9Sol_3_3}{width=6in}{Engine Start-Up when $\Omega = 3\Omega_{break}$}
+
+%\begin{figure}[h!]
+%%  \begin{center}   \includegraphics[scale=0.6,angle=0]{2.003HW_9Sol_3_3.eps}
+%            \caption{Engine Start-Up when $\Omega = 3\Omega_{break}$}
+%     \end{center}
+%                \end{figure} 
