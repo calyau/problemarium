@@ -1,0 +1,9 @@
+%Transfer Function from Pole/Zero Plot
+Consider the following pole-zero plot:
+\fig{quiz3bode}{width=6in}{System Bode Plot.}
+The DC gain for the system is 10.
+\begin{enumerate}
+\item Derive the system's transfer function.
+\item Sketch the system's Bode plots.
+\end{enumerate}
+\end{enumerate} 
