@@ -1,0 +1,66 @@
+\fig{fbd2}{width=4.5in}{Cross-Sectional and Top view}
+%\begin{figure}[h]
+%\centerline{ \epsfxsize=2in \epsfbox{fbd2.eps} } \caption{}
+%\label{fig:fbd2}
+%\end{figure}
+\begin{itemize}
+\item[a)]Figure \figref{fbd2} shows the free body diagram for
+this system. Summing the torques
+\begin{eqnarray*}
+\Sigma T&=&J\ddot{\theta}=T_k-Tc\\
+T_k&=&rF_k\\
+F_k&=&k(x_s-x)\\
+T_c&=&c_t\dot{\theta}\\
+\mbox{so } J\ddot{\theta}+c_t\dot{\theta}&=&rk(x_s-x)\\
+J\ddot{\theta}+c_f\dot{\theta}+rkx&=&rkx_s\\
+\mbox{Recall that } r\theta&=&x\Rightarrow\:\theta=\frac{x}{r}\\
+\mbox{so
+}\fbox{$\frac{J}{r}\ddot{x}+\frac{c_t}{r}\dot{x}+rkx=rkx_s(t)$}
+\end{eqnarray*}
+This may be rewritten as
+\begin{eqnarray*}
+\ddot{x}+\frac{c_t}{J}\dot{x}+\frac{r^2k}{J}x=\frac{r^2k}{J}x_s(t)
+\end{eqnarray*}
+\item[(b)]For this part we note the following relationships
+\begin{eqnarray*}
+2\zeta\omega_n \equiv \frac{c_t}{J}\\
+\omega_n^2\equiv \frac{r^2k}{J}
+\end{eqnarray*}
+For the string not to go slack the system must not overshoot
+$x_0$, this means that $\zeta \geq 1$. For $\zeta \geq 1$ to be
+true \begin{eqnarray*} c_t\geq 2\sqrt{r^2kJ}
+\end{eqnarray*}
+\item[(c)] For the string to go slack the system must be allowed to
+overshoot or $\zeta < 1$. In the case of $\zeta <1$
+\begin{eqnarray*}
+x(t)&=&1-\frac{1}{\sqrt{1-\zeta^2}}e^{\zeta\omega_nt}\cos{(\omega_dt-\psi)}\\
+\omega_d&=&\omega_n\sqrt{1-\zeta^2}\\
+\psi&=&\tan^{-1}{\left(\frac{\zeta}{\sqrt{1-\zeta^2}}\right)}
+\end{eqnarray*}
+This equation can be expressed in terms of the system variables by
+substituting for $\omega_n$ and $\zeta$ from 3. Figure
+\figref{stepr} shows the time response for this system where $t^*$
+indicates the time after which the response is not valid.
+\fig{stepr}{width=4.5in}{Time Response}
+%\begin{figure}[h]
+%\centerline{ \epsfxsize=3in \epsfbox{stepr.eps} } \caption{}
+%\label{fig:step}
+%\end{figure}
+
+\item[(d)] When $c_t=0$, the expression for $x(t)$ becomes
+\begin{eqnarray*}
+x(t)=x_0(1-\cos{\omega_nt})
+\end{eqnarray*}
+As we saw in part 3, $t^*$ is the time at which the response
+passes $x_0$. In this case, it takes a quarter cycle to get to
+$x_0$, thus
+\begin{eqnarray*}
+t^*=\frac{1}{4}\frac{2\pi}{\omega_n}
+\end{eqnarray*}
+Figure \figref{stepr2} shows the response for this system.
+\fig{stepr2}{width=4.5in}{Step Response}
+%\begin{figure}[h]
+%\centerline{ \epsfxsize=3in \epsfbox{stepr2.eps} } \caption{}
+%\label{fig:step2}
+%\end{figure}
+\end{itemize}

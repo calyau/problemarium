@@ -1,0 +1,81 @@
+
+\fig{pset_2_p1_case1_xi}{width=5in}{Sketch Solution for Case I}
+%\includegraphics[width=5in]{pset_2_p1_case1_xi.eps}\caption{Sketch solution for
+%Case I.}\label{fig:Case1}
+%\end{figure}
+
+%\begin{figure}
+%\includegraphics[height=4in]{pset2_1_case2.eps}\caption{Exact
+%solution x(t) Case II.}\label{fig:Case2}
+\fig{pset_2_p1_case2_xi}{width=5in}{Sketch Solution for Case II}
+%\includegraphics[width=5in]{pset_2_p1_case2_xi.eps}\caption{Sketch solution for
+%Case II.}\label{fig:Case2}
+%\end{figure}
+%\begin{figure}
+%\includegraphics[width=5in]{pset2_1_case3.eps}\caption{Exact
+%solution x(t) Case III.}\label{fig:Case3}
+\fig{pset_2_p1_case3_xi}{width=5in}{Sketch Solution for Case III}
+%\includegraphics[width=5in]{pset_2_p1_case3_xi.eps}\caption{Sketch solution for
+%Case III.}\label{fig:Case3}
+%\end{figure}
+
+\begin{itemize}
+\item[(a)]Case I\\
+$s_1=-4$, $s_2=-3$, $s_3=-2$, and $s_4=-1$
+\begin{eqnarray*}
+x(t)=C_1e^{-4t}+C_2e^{-3t}+C_3e^{-2t}+C_4e^{-t}
+\end{eqnarray*}
+Case II\\
+$s_1=-1$, $s_2=-2$, $s_{3,4}=-2.5\pm4.33j\rightarrow\:\omega_n=5$,
+\begin{eqnarray*}
+x(t)=C_1e^{-t}+C_2e^{-2t}+C_3\frac{1}{\sqrt{1-0.5^2}}e^{-2.5t}
+\cos(4.33t+\phi_3)
+\end{eqnarray*}
+Case III\\
+$s_{1,2}=-1\pm9.95j\rightarrow\:\omega_n=10$,
+$s_{3,4}=-2.5\pm4.33j\rightarrow\:\omega_n=5$
+\begin{eqnarray*}
+x(t)=C_1\frac{1}{\sqrt{1-0.1^2}}e^{-t}\cos(9.95t+\phi_1)+
+C_2\frac{1}{\sqrt{1-0.5^2}}e^{-2.5t}\cos(4.33t+\phi_2)
+\end{eqnarray*}
+
+\item[(b)] Case A - This is a summation of four $1^st$ order responses. Thus
+the system does not have an oscillation. Because all the terms are
+first order, the system will not overshoot the final value.
+\vspace{2ex}
+
+Case B - This is a summation of 2 first order response and a
+decaying sinusoid. Since the decay constant of the sinusoid is
+faster than the slower first order terms, the sinusoid will appear
+in the initial response but decay to a simple first order
+response. Depending on the magnitude of the sinusoid it is
+possible for the system to overshoot. \vspace{2ex}
+
+Case C - This is the summation of two decaying sinusoids. Since
+the time constant of the decay envelope of the 4.33 r/s sinusoid
+is faster than the 9.95 r/s sinusoid, the response will initially
+be a combination of the two sinusoids decaying to just the 9.95
+r/s sinusoid. This system can overshoot the final value.
+
+\item[(c)] To sketch the responses for each of these systems, we need to
+make a couple of assumptions. One assumption I made was that all
+of the coefficients were equal to 1 (Reasonable for this case).
+The 2nd assumption I made was that $\phi_n=0$. Figures
+\figref{pset_2_p1_case1_xi}-\figref{pset_2_p1_case3_xi} show the responses for the three
+cases. The left plot shows the individual components, while the
+right plot shows the total response ($x_1+x_2...+x_n$). Normally,
+we are interested in the system response to a set of initial
+conditions or an input force, in which case the $\phi_n\neq0$ and
+$c_1\neq c_2...$. For reference, I have included the system
+response for the initial conditions $x(0)=1$, $\dot x(0)=\ddot
+x(0)=\stackrel{...}{x}(0)$ (Note: the number of initial conditions
+for the system is equal to the order of the system thus a first
+order system needs one initial condition, a 2nd order system needs
+2 IC, ect.). Figures \figref{pset_2_p1_case1_1}-\figref{pset_2_p1_case3_1} show the
+results.
+\end{itemize}
+
+
+\fig{pset_2_p1_case1_1}{width=3.5in}{Solution for Case I}
+\fig{pset_2_p1_case2_1}{width=3.5in}{Solution for Case II}
+\fig{pset_2_p1_case3_1}{width=3.5in}{Solution for Case III}

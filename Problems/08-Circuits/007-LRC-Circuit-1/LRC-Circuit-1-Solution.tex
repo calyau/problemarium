@@ -1,0 +1,25 @@
+
+\fig{circuit5}{width=3in}{LRC Circuit}
+%\begin{figure}[h]
+%\centerline{ \epsfxsize=3in \epsfbox{circuit5.eps} }
+%\end{figure}
+\begin{enumerate}
+\item[(a)] $v_1=0.5$ V, $v_2=0$ V, $i_l=0.5$ A, $i_c=0$
+\item[(b)]
+\begin{eqnarray*}
+v_1(0^+)&=&v_c(0^-)=0.5V \\
+\frac{dv_1}{dt}(0^+)&=&{dv_1}{dt}(0^+)=\frac{i_c(0^+)}{C}=\frac{-(i_L(0^+)+i_R(0^+)}{C}\\
+i_R(0^+)&=&\frac{v_c(0^+)}{R}=0.5A\\
+i_L(0^+)&=&i_L(0^-)=0.5A\\
+\frac{dv_1}{dt}(0^+)&=&-1
+\end{eqnarray*}
+\item[(c)]
+\begin{eqnarray*}
+v_1&=&v_c=v_c(0)-\frac{i_c}{sC}\Rightarrow\:C\frac{dv_1}{dt}=-i_c\\
+i_c&=&i_R+i_L=\frac{v_c}{R}+\frac{v_c}{R+Ls}\\
+C\frac{dv_1}{dt}&=&-\frac{v_c}{R}-\frac{v_c}{R+Ls}\Rightarrow\:RLC\frac{d^2v_1}{dt^2}+(R^2C+L)\frac{dv_1}{dt}+2Rv_1=0\\
+\frac{d^2v_1}{dt^2}+2\frac{dv_1}{dt}+2v_1&=&0\\
+v_1(t)&=&0.707e^{-t}\sin{(t+3\pi/4)}
+\end{eqnarray*}
+
+\end{enumerate}

@@ -1,0 +1,81 @@
+\begin{itemize}
+\item[(a)] The free body diagram for the mass $m$ is shown in Figure \figref{msdfbd1} and the free body diagrams for nodes $n_1$ and $n_2$ are shown in Figure \figref{msdfbd2}.
+\fig{msdfbd1}{width=4in}{Free body diagram for mass $m$}
+\fig{msdfbd2}{width=4in}{Free body diagrams for nodes $n_1$ and $n_2$}
+\item[(b)] We begin by writing the force balance equation for node $n_1$, keeping in mind that the ``effective mass'' for this node is 0.
+\begin{align*}
+k_2(x-n_1)-k_1n_1 &= m_{n_1}\ddot n_1\\
+k_2x - (k_2 + k_1)n_1 &= 0\\
+k_2x &= (k_2 + k_1)n_1\\
+\frac{k_2}{k_2 + k_1}x &= n_1 \tag{1}\label{eq:1}
+\end{align*}
+We do the same for node $n_2$
+\begin{align*}
+b_2(\dot x- \dot n_2)-b_1 \dot n_2 &= m_{n_2}\ddot n_2\\
+b_2 \dot x - (b_2 + b_1) \dot n_2 &= 0\\
+b_2 \dot x &= (b_2 + b_1) \dot n_2\\
+\frac{b_2}{b_2 + b_1}\dot x &= \dot n_2 \tag{2}\label{eq:2}
+\end{align*}
+Now we write out the force balance equation for the mass $m$.
+\begin{align*}
+F_1 - F_2 - k_2(x-n_1) - b_2(\dot x- \dot n_2) - k_3 x - b_3 \dot x &= m \ddot x\\
+F_1 - F_2 - (k_2 + k_3)x - (b_2 + b_3) \dot x + k_2 n_1 + b_2 \dot n_2 &= m \ddot x \tag{3}\label{eq:3}
+\end{align*}
+We have equations for the positions $n_1(t)$ and $n_2(t)$, so we substitute equations \eqref{eq:1} and \eqref{eq:2} into \eqref{eq:3}
+\begin{align*}
+F_1 - F_2 - (k_2 + k_3)x - (b_2 + b_3) \dot x + k_2 \frac{k_2}{k_2 + k_1}x + b_2 \frac{b_2}{b_2 + b_1}\dot x  &= m \ddot x\\
+m \ddot x + \left(b_2 + b_3 - \frac{b_2^2}{b_1+b_2}\right)\dot x + \left(k_2 + k_3 - \frac{k_2^2}{k_1+k_2}\right)x  &= F_1 - F_2\\
+m \ddot x + \left(\frac{b_2(b_1 + b_2)}{b_1 + b_2} +b_3 - \frac{b_2^2}{b_1+b_2}\right)\dot x +\left(\frac{k_2(k_1 + k_2)}{k_1 + k_2} +k_3 - \frac{k_2^2}{k_1+k_2}\right)x &= F_1 - F_2\\
+m \ddot x + \left(\frac{b_1  b_2}{b_1 + b_2}+b_3 \right)\dot x +\left(\frac{k_1 k_2}{k_1 + k_2} +k_3 \right)x &= F_1 - F_2\\
+m \ddot x + b_{eq} \dot x +k_{eq}x &= F_1 - F_2\tag{4}\label{eq:4}
+\end{align*}
+where
+\begin{equation*}
+k_{eq}=\frac{k_1 k_2}{k_1 + k_2}+k_3 \text{ and } b_{eq}=\frac{b_1  b_2}{b_1 + b_2}+ b_3
+\end{equation*}
+Equation \eqref{eq:4} is our final $2^{nd}$ order differential equation, but it was a lot of algebra to get to. There is a simpler way to derive the equation if you first simplify the Free Body Diagrams. Looking back to the original problem diagram, we can simplify the two springs above the mass into one equivalent spring. Remember that the effective spring constant for springs in parallel is their summation, and the effective spring constant for springs in series is the reciprocal of of the summation of their inverses, simplified to be their product over their summation:
+\begin{equation*}
+k_{parallel}=k_1+k_2 \text{ and } k_{series}=\frac{k_1 k_2}{k_1 + k_2}\tag{5}\label{eq:5}
+\end{equation*}
+This equivalent model is also valid for damping coefficients. We use equation \eqref{eq:5} to redraw the free body diagram as shown below in Figure \figref{msdfbd3}.
+\fig{msdfbd3}{width=3in}{Force balance for mass $m$ with equivalent constants}
+We now use this diagram to write out the force balance equation:
+\begin{align*}
+F_1 - F_2 - \frac{k_1 k_2}{k_1 + k_2}x - \frac{b_1  b_2}{b_1 + b_2} \dot x + k_3 x + b_3 \dot x  &= m \ddot x\\
+m \ddot x + \left(\frac{b_1  b_2}{b_1 + b_2}+b_3 \right)\dot x +\left(\frac{k_1 k_2}{k_1 + k_2} +k_3 \right)x &= F_1 - F_2\\
+m \ddot x + b_{eq} \dot x +k_{eq}x &= F_1 - F_2\tag{6}\label{eq:6}
+\end{align*}
+Equations \eqref{eq:4} and \eqref{eq:6} are identical, but equation \eqref{eq:6} is much easier to derive.
+\item[(c)]Notice that the differential equation in \eqref{eq:6} is almost in a standard form. We can devide equation \eqref{eq:6} through by the effective spring constant of the system to arrive at the standard form in equation \eqref{eq:7}, where $f(t)$ is some set of forces.
+\begin{align*}
+\frac{m}{k_{eq}} \ddot x + \frac{b_{eq}}{k_{eq}} \dot x +x &= \frac{F_1 - F_2}{k_{eq}}\\
+\frac{1}{\omega_n^2}\ddot x + \frac{2 \zeta}{\omega_n}\dot x + x &= f(t)\tag{7}\label{eq:7}
+\end{align*}
+By comparing these equations, we can come up with expressions for $\omega_n$ and $\zeta$, and plug in the appropiate system values for the numberical answers.
+\begin{align*}
+\omega_n = \sqrt{\frac{k_{eq}}{m}} &= 100 \text{ [rad/sec]}\\
+\zeta = \frac{b_{eq}}{2 \sqrt{k_{eq}m}} &= .05\\
+\omega_d =\omega_n \sqrt{1-\zeta^2}&= 99.875 \text{ [rad/sec]}
+\end{align*}
+The poles for underdamped second order systems are located at $s=-\zeta \omega_n \pm \omega_d$. The s-plane plot of this system is shown in Figure \figref{msdplot1}.
+\fig{msdplot1}{width=4in}{S-plane plot of system poles}
+\item[(d)] The general form for the solution $x(t)$ of equation \eqref{eq:6} is
+\begin{equation*}
+x(t) = A e^{-\sigma t}\cos{\omega_d t}+ B e^{-\sigma t}\sin{\omega_d t}
+\end{equation*}
+where $\sigma = \zeta \omega_n$. We find $A$ by plugging in the initial condition $x(0)=10^{-2}$:
+\begin{align*}
+A e^{-\sigma 0}\cos{\omega_d 0}+ B e^{-\sigma 0}\sin{\omega_d 0} &= 10^{-2}\\
+A &= 10^{-2}
+\end{align*}
+$B$ is found by plugging in the intial condition $\dot x(0) = 0$:
+\begin{align*}
+A e^{-\sigma t}\cos{\omega_d t}+ B e^{-\sigma t}\sin{\omega_d t} &= x(t)\\
+e^{-\sigma t}\bigl((-A \omega_d \sin{\omega_d t}- A\sigma \cos{\omega_d t})+ (B \omega_d \cos{\omega_d t} - B \sigma \sin{\omega_d t})\bigr) &= \dot x(t)\\
+%e^{-\sigma t}\bigl((B \omega_d - \sigma) \cos{\omega_d t}-(B \sigma+ \omega_d )\sin{\omega_d t}\bigr) &= \dot x(t)\\
+-A \sigma + B \omega_d &= 0\\
+B = \frac{A \sigma}{\omega_d} &= 10^{-2}\frac{ \sigma}{\omega_d}
+\end{align*}
+Use these results to plot $x(t)$ in matlab. The plot is shown in Figure \figref{msdplot2}.
+\fig{msdplot2}{width=4in}{Plot of $x(t)$ when $x(0)=10^{-2}$, $\dot x(0) = 0$} 
+\end{itemize}

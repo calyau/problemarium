@@ -1,0 +1,93 @@
+%The Hot Copper Block
+
+\begin{itemize}
+\item[(a)] First, draw a diagram with correct thermal modeling. It us useful to think about heat flowing from heat capacitances to other heat capacitances through thermal resistances. This model is shown in Figure \figref{thermalfig1}.
+\fig{thermalfig1}{width=4in}{Thermal model}
+We need to  use the constitutive relationships for thermal elements to write out the governing equations. Remember that
+\begin{equation*}
+C\frac{dT}{dt}=q
+\end{equation*}
+where $C$ is thermal capacitance, $\frac{dT}{dt}$ refers to the time derivative of the temperature of the capacitance and $q$ is the heat flow into the capacitance. Also
+\begin{equation*}
+T=qR
+\end{equation*}
+where $T$ is the temperature drop across the resistance and $R$ is the thermal resistance. Using these equations and Figure \figref{thermalfig1}, write out the governing equations:
+\begin{align}
+C_b \frac{dT_b}{dt} &= -q_{bw}\\
+C_w \frac{dT_w}{dt} &= q_{bw} - q_{wa}\\
+(T_b - T_w) &= q_{bw} R_{bw}\\
+(T_w - T_a) &= q_{wa} R_{wa}
+\end{align}
+combine equations (1) through (4) to yeild 2 equations in state space form:
+\begin{align}
+\frac{dT_w}{dt} &= \frac{1}{R_{bw}C_w}(T_b - T_w) - \frac{1}{R_{wa}C_w}(T_w - T_a)\\
+\frac{dT_b}{dt} &= - \frac{1}{R_{bw}C_b}(T_b - T_w)
+\end{align}
+
+\item[(b)] To transform equations (5) and (6) into a single $2^{nd}$ order differential equation in $T_w(t)$, we need to eliminate $T_b$ from equations (5) and (6). Start by re-arranging (1):
+\begin{equation}
+R_{bw} C_w \frac{dT_w}{dt} + \frac{R_{bw}}{R_{wa}}(T_w - T_a) + T_w = T_b
+\end{equation}
+and take the time derivative
+\begin{equation}
+R_{bw} C_w \frac{d^2T_w}{dt^2} + \frac{R_{bw}}{R_{wa}}(\frac{dT_w}{dt} - \frac{dT_a}{dt}) + \frac{dT_w}{dt} = \frac{dT_b}{dt}
+\end{equation}
+combine equations (7) and (8) into (6), rembering that $\frac{dT_a}{dt}=0$:
+\begin{align*}
+R_{bw} C_w \frac{d^2T_w}{dt^2} + \left(\frac{R_{bw}}{R_{wa}}+1\right) \frac{dT_w}{dt} - \frac{R_{bw}}{R_{wa}} \frac{dT_a}{dt} = \frac{-1}{R_{bw} C_b} \left\lgroup R_{bw}C_w \frac{dT_w}{dt} + \frac{R_{bw}}{R_{wa}} T_w - \frac{R_{bw}}{R_{wa}} T_a \right\rgroup & \\
+R_{bw} C_w \frac{d^2T_w}{dt^2} + \left(\frac{R_{bw}}{R_{wa}}+1 + \frac{C_{w}}{C_{b}}\right)\frac{dT_w}{dt} + \frac{1}{R_{wa} C_b} T_w = \frac{R_{bw}}{R_{wa}}\frac{dT_a}{dt} + \frac{1}{R_{wa} C_b} T_a& \\
+R_{bw} C_w R_{wa} C_a \frac{d^2T_w}{dt^2} + \left(R_{bw} C_b + R_{wa} C_b + R_{wa} C_w \right)\frac{dT_w}{dt} + T_w = T_a& \tag{9}\label{eq:9}
+\end{align*}
+
+\item[(c)] Equation (9) is of the form
+\begin{equation*}
+\frac{1}{\omega_n^2}\ddot x + \frac{2 \zeta}{\omega_n}\dot x + x &= f(t)
+\end{equation*}
+we know that the solution to this equation takes the form
+\begin{equation*}
+T_w(t) = A e^{-\sigma t}\cos{\omega_d t}+ B e^{-\sigma t}\sin{\omega_d t}
+\end{equation*}
+where $\sigma = \zeta \omega_n$. First, evaluate the system frequencies and damping ratio:
+\begin{align*}
+\frac{1}{\omega_n^2} &= R_{bw} C_w R_{wa} C_a\\
+\omega_n^2 = \frac{1}{\sqrt{R_{bw} C_w R_{wa} C_a}} &= 6.03 \cdot 10^-4\\ \\
+\frac{2 \zeta}{\omega_n} &= \left(R_{bw} C_b + R_{wa} C_b + R_{wa} C_w \right)\\
+\zeta = \frac{R_{bw} C_b + R_{wa} C_b + R_{wa} C_w}{2 \sqrt{R_{bw} C_w R_{wa} C_a}} &= 23.52\\ \\
+\omega_d =\omega_n \sqrt{1-\zeta^2}&=  
+\sigma = \zeta \omega_n &= 0.0142
+\end{align*}
+and the system poles are at
+\begin{equation*}
+s_{1,2} = -\sigma 
+To find the constant $A$, plug in the intial condition $T_w(0) = T_a = 0^\circ$C.
+\begin{align}
+A e^{-\sigma 0}\cos{\omega_d 0}+ B e^{-\sigma 0}\sin{\omega_d 0} &= 25\\
+A &= 25
+\end{align*}
+to find $B$, we need an intial condition for $\dot T_w(0)$. This is found buy evaluating (5) at $t=0$
+\begin{align*}
+\frac{dT_w(0)}{dt} &= \frac{1}{R_{bw}C_w}(T_b(0) - T_w(0)) - \frac{1}{R_{wa}C_w}(T_w(0) - T_a(0))\\
+\dot T_w(0) &= \frac{95 - 25}{R_{bw}C_w}\\
+\end{align*}
+plugging this into our general equation to find B:
+\begin{align*}
+A e^{-\sigma t}\cos{\omega_d t}+ B e^{-\sigma t}\sin{\omega_d t} &= T_w(t)\\
+e^{-\sigma t}\bigl((-A \omega_d \sin{\omega_d t}- A\sigma \cos{\omega_d t})+ (B \omega_d \cos{\omega_d t} - B \sigma \sin{\omega_d t})\bigr) &= \dot T_w(t)\\
+-A \sigma + B \omega_d &= \frac{95 - 25}{R_{bw}C_w}\\
+B = \frac{95 - 25}{R_{bw}C_w} + \frac{A \sigma}{\omega_d} &= \frac{70}{.1}{\frac{ \sigma}{\omega_d}
+\end{align*}
+
+
+
+
+\end{itemize}
+
+
+
+
+
+
+
+
+
+

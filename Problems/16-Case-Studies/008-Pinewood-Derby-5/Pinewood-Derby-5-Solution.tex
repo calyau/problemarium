@@ -1,0 +1,81 @@
+The differential equation for the model in which a car of mass $m$ descends a very long
+inclined track with angle $\alpha$ under the influence of gravity and form drag is
+$$
+m\frac{dv}{dt} = mg\sin \alpha - AC_dv^2 \mbox{sgn}\, v
+$$
+
+\noindent
+as given at the beginning  of Problem \probref{Pinewood Derby 4}.
+\begin{itemize}
+\item [(a)] At the terminal velocity $v_{ss}$ there is no longer any acceleration ($dv/dt =
+0$), and the drag force is equal and opposite to the accelerating force component, so that 
+$$
+v_{ss}^2 = \frac{mg\sin\alpha}{AC_d}
+$$
+
+\item[(b)] If $m = 0.1418$ kg, $\alpha =$ 10.81 degrees = $\sin^{-1} (3/16)$, and $v_{ss} =
+$8.60 m/s, then the product of the frontal area $A$ and the drag coefficient $C_d$ is
+$$
+AC_d = \frac{mg\sin\alpha}{v^2} = \frac{(0.1418)(9.81)(3/16)}{(8.60)^2} =0.00353\mbox{ kg/m}
+$$
+\item [(c)] To use the scripts `car2sol.m' and `cardragsol.m' to determine the time $T$ for $V$ to
+reach (0.999)(8.60) = 8.5914 m/s fix the inputs of $m= 0.1418$ kg, $\alpha = 10.81\deg$, and
+$AC_d = 0.00353$ kg/m$^3$n and then call `car2-sol' and input various guesses for $T$, iterating
+toward ``Final speed = 8.5914 m/s". For example:
+\begin{itemize}
+\item[] Try T = 10 secs, get V = 8.362 m/s
+\item[] Try T = 20 secs, get V = 8.594 m/s
+\item[] Try T = 19 secs, get V = 8.5919 m/s
+\item[] Try T = 18.9 secs, get V = 8.5917 m/s
+\item[] Try T = 18.8 secs, get V = 8.5915 m/s
+\item[] Try T = 18.7 secs, get V = 8.5913 m/s
+\item[] Try T = 18.75 secs, get V = 8.5914 m/s  (close enough)
+\end{itemize}
+
+\noindent
+This result is not very accurate, because of round-off error. The value 0.00353 kg/m obtained
+in (b) above for the parameter $aC_d$ was rounded off to three significant figures. If we
+assume that $AC_d$ is exactly equal to 0.00353 kg/m, and work backwards we find that $v_{ss}$
+is not exactly equal to 8.60 m/s but is actually 8.5958 m/s correct to five significant
+figures. If we repeat the exercise we find that at T = 17.45 sec, the final speed  is 8.5872
+m/s which is 99.9 \% of 8.5958 m/s. Both of the previous results assume that there are no
+errors in the integration carried out by MATLAB. MATLAB is pretty good, but it does make small
+errors which can accumulate over a long integration. If we let it run for long times $T$, we
+find that throughout the range from $T = 35$ secs to $T = 70$ secs, the final speed  is
+essentially constant (to five significant figures) at 8.5970 m/s; {\em i.e.,} MATLAB disagrees,
+in the fourth significant figure, with both $v_{ss} = 8.6000$ m/s and $v_{ss} = 8.5958$ m/s.
+
+\item [(d)] In Problem 4(b) of Problem \probref{Pinewood Derby 4}, it was found that with viscous friction the
+time to reach 99.9\% of the terminal velocity was in the neighborhood of 28.5 to 32.5 seconds.
+Here, with form drag, the same speed is reached in about 17.45 to 18.75 seconds. With form
+drag (quadratic speed dependence) the terminal velocity is approached more quickly than is the
+case for viscous friction (linear speed dependence). The time histories of velocity for the
+two models are shown in the Fig. 2(d)-1.   
+
+\end{itemize}
+
+\fig{2_003HW-2-2d_1}{scale=0.7}{Fig. 2(d)-1}
+
+\noindent
+To explain why a car with quadratic drag approaches the terminal velocity more rapidly than a
+car with linear drag, compare the constitutive equations for the retarding forces as shown in
+Fig. \figref{2_003HW_2_2d_2}.  At all speeds below the common terminal velocity there is less
+retardation with form drag than there is for viscous friction. This means that, when both
+cars have the same velocity, the car with form drag accelerates faster than the car with
+viscous friction. Now the the slopes of the velocity curves in Fig. \figref{2_003HW-2-2d_1} represent the
+accelerations of the cars. Thus at each speed, the form drag curve will have a steeper slope
+than the viscous friction curve. As a consequence the form drag curve must approach the
+terminal velocity more quickly than the viscous friction curve.\\
+
+\fig{2_003HW_2_2d_2}{scale=0.7,angle=0}{Fig. 2(d)-2}
+
+NOTE re MATLAB technique: To plot two graphs in the same Figure, as in Fig. 2(d)-1. Run 'car2sol'
+to obtain a plot of viscous friction case. Then, in the MATLAB Command Window, type ``hold on".
+(this keeps the plot in the Figure screen). Next run 'car2sol' (with the same time interval $T$).
+The plot for the form-drag case then appears on top of the existing plot. To print captions
+such as "Viscous Friction" on the interior of the plot, type, in the MATLAB Command Window,
+``gtext('Viscous Friction')". When you hit 'return' the cursor on the Figure turns into a giant
+cross which can be moved by the mouse. Then when you click the mouse the caption appears on
+the Figure starting from the intersection point of the cross. You can make as
+many additional plots as you wish, as long as 'hold' is 'on'. To return to normal
+one-at-a-time plots, type ``hold off" in the MATLAB Command Window. \\

@@ -1,0 +1,83 @@
+\noindent
+A mass $m$ is subjected to an accelerating force $f$ and a
+retarding friction force, modeled linearly as $bv$. 
+\begin{itemize}
+\item [(a)] The equation of motion is 
+\begin{equation}
+m\frac{dv}{dt} + bv = f \qquad \mbox{or} \qquad \frac{dv}{dt} = -\frac{b}{m}v
++\frac{1}{m}f
+\end{equation}
+\item [(b)] The steady-state velocity, when $f= 10$ Newtons, and $m = 1000$ kg, and $b =
+100$ N/m/s is
+$$
+v_{ss} = \frac{f}{b} = \frac{10}{100} = 0.10 \mbox{ m/s}
+$$
+\item [(c)] Consider the input $f = f_a\sin \Omega t$ to be the imaginary part of the
+complex input $f_a\mbox{exp}(i\Omega t)$ and look for a complex solution of the form $v =
+A
+\mbox{exp}(i\Omega t)$. After substitution in (1) we find that this is indeed a solution ,
+if 
+$$
+A = \frac{f_a}{b + im\Omega} = \frac{f_a}{b}\frac{1}{\sqrt{ 1 +
+(\frac{m\Omega}{b})^2}}\mbox{ exp}(i\phi)
+$$
+where the phase angle $\phi$ is fixed by the relation
+$$
+\tan \phi = -\frac{m\Omega}{b}
+$$
+The steady-state solution to the input $f = f_a\sin \Omega t$ is then the imaginary part
+of the complex solution $ A \mbox{exp}(i\Omega t)$, which is
+$$
+v = \frac{f_a}{b}\frac{1}{\sqrt{ 1 + (\frac{m\Omega}{b})^2}}\sin (\Omega t +\phi)
+$$
+The magnitude of the response amplitude is 
+$$
+M(\Omega) = \frac{f_a}{b}\frac{1}{\sqrt{ 1 + (\frac{m\Omega}{b})^2}}
+$$
+and the phase angle is
+$$
+\phi = -\tan^{-1}\frac{m\Omega}{b}
+$$
+For the case where $f_a = 10$ Newtons, the values of $M(\Omega)$ and $\phi(\Omega)$ for
+the frequencies $\Omega = 0.5$ rad/sec, $\Omega = 0.05$ rad/sec, and $\Omega = 0.005$
+rad/sec are
+\begin{itemize}
+\item [(i)] M(0.5) = $\frac{10}{100}\frac{1}{\sqrt{ 1 + (\frac{(1000)(0.5)}{100})^2}}$ =
+0.01961 m/s,\\ 
+\hspace{0.5in} $\phi(0.5) = \tan^{-1}(1000)(0.5)/100 = 1.373 r = 78.7\deg$
+\item [(ii)]  M(0.05) = $\frac{10}{100}\frac{1}{\sqrt{ 1 + (\frac{(1000)(0.05)}{100})^2}}$
+= 0.0894 m/s, \\
+\hspace{0.05in} $\phi(0.05) = \tan^{-1}(1000)(0.05)/100 = 0.463 r = 25.6\deg$
+\item [(iii)]  M(0.005) = $\frac{10}{100}\frac{1}{\sqrt{ 1 +
+(\frac{(1000)(0.005)}{100})^2}}$ = 0.0999 m/s, \\
+\hspace{0.5in} $\phi(0.005) = \tan^{-1}(1000)(0.005)/100 = 0.050 r = 2.86\deg$
+\end{itemize}
+\item [(d)] The limiting value of the magnitude of the response amplitude $M(\Omega)$
+when $\Omega \rightarrow 0$ is $A_o = f_a/b = 0.10$ m/s. The ratio $M(\Omega)/A_o$ is
+0.1961 when $\Omega = 0.5$ rad/sec, 0.894 when $\Omega = 0.05$ rad/sec, and 0.999 when
+$\Omega = 0.005$ rad/sec.
+\item [(e)] The low-frequency asymptote for $M(\Omega)$ is $A_o = f_a/b$, while the
+high-frequency asymptote is $f_a/m\Omega$. These asymptotes intersect at the  break
+frequency $\Omega_{break} = b/m = 0.10$ rad/sec.
+
+\fig{2_003HW_8Sol_1_M}{width=4.5in}{Magnitude of Response of Sliding Mass}
+\fig{2_003HW_8Sol_1_p}{width=4.5in}{Phase Angle of Response of Sliding Mass}
+
+%\begin{figure}[h!]
+% \begin{center}   \includegraphics[scale=0.6,angle=0]{2.003HW_8Sol_1_M.eps} 
+%			 \caption{Magnitude of Response of Sliding Mass}
+%    \end{center}
+%				 \end{figure}
+
+%\begin{figure}[h!]
+%  \begin{center}   \includegraphics[scale=0.6,angle=0]{2.003HW_8Sol_1_p.eps} 
+%			 \caption{Phase Angle of Response of Sliding Mass}
+%     \end{center}
+%				 \end{figure}
+
+
+\item [(f)] The Bode plots shown in Fig. \figref{2_003HW_8Sol_1_M} and Fig. \figref{2_003HW_8Sol_1_p} were obtained by running the
+MATLAB script `slidingsol.m'
+
+
+\end{itemize}

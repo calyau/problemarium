@@ -1,0 +1,29 @@
+%Matlab Spirograph
+
+\begin{itemize}
+\item[(a) and (b)] A gear of radius $r_2$ turns inside a gear-faced hole of radius $r_0$. The inner gear has a pen fixed at a radius $r_3$ from its center. The resulting path of the pen is most easily described as that of the center of the gear (which just moves in a circular path) superimposed with the position of the pen with respect to the center of the gear. The angle between the fixed center of the outer hole and the center of the gear at any given time is $\theta_1$, while the corresponding angle from the center of the gear to the pen is $\theta_3$. $\theta_3$ and $\theta_1$ are proportional to one another. Figure \figref{graph1} shows the geometry of the gears (above) and the resulting path (below):
+
+\fig{graph1}{width=3in}{Geometry of gears and resulting paths}
+
+Above, $\theta_1$ is shown as a dashed line for two locations, 0 and 90 degrees. Here, $r_0=7$, $r_2=4$, and $r_3=3$, so that $\theta_2 = (-4/3) \theta_1$, shown as the lines connecting gear center, $c$, with pen location, $p$, for each of two locations of the inner gear. The figure below overlays the gear geometry with the resulting spirograph:
+
+\fig{graph2}{width=3in}{Overlay of geometry of gears and resulting spirograph}
+
+\item[(c)] The script {\tt spirographsol.m} is avaliable at the end of the problem.
+
+\item[(d)] Your plots will vary.
+
+\item[(c)] You can convert the MATLAB script given into a MATLAB function by completing the following 2 steps:
+
+\begin{itemize}
+\item[1)] change the TOP LINE of the m-file into a function declaration (beginning with the word ‘function’)
+\item[2)] take out the lines in the m-file that defined the various radii (r0, r2 and r3)
+\end{itemize}
+
+The m-file {\tt spisol.m} below defines a spirographing function called ‘spisol’ this file is found at the end of the problem. Note that the function has no output. (It will still plot the picture, however.) If we wished to define the vector of complex numbers describing the path as the output of the function, we could rewrite the top line of the function above as:\\
+\texttt{function [position]=spisol(r0,r2,r3)}\\
+The rest of the m-file would remain the same. To plot the example shown earlier, you would call the function as shown in Figure \figref{graph1}:
+\fig{graph3}{width=5in}{Spisol.m call and resulting plot}
+
+\end{itemize}
+

@@ -1,0 +1,27 @@
+% Structure of Higher Order System Solutions
+
+As we will see later in the term, the ship roll stabilizer problem can lead to an equation of motion that is 4th order:
+
+$$
+a_4 {d^4 x\over dt^4} + a_3 {d^3 x\over dt^3} + a_2 {d^2 x\over dt^2} + a_2 {d^2 x\over dt^2} + a_0 x = bu(t)
+$$
+
+where x would be the roll angle and u the desired stabilizer fin angle. Right now all we want to do is understand the basic nature and range of possible homogeneous solutions for this type of equation. For this problem we will not use LaPlace transforms, but instead rely on what we already know about homogeneous solutions for linear ordinary differential equations.
+Assuming that \textit{u}=0, consider three different sets of parameters.  $\textbf{a} = [a4, a3, a2, a1, a0]:$\\
+
+Case I:  \textbf{a} =[1 10 35 50 24]
+
+Case II: \textbf{a} = [1 8 42 85 50]
+
+Case III: \textbf{a} = [1 7 135 550 2500]\\
+
+Assuming that only x(0) is non-zero:
+\begin{itemize}
+\item[(a)] For each case, write out the basic form of the homogeneous solution
+where m is the number of complex conjugate root pairs and n-2m is the number of real distinct roots,
+leaving any real coefficients as undetermined variables.
+\item[(b)] Describe (briefly in words!) the resulting characteristic response.
+\item[(c)] Sketch an approximation of what it will look like, but do not solve for the $c_i$ or $c_j$ coefficients.
+\end{itemize}
+HINT: You might find it useful to use the MATLAB command roots(\textbf{a}), which will find the roots of a
+polynomial whose coefficients are in a vector \textbf{a}.

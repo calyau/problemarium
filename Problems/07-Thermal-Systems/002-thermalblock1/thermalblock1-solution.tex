@@ -1,0 +1,100 @@
+%The Hot Copper Block
+
+\begin{itemize}
+\item[(a)] First, draw a diagram which shows heat flow through the system. It is useful to think about heat flowing from heat capacitances to other heat capacitances through thermal resistances. This model is shown in Figure \figref{thermalfig1}.
+\fig{thermalfig1}{width=4in}{Thermal model}
+We need to  use the constitutive relationships for thermal elements to write out the governing equations. Remember that
+\begin{equation*}
+C\frac{dT}{dt}=q
+\end{equation*}
+where $C$ is thermal capacitance, $\frac{dT}{dt}$ refers to the time derivative of the temperature of the capacitance and $q$ is the heat flow into the capacitance. Also
+\begin{equation*}
+T=qR
+\end{equation*}
+where $T$ is the temperature drop across the resistance and $R$ is the thermal resistance. An important note: We need to include the mass of the material to calculate the thermal capacitances in these equations, as the units for C are [J/$^\circ$C] and you are given the specific heat of the copper and water in [J/kg $^\circ$C]. Thermal capacitance is derivied by multiplying the specific heat times the mass. Using these equations and Figure \figref{thermalfig1}, write out the governing equations:
+\begin{align}
+C_B \frac{dT_b}{dt} &= -q_{bw}\\
+C_W \frac{dT_w}{dt} &= q_{bw} - q_{wa}\\
+(T_b - T_w) &= q_{bw} R_{bw}\\
+(T_w - T_a) &= q_{wa} R_{wa}
+\end{align}
+combine equations (1) through (4) to the derivied two equations in state space form as:
+\begin{align}
+\frac{dT_w}{dt} &= \frac{1}{R_{bw}C_W}(T_b - T_w) - \frac{1}{R_{wa}C_W}(T_w - T_a)\\
+\frac{dT_b}{dt} &= - \frac{1}{R_{bw}C_B}(T_b - T_w)
+\end{align}
+
+\item[(b)] To transform equations (5) and (6) into a single $2^{nd}$-order differential equation in $T_w(t)$, we need to eliminate $T_b$ from equations (5) and (6). Start by re-arranging (5):
+\begin{equation}
+R_{bw} C_W \frac{dT_w}{dt} + \frac{R_{bw}}{R_{wa}}(T_w - T_a) + T_w = T_b
+\end{equation}
+and take the time derivative
+\begin{equation}
+R_{bw} C_W \frac{d^2T_w}{dt^2} + \frac{R_{bw}}{R_{wa}}\left(\frac{dT_w}{dt} - \frac{dT_a}{dt}\right) + \frac{dT_w}{dt} = \frac{dT_b}{dt}
+\end{equation}
+combine equations (7) and (8) into (6), rembering that $\frac{dT_a}{dt}=0$:
+\begin{align*}
+R_{bw} C_W \frac{d^2T_w}{dt^2} + \left(\frac{R_{bw}}{R_{wa}}+1\right) \frac{dT_w}{dt} - \frac{R_{bw}}{R_{wa}} \frac{dT_a}{dt} = \frac{-1}{R_{bw} C_B} \left\lgroup R_{bw}C_W \frac{dT_w}{dt} + \frac{R_{bw}}{R_{wa}} T_w - \frac{R_{bw}}{R_{wa}} T_a \right\rgroup & \\
+R_{bw} C_W \frac{d^2T_w}{dt^2} + \left(\frac{R_{bw}}{R_{wa}}+1 + \frac{C_{W}}{C_{B}}\right)\frac{dT_w}{dt} + \frac{1}{R_{wa} C_B} T_w = \frac{R_{bw}}{R_{wa}}\frac{dT_a}{dt} + \frac{1}{R_{wa} C_B} T_a& \\
+R_{bw} C_W R_{wa} C_B \frac{d^2T_w}{dt^2} + \left(R_{bw} C_B + R_{wa} C_B + R_{wa} C_W \right)\frac{dT_w}{dt} + T_w = T_a& \tag{9}\label{eq:9}
+\end{align*}
+
+\item[(c)] Equation (9) is of the form
+\begin{equation*}
+m\ddot x + b\dot x + kx = f(t)
+\end{equation*}
+we need to find the roots to figure out what the solution will look like.
+\begin{align*}
+s_1,s_2&=\frac{-b \pm \sqrt{b^2 - 4 m k}}{2m}\\
+s_1&=-0.2621 {\rm [sec}^{-1}]\\
+s_2&=-1.3878 \cdot 10^{-5} {\rm [sec}^{-1}]
+\end{align*}
+This means the solution takes the form 
+\begin{equation*}
+T_w(t) = A e^{s_1 t} + B e^{s_2 t} + C
+\end{equation*}
+To find the constants $A$, $B$ and $C$, we need three known states. We know that $T_w(0) = T_a = 25^\circ$C. The other initial condition is found by evaluating (5) at $t=0$
+\begin{align*}
+\frac{dT_w(0)}{dt} &= \frac{1}{R_{bw}C_W}(T_b(0) - T_w(0)) - \frac{1}{R_{wa}C_W}(T_w(0) - T_a(0))\\
+\dot T_w(0) = \frac{95 - 25}{R_{bw}C_W} &= \frac{1}{6} {\rm[}^\circ{\rm C/sec]}\\
+\end{align*}
+we also know that $T_{\infty}=T_a$,  
+plugging in the initial conditions yields two equations:
+\begin{align*}
+A + B + C &= 25\\
+s_1A + s_2B &= \frac{1}{6}\\
+C &= 25
+\end{align*}
+therefore our constants are $A = -0.6359$, $B = 0.6359$, and $C=25$. The total solution is thus
+\begin{equation*}
+T_w(t) = .6359 (e^{-1.2829 \cdot 10^{-5} t} -e^{-0.0284 t}) + 25 
+\end{equation*}
+The system poles are shown in Figure \figref{syspoles}
+
+\fig{syspoles}{width=4.5in}{System Poles}
+
+\item[(d)] Figure \figref{time1} shows the plots of $T_w(t)$ over both a long and a short time scale. The plots look like this because the copper block temperature equalizes with the water temperature very quickly. Then, over a much longer time (on the order of two days; this must be a really good vacuum bottle!),  the water temperature equilizes with the ambient temperature through heat losses through the walls of the vacuum bottle. You can see the effects of the time constants in the figures. The small time constant has no important effect beyond about 50 seconds, where the longer time constant dominates the response after that.
+\fig{time1}{width=6in}{Plot of $T_w(t)$}
+
+
+\item[(e)] If the block starts out at only $60^\circ$C, we need to change the initial condition found with equation (5). It now becomes
+\begin{equation*}
+\dot T_w(0) = \frac{60 - 25}{R_{bw}C_W} = \frac{1}{12}\\
+\end{equation*}
+Figure \figref{time2} show the difference from the original response. The original response is dotted. Note that since the block termperature difference to ambient has been lowered by a factor of 2, this response is one half the earlier response.
+\fig{time2}{width=6in}{Plots of $T_w(t)$, $T_b(0)=60^\circ$C}
+
+
+
+
+\end{itemize}
+
+
+
+
+
+
+
+
+
+
