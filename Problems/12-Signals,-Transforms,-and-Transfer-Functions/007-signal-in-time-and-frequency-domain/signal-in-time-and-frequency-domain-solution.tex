@@ -1,0 +1,29 @@
+%Signal in Time and Frequency Domain
+
+
+\begin{itemize}
+    \item[(a)] Sketch of x(t). \fig{sketchsignal}{width=4.5in}{Signal x(t) plotted as a function of time}
+    \item[(b)] Simplify the expression in to a sum of terms,
+    \[
+    x(t)=e^{-t}u_s(t)-e^{-1}u_s(t)-e^{-t}u_s(t-1)+e^{-1}u_s(t-1)
+    \]
+    Now take the Laplace transform of the first, second and fourth terms,
+    \begin{equation}
+    X(s)=\frac{1}{s+1}-\frac{e^{-1}}{s}-{\cal L}e^{-t}u_s(t-1)+\frac{e^{-1} e^{-s}}{s}
+    \label{eq:first}
+    \end{equation}
+
+    The third term requires some massaging to get it in a form available on the table. The term can be modified
+    into the form of a time delay, by factoring out $e^{-1}$.
+    \[
+    {\cal L} \left\{e^{-t}u_s(t-1)\right\}=e^{-1}{\cal L} \left\{ e^{-(t-1)}u_s(t-1) \right\}
+    \]
+    Now applying the Laplace Transform for a time delay from the table
+    \[
+    e^{-1}{\cal L} \left\{ e^{-(t-1)}u_s(t-1) \right\}=\frac{e^{-1}e^{-s}}{s+1}
+    \]
+    Substituting this piece back into Equation~\eqref{eq:first} gives the solution
+    \[
+    X(s)=\frac{1}{s+1}-\frac{e^{-1}}{s}-\frac{e^{-1}e^{-s}}{s+1}+\frac{e^{-1} e^{-s}}{s}
+    \]
+\end{itemize} 
