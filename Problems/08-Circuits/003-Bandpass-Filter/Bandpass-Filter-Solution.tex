@@ -1,0 +1,50 @@
+%Bandpass Filter
+
+\begin{itemize}
+\item[(a)]Using KCL, the current is $i = i_C + i_R + i_L$. The output
+voltage is $v_R = L\frac{di_L}{dt}$. The current in the capacitor is $i_C = C \frac{dv_r}{dt}$. The current
+in the resistor is $i_R = v_r/R$. The current in the inductor is $i_L = i - i_C -i_R$.
+Substituting for $i_L$ into the constitutive relation for the inductor, we obtain
+the governing differential equation
+\begin{align*}
+RLC \frac{d^2v_R}{dt^2} + L \frac{dv_R}{dt} + Rv_R = RL \frac{di}{dt}
+\end{align*}
+
+\item[(b)] Taking the Laplace Transform, we find the transfer function is the impedance
+\begin{align*}
+Z(s)=\frac{V_R(s)}{I(s)} = \frac{RLs}{RLCs^2 + Ls + R}
+\end{align*}
+
+\item[(c)]To find the damping ratio and natural frequency, we compare
+the characteristic equation ($RLCs^2 + Ls + R = 0$) to the canonical form
+($s^2 + 2\zeta\omega_ns + \omega_n^2 = 0$). Thus, we find
+\begin{align*}
+\omega_n = \frac{1}{\sqrt{LC}} \textrm{  and  } \zeta=\frac{1}{2R}\sqrt{\frac{L}{C}}
+\end{align*}
+The zero is located at $s_z=0$. The poles are located at
+\begin{align*}
+s_p = \frac{-1}{2RC} \pm \sqrt{\left(\frac{1}{RC}\right)^2-\frac{4}{LC}}
+\end{align*}
+
+\item[(d)]Using the given values ($R = 50$k$\Omega$, $C = 10$pF, and $L =
+3.14815\times10^{-7}$H, we find $\omega_n = 563.6\times 10^6$ rad/sec = 89.7MHz and $\zeta = 0.18$.
+
+\item[(e)]The Bode plot is shown in Figure \figref{bode} The circuit is called a
+bandpass filter because it passes signals with a frequency in a band centered
+at 89.7MHz. Frequency content away from this band is attenuated. The
+frequency 89.7MHz is frequency of the Boston radio station WGBH-FM.
+
+\fig{bode}{width=4.5in}{Bode Plot}
+\item[(f)]If radio stations are separated by at least 400kHz, we must
+examine the attenuation at 89.3MHz and 90.1MHz. The magnitude of the
+transfer function is
+\begin{align*}
+|H(j\omega)| = \sqrt{\frac{(RL\omega)^2}{\left(R(1-LC\omega^2)+1\right)^2 + (L\omega)^2}}
+\end{align*}
+
+The peak magnitude (f = 89.7MHz) is $5\times10^4$. The magnitude at 89.3MHz
+is $1.85 \times 10^4$. The magnitude at 90.1MHz is $1.85 \times 10^4$. The attenuation of
+the neighboring radio stations is shown in Figure \figref{attenuation}.
+
+\fig{attenuation}{width=4.5in}{Attenuation of neighboring frequencies}
+\end{itemize}
