@@ -1,0 +1,20 @@
+%Script for msd2 solution
+clear all
+close all
+keq=10000
+beq=10
+m=1
+
+wn=100
+zeta=.05
+wd=wn*(1-zeta^2)^.5
+sigma = zeta*wn
+A=-10/keq
+B=A*sigma/wd
+
+t=[0:.001:1.4];
+
+x= A*exp(-sigma*t).*cos(wd*t)+ B*exp(-sigma*t).*sin(wd*t)+ 10/keq;
+plot(t,x)
+xlabel('t [s]')
+ylabel('x(t) [m]')
