@@ -1,0 +1,49 @@
+Begin by taking equation (4) from the solution of Problem \probref{Compound Mass Spring Damper System 1} as the force balance in this problem:
+\begin{align*}
+m \ddot x + b_{eq} \dot x +k_{eq}x &= F_1 - F_2
+\end{align*}
+where
+\begin{equation*}
+k_{eq}=\frac{k_1 k_2}{k_1 + k_2}+k_3 \text{ and } b_{eq}=\frac{b_1  b_2}{b_1 + b_2}+ b_3
+\end{equation*}
+The problem states that $F_1$ = 10 [N], $F_2$ = 0 [N], and $x(0) = \dot x(0) = 0$. Rewrite the force balance to be
+\begin{align*}
+m \ddot x + b_{eq} \dot x +k_{eq}x = 10
+\end{align*}
+The solution to a driven second order differential equation will be the sum of the particular solution and the homogeneous solution. Start by
+finding the particular solution. Guess that $x_p(t)$ will have the form $x_p(t)=C$, $\dot x_p(t)=0$.
+\begin{align*}
+m \ddot x_p + b_{eq} \dot x_p +k_{eq}x_p &= 10\\
+0+0+k_{eq}x_p &= 10\\
+x_p = \frac{10}{k_{eq}}
+\end{align*}
+We know the homogeneous solution of this equation from the solution of Problem \probref{Compound Mass Spring Damper System}:
+
+\begin{align*}
+x_h = A e^{-\sigma t}\cos{\omega_d t}+ B e^{-\sigma t}\sin{\omega_d t}
+\end{align*}
+
+The total solution is the sum of the particular and homogeneous solutions.
+
+\begin{align*}
+x(t) = A e^{-\sigma t}\cos{\omega_d t}+ B e^{-\sigma t}\sin{\omega_d t} + \frac{10}{k_{eq}}
+\end{align*}
+
+we find the constants $A$ and $B$ by plugging in the initial conditions $x(0) = 0$ and $\dot x(0) = 0$:
+
+\begin{align*}
+A e^{-\sigma 0}\cos{\omega_d 0}+ B e^{-\sigma 0}\sin{\omega_d 0} + \frac{10}{k_{eq}} &= 0\\
+A + \frac{10}{k_{eq}} &= 0\\
+A &= -\frac{10}{k_{eq}}
+\end{align*}
+and
+\begin{align*}
+A e^{-\sigma t}\cos{\omega_d t}+ B e^{-\sigma t}\sin{\omega_d t} + \frac{10}{k_{eq}} &= x(t)\\
+e^{-\sigma t}\bigl((-A \omega_d \sin{\omega_d t}- A\sigma \cos{\omega_d t})+ (B \omega_d \cos{\omega_d t} - B \sigma \sin{\omega_d t})\bigr) &= \dot x(t)\\
+-A \sigma + B \omega_d &= 0\\
+B = \frac{A \sigma}{\omega_d} &= -\frac{10}{k_{eq}}\frac{ \sigma}{\omega_d}
+\end{align*}
+
+A sketch of this solution is found in Figure \figref{msd2plot}
+
+\fig{msd2plot}{width=6in}{Plot of $x(t)$ when $x(0)=0$, $\dot x(0) = 0$, $F_1=10$ [N]}
