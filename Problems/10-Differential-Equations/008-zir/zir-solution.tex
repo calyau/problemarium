@@ -1,0 +1,87 @@
+In this problem we would like to solve for the Zero Input Response
+(ZIR) of the systems given.  First, we start with the
+rotational system.  The governing equation is 
+\begin{equation*}
+\frac{d\omega}{dt}+\frac{c_1+c_2}{J}\omega=0
+\end{equation*}
+Solving this equation, we obtain
+\begin{equation*}
+\omega(t)=Ae^{-t/\tau}
+\end{equation*}
+where $\tau=J/(c_1+c_2)$ and $A$ is determined from initial
+conditions.  Using the initial condition
+$\dot{\theta}(0)=\omega(0)=\omega_0$ we find $A=\omega_0$.  To solve
+for the position $\theta(t)$, we integrate $\omega(t)$ to find
+\begin{equation*}
+\theta(t)=-\frac{\omega_0}{\tau} e^{-t/\tau}+C
+\end{equation*}
+Using the initial condition $\theta(0)=\theta_0$, we find
+$C=\frac{\omega_0}{\tau}+\theta_0$. Thus, the total response is
+\begin{equation*}
+\theta(t)= \theta_0 + \frac{\omega_0}{\tau} \left( 1-e^{-t/\tau}
+\right) 
+\end{equation*} 
+
+For the translational system, we begin with the governing equation
+\begin{equation*}
+M\ddot{x}+(c_1+c_2)\dot{x}+(k_1+k_2)x=0
+\end{equation*}
+with the initial conditions $x(0)=x_0$ and $\dot{x}(0)=v_0$.  
+Dividing the equation by $M$, we find the natural frequency to be
+\begin{equation*}
+\omega_n=\sqrt{\frac{k_1+k_2}{M}}
+\end{equation*}
+The damping ratio is
+\begin{equation*}
+\zeta=\frac{c_1+c_2}{2\sqrt{M(k_1+k_2)}}
+\end{equation*}
+Assuming the system is underdamped ($\zeta<1$), we find the damped
+natural frequency to be
+\begin{equation*}
+\omega_d=\omega_n \sqrt{1-\zeta^2}=\sqrt{\frac{k_1+k_2}{M}-
+\frac{(c_1+c_2)^2}{4M^2}}
+\end{equation*}
+
+To solve for $x(t)$, we assume a harmonic solution $x(t)=Ae^{st}$.
+The governing equation simplifies to an algebraic equation
+\begin{equation*}
+ms^2 +(c_1+c_2)s +(k_1+k_2)=0
+\end{equation*}
+or equivalently,
+\begin{equation*}
+s^2+2 \zeta \omega_n s+\omega_n^2=0
+\end{equation*}
+Solving this quadratic equation, we obtain
+\begin{equation*}
+\omega=-\zeta \omega_n \pm j\omega_n \sqrt{1-\zeta^2}=-\frac{c_1+c_2}{2M}
+\pm \sqrt{ \frac{(c_1+c_2)^2}{4M^2}-\frac{k_1+k_2}{M}}
+\end{equation*}
+Assuming the underdamped solution, the response $x(t)$ is
+\begin{equation*}
+x(t)=A_1 e^{s_1t}+A_2 e^{s_2t}
+\end{equation*}
+At $t=0$, we have
+\begin{equation*}
+x(0)=x_0=A_1+A_2 \hspace{0.5in} \mbox{and} \hspace{0.5in}
+\dot{x}(0)=v_0=A_1s_1+A_2s_2
+\end{equation*}
+After some algebra, we arrive at the solution 
+\begin{equation*}
+x(t)=e^{-\zeta \omega_n t} \left( x_0 \cos (\sqrt{1-\zeta^2}\omega_n
+t) +\frac{v_0 +\zeta \omega_n x_0}{\omega_n \sqrt{1-\zeta^2}} \sin
+(\sqrt{1-\zeta^2}\omega_n t) \right)
+\end{equation*}
+Other convenient forms exist.  For example, we could combine the $cos$
+and $sin$ terms into a single $cos$ term with a phase.
+\begin{equation*}
+x(t)=X_0 e^{-\zeta \omega_n t} \cos \left( \sqrt{1-\zeta^2}\omega_n t
+-\phi \right) 
+\end{equation*}
+where 
+\begin{equation*}
+X_0=\sqrt{x_0^2+\left( \frac{v_0 +\zeta \omega_n x_0}{\omega_n
+\sqrt{1-\zeta^2}} \right)^2}  \hspace{0.25in} \mbox{and}
+\hspace{0.25in} 
+\phi=\tan^{-1} \left(\frac{x_0}{\frac{v_0 +\zeta \omega_n
+x_0}{\omega_n \sqrt{1-\zeta^2}}} \right)
+\end{equation*}

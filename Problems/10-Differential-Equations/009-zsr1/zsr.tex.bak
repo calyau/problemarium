@@ -1,0 +1,9 @@
+%Zero Step Response
+\fig{zsrfig}{width=3in}{System Diagrams}
+For each of the systems shown in Figure \figref{zsrfig}, suppose that the initial state is equal to zero, and that the input is active.  That is, solve for the zero state response(ZSR). Specifically assume that the input is a step, i.e.,
+\begin{itemize}
+\item[(i)] $\tau(t)=u_s(t); \ \ \theta(0)=\dot{\theta}(0)=0$.
+
+\item[(ii)] $F(t)=u_s(t); \ \ x(0)=\dot{x}(0)=0$.
+\end{itemize}
+Now solve for the resulting output variable as a function of time.  Again, in the case of the translational system, you may assume that it is under-damped.\\

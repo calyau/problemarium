@@ -1,0 +1,46 @@
+The forced-response with zero initial conditions is composed of
+the particular solution and the homogeneous solution.\\
+
+First, we solve the rotational system.  The governing equation is 
+\begin{equation*}
+\frac{d\omega}{dt}+\frac{c_1+c_2}{J}\omega=\frac{u_s(t)}{J}
+\end{equation*}
+The particular solution is given by $\omega_p=\frac{1}{c_1+c_2}$.  The
+homogeneous solution is $\omega_h=Ae^{-t/\tau}$.  
+The total solution is
+\begin{equation*}
+\omega(t)=Ae^{-t/\tau}+\frac{1}{c_1+c_2}
+\end{equation*}
+Using the initial condition that $\omega(0)=0$, we obtain
+\begin{equation*}
+\omega(t)=\frac{1}{c_1+c_2}\left(1-e^{-t/\tau} \right)
+\end{equation*}
+Integrating this equation, and using the initial condition that
+$\theta(0)=0$, we obtain 
+\begin{equation*}
+\theta(t)=\frac{t}{c_1+c_2} +\frac{\tau}{c_1+c_2} \left(e^{-t/\tau}-1
+\right)
+\end{equation*}
+where $\tau=J/(c_1+c_2)$.\\
+
+For the translational system, the particular solution is $x_p=F/(k_1+k_2)$.
+The total solution is
+\begin{equation*}
+x(t)=\frac{F}{k_1+k_2}+A_1 e^{s_1t} +A_2 e^{s_2t}
+\end{equation*}
+Solving using the initial conditions, we obtain
+\begin{equation*}
+A_1=\frac{F}{2(k_1+k_2)} \left( \frac{-j\zeta}{\sqrt{1-\zeta^2}}-1 \right)
+\end{equation*}
+\begin{equation*}
+A_2=\frac{F}{2(k_1+k_2)} \left(\frac{j\zeta}{\sqrt{1-\zeta^2}}-1\right)
+\end{equation*}
+After some algebra, we obtain
+\begin{equation*}
+x(t)=\frac{F}{k_1+k_2} \left( 1-e^{-\zeta \omega_n t} \left( \cos
+\omega_d t +\frac{ \zeta \sin \omega_d t}{\sqrt{1-\zeta^2}} \right) \right)
+\end{equation*}
+where $\zeta=\frac{c_1+c_2}{2M\omega_n}$,
+$\omega_n=\sqrt{(k_1+k_2)/M}$, and $\omega_d=\omega_n
+\sqrt{1-\zeta^2}$.  Again, various equivalent forms may be found using
+trigonometric identities.

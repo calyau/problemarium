@@ -1,0 +1,36 @@
+\begin{enumerate}
+
+\item $\ddot y + 200 \dot y + 10000 y = 0$
+\begin{equation*}
+\omega_n = \sqrt{{k\over m}}\text{ and }\zeta = {b \over 2\sqrt{km}}\text{ and } \omega_d = \omega_n \sqrt{1-\zeta^2}
+\end{equation*}
+so
+\begin{align*}
+\omega_n &= 100 \text{ rad/s}\\
+\zeta &= 1\\
+\omega_d &= 0 \text{ rad/s}
+\end{align*}
+\fig{diff3poles}{width=4in}{Poles for Part (a)}
+\item $y(0) = 1$ and $\dot y(0)=1$
+
+For the critically damped case:\\
+
+\begin{align*}
+y_h(t) &= c_1 e^{-\sigma t} +c_2 t e^{-\sigma t}\\
+\dot y_h(t) &= -\sigma c_1 e^{-\sigma t} + c_2 e^{-\sigma t} -  \sigma c_2 t e^{-\sigma t}\\
+\sigma &= \zeta \omega_n
+\end{align*}
+
+so\\
+\begin{center}
+$c_1=1$ given $y(0)=1$\\
+$c_2=101$ given $\dot y(0)=1$
+\end{center}
+therefore
+\begin{equation*}
+y_h(t)=e^{-100 t} +101 t e^{-100 t}
+\end{equation*}
+Looking at the last plot of Figure \figref{diff3plots}, we can see that both $\dot y(0)$ and $y(0)$ are 1 at $t=0$.
+\fig{diff3plots}{width=6in}{Plots for Part (b)}
+
+\end{enumerate}

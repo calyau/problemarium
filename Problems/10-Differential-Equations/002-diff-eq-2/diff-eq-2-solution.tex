@@ -1,0 +1,43 @@
+\begin{enumerate}
+
+\item $\ddot y + 10 \dot y + 10000 y = 0$
+\begin{equation*}
+\omega_n = \sqrt{{k\over m}}\text{ and }\zeta = {b \over 2\sqrt{km}}\text{ and } \omega_d = \omega_n \sqrt{1-\zeta^2}
+\end{equation*}
+so
+\begin{align*}
+\omega_n &= 100{\rm rad/s}\\
+\zeta &= 0.05\\
+\omega_d &= 99.9{\rm rad/s}
+\end{align*}
+
+\item $y(0.1) = -3$ and $\dot y(0.1)=0$
+
+From lecture for an underdamped system:
+\begin{equation*}
+y_h(t)=c_1 e^{-\sigma t} \cos{\omega_d t}+c_2 e^{-\sigma t}\sin{\omega_d t}
+\end{equation*}
+so
+\begin{equation*}
+\dot y_h(t) = -c_1 \sigma e^{-\sigma t}\cos{\omega_d t}- c_1 \omega_d e^{-\sigma t}\sin{\omega_d t} - c_2 \sigma e^{-\sigma t}\sin{\omega_d t} + c_2 \omega_d e^{-\sigma t}\cos{\omega_d t}
+\end{equation*}
+From part (a), we know $\omega_n$, $\zeta$, and $\omega_d$. We also know $\sigma=\zeta \omega_n$. Therefore we can solve for $c_1$ and $c_2$ based on the initial conditions.
+\begin{align*}
+c_1 &= 4.051\\
+c_2 &= 2.848
+\end{align*}
+
+\item
+\fig{diff2fig1}{width=4in}{Plot of Position vs. time}
+We can zoom in on the plot shown in Figure \figref{diff2fig1} near the given initial conditions to look at $\dot y$ and $y$ at $t=.01$s. This zoomed plot is shown in Figure \figref{diff2fig2}.
+\fig{diff2fig2}{width=4in}{Zoomed Plot of Position vs. time}
+If we look at Figure \figref{diff2fig2} at $t=0.1$s, we can see that the position is approximately -3 m. Because the position curve is at a peak, we can also conclude that the velocity $\dot y$ is 0.
+
+\item One physical system would be a mass-spring-dashpot system like the one shown below. The variable
+$y$ would represent the displacement in units of meters (m). The dashpot would have a viscous damping
+constant (b) of 10 Ns/m, the spring would have a spring constant (k) of 10000 N/m, and the mass (m)
+would be 1 kg. Second order systems are not just limited to masses, springs, and dashpots but describe
+electrical systems, fluid flow, and many other natural behaviors. Figure \figref{diff2fig3} below is taken from the
+\href{../ActivLab/activlab.html}{ActivLab} website.
+\fig{diff2fig3}{width=3in}{Physical System}
+\end{enumerate}

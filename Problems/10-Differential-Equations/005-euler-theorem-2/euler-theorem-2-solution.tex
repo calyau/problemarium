@@ -1,0 +1,30 @@
+\begin{enumerate}
+\item
+\begin{align*}
+M\cos{\omega t + \phi} &= M \left\lgroup{\frac{e^{j(\omega t + \phi)}+e^{-j(\omega t + \phi)}}{2}}\right\rgroup\\
+&={M\over2}\left(e^{j\omega t}e^{j\phi}+e^{-j\omega t}e^{-j\phi}\right) \\
+&={M\over2}e^{j\omega t}e^{j\phi}+{M\over2}e^{-j\omega t}e^{-j\phi}
+\end{align*}
+From Problem \probref{Euler's Theorem 1}:
+\begin{equation*}
+A\cos{\omega t} + B\sin{\omega t}=A\left\lgroup\frac{e^{j\omega t}+e^{-j\omega t}}{2}\right\rgroup+ B\left\lgroup{e^{j\omega t}-e^{-j\omega t}\over 2j}\right\rgroup\\
+\end{equation*}
+so
+\begin{align*}
+& \left\lgroup{A\over2}+{B\over2j}\right\rgroup e^{j\omega t}={M\over2}e^{j\phi}e^{j\omega t}  &\text{and}& \left\lgroup{A\over2}-{B\over2j}\right\rgroup e^{-j\omega t}={M\over2}e^{-j\phi}e^{-j\omega t}\\
+& \left\lgroup{A\over2}+{B\over2j}\right\rgroup ={M\over2}e^{j\phi}&&\left\lgroup{A\over2}-{B\over2j}\right\rgroup ={M\over2}e^{-j\phi}
+\end{align*}
+therefore
+\begin{align*}
+{M\over2}\left(\cos{\phi} + j \sin{\phi}\right) &= {A\over2}-{B\over2}j\\
+M \cos{\phi} &= A\\
+M \sin{\phi} &= B\\
+M^2\left(\cos{\phi}^2 + \sin{\phi}^2\right) &= A^2+B^2\\
+\tan{\phi} &= {-B\over A}
+\end{align*}
+\item
+\begin{equation*}
+M=4(\Re\{c\})^2 +4(\Im\{c\})^2 \text{and} \tan{\phi} = {\Im\{c\}\over\Re\{c\}}
+\end{equation*}
+{\it M} is the amplitude of the waveform in Problem \probref{Euler's Theorem 1}.
+\end{enumerate}

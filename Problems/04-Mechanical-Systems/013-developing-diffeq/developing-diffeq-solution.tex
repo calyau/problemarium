@@ -1,0 +1,28 @@
+We are interested in modeling the rotation system in Figure \figref{rotate} and the
+translational system in Figure \figref{trans}.  The free-body
+diagram for the rotational system is given in Figure
+\figref{rotatefbd}.  The free-body diagram for the translation
+system is given in Figure \figref{transfbd}.
+
+\fig{rotate}{width=4in}{SDOF Rotational System}
+\fig{trans}{width=4in}{SDOF Translational System}
+\fig{rotatefbd}{width=3in}{Free-body diagram for the Rotational System}
+\fig{transfbd}{width=3in}{Free-body diagram for the Translational System}
+
+Using the free-body diagram, the equation of motion for the rotational
+system is 
+\begin{equation*}
+J\ddot{\theta} +(c_1+c_2) \dot{\theta} =\tau
+\end{equation*}
+The rotational system is a first-order system because we can rewrite
+the governing equation using the velocity ($\omega=\dot{\theta}$)such
+that there is only a single derivative.
+\begin{equation*}
+J\dot{\omega} +(c_1+c_2) \omega =\tau
+\end{equation*}
+
+The governing equation for the translational system is 
+\begin{equation*}
+M\ddot{x}+(c_1+c_2) \dot{x} +(k_1+k_2)x=F
+\end{equation*}
+This system is second-order.

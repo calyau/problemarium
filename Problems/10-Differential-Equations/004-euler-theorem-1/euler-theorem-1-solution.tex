@@ -1,0 +1,38 @@
+Three Forms of Euler’s Theorem:
+\begin{eqnarray*}
+&e^{j\phi}=\cos\phi+j\sin\phi\\
+&\cos\phi=\left\lgroup\frac{e^{j\omega t}+e^{-j\omega t}}{2}\right\rgroup\\ 
+&\sin\phi=\left\lgroup{e^{j\omega t}-e^{-j\omega t}\over 2j}\right\rgroup
+\end{eqnarray*}
+\begin{itemize}
+\item[(a)]
+\begin{eqnarray*}
+ce^{j\omega t}+c^*e^{-j \omega t}&=&A\cos{\omega t} + B\sin{\omega t} {\textrm{ where }} c=\alpha+j\beta {\textrm{ and }}c^*=\alpha-j\beta \\
+ce^{j\omega t}+c^*e^{-j \omega t}&=&c(\cos{\omega t}+j\sin{\omega t})\\
+&=&(\alpha+j\beta)(\cos{\omega t}+j\sin{\omega t})+(\alpha-j\beta)(\cos{\omega t}-j\sin{\omega t})\\
+&=&\alpha\cos{\omega t} + j\alpha\sin{\omega t} + j\beta\cos{\omega t} - \beta\sin{\omega t} + \alpha\cos{\omega t} - j\alpha\sin{\omega t} - j\beta\cos{\omega t}- \beta\sin{\omega t}\\
+&=&2\alpha\cos{\omega t}-2\beta\sin{\omega t}\\
+&=&A\cos{\omega t}+B\sin{\omega t}
+\end{eqnarray*}
+so
+\begin{eqnarray*}
+\alpha={A\over2}&{\textrm{ and }}&\beta={-B\over2}\\
+c={A\over2}-j{B\over2}&{\textrm{ and }}&c^*={A\over2}+j{B\over2}
+\end{eqnarray*}
+Or, if you don't like that method:
+\begin{eqnarray*}
+A\cos{\omega t} + B\sin{\omega t}&=&A\left\lgroup\frac{e^{j\omega t}+e^{-j\omega t}}{2}\right\rgroup+ B\left\lgroup{e^{j\omega t}-e^{-j\omega t}\over 2j}\right\rgroup\\
+&=&{A\over2}\left(e^{j\omega t}+e^{-j\omega t}\right)+{B\over2j}\left(e^{j\omega t}-e^{-j\omega t}\right)\\
+&=&\left\lgroup{A\over2}+{B\over2j}\right\rgroup e^{j\omega t}+\left\lgroup{A\over2}+{B\over2j}\right\rgroup e^{-j\omega t}
+\end{eqnarray*}
+therefore
+\begin{align*}
+c&={A\over 2}+{B\over 2j} &c^*&= {A\over 2}-{B\over 2j}\\
+&={A\over 2}+{Bj\over 2jj}&&= {A\over 2}-{Bj\over 2jj}\\
+&={A\over 2}-j{B\over 2}&&= {A\over 2}+j{B\over 2}\\
+\end{align*}
+where $c^*$ is the complex conjugate of c.
+\item[(b)] $c={7\over2}-j$ and $c^*={7\over2}+j$
+\item[(c)] Using units of meters for {\it A} and {\it B} and rad/s for $\omega$, we get the plots seen in Figure \figref{eulerfig}. The following MATLAB script creates this plot.
+\fig{eulerfig}{width=5in}{Plots for Part (c)}
+\end{itemize}
