@@ -1,0 +1,582 @@
+%This file was created by the perlscript Archive.pl and any changes made by hand will be overwritten the next time the script is run unless the file is moved / renamed% 
+ %ArchiveHeader.tex and variants created by Ross Hatten.
+ %Modified by Larry Hawe.
+ %Last Modified by Larry Hawe.
+ 
+ %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+  
+ \documentclass[11pt]{report}
+ \usepackage[margin=1.0in,nohead, foot=.5in]{geometry}	%Sets 1 inch margins
+ \usepackage{graphicx}				%Allows graphic usage
+ \usepackage{amssymb}				%AMS Math Library
+ \usepackage{verbatim}				%Package for verbatim input for script inclusion
+ \usepackage{float}					%Advanced Package for floating figures ([H] produces better results than [htbp])
+ \usepackage{amsmath}				%AMS Math Library
+ \usepackage[bookmarksopen, bookmarksopenlevel=1, bookmarksnumbered, colorlinks, linkcolor=black,
+   					pdfstartview=FitH, hypertexnames=false]{hyperref}
+   						 							%Hyperlinking in the PDF document, see hyperref documentation
+   						 							%bookmarksopen					PDF opens with bookmarks open
+   						 							%bookmarksopenlevel=1   PDF opens with bookmarks open to first level
+   						 							%bookmarksnumbered			Problem Numbering Scheme
+   						 							%colorlinks							Color hyperlinks. Prevents red box around links.
+   						 							%linkcolor=black				PDF hyperlink color black (default was red)
+   						 							%pdfstartview=FitH			PDF starting view fits to page height
+   						 							%hypertexnames=false		Prevents hyperref from trying to automatically name links. Do not remove! 
+ 
+ %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+ 
+ %Define numbering scheme for document.
+ \def\thesection{\arabic{section}}
+ \def\theequation{\arabic{equation}}
+ \def\thefigure{\arabic{section}.\arabic{subsection}.\arabic{figure}}
+ \def\thechapter{}
+ \renewcommand{\labelenumi}{(\alph{enumi})}
+ \renewcommand{\labelenumii}{(\roman{enumii})}
+ 
+ 
+ %Paragraph formatting standard with no indentation.
+ \parindent=0in
+ 
+ %Gmode. Defines extension to use for graphics. Set to either pdf or eps.
+ \def\gmode{pdf}
+ 
+ %Hyperbaseurl, location where archive folder is stored. Needed for proper linking to files.
+ \hyperbaseurl{http://web.mit.edu/2.003/www/archive/}
+ 
+ %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+ 
+ %Define new commands used to create Archive. These commands are not used in individual tex files.
+ 
+ %Topic, command provide tree structure. Topics correspond to directories in ``Problems'' folder.
+ \newcommand{\topic}[2]{\clearpage \newpage \section{#1} \def\topicdir{../Problems/#2/}}
+ 
+ %Inputproblem, command to input single tex file into document. Used for both problems and solutions.
+ \newcommand{\inputproblem}[3]{\subsection{#1} \def\problemdir{\topicdir #2/} \def\problempath{\problemdir #3} \problabel{#1} \input{\problempath} \def\problem{#2} \setcounter{figure}{0} \setcounter{equation}{0}}
+ 
+ %Inputsolution, command to input single tex file into document. Used for both problems and solutions.
+ \newcommand{\inputsolution}[3]{\subsection{#1} \def\problemdir{\topicdir #2/} \def\problempath{\problemdir #3} \problabel{#1 Solution} \input{\problempath} \def\problem{#2} \setcounter{figure}{0} \setcounter{equation}{0}}
+ 
+ %Inputnosolution, command to input default tex file when solution not present.  
+ \newcommand{\inputnosolution}[2]{\subsection{#1} \def\problemdir{} \def\problempath{nosolution} \problabel{#1} \input{\problempath} \def\problem{#2} \setcounter{figure}{0} \setcounter{equation}{0}}
+ 
+ %Inputscript, command to input MATLAB m-file into document at end of a problem.
+ \newcommand{\inputscript}[2]{ \subsubsection{#1} \href{Auxfiles/#1}{Download} \def\problemdir{\topicdir #2/} \fontsize{8}{10} \verbatiminput{\problemdir/#1} \normalsize }
+ 
+ %Problabel, command to label problems. Used by Inputproblem and	Inputnosolution.
+ \newcommand{\problabel}[1]{\label{prob:#1}}
+ %Figlable, command to label figures. Used by Fig.
+ \newcommand{\figlabel}[1]{\label{fig:#1 \problemdir}}
+ 
+ %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+ 
+ %User Commands. These commands are used in individual tex files. Editing command names will require editing all tex source files.
+ 
+ %Fig, command to place figures. First input is file name (no extension), second is size parameters (width, height, scale, rotation etc), and third is caption. 
+ \newcommand{\fig}[3]{\def\figpath{\problemdir #1} \begin{figure}[H] \begin{center}\includegraphics[#2]{\figpath.\gmode} \caption{#3}\figlabel{#1}\end{center}\end{figure}} 
+ 
+ %Figref, command used to refer to figures. Single argument is figure file name (no extension).
+ \newcommand{\figref}[1]{\ref{fig:#1 \problemdir}}
+ 
+ %Probref, used to refer to another problem in archive. Single argument is the problem name (as written on first line of problem tex file, or as seen in archive table of contents). If refering to the solution, add ``Solution'' to the problem name.
+ \newcommand{\probref}[1]{\ref{prob:#1}}
+ 
+ %Fileref, command to add hyperlink in document to a file in the ``Auxfiles'' Directory. First input is file name with extension, second is text to be displayed. 
+ \newcommand{\fileref}[2]{\href{Auxfiles/#1}{#2}}
+ 
+ %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+  
+  \begin{document}
+  
+  \title{2.003 Problem Archive}
+  \author{David Trumper}
+  \date{Last Updated \today}
+  \maketitle
+  
+  %Start next page, start numbering from title page (easier to print pages).
+  \newpage
+  \setcounter{page}{2}
+  \tableofcontents
+  
+  %End of Header
+  %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% 
+ \chapter{Problems} 
+ \topic{1st Order Linear Dynamics}{01-1st-Order-Linear-Dynamics} 
+ \inputproblem{First Order Time Constant}{001-First-Order}{First-Order} 
+ \newpage 
+ \inputproblem{Pinewood Derby 2}{002-Pinewood-Derby-2}{Pinewood-Derby-2} 
+ \newpage 
+ \inputproblem{Pinewood Derby 3}{003-Pinewood-Derby-3}{Pinewood-Derby-3} 
+ \inputscript{car.m}{003-Pinewood-Derby-3} 
+ \inputscript{carvisc.m}{003-Pinewood-Derby-3} 
+ \newpage 
+ \topic{2nd Order Linear Dynamics}{02-2nd-Order-Linear-Dynamics} 
+ \inputproblem{Balloon}{001-Balloon}{Balloon} 
+ \newpage 
+ \inputproblem{Blocked Springs}{002-Blocked-Springs}{Blocked-Springs} 
+ \inputscript{eqpos.m}{002-Blocked-Springs} 
+ \inputscript{pos.m}{002-Blocked-Springs} 
+ \newpage 
+ \inputproblem{Car Suspension}{003-Car-Suspension}{Car-Suspension} 
+ \newpage 
+ \inputproblem{Crashworthiness}{004-Crashworthiness}{Crashworthiness} 
+ \inputscript{eqpos2.m}{004-Crashworthiness} 
+ \inputscript{pos2.m}{004-Crashworthiness} 
+ \newpage 
+ \inputproblem{Force Steps on Individual Mass, Spring and Dashpot}{005-Force-Step}{Force-Step} 
+ \newpage 
+ \inputproblem{Hydraulic Elevator Design}{006-Hydraulic-Elevator}{Hydraulic-Elevator} 
+ \newpage 
+ \inputproblem{Input for Zero Output}{007-Input-Output}{Input-Output} 
+ \newpage 
+ \inputproblem{Modeling Practice}{008-Modeling}{Modeling} 
+ \newpage 
+ \inputproblem{Plate On Springs Damped}{009-Plate-On-Springs-Damped}{Plate-On-Springs-Damped} 
+ \newpage 
+ \inputproblem{Plate On Springs Damped 2}{010-Plate-On-Springs-Damped-2}{Plate-On-Springs-Damped-2} 
+ \newpage 
+ \inputproblem{Plate On Springs Damped 3}{011-Plate-On-Springs-Damped-3}{Plate-On-Springs-Damped-3} 
+ \newpage 
+ \inputproblem{Plate On Springs Damped 4}{012-Plate-On-Springs-Damped-4}{Plate-On-Springs-Damped-4} 
+ \newpage 
+ \inputproblem{Plate On Springs Damped 5}{013-Plate-On-Springs-Damped-5}{Plate-On-Springs-Damped-5} 
+ \newpage 
+ \inputproblem{Plate On Springs Damped 6}{014-Plate-On-Springs-Damped-6}{Plate-On-Springs-Damped-6} 
+ \newpage 
+ \inputproblem{Second Order Responses}{015-Second-Order}{Second-Order} 
+ \newpage 
+ \inputproblem{Second Order Derivation}{016-Second-Order-Derivation}{Second-Order-Derivation} 
+ \newpage 
+ \inputproblem{Second Order Derivation Continued}{017-Second-Order-Derivation-2}{Second-Order-Derivation-2} 
+ \newpage 
+ \inputproblem{Shipping Crate}{018-Shipping-Crate}{Shipping-Crate} 
+ \newpage 
+ \inputproblem{Shipping Crate 2}{019-Shipping-Crate-2}{Shipping-Crate-2} 
+ \newpage 
+ \inputproblem{Truck Shocks}{020-Truck-Shocks}{Truck-Shocks} 
+ \newpage 
+ \inputproblem{Car Suspension 2}{021-Car-Suspension-2}{Car-Suspension-2} 
+ \newpage 
+ \topic{1st Order Rotational Dynamics}{03-1st-Order-Rotational-Dynamics} 
+ \inputproblem{CD Player}{001-CD-Player}{CD-Player} 
+ \newpage 
+ \inputproblem{Rotating Damped}{002-Rotating-Damped}{Rotating-Damped} 
+ \newpage 
+ \inputproblem{Disk Drive}{003-disk-drive}{disk-drive} 
+ \newpage 
+ \inputproblem{Homogenous and Particular Solutions}{004-homogenous}{homogenous} 
+ \newpage 
+ \topic{2nd Order Rotational Dynamics}{04-2nd-Order-Rotational-Dynamics} 
+ \topic{1st Order LR and RC Circuits}{05-1st-Order-LR-and-RC-Circuits} 
+ \inputproblem{Camera Flash Circuit}{001-Camera-Flash}{Camera-Flash} 
+ \newpage 
+ \inputproblem{Batteries and Capacitors}{002-battery}{battery} 
+ \newpage 
+ \inputproblem{Thermal Block Question}{003-thermal-block}{thermal-block} 
+ \newpage 
+ \topic{2nd Order LRC Circuits}{06-2nd-Order-LRC-Circuits} 
+ \topic{Mass Spring Systems}{07-Mass-Spring-Systems} 
+ \inputproblem{Bungee Jumper}{001-Bungee-Jumper}{Bungee-Jumper} 
+ \newpage 
+ \inputproblem{Garage Door}{002-Garage-Door}{Garage-Door} 
+ \newpage 
+ \inputproblem{Plate On Springs}{003-Plate-On-Springs}{Plate-On-Springs} 
+ \newpage 
+ \inputproblem{Plate On Springs 2}{004-Plate-On-Springs-2}{Plate-On-Springs-2} 
+ \newpage 
+ \topic{Op Amps}{08-Op-Amps} 
+ \inputproblem{Opamp Arithmetic}{001-Opamp-Arithmetic}{Opamp-Arithmetic} 
+ \newpage 
+ \inputproblem{Opamp Transfer Function}{002-Opamp-Transfer-Function}{Opamp-Transfer-Function} 
+ \newpage 
+ \inputproblem{Op-Amp Differentiator}{003-Op-Amp-Diff}{Op-Amp-Diff} 
+ \newpage 
+ \inputproblem{Op-Amp Proportional plus Integral Controller}{004-Op-Amp-PI}{Op-Amp-PI} 
+ \newpage 
+ \inputproblem{Op-Amp Circuit Design 1}{005-Op-Amp-Circuit-Design-1}{Op-Amp-Circuit-Design-1} 
+ \newpage 
+ \inputproblem{Op-Amp Circuit Design 2}{006-Op-Amp-Circuit-Design-2}{Op-Amp-Circuit-Design-2} 
+ \newpage 
+ \inputproblem{Op-Amp Differentiator 2}{007-Op-Amp-Diff-2}{Op-Amp-Diff-2} 
+ \newpage 
+ \topic{Frequency Response and Bode Plots}{09-Frequency-Response-and-Bode-Plots} 
+ \inputproblem{CD Player 3}{001-CD-Player-3}{CD-Player-3} 
+ \newpage 
+ \inputproblem{Circuit Bode Plots}{002-Circuit-Bode-Plots}{Circuit-Bode-Plots} 
+ \newpage 
+ \inputproblem{Engine Block Vibration}{003-Engine-Block-Vibration}{Engine-Block-Vibration} 
+ \newpage 
+ \inputproblem{Engine Block Vibration 2}{004-Engine-Block-Vibration-2}{Engine-Block-Vibration-2} 
+ \newpage 
+ \inputproblem{Engine Block Vibration 3}{005-Engine-Block-Vibration-3}{Engine-Block-Vibration-3} 
+ \newpage 
+ \topic{Transfer Functions and Laplace Transforms}{10-Transfer-Functions-and-Laplace-Transforms} 
+ \inputproblem{First Order Zeros}{001-First-Order-Zeros}{First-Order-Zeros} 
+ \newpage 
+ \inputproblem{Laplace Practice}{002-Laplace}{Laplace} 
+ \newpage 
+ \inputproblem{Pole-Zero Plots}{003-Pole-Zero-Plots}{Pole-Zero-Plots} 
+ \newpage 
+ \inputproblem{Rise and Settling Times}{004-Rise-Settle}{Rise-Settle} 
+ \newpage 
+ \inputproblem{Leadscrew with Translating Stage}{005-Stage-Leadscrew}{Stage-Leadscrew} 
+ \newpage 
+ \inputproblem{Step-Zero}{006-Step-Zero}{Step-Zero} 
+ \newpage 
+ \inputproblem{Laplace to Time}{007-laplace-to-time}{laplace-to-time} 
+ \newpage 
+ \inputproblem{Time to Laplace}{008-time-to-laplace}{time-to-laplace} 
+ \newpage 
+ \topic{Feedback Control}{11-Feedback-Control} 
+ \inputproblem{CD Player 2}{001-CD-Player-2}{CD-Player-2} 
+ \newpage 
+ \inputproblem{Locked Load}{002-Locked-Load}{Locked-Load} 
+ \newpage 
+ \inputproblem{Third Order}{003-Third-Order}{Third-Order} 
+ \newpage 
+ \topic{Unsorted Problems}{12-Unsorted-Problems} 
+ \inputproblem{Elevator Model}{001-Elevator-Model}{Elevator-Model} 
+ \newpage 
+ \inputproblem{Engine Vibration}{002-Engine-Vibration}{Engine-Vibration} 
+ \newpage 
+ \inputproblem{Mousetrap Dynamics}{003-Mousetrap}{Mousetrap} 
+ \newpage 
+ \inputproblem{Mousetrap Dynamics 2}{004-Mousetrap-2}{Mousetrap-2} 
+ \newpage 
+ \inputproblem{Mousetrap Dynamics 3}{005-Mousetrap-3}{Mousetrap-3} 
+ \newpage 
+ \inputproblem{Mousetrap Dynamics 4}{006-Mousetrap-4}{Mousetrap-4} 
+ \newpage 
+ \inputproblem{Pinewood Derby}{007-Pinewood-Derby}{Pinewood-Derby} 
+ \newpage 
+ \inputproblem{Pinewood Derby 4}{008-Pinewood-Derby-4}{Pinewood-Derby-4} 
+ \newpage 
+ \inputproblem{Pinewood Derby 5}{009-Pinewood-Derby-5}{Pinewood-Derby-5} 
+ \newpage 
+ \inputproblem{Propeller Shaft Vibration}{010-Propeller-Shaft-Vibration}{Propeller-Shaft-Vibration} 
+ \newpage 
+ \inputproblem{Sliding Damped}{011-Sliding-Damped}{Sliding-Damped} 
+ \newpage 
+ \inputproblem{Matlab Spirograph}{012-Spirograph}{Spirograph} 
+ \inputscript{spirograph.m}{012-Spirograph} 
+ \newpage 
+ \inputproblem{Equivalent Mass And Inertia}{013-Equivalent-Mass-And-Inertia}{Equivalent-Mass-And-Inertia} 
+ \newpage 
+ \inputproblem{Packing Crate}{014-Packing-Crate}{Packing-Crate} 
+ \newpage 
+ \inputproblem{Circuit Response}{015-Circuit-Response}{Circuit-Response} 
+ \newpage 
+ \inputproblem{LRC Circuit}{016-LRC-Circuit}{LRC-Circuit} 
+ \newpage 
+ \inputproblem{Rotational Fluid System}{017-Rotational-Fluid-System}{Rotational-Fluid-System} 
+ \newpage 
+ \inputproblem{Toy Flywheel}{018-Toy-Flywheel}{Toy-Flywheel} 
+ \newpage 
+ \inputproblem{Structure of Higher Order System Solutions}{019-structure-higher}{structure-higher} 
+ \newpage 
+ \inputproblem{Mass Pulley System}{020-mass-and-pulley}{mass-and-pulley} 
+ \newpage 
+ \inputproblem{LRC Circuit 2}{021-LRC-Circuit-2}{LRC-Circuit-2} 
+ \newpage 
+ \inputproblem{Spring Mass System}{022-spring-mass-system}{spring-mass-system} 
+ \newpage 
+ \inputproblem{Structure of Higher Order System Solutions}{023-structure-higher}{structure-higher} 
+ \newpage 
+ \inputproblem{Compound Mass Spring Damper System}{024-massspringdampers}{massspringdampers} 
+ \newpage 
+ \inputproblem{The Hot Copper Block}{025-thermalblock}{thermalblock} 
+ \newpage 
+ \inputproblem{The Hot Copper Block 2}{026-thermalblock2}{thermalblock2} 
+ \newpage 
+ \inputproblem{Compound Mass Spring Damper System 2}{027-msd2}{msd2} 
+ \newpage 
+ \inputproblem{Fluid Leak}{028-fluid-leak}{fluid-leak} 
+ \newpage 
+ \inputproblem{LR Circuit Step}{029-circuitstep}{circuitstep} 
+ \newpage 
+ \inputproblem{DC Motors}{030-DC-Motors}{DC-Motors} 
+ \newpage 
+ \inputproblem{Gear Train}{031-Gear-Train}{Gear-Train} 
+ \newpage 
+ \inputproblem{Non-Ideal Transformer}{032-Non-Ideal-Transformer}{Non-Ideal-Transformer} 
+ \newpage 
+ \inputproblem{Transfer Function}{033-Transfer-Function}{Transfer-Function} 
+ \newpage 
+ \inputproblem{Where'd the water go?}{034-shower}{shower} 
+ \newpage 
+ \inputproblem{Transistor on heat sink}{035-transistor}{transistor} 
+ \newpage 
+ \topic{Differential Equations}{13-Differential-Equations} 
+ \inputproblem{Differential Equations 1}{001-diff-eq-1}{diff-eq-1} 
+ \newpage 
+ \inputproblem{Differential Equations 2}{002-diff-eq-2}{diff-eq-2} 
+ \newpage 
+ \inputproblem{Differential Equations 3}{003-diff-eq-3}{diff-eq-3} 
+ \newpage 
+ \inputproblem{Euler's Theorem 1}{004-euler-theorem-1}{euler-theorem-1} 
+ \newpage 
+ \inputproblem{Euler's Theorem 2}{005-euler-theorem-2}{euler-theorem-2} 
+ \newpage 
+ \inputproblem{Mechanical Elements}{006-mechanical-elements}{mechanical-elements} 
+ \newpage 
+ \inputproblem{Developing Differential Equations}{007-developing-diffeq}{developing-diffeq} 
+ \newpage 
+ \inputproblem{Zero Input Response}{008-zir}{zir} 
+ \newpage 
+ \inputproblem{Zero Step Response}{009-zsr}{zsr} 
+ \newpage 
+ \inputproblem{Zero Step Response 2}{010-zsr-2}{zsr-2} 
+ \newpage 
+ \chapter{Solutions} 
+ \topic{1st Order Linear Dynamics}{01-1st-Order-Linear-Dynamics} 
+ \inputnosolution{First Order Time Constant}{001-First-Order} 
+ \newpage 
+ \inputsolution{Pinewood Derby 2}{002-Pinewood-Derby-2}{Pinewood-Derby-2-Solution} 
+ \newpage 
+ \inputsolution{Pinewood Derby 3}{003-Pinewood-Derby-3}{Pinewood-Derby-3-Solution} 
+ \inputscript{carsol.m}{003-Pinewood-Derby-3} 
+ \inputscript{carviscsol.m}{003-Pinewood-Derby-3} 
+ \newpage 
+ \topic{2nd Order Linear Dynamics}{02-2nd-Order-Linear-Dynamics} 
+ \inputsolution{Balloon}{001-Balloon}{Balloon-Solution} 
+ \newpage 
+ \inputsolution{Blocked Springs}{002-Blocked-Springs}{Blocked-Springs-Solution} 
+ \inputscript{blockedspringssol.m}{002-Blocked-Springs} 
+ \inputscript{Eqblockedspringssol.m}{002-Blocked-Springs} 
+ \newpage 
+ \inputsolution{Car Suspension}{003-Car-Suspension}{Car-Suspension-Solution} 
+ \newpage 
+ \inputsolution{Crashworthiness}{004-Crashworthiness}{Crashworthiness-Solution} 
+ \inputscript{crashworthinesssol.m}{004-Crashworthiness} 
+ \inputscript{Eqcrashworthinesssol.m}{004-Crashworthiness} 
+ \newpage 
+ \inputsolution{Force Steps on Individual Mass, Spring and Dashpot}{005-Force-Step}{Force-Step-Solution} 
+ \newpage 
+ \inputsolution{Hydraulic Elevator Design}{006-Hydraulic-Elevator}{Hydraulic-Elevator-Solution} 
+ \newpage 
+ \inputnosolution{Input for Zero Output}{007-Input-Output} 
+ \newpage 
+ \inputnosolution{Modeling Practice}{008-Modeling} 
+ \newpage 
+ \inputsolution{Plate On Springs Damped}{009-Plate-On-Springs-Damped}{Plate-On-Springs-Damped-Solution} 
+ \newpage 
+ \inputsolution{Plate On Springs Damped 2}{010-Plate-On-Springs-Damped-2}{Plate-On-Springs-Damped-2-Solution} 
+ \newpage 
+ \inputsolution{Plate On Springs Damped 3}{011-Plate-On-Springs-Damped-3}{Plate-On-Springs-Damped-3-Solution} 
+ \newpage 
+ \inputsolution{Plate On Springs Damped 4}{012-Plate-On-Springs-Damped-4}{Plate-On-Springs-Damped-4-Solution} 
+ \newpage 
+ \inputsolution{Plate On Springs Damped 5}{013-Plate-On-Springs-Damped-5}{Plate-On-Springs-Damped-5-Solution} 
+ \newpage 
+ \inputsolution{Plate On Springs Damped 6}{014-Plate-On-Springs-Damped-6}{Plate-On-Springs-Damped-6-Solution} 
+ \inputscript{eqpossol.m}{014-Plate-On-Springs-Damped-6} 
+ \inputscript{possol.m}{014-Plate-On-Springs-Damped-6} 
+ \newpage 
+ \inputsolution{Second Order Responses}{015-Second-Order}{Second-Order-Solution} 
+ \newpage 
+ \inputnosolution{Second Order Derivation}{016-Second-Order-Derivation} 
+ \newpage 
+ \inputnosolution{Second Order Derivation Continued}{017-Second-Order-Derivation-2} 
+ \newpage 
+ \inputsolution{Shipping Crate}{018-Shipping-Crate}{Shipping-Crate-Solution} 
+ \newpage 
+ \inputsolution{Shipping Crate 2}{019-Shipping-Crate-2}{Shipping-Crate-2-Solution} 
+ \newpage 
+ \inputsolution{Truck Shocks}{020-Truck-Shocks}{Truck-Shocks-Solution} 
+ \newpage 
+ \inputsolution{Car Suspension 2}{021-Car-Suspension-2}{Car-Suspension-2-Solution} 
+ \inputscript{carsuspension2sol.m}{021-Car-Suspension-2} 
+ \newpage 
+ \topic{1st Order Rotational Dynamics}{03-1st-Order-Rotational-Dynamics} 
+ \inputsolution{CD Player}{001-CD-Player}{CD-Player-Solution} 
+ \newpage 
+ \inputsolution{Rotating Damped}{002-Rotating-Damped}{Rotating-Damped-Solution} 
+ \newpage 
+ \inputsolution{Disk Drive}{003-disk-drive}{disk-drive-Solution} 
+ \newpage 
+ \inputsolution{Homogenous and Particular Solutions}{004-homogenous}{homogenous-Solution} 
+ \newpage 
+ \topic{2nd Order Rotational Dynamics}{04-2nd-Order-Rotational-Dynamics} 
+ \topic{1st Order LR and RC Circuits}{05-1st-Order-LR-and-RC-Circuits} 
+ \inputnosolution{Camera Flash Circuit}{001-Camera-Flash} 
+ \newpage 
+ \inputsolution{Batteries and Capacitors}{002-battery}{battery-Solution} 
+ \newpage 
+ \inputsolution{Thermal Block Question}{003-thermal-block}{thermal-block-Solution} 
+ \newpage 
+ \topic{2nd Order LRC Circuits}{06-2nd-Order-LRC-Circuits} 
+ \topic{Mass Spring Systems}{07-Mass-Spring-Systems} 
+ \inputsolution{Bungee Jumper}{001-Bungee-Jumper}{Bungee-Jumper-Solution} 
+ \newpage 
+ \inputsolution{Garage Door}{002-Garage-Door}{Garage-Door-Solution} 
+ \newpage 
+ \inputsolution{Plate On Springs}{003-Plate-On-Springs}{Plate-On-Springs-Solution} 
+ \newpage 
+ \inputsolution{Plate On Springs 2}{004-Plate-On-Springs-2}{Plate-On-Springs-2-Solution} 
+ \newpage 
+ \topic{Op Amps}{08-Op-Amps} 
+ \inputnosolution{Opamp Arithmetic}{001-Opamp-Arithmetic} 
+ \newpage 
+ \inputnosolution{Opamp Transfer Function}{002-Opamp-Transfer-Function} 
+ \newpage 
+ \inputsolution{Op-Amp Differentiator}{003-Op-Amp-Diff}{Op-Amp-Diff-Solution} 
+ \newpage 
+ \inputsolution{Op-Amp Proportional plus Integral Controller}{004-Op-Amp-PI}{Op-Amp-PI-Solution} 
+ \newpage 
+ \inputsolution{Op-Amp Circuit Design 1}{005-Op-Amp-Circuit-Design-1}{Op-Amp-Circuit-Design-1-Solution} 
+ \newpage 
+ \inputsolution{Op-Amp Circuit Design 2}{006-Op-Amp-Circuit-Design-2}{Op-Amp-Circuit-Design-2-Solution} 
+ \newpage 
+ \inputsolution{Op-Amp Differentiator 2}{007-Op-Amp-Diff-2}{Op-Amp-Diff-2-Solution} 
+ \newpage 
+ \topic{Frequency Response and Bode Plots}{09-Frequency-Response-and-Bode-Plots} 
+ \inputsolution{CD Player 3}{001-CD-Player-3}{CD-Player-3-Solution} 
+ \newpage 
+ \inputnosolution{Circuit Bode Plots}{002-Circuit-Bode-Plots} 
+ \newpage 
+ \inputsolution{Engine Block Vibration}{003-Engine-Block-Vibration}{Engine-Block-Vibration-Solution} 
+ \inputscript{enginebodesol.m}{003-Engine-Block-Vibration} 
+ \newpage 
+ \inputsolution{Engine Block Vibration 2}{004-Engine-Block-Vibration-2}{Engine-Block-Vibration-2-Solution} 
+ \inputscript{enginevibration2sol.m}{004-Engine-Block-Vibration-2} 
+ \newpage 
+ \inputsolution{Engine Block Vibration 3}{005-Engine-Block-Vibration-3}{Engine-Block-Vibration-3-Solution} 
+ \inputscript{engstartsol.m}{005-Engine-Block-Vibration-3} 
+ \inputscript{EqEngStartsol.m}{005-Engine-Block-Vibration-3} 
+ \newpage 
+ \topic{Transfer Functions and Laplace Transforms}{10-Transfer-Functions-and-Laplace-Transforms} 
+ \inputsolution{First Order Zeros}{001-First-Order-Zeros}{First-Order-Zeros-Solution} 
+ \newpage 
+ \inputsolution{Laplace Practice}{002-Laplace}{Laplace-Solution} 
+ \newpage 
+ \inputnosolution{Pole-Zero Plots}{003-Pole-Zero-Plots} 
+ \newpage 
+ \inputsolution{Rise and Settling Times}{004-Rise-Settle}{Rise-Settle-Solution} 
+ \newpage 
+ \inputnosolution{Leadscrew with Translating Stage}{005-Stage-Leadscrew} 
+ \newpage 
+ \inputsolution{Step-Zero}{006-Step-Zero}{Step-Zero-Solution} 
+ \newpage 
+ \inputsolution{Laplace to Time}{007-laplace-to-time}{laplace-to-time-Solution} 
+ \newpage 
+ \inputsolution{Time to Laplace}{008-time-to-laplace}{time-to-laplace-Solution} 
+ \newpage 
+ \topic{Feedback Control}{11-Feedback-Control} 
+ \inputsolution{CD Player 2}{001-CD-Player-2}{CD-Player-2-Solution} 
+ \inputscript{EqVelFdbksol.m}{001-CD-Player-2} 
+ \inputscript{velfdbksol.m}{001-CD-Player-2} 
+ \newpage 
+ \inputsolution{Locked Load}{002-Locked-Load}{Locked-Load-Solution} 
+ \newpage 
+ \inputsolution{Third Order}{003-Third-Order}{Third-Order-Solution} 
+ \newpage 
+ \topic{Unsorted Problems}{12-Unsorted-Problems} 
+ \inputsolution{Elevator Model}{001-Elevator-Model}{Elevator-Model-Solution} 
+ \newpage 
+ \inputnosolution{Engine Vibration}{002-Engine-Vibration} 
+ \newpage 
+ \inputnosolution{Mousetrap Dynamics}{003-Mousetrap} 
+ \newpage 
+ \inputnosolution{Mousetrap Dynamics 2}{004-Mousetrap-2} 
+ \newpage 
+ \inputnosolution{Mousetrap Dynamics 3}{005-Mousetrap-3} 
+ \newpage 
+ \inputnosolution{Mousetrap Dynamics 4}{006-Mousetrap-4} 
+ \newpage 
+ \inputsolution{Pinewood Derby}{007-Pinewood-Derby}{Pinewood-Derby-Solution} 
+ \newpage 
+ \inputsolution{Pinewood Derby 4}{008-Pinewood-Derby-4}{Pinewood-Derby-4-Solution} 
+ \newpage 
+ \inputsolution{Pinewood Derby 5}{009-Pinewood-Derby-5}{Pinewood-Derby-5-Solution} 
+ \inputscript{car2sol.m}{009-Pinewood-Derby-5} 
+ \inputscript{cardragsol.m}{009-Pinewood-Derby-5} 
+ \newpage 
+ \inputsolution{Propeller Shaft Vibration}{010-Propeller-Shaft-Vibration}{Propeller-Shaft-Vibration-Solution} 
+ \newpage 
+ \inputsolution{Sliding Damped}{011-Sliding-Damped}{Sliding-Damped-Solution} 
+ \inputscript{slidingsol.m}{011-Sliding-Damped} 
+ \newpage 
+ \inputsolution{Matlab Spirograph}{012-Spirograph}{Spirograph-Solution} 
+ \inputscript{spirographsol.m}{012-Spirograph} 
+ \inputscript{spisol.m}{012-Spirograph} 
+ \newpage 
+ \inputsolution{Equivalent Mass And Inertia}{013-Equivalent-Mass-And-Inertia}{Equivalent-Mass-And-Inertia-Solution} 
+ \newpage 
+ \inputsolution{Packing Crate}{014-Packing-Crate}{Packing-Crate-Solution} 
+ \newpage 
+ \inputsolution{Circuit Response}{015-Circuit-Response}{Circuit-Response-Solution} 
+ \newpage 
+ \inputsolution{LRC Circuit}{016-LRC-Circuit}{LRC-Circuit-Solution} 
+ \newpage 
+ \inputsolution{Rotational Fluid System}{017-Rotational-Fluid-System}{Rotational-Fluid-System-Solution} 
+ \newpage 
+ \inputsolution{Toy Flywheel}{018-Toy-Flywheel}{Toy-Flywheel-Solution} 
+ \newpage 
+ \inputnosolution{Structure of Higher Order System Solutions}{019-structure-higher} 
+ \newpage 
+ \inputnosolution{Mass Pulley System}{020-mass-and-pulley} 
+ \newpage 
+ \inputsolution{LRC Circuit 2}{021-LRC-Circuit-2}{LRC-Circuit-2-Solution} 
+ \newpage 
+ \inputsolution{Spring Mass System}{022-spring-mass-system}{spring-mass-system-Solution} 
+ \inputscript{springmasssol.m}{022-spring-mass-system} 
+ \newpage 
+ \inputsolution{Structure of Higher Order System Solutions}{023-structure-higher}{structure-higher-Solution} 
+ \inputscript{structurehighersol.m}{023-structure-higher} 
+ \newpage 
+ \inputsolution{Compound Mass Spring Damper System}{024-massspringdampers}{massspringdampers-Solution} 
+ \inputscript{msdsol.m}{024-massspringdampers} 
+ \newpage 
+ \inputsolution{The Hot Copper Block}{025-thermalblock}{thermalblock-Solution} 
+ \inputscript{thermalblocksol.m}{025-thermalblock} 
+ \newpage 
+ \inputsolution{The Hot Copper Block 2}{026-thermalblock2}{thermalblock2-Solution} 
+ \inputscript{thermalblock2sol.m}{026-thermalblock2} 
+ \newpage 
+ \inputsolution{Compound Mass Spring Damper System 2}{027-msd2}{msd2-Solution} 
+ \newpage 
+ \inputnosolution{Fluid Leak}{028-fluid-leak} 
+ \newpage 
+ \inputsolution{LR Circuit Step}{029-circuitstep}{circuitstep-Solution} 
+ \newpage 
+ \inputsolution{DC Motors}{030-DC-Motors}{DC-Motors-Solution} 
+ \newpage 
+ \inputsolution{Gear Train}{031-Gear-Train}{Gear-Train-Solution} 
+ \newpage 
+ \inputsolution{Non-Ideal Transformer}{032-Non-Ideal-Transformer}{Non-Ideal-Transformer-Solution} 
+ \newpage 
+ \inputsolution{Transfer Function}{033-Transfer-Function}{Transfer-Function-Solution} 
+ \inputscript{tfsol.m}{033-Transfer-Function} 
+ \newpage 
+ \inputsolution{Where'd the water go?}{034-shower}{shower-Solution} 
+ \inputscript{showersol.m}{034-shower} 
+ \newpage 
+ \inputsolution{Transistor on heat sink}{035-transistor}{transistor-Solution} 
+ \inputscript{transistorsol.m}{035-transistor} 
+ \newpage 
+ \topic{Differential Equations}{13-Differential-Equations} 
+ \inputsolution{Differential Equations 1}{001-diff-eq-1}{diff-eq-1-Solution} 
+ \inputscript{diffplot1sol.m}{001-diff-eq-1} 
+ \newpage 
+ \inputsolution{Differential Equations 2}{002-diff-eq-2}{diff-eq-2-Solution} 
+ \inputscript{diff2sol.m}{002-diff-eq-2} 
+ \newpage 
+ \inputsolution{Differential Equations 3}{003-diff-eq-3}{diff-eq-3-Solution} 
+ \inputscript{diff3sol.m}{003-diff-eq-3} 
+ \newpage 
+ \inputsolution{Euler's Theorem 1}{004-euler-theorem-1}{euler-theorem-1-Solution} 
+ \inputscript{euler1sol.m}{004-euler-theorem-1} 
+ \newpage 
+ \inputsolution{Euler's Theorem 2}{005-euler-theorem-2}{euler-theorem-2-Solution} 
+ \newpage 
+ \inputsolution{Mechanical Elements}{006-mechanical-elements}{mechanical-elements-Solution} 
+ \newpage 
+ \inputsolution{Developing Differential Equations}{007-developing-diffeq}{developing-diffeq-Solution} 
+ \newpage 
+ \inputsolution{Zero Input Response}{008-zir}{zir-Solution} 
+ \newpage 
+ \inputsolution{Zero Step Response}{009-zsr}{zsr-Solution} 
+ \newpage 
+ \inputsolution{Zero Step Response 2}{010-zsr-2}{zsr-2-Solution} 
+ \inputscript{zsrsol.m}{010-zsr-2} 
+ \newpage 
+ \end{document}
