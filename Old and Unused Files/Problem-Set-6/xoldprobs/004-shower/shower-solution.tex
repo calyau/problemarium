@@ -1,0 +1,35 @@
+\begin{itemize}
+\item[(a)]Use the parameters $R= 1.5 \cdot 10^9$ [Pa sec/m$^3$], and $L = 7 \cdot 10^6$ [Pa sec$^2$/m$^3$]. Begin by sketching the equivalent circuit diagram as shown below.
+\psetfigure{showercir}{width=4in}{Shower equivalent circuit}
+$q_n$ is the water flow through the shower nozzle. We need a differential equation in terms of the nozzle flow. Note that the capacitance in this circuit can be negleted as it is effectively short-circuited by the shower nozzle. Write out the loop equation for this circuit:
+\begin{align*}
+P_s(t) = P_R + P_L
+\end{align*}
+Use the constitutive relationships for the fluidic resistor and fluid inertance:
+\begin{align*}
+P_R &= q_RR\\
+P_L &= L \frac{dq_L}{dt}
+\end{align*}
+note that $q_R = q_L = q_n$. Subsitute these equations back into the loop equation:
+\begin{align*}
+P_s(t) &= q_RR + L \frac{dq_L}{dt}\\
+\frac{1}{R}P_s(t) &= q_R + \frac{L}{R} \frac{dq_L}{dt}
+\end{align*}
+the solution to this standard first order differential equation takes the form
+\begin{align*}
+q_n(t) = Ae^{-t/\tau} + B \textrm{ where } \tau = \frac{L}{R}
+\end{align*}
+Our inital condition is that $P_s(0) = 3 \cdot 10^5$ [Pa]. Plugging this into our differential equation gives
+\begin{align*}
+q_n(0) = \frac{3 \cdot 10^5}{1.5 \cdot 10^9} = 2 \cdot 10^{-4} \textrm{ [m}^3\textrm{/sec]}
+\end{align*}
+also, the final condition must be that $q_n{\infty} = 0$. Plugging this into the solution to the differential equation gives $A= 2 \cdot 10^{-4}$ and $B=0$. The final solution is:
+\begin{align*}
+q_n(t) = 2 \cdot 10^{-4} e^{-t/.004667}
+\end{align*}
+The flow will fall to below 1\% of its inital value after 5$\tau$. This is approximately .023 [s]. The sketch of the shower flow transient is shown in Figure \ref{fig:showerplot1}.
+\psetfigure{showerplot1}{width=4in}{Shower flow transient}
+Because the shower nozzle is modelled as a switch, there is no pressure drop across the nozzle and therefore the pressure at the nozzle is atmospheric pressure, and this remains constant. The sketch of this plot is shown Figure \ref{fig:showerplot2}.
+\psetfigure{showerplot2}{width=4in}{Shower pressure transient}
+\item[(b)-(d)]Don't worry, nothing to answer here.
+\end{itemize}
