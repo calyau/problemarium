@@ -1,0 +1,19 @@
+%Resistive Ladder
+The circuit shown below is an example of an $R$-$2R$ ladder network; the one shown has three stages followed by the termination resistor $2R$ connected across terminals $BB'$. \\
+
+\psetfigure{ladder1}{width=6in}{Resistive Ladder}
+
+Such a ladder circuit is commonly used in digital-to-analog (D/A) converter circuits in order to set up a binary-weighted set of voltages or currents. 
+\begin{itemize}
+\item[(a)]
+For this circuit, calculate the equivalent resistance as seen at the terminals $A-A'$. The way to do this is to start from the right hand end of the ladder and collapse the two resistors in parallel into a single resistor. Then this can be added in series with the resistor in the previous stage, and so on until a single resistance is left.
+
+\item[(b)]
+Calculate the voltages $v_1$, $v_2$, and $v_3$ in terms of the input voltage~$V_{in}$. You should be able to do this most easily by working out from the left-hand end of the circuit which has been collapsed into equivalent resistances. So start with calculating $v_1$ with the ladder collapsed so only that node is present. Then expand into the next stage, and so on.
+
+\item[(c)]
+In Figure~\figref{ladder2}, the termination resistor at $B-B'$ has been removed and replaced with another 3-stage ladder. You should be able to argue that the voltages $v_1$, $v_2$, and $v_3$ are unaffected by this change, and thus are the same as you calculated in part (b) above. Explain why this is so.
+With this insight, what are the values of voltages $v_4$, $v_5$, and $v_6$? You should be able to answer this with essentially no new calculations. Can you see how a binary-weighted set of voltages of any desired length can be produced by such a ladder circuit?\\
+\psetfigure{ladder2}{width=6in}{Extended Resistive Ladder}
+
+\end{itemize}
