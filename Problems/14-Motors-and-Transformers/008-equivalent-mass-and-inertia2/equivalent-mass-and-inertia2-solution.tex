@@ -1,0 +1,45 @@
+%Equivalent Mass and Inertia
+
+\begin{itemize}
+    \item[(a)] This problem is a little tricky. To solve it correctly
+you need to replace the mass with an equivalent force ($f_m$) as
+shown in the figure.
+\fig{p1a}{width=1.75in}{Free Body Diagram for 1-a}
+\begin{eqnarray*}
+f_m&=&m\dot{v}'\\
+\frac{v}{a}&=&-\frac{v'}{b}\\
+v'&=&-\frac{a}{b}v\\
+f_m&=&-m\frac{a}{b}\dot{v}\\
+af&=&-bf_m\\
+f&=&m\frac{a^2}{b^2}\dot{v}\\
+m_{eq}&=&m\frac{a^2}{b^2}
+\end{eqnarray*}
+    \item[(b)] This problem should be solved using a
+free-body diagram. You should note that all of the masses travel
+at the same velocity, thus you only need a free body diagrams for
+one wheel
+and the combined masses.
+\fig{p1b}{width=3.0in}{Free Body Diagram for 1-b}
+Note the force $f_j$, this force is not a friction force, although
+it is created by the friction between the tire and road surface,
+it is the force required to accelerate the rotational inertia of
+the wheel. From the figure,
+\begin{eqnarray*}
+\mbox{On the cart }\Sigma F&=&(M+4m)\ddot{x}=f-4f_j\\
+\mbox{On one wheel }\Sigma T&=&J\dot{\omega}=f_jr\\
+\mbox{No slip means
+}v&=&\dot{x}=r\omega\Rightarrow\:\dot{\omega}=\frac{\ddot{x}}{r}\\
+f_j&=&\frac{J}{r^2}\ddot{x}\\
+\left(M+4m+4\frac{J}{r^2}\right)\ddot{x}&=&f\\
+M_{eq}&=&M+4m+4\frac{J}{r^2}
+\end{eqnarray*}
+    \item[(c)] Once again you should be solving this problem using free
+body diagrams. Note that the first pulley does not have any
+inertia.  From the FBD,
+\begin{eqnarray*}
+\mbox{Pulley \#1 }\Sigma T&=&0=r1(f_1-f_2)+T\\
+\mbox{Pulley \#2 }\Sigma T&=&J\dot{\omega '}
+\end{eqnarray*}
+\fig{p1c}{width=3.0in}{Free Body Diagram for 1-c}
+
+\end{itemize} 
