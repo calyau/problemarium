@@ -1,0 +1,37 @@
+%Rooftop Antenna
+
+(The following problem is adapted from Roberge, J.K., {\em Operational Amplifiers}, Wiley and Sons, 1975, problem P2.9.)
+A negative-feedback system used to rotate a rooftop antenna is shown in Figure~\figref{antenna}(a). The total inertia of the output member (antenna, motor armature, and potentiometer wiper) is $2 \rm kg$-m$^2$. The motor can be modeled as a resistor in series with a speed-dependent voltage generator as shown in Figure~\figref{antenna}(b).\\
+
+\fig{antenna}{width=5in}{Antenna Diagram}
+
+The torque provided by the motor that accelerates the total output-member inertia is 10~Nm per ampere of motor current~$I_a$. The polarity of the motor dependent generator is such that it tends to reduce the value of~$I_a$ as the motor speed increases. The scale factor is such that~$I_a$ becomes zero for a motor shaft velocity equal to~$V_m/10$~rad/sec.\\
+
+({\bf Note:} There are a number of repeated analyses in this problem. You will want to use Matlab to automate these. The problem shows some of the key tradeoffs associated with feedback control, so please do think carefully about what you observe as the controller gain is changed through the values 10, 100, and 1000.)
+
+\begin{itemize}
+\item[(a)]
+Draw a block diagram that relates $\theta_o$ to $\theta_i$. You may include as many intermediate variables as you wish, but be sure to include $V_m$ and~$I_a$ in your block diagram. 
+Calculate the transfer function~$\theta_o/\theta_i$.
+
+Also include in your block diagram a torque disturbance~$T_d$ applied to the antenna shaft. For instance, this torque disturbance might represent the effect of wind on the antenna. Calculate the transfer function~$\theta_o/T_d$ which represents the response to such a disturbance.
+
+\item[(b)]
+Plot the system poles in the $s$-plane.
+Calculate the response in~$\theta_o$ to a 1~rad step input~$\theta_i$. Plot this response showing relevant time scales.
+
+\item[(c)]
+Generate the Bode plot for $\theta_o/\theta_i$. 
+
+\item[(d)]
+ Calculate  the unit step response and Bode plots for the disturbance transfer function~$\theta_o/T_d$.
+
+\item[(e)]
+Calculate the transfer function of the negative of the loop transmission for this feedback loop. Plot a Bode plot for this transfer function. What are the crossover frequency and phase margin for this loop? (These terms have been discussed in lecture.)
+
+\item[(f)]
+Now change the gain of the differential amplifier in the loop from 10 to 100. (This will increase the loop  transmission magnitude by a factor of 10.) Repeat parts (b), (c), (d), and (e) with this new value of loop gain. Comment on the effect of this larger loop gain on the system closed-loop dynamics exhibited in the speed and damping of the step response, Bode plots, command following ability, and the ability to reject a disturbance torque. How do the poles move as the gain is increased?
+
+\item[(g)]
+Repeat the analysis of part (f) for an amplifier gain of 1000.
+\end{itemize}
