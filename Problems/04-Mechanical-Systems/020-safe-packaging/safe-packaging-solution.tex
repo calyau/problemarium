@@ -1,0 +1,34 @@
+%Safe Packaging
+
+The first two figures for this problem are completely irrelevant
+to the actual solution, they are only there to show the thought
+process you would go through if you were solving this problem on
+your own.
+\fig{p2}{width=1.5in}{Free Body Diagram of instrument.}
+\begin{itemize}
+\item[(a)] From the FDB,
+\begin{eqnarray*}
+\Sigma F&=&m_1\ddot{x}=f_g-f_k-f_b\\
+\mbox{Where } f_g&=&m_1g\\
+f_k&=&kx\\
+f_b&=&b\dot{x}\\
+m_1\ddot{x}&=&m_1g-b\dot{x}-kx\\
+\ddot(x)+\frac{b}{m_1}\dot{x}+\frac{k}{m_1}x&=&g\\
+\mbox{with }x_0&=&0,\:\dot{x}_0=v_0
+\end{eqnarray*}
+\item[(b)] For the system to oscillate $\zeta$ must be less than 1.
+\begin{eqnarray*}
+\omega_n^2&=&\sqrt{\frac{k}{m}}\\
+2\zeta\omega_n&=&\frac{b}{m}\\
+\zeta&=&\frac{1}{2}\frac{b}{m}\sqrt{\frac{m}{k}}=\frac{b}{2\sqrt{km}}\\
+\zeta&<&1\\
+b&<&2\sqrt{km}
+\end{eqnarray*}
+\item[(c)] Since this is a pretty straight forward 2nd order system
+we can just add the forced and free responses
+\begin{eqnarray*}
+x(t)&=&x_{free}(t)+x_{forced}(t)\\
+x_{forced}(t)&=&\frac{g}{k}\left[\frac{1}{\sqrt{1-\zeta^2}}e^{-\zeta\omega_nt}\sin{(t\omega_n\sqrt{1-\zeta^2}+\phi)}+1\right]\\
+x_{free}(t)&=&\frac{v_0}{\omega_n\sqrt{1-\zeta^2}}e^{-\zeta\omega_nt}\sin{(t\omega_n\sqrt{1-\zeta^2})}\\
+\end{eqnarray*}
+\end{itemize} 
