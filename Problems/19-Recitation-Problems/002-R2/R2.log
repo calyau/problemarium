@@ -1,0 +1,11 @@
+This is pdfeTeX, Version 3.141592-1.11b-2.1 (MiKTeX 2.4) (preloaded format=latex 2004.7.19)  5 APR 2005 15:20
+entering extended mode
+**R2.tex
+(R2.tex{pdftex.cfg}
+LaTeX2e <2003/12/01>
+Babel <v3.8a> and hyphenation patterns for english, french, german, ngerman, du
+mylang, nohyphenation, loaded.
+! Undefined control sequence.
+l.3 \fig
+        {figR2}{width=3in}{Automobile Suspension Model}
+? 
