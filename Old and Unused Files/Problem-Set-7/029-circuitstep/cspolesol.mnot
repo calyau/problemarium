@@ -1,0 +1,15 @@
+plot(-10000,0,'x')
+line([-20000 5000],[ 0 0])
+line([0 0],[ -5 5])
+axis([-15000 5000 -5 5])
+ylabel('Imaginary Part')
+xlabel('Real Part')
+
+figure(2)
+
+L= 1/9
+r1=1000
+r2=1000/9
+
+sys=tf([r2/(r1+r2)],[L/(r1 + r2) 1])
+step(sys)
