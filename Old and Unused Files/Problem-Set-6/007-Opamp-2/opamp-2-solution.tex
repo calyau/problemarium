@@ -1,0 +1,28 @@
+\begin{itemize}
+\item[(a)]The governing equation for this op-amp is $V_o=a(v_+-v_-)$. We need to find $v_-$ ($v_+=0$) in terms of $V_{i}$ and $V_o$. Sum the currents at node $v_-$, using the impedance of the capacitor.
+\begin{align*}
+\frac{V_i-v_-}{R_i}+\frac{V_o-v_-}{R_f} &= \frac{v_i}{\frac{1}{Cs}}\\
+\frac{V_i}{R_i}+\frac{V_o}{R_f} &= v_-\left(Cs + \frac{1}{R_i}+\frac{1}{R_f}\right)\\
+v_-&=\frac{R_f}{R_iR_fCs + (R_i +R_f)}V_i+\frac{R_i}{R_iR_fCs + (R_i +R_f)}V_o
+\end{align*}
+Using these relationships, it is now possible to draw the system block diagram as shown in Figure \figref{block2}.
+\psetfigure{block2}{width=5in}{System Block Diagram}
+\item[(b)]Let $B(s)=\frac{R_f}{R_iR_fCs + R_i +R_f}$ and $D(s)=\frac{R_i}{R_iR_fCs + R_i +R_f}$. From the block diagram:
+\begin{align*}
+V_o(s) &= a(s)\big(-V_{i}(s)B(s)-V_o(s)D(s)\big)\\
+V_o(s)\left(1+a(s)D(s)\right) &=  -V_{i}(s)a(s)B(s)\\
+\frac{V_o(s)}{V_{i}(s)} &= -\frac{a(s)B(s)}{1+a(s)D(s)}\\
+&=\frac{\frac{-2\pi10^6R_f}{s(R_iR_fCs + R_i +R_f)}}{1+\frac{2\pi10^6R_i}{s(R_iR_fCs + R_i +R_f)}}\\
+&=\frac{-2\pi10^6R_f}{R_iR_fCs^2+(R_i+R_f)s+2\pi10^6R_i}
+\end{align*}
+Using this tranfer function, we find that
+\begin{align*}
+\omega_n &= \frac{1}{\sqrt{\frac{R_fC}{2\pi10^6}}} = 7926.65 \textrm{ [rad/sec]}\\
+\zeta &= \frac{(R_i + R_f)\omega_n}{4\pi10^6R_i} = .00126
+\end{align*}
+The system poles are
+\begin{equation*}
+s_{1,2} = -10 \pm 7926.6i
+\end{equation*}
+\psetfigure{oppoles}{width=4in}{System Poles}
+\end{itemize}
