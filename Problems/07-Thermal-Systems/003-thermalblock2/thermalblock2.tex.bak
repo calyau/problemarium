@@ -1,0 +1,10 @@
+%The Hot Copper Block 2
+
+This problem is a continuation of Problem \probref{The Hot Copper Block 1}. Reconsider the system of Problem \probref{The Hot Copper Block}, but with an electrical heater added to the inside of the copper block. The heater provides an input power $q_{in} = 4$ W. This new system is shown in Figure \figref{tb2fig1}. The system starts at $t=0$ in a rest state with $T_b = T_w = T_a = 25^\circ$C. At $t=0$, the heater is turned on.
+\fig{tb2fig1}{width=4in}{Copper block and water thermal system with heater}
+
+\begin{itemize}
+\item[(a)] Write the governing differential equation in terms of water temperature $T_w$.
+\item[(b)] Solve the differential equation for $T_w(t)$, with the numerical values given in Problem \probref{The Hot Copper Block}.
+\item[(c)] Use MATLAB to plot $T_w(t)$ over both a short and long time interval to show the interesting parts of the graphs. What is the steady-state value of $T_w$? What is the 10\% to 90\% rise time $t_r$? How long does the response take to settle within 1\% of the final value?
+\end{itemize} 
