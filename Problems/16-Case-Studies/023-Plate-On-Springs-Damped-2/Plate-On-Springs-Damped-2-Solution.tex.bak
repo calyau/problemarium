@@ -1,0 +1,25 @@
+\noindent
+The eigenvalues $\lambda$ for the cases handled by 'MassSprgDmpr1.m' ($ 0 < \zeta <1$) are complex
+conjugates of the form
+$$
+\lambda = -\zeta\omega_o + i\omega_d \qquad \mbox{and} \qquad  \lambda = -\zeta\omega_o - i\omega_d
+$$
+The eigenvalues for the case handled by 'MassSprgDmpr2.m' ($\zeta = 1$) are a pair of repeated real roots:
+$\lambda = -\omega_o$ and  $\lambda = -\omega_o$. The eigenvalues for the case handled by 'MassSprgDmpr3.m'
+($1 < \zeta$) are $\lambda_1 = \omega_o(-\zeta +  \sqrt{\zeta^2 -1})$ and $\lambda_2 = \omega_o(-\zeta -
+\sqrt{\zeta^2 -1})$. The values of $\zeta\omega_o$ and $\omega_d$ for the various cases are listed in the
+Tables in Problem \probref{Plate On Springs Damped 1}. The eigenvalues in the upper half of the complex plane for Part (a) are plotted in Fig. \figref{2_003HW_3_2a}. The complex roots for Cases (i) and (ii) have mirror image roots in the lower half-plane.
+
+\fig{2_003HW_3_2a}{width=4in}{Eigenvalues for Part (a)}
+%\begin{figure}[h]  \begin{center}   \includegraphics[scale=0.6,angle=0]{2.003HW_3_2a.eps}           \caption {Eigenvalues for Part (a)}    \end{center}  \end{figure}
+
+\noindent The eigenvalues in the upper half of the complex plane for Part (b) are plotted in Fig. \figref{2_003HW_3_2b}, and the eigenvalues in the upper half of the complex plane for Part (c) are plotted in Fig. \figref{2_003HW_3_2c}.
+
+\fig{2_003HW_3_2b}{width=4in}{Eigenvalues for Part (b)}
+%\begin{figure}[h!]  \begin{center}   \includegraphics[scale=0.6,angle=0]{2.003HW_3_2b.eps}              \caption {Eigenvalues for Part (b)}    \end{center}  \end{figure}
+
+\fig{2_003HW_3_2c}{width=4in}{Eigenvalues for Part (c)}
+%\begin{figure}[h!]  \begin{center}   \includegraphics[scale=0.6,angle=0]{2.003HW_3_2c.eps}              \caption {Eigenvalues for Part (b)}    \end{center}\end{figure}
+\noindent
+It is instructive to compare the responses from Problem \probref{Plate On Springs Damped} with the locations of the eigenvalues for Parts (a)-(c).
+
