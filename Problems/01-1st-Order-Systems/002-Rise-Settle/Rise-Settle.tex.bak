@@ -1,0 +1,3 @@
+%Rise and Settling Times
+
+Consider the first-order system$$\tau \dot{y} + y = u$$driven with a unit step from zero initial conditions. Derive expressions for the 10--90\% rise time~$t_r$ and the settling time~$t_s$, where the settling is to within an error~$\pm \Delta$ from the final value of 1. How many time constants are required in order to settle to within an error of~$\Delta = 10^{-6}$? 
