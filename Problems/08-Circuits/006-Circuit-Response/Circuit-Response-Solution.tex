@@ -1,0 +1,121 @@
+\noindent From Prof. Trumper's handouts and lecture, we know that the
+solution to any differential equation is the sum of the homogenous
+and particular solutions.
+
+\begin{itemize}
+\item[(a)] 
+
+%\begin{figure}[h]
+%\centerline{ \epsfxsize=2.5in \epsfbox{circuit1.eps} }
+%\end{figure}
+
+The differential equation for $i_c$ is
+\begin{eqnarray*}
+RC\frac{di_c}{dt}+i_c&=&C\frac{dv_{in}}{dt}\\
+v_{in}&=&u(t)\\
+\frac{dv_{in}}{dt}&=&\delta(t)\\
+\mbox{thus for }t>0\:RC\frac{di_c}{dt}+i_c&=&0\\
+\mbox{thus for }t>0\:i_c(t)&=&Ae^{-\frac{t}{RC}}\\
+\mbox{where }A&=&i(0^+)\\
+\mbox{and }i(0^+)&=&\frac{v_{in}(0)-v_c(0)}{R}
+\end{eqnarray*}
+\begin{eqnarray*}
+\mbox{i) }i(t)&=&\frac{1}{R}e^{-\frac{t}{RC}}\\
+\mbox{ii) }i(t)&=&-\frac{9}{R}e^{-\frac{t}{RC}}\\
+\mbox{iii) }i(t)&=&0
+\end{eqnarray*}
+%\fig{circuit1}{width=3in}{Circuit for Part (a)}
+\fig{p11}{width=4in}{Step Response for Part (a)}
+%\begin{figure}[h]
+%\centerline{ \epsfxsize=2.5in \epsfbox{p11.eps} }
+%\end{figure}
+
+\item[(b)] 
+
+
+%\begin{figure}[h]
+%\centerline{ \epsfxsize=2.5in \epsfbox{circuit2.eps} }
+%\end{figure}
+
+\begin{eqnarray*}
+L\frac{dv_L}{dt}+Rv_L&=&L\frac{dv_{in}}{dt}\\
+v_{in}&=&u(t)\\
+\frac{dv_{in}}{dt}&=&\delta(t)\\
+\mbox{thus for }t>0\:L\frac{dv_L}{dt}+Rv_L&=&0\\
+\mbox{thus for }t>0\:v_L(t)&=&Ae^{-\frac{Rt}{L}}\\
+\mbox{where }A&=&v_L(0^+)\\
+\mbox{and }v_L(0^+)&=&v_{in}(0)-Ri_L(0)
+\end{eqnarray*}
+\begin{eqnarray*}
+\mbox{i) }v(t)&=&e^{-\frac{Rt}{L}}\\
+\mbox{ii) }v(t)&=&-9e^{-\frac{Rt}{L}}\\
+\mbox{iii) }v(t)&=&0
+\end{eqnarray*}
+%\fig{circuit1}{width=3in}{Circuit for Part (b)}
+\fig{p12}{width=4in}{Step Response for Part (b)}
+%\begin{figure}[h]
+%\centerline{ \epsfxsize=2.5in \epsfbox{p12.eps} }
+%\end{figure}
+
+\item[(c)] 
+
+
+%\begin{figure}[h] \centerline{ \epsfxsize=2.5in
+%\epsfbox{circuit3.eps} }
+%\end{figure}
+
+\begin{eqnarray*}
+\frac{L}{R}\frac{dv_L}{dt}+v_L&=&L\frac{di_{in}}{dt}\\
+\mbox{for }t>0\:\frac{L}{R}\frac{dv_L}{dt}+v_L&=&0 \\
+\mbox{for }t>0\:v_L(t)&=&Ae^{-\frac{Rt}{L}}\\
+i_{in}(0)&=&i_R(0)+i_L(0)=i_R(0)+0\\
+v_R(0)&=&v_L(0)=A=i_{in}R\\
+v_L(t)&=&Re^{-\frac{Rt}{L}}
+\end{eqnarray*}
+%\fig{circuit3}{width=3in}{Circuit for Part (c)}
+\fig{p13}{width=4in}{Step Response for Part (c)}
+%\begin{figure}[h]
+%\centerline{ \epsfxsize=2.5in \epsfbox{p13.eps} }
+%\end{figure}
+
+\item[(d)] 
+
+
+%\begin{figure}[h]
+%\centerline{ \epsfxsize=2.5in \epsfbox{circuit4.eps} }
+%\end{figure}
+\begin{eqnarray*}
+RC\frac{dv_c}{dt}+v_c&=&Ri_{in}\\
+v_c(t)&=&Ri_{in}+Ae^{-\frac{t}{RC}}\\
+v_c(0)&=&0\rightarrow\:A=-R\\
+v_c(t)&=&\left(1-e^{-\frac{t}{RC}}\right)R
+\end{eqnarray*}
+%\fig{circuit4}{width=3in}{Circuit for Part (d)}
+\fig{p14}{width=4in}{Step Response for Part (d)}
+%\begin{figure}[h]
+%\centerline{ \epsfxsize=2.5in \epsfbox{p14.eps} }
+%\end{figure}
+\item[(e)]
+\begin{itemize}
+\item[(a)]
+\begin{align*}
+\frac{V_c}{V_{in}}&=\frac{\frac{1}{Cs}}{R+\frac{1}{Cs}} = \frac{1}{RCs+1}\\
+\frac{I_c}{V_{in}}&= \frac{CsV_c}{V_{in}} = \frac{Cs}{RCs+1}
+\end{align*}
+\item[(b)]
+\begin{align*}
+\frac{V_L}{V_{in}}&=\frac{Ls}{R+Ls}
+%\frac{I_L}{V_{in}}&= \frac{1}{Ls}\frac{V_c}{V_{in}} = \frac{1}{R+Ls}
+\end{align*}
+\item[(c)]
+\begin{align*}
+I_{in}&=\frac{V_L}{R}+\frac{V_L}{Ls}\\
+\frac{V_L}{I_{in}} &= \frac{LRs}{R+Ls}
+\end{align*}
+\item[(d)]
+\begin{align*}
+I_{in}&=\frac{V_c}{R}+\frac{V_c}{\frac{1}{Cs}}\\
+\frac{V_c}{I_{in}} &= \frac{R}{RCs+1}
+\end{align*}
+\end{itemize}
+\end{itemize}
