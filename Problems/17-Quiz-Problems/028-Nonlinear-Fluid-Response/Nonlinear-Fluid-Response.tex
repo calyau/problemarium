@@ -1,0 +1,28 @@
+%Tank with Pump Inlet Lower than Outlet
+
+This problem considers the system shown in Figure~\figref{fluid}.\\
+
+\fig{fluid}{width=5.0in}{Diagram of tank configuration.}
+
+As shown in the figure, a pump acts as a source of flow $q_p(t)$ into the cylinder; that is the pump flow is a specified constant independent of load pressure. The cylinder is of
+cross-sectional area $A\ \rm [m^2]$. At a height $h_o\ [\rm m]$ from the bottom of the cylinder, we connect a
+fluid resistance $R\ [\rm Pa\cdot sec/m^3]$. The entire system is exposed to atmospheric pressure $P_{atm}$.\\
+
+At $t=0$, the cylinder is empty ($h=0$), and the pump is turned on at constant flow rate $q_o = 10^{-6}\ \rm m^3/sec$, and so the
+cylinder begins to fill up. The fluid height above the bottom of the cylinder is defined as $h(t)\ \rm[m]$. Note that no flow enters the resistance $R$
+until $h(t)\geq h_o$. The liquid in the system is water with $\rho = 10^3 \rm \ kg/m^3$. The height of the fluid is recorded as a function of time, and the data is plotted as shown below.
+
+\fig{height2}{width=4.0in}{Fluid height as a function of time.}
+
+Note that the fluid height reaches the height of the resistance at $t=t_1 = 30$~sec; that is $h(t_1)=h_o = 0.1$~m. For $t>t_1$, the height exponentially approaches a final value of $h_f = 0.2$~m.
+
+\begin{itemize}
+\item[(a)] \noindent Using the data for $0\leq t \leq t_1$, what is the value of $A$ in $\rm [m^2]$.
+
+\item[(b)] \noindent Using the data for $t>t_1$, what is the value of $R$ in $[\rm Pa\cdot sec/m^3]$? (This can be
+answered relatively easily if you think about it correctly.) What is the time constant $\tau$~[sec] associated
+with the response for $t>t_1$? (It is acceptable to determine this either graphically or via an appropriate calculation.)
+
+\item[(c)] \noindent A long time later at $t=t_2>>t_1$, the pump flow is set to zero, $q_p=0$. Make a dimensioned sketch
+of $h(t)$, $t>t_2$.
+\end{itemize} 
