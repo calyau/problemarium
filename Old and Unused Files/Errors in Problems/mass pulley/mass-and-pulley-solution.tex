@@ -1,0 +1,97 @@
+\psetfigure{p41}{width=5in}{Freebody Diagrams}
+
+To solve this problem we need to make a few assumptions about the
+model elements. First, we need to consider the springs connecting
+the inertia elements in the model. We are told to assume that
+$k_1$ is very large, thus the input torque $T_1$ is assumed to act
+directly upon $J_1$. The next question we need consider is what to
+do with the damping caused by the bearings. In the case of the
+bearing in the upper left of the picture, the losses associated
+with this bearing clearly act directly between ground
+($\dot\theta=0$) and the inertia $J_1$. Less clear is how to
+handle the bearing in the center of the picture. Our first
+instinct would be to set this bearing to act between $J_2$ and
+$J_L$. We can see that this would be incorrect since the bearing
+drag would go to $0$ when $\dot\theta_2=\dot\theta_3$
+($\dot\theta_3$ is the rotational velocity of $J_2$). This is
+clearly incorrect since the bearing still generates a drag between
+the shaft and ground. There are three different assumptions we can
+make instead. One, we can have the bearing drag act between $J_2$
+and ground. Two, we could instead have the bearing drag act
+between $J_L$ and ground. Lastly, we could split the drag and have
+it act between ground and $J_L$ and $J_2$. All are equally valid
+but I will solve the problem by splitting the drag between the two
+inertia.
+\begin{itemize}
+\item[(a)] Figure \psetref{fig:p41} shows the freebody diagrams for the
+three inertias in the model. Note the inclusion of the torque
+$T_{J2}$ on inertias $J_1$ and $J_2$. This torque represents the
+torque through the gear transformer and will be solved
+algebraically later. All the other torques are expressed as
+follows ($T_1$ is an input thus not accounted for here):
+\begin{eqnarray*}
+T_{b1}&=&b_1\dot\theta_1\\
+T_{b2}&=&b_2\dot\theta_3\\
+T_{k2}&=&k_2(\theta_2-\theta_3)\\
+T_{b3}&=&b_3\dot\theta_2
+\end{eqnarray*}
+The equations of motion then become
+\begin{eqnarray*}
+J\ddot\theta&=&\sum T\\
+J_1\ddot\theta_1&=&T_1-T_{b1}-T_{J2}\\
+J_1\ddot\theta_1+b_1\dot\theta_1&=&T_1-T_{J2}\\
+J_2\ddot\theta_3&=&-T_{J2}-T_{b2}-T_{k2}\\
+J_2\ddot\theta_3+b_2\dot\theta_3+k_2\theta_3&=&k_2\theta_2-T_{J2}\\
+J_L\ddot\theta_2&=&T_{k2}-T_{b3}\\
+J_L\ddot\theta_2+b_3\dot\theta_2+k_2\theta_2&=&k_2\theta_3
+\end{eqnarray*}
+
+\item[(b)] Now that we have written the equations of motion, we need
+to eliminate the unknown torque $T_{J2}$. To do this we apply our
+knowledge about the transformer which equate $\theta_1 and
+\theta_3$. Specifically:
+\begin{eqnarray*}
+\theta_3&=&-\frac{r_1}{r_2}\theta_1
+\end{eqnarray*}
+where $r_1$ is the radius of $J_1$ and $r_2$ is the radius of
+$J_2$.
+\begin{eqnarray*}
+J_1\ddot\theta_1+b_1\dot\theta_1&=&T_1-T_{J2}\\
+J_2\ddot\theta_3+b_2\dot\theta_3+k_2\theta_3&=&k_2\theta_2-T_{J2}\\
+\frac{r_1}{r_2}(J_2\ddot\theta_1 +b_2\dot\theta_1 +k_2\theta_1)
+&=&
+-k_2\theta_2+T_{J2}\\
+\left(J_1+\frac{r_1}{r_2}J_2\right)\ddot\theta_1
++\left(b_1+\frac{r_1}{r_2}b_2\right)\dot\theta_1+\frac{r_1}{r_2}\theta_1&=&
+T_1-k_2\theta_2\\
+J_L\ddot\theta_2+b_3\dot\theta_2+k_2\theta_2&=&k_2\theta_3=-k_2\frac{r_1}{r_2}\theta_1
+\end{eqnarray*}
+We can determine the transfer function by taking the Laplace
+transforms of remaining two equations of motion.
+\begin{eqnarray*}
+&\Theta_1(s)\left[\left(J_1+\frac{r_1}{r_2}J_2\right)s^2
++\left(b_1+\frac{r_1}{r_2}b_2\right)s+\frac{r_1}{r_2}\right] =T_1(s)-k_2\Theta_2(s)\\
+&\Theta_1(s)=\frac{T_1(s)-k_s\Theta_2(s)}{\left(J_1+\frac{r_1}{r_2}J_2\right)s^2
++\left(b_1+\frac{r_1}{r_2}b_2\right)s+\frac{r_1}{r_2}k_2}\\
+&\Theta_2(s)\left[J_Ls^2+b_3s+k_2\right]=-k_2\frac{r_1}{r_2}\Theta_1(s)\\
+&\Theta_2(s)=\frac{-k_2\frac{r_1}{r_2}\Theta_1(s)}{J_Ls^2+b_3s+k_2}
+\end{eqnarray*}
+For simplicity, I am going to define the following transfer
+functions:
+\begin{eqnarray*}
+G_1(s)&=&\frac{1}{\left(J_1+\frac{r_1}{r_2}J_2\right)s^2
++\left(b_1+\frac{r_1}{r_2}b_2\right)s+\frac{r_1}{r_2}k_2}\\
+G_3(s)&=&\frac{-k_2\frac{r_1}{r_2}}{J_Ls^2+b_3s+k_2}
+\end{eqnarray*}
+
+\item[(c)] Figure \ref{fig:p41a} shows the block diagram for this
+system with the transfer functions as defined above.
+\psetfigure{p41a}{width=5in}{Block Diagram}
+
+\item[(d)] Using the block diagram, we see that
+\begin{eqnarray*}
+G(s)&=&\frac{G_1(s)G_3(s)}{1+k_2G_1(s)G_3(s)}\\
+G(s)&=&\frac{-k_2\frac{r_1}{r_2}}{[\left(J_1+\frac{r_1}{r_2}J_2\right)s^2
++\left(b_1+\frac{r_1}{r_2}b_2\right)s+\frac{r_1}{r_2}k_2][J_Ls^2+b_3s+k_2]+k_2^2\frac{r_1}{r_2}}
+\end{eqnarray*}
+\end{itemize}
