@@ -1,0 +1,45 @@
+
+In this
+problem, we consider the second-order system with a real zero
+\begin{equation}
+H(s)=\frac{s/\alpha \zeta+1}{s^2+2\zeta s+1}
+\end{equation}
+A useful way method of analyzing the behavior of this transfer
+function is to write it as a sum of two transfer functions
+\begin{equation}
+H(s)=\frac{s/\alpha \zeta}{s^2+2\zeta s+1}+\frac{1}{s^2+2\zeta
+s+1}
+\end{equation}
+If we define $H_1(s)$ as
+\begin{equation}
+H_1(s)=\frac{1}{s^2+2\zeta s+1}
+\end{equation}
+and $H_2(s)$ as
+\begin{equation}
+H_2(s)=\frac{s}{s^2+2\zeta s+1}=sH_1(s)
+\end{equation}
+then we notice that $H_2(s)$ is the derivative of $H_1(s)$ in the
+Laplace domain.  Thus, we may write the transfer function as
+\begin{equation}
+H(s)=\left( \frac{s}{\alpha \zeta} +1 \right) H_1(s)
+\end{equation}
+For our purposes, we consider only negative real zeros.  If the
+zero is close to the imaginary axis, then the transfer function
+close resembles the derivative term only.  If the zero is far away
+from the origin, then the $H(s)$ behaves primarily like $H_1(s)$.
+
+Using partial fractions, we find that step response is given by
+\begin{equation}
+ y(t)=1+e^{-\zeta t} \left( \left( \frac{1}{a\zeta
+\sqrt{1-\zeta^2}}-\frac{ \zeta}{\sqrt{1-\zeta^2}}\right) \sin
+\sqrt{1-\zeta^2}t - \cos \sqrt{1-\zeta^2} t \right)
+\end{equation}
+
+
+\psetfigure{prob4_polezero}{width=4.5in}{Pole Zero Plots}
+\psetfigure{prob4_zeta001}{width=4.5in}{Step Response for $\zeta=0.01$.  (a) $a=0.01$.
+  (b) $a=0.1$.  (c) $a=1$. }
+\psetfigure{prob4_zeta01}{width=4.5in}{Step Response for $\zeta=0.1$.  (a) $a=0.01$.
+  (b) $a=0.1$.  (c) $a=1$. }
+\psetfigure{prob4_zeta07}{width=4.5in}{Step Response for $\zeta=0.1$.  (a) $a=0.01$.
+  (b) $a=0.1$.  (c) $a=1$. }
