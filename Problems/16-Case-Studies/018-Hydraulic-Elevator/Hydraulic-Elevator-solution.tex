@@ -1,0 +1,154 @@
+%Hydraulic Elevator Design
+
+\begin{itemize}
+\item[(a)] As the elevator falls, there is both the constant force due
+to the acceleration of gravity and a damping force which is
+proportional to (and in a direction opposing) the velocity.
+
+\begin{align*}
+\Sigma F &= ma\\
+-mg - cv &= ma\\
+c \dot x + m \ddot x &= -mg
+\end{align*}
+
+Note that the $x$ coordinate is defined to be positive in the ‘up’ direction. Therefore, ‘$mg$’ is in the negative
+x direction. The ‘$cv$’ term must always act in opposition to the direction of the velocity. (If the mass is
+moving in the negative x direction, velocity is negative, and the force acts in the positive direction to slow
+the fall, for instance.)\\
+
+When the elevator suddenly fails, whatever force has been compensating for the force of gravity (from
+tension in elevator cables or force applied by the hydraulic lift, etc) suddenly disappears, resulting in a net
+step in force. Thus, the fall of the elevator can be well-modeled as a 1st order system with a step input:
+
+\begin{align*}
+c \dot x + m \ddot x &= -mg \cdot u_s(t)\\
+(cs + ms^2)X(s)=-mg U(s) &= -mg \frac{1}{s}\\
+X(s) &= -\frac{mg}{s^2(c + ms)}
+\end{align*}
+
+Note that the velocity and acceleration are just the first and second derivatives of x(t):
+
+\begin{align*}
+V(s) = sX(s) &= -\frac{mg}{s(c + ms)}\\
+A(s) = s^2X(s) &= -\frac{mg}{c + ms}
+\end{align*}
+
+The acceleration, $A(s)$, should look familiar; it is just the Laplace domain representation of a 1st order
+system. We know the response will start at some value (which we can find by using the I.V.T.) and go to
+some steady state value (which we can find by using the F.V.T.) via an exponential decay with some time
+constant. Rewriting $A(s)$,
+
+\begin{align*}
+A(s) = s^2X(s) &= -\frac{mg/c}{\frac{m}{c}s + 1}
+\end{align*}
+
+…it should be clear to you that the time constant is:
+
+\begin{align*}
+\tau = \frac{m}{c} = \frac{2000 \text{kg}}{2000 \text{kg/sec}}=1 \text{ [s]}
+\end{align*}
+
+
+Using the Initial Value Theorem:
+
+\begin{align*}
+A(0) = \lim_{s\to\infty} s \frac{mg/c}{\frac{m}{c}s + 1} = \frac{-gm/c}{m/c} = -g = -9.8 \text{ [m/s}^2]
+\end{align*}
+
+
+This is what we’d expect from the basic physics.
+Using the Final Value Theorem:
+
+\begin{align*}
+A(\infty) = \lim_{s\to 0} s \frac{mg/c}{\frac{m}{c}s + 1} = 0 \text{ [m/s}^2]
+\end{align*}
+therefore
+
+\begin{align*}
+a(t) &= -9.8 e^{-t} \text{ [m/s}^2]\\
+v(t) &= 9.8 e^{-t} + C_1 \text{ [m/s]}
+\end{align*}
+
+To match the initial condition that v(0)=0,
+
+\begin{align*}
+v(t) &= 9.8 e^{-t} - 9.8 \text{ [m/s]}
+\end{align*}
+
+Position can be obtain by taking another integral:
+
+\begin{align*}
+x(t) &= -9.8 e^{-t} - 9.8t +C_2
+\end{align*}
+
+Then we need to match i.c.’s again:
+
+\begin{align*}
+x(t) &= -9.8 e^{-t} - 9.8t + 9.8
+\end{align*}
+
+You can use the ‘step()’ function in MATLAB to plot the step response of a system (given its transfer
+function), rather than deriving it by hand (as above).
+
+
+
+Figure~\figref{elevatorplot1} are plots of position, velocity and acceleration. We can first solve to find the time at which the
+elevator has reached –10 meters. {\it This happens at about $t=1.87$ seconds}
+
+\fig{elevatorplot1}{width=4.5in}{Plots of Position, Velocity and Acceleration}
+
+The total force on a passenger must satisfy $F=ma$, where the acceleration is shown (over time) in the plot
+above, and the mass is 100 kg.
+
+
+
+\item[(b)] We can calculate the response of the elevator hitting the spring-damping system at the bottom of the
+shaft by calculating a FREE RESPONSE from the initial conditions and a FORCED RESPONSE due to a
+step in force (of the mass of the elevator times gravity). For convenience, we’ll redefine time such that t=0
+when the elevator hits and x=0 where the elevator hits.\\
+
+To get the velocity to settle within .1 m/s as quickly as possible, we’ll aim for a response which overshoots
+by just under 0.1 m/s. This would be close to critically damped. (The velocity at impact is about –8.3 m/s,
+so a response which slows down and then reverse to move upward at no more than 0.1 m/s would have an
+overshoot of about 1.2\%.)\\
+
+It’s fine to have a response which overshoots by more than this amount, but note that this will generally
+increase the time needed for the system to settle.\\
+
+
+Figure~\figref{elevatorplot2} shows the response with the following parameters:
+
+\begin{align*}
+k &= 6990 \text{ [N/m]}\\
+c &= 2000 + 5300 \text{ [Ns/m]}
+\end{align*}
+
+\fig{elevatorplot2}{width=4.5in}{Plot of Position, Velocity and Acceleration with $k = 6990$ [N/m] and $c = 2000 + 5300$ [Ns/m]}
+
+
+Note that the acceleration
+requirement is barely met
+(under 20 m/s$^2$) at t=0,
+and that the position goes
+down to a minimum value
+of almost –3 meters!! (That’s
+a large of deflection in the
+system...)\\
+
+
+The system settles to within
+0.1 m/s in about 1.24 seconds.\\
+
+
+For a problem like this, you may find it convenient to write a MATLAB script or function, so you can
+iterate through possible solutions and develop at intuition about the dynamics of the system. (Here, since
+the system is allowed to overshoot, you can calculate the free and forced responses for an underdamped
+second order system as in 2.27, given the initial conditions (v=vhit) and step in force (m*g).\\
+
+Below is a second alternative which puts more importance on minimizing the maximum deflection. The
+settling time is a bit longer (2.4 sec; about 2x that of the previous solution). The maximum deflection is cut
+by about 40\% (from 3m to 1.8m). Figure~\figref{elevatorplot3} shows the responses when  $k = 22,500$ [N/m] and $c=  2000$ [Ns/m].
+
+\fig{elevatorplot3}{width=4.5in}{Plot of Position, Velocity and Acceleration with $k = 22,500$ [N/m] and $c=  2000$ [Ns/m]}
+
+\end{itemize}

@@ -1,0 +1,94 @@
+\noindent
+To obtain a state-determined system, introduce the vertical velocity $v$ of the plate. The
+{\em geometrical compatibility} requirement is 
+$$
+\frac{dy}{dt} = v
+$$
+The {\em constitutive} equations are
+$$
+f_{springs} = k y \qquad \mbox{and} \qquad  f_{damping} = bv
+$$
+and the {\em force balance} requirement is
+$$
+f_m = -f_{springs} - f_{damping}
+$$
+The dynamic state equations are two first-order differential equations for $y$ and $v$
+$$
+\begin{array}{rcl}
+\displaystyle \frac{dy}{dt} & = & v \\[2ex]
+\displaystyle \frac{dv}{dt} & = & \displaystyle\frac{1}{m}f(t) - \displaystyle\frac{k}{m} y -
+\displaystyle\frac{b}{m} v
+\end{array}
+$$
+\begin{itemize}
+\item [(a)] The deflection $\Delta$ under the weight $mg$ is $\Delta = mg/k$ so the mass $m$ is
+given by 
+$$
+m = \frac{k\Delta}{g} = \frac{(3000)(0.007)}{9.81} = 2.14 \mbox{ kg}
+$$
+The undamped natural frequency is $\omega_o = \sqrt{k/m} = \sqrt{3000/2.14} = 37.4$ rad/sec, and
+the damping parameter is 
+$$
+b = 2\zeta\omega_o m = 2(0.5)(37.4)(2.14) = 80.0 \mbox{ N/m/s}
+$$
+\item [(b)] The dynamic state equations can be rewritten in matrix form
+$$
+\frac{d}{dt}\left\{\begin{array}{c} y \\[2ex] v \end{array}\right \} = 
+\left [ \begin{array}{cc} 0 & 1 \\[2ex] - \displaystyle\frac{k}{m} & -\displaystyle\frac{b}{m}
+\end{array} \right ] \left \{ \begin{array}{c} y \\[2ex] v \end{array} \right \} + 
+\left\{ \begin{array}{c} 0 \\[2ex] \displaystyle\frac{f_a}{m} \end{array}\right \}
+$$
+or
+$$
+\frac{d}{dt}{\bf x} = {\bf A}{\bf x} + {\bf B}f_a
+$$
+where
+$$
+{\bf x} = \left\{\begin{array}{c} y \\[2ex] v \end{array}\right \} \qquad \qquad
+{\bf A} = \left [ \begin{array}{cc} 0 & 1 \\[2ex] - \displaystyle\frac{k}{m} & -\displaystyle\frac{b}{m}
+\end{array} \right ] \qquad \qquad 
+{\bf B} = \left\{ \begin{array}{c} 0 \\[2ex] \displaystyle\frac{1}{m} \end{array}\right \}
+$$
+where $f_a$ is the magnitude of the constant applied force. These equations can be integrated,
+from prescribed initial values of $y$ and $v$ at $t = 0$ by the MATLAB command "ode45". A
+possible script for doing this is displayed at the end of the problem.
+
+\item [(c)] When the scripts above are run with the following inputs
+\begin{itemize}
+\item [] $m$ = 2.14 kg
+\item [] $k$ = 3000 N/m
+\item [] $b$ = 80.0 N/m/s
+\item [] $f_a$ = $mg$ = (2.14)(9.81) = 21.0 Newtons
+\end{itemize}
+the following three plots are obtained for a time interval of T = 0.35 seconds.
+There is very little activity in the interval between $t$ = 0.35 and $t$ = 2.0 seconds. 
+
+
+\fig{2_003HW_5Sol_3_1}{width=4in}{Plot of Position vs. Time}
+\fig{2_003HW_5Sol_3_2}{width=4in}{Plot of Velocity vs. Time}
+\fig{2_003HW_5Sol_3_3}{width=4in}{Plot of Velocity vs. Position}
+
+\end{itemize}
+
+%\begin{figure}[h!]
+% \begin{center}
+%  \includegraphics[scale=0.6,angle=0]{2.003HW_5Sol_3_1.eps} 
+%			 \caption{Plot of Position vs.Time}
+%    \end{center}
+
+%\end{figure}
+% \begin{figure}[h!]
+%  \begin{center}
+%   \includegraphics[scale=0.6,angle=0]{2.003HW_5Sol_3_2.eps} 
+%			 \caption{Plot of Velocity vs.Time}
+%    \end{center}
+
+%\end{figure}
+
+%\begin{figure}[h!]
+%  \begin{center}
+%   \includegraphics[scale=0.6,angle=0]{2.003HW_5Sol_3_3.eps} 
+%			 \caption{Plot of Velocity vs.Position}
+%    \end{center}
+
+%\end{figure}

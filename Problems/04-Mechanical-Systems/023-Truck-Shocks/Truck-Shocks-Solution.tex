@@ -1,0 +1,38 @@
+
+The basic assumption here is that the back of the truck can be modeled as a plate of mass $M$ supported
+by an equivalent spring of stiffness $k$ and damping parameter $b$, onto which hops Uncle Massive, of mass
+$m$, which applies a step-function of force to the system, while changing the total mass of the system to $M
++ m$. Under these assumptions the theory developed in class can be used to estimate the effective mass $M$ of
+the back of the truck from the observed frequency of oscillation and static deflection.\\
+
+\begin{itemize}
+\item[(a)] The statement that the oscillation contained more than five clearly defined cycles is a tip-off
+that the system is lightly damped, which suggests that damping might be neglected in making a preliminary
+estimate. The static deflection $\Delta$ under a load of $w = mg$ tells us that the equivalent stiffness $k$
+can be estimated from $ w = k\Delta$, or
+$$
+k = \frac{w}{\Delta}= \frac{250\mbox{ pounds}}{1.0 \mbox{ inch}} = 250 \mbox{ pounds/inch}
+$$
+The observed oscillation frequency of 2 Hz can be taken as the undamped natural frequency, $\omega_o/2\pi$, of
+the system with mass $M + m$ and stiffness $k$. The truck mass $M$ can be estimated  by using the relation
+$$
+\omega_o^2 = \frac{k}{M +m}
+$$
+in combination with the preceding expression for $k$ to obtain
+\begin{equation}
+M = \frac{mg}{\Delta\omega_o^2} - m
+\end{equation}
+In the British system of units, mass is subordinate to force, and $M$ is replaced by $W/g$ where $W$ is
+the equivalent weight of the back of the truck. To use British units,  Eq.(1) is multiplied
+through by $g= 386$ in/sec$^2$ to get
+$$
+W = \frac{wg}{\Delta\omega_o^2} -w = \frac{(250)(386)}{(1)(4\pi)^2} - 250  = 361\mbox{ pounds}
+$$
+Alternatively the given data can be converted to SI units ($\Delta = 0.0254$ m, and $m$ = 113.4 kg),and
+Eq.(1) used to obtain $M = 163.8$ kg  whose weight, $Mg = (163.8)(9.81) = 1607 $ Newtons, is equivalent to
+the British weight of 361 pounds.
+\item[(b)] It is assumed that the truck oscillation is a primarily vertical motion of the effective mass of
+the rear end of the truck plus Uncle Massive on an effective vertical spring (the rear tires plus
+suspension). It is also assumed that the observed {\em damped} natural frequency is a good approximation for
+the {\em undamped} natural frequency required in the formulas above.
+\end{itemize}

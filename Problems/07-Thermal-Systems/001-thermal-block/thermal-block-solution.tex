@@ -1,0 +1,70 @@
+See Professor Trumper's Notes: Chapter 1 for some information on
+modeling thermal systems. A diagram depicting the idealized block
+outside of the oven is shown in Figure \figref{thermal_diagram}.
+
+\fig{thermal_diagram}{height=2in}{Diagram of copper block out of oven.}
+%\begin{figure}[htbp]
+%  \hspace{1.5in}
+%  \includegraphics[height = 2in]{thermal_diagram.eps}
+%    \caption{Diagram of copper block out of oven.}
+%    \label{fig2}
+%\end{figure}
+
+\noindent The ambient temperature surrounding the block is given as
+$T_{amb}$, the internal temperature of the block is given as
+$T_{block}$, and the heat flow from the block to the environment is
+given as $q$. The specific heat of copper ($c$) is given as 385
+$\frac{J}{kg ^oC}$, and the mass of the block is 0.1 kg.
+
+The energy associated with the change of the block's temperature is
+given by
+\begin{equation}
+C\Delta T_{block}
+\end{equation}
+where $C$ is the thermal capacitance of the block given by $mc$. The
+energy associated with heat transfer for a period of time $\Delta t$
+is given by
+\begin{equation}
+q\Delta t.
+\end{equation}
+In this idealized model, the heat loss is balanced exactly by the
+change in temperature of the block.  Thus, the instantaneous
+energy/heat balance is given by
+\begin{equation}
+mcdT_{block}=-qdt.
+\end{equation}
+The negative sign in front of the q is due to the fact that the heat
+is flowing out of the block.  If you were to form a control volume
+around the block, heat flowing in would have a positive sign.
+According to the way the picture is drawn, the heat flow, $q$, is
+flowing outwards.  In addition, the heat flow, $q$, will be modeled
+as linearly proportional to the difference between the block
+temperature and ambient temperature as
+\begin{equation}
+q=\frac{T_{block}-T_{amb}}{R}
+\end{equation}
+where $R$ is the thermal resistance between the block and the
+environment. By substitution we have
+
+\begin{eqnarray}
+mcdT_{block} & = & q dt \\
+& = & -\frac{T_{block}-T_{amb}}{R} dt
+%R C \frac{dT_{block}}{dt} & = & -T_{block}+T_{amb}\\
+\end{eqnarray}
+
+Therefore, the governing equation is
+
+\begin{equation}
+RC\frac{dT_{block}}{dt}+T_{block}=T_{amb}
+\end{equation}
+where the time constant, $\tau$, for the system is given by $RC$.
+\fig{thermalprob}{height=4in}{The block temperature ($T_{block}$) is plotted against time ($t$).  The ambient temperature is given by $T_{amb}$.}
+
+Going back to Figure \figref{thermalprob} we can calculate the time constant
+by estimating the amount of time required for the block to decay
+by 63\% of the difference between the initial block temperature and
+the ambient temperature.  This occurs at approximately 559 K after
+a time interval of 600 seconds.  Therefore, the time constant for
+the system is 600 seconds.  With $\tau=RC$ and C=38.5 $\frac{J}{^oC}$,
+the thermal resistance, $R$, equals
+15.6 $\frac{^oC}{J/s}$.

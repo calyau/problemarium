@@ -1,0 +1,26 @@
+%Plate On Springs Damped
+\fig{Plate-On-Springs-DampedFig}{width=5in}{Plate On Springs With Damper} 
+%\begin{figure}[htbp]\begin{center}\includegraphics{\problempath Fig.\gmode}\caption{Plate on Springs with Damper}\label{fig:\problempath}\end{center}\end{figure}
+
+Consider the vertical oscillations of a 5-pound steel plate supported on springs, as demonstrated in class (Fig. \figref{Plate-On-Springs-DampedFig}). Begin by formulating a simple linear model for the motion of the plate in response to an applied force $f(t)$. Your job is to use the MATLAB scriptsMassSprgDmpr1, 2 \& 3 based on closed form analytical solutions, of the type developed in class, to obtain twelve plots of the time history of response for twelve different sets of model parameters. In every case the plate is at rest in its equilibrium position, when, at$t = 0$ a constant force of 5 pounds is suddenly applied in the direction of positive displacement. In each case you must select the model stiffness and damping parameters to achieve the specified behavioral parameter values.
+
+\begin{enumerate}
+\item In each of the first four plots the undamped natural frequency is 5 Hz(cycles/second), and the damping ratios  have the following values: (i) $\zeta = 0.1$; (ii)$\zeta = 0.5$; (iii) $\zeta = 1.0$; (iv) $\zeta = 1.5$. You must choose the model parameters to insert in the MATLAB scripts to get the time histories of response corresponding to these combinations of $\omega_o$ and $\zeta$. The script 'MassSprgDmpr1.m' must be used for Cases(i) and (ii). The script 'MassSprgDmpr2.m' must be used for Case (iii), and the script 'MassSprgDmpr3.m' must be used for Case (iv). For Cases (i), (ii), and (iii) take the total duration of the time history to be equal to 5 times the decay time constant. In Case(iv) take the total duration of the time history to be 5 times the {\em longest} time constant.
+
+\fig{Plate-On-Springs-DampedFiga1}{width=5in}{Figure 1}
+\fig{Plate-On-Springs-DampedFiga2}{width=5in}{Figure 2}
+
+
+
+\item In each of the next four plots, the {\em damped} natural frequency is 5 Hz, and the damping ratios have the following values: (i) $\zeta = 0.1$; (ii)$\zeta = 0.3$; (iii) $\zeta = 0.5$; (iv) $\zeta = 0.7$. Again choose model parameters to get the time histories of response corresponding to these combinations of $\omega_d$ and $\zeta$.Here all cases can be run with 'MassSprgDmpr1.m'. In each case take the total duration of the time history to be equal to 5 times the decay time constant.
+
+\fig{Plate-On-Springs-DampedFigb1}{width=5in}{Figure 3}
+\fig{Plate-On-Springs-DampedFigb2}{width=5in}{Figure 4}
+
+\item In the final four plots the decay time constant is fixed at $\tau = 0.10$seconds, and the damping ratios have the following values: (i) $\zeta = 0.3$; (ii)$\zeta = 0.5$; (iii) $\zeta = 0.7$; (iv) $\zeta = 0.9$. Choose model parameters to get the time histories of response corresponding to these combinations of decay time constant and $\zeta$. In each case take the total duration of the time history to be equal to 5 times the decay time constant.\\
+\end{enumerate}
+
+\fig{Plate-On-Springs-DampedFigc}{width=5in}{Figure 5}
+
+
+

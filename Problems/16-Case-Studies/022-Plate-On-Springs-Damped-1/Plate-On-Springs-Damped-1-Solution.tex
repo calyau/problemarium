@@ -1,0 +1,183 @@
+\noindent
+The rigid plate of mass $m$ is supported by four springs, each of stiffness $k_c$
+and damping parameter $b_c$. If $y_k$ is measured from the equilibrium position where
+
+\fig{Plate-On-Springs-DampedFig}{width=6in,angle=0}{Plate on Springs with Damper}
+%\begin{figure}[h]
+%\begin{center}
+%\includegraphics[scale=0.6,angle=0]{2.003HW_3_1.eps} 
+
+%\end{center}
+
+%\end{figure}
+
+\noindent
+the weight of the plate is balanced by the initial compression of the springs, the
+constitutive equations are
+$$
+f_m = m\frac{dv_m}{dt} \qquad f_{ki} = k_c y_{ki} \qquad f_{bi} = b_c v_{bi} \qquad 
+(i = 1,\cdot\cdot\cdot,4)
+$$
+Geometric compatibility requires that, for $(i = 1,\cdot\cdot\cdot,4)$,
+$$
+y_{ki} = y_k \qquad v_m = v_{bi} = \frac{dy_{ki}}{dt} = \frac{dy_k}{dt}
+$$
+Because there are four springs, 
+$$
+f_k = \sum_1^4 f_{ki} = 4 k_c y_k = k y_k \qquad \mbox{and} f_b = \sum_1^4 f_{bi} 
+= 4 b_c \frac{dy_k}{dt} = b \frac{dy_k}{dt}
+$$
+Finally force balance requires that
+$$
+f(t) -f_k - f_b = f_m
+$$
+which leads to the differential equation
+$$
+m \frac{d^2 y_k}{dt^2} + b \frac{dy_k}{dt} + k y_k = f(t)
+$$
+When the behavioral parameters $\omega_o$ and $\zeta$ defined by
+$$
+\omega_o^2 = \frac{k}{m} \qquad \qquad 2\zeta\omega_o = \frac{b}{m} \quad \mbox{or}
+\quad \zeta = \frac{b}{\sqrt{4mk}}
+$$
+are introduced, the equation takes the form
+$$
+\frac{d^2 y_k}{dt^2} + 2\zeta\omega_o \frac{dy_k}{dt} + \omega_o^2 y_k = \frac{f(t)}{m}
+$$
+
+\begin{itemize}
+\item [(a)] The desired behavioral parameters are $\omega_o = 5 Hz (2\pi$ rad/cycle) =
+31.4 rads/sec and (i) $\zeta = 0.1$, (ii) $\zeta = 0.5$, (iii) $\zeta = 1.0$, and (iv)
+$\zeta = 1.5$. With the plate mass fixed at 5 pounds,  or 5(0.4536) = 2.268 kilograms,
+the spring constant $k$ must also be fixed at
+$$
+k = m \omega_o^2 = 2.268(31.4)^2 = 2236 Newtons/meter
+$$
+in order to keep the undamped natural frequency, given by $\omega_o^2 = k/m$, equal to
+5 Hz. To provide the desired values of $\zeta$, the damping parameter $b$ must be
+chosen to satisfy
+$$
+\zeta = \frac{b}{2\sqrt{km}} = \frac{b}{2 m \omega_o} \qquad \mbox{or} \qquad b = 2\zeta
+m \omega_o = 2(2.268)(31.4)\zeta = 142.4 \zeta
+$$ 
+The $b$-values for the four cases are: (i) 14.24 kg/sec; (ii) 71,2 kg/sec; (iii) 142.4
+kg/sec; (iv) 213.6 kg/sec. 
+The decay time constants, $\tau = 1/\zeta\omega_0$, for the first three cases are: (i)
+0.318 secs: (ii) 0.0637 secs; (iii) 0.0318 secs. In Case (iv) the roots of the
+characteristic equation are $\lambda = \omega_o(-\zeta \pm \sqrt{\zeta^2 -1})$. The time
+constants are the negative reciprocals of the $\lambda$-values, so the longest time
+constant is the negative reciprocal of the smallest $\lambda$
+$$
+\tau_{longest} = -\left [ 31.4(- 1.5 + \sqrt{(1.5)^2 -1}) \right ]^{-1} = 0.0834 secs
+$$
+The duration of the time histories in the four cases are 5 times the corresponding time
+constants: (i) 1.59 secs; (ii) 0.319 secs; (iii) 0.159 secs; (iv) 0.417 secs.\\ 
+The damped natural frequency $\omega_d$, for cases with $0< \zeta < 1$, is given by
+$$
+\omega_d = \omega_o \sqrt{1 -\zeta^2}
+$$
+For Case (i) $\omega_d = 31.26$ rad/sec for $\zeta = 0.1$, and for case (ii) $\omega_d
+= 27.21 $ rad/sec. For Cases (iii) and (iv), the eigenvalues are purely real, and $\omega_d
+= 0$.
+
+\noindent   
+The data for the four cases in Part (a) are assembled in the Table below.\\
+\begin{tabular}{ccllllll}
+
+Case & $\zeta$ & k [N/m] & b [N/m/sec] & $\tau$ [sec] & $5 \tau$ [sec] & $\omega_d$ [r/s] & $\zeta\omega_o$\\
+(i)  &  0.1    & 2239    & 14.25      & 0.3183        & 1.592  & 31.26 & 3.124 \\
+(ii) &  0.5    & 2239    & 71.25      & 0.06365							& 0.3183 & 27.21 & 15.62 \\
+(iii)&  1.0    & 2239    & 142.5      & 0.03183       & 0.1592 &  0.0  & 31.42 \\
+(iv) &  1.5    & 2239    & 213.8      & 0.08332       & 0.4166 &  0.0  & 47.13 \\
+\end{tabular}
+
+\noindent
+In addition to these data, every case has $m= 2.268$ kg, $f_a = (5)(4.448) = 22.24$ Newtons,
+and the initial conditions, $y_k(0) = 0$ and $v_k(0) = 0$.\\
+
+\noindent
+The time histories are obtained by inputting the above data into the MATLAB scripts.
+When $0 < \zeta < 1$, Cases (i) and (ii), the script to be used  is 'MassSprgDmpr1.m'.
+When $\zeta = 1$, Case (iii), the script to be used is 'MassSprgDmpr2.m', and when $1 <
+\zeta$, Case (iv), the script to be used is 'MassSprgDmpr3.m'. 
+
+\fig{2_003HW_3_1a1}{width=6in}{Part (a)}
+%\begin{figure}[h]  \begin{center}   \includegraphics[scale=0.6,angle=0]{2.003HW_3_1a1.eps} 			 \caption {Part (a)}    \end{center}  \end{figure}
+
+\fig{2_003HW_3_1a2}{width=6in}{Part (a)}
+%\begin{figure}[h!]  \begin{center}   \includegraphics[scale=0.6,angle=0]{2.003HW_3_1a2.eps} 			 \caption {Part (a)}    \end{center}  \end{figure}
+
+\noindent
+The results are displayed in Fig. \figref{2_003HW_3_1a1}. In Fig. \figref{2_003HW_3_1a1} the duration of each response was 5 times the decay time constant
+of each case.  An alternative comparison of the four Cases in Part (a) is displayed in  Fig. \figref{2_003HW_3_1a2} where all
+responses are plotted on the same time axis for a duration of 0.5 seconds.
+
+
+\noindent
+\item [(b)] The desired behavioral parameters are $\omega_d = 31.42$ rad/sec (5 Hz) with
+the following values of damping ratio: Case (i) has $\zeta = 0.1$; Case (ii)  has $\zeta =
+0.3$; Case (iii) has $\zeta = 0.5$; Case (iv) has $\zeta = 0.7$. From the definitions of
+$\omega_d$ and
+$\zeta$ follow the formulas
+$$
+k = \frac{m\omega_d^2}{1-\zeta^2} \qquad \mbox{and} \qquad b = \frac{2\zeta
+m\omega_d}{\sqrt{1 - \zeta^2}}
+$$
+
+\noindent
+The data for Part (b) are assembled in the following Table.
+
+\begin{tabular}{ccllllll}
+Case & $\zeta$ & k [N/m] & b [N/m/sec] & $\tau$ [sec] & $5\tau$ [sec] & $\omega_d$ [r/s] &$\zeta\omega_o$\\
+(i)  & 0.1     & 2262    & 14.32       & 0.3167       & 1.584         & 31.42            & 0.3167       \\
+(ii) & 0.3     & 2460    & 44.02       & 0.1012       & 0.5060        & 31.42            & 0.1012     \\
+(iii)& 0.5     & 2985    & 82.28       & 0.05513      & 0.2757        & 31.42            & 0.0551      \\ 
+(iv) & 0.7     & 4390	   & 139.7       & 0.03247      & 0.1624        & 31.24            & 0.0325
+\end{tabular}
+
+\noindent
+In Part (b) all four Cases are handled by the MATLAB script 'MassSprgDmpr1.m'. The plots
+for durations of 5 times the decay time constant are displayed in Fig. \figref{2_003HW_3_1b1}.
+
+\fig{2_003HW_3_1b1}{width=6in}{Part (b)}
+%\begin{figure}[h]  \begin{center}   \includegraphics[scale=0.6,angle=0]{2.003HW_3_1b1.eps} 			 \caption {Part (b)}    \end{center}  \end{figure}
+
+\fig{2_003HW_3_1b2}{width=6in}{Part (b)}
+%\begin{figure}[h!]  \begin{center}   \includegraphics[scale=0.6,angle=0]{2.003HW_3_1b2.eps} 			 \caption {Part (b)}    \end{center}  \end{figure}
+
+
+\noindent
+An alternative plot in which all four cases are plotted against the same time scale for a
+duration of 0.5 seconds is displayed in Fig. \figref{2_003HW_3_1b2}.
+
+
+\item [(c)] The desired behavioral parameters are $\tau = 0.10$ seconds with (i) $\zeta =
+0.3$, (ii) $\zeta = 0.5$, (iii) $\zeta = 0.7$, and (iv) $\zeta = 0.9$. From the definitions
+of $\tau$ and $\zeta$ 
+$$
+\tau = \frac{1}{\zeta\omega_o} \qquad \qquad 2\zeta\omega_o = \frac{b}{m}
+$$
+follow the formulas
+$$
+k = \frac{m}{\zeta^2\tau^2} \qquad \mbox{and} \qquad b = \frac{2m}{\tau}
+$$
+The data for Part (c) are assembled in the following Table
+
+\begin{tabular}{ccllllll}
+Case & $\zeta$ & k [N/m] & b [N/m/sec] & $\tau$ [sec] & $5\tau$ [sec] & $\omega_d$ [r/s] &$\zeta\omega_o$\\
+(i)  &  0.3    & 2520    & 45.36       & 0.1          & 0.5           & 31.80            & 10 \\
+(ii) &  0.5    & 907.2   & 45.36       & 0.1          & 0.5           & 17.32            & 10 \\
+(iii)&  0.7    & 462.9   & 45.36       & 0.1          & 0.5           & 10.20            & 10 \\
+(iv) &  0.9    & 280.0   & 45.36       & 0.1          & 0,5           & 4.843            & 10
+\end{tabular}
+
+\noindent
+In Part (c) all four cases are handled by the MATLAB script 'MassSprgDmpr1.m'. The
+responses for durations of 5 times the decay time constant are plotted against the same
+time axis in Fig. \figref{2_003HW_3_1c}.
+
+\fig{2_003HW_3_1c}{width=6in}{Part (c)}
+%\begin{figure}[h]  \begin{center}   \includegraphics[scale=0.6,angle=0]{2.003HW_3_1c.eps} 			 \caption {Part (c)}    \end{center}  \end{figure}\end{itemize}
+
+
+\end{itemize}

@@ -1,0 +1,3 @@
+%Second Order Derivation Continued
+
+Repeat the results of Problem \probref{Second Order Derivation} for the different initial condition~$x_0 = 1$ and $v_0 = 0$, showing thedetails of your derivation, as well as an expression for the position as a function of time for the underdamped, critically damped, and overdamped cases. Use Matlab to plot the resulting position as afunction of time for each of the parameter sets of values used in Figures 15, 16, and 17. 

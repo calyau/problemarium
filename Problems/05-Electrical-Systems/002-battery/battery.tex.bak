@@ -1,0 +1,125 @@
+%Batteries and Capacitors
+With terminals shorted, a battery has a short circuit current
+defined as $I_{sc}$.  With its terminals open, it has an
+open-circuit voltage defined as $V_{oc}$.  For example, a 1.5V AA
+cell as shown in the figure \figref{AABatt2}
+
+\fig{AABatt2}{width=2in}{AA Battery}
+%\begin{figure}[ht!]
+%\centering
+%\includegraphics[width=1in]{AABatt2.eps}
+%\caption{AA Battery} \label{fig:AABatt}
+%\end{figure}
+
+can be modeled internally as a 1.5 $V$ voltage source in series
+with an internal resistance $R_{b}$ as shown in the figure
+\figref{Battschem2}
+
+\fig{Battschem2}{width=3.5in}{AA Battery Schematic}
+%\begin{figure}[ht!]
+%\centering
+%\includegraphics[width=2in]{Battschem2.eps}
+%\caption{AA Battery Schematic} \label{fig:Battschem}
+%\end{figure}
+
+If we eliminate the packaging details, this circuit appears more
+simply as figure \figref{Battcirc}, where $V_{b}$ is the voltage
+appearing at the battery terminals.
+
+\fig{Battcirc}{width=2in}{Simplified battery circuit}
+%\begin{figure}[ht!]
+%\centering
+%\includegraphics[width=2in]{Battcirc.eps}
+%\caption{Simplified battery circuit} \label{fig:Battcirc}
+%\end{figure}
+
+
+\begin{enumerate}
+
+\item With a short briefly applied to such a 1.5 $V$ battery, I
+measured a current out of the + terminal and back into the -
+terminal of $I_{sc} = 5.7 A$.  What is the value of $R_{b}$?
+
+\item In the experiment above, how much power is the battery
+voltage source supplying?  Where is it being dissipated?
+(Batteries are really not happy having a short-circuit applied to
+them for any significant time, as they can dangerously overheat
+due to the internal dissipation.).
+
+An electrolitic capacitor, as shown in the picture
+\figref{Cap2}, allows a relatively large amount of capacitance
+in a small package as compared with other types of capacitors.
+These capacitors are polarized, in the sense that they should only
+have voltage applied of the indicated polarity.  Reversal of
+voltage can be hazardous, and cause failure or explosion.\\
+
+\fig{Cap2}{width=2in}{Electrolitic capacitor of a single use flash camera}
+%\begin{figure}[ht!]
+%\centering
+%\includegraphics[width=2in]{Cap2.eps}
+%\caption{Electrolitic capacitor of a single use flash camera}
+%\label{fig:eleccap}
+%\end{figure}
+
+The capacitor shown is used to provide a pulse of current used to
+fire a flash lamp in a single use camera.
+
+After the capacitor is charged, we observe that the capacitor
+voltage bleeds away to zero over the course of about 30 minutes.
+This internal loss can be modeled by including a leakage resistor
+$R_{l}$ in parallel with the capacitor as shown in figure
+\figref{eleccapschem}.
+
+\fig{eleccapschem}{width=3in}{Electrolitic capacitor model}
+%\begin{figure}[ht!]
+%\centering
+%\includegraphics[width=3in]{eleccapschem.eps}
+%\caption{Electrolitic capacitor model}
+%\label{fig:eleccapschem}
+%\end{figure}
+
+If we eliminate the packaging details, this circuit appears more
+simply as in figure \figref{eleccapcirc}.
+
+\fig{eleccapcirc}{width=2in}{Electrolitic capacitor circuit}
+%\begin{figure}[ht!]
+%\centering
+%\includegraphics[width=2in]{eleccapcirc.eps}
+%\caption{Electrolitic capacitor circuit} \label{fig:eleccapcirc}
+%\end{figure}
+
+The + sign is usual to indicate that this is an eloctrolytic
+capacitor, as well as its associated allowed polarity.
+
+\item Suppose that $C = 120 uF$, and that we observe that from an
+initial charge it takes $10 min$ for the capacitor voltage to fall
+to 37 percent of its initial value.  What is the value of the
+leakage resistor $R_{l}$?
+
+Now, we want to study using the battery to charge the capacitor.
+At $t=0$, the battery is connected to the initially uncharged
+capacitor.
+
+\item Draw a circuit diagram showing this connection.
+
+\item Write a differential equation which discribes the behavior
+of the circuit in this connection.  The differential equation
+should be written in terms of the capcitor voltage $v_{c}$.
+
+\item From the initially uncharged state at $t=0$, write a solution
+$v_{c}(t)$ for this charging process.  What is the associated time
+constant?  Make a dimensioned graph of $v_{c}(t)$ and show the
+time constant on this graph. Where is the system pole located?
+Make an s-plane sketch showing this pole location.
+
+After charging for a long time, the capacitor voltage  reaches a
+final, or steady state value.  Then, at time $t_{1}$, the battery
+is disconnected from the capacitor.
+
+\item Write a differential equation which describes the behavior of
+the capacitor voltage $v_{c}(t)$ in this disconnected condition.
+Solve the differential equation for $v_{c}(t)$, $t>t_{1}$, and
+make a dimensioned sketch of $v_{c}(t)$.  Where is the system pole
+located?  Make an s-plane sketch showing this pole location.
+
+\end{enumerate}

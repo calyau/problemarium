@@ -1,0 +1,7 @@
+% CD Player 
+
+In a typical CD player the disc is mounted  directly on the shaft of an electric motor. The rotor of the motor has a moment of inertia $I_r$ and experiences a frictional retarding torque which can be modeled by a linear damper with damping coefficient $B_m$.
+\begin{itemize}
+\item [(a)] The mass of a compact disc is 0.028 kg, and its diameter is 0.120meters. The diameter of the hole in the center is 0.015 meters. Calculate the moment of inertia $I_l$ of the CD.
+\item [(b)] Assume that the electric motor, when it is powered, produces a constant torque $T_m$ independently of the rotational speed $\omega_m$. It is observed that,after an initial starting transient, the steady-state rotor speed $\omega_{ss}$ is the {\em same}, whether a CD is mounted or not. The start-up transients are, however, different. With no disc mounted, the rotor spindle-speed reaches 95\% of$\omega_{ss}$ in 0.30 seconds, but when a disc is mounted it takes 2.0 seconds toreach that same speed. Assuming that this behavior can described by a simple linear model, estimate the value of the damping coefficient $B_m$,\begin{itemize}\item [(i)] when there  is no disc mounted, and \item [(ii)] when a CD is mounted.\end{itemize}
+\item [(c)] Estimate the moment of inertia of the motor rotor $I_r$.\item [(d)] Construct a state-determined representation of your linear model for the system with the CD mounted. Take $T_m$ to be the input and $\omega_m$ to be  the output.\end{itemize}

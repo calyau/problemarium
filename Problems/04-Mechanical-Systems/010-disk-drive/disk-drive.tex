@@ -1,0 +1,51 @@
+%Disk Drive
+\fig{disk_drive}{width=5in}{Picture of Hard Disk drive}
+%\includegraphics[width=4in]{disk_drive.eps}\caption{Picture of Hard Disk drive}
+%\label{fig:1}\end{center}
+%\end{figure}
+
+A hard disk drive as shown in Figure \figref{disk_drive} has two main
+components:
+\begin{enumerate}
+\item[1.] The head/arm assembly which moves the read/write heads
+laterally over the disk surface to the desired tracks. The arm is
+driven by a voice coil motor.
+
+\item[2.] The spindle/disk assembly which is driven by a permanent
+magnet spindle motor which rotates at near constant speed.
+\end{enumerate}
+
+This problem studies the spin-up/spin-down transients of the
+spindle assembly. Assume that the spindle assembly has a
+rotational inertia J, and that the motor acts as a source of
+torque $\tau_m$, which is constant independent of speed. Further
+assume that we can model the air drag acting on the spindle as
+linearly dependent upon the angular velocity $\omega$, with a
+rotational damping coefficient $b$.
+
+
+\begin{enumerate}
+\item For this system draw a free body diagram for the spindle
+inertia $J$ showing the torques acting on it.
+
+\item Use this free body diagram to derive a differential equation
+in terms of the spindle angular speed $\omega$, an input torque
+$\tau_m$, and using the parameters given above.
+
+\item Now assume that the spindle inertia is $10^{-3}$ ${\rm kg m^2}$.
+(This is a big disk drive from an older computer!) We
+experimentally observe that the disk spins down with a time
+constant $\tau=0.5$ sec. What is the numerical value of the
+associated damping term $b$?
+
+\item Finally, assume that the disk is initially at rest at $t=0$,
+is spun up by the motor using a constant torque of 0.5 Nm. What is
+the resulting transient $\omega(t)$? Make a dimensioned graph of
+this response.
+
+\item After a long time, at $t=t_1$, the motor is turned off and
+exerts no torque on the spindle. Write an expression for
+$\omega(t)$ for $t>t_1$, and make a dimensioned graph of the
+response.
+
+\end{enumerate}

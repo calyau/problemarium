@@ -1,0 +1,87 @@
+
+\begin{itemize}
+\item [(a)] Let the outer radius of the CD be $R$, and let the radius of the hole be
+$r$. Let the mass density of the disc be $\rho$ per unit area, and let the total mass
+of the CD be $m$. Then
+$$
+m = \rho(\pi R^2) - \rho(\pi r^2) = \pi\rho(R^2 - r^2)
+$$
+The moment of inertia is
+$$
+I_{CD} = \rho(\pi R^2)(\frac{1}{2}R^2) - \rho(\pi r^2)(\frac{1}{2}r^2) =
+\frac{1}{2}\pi\rho(R^4 - r^4)
+$$
+and
+$$
+\frac{1}{2}\pi\rho(R^4 - r^4) = \frac{1}{2}\pi\rho(R^4 - r^4)\left [
+\frac{m}{\pi\rho(R^2 - r^2 )} \right ] = \frac{1}{2}m(R^2 + r^2)
+$$
+Substitute $R = 0.060$ m, $r = 0.0075$ m, and $m = 0.028$ kg to get $I_{CD} =$ 5.12e-5
+kg-m$^2$.
+\item [(b)] At steady state, the motor torque $T_m$ is balanced by the frictional
+torque $T_{fric} = B_m\omega_{ss}$. If $\omega_{ss}$ is the same for the disc mounted
+and not mounted, the damping coefficient $B_m$ must also be the same in both cases. In
+the transient, it is necessary to consider the complete dynamic analysis. The
+constitutive equations are
+$$
+T_I = I\frac{d\omega_m}{dt} \qquad \mbox{and} \qquad T_{fric} = B_m \omega_m 
+$$
+where $I$ is the total moment of inertia of the rotating parts, and the torque balance
+is
+$$
+T_I = T_m - T_{fric}
+$$
+which lead to the differential equation
+$$
+I\frac{d\omega_m}{dt} + B_m\omega_m = T_m \qquad \mbox{or} \qquad
+\left (\frac{I}{B_m} \right )\frac{d\omega_m}{dt} + \omega_m = \frac{T_m}{B_m}
+$$
+from which we learn that the decay time-constant is $\tau = I/B_m$. Now we are given
+the time it takes the spindle to reach 95\% of $\omega_{ss}$ which is known to be 3
+time-constants, for the spindle alone, and for spindle plus the mounted CD, so
+$$
+\tau_{no CD} = \frac{I_r}{B_m} = \frac{0.3}{3} \qquad \mbox{and} \qquad \tau_{with CD}
+= \frac{I_r + I_{CD}}{B_m} = \frac{2.0}{3}
+$$
+and, by subtraction to eliminate $I_r$, we find
+$$
+\frac{I_{CD}}{B_m} = \frac{2.0 - 0.3}{3} \qquad \mbox{or} \qquad B_m = \frac{3
+I_{CD}}{1.7} = 9.04\mbox{e-5 N-m-s/r}
+$$
+This is the answer for both parts (i) and (ii).
+\item [(c)] To estimate $I_r$, return to $\tau_{no CD}$ and solve for $I_r$
+$$
+I_r = B_m \tau_{no CD} = 9.04\mbox{e-5} \frac{0.3}{3} = 9.04\mbox{e-6 kg-m}^2
+$$
+\item [(d)] The standard form for state-determined representation of a dynamic system
+is
+$$
+\begin{array}{rcl}
+\frac{d}{dt} {\bf x} & = & {\bf A}{\bf x} + {\bf B}{\bf u}\\[2ex]
+{\bf y} & = & {\bf C}{\bf x} + {\bf D}{\bf u}
+\end{array} 
+$$
+where {\bf x} is a column matrix of the {\em state} variables, {\bf u} is a column
+matrix of the {\em input} variables, and {\bf y} is a column matrix of the
+desired {\em output} variables. The parameters which govern the natural response of the
+system are contained in the square matrix {\bf A}. The parameters which describe how
+the input is delivered are contained in {\bf B},  the parameters which describe how
+the output depends on the state variables are contained in {\bf C}, and the parameters
+which describe how the output depends directly on the input are contained in {\bf D}.
+\\ 
+
+In the present case there is only one state variable $\omega_m$, one input $T_m$,
+and one output $\omega_m$, so all the matrices reduce to scalars. The state equation
+for
+$\omega_m$ is
+$$
+\frac{d\omega_m}{dt} = -\frac{B_m}{I_{total}}\omega_m + \frac{1}{I_{total}}T_m
+$$
+where $I_{total} = I_r + I_{CD} = (0.904 + 5.12)\mbox{e-5} = 6.02\mbox{e-5 kg-m}^2 $.
+The matrices of the standard form reduce to the following scalars:
+$$
+{\bf x} = \omega_m,\quad {\bf A}=-\frac{B_m}{I_{total}},\quad {\bf u} = T_m,\quad {\bf
+B} =
+\frac{1}{I_{total}}, \quad {\bf y} = \omega_m, \quad {\bf C} = 1, \quad {\bf D} = 0
+$$ 
+\end{itemize}

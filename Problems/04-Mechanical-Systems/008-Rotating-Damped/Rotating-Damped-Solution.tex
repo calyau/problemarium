@@ -1,0 +1,88 @@
+\noindent
+A rotor with moment of inertia  $I$ and angular velocity
+$\omega$ is subjected to an accelerating torque
+$T$ and two retarding friction torques, each modeled linearly as $B\omega$. 
+
+\begin{itemize}
+
+\item [(a)] The equation of motion is 
+\begin{equation}
+I\frac{d\omega}{dt} + 2B\omega = T \qquad \mbox{or} \qquad \frac{d\omega}{dt} = -
+\frac{2B}{I}\omega + \frac{1}{I}T
+\end{equation}
+
+\item [(b)] The steady-state angular velocity, when $T= 10$ Newton-meters, and $I = 0.001$
+kg-m$^2$, and
+$B = 0.005$ N-m/r/s is
+$$
+\omega_{ss} = \frac{T}{2B} = \frac{10}{2(0.005)} = 1000 \mbox{ r/s}
+$$
+
+\item [(c)] Consider the input $T = T_a\sin \Omega t$ to be the imaginary part of the
+complex input $T_a\mbox{exp}(i\Omega t)$ and look for a complex solution of the form
+$\omega = A
+\mbox{exp}(i\Omega t)$. After substitution in (2) we find that this is indeed a solution ,
+if 
+$$
+A = \frac{T_a}{2B + iI\Omega} = \frac{T_a}{2B}\frac{1}{\sqrt{ 1 +
+(\frac{I\Omega}{2B})^2}}\mbox{ exp}(i\phi)
+$$
+where the phase angle $\phi$ is fixed by the relation
+$$
+\tan \phi = -\frac{I\Omega}{2B}
+$$
+The steady-state solution to the input $T = T_a\sin \Omega t$ is then the imaginary part
+of the complex solution $ A \mbox{exp}(i\Omega t)$, which is
+$$
+\omega = \frac{T_a}{2B}\frac{1}{\sqrt{ 1 + (\frac{I\Omega}{2B})^2}}\sin (\Omega t +\phi)
+$$
+The magnitude of the response amplitude is 
+$$
+M(\Omega) = \frac{T_a}{2B}\frac{1}{\sqrt{ 1 + (\frac{I\Omega}{2B})^2}}
+$$
+and the phase angle is
+$$
+\phi = -\tan^{-1}\frac{I\Omega}{2B}
+$$
+For the case where $T_a = 10$ Newton-meters, the values of $M(\Omega)$ and $\phi(\Omega)$
+for the frequencies $\Omega = 50$ rad/sec, $\Omega = 5$ rad/sec, and $\Omega = 0.5$
+rad/sec are
+\begin{itemize}
+\item [(i)] M(50) = $\frac{10}{0.01}\frac{1}{\sqrt{ 1 + (\frac{(0.001)(50)}{0.01})^2}}$ =
+196.1 r/s,\\
+\hspace{0.5in} $\phi(50) = \tan^{-1} (0.001)(50)/0.01 = 1.373 r = 78.7\deg$
+\item [(ii)]  M(5) = $\frac{10}{0.01}\frac{1}{\sqrt{ 1 + (\frac{(0.001)(5)}{0.01})^2}}$
+= 894 r/s, \\
+\hspace{0.5in} $\phi(5) = \tan^{-1} (0.001)(5)/0.01 = 0.463 r = 25.6\deg$
+\item [(iii)]  M(0.5) = $\frac{10}{0.01}\frac{1}{\sqrt{ 1 +
+(\frac{(0.001)(0.5)}{0.01})^2}}$ = 999 r/s,\\
+\hspace{0.5in} $\phi(0.5) = \tan^{-1} (0.001)(0.5)/0.01 = 0.0500 r = 2.86\deg$
+\end{itemize}
+\item [(d)] The limiting value of the magnitude of the response amplitude $M(\Omega)$
+when $\Omega \rightarrow 0$ is $A_o = T_a/2B = 1000$ r/s. The ratio $M(\Omega)/A_o$ is
+0.1961 when $\Omega = 0.5$ rad/sec, 0.894 when $\Omega = 0.05$ rad/sec, and 0.999 when
+$\Omega = 0.005$ rad/sec.
+
+\fig{2_003HW_8Sol_2_M}{width=4.5in}{Magnitude of Response of Rotating Inertia}
+\fig{2_003HW_8Sol_2_p}{width=4.5in}{Phase Angle of Response of Rotating Inertia}
+
+% \begin{figure}[h!]
+%  \begin{center}   \includegraphics[scale=0.6,angle=0]{2.003HW_8Sol_2_M.eps} 
+%			 \caption{Magnitude of Response of Rotating Inertia}
+%    \end{center}
+%			 \end{figure}
+
+% \begin{figure}[h!]
+%  \begin{center}   \includegraphics[scale=0.6,angle=0]{2.003HW_8Sol_2_p.eps} 
+%			 \caption{Phase Angle of Response of Rotating Inertia}
+%     \end{center}
+% 				 \end{figure}
+
+
+\item [(e)] The low-frequency asymptote for $M(\Omega)$ is $A_o = T_a/2B$, while the
+high-frequency asymptote is $T_a/I\Omega$. These asymptotes intersect at the  break
+frequency $\Omega_{break} = 2B/I = 10$ rad/sec.
+\item [(e)] The Bode plots shown in Fig. \figref{2_003HW_8Sol_2_M} and Fig. \figref{2_003HW_8Sol_2_p} were obtaining by running a MATLAB
+script similar to that used in Problem \probref{Sliding Damped}.\\
+
+\end{itemize}

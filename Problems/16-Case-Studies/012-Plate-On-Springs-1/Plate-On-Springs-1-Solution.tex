@@ -1,0 +1,54 @@
+\fig{Plate-On-SpringsFig}{width=4.5in}{Steel Plate on Springs}
+\noindent
+The displacement $y_k$ measures the vertical extension of the four springs from the
+equilibrium configuration where the weight of the plate $mg$ is balanced by initial
+compressive forces in the springs. The excess tensile force in each spring due to a
+displacement
+$y_k$ is $f_{ki} = k_cy_k \quad (i= 1,\cdot \cdot \cdot, 4)$. The total vertical spring force
+is $f_k = 4 f_{ki} = 4 k_c y_k = k y_k $. The constitutive equation for the mass is Newton's
+law $f_m = m dv_m/dt$. When friction is absent and there is no external load, the force balance
+equation is simply $-f_k = f_m$, or
+$$
+-ky_k = m\frac{dv_m}{dt}, \quad \mbox{or} \quad   -ky_k = m\frac{dv_k}{dt} 
+$$
+on using the geometric compatibility condition $v_m = v_k$. The standard form of the
+differential equation (See Lecture notes of 9/15/99) is
+$$
+\frac{d^2y_k}{dt^2} + (\frac{k}{m}) y_k =0
+$$
+Guess a solution of the form $y_k = A \exp(\lambda t)$, which leads to the characteristic
+equation 
+$$
+\lambda^2 + \omega_o^2 = 0
+$$
+where $\omega^2 = k/m$. The roots of the characteristic equation are $+i\omega_o$ and
+$-i\omega_o$, and the general solution of the differential erquation is
+$$
+y_k = A \exp(i\omega_o t) + B \exp(-i\omega t)
+$$
+An alternative form of the general solution can be obtained by introducing {\em Euler's
+formula} $\exp(i\omega_o t) = \cos \omega_o t + i\sin\omega_o t$.
+$$
+y_k = C_1 cos \omega_o t + C_2 \sin\omega_o t
+$$
+These two forms of solution are equivalent if the constants of integration are related as
+follows:
+\begin{eqnarray*}
+C_1 & = &  A + B  \qquad  A  =  \frac{1}{2} ( C_1 + C_2 )\\
+C_2 & = &  A - B  \qquad  B  =  \frac{1}{2} ( C_1 - C_2 )
+\end{eqnarray*}
+The given initial conditions are $y_k(0) = 0$ and $dy_k/dt(0) = v_o$. Using the trigonometric
+form   of the general solution, we have
+$$
+y_k = C_1  \cos \omega_o t + C_2 \sin\omega_o t \qquad \mbox{and} \qquad \frac {dy_k}{dt} = 
+-C_1 \omega_o \sin\omega_o t + C_2 \omega_o \cos \omega_o t
+$$
+Setting $t = 0$ yields
+$$
+C_1 = 0 \qquad \mbox{ and } \qquad C_2 = \frac{v_o}{\omega_o}
+$$
+so the displacement history of the plate, starting from rest at the equilibrium position with
+the initial velocity $v_o$ is
+$$
+y_k (t) = \frac{v_o}{\omega_o} \sin \omega_o t
+$$

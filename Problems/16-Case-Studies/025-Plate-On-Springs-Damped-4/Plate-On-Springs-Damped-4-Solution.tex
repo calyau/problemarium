@@ -1,0 +1,58 @@
+Due to the application of a 1.0 Newton step-force, the system oscillates at its damped natural
+frequency $\omega_d$ about the new equilibrium position $y_k = \Delta$. From the given Displacement
+Response plot, the equilibrium offset $\Delta$ can be estimated to be $\Delta$ = 4.4 x 10$^{-4}$ meters.
+The damped natural frequency can be estimated by counting the cycles, 10, in 2.0 seconds, which gives a
+damped period $T_d = 0.2$ seconds, and $\omega_d = 2\pi/T_d = 31.4$ rad/sec. The logarithmic decrement LDR
+can be estimated by measuring the ratios of successive peak amplitudes. This is generally a difficult
+measurement to make accurately. One way to increase the accuracy is to make a large number of measurements
+based on different pairs of successive peaks, and average the results. Draw a line across the plot at $y =
+\Delta$ and measure the amplitudes of several peaks. Since only the ratio of successive peaks will be
+used, the measurements can be in terms of any convenient length unit. The measurements below are in
+millimeters.
+\begin{center}
+\( \begin{array}{ccc}
+Station & Amplitude & Ratio \\
+0 & 6.22 & -  \\
+1 & 4.86 & 0.781 \\
+2 & 4.00 & 0.823 \\
+3 & 3.08 & 0.770 \\
+4 & 2.56 & 0.831 \\
+5 & 1.94 & 0.758 \\
+6 & 1.68 & 0.866 
+\end{array} \)
+\end{center} 
+
+\noindent
+The average of these first six ratios is 0.805, so the estimate for the LDR is  $ln \,0.805 = -0.217$.
+
+\begin{itemize}
+\item [(a)] The estimated stiffness is 
+$$
+k = \frac{f_a}{\Delta} = \frac{1.0}{4.4 \times 10^{-4}} = 2270 \mbox{ Newtons/meter}
+$$
+\item [(b)]  To estimate the mass $m$, when the stiffness $k$ is known, it is necessary to know the {\em
+undamped} natural frequency $\omega_o$. At this point we know only  the {\em damped} natural frequency
+$\omega_d$. We can postpone estimation of the mass $m$ until the damping ratio $\zeta$ is estimated in
+(c) below, or we can assume, since more than ten cycles of oscillation are visible, that the damping is
+sufficiently light to permit us to make the approximation that $\omega_o \approx \omega_d$, in which case 
+$$
+m \approx  \frac{k}{\omega_d^2} = \frac{ 2270 }{ (31.4 )^2} = 2.30 \mbox{ kg}
+$$
+\item [(c)]
+To estimate the damping parameter $b$, we need to know the damping ratio $\zeta$. The damping ratio
+follows from the log decrement ratio, LDR, according to the formula:
+$$
+\zeta^2 = \frac{ LDR^2}{ \pi^2 + LDR^2} 
+$$
+Insertion of the estimation LDR $= -0.217$ yields $\zeta \approx
+0.069$. (Note: With this value of $\zeta$ the undamped natural frequency  is estimated as follows
+$$
+\omega_o = \frac{\omega_d}{\sqrt{1 - \zeta^2}} \approx \frac{31.4}{\sqrt{ 1- (0.069)^2}} = 31.5 \mbox{
+rad/sec}
+$$
+With this estimate for $\omega_o$ the mass $m$, previously estimated in (b) above at 2.30 kg, would now be
+estimated to be 2.29 kg.  The damping parameter $b$ is then estimated as 
+$$
+b = 2\zeta \omega_o m \approx 2(0.069)(31.5)(2.29) = 9.95 \mbox{ kg/sec, or  9.95 N/m/sec}
+$$
+\end{itemize}

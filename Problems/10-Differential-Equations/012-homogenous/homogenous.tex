@@ -1,0 +1,24 @@
+%Homogenous and Particular Solutions
+
+For this problem, we use the rotational system of Lab 2, seen in Figures \figref{assembly} and \figref{lumped}. Refer to Prelab 2 for more details. In the prelab, you are asked to calculate the moment of inertia for the shaft with and without the flywheel, and to use the video shown on the course web page to extract an estimate of the damping coefficient~$c$ resulting from the honey in the cup at the bottom of the shaft. Note that in the video the flywheel is attached to the shaft, and so for this problem you will use the inertia value with the flywheel present. Use the following values in this problem:
+\begin{center}
+$K=10^{-2}$Nm , $I=0.000317{\rm kg-m^2}$ and $c =0.0011$N-m-sec/rad
+\end{center}
+\fig{assembly}{width=4.5in}{Rotational System}
+\fig{lumped}{width=3in}{Lumped System Model}
+\begin{itemize}
+\item[(a)]Assume that the Lab 2 system is driven by an input torque~$T_{in}$ acting on the rotating shaft, and has a resulting angular velocity~$\omega$. Write a differential equation which describes the system with the given torque input.
+
+\item[(b)]Now assume that the torque is a step of magnitude $K$, {\em i.e.}, $T_{in} = K u_s(t)$, and that the shaft has an initial angular velocity~$\omega(0) = \omega_0$. Find the particular and homogeneous solutions and combine these to write an expression for the total solution. Given the input magnitude~$K$, for what initial velocity will the solution reach final value in zero time, {\em i.e.}, there will be no transient?
+
+\item[(c)]Accurately sketch the solutions for $K=10^{-2}$~Nm, and for each of the following initial angular velocities: $\omega_0 = 0$~rad/sec; $\omega_0 = 40$~rad/sec.
+
+\item[(d)]Now we change the torque source to a sinusoidal input $T_{in} = u_s(t) K \cos \Omega t $ . Again the system has an initial angular velocity~$\omega(0) = \omega_0$. Note that the step function~$u_s(t)$ which multiplies the cosine function ``turns on'' the input at~$t=0$.The homogeneous solution will have the same form as in part~b), so you will not need to repeat this calculation. We ask you to find the particular solution in two ways. The first is by using only trigonometric functions, and no complex variable representations. The second approach is by writing the input as the real part of a complex exponential.
+
+\begin{itemize}
+\item[(i)]Solve for the particular solution~$\omega_p(t)$ to the cosinusoidal drive without making use of complex notation. You'll need to work through some trigonometric identities to work out the solution.
+\item[(ii)]Solve for the particular solution~$\omega_p(t)$ to the cosinusoidal drive by using complex notation. That is, we recognize that the input can be expressed as $T_{in} = {\rm Re}\{ u_s(t) K e^{j\Omega t}\}$. Then because the system is linear, we can first solve for the particular solution for a complex-valued input $T_{in} =  u_s(t) K e^{j\Omega t}$, taking the real part of the solution at the end to find the particular solution for the original real-valued input. The solution should be the same as you found in part~i). As you'll see, the math is simpler via this path than for the solution taken in~i) by using trigonometric identities. As the system order grows larger than this first-order example, this simplification becomes more significant.
+\end{itemize}
+
+\item[(e)]Assume that the initial shaft velocity is zero, {\em i.e.}, $\omega_0 = 0$. For the particular solution to the sinusoidal drive that you found above, what homogeneous solution is required to satisfy this initial condition? Use Matlab to plot the total solution for~$K = 10^{-2}$, and for the following two values of input frequency: $\Omega = 0.5$~rad/sec; $\Omega = 20$~rad/sec. How do these two solutions differ in appearance? Specifically,  how significant is the homogeneous solution in these two? Also, what effect does the system have on the output sinusoidal magnitude and phase relative to the input?
+\end{itemize}

@@ -1,0 +1,70 @@
+\fig{2_003HW_5Sol_2}{width=6in}{Garage Door support System}
+%\begin{figure}[h!]
+%  \begin{center}
+%   \includegraphics[scale=0.6,angle=0]{2.003HW_5Sol_2.eps} 
+%			 \caption{Garage Door support System}
+%    \end{center}
+
+%\end{figure}
+\noindent
+To model the pulley system, we assume that the inertia of the pulleys and cable is negligible
+in comparison with the mass of the garage door. Furthermore we assume that the cable is flexible
+(it bends easily) but stretches very little in comparison with the extension of the spring. Let
+$x$ be the horizontal displacement of the pulley attached to the end of the spring, and let $y$
+be the vertical displacement of the door, both measured from the equilibrium position of the
+door hanging freely under the influence of gravity. In the equilibrium position, the tension
+$T_o$ in the cables must equal the weight $mg$ of the door. The total force in the spring is
+$2T_o$ which has produced an initial extension $\Delta$ of the springs, where $\Delta = 2T_o/k
+= 2mg/k$.\\
+
+In a small oscillation about the equilibrium position, the displacements $x(t)$ and $y(t)$
+oscillate about zero and the tension in the cable oscillates about the initial tension $T_o =
+mg$. When the cable remains taut, the displacements $x$ and $y$ are linked by the geometric
+compatibility requirement $y = 2x$. This is the crucial insight for this system, and it is
+not immediately obvious to all. One way to see it is to imagine that the door and the cables
+are temporarily frozen in position while the pulley attached to the spring is displaced a
+distance $x$ to the left. An empty loop of cable appears, to the right of the pulley, with a
+straight length $x$ in the upper cable and a straight length $x$ in the lower cable. Now with
+the pulley fixed, gradually lower the door to take up the slack in the empty loop. It will be
+necessary to lower the door a distance $y = 2x$ to make the cable taut again.
+
+\begin{itemize}
+\item [(a)] To formulate a model to analyze the door oscillations we need to assemble the
+geometric compatibility requirements, the constitutive equations, and the force balance
+requirements. The {\em geometric compatibility} requirement is 
+$$
+y = 2x
+$$
+The {\em constitutive equations} for the door and the spring are
+$$
+f_m = \frac{m}{2}\frac{d^2y}{dt^2} \qquad \mbox{and} \qquad 2T = k(\Delta + x) = 2mg + kx
+$$
+and the {\em force balance} requirement is
+$$
+f_m = mg -T
+$$
+These relations constitute a mathematical model of the garage door system. They can be organized
+into a single differential equation for either $x$ or $y$ by inserting the constitutive
+equations for $f_m$ and $T$ in the force balance equation and using the compatibility
+requirement to eliminate $x$ in favor of $y$, or {\em vice versa}. The result is either
+$$
+m\frac{d^2y}{dt^2} + \frac{k}{2}y = 0 \qquad \mbox{or} \qquad m\frac{d^2x}{dt^2} + \frac{k}{2}x
+= 0 
+$$
+Note that because the origins for the displacements $x$ and $y$ were established at the
+equilibrium position, the gravity force has canceled out of the equations of motion. 
+\item [(b)] The undamped natural frequency $\omega_o$ for the preceding equations is
+given by
+$$
+\omega_o^2 = \frac{k}{2m} = \frac{kg}{2W}
+$$
+where $W$ is the weight of the door and $g = 386$ in/sec$^2$ is the acceleration of gravity.
+The frequency of oscillation $f_o$ in Hz is
+$$
+f_o = \frac{\omega_o}{2\pi} = \frac{1}{2\pi}\sqrt{\frac{(5)(386)}{2(200)}} = 0.350 \mbox{ Hz}
+$$
+\item [(c)] It is assumed that the door only moves vertically in the small oscillation. The
+inertia of the pulleys, cable, and spring is neglected. The elasticity of the cable in tension
+is neglected, and it is assumed that the tension $T$ is uniform throughout the length of the
+cable.
+\end{itemize}

@@ -1,0 +1,69 @@
+\fig{disk_drive_f1}{width=3in}{Free body diagram of disk drive spindle}
+%\begin{figure}\begin{center}
+%\includegraphics[width=2in]{disk_drive_f1.eps}\caption{Free body diagram of disk drive spindle}
+%\label{fig:2}\end{center}
+%\end{figure}
+
+\begin{enumerate}
+\item Figure \figref{disk_drive_f1} shows the free body diagram for the spindle.
+Note: that all constitutive equations are included with the
+diagram.\\
+
+
+\item
+\begin{eqnarray*}
+J\dot{\omega}&=&\tau_m-\tau_b\\
+J\dot{\omega}&=&\tau_m-b\omega\\
+\dot{\omega}+\frac{b}{J}\omega&=&\frac{\tau_m}{J}
+\end{eqnarray*}
+
+\item When the disk spins down $\tau_m=0$ therefore our equation of
+motion becomes
+\begin{eqnarray*}
+\dot{\omega}+\frac{b}{J}\omega&=&0
+\end{eqnarray*}
+We know that the solution for this must take the form
+$\omega(t)=Ae^{st}=Ae^{-t/\tau}$. If we substitute into the
+equation of motion we get
+\begin{eqnarray*}
+Ase^{st}+A\frac{b}{J}e^{st}&=&0\\
+s&=&-\frac{b}{J}\\
+\tau&=&\frac{J}{b}\:\rightarrow\:b=\frac{J}{\tau}\\
+b&=&\frac{0.001}{0.5}\frac{\mbox{kg
+m}^2}{\rm{s}}=0.002\frac{\mbox{N m s}}{\rm{rad}}
+\end{eqnarray*}
+Please note that angular velocity must always be in rad/s (the
+unit label rad=1) unless otherwise noted.
+
+\fig{disk_drive_d}{width=4in}{Plot $\omega$ vs time}
+%\begin{figure}\begin{center}
+%\includegraphics[width=3in]{disk_drive_d.eps}\caption{Plot $\omega$ vs time}
+%\label{fig:3}\end{center}
+%\end{figure}
+
+
+\item To determine $\omega(t)$, we need to determine the final
+velocity of the disk. When $\dot{\omega}=0$ the characteristic
+equation become
+\begin{eqnarray*}
+b\omega=\tau_m\:\rightarrow\:\omega_f=\frac{\tau_m}{b}=250 r/s
+\end{eqnarray*}
+Since the initial velocity of the system is 0, we know the
+solution must be of the form
+\begin{eqnarray*}
+\omega(t)&=&\omega_f(1-e^{-t/\tau})=250(1-e^{-2t})
+\end{eqnarray*}
+Figure \figref{disk_drive_d} shows the $\omega(t)$
+\fig{disk_drive_e}{width=4in}{Plot $\omega$ vs time}
+%\begin{figure}\begin{center}
+
+%\includegraphics[width=3in]{disk_drive_e.eps}\caption{Plot $\omega$ vs time}
+%\label{fig:4}\end{center}
+%\end{figure}
+
+\item $\omega(t)$ for $t>t_1$ is
+\begin{eqnarray*}
+\omega(t)&=&\omega_fe^{-(t-t_1)/\tau}=250e^{-2(t-t_1)}
+\end{eqnarray*}
+Figure \figref{disk_drive_d} shows the time response of the disk.
+\end{enumerate}

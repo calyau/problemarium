@@ -1,0 +1,84 @@
+\noindent
+Fig. \figref{2_003HW_5Sol_1} shows an idealized model of the engine of mass $m = W/g$ with shock-absorbing
+packaging, represented by the springs with stiffness $k$ and damping parameter $b$, in a crate
+which is fixed to a truck. The velocity of the truck, with respect to an inertial reference
+frame, is $v_{truck}$,  and the velocity of the engine, with respect to an inertial reference
+frame, is $v_{engine}$. The relative displacement of the engine with respect to the crate is
+$x_{rel}$. The origin for $x_{rel}$ is taken to be the equilibrium position of the engine in
+the motionless crate. In problems like this, where relative motion is involved, it is important
+to remember that Newton's law only applies to motions with respect to an {\em inertial} reference
+frame
+
+\fig{2_003HW_5Sol_1}{width=4.5in}{Model of Engine in Crate on Moving Truck}
+
+%\begin{figure}[h!]
+%\begin{center}
+% \includegraphics[scale=0.6,angle=0]{2.003HW_5Sol_1.eps} 
+%		 \caption{Model of Engine in Crate on Moving Truck}
+% \end{center}
+
+%\end{figure}
+
+\begin{itemize}
+\item [(a)] The {\em geometric compatibility} conditions are
+$$
+\frac{dx_{rel}}{dt} = v_{rel} \qquad \mbox{and} \qquad v_{engine} = v_{truck} + v_{rel}
+$$
+The {\em constitutive equations} are
+$$
+f_m = m\frac{dv_{engine}}{dt}, \qquad f_{spring} = kx_{rel}, \qquad \mbox{and} \qquad f_{damping}
+= bv_{rel}
+$$
+and the {\em force balance} condition is
+$$
+f_m = -2 f_{spring} - 2f_{damping}
+$$
+The six preceding equations constitute a mathematical model for the longitudinal motion of the
+engine with respect to the crate.
+\item [(b)] A single differential equation in terms of $x_{rel}$ can be derived by inserting 
+the spring force $f_{spring} = kx_{rel}$ and the damping force $f_{damping} = bdx_{rel}/dt$ in
+the force-balance equation, along with $f_m$ expressed as $f_m = m(dv_{truck}/dt +
+d^2x_{rel}/dt^2)$. The result is
+$$
+m\frac{d^2  x_{rel}}{dt^2} + 2 b\frac{dx_{rel}}{dt} + 2 k x_{rel} = -m\frac{dv_{truck}}{dt}
+$$
+The form of this equation is similar to that for the equation for the displacement of the
+steel plate on springs. Here the unknown response is a {\em relative} displacement and the
+driving force is the negative of the force that would be required to give  the engine the same
+acceleration as the truck. A single differential equation for the relative {\em velocity} of the
+engine with respect to the crate is obtained by differentiating every term in the preceding
+equation.
+$$
+m\frac{d^2  v_{rel}}{dt^2} + 2 b\frac{dv_{rel}}{dt} + 2 k v_{rel} = -m\frac{d^2v_{truck}}{dt^2}
+$$
+\item [(c)] A state-determined system for the state variables $x_{rel}$ and $v_{eng}$ can be
+obtained by expressing the forces in the force-balance equation of (a) in terms of 
+$x_{rel}$ and $v_{rel} = v_{eng} - v_{truck}$. The two first-order differential equations for
+the state-determined system are
+$$
+\begin{array}{rcl}
+\displaystyle\frac{dx_{rel}}{dt} & = & v_{eng} - v_{truck}\\[2ex]
+\displaystyle\frac{dv_{eng }}{dt} & = & -\displaystyle\frac{k}{m} x_{rel} -
+\displaystyle\frac{b}{m}v_{eng} + \displaystyle\frac{b}{m}v_{truck}
+\end{array}
+$$
+and the desired output is obtained from
+$$
+v_{rel} = v_{eng} - v_{truck}
+$$
+In matrix form 
+$$
+\frac{d{\bf X}}{dt} = {\bf A}{\bf X} + {\bf B}{\bf u} \qquad \mbox{ with} \qquad y = {\bf
+C}{\bf X} + {\bf D}{\bf u}
+$$
+with
+$$
+{\bf X} = \left \{\begin{array}{c} x_{rel} \\[2ex] v_{eng}\end{array} \right \}\quad
+{\bf A} = \left [\begin{array}{rr} 0 & 1 \\[2ex] -\frac{k}{m} & -\frac{b}{m}\end{array}\right]
+\quad
+{\bf B} = \left \{\begin{array}{c} -1 \\[2ex] \frac{b}{m} \end{array} \right \} \quad 
+{\bf C} = \{\,\,0\,\,\,\,1 \,\,\} \quad {\bf D} = [-1]
+$$
+and $y = v_{rel}$ and $u = v_{truck}$.
+\end{itemize}
+

@@ -1,0 +1,90 @@
+
+\begin{itemize}
+\item[(a),(b)]
+The
+differential equation for the system is
+\begin{equation}
+m \ddot{x} +b \dot{x}+k x=F
+\label{eqn_prob1_sys},
+\end{equation}
+The particular solution will be:
+\begin{equation}
+x_p(t)=F/k.
+\end{equation}
+The homogenous solution has the form:
+\begin{equation}
+x_h(t)=Ae^{-\zeta \omega_n t}\cos(\omega _d t)+Be^{-\zeta \omega_n t}\sin(\omega _d t)
+\end{equation}
+
+Plugging the initial conditions into the full solution
+\begin{align}
+x(t)&=Ae^{-\zeta \omega_n t}\cos(\omega _d t)+Be^{-\zeta \omega_n t}\sin(\omega _d t)+F/k \\
+0 &= A + F/k\\
+A &= -F/k\\
+\dot x(t) &= e^{-\zeta\omega_n t}\bigl((-A \omega_d \sin{\omega_d t}- A\zeta\omega_n \cos{\omega_d t})+ (B \omega_d \cos{\omega_d t} - B \zeta\omega_n \sin{\omega_d t})\bigr)\\
+0 &= -A \zeta\omega_n + B \omega_d\\ 
+B &= -\frac{A \zeta\omega_n}{\omega_d}
+\end{align}
+
+For $m=500 $kg, $k=5\times 10^4$N/m and $b=2 \times 10^3$ Ns/m,
+\begin{align}
+\omega_n =\sqrt{\frac{k}{m}}&=10 \\
+\zeta =\frac{c}{2 \sqrt{km}}&=0.2\\
+\omega_d=\omega_n \sqrt{1-\zeta^2}&=9.8\\
+\sigma=\zeta \omega_n&=2; \\ 
+A&=-0.01\\
+B&=2.04 \cdot 10^{-3}\\
+x(t) &= -0.01e^{-2 t}\cos(9.8 t)-.00204 e^{-2t}\sin(9.8 t)+ .01 \label{underdamped solution }
+\end{align}
+The result is plotted in Figure~\figref{car1}.  
+
+
+
+\item[(c)]The
+passengers will not like this ride because there are too many
+oscillations. when $b=2 \cdot \sqrt{km}=10000$, the system will
+be critically damped, in this case the complete solution has the
+form:
+\begin{align}
+x(t)&= Ae^{-\omega_n t}+Bte^{-\omega_n t}+F/k\\
+x(0)&= A + F/k\\
+A &= -F/k\\
+A &= -0.01\\
+\dot {x}(0)&= -\omega_n A + -\omega_n Bte^{-\omega_n t} + Be^{-\omega_n t}\\
+0 &=-\omega_n A + B\\
+B &= \omega_n A\\
+B &= -0.1\\
+x(t) &= -0.01 e^{-\omega_n t} -0.1te^{-\omega_n t}+0.01 \label{critically damped solution}
+\end{align}
+
+In order to find the acceleration for the under-damped case,
+differentiate equation \ref{underdamped solution } twice with respect to time,
+\begin{align}
+x(t) &= -0.01e^{-2 t}\cos(9.8 t)-.00204 e^{-2t}\sin(9.8 t)+ .01\\
+\dot x(t) &= .10208e^{-2t}\sin{9.8t}\\
+\ddot x(t)&= e^{-2t}\cos{9.8t} - .20416^{-2t}\sin{9.8t}
+\end{align}
+
+
+The maximum acceleration will happen at $t=0^+$
+\begin{align}
+\ddot{x}(t=0+) &= 1\\ 
+\end{align}
+So the maximum acceleration is 1m/$\it{sec}^2$.
+
+Similarly, for the critically damped case, differentiating
+equation \ref{critically damped solution} twice,
+\begin{align}
+x(t) &= -0.01 e^{-\omega_n t} -0.1te^{-\omega_n t}+0.01\\
+\ddot{x}(t) &= (1-10t)e^{-10t} \\
+\ddot{x}(0+) &= 1
+\end{align}
+
+So the accelerations will be the same. 
+
+\item[(d)]From the step response, the 5$\%$ settling time  is
+1.35 sec in the under-damped case and 0.47 sec in the
+critically-damped case.
+
+\fig{car1}{width=4.5in}{Step Response}
+\end{itemize}

@@ -1,0 +1,12 @@
+%Car Suspension 2
+
+A simplified model for a car suspension is shown in Figure \figref{Car-Suspension}. Here, the road position is $r(t)$, and the car body position is $x(t)$. A force $F$ is applied to the body mass. Assume $r(t)=0$ throughout this problem. We also let the force be a step function $F(t) = 500 u_s(t)$ [N].
+
+
+\begin{enumerate} 
+\item Solve for the resulting step response $x(t)$ from zero initial conditions. Write an expression for the response as a function of time, and use Matlab to graph this response. For this problem, use the parameters: $m= 500$~kg, $k=5 \times10^4$~N/m, and~$b = 2 \times 10^3$~Ns/m. 
+\item For these parameters, the system will be underdamped. What are the values of $\omega_n$, $\zeta$, $\omega_d$, and~$\sigma$? 
+\item Comment on the quality of the response to the step. Will the passengers like this ride? For what value of $b$ would the system have critical damping? Recalculate the step response for this critical value of damping, and compare the maximum resulting acceleration experienced by the passengers to the underdamped case. 
+\item Compare the 5\% settling time for position $x(t)$ for both cases.
+\end{enumerate}
+\fig{Car-Suspension}{width=3in}{Car suspension quarter model}

@@ -1,0 +1,6 @@
+% Plate On Springs 
+
+\fig{Plate-On-SpringsFig}{width=4.5in}{Steel Plate on Springs}
+%\begin{figure}[htbp]\begin{center}\includegraphics{\problempath Fig.\gmode}\caption{Steel Plate on Springs}\label{fig:\problem}\end{center}\end{figure}
+
+In class a model of the vertical motion of a steel plate mounted on four springs (Fig. \figref{Plate-On-SpringsFig}) analyzed. Consider the limiting case where all friction is absent. Derive an equation for the displacement history of the plate when it starts at $t = 0$ from its equilibrium position with the initial velocity $v_o$.\\

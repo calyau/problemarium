@@ -1,0 +1,135 @@
+
+\begin{itemize}
+\item[(a)] Figure~\figref{rotationalsys} shows the model for
+inertia and damper system. The arrows in the figure show the
+reference directions for the physical variables.  Separating the
+model into parts for each element, we can get the free body
+diagram as in Figure~\figref{rotationalfbd}.  Note the two $T_d$ have
+equal values but opposite directions, because they are a pair of
+acting force and reacting force.\\
+
+According to Newton's second law, we can derive the differential
+equation for the inertia element:
+\begin{equation}
+I\dot{\omega}=\sum{T}=T_{in}-T_d. \label{eqn_inertia}
+\end{equation}
+
+For the damping, the constitute relation is:
+\begin{equation}
+T_d=C\omega \label{eqn_damper}
+\end{equation}
+Combining equation~\ref{eqn_inertia} and ~\ref{eqn_damper}, we can
+get
+\begin{equation}
+I\dot{\omega}+C\omega=T_{in} \label{eqn_sys}
+\end{equation}
+\fig{rotationalsys}{width=4in}{System Model}
+\fig{rotationalfbd}{width=4in}{Free Body Diagram}
+
+\item[(b)]The characteristic equation is
+\begin{equation}
+Is + C = 0 \label{cha_eqn}
+\end{equation}
+The solution is $s=-\frac{C}{I}$, so the homogenous solution is
+$\omega_h=Ae^{st}=Ae^{-\frac{C}{I}t}$.  The parameter $A$ will be
+determined by the initial condition.  To get the particular
+solution for input $T_{in}=Ku_s(t)$, we guess that the solution
+has the form $\omega_p=B$. Plugging it into equation
+~\ref{eqn_sys}, we get $B*C=K$. So $B=K/C$, and the particular
+solution is $\omega_p=K/C$.  The complete solution is
+\begin{equation}
+\omega=\frac{K}{C}+Ae^{-\frac{C}{I}t}
+\end{equation}
+With the initial condition, we have
+\begin{equation}
+\omega_0=\frac{K}{C}+A.
+\end{equation}
+\begin{equation}
+A=\omega_0-\frac{K}{C}.
+\end{equation}
+The complete solution is
+\begin{equation}
+\omega=(\omega_0-\frac{K}{C})e^{-\frac{C}{I}t}+\frac{K}{C}.
+\end{equation}
+
+When $\omega_0=\frac{K}{C}$, there will be no transient.
+
+
+\item[(c)] For $K=10^{-2}Nm$ , $I=0.000317kg-m^2$ and $c =
+0.0011
+N-m-sec/rad$,\\
+(i) when $\omega_o=0rad/sec$,
+$\omega=-9.0909e^{-3.4700t}+9.0909$,\\
+(ii) when $\omega_o=40rad/sec$,
+$\omega=30.9091e^{-3.4700t}+9.0909$. \\
+The result is plotted in
+Figure~\figref{rotstepresponse}.\\ \\
+\fig{rotstepresponse}{width=4in}{Step Response}
+
+
+\item[(d)]
+\begin{itemize}
+\item[(i)]For cosine input, we guess that the particular
+solution takes the form of $\omega_p=B_1 cos(\Omega t)+B_2
+sin(\Omega t)$. Plugging it back into the differential equation
+~\ref{eqn_sys},
+\begin{eqnarray}
+I*(-\Omega B_1 sin(\Omega t)+\Omega B_2 cos(\Omega t))+C*(B_1
+cos(\Omega t)+B_2 sin(\Omega t))=K cos(\Omega t)   \\
+-\Omega I B_1+C B_2=0  \ \ \Omega I B_2+C B_1=K \\
+B_1=\frac{K C}{C^2+I^2 \Omega^2} \\
+B_2=\frac{K I \Omega }{C^2+I^2 \Omega^2}
+\end{eqnarray}
+
+The complete solution is
+\begin{equation}
+\omega_p=\frac{K C}{C^2+I^2 \Omega^2} cos(\Omega t)+\frac{K I
+\Omega
+}{C^2+I^2 \Omega^2} sin(\Omega t) \\
+\end{equation} \\
+
+\item[(ii)]In complex fomat, the cosine input can be
+expressed as $T_{in}=K cos \Omega t= Re \{ K e^{j \Omega t}  \}$,
+we guess that the particular solution takes the form of $\omega_p=
+Re \{ B e^{j \Omega t}  \}$ . Plugging it back into the
+differential equation ~\ref{eqn_sys},
+\begin{eqnarray}
+Re \{ ( B I (j \Omega ) + C B) e^{j \Omega t}  \} = Re \{ K e^{j
+\Omega t}  \} \\
+B=\frac{K}{C+j \Omega I}
+\end{eqnarray}
+
+The complete solution is
+\begin{eqnarray}
+\omega_p= Re \{ \frac{K}{C+j \Omega I} e^{j \Omega t} \} \\
+=\frac{K C}{C^2+I^2 \Omega^2} cos(\Omega t)+\frac{K I
+\Omega }{C^2+I^2 \Omega^2} sin(\Omega t)
+\end{eqnarray} \\ \\
+\end{itemize}
+\item[(e)]The complete solution is
+\begin{align}
+\omega &= \omega_h+\omega_p  \\
+&= A e^{-\frac{C}{I}t}+\frac{K C}{C^2+I^2 \Omega^2} cos(\Omega
+t)+\frac{K I \Omega }{C^2+I^2 \Omega^2} sin(\Omega t)
+\end{align}
+
+For zero initial condition, we can get $A=-\frac{KC}{C^2+I^2
+\Omega^2}$,
+\begin{eqnarray}
+\omega=\frac{K C}{C^2+I^2 \Omega^2} (cos(\Omega
+t)-e^{-\frac{C}{I}t})+\frac{K I \Omega
+}{C^2+I^2 \Omega^2} sin(\Omega t) \\
+\end{eqnarray}
+
+The total solution is plotted in Figure~\figref{sinresponse}. From
+the figure we can see that the output amplitude at
+$\Omega=0.5rad/sec$ is much larger than the output at
+$\Omega=20rad/sec$.  For $\Omega=0.5rad/sec$, the homegeous
+solution have significant effect in the first cycle.  For
+$\Omega=20rad/sec$, the effect of the homegeous solution is
+negligible.  From the total solution expression, at high frequency
+the system significantly attenuate the output sinusoidal magnitude
+, ``sin'' component will dominate the output and thus the phase
+shift will be 90 degree.
+\fig{sinresponse}{width=4in}{Sinusoidal Response}
+\end{itemize}

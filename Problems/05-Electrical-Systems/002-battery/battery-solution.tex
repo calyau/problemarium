@@ -1,0 +1,123 @@
+\begin{enumerate}
+
+\item The short circuit current $I_{sc}$ is dependent of the battery
+internal resistance as follows:
+
+\begin{eqnarray*}
+R_b&=&\frac{1.5V}{I_{sc}}\\
+R_b&=&\frac{1.5V}{5.7A}\\
+R_b&=&0.26\:\Omega\\
+\end{eqnarray*}
+
+\item The power $P$ dissipated will be as follows:
+
+\begin{eqnarray*}
+P&=&V{I_{sc}}\\
+P&=&(1.5V)(5.7A)\\
+P&=&8.55W\\
+\end{eqnarray*}
+
+The power is being dissipated at the battery internal resistance,
+heating up the battery as a consequence.
+
+\item In one time constant $\tau=R_{l}C$ the capacitor voltage
+should drop to 37 percent.  So
+
+\begin{eqnarray*}
+\tau&=&10\min\\
+\tau&=&600\sec\\
+R_l&=&\frac{600\sec}{120*10^{-6}\:F}\\
+R_l&=&5*10^{6}\:\Omega\\
+\end{eqnarray*}
+
+\item Circuit diagram as follows:
+\fig{Battcap}{width=3in}{Circuit diagram of battery charging capacitor}
+%\begin{figure}[ht!]
+%\centering
+%\includegraphics[width=3in]{Battcap.eps}
+%\caption{Circuit diagram of battery charging capacitor}
+%\label{fig:Battcap}
+%\end{figure}
+
+\item Making the analysis using two loop currents we have the
+following:
+
+\begin{eqnarray*}
+I_1&=&\frac{1.5V-v_c}{R_b}\\
+I_2&=&\frac{v_c}{R_l}\\
+I_1-I_2&=&C\frac{dvc}{dt}\\
+\end{eqnarray*}
+
+Replacing $I_1$ and $I_2$ we have the following:
+
+\begin{eqnarray*}
+({R_b}{R_l})C\frac{dv_c}{dt}+({R_b}+{R_l})v_c-(1.5V)R_l&=&0\\
+156\frac{dv_c}{dt}+{5*10^{6}}v_c-7.5*10^{6}&=&0\\
+\end{eqnarray*}
+
+\item Homogenous solution $v_c=Ae^{st}$ and
+$\frac{dv_c}{dt}=Ase^{st}$, replacing
+
+\begin{eqnarray*}
+156Ase^{st}+5*10^{6}Ae^{st}&=&0\\
+s&=&-32x10^{3}\\
+\end{eqnarray*}
+
+Particular solution $v_c=Ae^{st}+B$ and $\frac{dv_c}{dt}=Ase^{st}$,
+with boundary condition ${v_{c}}(t=0)=0$, replacing
+
+\begin{eqnarray*}
+A&=&{-B}\\
+B&=&1.5V\\
+A&=&{-1.5V}\\
+\end{eqnarray*}
+
+So $v_c=1.5(1-e^{-32.1*10^{3}}t)$
+
+\fig{Battcapch}{width=4.5in}{Charging capacitor}
+%\begin{figure}[ht!]
+%\centering
+%\includegraphics[width=3in]{Battcapch.eps}
+%\caption{Charging capacitor} \label{fig:Battcapch}
+%\end{figure}
+
+The system pole is located at $s=-32.1*10^{3}$, as shown on figure
+\figref{pole1}
+
+\fig{pole1}{width=4.5in}{Pole location}
+%\begin{figure}[ht!]
+%\centering
+%\includegraphics[width=3in]{pole1.eps}
+%\caption{Pole location} \label{fig:pole1}
+%\end{figure}
+
+\item For the discharging capacitor we have the following
+
+\begin{eqnarray*}
+I&=&\frac{-dv_c}{dt}C\\
+I&=&\frac{v_c}{R_l}\\
+v_c&=&Ae^{s(t-t_1)}\\
+\frac{dv_c}{dt}&=&Ase^{s(t-t_1)}\\
+Ae^{s(t-t_1)}&=&{-R_l}CAse^{s(t-t_1)}\\
+s&=&\frac{-1}{{R_l}C}\\
+s&=&\frac{-1}{600}\\
+\end{eqnarray*}
+
+\fig{capdisch}{width=4.5in}{Discharging capacitor}
+%\begin{figure}[ht!]
+%\centering
+%\includegraphics[width=3in]{capdisch.eps}
+%\caption{Discharging capacitor} \label{fig:capdisch}
+%\end{figure}
+
+The system pole is located at $s=-1.67*10^{-3}$, as shown on figure
+\figref{pole2}
+
+\fig{pole2}{width=4.5in}{Pole location}
+%\begin{figure}[ht!]
+%\centering
+%\includegraphics[width=3in]{pole2.eps}
+%\caption{Pole location} \label{fig:pole2}
+%\end{figure}
+
+\end{enumerate}

@@ -1,0 +1,8 @@
+% Plate On Springs Damped 5 
+
+Each, of two identical plate-on-springs assemblies, like those of problem \probref{Plate On Springs Damped},is accurately represented by a model with $m = 2.0$ kg, $k = 2000$ N/m, and $b = 20$N/m/s. Consider the system obtained by placing the two individual units face-to-face, with the first plate resting on a firm table with its springs extending upward, and the second plate reversed, so that its springs extend downwards and are connected to the springs of the first plate. Your job is to derive a differential equation for free vertical motion of the second plate, and:
+\begin{itemize}
+\item [(a)] Evaluate the undamped natural frequency $\omega_o$ for the model of the combined system;
+\item [(b)] Evaluate the damping ratio $\zeta$ for the model of the combined system;
+\item [(c)] Evaluate the decay time constant $\tau$ for the model of the combined system.\\
+\end{itemize}

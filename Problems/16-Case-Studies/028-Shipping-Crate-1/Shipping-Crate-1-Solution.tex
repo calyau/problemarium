@@ -1,0 +1,29 @@
+
+Let $x$ be the displacement of the engine with respect to the stationary crate. The effective stiffness
+of the two end elements is $2k$, and the effective damping parameter is $2b$.
+\begin{itemize}
+\item [(a)] The equation of motion for the engine is 
+$$
+m\frac{d^2x}{dt^2} + 2b\frac{dx}{dt} + 2k x =0
+$$
+\item [(b)] The engine weight is $W = 500$ pounds. Its mass is $m = W/g$. The values of $k$ and $b$ can
+be deduced from the given values of damped natural frequency $\omega_d = 2\pi$ and damping ratio $\zeta =
+0.707$ from the equations
+$$
+\omega_o^2 = \frac{\omega_d^2}{1-\zeta^2} = \frac{2k}{W/g} \qquad \mbox{and} \qquad 2b = 2\zeta\omega_o
+W/g 
+$$
+The undamped natural frequency is 
+$$
+\omega_o = \frac{2\pi}{\sqrt{  1 -(0,707)^2}} = 8.88 \mbox{ rad/sec}
+$$ 
+and 
+$$
+k = \frac{W\omega_o^2}{2 g} = \frac{(500)(8.88)^2}{2(386)} = 51.2 \mbox{ pounds/inch}
+$$
+The damping parameter is 
+$$
+b = \zeta\omega_o \frac{W}{g} = (0.707)(8.88)\frac{500}{386} = 8.13 \mbox{ pounds/in/sec}
+$$
+
+\end{itemize}

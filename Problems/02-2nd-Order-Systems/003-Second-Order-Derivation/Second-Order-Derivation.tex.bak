@@ -1,0 +1,3 @@
+%Second Order Derivation
+
+The supplemental notes handed out in class give results for the position response of a second-order system to an initial condition of $x_0 = 0$ and $v_0 = 1$ for the underdamped, critically damped, and overdampedcases, in Equations~(15), (16), and~(17), respectively. However, these results are given without showingthe derivation. Carry out the detailed calculations to verify these homogeneous responses.
