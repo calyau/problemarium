@@ -1,0 +1,16 @@
+%Transistor on heat sink
+
+Figure \ref{fig:transfig} is a schematic cross-section of a power transistor mounted on a heat sink. The transistor itself is fabricated on a thin piece of silicon, perhaps 5mm x 5mm x 0.5mm. This device is mounted within a package (case) which provides mechanical protection as well as electrical and thermal connections to the outside world. The case is mounted on a finned heat sink in order to transfer heat dissipation in the transistor into the ambient air.\\
+
+\psetfigure{transfig}{width=5in}{Transistor Schematic}
+
+The case of most transistors needs to be electrically insulated from the heat sink. This is accomplished with the indicated thermal washer, which has the conflicting requirements of thermal conduction and electrical insulation.\\
+
+We define the device temperature as $T_d$, the case temperature as $T_c$, and the heat sink temperature as $T_s$. The ambient temperature is $T_a=25^\circ$C. The thermal resistance between the device and case is $R_dc$, between the case and heat sink is $R_cs$, and between the heat sink and air is $R_sa$.\\
+
+The transistor is used as an electrical switch or amplifier. In the process electrical power is converted to heat. The heat flow needs to be managed without allowing the device to become too hot (generally the device temperature should stay below $100^\circ$).
+
+\begin{itemize}
+	\item[(a)] Assume $R_dc = 0.1^\circ$C/W, $R_cs = 0.2^\circ$C/W, and $R_sa = 0.5^\circ$C/W. Further assume that in steady-state the transistor is dissipating 50W. What are the steady-state values of $T_d$, $T_c$, and $T_s$?
+	\item[(b)] Now assume the heat sink is constructed with 500gm of aluminum, which has a specific heat of $0.90$ J/g$^\circ$K. The system is operating in the steady-state condition above when, at $t=0$ the transistor is pulsed with 500W of power dissipation for 1 second, and returns to dissipating 50W. Write expressions for $T_d(t)$, $T_c(t)$, and $T_s(t)$ for $t\ge0$, and make plots of these functions. Assume that the device and case have zero thermal capacitance. What is the peak device temperature in this linear model. Will it likely survive the transient? Would a bigger heat sink help?
+\end{itemize}
