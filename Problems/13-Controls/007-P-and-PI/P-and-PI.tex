@@ -1,0 +1,20 @@
+%P and PI Controllers
+
+In the lab this week, you are designing P and PI controllers for the motor velocity. This problem refers to the designs you've developed for the lab. Please use the results from your Prelab 9 calculations to work this problem.
+
+\begin{itemize}
+\item[(a)]
+For the proportional velocity loop, write an expression for the transfer function of the negative of the loop transmission. Plot the Bode plot for this transfer function. What are the crossover frequency and phase margin for this loop? What is the closed-loop pole location? How does this compare with the crossover frequency?
+
+\item[(b)]
+For the proportional-integral velocity loop, write an expression for the transfer function of the negative of the loop transmission. Plot the Bode plot for this transfer function. What are the crossover frequency and phase margin for this loop? Also plot the closed-loop poles. 
+
+\item[(c)]
+For the proportional-integral velocity loop, the controller has the form
+$$
+K{{\tau s + 1}\over{s}}.
+$$
+In the prelab, you have calculated values of~$K$ and~$\tau$ to locate the poles with $\zeta=0.5$ and $\omega_n = 30$. In part b) above, you have looked at this design from a loop transmission perspective. Now we want to consider the design as it is affected by the loop phase margin.\\
+
+In this section, modify the PI controller so that you achieve a crossover frequency of 200 rad/sec, with a phase margin of 15 degrees. What values of~$K$ and~$\tau$ result? Be sure to explain how you arrived at these parameter values. Plot the closed-loop poles that result. What are the values of   $\zeta$ and $\omega_n$ associated with these new root locations? How do these root locations compare with the values in part b)? What root parameter seems to be associated with the crossover frequency, and what parameter seems to be associated with the phase margin? 
+\end{itemize} 
