@@ -1,0 +1,17 @@
+The figure below shows a stylized picture of the copper flywheel,
+eddy current damper, and mass used in Laboratory 2.\\
+\noindent
+\fig{rotaryflywheel}{width=3.5in}{Stylized version of Lab 2 setup.}
+\item[a)]
+ Sketch two free body diagrams for the flywheel and hanging weight respectively, detailing all the
+forces or torques acting on these elements. In developing these free body diagrams, express the tension in the string as~$T$. Note that~$T \ne mg$ in general.
+
+\item[b)] Write the equations of motion for each of your free body
+diagrams. Eliminate $T$ and $x$ to combine these into one first-order differential equation in terms of the flywheel angular velocity~$\omega$.
+To eliminate $x$, note that $\dot{x} = \omega R_1$.
+
+\item[c)] Write the characteristic equation for the system in terms
+of the given system parameters. What is an expression for the time constant?
+
+\item[d)]
+At $t=0$, with the system initially at rest, the mass is released and begins to accelerate downward. Make a plot of the resulting flywheel angular velocity~$\omega(t)$.  What is the final angular velocity as $t \rightarrow \infty$? 
