@@ -1,0 +1,209 @@
+% Rooftop Antenna
+To start this problem we need to break the analysis into steps. In
+step 1, we analysis antenna system. Figure~\figref{blockdiagram}-A shows
+shows the free body diagram for the antenna. The control torque
+$T_m$ and a disturbance $T_d$ act on the antenna inertia:
+\begin{eqnarray*}
+J\dot{\omega}_o&=&T_m+T_d\:\rightarrow\:
+\omega_o=\frac{T_m+T_d}{Js}\\
+\theta_o&=&\frac{\omega_o}{s}
+\end{eqnarray*}
+The equivalent block diagram is shown beside the FBD. Next, we
+need to evaluate the motor. Figure~\figref{blockdiagram}-B shows the
+circuit model of the motor:
+\begin{eqnarray*}
+V_m&=&R_aI_a+10\omega_o\\
+I_a&=&\frac{V_m-10\omega_o}{R_a}\\
+T_m&=&K_mI_a
+\end{eqnarray*}
+The equivalent block diagram for the motor is shown next to the
+circuit. We can now combine the block diagrams in Figure~\figref{blockdiagram}
+-A\&B to form the block diagram in Figure~\figref{blockdiagram}-C.
+The amplifier has the following characteristics:
+\begin{eqnarray*}
+V_m&=&G(\theta_i-\theta_o) \end{eqnarray*} with the equivalent
+block diagram in Figure~\figref{blockdiagram}-D. Combining Figure~\figref{blockdiagram}
+-C\&D yields the block diagram for the complete
+system Figure~\figref{blockdiagram}-E.
+
+In order to find the transfer function $V_o/V_i(s)$, we set the
+disturbance torque $T_d=0$. We start by reducing the inner loop of
+the block diagram to:
+\begin{eqnarray*}
+\frac{\omega_o}{V_m}(s)&=&\frac{\frac{K_m}{R_aJs}}{1+\frac{10K_m}{R_aJs}}
+=\frac{K_m}{R_aJs+10K_m}
+\end{eqnarray*}
+We can now address the outer loop
+\begin{eqnarray*}
+\frac{\theta_o}{\theta_i}(s)&=&\frac{\frac{GK_m}{s(R_aJs+10K_m)}}
+{1+\frac{GK_m}{s(R_aJs+10K_m)}}=\frac{GK_m}{R_aJs^2+10K_ms+GK_m}
+\end{eqnarray*}
+
+To determine the transfer function $\theta_o/T_d(s)$, we set
+$\theta_i=0$. It is helpful to reorganize the block diagram into
+the form shown in Figure~\figref{blockdiagram}-F.
+\begin{eqnarray*}
+\frac{\theta_o}{T_d}(s)&=&\frac{\frac{1}{Js^2}}{1+\frac{K_m}{R_aJs^2}(G+10s)}
+=\frac{R_a}{R_aJs^2+10K_ms+GK_m}
+\end{eqnarray*}
+
+\fig{blockdiagram}{width=4.0in}{Block diagrams for Antenna System analysis}
+
+{\bf b)}\\
+\begin{eqnarray*}
+\frac{\theta_o}{\theta_i}(s)&=&\frac{100}{10s^2+100s+100}\\
+s_1&=&-8.873\\
+s_2&=&-1.127\\
+\theta_o(t)&=&1+0.145e^{-8.873t}-1.145e^{-1.127t}
+\end{eqnarray*}
+Figure~\figref{polestep} shows the pole map and step response for
+this system\\
+
+\fig{polestep}{width=4.0in}{Pole map
+$\omega_o/\omega_i(s)$ and step response $\omega_o(t)$ for
+$u(t)\omega_i$}
+
+{\bf c)} The solid line in Figure~\figref{bode10} shows the
+frequency response.
+
+%\begin{figure}[h]
+%\centerline{ \epsfxsize=4in \epsfbox{p4_b1.eps} }\caption{Pole map
+%$\omega_o/\omega_i(s)$ and step response $\omega_o(t)$ for
+%$u(t)\omega_i$ } \label{fig:p4_b1}
+%\end{figure}
+\fig{bode10}{width=4.0in}{Frequency response $\omega_o/\omega_i(s)$ (solid line)
+and $\omega_o/T_d(s)$ (dashed line)}
+%\begin{figure}[h]
+%\centerline{ \epsfxsize=4in \epsfbox{p4_bc.eps}
+%}\caption{Frequency response $\omega_o/\omega_i(s)$ (solid line)
+%and $\omega_o/T_d(s)$ (dashed line) } \label{fig:p4_b2}
+%\end{figure}
+
+
+\noindent {\bf d)}
+\begin{eqnarray*}
+\frac{\theta_o}{T_d}(s)&=&\frac{5}{10s^2+100s+100}\\
+\theta_o(t)&=&\frac{1}{20}(1+0.145e^{-8.873t}-1.145e^{-1.127t})
+\end{eqnarray*}
+The step response is identical to that shown in Figure~\figref{polestep}
+except the magnitude is scale down to 0.05. The
+frequency response is the dashed line in Figure~\figref{bode}.
+
+\noindent{\bf e)}\\
+\fig{bode2}{width=4in}{Bode plot
+for the negative of the loop transmission $L(s)$ for G=10.}
+%\begin{figure}[h]
+%\centerline{ \epsfxsize=4in \epsfbox{p4_e.eps} }\caption{Bode plot
+%for the negative of the loop transmission $L(s)$ for G=10. }
+%\label{fig:p4_e}
+%\end{figure}
+The negative of the loop transmission for this system is
+\begin{eqnarray*}
+L(s)&=&\frac{GK_m}{s(R_aJs+10K_m)}=\frac{100}{10s^2+100s}\\
+\omega_c&=&1 \:r/s\\
+\phi_c&=&-95.8^o\:\rightarrow\:\phi_m=84.2^o
+\end{eqnarray*}
+Figure~\figref{bode2} shows the bode plot of $L(s)$. The crossover
+frequency $\omega_c$ is the frequency where the magnitude of
+$L(s)=1$ (0 dB). The phase margin $\phi_m=180^o-\phi_c$ where
+$\phi_c$ is the phase of $L(s)$ at $\omega_c$.
+
+\noindent{\bf f)}
+\begin{eqnarray*}
+\frac{\theta_o}{\theta_i}(s)&=&\frac{1000}{10s^2+100s+1000}\\
+s_{1,2}&=&-5\pm8.66j\\
+\theta_o(t)&=&1+1.15e^{-5t}\sin{(8.66t-2.094)}\mbox{ for u(t)}\omega_i\\
+\frac{\theta_o}{T_d}(s)&=&\frac{5}{10s^2+100s+1000}\\
+\theta_o(t)&=&\frac{1}{200}(1+1.15e^{-5t}\sin{(8.66t-2.094))}\mbox{ for u(t)}T_d\\
+L(s)&=&\frac{1000}{10s^2+100s}\\
+\omega_c&=&7.8\:r/s\\
+\phi_c&=&-128^o\:\rightarrow\:\phi_m=52^o
+\end{eqnarray*}
+
+\fig{polestep100}{width=4.5in}{Pole map $\omega_o/\omega_i(s)$ and step response $\omega_o(t)$ for $u(t)\omega_i$ for $G=100$.}
+%\begin{figure}[t]
+%\centerline{ \epsfxsize=4in \epsfbox{f4_f1.eps} }\caption{Pole map
+%$\omega_o/\omega_i(s)$ and step response $\omega_o(t)$ for
+%$u(t)\omega_i$ for G=100.} \label{fig:p4_f1}
+%\end{figure}
+
+\fig{bode100}{width=4in}{Frequency response $\omega_o/\omega_i(s)$ (solid line)and $\omega_o/T_d(s)$ (dashed line) for G=100}
+%\begin{figure}[t]
+%\centerline{ \epsfxsize=4in \epsfbox{f4_f2.eps}
+%}\caption{Frequency response $\omega_o/\omega_i(s)$ (solid line)
+%and $\omega_o/T_d(s)$ (dashed line) for G=100 } \label{fig:p4_f2}
+%\end{figure}
+
+\fig{bodeneg100}{width=4in}{Bode plot for the negative of the loop transmission $L(s)$ for G=100.}
+%\begin{figure}[t]
+%\centerline{ \epsfxsize=4in \epsfbox{f4_f3.eps} }\caption{Bode
+%plot for the negative of the loop transmission $L(s)$ for G=100. }
+%\label{fig:p4_f3}
+%\end{figure}
+
+
+Figure~\figref{polestep100} shows the pole map and step response for
+$\omega_o/\omega_i$ with a G=100. The $\omega_o/T_d(s)$ step
+response is 1/200 the $\omega_o/\omega_i$ step response. Figure~\figref{bode100} shows the frequency response for $\omega_o/\omega_i$ (solid line) and $\omega_o/T_d(s)$ (dashed
+line). Figure~\figref{bodeneg100} shows the bode plot of the negative
+of the loop transmission $L(s)$. As we can see from the step
+response, increasing G speeds up the closed-loop dynamics and
+reduces the damping ratio of the response. Increasing G impacts
+the frequency response by increasing the range of frequencies for
+which the magnitude is at or near one. This means that the range
+of frequencies where we get good command following is increased.
+We also notice in the frequency response that the phase transition
+is sharper for the higher gain system reflecting the reduced
+damping ration. Lastly we note, that the higher gain system
+rejects disturbance much better (10X better to be exact).
+Increasing the gain has transformed the two real poles into a
+complex pole pair. Further increasing the G will move the poles
+further up along the imaginary axis (i.e. increase $\omega_d$)
+without changing the real component of the pole (i.e. further
+reduce the damping ratio).
+
+\noindent{\bf g)}
+\begin{eqnarray*}
+\frac{\theta_o}{\theta_i}(s)&=&\frac{10000}{10s^2+100s+10000}\\
+s_{1,2}&=&-5\pm31.2j\\
+\theta_o(t)&=&1+1.01e^{-5t}\sin{(31.2t-1.73)}\mbox{ for u(t)}\omega_i\\
+\frac{\theta_o}{T_d}(s)&=&\frac{5}{10s^2+100s+10000}\\
+\theta_o(t)&=&\frac{1}{2000}(1+1.01e^{-5t}\sin{(31.2t-1.73))}\mbox{ for u(t)}T_d\\
+L(s)&=&\frac{10000}{10s^2+100s}\\
+\omega_c&=&30.7\:r/s\\
+\phi_c&=&-162^o\:\rightarrow\:\phi_m=18^o
+\end{eqnarray*}
+
+\fig{polestep1000}{width=4in}{Pole map
+$\omega_o/\omega_i(s)$ and step response $\omega_o(t)$ for
+$u(t)\omega_i$ for G=1000.}
+%\begin{figure}[t]
+%\centerline{ \epsfxsize=4in \epsfbox{p4_g1.eps} }\caption{Pole map
+%$\omega_o/\omega_i(s)$ and step response $\omega_o(t)$ for
+%$u(t)\omega_i$ for G=1000.} \label{fig:p4_g1}
+%\end{figure}
+
+\fig{bode1000}{width=4in}{Frequency response $\omega_o/\omega_i(s)$ (solid line)
+and $\omega_o/T_d(s)$ (dashed line) for G=1000.}
+%\begin{figure}[t]
+%\centerline{ \epsfxsize=4in \epsfbox{p4_g2.eps}
+%}\caption{Frequency response $\omega_o/\omega_i(s)$ (solid line)
+%and $\omega_o/T_d(s)$ (dashed line) for G=1000 } \label{fig:p4_g2}
+%\end{figure}
+
+\fig{bodeneg1000}{width=4in}{Bode
+plot for the negative of the loop transmission $L(s)$ for G=1000.}
+%\begin{figure}[t]
+%\centerline{ \epsfxsize=4in \epsfbox{p4_g3.eps} }\caption{Bode
+%plot for the negative of the loop transmission $L(s)$ for G=1000.
+%} \label{fig:p4_g3}
+%\end{figure}
+
+Figure~\figref{polestep1000} shows the pole map and step response for
+$\omega_o/\omega_i$ with a G=1000. The $\omega_o/T_d(s)$ step
+response is 1/200 the $\omega_o/\omega_i$ step response. Figure~\figref{bode1000}
+shows the frequency response for
+$\omega_o/\omega_i$ (solid line) and $\omega_o/T_d(s)$ (dashed
+line). Figure~\figref{bodeneg1000} shows the bode plot of the negative
+of the loop transmission $L(s)$.
+
