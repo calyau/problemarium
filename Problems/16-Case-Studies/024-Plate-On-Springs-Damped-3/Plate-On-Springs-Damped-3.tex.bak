@@ -1,0 +1,9 @@
+% Plate On Springs Damped 3
+
+Reconsider the spring-supported plate of Problem \probref{Plate On Springs Damped 1}, but now take the motion to be caused by a 2-pound rubber ball which strikes the plate and bounces away. Assume that the plate is at rest in its equilibrium position, when it is struck by the ball at $t = 0$. Assume the ball is falling vertically with a velocity of 10 feet/second and rebounds with an upward velocity of 3 feet/second, and that it does not impact the plate again.
+\begin{itemize}
+\item [(a)] Determine the initial velocity of the plate, immediately after the impact.
+\item [(b)] Select the model stiffness and damping parameters so that the damped natural frequency is 5 Hz, and the damping ratio $\zeta$ is 0.3.
+\item [(c)] Insert the model parameters in 'MassSprgDmpr1.m' and plot the displacement response of the plate for an interval equal to 5 times the decay time constant.
+\item[(d)] What is the relationship between the time history in Problem \probref{Plate On Springs Damped 2} Part (c) and the time history in the plot for b(ii) in Problem \probref{Plate On Springs Damped}?
+\end{itemize} 
