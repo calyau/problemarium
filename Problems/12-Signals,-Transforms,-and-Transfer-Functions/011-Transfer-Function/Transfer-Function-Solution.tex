@@ -1,0 +1,44 @@
+
+
+\begin{itemize}
+\item[(a)] The zeros are located at
+\begin{eqnarray*}
+s_1&=&-1\\s_2&=&-10\\s_3&=&-99
+\end{eqnarray*}
+The poles are located at
+\begin{eqnarray*}
+s_{1,2}&=&-0.5\pm0.866j\\
+s_{3,4}&=&-0.5\pm7.053j
+\end{eqnarray*}
+
+\fig{tfsfig1}{width=4in}{Pole zero plot}
+\item[(b)] Figure \figref{tfsfig1} shows the pole/zero plot for this system.\\
+
+\item[(c)] From the pole locations, we know that the response will
+be a sum of sinusoids with a damped natural frequency of 0.87 r/s
+and 7 r/s. The higher frequency sinusoid is more lightly damped
+but since $\sigma$ is the same for both sinusoids, they will decay
+out in the same time period. In this case, we would might assume
+that the energy contained in each of the sinusoids is
+approximately equal. Since kinetic energy is $\frac{1}{2}mv^2$ and
+$v=\frac{dx}{dt}=\omega_d\cos{\omega_dt}$, we would expect the
+magnitude of the faster sinusoid to be smaller than the magnitude
+of the slower sinusoid. Thus the response will look like a large
+slow sinusoid with a smaller faster sinusoid added on top. The
+impact of the zeros is a little harder to predict. The zero at
+-100 is so fast that any effect will be over so quickly that it
+will not effect the shape of the response. The zeros as -1 and -10
+will impact the system response. Generally, zeros near the
+frequency of a complex pole pair cause the system to overshoot
+more than predicted by the pole pair $\zeta$. Thus the zero at -10
+will cause the 7 r/s sinusoid to overshoot more than predicted
+while the zero at -1 will cause the 0.86 r/s sinusoid to have more
+overshoot. Note: if the zeros were in the right half plane they
+would cause the system to initially move in the negative
+direction.
+
+\item[(d)] Figure \figref{tfsfig2} shows the step response for this
+system. My Matlab code for this problem is shown at the end of the solution in an m-file called ``tfsol.m''.
+
+\fig{tfsfig2}{width=4in}{Step Response}
+\end{itemize}
