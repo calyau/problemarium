@@ -1,0 +1,48 @@
+\begin{itemize}
+\item[(a)]
+As the pulley rotates clockwise, we assume a no-slip
+interface between the string and the pulley, and therefore
+a length of string equal to $R\theta$ must be ``unwound'' on
+the right hand side. The is clearly the distance the pulley
+moves upward, so $x_2 = R \theta$.
+
+\item[(b)]
+Again we assume a no-slip interface and look at a
+rotation of $\theta$ radians. We already established both that
+the center of the pulley moves upward a distance $R \theta$ and
+that the string length increases on the right hand side
+by a distance $R \theta$. That means the string length on the
+left hand side has decreased by $R \theta$. The position of the
+mass with respect to the center of the pulley is shorter
+(further upward) by $R \theta$, and the center of the pulley has
+moved upward itself by $R \theta$, so $x_1 = 2 R \theta = 2x_2$.
+
+\item[(c)]
+We have already derived geometric equations which show
+(together) that all three variables ($x_1$,$x_2$, and $\theta$) must be linearly coupled at all time.
+This means we can describe the dynamics of the system with a single equation of motion.
+Applying apply Newton’s law at each inertia and mass (there are no other nodes):
+\fig{pulleyfbd}{width=2in}{Pulley Free Body Diagrams}
+
+\begin{align*}
+m_1 \ddot x_1 &= T_1 - m_1g\\
+m_2 \ddot x_2 &= F - T_1 - T_2 - m_2 g\\
+J \ddot \theta &= (T_2 - T_1)R
+\end{align*}
+
+From the force balance at $x_1$ and the geometric relation between $x_1$ and $x_2$, we can
+get an expression for $T_1$ in term of $x_2$: $T_1 = 2  m_1 \ddot x_2 + m_1g$. Using this new expression,
+the torque balance, and the geometric relation between $x_2$ and $\theta$, we can write $T_2$ as: 
+\begin{align*}
+T_2 = T_1 + \frac{J}{R^2} \ddot x_2 = m_1 g + \left(2m_1 + \frac{J}{R^2}\right) \ddot x_2
+\end{align*}
+Combining, we get:
+
+\begin{align*}
+\ddot x_2 = \frac{F-(2m_1 + m_2)g}{4m_1+m_2+\frac{J}{R^2}}
+\end{align*}
+
+The result is (of course) simply a constant acceleration (i.e. no damping or spring
+effect anywhere).
+
+\end{itemize}
