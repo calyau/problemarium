@@ -1,0 +1,10 @@
+clear all; close all;
+R1=10e3;R3=R1*2/3; C1=0.03e-6;R2=50000;C2=0.1e-6;
+sys1=tf([C1*(R1+R3) 1],[C2 0]);
+sys2=tf([R2*C2 1],[R1*R3*C1 R1]);
+syst=sys1*sys2;
+[m,p,w]=bode(syst,{20 50000});
+w2=[20 200 2000 5000 50000];
+m2=[50 5 5 12.5 12.5];
+loglog(w,squeeze(m),'r',w2,m2,'--k')
+axis([20 50000 2 50])
