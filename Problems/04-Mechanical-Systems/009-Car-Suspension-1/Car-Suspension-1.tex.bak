@@ -1,0 +1,12 @@
+%Car Suspension
+
+For the second-order car suspension model shown in Figure \figref{Car-Suspension}, perform the following tasks:
+\begin{itemize} 
+\item[(a)] Solve for the unit step response from zero initial conditions. Write an expression for the response as a function of time, and use Matlab to graph this response. For this problem, use the parameters: $m= 500$~kg, $k=5 \times10^4$~N/m, and~$c = 2 \times 10^3$~Ns/m. 
+\item[(b)]  For these parameters, the system will be underdamped. What are the values of$\omega_n$, $\zeta$, $\omega_d$, and~$\sigma$? 
+\item[(c)]  Comment on the quality of the response to the step. Will the passengers like this ride? For what value of $c$ would the system have critical damping? Recalculate the step response for this critical value of damping, and compare the maximum resulting acceleration experienced by the passengers to the underdamped case. 
+\item[(d)]  Compare the 5\% settling time for both cases.
+\item[(e)] Use a Laplace transform approach to solve for the time response. Of course, this result should be the same as
+what you found in part (a).
+\end{itemize}
+\fig{Car-Suspension}{width=3in}{Car Suspension} 
