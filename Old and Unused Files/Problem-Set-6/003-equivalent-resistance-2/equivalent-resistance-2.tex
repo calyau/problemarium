@@ -1,0 +1,19 @@
+%Equivalent Resistances 2
+
+The circuit shown in Figure \figref{bridge1} is driven by a current source~$I_t$ at the terminals $B-B'$. The resulting voltage across these terminals is defined as~$V_t$. \\
+\psetfigure{bridge1}{width=2in}{Resistive Circuit}
+
+\begin{itemize}
+\item[(a)] 
+What is the equivalent resistance~$R_{eq}$ seen at the terminals B-B'? Viewed another way, what is the ratio $V_t(t)/I_t(t) = R_{eq}$? The easiest way to solve this problem is to use series and parallel equivalents.
+
+\item[(b)] 
+Now we modify the circuit by removing the resistor $R'$ at terminals A-A', and replacing this with the capacitor~$C$ shown in the figure below.\\
+\psetfigure{bridge2}{width=2in}{Resistive Circuit with Capacitor}
+
+What is the equivalent impedance~$Z_{eq}$ seen at the terminals B-B'? Viewed another way, what is the ratio $V_t(s)/I_t(s) = Z_{eq}(s)$? Note that here we've switched to the Laplace domain and work in the more general concept of impedances, since the capacitor adds dynamics to the system.
+The easiest way to solve this problem is to use series and parallel equivalent impedances.
+
+\item[(c)]
+Now suppose that for the circuit with the capacitor, the input current takes the form of a unit ramp from initial rest conditions. That is, let~$I_s(t) = t$ for $t>0$. The value of all signals is zero for $t<0$. Use Laplace techniques to calculate the output voltage~$V_t(t)$ which results.
+\end{itemize}
