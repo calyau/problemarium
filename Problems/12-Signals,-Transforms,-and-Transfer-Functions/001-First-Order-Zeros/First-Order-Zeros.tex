@@ -1,0 +1,12 @@
+%First Order Zeros
+
+This problem considers the effect of zeros on the step response of a first-order system. Specifically,consider a system with input~$u$ and output~$y$ described by the differential equation$$\tau \dot{y} + y = a \dot{u} + u$$Note that this system has a pole at~$s = -1/\tau$ and a zero at~$s = -1/a$.
+
+\begin{itemize}
+\item[(a)]Write an analytical solution for the response of this system to a unit step, assuming zero initial conditions. Use impulse matching to work through the transient at $t=0$, and use the approach of particular and homogeneous solutions to solve the problem. Do not use Laplace transform techniques.
+\item[(b)]We now want to study the step response for a number of values of the parameter~$a$. Let~$\tau = 0.1$~sec,and sketch the step response for each the following values: $a = 0.05, 0.09, 0.11, 1, -1, -.1$. You should be able to sketch the response by hand, without any need for computational assistance. Along with the step response, include a pole-zero plot showing the locations of the pole and zero on the$s$-plane.
+\item[(c)] Collocated poles and zeros in some sense cancel each other. Argue that if we let $a = \tau =0.1$~sec, then the system reverts a simple gain of 1 from input to output, that is, from a condition of initial rest, the output at all times equals the input. What is the step response for this choice of parameters? Show that your response in part b) above approaches this response in the limit~$a=\tau$. Can you see this asymptotic behavior in the step responses you've plotted in part b)?
+\item[(d)] Another way to think about zeros is that they allow properly chosen exponential inputs with no corresponding output. Specifically, assume that the input takes the form$u(t) = e^{s_1 t}$. Show that by the proper choice of $s_1$, the driven output is identically zero. How is this value of $s_1$ related to the zero location?
+\item[(e)] Solve for the step response
+from a zero initial condition via Laplace techniques. This should yield the same result as you found in part (a).
+\end{itemize} 
