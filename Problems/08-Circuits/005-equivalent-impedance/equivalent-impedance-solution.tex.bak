@@ -1,0 +1,26 @@
+%Equivalent Impedance Solution
+
+The equivalent impedance of the circuit is
+\begin{equation}
+Z_{eq}=Z_L+(Z_{R1}+Z_{R2})||(Z_{C1}||Z_{C2})
+\label{eq:first}
+\end{equation}
+But realize the series resistive impedance, $Z_{R1}+Z_{R2}$, can be simplified into an equivalent
+resistive impedance by $R_{12}=R_1+R_2$ and $Z_{R12}=Z_{R1}+Z_{R2}$.  Also, the parallel capacitors
+can be replaced by an equivalent capacitance $C_{12}= C_1+C_2$.  The impedance
+of the equivalent capacitor is then $Z_{C12}=Z_{C1}||Z_{C2}$.
+Equation~\ref{eq:first} is now simplified to
+\[
+Z_{eq}=Z_L+(Z_{R12}||Z_{C12})
+\]
+Substitute $Z_L=Ls$, $Z_{R12}=R_{12}$, and $Z_{C12}=1/C_{12}s$ gives
+\[
+Z_{eq} = Ls + \frac{R_{12} (1/C_{12}s)} {R_{12} + 1/C_{12}s}
+\]
+Now expand the $R_{12}$ and $C_{12}$ substitutions, then simplify and
+\[
+Z_{eq}={\frac {L \left( {R_1}+{R_2} \right)  \left( {C_1}+{
+C_2} \right){s}^{2} +Ls+({R_1}+{R_2})}{ \left( {R_1}+{R_2}
+ \right) \left( {C1}+{C2} \right)s +1}}
+\]
+%\fig{equivimp}{width=3.5in}{LRC Circuit} 
