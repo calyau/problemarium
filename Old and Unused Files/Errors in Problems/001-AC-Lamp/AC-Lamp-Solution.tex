@@ -1,0 +1,107 @@
+\noindent
+3. {\bf Bicycle lamp powered by an AC generator.} An AC generator generates a voltage $e(t)
+= A\omega\sin\omega t$ in a circuit containing an inductance of 140 millihenries and a
+resistance of 10 Ohms within the generator,and an output device, an electric light bulb.
+The resistance $R_o$ of the light  bulb is determined by a test in which a DC source of 60
+volts caused the light to consume 40 Watts. Since
+$e_o = R_oi_o$ the power dissipated $P_{diss}$ is
+$$
+P_{diss} = e_oi_o = \frac{e^2_o}{R_o}
+$$
+and thus
+$$
+R_o = \frac{e^2_o}{P_{diss}} = \frac{60^2}{40} = 90\mbox{ Ohms}
+$$
+\psetfigure{2_003HW_10_5}{width=6in}{AC Generator Circuit}
+%\begin{figure}[h!]
+%  \begin{center}
+%   \includegraphics[scale=0.75,angle=0]{2.003HW_10_5.eps} 
+%			 \caption {AC Generator Circuit}
+%     \end{center}
+%      \end{figure}
+
+\noindent
+The connection between the frequency $\omega$ of the generator voltage and the velocity
+$v$ of the bicycle is easily obtained, once it is realized that the relative velocity of
+the rim of the bicycle wheel past a point fixed on the frame of the bicycle is exactly the
+same as the velocity $v = R_w\Omega$ of the bicycle frame with respect to the road ($R_w$
+is the radius of the bicycle wheel and $\Omega$ is the angular velocity of the bicycle
+wheel.  When the wheel of radius $r$ on the generator shaft rolls without slip on the
+bicycle wheel rim its angular velocity is $\omega = v/r$. When $v$ is in miles per hour
+and $r = 0.25$ inches, then
+$$
+\omega = \frac{(5280)(12)}{(0.25)(3600)}v = 70.4 v\mbox{ radians/second}\\
+$$
+\noindent
+When a current $i$ flows in the circuit, the voltage drop across the resistance $R$ is
+$Ri$, the drop across the inductance $L$ is $Ldi/dt$, and the drop across the light bulb is
+$R_oi$. Kirchhoff's voltage law then requires
+$$
+L\frac{di}{dt} + (R + R_o)i = A\omega\sin\omega t = A\omega\mbox{Im}\{\mbox{exp}(i\omega
+t)\}
+$$
+This is a first-order differential equation for the current $i$ in the circuit.
+\begin{itemize}
+\item [(a)] The output voltage $e_o$ across the light bulb is $R_o i$, so a first-order
+equationm for $e_o(t)$ can be obtained by multiplying every term in the preceding equation
+by $R_o$, and writing $e_o$ for $R_o  i$ to get
+$$
+L\frac{de_o}{dt} + (R + R_o)e_o = R_oA\omega\sin\omega t = 
+R_oA\omega\mbox{Im}\{\mbox{exp}(i\omega t)\}
+$$
+\item [(b)] At a fixed speed $\omega$, the steady-state solution to the previous
+differential equation may be taken in the form
+$$
+e_o = \mbox{Im}\{A_o\mbox{exp}(i\omega t)\}
+$$
+When this is substituted in the equation, the exponential terms cancel out, leaving a
+simple algebraic equation for the complex response amplitude $A_o$, whose solution, in
+terms of the angular speed $\omega$ of the generator shaft, is
+$$
+A_o = \frac{R_oA\omega}{(R + R_o) + iL\omega } = \frac{(90)(0.12)\omega}{(10 +
+90) + i(0.14)\omega } = \frac{10.8\omega}{100 + i(0.14)\omega }
+$$
+In terms of the bicycle speed $v$ in miles per hour (using $\omega = 70.4 v$) the complex
+amplitude of the voltage across the light bulb is
+$$
+A_o = \frac{760 v}{100 + i9.86 v }
+$$
+The magnitude of $A_o$ is
+$$
+|A_o| = \frac{760 v}{\sqrt{(100)^2} + (9.86 v)^2 }
+$$
+and the phase is 
+$$
+\phi = \arctan -\frac{9.86 v}{100}
+$$
+\item [(c)] The light bulb voltage is an alternating voltage of the form
+$$
+e_o(t) = |A_o|\sin(\omega t + \phi)
+$$
+The power absorbed by the light bulb is 
+$$
+P_o = \frac{e_o^2}{R_o}  = \frac{|A_o|^2}{R_o}\sin^2(\omega t + \phi) =
+\frac{|A_o|^2}{2R_o}[ 1 - \cos(2\omega t + 2\phi)]
+$$
+\psetfigure{2_003HW_10_6}{width=6in}{Power Transmitted to Light Bulb from AC Generator}
+%\begin{figure}[h!]
+%  \begin{center}
+%   \includegraphics[scale=0.75,angle=0]{2.003HW_10_6.eps} 
+%			 \caption {Power Transmitted to Light Bulb from AC Generator }
+%     \end{center}
+%      \end{figure}
+
+
+Note that the power absorbed is non-negative. It fluctuates about the average value
+$$
+P_{o,avg} = \frac{|A_o|^2}{2R_o}
+$$ 
+at {\em twice} the frequency of the alternating voltage. The average power absorbed by the
+light bulb varies with the speed $v$ of the bicycle according to the formula
+$$
+P_{o,avg} =  \frac{(760 v)^2}{2(90)[(100)^2 + (9.86 v)^2 ]}\mbox{ Watts}
+$$
+This relation is displayed in Fig.6 for the speed range from 1 mph to 100 mph. The average
+power delivered to the light bulb increases from 1.2 Watts at 2 mph to 26 Watts at 20
+mph which  probably translates into  pretty feeble illumination for the cyclist. 
+\end{itemize}
