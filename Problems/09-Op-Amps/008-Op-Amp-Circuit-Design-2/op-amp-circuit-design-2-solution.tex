@@ -1,0 +1,29 @@
+%Op-Amp Circuit Design 2
+
+\fig{firststage}{width=4.5in}{Circuit implementation of first stage}
+The circuit in Figure \figref{firststage} gives one implementation for the desired output
+for appropriately chosen resistors and capacitors. There is more than one
+possible design.\\
+
+As presented in tutorials, the circuit without the $C_2$ capacitor gives a pole
+at the origin and a zero. This leaves us to figure out how to get an additional
+pole. The impedance of a capacitor is $1/Cs$ so that may be a good starting
+point to achieving a pole. We add a capacitor in parallel with the capacitor
+and resistor in series and this does the trick.\\
+
+The impedance across the negative and output terminals is
+\begin{equation*}
+Z=\frac{R_2Cs+1}{s(R_2C_1s +C_1+C_2)}
+\end{equation*}
+We know that for an inverting op using the infinite gain model, $V_{out}/V_{in} = Z/R_1$. The transfer function then reduces to
+\begin{equation*}
+\frac{V_o}{V_{in}}=-\frac{1}{R_1(C_1+C_2)}\frac{R_2Cs+1}{\frac{R_2C_1C_2}{C_1+C_2}s+1}
+\end{equation*}
+We choose $C_1 = 0.01\mu$F and that sets $R_2 = 100k\Omega$. Solving the rest of
+the equations, we get $C_2 = 1.11n$F and $R_1 = 900k\Omega$.\\
+
+Finally, we add a negative unity gain buffer to invert the signal and make
+it positive overall. This circuit is cascaded onto the first and it is shown in
+Figure \figref{negunity}.
+
+\fig{negunity}{width=4.5in}{Negative unity gain buffer}

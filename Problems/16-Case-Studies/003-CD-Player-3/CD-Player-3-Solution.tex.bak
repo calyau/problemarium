@@ -1,0 +1,97 @@
+\noindent
+The equation of motion for the
+CD-player is 
+$$
+I\frac{d\omega_m}{dt} + B_m\omega_m = T_m \qquad \mbox{or} \qquad \frac{d\omega_m}{dt} = -
+\frac{B_m}{I}\omega_m + \frac{1}{I}T
+$$
+where:  (i) $I = I_r$ when no disc is mounted on the spindle, or (ii) $I = I_r + I_d$ when
+a disc is mounted on the spindle. 
+\begin{itemize}
+\item [(a)] Using the result of Problem \probref{CD Player} with $B_m = 2B$, the magnitude $M(\Omega)$ of
+the angular velocity response amplitude and the  phase angle $\phi(\Omega)$ for an input
+torque of $T_m = T_a\sin \Omega t$ are
+$$
+M(\Omega) =  \frac{T_a}{B_m}\frac{1}{\sqrt{ 1 + (\frac{I\Omega}{B_m})^2}} \qquad
+\mbox{and} \qquad \phi(\Omega) = -\tan^{-1}\frac{I\Omega}{B_m}
+$$
+The zero-frequency limit of the magnitude $M(\Omega)$ is 
+$$
+M(0) = \frac{T_a}{B_m}
+$$
+Since no specific value of the input torque amplitude $T_a$ was given, we will express
+the the  magnitude of the response in terms of the ratio $M(\Omega)/M(0)$. For the three
+frequencies 1 rad/sec, 5 rad/sec, 15 rad/sec the magnitude ratios and phase angles are:
+\begin{itemize}
+\item [(i)] for no disc on the spindle ($I = I_r = 9$e-6e-6 kg-m$^2$, $B_m = 9$e-5
+N-m/r/s),
+\begin{eqnarray*}
+\frac{M(1)}{M(0)}  =  \frac{1}{\sqrt{ 1 + (\frac{(9\mbox{e}-6)(1)}{9\mbox{e}-5})^2}}  =
+0.995 & \mbox{and} & \phi  =  \tan^{-1}\frac{(9\mbox{e}-6)(1)}{9\mbox{e}-5}  =  
+5.71\deg\\[2ex]
+\frac{M(5)}{M(0)}  =  \frac{1}{\sqrt{ 1 + (\frac{(9\mbox{e}-6)(5)}{9\mbox{e}-5})^2}}  =
+0.894 & \mbox{and} & \phi  =  \tan^{-1}\frac{(9\mbox{e}-6)(5)}{9\mbox{e}-5}  =  
+26.6\deg\\[2ex]
+\frac{M(15)}{M(0)}  =  \frac{1}{\sqrt{ 1 + (\frac{(9\mbox{e}-6)(15)}{9\mbox{e}-5})^2}} 
+=  0.555 & \mbox{and} & \phi  =  \tan^{-1}\frac{(9\mbox{e}-6)(15)}{9\mbox{e}-5} = 
+56.3\deg
+\end{eqnarray*}
+\item [(ii)] for a disc on the spindle ($I = I_r + I_d = 5.9$e-5 kg-m$^2$, $B_m = 9$e-5
+N-m/r/s),
+
+\begin{eqnarray*}
+\frac{M(1)}{M(0)}  =  \frac{1}{\sqrt{ 1 + (\frac{(5.9\mbox{e}-5)(1)}{9\mbox{e}-5})^2}}  =
+0.647 & \mbox{and} & \phi  =  \tan^{-1}\frac{(5.9\mbox{e}-5)(1)}{9\mbox{e}-5}  =  
+33.2\deg\\[2ex]
+\frac{M(5)}{M(0)}  =  \frac{1}{\sqrt{ 1 + (\frac{(5.9\mbox{e}-5)(5)}{9\mbox{e}-5})^2}}  =
+0.1671 & \mbox{and} & \phi  =  \tan^{-1}\frac{(5.9\mbox{e}-5)(5)}{9\mbox{e}-5}  =  
+73.0\deg\\[2ex]
+\frac{M(15)}{M(0)}  =  \frac{1}{\sqrt{ 1 + (\frac{(5.9\mbox{e}-5)(15)}{9\mbox{e}-5})^2}} 
+=  0.0564 & \mbox{and} & \phi  =  \tan^{-1}\frac{(5.9\mbox{e}-5)(15)}{9\mbox{e}-5} = 
+84.2\deg
+\end{eqnarray*}
+\end{itemize}
+\item [(b)] The low-frequency asymptote for $M(\Omega)/M(0)$ is unity, and the high
+frequency asymptote is $M(\Omega)/M(0) = B_m/I\Omega$. These two asymptotes intersect at
+the break frequency $\Omega_{break} = B_m/I$. The numerical values are:
+\begin{itemize}
+\item [(i)] $\Omega_{break} = 9$e-5/9e-6 = 10 rad/sec when no disc is mounted on the
+spindle.
+\item [(ii)] $\Omega_{break} = 9$e-5/5.9e-5 = 1.525 rad/sec when a disc is mounted on the
+spindle.
+\end{itemize}
+
+\fig{2_003HW_8Sol_3_M}{width=4.5in}{Magnitude Ratio for CD-Player}
+\fig{2_003HW_8Sol_3_p}{width=4.5in}{Phase Angle for CD-Player}
+
+% \begin{figure}[h!]
+% \begin{center}   \includegraphics[scale=0.6,angle=0]{2.003HW_8Sol_3_M.eps} 
+%			 \caption{Magnitude Ratio for CD-Player}
+%    \end{center}
+%				 \end{figure}
+
+% \begin{figure}[h!]
+%  \begin{center}   \includegraphics[scale=0.6,angle=0]{2.003HW_8Sol_3_p.eps} 
+%			 \caption{Phase Angle for CD-Player}
+%    \end{center}
+%				 \end{figure}
+
+
+\item [(c)] Bode plots for Case (i) and Case (ii) are shown in Fig. \figref{2_003HW_8Sol_3_M} for magnitude and in
+Fig. \figref{2_003HW_8Sol_3_p} for phase angle. These plots were obtained by running MATLAB scripts similar to the
+one shown in the solution to Problem \probref{Sliding Damped}.
+\item [(d)] The decay time-constant for the CD-player is $\tau = I/B_m$. The time for 98\%
+of the transient to decay is $4\tau = 4I/B_m$. This time is a natural property of the
+system and is independent of the frequency $\Omega$ of the applied oscillating torque
+$T_m$. This time does, however, depend on the value of $I$ which depends on whether a disc
+is mounted or not.
+\begin{itemize}
+\item [(i)] With no disc mounted the time to reach steady state is 4(9e-6)/(9e-5) = 0.4
+seconds.
+\item [(ii)] With a disc mounted the time to reach steady state is 4(5.9e-5)/(9e-5) = 2.62 
+seconds.\\
+\end{itemize} 
+
+\end{itemize}
+
+\noindent

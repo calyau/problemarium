@@ -1,0 +1,20 @@
+We are given the first-order transfer function
+\begin{equation}
+H(s) =\frac{1}{\tau s + 1}
+\end{equation}
+
+The response to a unit step with zero initial conditions will be $y(t) = 1-e^{-t/\tau}$ .
+To determine the amount of time it take $y$ to settle to within $\Delta$ of its final
+value, we want to find the time $t_s$ such that $y(t_s) = 1-\Delta$. Thus, we obtain
+\begin{align}
+\Delta &= e^{-t_s/\tau}\\
+t_s &= -\tau \ln{\Delta}
+\end{align}
+
+The 10-90\% rise time $t_r$ may be thought of as the difference between the
+90\% settling time ($\Delta = 0.1$) and the 10\% settling time ($\Delta = 0.9$).
+\begin{equation}
+t_r = t_{\Delta=0.1} - t_{\Delta=0.9}
+\end{equation}
+
+Therefore, we find $t_r = 2.2\tau$ . For $\Delta = 10^{-6}$, $t_s = 13.82\tau$.

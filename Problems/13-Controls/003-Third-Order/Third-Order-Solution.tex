@@ -1,0 +1,148 @@
+\noindent
+Symmetrical mechanical drive. See Fig. \figref{2_003HW_7Sol_4}.  Two
+equal inertias
+$I$ with equal linear friction coefficients $B$ are coupled by a shaft with torsional
+stiffness $K_c$ and torsional damping coefficient $B_c$.
+
+\fig{2_003HW_7Sol_4}{width=4.5in}{Symmetrical Mechanical Drive}
+% \begin{figure}[h!]
+%  \begin{center}
+%   \includegraphics[scale=0.60,angle=0]{2.003HW_7Sol_4.eps} 
+%			 \caption{Symmetrical Mechanical Drive}
+%	    \end{center}
+%      \end{figure}
+
+
+\begin{itemize}
+\item [(a)]  The fundamental requirements are:\\
+Geometrical Compatibility: \hspace{0.3in} $\Delta\theta = \theta_m - \theta_l, \qquad 
+d\Delta\theta/dt = \omega_m - \omega_l$\\
+
+Constitutive Equations: \hspace{0.2in} $ T_k = K_c\Delta\theta$,\hspace{0.2in}  $T_d
+= B_c d\Delta\theta/dt$,\hspace{0.2in} $ T_{f,m} = B\omega_m$,\\ \hspace{1.2in}
+$T_{f,l}= B\omega_l$,  \hspace{0.2in} $ T_{I,m} = I d\omega_m/dt$, \hspace{0.2in} $
+T_{I,l} = I d\omega_l/dt$.\\ 
+
+Torque Balance: Motor: $T_{I,m} = T_m -K_c\Delta\theta -
+B\omega_m - B_c d\Delta\theta/dt$,\\ 
+\hspace{1.50in} Load: $T_{I,l} = K_c\Delta\theta - B\omega_l + B_c
+d\Delta\theta/dt$\\
+
+\noindent
+In the following state equations , the first equation expresses the geometric
+compatibility requirement, the second equation is the result of inserting the
+constitutive equations into the torque balance for the motor, and the third is the
+result of substituting the constitutive equations into the torque balance for the load.
+$$
+\frac{d}{dt} \left \{\begin{array}{c}
+\Delta\theta \\[2ex] \omega_m \\[2ex] \omega_l
+\end{array} \right \} = \left [\begin{array}{ccc}
+0 & 1 & -1 \\[2ex] -\frac{K_c}{I} & -\frac{B+B_c}{I} & \frac{B_c}{I} \\[2ex] 
+\frac{K_c}{I} & \frac{B_c}{I} & -\frac{B + B_c}{i}
+\end{array} \right ]
+\left \{\begin{array}{c}
+\Delta\theta \\[2ex] \omega_m \\[2ex] \omega_l
+\end{array} \right \} + \left\{\begin{array}{c}
+0 \\[2ex] \frac{1}{I} \\[2ex] 0
+\end{array} \right\}T_m
+$$
+\item [(b)] The new variables $\Delta\omega$ and $\omega_{avg}$ satisfy the following
+equations:
+\begin{eqnarray}
+2\omega_{avg} & = & \omega_m + \omega_l \nonumber \\
+\Delta\omega & = & \omega_m - \omega_l  \nonumber 
+\end{eqnarray}
+By adding and subtracting these equations we find
+\begin{eqnarray}
+\omega_m & = & \omega_{avg} + \Delta\omega/2 \nonumber \\
+\omega_l & = & \omega_{avg} - \Delta\omega/2 \nonumber
+\end{eqnarray}
+\item [(c)] We can construct the state equations for the new variables $\Delta\theta$, 
+$\Delta\omega$ and $\omega_{avg}$ one at a time. For $\Delta\theta$, we have
+$$
+\frac{d\Delta\theta}{dt} = \omega_m - \omega_l = \Delta\omega 
+$$
+For $\Delta \omega$, we write
+
+\begin{eqnarray}
+\frac{d\Delta\omega}{dt} = \frac{d\omega_m}{dt} - \frac{d\omega_l}{dt} &  = &  \left [
+-\frac{K_c}{I}\Delta\theta -\frac{B +B_c}{I}(\omega_{avg} + \Delta\omega /2) +
+\frac{B_c}{I} (\omega_{avg} - \Delta\omega/2) \right ] +\frac{T_m}{I} \nonumber \\
+& & -\left [ \frac{K_c}{I}\Delta\theta - \frac{B +
+B_c}{I}(\omega_{avg} - \Delta\omega/2) + \frac{B_c}{I}(\omega_avg +\Delta\omega/2)
+\right ] \nonumber \\
+& = & -\frac{2K_c}{I}\Delta\theta - \frac{B +2B_c}{I}\Delta\omega +
+\frac{T_m}{I} \nonumber
+\end{eqnarray}
+Similarly, for $\omega_{avg}$, we write
+\begin{eqnarray}
+\frac{d\omega_{avg}}{dt} = \frac{1}{2}(\frac{d\omega_m}{dt} + \frac{d\omega_l}{dt}) & 
+= & \frac{1}{2}\left [-\frac{K_c}{I}\Delta\theta -\frac{B +B_c}{I}(\omega_{avg} +
+\Delta\omega /2) + \frac{B_c}{I} (\omega_{avg} - \Delta\omega/2) \right ]
++\frac{T_m}{I} \nonumber \\ & & +\frac{1}{2} \left [ \frac{K_c}{I}\Delta\theta -
+\frac{B + B_c}{I}(\omega_{avg} - \Delta\omega/2) + \frac{B_c}{I}(\omega_avg
++\Delta\omega/2)
+\right ] \nonumber \\
+& = & -\frac{B}{I}\omega_{avg} +\frac{T_m}{I} \nonumber
+\end{eqnarray}
+These state equations for the new variables  can be arranged in matrices of a
+third-order sytem:
+$$
+\frac{d}{dt}\left \{ \begin{array}{c}
+\Delta\theta \\[2ex] \Delta\omega \\[2ex] \omega_{avg}
+\end{array} \right\} =  \left [ \begin{array}{ccc}
+0 & 1 & 0 \\[2ex] -2\frac{K_c}{I} & -\frac{B+2B_c}{I} & 0 \\[2ex]
+0 & 0 & -\frac{B}{I}
+\end{array} \right ]
+\left \{ \begin{array}{c}
+\Delta\theta \\[2ex] \Delta\omega \\[2ex] \omega_{avg}
+\end{array} \right\} +\left\{\begin{array}{c}
+0 \\[2ex] \frac{1}{I} \\[2ex] \frac{1}{I}
+\end{array}\right\}T_m
+$$
+or, as a combination of a second-order sub-system
+$$ 
+\frac{d}{dt}\left \{ \begin{array}{c}
+\Delta\theta \\[2ex] \Delta\omega 
+\end{array} \right\} =  \left [ \begin{array}{cc}
+0 & 1  \\[2ex] -2\frac{K_c}{I} & -\frac{B+2B_c}{I} 
+\end{array} \right ]
+\left \{ \begin{array}{c}
+\Delta\theta \\[2ex] \Delta\omega 
+\end{array} \right\} +\left\{\begin{array}{c}
+0 \\[2ex] \frac{1}{I} 
+\end{array}\right\}T_m
+$$
+describing the relative motion of the motor and the load, and a first-order sub-system
+$$
+\frac{d\omega_{avg}}{dt} = -\frac{B}{I} \omega_{avg} + \frac{1}{I} T_m
+$$
+describing the average speed of motor and load. Both sub-systems have the motor
+torque as input, but the second-order sub-system is independent of the average speed
+$\omega_{avg}$, and the first-order sub-system is independent of the {\em relative}
+motion between the motor and the load. 
+\item [(d)] The first-order sub-system equation can be rewritten as
+$$
+\frac {I}{B} \frac{d\omega_{avg}}{dt} + \omega_{avg} = \frac{T_m}{B}
+$$
+from which we identify the {\em decay time-constant}
+$$
+\tau = \frac{I}{B} = \frac{5\mbox{e-5}}{1.0 \mbox{e-4}} = 0.5\mbox{ sec}
+$$
+and the {\em steady-state speed}
+$$
+\omega_{ss} = \frac{T_m}{B}  = \frac{6\mbox{e-3}}{1.0\mbox{e-4}} = 60\mbox{ rad/sec}
+$$
+\item [(e)] From the second-order sub-system equations we identify
+$$
+\omega_o^2 = \frac{2K_c}{I} \qquad \mbox{and} \qquad 2\zeta\omega_o =\frac{B + 2B_c}{I}
+$$
+from which we obtain the behavioral parameters of the second-order sub-system
+$$
+\omega_o = \sqrt{\frac{2(1.24\mbox{e-2})}{5{\mbox{e-5}}}} = 22.3\mbox{ rad/sec} \qquad
+\mbox{and} \qquad \zeta = \frac{1.0\mbox{e-4} + 2(2\mbox{e-5})}{2(22.3)(5\mbox{e-5})} =
+0.0629
+$$
+
+
+\end{itemize}

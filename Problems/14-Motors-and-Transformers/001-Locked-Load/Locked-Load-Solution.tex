@@ -1,0 +1,178 @@
+\noindent
+With the load clamped so that it cannot rotate, the
+application of motor torque causes twisting of the coupler and oscillation of the
+rotor.  The system consists of the motor rotor with moment of
+inertia $I_r$ and the coupler with linear torsional stiffness $K_c$ and linear damping
+with damping coefficient $B_c$, acted on by the  motor torque $T_m$ and a frictional
+motor torque with linear damping coefficient
+$B_m$, as shown in Fig. \figref{2_003HW_7Sol_3}.
+
+\fig{2_003HW_7Sol_3}{width=6in}{Motor Rotor connected to Locked Load by Elastic Coupler}
+% \begin{figure}[h!]
+%  \begin{center}
+%  \includegraphics[scale=0.60,angle=0]{2.003HW_7Sol_3.eps} 
+%			 \caption{Motor Rotor connected to Locked Load by Elastic Coupler}
+%	    \end{center}
+%      \end{figure}
+
+
+\begin{itemize}
+\item [(a)] The fundamental requirements are:\\
+Geometric compatibility: \hspace{1.0in} $\omega_m = d\theta_m/dt$\\ 
+Constitutive equations: \hspace{.2in} $T_I=I_r d\omega_m/dt,\quad T_f=(B_m +
+B_c)\omega_m,
+\quad T_k=K_m\theta_m$\\
+Torque balance: \hspace{1.5in} $T_I = T_m - T_f -T_k$\\
+Take $\theta_m$ and $\omega_m$ as state variables.  Then one equation is provided by
+the geometric compatibility requirement. The second equation is obtained by
+substituting the constitutive equations into the torque-balance requirement to get
+$$
+I_r\frac{d\omega_m}{dt} = T_m - (B_m + B_c)\omega_m - K_c \theta_m
+$$
+With $T_m$ as the input and $\theta_m$ as the desired output, the standard form for a
+state-determined system
+$$
+\begin{array}{rcl}
+\frac{d}{dt} {\bf x} & = & {\bf A}{\bf x} + {\bf B}{\bf u}\\[2ex]
+{\bf y} & = & {\bf C}{\bf x} + {\bf D}{\bf u}
+\end{array} 
+$$
+becomes
+$$ \frac{d}{dt} \left\{ \begin{array}{c} \theta_m \\[2ex] \omega_m \end{array} \right
+\} = \left [ \begin{array}{cc} 0 & 1 \\[2ex] -\frac {K_c}{I_r} & -\frac{B_m + B_c}{I_r}
+\end{array} \right ] \left\{ \begin{array}{c} \theta_m \\[2ex] \omega_m \end{array}
+\right
+\} + \left \{ \begin{array}{c} 0 \\[2ex] \frac{1}{I_r} \end{array} \right \} T_m
+$$
+with output $\theta_m$  given by
+$$
+{\bf y}  =  {\bf C}{\bf x} + {\bf D}{\bf u} = \{\,\,\,1 \,\,\,\,0 \,\,\}\left \{
+\begin{array}{c} \theta_m \\[2ex] \omega_m \end{array} \right \} + 0 = \theta_m
+$$
+\item [(b)] The behavioral parameters $\omega_o$ and $\zeta$ appear in the matrix
+{\bf A} of second-order systems in the following pattern
+\begin{equation}
+\mbox{{\bf A}} = \left [ \begin{array}{cc}
+0 & 1 \\[2ex] -\omega_o^2 & -2\zeta \omega_o
+\end{array} \right ]
+\end{equation}
+
+By comparing the matrix {\bf A} in the equation for the locked-load response with (1) 
+we identify the the following relationships for the behavioral parameters 
+$$
+\omega_o^2 = \frac{ K_c}{I_r} \qquad \mbox{and} \qquad 2\zeta\omega_o =
+\frac{B_m+ B_c}{I_r}
+$$
+which lead to
+$$
+\omega_o = \sqrt{\frac{K_c}{I_r}}=\sqrt{\frac{1.24\mbox{e-2}}{5\mbox{e-5}}}= 15.75
+\mbox{ rad/sec}
+\quad
+\mbox{and} \quad \zeta =
+\frac{B_m + B_c}{2\sqrt{K_c
+I_r}}=\frac{1\mbox{e-4}+ 2\mbox{e-5}}{2\sqrt{(1.24\mbox{e-2})(5\mbox{e-5}})} = 0.0762
+$$
+\begin{itemize}
+\item [(i)]
+The damped natural frequency is
+$$
+\omega_d = \omega_o\sqrt{ 1-\zeta^2}=15.75\sqrt{1 - (0.0762)^2} = 15.70\mbox{ rad/sec}
+$$
+\item [(ii)] The decrement ratio for a damped sinusoidal oscillation, as defined in
+the Notes for Lecture 6, is the ratio of the amplitudes of two successive peaks. The
+time increment between two such peaks is half of the period of the damped oscillation. 
+The envelope of the damped oscillation decays in proportion to exp($-\zeta\omega_o t)$,
+so with $t = \frac{1}{2}T_d = \pi/\omega_d$ the decrement ratio is
+$$
+\mbox{dec ratio} = \mbox{exp}(-\zeta\omega_o\pi/\omega_d)=
+\mbox{exp}(-\frac{\pi\zeta}{\sqrt{1 - \zeta^2}}) = \mbox{exp}(-\frac{0.0762
+\pi}{\sqrt{1 - (0.0762)^2}}) = 0.787
+$$
+\end{itemize}
+\item[(c)] The dimensions of $G_1$ are [torque/angular velocity]. Its units are N-m/r/s
+or N-m-s/r in the SI system of units. When the control algorithm (with
+$\omega_{sensed} =
+\omega_m$),
+$$
+T_M = G_1(r_1 - \omega_m),
+$$
+is substituted in the state equations of the uncontrolled locked-load system, the
+resulting equations for the velocity-controlled system are 
+$$ \frac{d}{dt} \left\{ \begin{array}{c} \theta_m \\[2ex] \omega_m \end{array} \right
+\} = \left [ \begin{array}{cc} 0 & 1 \\[2ex] -\frac {K_c}{I_r} & -\frac{B_m +
+B_c + G_1}{I_r}
+\end{array} \right ] \left\{ \begin{array}{c} \theta_m \\[2ex] \omega_m \end{array}
+\right
+\} + \left \{ \begin{array}{c} 0 \\[2ex] \frac{G_1}{I_r} \end{array} \right \} r_1
+$$
+The input is changed from the motor torque $T_m$ to
+the reference speed
+$r_1$, and the Matrices {\bf A} and {\bf B} now depend on the gain $G_1$. The undamped
+natural frequency $\omega_o$ remains unchanged but the damping ratio now depends on
+the gain $G_1$. By comparing the matrix {\bf A} with (1) we identify
+$$
+2\zeta\omega_o = \frac{B_m + B_c + G_1}{ I_r}
+$$
+To obtain the value of $G_1$ required to yield a critical;ly damped response, set
+$\zeta = 1$ and solve for $G_1$
+$$
+G_1 = 2 I_r \omega_o - B_m - B_c = 2(5\mbox{e-5})(15.75) - 1\mbox{e-4} -2\mbox{e-5} =
+14.55\mbox{e-4 N-m-s/r}
+$$
+\item [(d)] The dimensions of $G_2$ are [torque/angle]. Its units are
+N-m in the SI system of units. When the control algorithm (with $\theta_{sensed} =
+\theta_m$),
+$$
+T_M = G_2(r_2 - \theta_m),
+$$
+is substituted in the state equations of the uncontrolled locked-load system, the
+resulting equations for the position-controlled system are 
+$$ \frac{d}{dt} \left\{ \begin{array}{c} \theta_m \\[2ex] \omega_m \end{array} \right
+\} = \left [ \begin{array}{cc} 0 & 1 \\[2ex] -\frac {K_c + G_2}{I_r} & -\frac{B_m +
+B_c }{I_r}
+\end{array} \right ] \left\{ \begin{array}{c} \theta_m \\[2ex] \omega_m \end{array}
+\right
+\} + \left \{ \begin{array}{c} 0 \\[2ex] \frac{G_2}{I_r} \end{array} \right \} r_2
+$$
+By comparing the matrix {\bf A} in this equation with (1), we identify the following
+relationships for the behavioral parameters
+$$
+\omega_o^2 = \frac{ K_c + G_2}{I_r} \qquad \mbox{and} \qquad 2\zeta\omega_o =
+\frac{B_m+ B_c}{I_r}
+$$
+Both the undamped natural frequency $\omega_o$ and the damping ratio $\zeta$ now
+depend on the gain $G_2$.
+\begin{itemize}
+\item [(i)] The undamped natural frequency is
+$$
+\omega_o = \sqrt{\frac{ K_c + G_2}{I_r}}
+$$
+\item [(ii)] The damping ratio is
+$$
+\zeta = \frac{B_m + B_c}{2 I_r\omega_o} =\frac{B_m + B_c}{2\sqrt{(B_m + G_2) I_r}}
+$$
+\end{itemize}
+
+\item [(e)] The control algorithms can be implemented by ordinary mechanical elements
+connected between a desired-motion driver and the motor rotor.
+\begin{itemize}
+\item [(i)] The velocity feedback control algorithm
+$$
+T_m =G_1 (r_1 - \omega_m)
+$$
+states that a torque is applied to the rotor which is proportional to the difference
+in speeds between the motion driver and the rotor. A linear {\em friction element}
+connected between the motion driver and the rotor would apply this same torque if its
+damping coefficient were $G_1$.
+\item [(ii)] The position feedback control algorithm
+$$
+T_m = G_2 ( r_2 - \theta_m)
+$$
+states that a torque is applied to the rotor which is proportional to the difference
+in angular position between the motion driver and the rotor. A linear {\em torsional
+spring} connected between the motion driver and the rotor would apply this same torque
+if its stiffness were $G_2$.\\
+\end{itemize}
+A drawback of these mechanical implementations is the necessity of constructing a
+{\em mechanical} motion driver to provide the information about the desired motion.
+\end{itemize} 

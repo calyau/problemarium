@@ -1,0 +1,54 @@
+\noindent
+\begin{itemize}
+\item[(a)]Replace $f_{viscous}$ by $f_{drag}$ to get the free body diagram of the car mass acted
+on by the component of the weight, and the retarding {\em form-drag} force, shown below.
+
+\fig{2_003HW_2_1a}{scale=0.7,angle=0}{Model Diagram}
+
+\noindent
+The equation of motion for the model is
+$$
+m\frac{dv}{dt} = mg\sin \alpha - AC_dv^2 \mbox{sgn}\, v
+$$
+
+\noindent
+\item[(b)]The dimensions of the force $f_{drag}$ are $[F] = [M][L]/[T^2]$; the dimensions of the
+area A are $[L^2]$; the dimensions of the velocity squared $v^2 = [L^2]/[T^2]$; and the {\em
+signum} function is dimensionless. The dimensions of the parameter $C_d$ are
+$$
+[C_d] = \left [\frac{f_{drag}}{A v^2 \mbox{sgn} v}\right ] = \left [ \frac{ML/T^2}{(L^2)
+(L^2/T^2)} \right ] = [M/L^3] 
+$$
+In SI units, the dimensions of $C_d$ are kg/m$^3$.\\
+
+\noindent
+\item[(c)]On a horizontal track $\alpha = 0$, and the only horizontal force acting on the mass is
+the retarding form-drag force. Starting with a positive velocity $v_o$ at $t=0$, the mass will
+slow down, but will not reverse direction; {\em i.e.,} $v(t)$ will be non-negative, so the
+equation of motion can be written
+$$
+m\frac{dv}{dt} = -AC_dv^2 
+$$
+
+\noindent
+The initial condition is $v = v_o$ at $t = 0$. The differential equation can be integrated by
+separating the variables $v$ and $t$
+$$
+\int_{v_o}^{v} \frac{dv}{v^2} = -\int_0^t\frac{AC_d}{m}dt 
+$$
+
+$$
+\frac{-1}{ v} + \frac{1}{v_o} = -\frac{AC_d}{m} t
+$$
+
+\noindent
+The time history of the speed of the car is obtained by solving the above equation for $v(t)$.
+$$
+v(t) = \frac{v_o}{ 1 + \frac{AC_dv_o}{m} t}
+$$
+
+\noindent 
+Note that $v(t)$ decreases smoothly with time, and asymptotically approaces the limit $v = 0$
+as $t$ approaces infinity.\\
+\end{itemize}
+

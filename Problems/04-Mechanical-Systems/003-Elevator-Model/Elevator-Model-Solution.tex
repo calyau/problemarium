@@ -1,0 +1,40 @@
+
+Consider a free-body diagram of the elevator of mass $m$ when it is accelerating upward with
+acceleration $dv/dt$. The equation of motion is
+$$
+T-mg  = m\frac{dv}{dt}
+$$
+\fig{Elevator-ModelFig}{width=5in}{Elevator Dynamics} 
+
+\noindent
+When the elevator is at rest, or traveling at constant velocity ($dv/dt = 0$), the tension $T$ in the
+cable (and the load on the winch) would be simply the weight $mg$ of the elevator and its cargo.
+Designing the winch structure on the basis of this load would be static design. Including the dynamic
+effect of accelerating the elevator results in $T = mg + m dv/dt$. To answer the question of whether
+dynamics matters, one must compare the magnitudes of the static load $mg$ and the dynamic load $mg + m
+dv/dt$. The problem statement does not specify the explicit time behavior of $dv/dt$. It merely states
+that a total change of velocity of 3 feet/second is accomplished in one second. The sketch above shows
+two possible velocity histories. The slope of the velocity history is the acceleration $dv/dt$. With the
+dashed history the acceleration is uniform and has the magnitude
+$$
+\frac{dv}{dt} = \frac{3 \mbox{ft/sec}}{1 \mbox{sec}} = (3)(0.3048) = 0.914 \mbox{m/sec}^2
+$$
+
+\noindent
+This time history has the smallest maximum acceleration but the sharp corners at the beginning and end
+of the one second acceleration are hard on the winch motor and are felt as jerks by the passengers. The
+time history suggested by the solid curve in the figure produces a smoother transition at the expense of
+a larger maximum acceleration. If the system is designed to accelerate according to the solid curve the
+maximum acceleration  can be 50\% to 100\% larger than the uniform acceleration of the dashed history.
+In the latter case the ratio of the dynamic load to the static load would be
+$$
+\frac{g + (dv/dt)_{max}}{g} = \frac{9.81 + 2(0.914)}{9.81} = 1.186
+$$
+
+\noindent
+Here, dynamics does indeed matter! The dynamic load is 18.6\% larger than the static load.\\
+
+Engineers often make preliminary design calculations to determine ball-park estimates of size, weight,
+and power. In these `back-of-the-envelope' calculations it is common to omit effects with contributions
+of the order of five to ten percent. However, these effects must be included in final design
+calculations, which have to be defended in safety investigations.\\

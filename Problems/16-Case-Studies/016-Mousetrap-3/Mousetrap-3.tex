@@ -1,0 +1,29 @@
+%Mousetrap Dynamics 3
+
+This problem revisits the continuing saga of mousetrap dynamics. In our last exciting installment, you calculated the time to close under the assumption that the torque is constant with angle. This allowed a fairly simple analysis to predict the closing time with reasonable accuracy. This week, we will allow the torque on the bail to vary linearly with angle. With this linear variation, and assuming no damping, the mousetrap is really a second-order oscillator, with a pair of poles on the imaginary axis during the time that the bail is closing. Nonlinearity manifests itself in a very strong fashion when the bail hits the wood part of the trap. However, the closing motion can be well-predicted by this linear model. Specifically, we ask you to:
+
+\begin{description}
+
+\item[(a)]
+Recall your earlier results to write a model for the spring torque as a function of angle in the form
+$$
+\tau = K (\theta + \theta_0).
+$$
+Here~$\tau$ is the torque in Nm applied to the bail from an external source, $K$ is the spring constant in Nm/rad, $\theta$ is the rotational angle of the mousetrap, and~$\theta = -\theta_0$ is the angle at which the torque applied to the bail is zero. 
+
+\item[(b)]
+Use this spring model along with the value of moment of inertia that you computed last week to write an undamped second-order differential equation describing the mousetrap motion in the form
+$$
+J \ddot{\theta} = K (\theta + \theta_0).
+$$
+In the open position, we have defined~$\theta = \pi$. From this initial condition, solve for the motion assuming that the bail is released at~$t=0$. Be clear as to how you handle the~$\theta_0$ term.
+
+How long does it take for the bail to reach the closed position~$\theta = 0$? You may assume for the purposes of this analysis that the motion comes to an instantaneous stop when the angle reaches 0. Solve for and write an expression for the force required to arrest this motion in zero time.
+
+\item[(c)]
+Use Matlab to make a plot of~$\theta(t)$ during the closing event based upon your solution above. Also plot on the same axes the function~$\theta(t)$ based upon last week's analysis in which the torque was constant as a function of angle. How do these two solutions differ? Why? 
+
+\item[(d)]
+Use the high-speed video of the mousetrap to develop a measure of~$\theta(t)$ for all the frames during the closing event. Overlay this experimental data on your plot from part~c). How does this data differ from the analytical results? Why? How might you refine your analysis to better model the event? You do not need to carry out this analysis, just tell us what additional elements or analysis might be added.
+
+\end{description}
