@@ -1,0 +1,42 @@
+\noindent
+Here the system of Problem \probref{Plate On Springs Damped 1} is excited, not by a suddenly applied force, but by the impact of a  rubber
+ball at $t = 0$, which produces an initial velocity $v(0) = v_o$.
+\begin{itemize}
+\item [(a)] The initial velocity is obtained by applying conservation of linear momentum to the impact.
+$$
+\begin{array}{lcl}
+\mbox{Downward momentum before impact} & = & (2 \mbox{pounds)(10 ft/sec) }\\
+\mbox{Downward momentum after impact} & = & (5 \mbox{pounds)(} v_o) + (2 \mbox{pounds)(-3 ft/sec) }
+\end{array}
+$$
+
+\noindent
+Equating these, yields $v_o = 5.2$ ft/sec = 1.5850 m/s (for convenience, it has been assumed that the positive
+direction for $y_k$ and $v = dy_k/dt$ is downwards).
+\item [(b)] A damped natural frequency of 5 Hz with $\zeta = 0.3$ is obtained with the parameters found for
+Case (ii) of Part (b) in Problem \probref{Plate On Springs Damped}: $k = 2460$ N/m, and $b = 44.02$ N/m/s.
+\item[(c)] When these parameters, plus the conditions $f_a = 0$, $y_k(0) = 0$, and $v(0) = 1.5850$ m/s, are
+input to the MATLAB script 'MassSprgDmpr1.m' the response history labeled "Response to impact of ball" in Fig.
+\figref{2_003HW_3_3} is obtained.
+
+\fig{2_003HW_3_3}{width=6in}{Comparison of responses}
+%\begin{figure}
+%\begin{center}
+%\includegraphics[scale=0.6,angle=0]{2.003HW_3_3.eps}
+%\caption {Comparison of responses}
+%\end{center}
+
+%\end{figure}
+
+
+\item[(d)]  In Fig. \figref{2_003HW_3_3} the response to the impact of the ball is compared to the response of the same system to
+a step-function force of 5 pounds (Case (ii) of Part (b) in Problem \probref{Plate On Springs Damped 1}).  In both cases the motion starts from
+the original equilibrium position of the system. In both cases the mass oscillates for a few cycles and comes
+to rest. The damped natural frequency and damping ratio is the same in both oscillations. The final rest
+position is the same as the original equilibrium position in the ball-impact case, while the final rest
+position in the step-function force case is the new equilirium position under a constant load of 5 pounds.
+The initial velocity in the step-function force case is zero (displacement response starts with zero slope),
+while the initial velocity in the ball-impact case is large due to the impact (displacement response starts
+with a steep slope). For the particular magnitudes of the excitations given the oscillation in the
+ball-impact case is more intense than the oscillation due to the suddenly applied force. \\
+\end{itemize} 
