@@ -1,0 +1,13 @@
+%Derive Blocks for Op-amp Circuit
+Consider the Op-amp circuit shown below.
+\fig{circuit}{width=5in}{Op-Amp Circuit.}
+\begin{itemize}
+
+\item[(a)]An incomplete block diagram for this circuit is shown on the next page. Develop expressions for each of the transfer functions in the blocks of this block diagram, and fill them in on the block diagram. Carefully note the system variables already shown on the block diagram, and fill in the transfer functions appropriately.
+
+\item[(b)]Set $V_r$ to 1 [V]. What are the steady state values of $V_o$ and $V_a$?
+
+\newpage
+\fig{block}{width=5in}{}
+
+\end{itemize} 
