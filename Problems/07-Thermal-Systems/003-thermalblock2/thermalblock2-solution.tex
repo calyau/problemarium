@@ -1,0 +1,90 @@
+%The Hot Copper Block
+
+\begin{itemize}
+\item[(a)] First, draw a diagram which shows heat flow through the system. It is useful to think about heat flowing from heat capacitances to other heat capacitances through thermal resistances. However, because the heater is embedded in the copper block, we model the resistance between the block and the heater to be 0. This model is shown in Figure \figref{tbdiagram}.
+\fig{tbdiagram}{width=4in}{Thermal model}
+We need to  use the constitutive relationships for thermal elements to write out the governing equations. Remember that
+\begin{equation*}
+C\frac{dT}{dt}=q
+\end{equation*}
+where $C$ is thermal capacitance, $\frac{dT}{dt}$ refers to the time derivative of the temperature of the capacitance and $q$ is the heat flow into the capacitance. Also
+\begin{equation*}
+T=qR
+\end{equation*}
+where $T$ is the temperature drop across the resistance and $R$ is the thermal resistance. An important note: We need to include the mass of the material to calculate the thermal capacitances in these equations, as the units for C are [J/$^\circ$C] and you are given the specific heat of the copper and water in [J/kg $^\circ$C]. Thermal capacitance is derivied by multiplying the specific heat times the mass. Using these equations and Figure \figref{tbdiagram}, write out the governing equations:
+\begin{align}
+C_B \frac{dT_b}{dt} &= q_{in}-q_{bw}\\
+C_W \frac{dT_w}{dt} &= q_{bw} - q_{wa}\\
+(T_b - T_w) &= q_{bw} R_{bw}\\
+(T_w - T_a) &= q_{wa} R_{wa}
+\end{align}
+combine equations (1) through (4) to the derivied two equations in state space form as:
+\begin{align}
+\frac{dT_w}{dt} &= \frac{1}{R_{bw}C_W}(T_b - T_w) - \frac{1}{R_{wa}C_W}(T_w - T_a)\\
+\frac{dT_b}{dt} &= - \frac{1}{R_{bw}C_B}(T_b - T_w)+\frac{q_{in}}{C_B}
+\end{align}
+
+To transform equations (5) and (6) into a single $2^{nd}$-order differential equation in $T_w(t)$, we need to eliminate $T_b$ from equations (5) and (6). Start by re-arranging (5):
+\begin{equation}
+R_{bw} C_W \frac{dT_w}{dt} + \frac{R_{bw}}{R_{wa}}(T_w - T_a) + T_w = T_b
+\end{equation}
+and take the time derivative
+\begin{equation}
+R_{bw} C_W \frac{d^2T_w}{dt^2} + \frac{R_{bw}}{R_{wa}}\left(\frac{dT_w}{dt} - \frac{dT_a}{dt}\right) + \frac{dT_w}{dt} = \frac{dT_b}{dt}
+\end{equation}
+combine equations (7) and (8) into (6), rembering that $\frac{dT_a}{dt}=0$:
+\begin{align*}
+R_{bw} C_W \frac{d^2T_w}{dt^2} + \left(\frac{R_{bw}}{R_{wa}}+1\right) \frac{dT_w}{dt} - \frac{R_{bw}}{R_{wa}} \frac{dT_a}{dt} &=\\
+\frac{-1}{R_{bw} C_B}  \biggl\lgroup R_{bw}C_W \frac{dT_w}{dt} &+ \frac{R_{bw}}{R_{wa}} T_w - \frac{R_{bw}}{R_{wa}} T_a \biggr\rgroup + \frac{q_{in}}{C_B}   \\
+R_{bw} C_W \frac{d^2T_w}{dt^2} + \left(\frac{R_{bw}}{R_{wa}}+ 1 + \frac{C_{W}}{C_{B}}\right)\frac{dT_w}{dt} + \frac{1}{R_{wa} C_B} T_w &= \frac{R_{bw}}{R_{wa}}\frac{dT_a}{dt} + \frac{1}{R_{wa} C_B} T_a + \frac{q_{in}}{C_B} \\
+R_{bw} C_W R_{wa} C_B \frac{d^2T_w}{dt^2} + \left(R_{bw} C_B + R_{wa} C_B + R_{wa} C_W \right)\frac{dT_w}{dt} + T_w &= T_a + q_{in}R_{wa} \tag{9}\label{eq:9}
+\end{align*}
+Equation (9) is the governing differential equation. 
+\item[(b)] Equation (9) is of the form
+\begin{equation*}
+m\ddot x + b\dot x + kx = f(t)
+\end{equation*}
+we need to find the roots to figure out what the solution will look like.
+\begin{align*}
+s_1,s_2&=\frac{-b \pm \sqrt{b^2 - 4 m k}}{2m}\\
+s_1&=-0.2621 {\rm [sec}^{-1}]\\
+s_2&=-1.3878 \cdot 10^{-5} {\rm [sec}^{-1}]
+\end{align*}
+This means the solution takes the form 
+\begin{equation*}
+T_w(t) = A e^{s_1 t} + B e^{s_2 t} + C
+\end{equation*}
+To find the constants $A$, $B$ and $C$, we need three known states. We know that $T_w(0) = T_b(0) = T_a = 25^\circ$C. The other initial condition is found by evaluating (5) at $t=0$
+\begin{align*}
+\frac{dT_w(0)}{dt} &= \frac{1}{R_{bw}C_W}(T_b(0) - T_w(0)) - \frac{1}{R_{wa}C_W}(T_w(0) - T_a(0))\\
+\dot T_w(0) = \frac{25 - 25}{R_{bw}C_W} &= 0 {\rm[}^\circ{\rm C/sec]}\\
+\end{align*}
+we also know that $T_w(\infty)=T_a+q_{in}R_{wa}$,  
+plugging in the initial conditions yields two equations:
+\begin{align*}
+A + B + C &= 25\\
+s_1A + s_2B &= 0\\
+C = 25 + 4 \cdot 17&= 93
+\end{align*}
+therefore our constants are $A = 3.6 \cdot 10^{-3}$, $B = -68.0036$, and $C=93$. The total solution is thus
+\begin{equation*}
+T_w(t) = 3.6 \cdot 10^{-3} e^{-0.2621 t} - 68.0036 e^{-1.3878 \cdot 10^{-5} t} + 93 
+\end{equation*}
+
+
+
+\item[(c)] Figure \figref{tb2plot} shows the plots of $T_w(t)$ over both a long and a short time scale. The small time constant has no important effect beyond about 50 seconds, where the longer time constant dominates the response after that. The script {\tt thermalblock.m} finds the system poles and plots the response on both a small and large time scale.
+\fig{tb2plot}{width=6in}{Plot of $T_w(t)$}
+
+
+\end{itemize}
+
+
+
+
+
+
+
+
+
+
