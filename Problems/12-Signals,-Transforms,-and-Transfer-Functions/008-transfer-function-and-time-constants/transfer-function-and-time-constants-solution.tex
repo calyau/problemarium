@@ -1,0 +1,83 @@
+%Transfer Function and Time Constants
+\begin{itemize}
+    \item[(a)] The transfer function for the circuit is easily found using the impedance method.
+    \[
+    Z_{eq1}=R_1||C_1=\frac{R_1}{R_1C_1s+1}
+    \]
+    and $Z_{eq2}$ is similar.  The circuit is now a voltage divider with complex impedances.
+    \[
+    v_o(s)=\frac{Z_{eq1}}{Z_{eq1}+Z_{eq2}}v_i(s)
+    \]
+    Simplifying results in the transfer function
+    \[
+    \frac{v_o(s)}{v_i(s)}=\frac{R_1(R_2C_2s+1)}{R_1R_2(C_1+C_2)s+R_1+R_2}
+    \]
+
+    To get the transfer function in the desired form we factor $R1+R2$ out of the denominator, while the numerator is already in the desired form.  We now have
+    \[
+    \frac{v_o(s)}{v_i(s)}=\frac{R_1}{R_1+R_2} \frac{R_2C_2s+1}{\frac{R_1R_2(C_1+C_2)}{R_1+R_2}+1}
+    \]
+    so
+    \[
+    K=\frac{R_1}{R_1+R_2}
+    \]
+    \[
+    \tau_1=R_2C_2
+    \]
+    \[
+    \tau_2=\frac{R_1R_2(C_1+C_2)}{R_1+R_2}
+    \]
+
+
+    Using the Laplace initial value theorem with $v_i=1/s$
+    \[
+    v_o (0^{+})=\lim_{s\to\infty} s v_o(s)=\lim_{s\to\infty} s \frac{1}{s} \frac{R_1}{R_1+R_2} \frac{R_2C_2s+1}{\frac{R_1R_2(C_1+C_2)}{R_1+R_2}s+1}
+    \]
+    After simplifying, we can now factor $s$ out of the numerator and denominator, which cancel, resulting in
+    \[
+    v_o (0^{+})=\lim_{s\to\infty} \frac{R_1}{R_1+R_2} \frac{R_2C_2+1/s}{\frac{R_1R_2(C_1+C_2)}{R_1+R_2}+1/s}
+    \]
+    Now when taking the limit, the second terms in the numerator and denominator go to zero, and after simplifying
+    \[
+    v_o (0^{+})=\frac{C_2}{C_1+C_2}
+    \]
+
+    Using the Laplace final value theorem with $v_i=1/s$
+    \[
+    v(\infty)=\lim_{s\to0} s v_o(s)=\lim_{s\to0} s \frac{1}{s}\frac{R_1}{R_1+R_2} \frac{R_2C_2s+1}{\frac{R_1R_2(C_1+C_2)}{R_1+R_2}s+1}
+    \]
+    and simplifying
+    \[
+    v(\infty)=\frac{R_1}{R_1+R_2}
+    \]
+    The x in Figure~\figref{polezerosym} shows the pole location and the o shows the zero location. Plotting is made possible by assuming $\tau_1>\tau_2$, but assuming $\tau_1<\tau_2$ would have been just as valid for plotting purposes.
+    \fig{polezerosym}{width=3.0in}{Plot of pole and zero of system in terms of $\tau_1$ and $\tau_2$}
+    When $R_1 C_1=R_2 C_2$ the circuit becomes a voltage divider independent of frequency.
+
+    \item[(b)] Letting $v_i(s) = 1/s$, a unit step, and assuming initial rest conditions, and continuing with the K, $\tau_1$, $\tau_2$ form,
+    \[
+    v_o(s)= \frac{K(\tau_1s+1)}{s(\tau_2s+1)}
+    \]
+
+    In order to calculate $v_o(t)$, we first perform partial fraction decomposition, which results in the following:
+    \[
+    v_o(s)=\frac{K}{s}+\frac{K(\tau_1-\tau_2)}{\tau_2(s+1/\tau_2)}
+    \]
+    We can now calculate the inverse Laplace transform for each term directly from the Table of Laplace Transforms.
+    \[
+    {\cal L}^{-1}\left\{v_o(t)\right\}=Ku_s(t)+\frac{K(\tau_1-\tau_2)}{\tau_2}e^{-t/\tau_2}
+    \]
+    After substituting K, $\tau_1$, and $\tau_2$ in we have $v_o(t)$ as a function of $R_1$, $R_2$, $C_1$, and $C_2$ for a step input.
+    \[
+    v_o(t)=\frac{R_1}{R_1+R_2}u_s(t) + \left[ \frac{C_2}{C_1+C_2} - \frac{R_1}{R_1+R_2} \right] e^{\frac{-t(R_1+R_2)}{R_1R_2(C_1+C_2)}}
+    \]
+    The step response and pole locations are now plotted for the following sets of parameter values:
+    \begin{itemize}
+        \item[(i)] $R_1 = 1k\Omega$, $R_2 = 9k\Omega$, $C_1 = 1\mu F$, $C_2 = 9\mu F$
+        \item[(ii)] $R_1 = 1k\Omega$, $R_2 = 9k\Omega$, $C_1 = 9\mu F$, $C_2 = 1\mu F$
+        \item[(iii)] $R_1 = 9k\Omega$, $R_2 = 1k\Omega$, $C_1 = 9\mu F$, $C_2 = 1\mu F$
+    \end{itemize}
+    \fig{casei}{width=5.0in}{Step response and pole locations for case (i)}
+    \fig{caseii}{width=5.0in}{Step response and pole locations for case (ii). Pole and zero are collocated.}
+    \fig{caseiii}{width=5.0in}{Step response and pole locations for case (iii)}
+\end{itemize} 
