@@ -1,0 +1,90 @@
+%Wackygraph
+\begin{itemize}
+\item[(a)] The m-file wackygraph.m creates a strange looking graph with
+many loops (see Figure~\figref{fig1_wacky_sol}). We are interested in understanding the effects of
+each parameter on the shape of the graph. Begin by examining the function
+being plotted:
+\[
+position = (r_0 + r_1)e^{j\theta_1} + r_2e^{j\theta_3}
+\]
+Recall that a complex exponential is a circle when plotted in the the complex
+plane. $r_0$ and $r_2$ are constants, but $r_1$ is a function of $\theta_1$. Substituting
+relations given in the m-file, we obtain
+\begin{equation}
+\label{wacky}
+position = 2r_0e^{j\theta_1} + g_2\sin(N\theta_1)e^{j\theta_1} + r_2e^{-jg_1\theta_1}
+\end{equation}
+
+Therefore, we recognize that the diameter of the main figure is $2r_0$. This circle
+of main diameter is modulated by two additional terms, $g_2\sin(N\theta_1)e^{j\theta_1}$
+and $r_2e^{-jg_1\theta_1}$. $g_2 sin(N\theta_1)e^{j\theta_1}$ has the same angle $\theta_1$ as the main circle but
+the modulation changes as the angle changes. For $N > 1$, the size of the
+perturbation changes faster than $\theta_1$. The other perturbation $r_2e^{-jg_1\theta_1}$ has a
+primary radius $r_2$. The perturbation rotates in the opposite direction from
+the direction of tracing out the large circle of radius $r_0$ and with a different
+speed based on the magnitude of $g_1$ (see Figure~\figref{fig2_wacky_sol} for a diagram explaining
+the variables). $r_1$ is a dependent variable because it is calculated in the
+m-file.
+\item[(b)] Using Equation~\eqref{wacky} we can separate position into its real and imaginary parts using
+$z = re^{j\theta} = r \cos \theta + jr \sin \theta$. We find the real part is
+\[
+Re(position) = 2r_0 \cos \theta_1 + g_2 \sin(N\theta_1) \sin \theta_1 + r_2 \cos(g_1\theta_1)
+\]
+and the imaginary part is
+\[
+Im(position) = 2r_0 sin \theta_1 + g_2 sin(N\theta_1) sin \theta_1 - r_2 sin(g_1\theta_1)
+\]
+\item[(c)] To comment a MATLAB file, use the \% symbol before the comments. A
+commented version of wackygraph.m is given below.
+\fig{fig1_wacky_sol}{width=4.0in}{Wackygraph with default parameters.}
+\fig{fig2_wacky_sol}{width=4.0in}{Diagram of the Wackygraph system.}
+
+\begin{verbatim}
+% wackygraph %
+
+DL Trumper 9/9/02
+
+r0 = 10; %define r0
+r2 = 1; %define r2
+N = 10; %define N
+g1 = 40; %define g1
+g2 = 0.2*r0; %define g2
+theta1 = [0:pi/1000:100*pi]; %define the vector theta1
+theta3 = -g1*theta1; %define the vector theta3 as proportional to theta1
+r1 = r0 + g2*sin(N*theta1); %calculate the vector r1
+position = (r0+r1).*exp(j*theta1) + r2*exp(j*theta3); %calculate position
+figure(1) %select the window Figure 1
+plot(position) %plot the variable position
+axis equal %force the x and y axes to be scaled equally
+\end{verbatim}
+
+We must use .* instead of . for element-by-element multiplication.
+Otherwise, Matlab returns the following error:
+\begin{verbatim}
+??? Error using ==> *
+Inner matrix dimensions must agree.
+\end{verbatim}
+\item[(d)] Various plots are given in Figure~\figref{fig3_wacky_sol}.
+\item[(e)] A possible script is given below
+
+\begin{verbatim}
+function wackyscript(r0, r2, g1, g2, N)
+%wackyscript(r0, r2, g1, g2, N)
+%Justin Verdirame
+%2.003 Problem Set 2
+%Fall 2002
+%
+%This function takes as input r0, r2, g1, g2, N and outputs
+%a plot based on wackygraph.m written by Prof Trumper.
+theta1 = [0:pi/1000:100*pi]; %define vector
+theta3 = -g1*theta1; %calculate vector theta3
+r1 = r0 + g2*sin(N*theta1); %calculate vector r1
+position = (r0+r1).*exp(j*theta1) + r2*exp(j*theta3);
+figure(1) %creates window for the plot if it does not exist
+plot(position) %plot vector
+axis equal %forces the x and y axes to have the same scaling
+\end{verbatim}
+
+\fig{fig3_wacky_sol}{width=4.0in}{Wackygraph plotted with various parameters.}
+
+\end{itemize} 
