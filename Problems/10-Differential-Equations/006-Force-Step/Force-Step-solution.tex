@@ -1,0 +1,25 @@
+In this
+problem, we examine the behavior of the three basic mechanical
+elements when a step force is applied.  Assuming zero initial
+position and velocity of the elements, for the mass
+\begin{eqnarray}
+m\ddot{x}_m=u_s(t) \\
+\dot{x}_m=v_m=\int_{-\infty}^t \frac{1}{m} u_s(t) dt=\frac{1}{m} t \\
+{x_m}=\int_{-\infty}^t \frac{1}{m} t dt= \frac{1}{2m} t^2
+\end{eqnarray}
+
+For the spring,
+\begin{eqnarray}
+u_s(t)=f_k(t)=kx_k(t)\\
+x_k(t)=\frac{1}{k}u_s(t)\\
+v_k(t)=\frac{d}{dt}x_k(t)=\frac{1}{k} \delta(t)
+\end{eqnarray}
+
+For the dashpot,
+\begin{eqnarray}
+f_c(t)=c \dot{x_c}=u_s(t)\\
+\dot{x}_c=v_c=\frac{1}{c}u_s(t)\\
+{x}_c=\int_{-\infty}^t \frac{1}{c}u_s(t)dt=\frac{t}{c}
+\end{eqnarray}
+
+\fig{force1}{width=4.5in}{Step Response of Mass, Spring and Dashpot}

@@ -1,0 +1,5 @@
+%Pinewood Derby 2 
+
+%\subsection{Pinewood Derby, continued}
+
+Consider adding a viscous friction retarding force `bv' to the previous model. With such a retarding force which increases with velocity, the speed of the car, even on an inclined track of infinite length, is limited by the speed at which the retarding force just balances the accelerating force. If this limiting speed is twice the velocity obtained in part (c) of Problem \probref{Pinewood Derby}, what is the value (in SI units) of the viscous friction parameter `b'? \\

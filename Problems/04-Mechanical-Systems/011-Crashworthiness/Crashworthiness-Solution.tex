@@ -1,0 +1,144 @@
+\noindent
+The sketch in Fig. \figref{CrashworthinessFig} shows the linear model used to study crashworthiness. The mass $m$ of the
+vehicle is (2000 pounds)(0.4536 kg/pound) = 907.2 kg and the vehicle speed at impact $v_o$ is (10
+mi/hr)(5280 ft/mi)(0.3048 meters/ft)/(3600 secs/hr) = 4.470 meters/sec. When there is no energy
+dissipation $(b = 0)$ the displacement of the mass goes through a half-cycle of undamped
+vibration of the form
+$$
+x(t) = A \sin \omega_o t
+$$
+The vehicle then retreats from the barrier with velocity $-v_o$. The amplitude $A$ of the
+oscillation is given as 6 inches which is (6 in)(0.0254 meters/in) = 0.1524 meters, but the
+undamped natural frquency $\omega_o$ is unknown.
+
+\fig{CrashworthinessFig}{width=5in}{Model of Vehicle Impacting a Barrier} 
+%\begin{figure}[h!]
+% \begin{center}
+%  \includegraphics[scale=0.75,angle=0]{2.003HW_6Sol_3_1.eps}
+%			 \caption{Model of Vehicle Impacting a Barrier}
+%   \end{center}
+
+%\end{figure}
+
+\noindent
+One way to calculate $\omega_o$ is to set the velocity obtained by differentiating $x(t)$ equal to
+$v_o$ at $t=0$. This leads to 
+$$
+\omega_o = \frac{v_o}{A} = \frac{4.470}{0.1524} = 29.33 \mbox{ rad/sec}
+$$
+Another way to obtain $\omega_o$ is to use conservation of energy, 
+$$
+KE = \frac{1}{2} mv_o^2 = \frac{1}{2} kA^2
+$$
+to get $k$, and then use $\omega_o^2 = k/m$ to evaluate $\omega_o$.
+\begin{itemize}
+\item [(a)] If the value of $\omega_o$ is already known, then the effective stiffness $k$   is
+obtained from
+$$
+k = m\omega_o^2 = (907.2)(29.33)^2 = 780,400 \mbox{ N/m}
+$$
+If $\omega_o$ is not available, then the stiffness can be obtained directly from conservation of
+energy. 
+$$
+k = m \left ( \frac{v_o}{A} \right)^2 = 907.2 \left ( \frac{4.470}{0.1524} \right )^2 = 780,500
+\mbox{ N/m}
+$$
+\item [(b)] During the half-cycle of undamped sinusoidal motion $x(t) = A\sin\omega_o t$ the
+acceleration is $d^2x/dt^2 = -A\omega_o^2 \sin \omega_o t$. The peak deceleration occurs at the
+instant of peak deflection of the spring and has the magnitude
+$$
+Decel_{peak} = A\omega_o^2 = (0,1524)(29.33)^2 = 131.1 \mbox{ meters/sec}^2
+$$
+
+\end{itemize}
+
+\noindent
+The geometric compatibility requirements are satisfied by taking $x$ to represent the displacement
+of the mass {\em and} the deformation of the spring, and $v = dx/dt$ to represent the velocity of
+the mass {\em and} the relative velocity across the damper. The constitutive equations are
+$$
+f_m = m\frac{dv}{dt} \qquad f_d = bv \qquad \mbox{and} \qquad f_k = kx
+$$
+and the force-balance requirement is
+$$
+f_m = -f_d - f_k
+$$
+These model requirements can be used to construct the state equations for the state variables $x$
+and $v$
+$$
+\frac{d}{dt} \left \{\begin{array}{c} x \\[2ex] v \end{array}\right \} = \left [
+\begin{array}{cc} 0 & 1
+\\[2ex] -\displaystyle\frac{k}{m} & -\displaystyle\frac{b}{m} \end{array}\right ] \left
+\{\begin{array}{c} x \\[2ex] v
+\end{array}\right\} 
+$$
+The desired outputs are (i) the deflection $disp = x$ of the fender, (ii) the deceleration of the
+vehicle
+$decel = (k/m)x + (b/m)v)$, and (iii) the total force on the barrier $f_{barr} = kx +bv$. In matrix
+notation
+$$
+\left \{ \begin{array}{c} disp \\[2ex] decel \\[2ex]  f_{barr} \end{array} \right \} = 
+\left [  \begin{array}{cc} 1 & 0 \\[2ex] k/m & b/m \\[2ex] k & b \end{array} \right ]
+\left \{\begin{array}{c} x \\[2ex] v \end{array}\right \}
+$$
+
+The state equations can be integrated by adapting the scripts `pos.m' and `eqpos.m'. The adaptation of
+`pos.m' involved inputting the  specific values of $m$, $k$,  $x_o$, and $v_o$ and letting the
+program ask for the desired value of $\zeta$ instead of the desired value of $b$.
+The adapted version of 'pos.m' is called `crashworthinesssol.m' and is found at the end of this solution.
+
+\fig{2_003HW_6Sol_3_2}{width=6in}{Displacement Response for $\zeta = 0.5$}
+%\begin{figure}[h!]
+% \begin{center}
+%   \includegraphics[scale=0.6,angle=0]{2.003HW_6Sol_3_2.eps}
+%			 \caption{Displacement Response for $\zeta = 0.05$}
+%    \end{center}
+%\end{figure}
+
+The script for the equation called for by `crashworthinesssol.m' is called `Eqcrashworthinesssol.m'. It is similar to`Eqblockedspringssol.m' except that here there is no applied force $f_a$.\\
+
+
+\fig{2_003HW_6Sol_3_3}{width=6in}{Deceleration Response for $\zeta = 0.5$}
+
+%\begin{figure}[h!]
+%  \begin{center}
+%   \includegraphics[scale=0.6,angle=0]{2.003HW_6Sol_3_3.eps}
+%			 \caption{Deceleration Response for $\zeta = 0.05$}
+%    \end{center}
+%\end{figure}
+
+
+Typical plots produced  by `crashworthiness.m' are shown in Figures \figref{2_003HW_6Sol_3_2}-\figref{2_003HW_6Sol_3_4}, which were obtained for $\zeta =
+0.5$. 
+
+
+\fig{2_003HW_6Sol_3_4}{width=6in}{Barrier Force Response for $\zeta = 0.5$}
+
+%\begin{figure}[h!]
+%  \begin{center}
+%   \includegraphics[scale=0.6,angle=0]{2.003HW_6Sol_3_4.eps}
+%			 \caption{Barrier Force Response for $\zeta = 0.05$}
+%    \end{center}
+%\end{figure}
+
+\noindent
+\begin{itemize}
+\item [(g)] 
+The plots obtained are only valid during the interval in which the fender remains in contact with
+the barrier. In the undamped case, this period was a half cycle of sinusoidal oscillation. In
+the damped cases, the model results are valid only as long as the barrier force is compressive.
+If tension is required the fender separates from the barrier. For the case $\zeta = 0.5$ we see
+that the model predicts tensile barrier force after $t = 0.082$ seconds. In {\em all four} cases
+there is separation of the vehicle from the barrier after the impact. 
+\item [(h)] Peak decelerations are proportional to peak barrier forces (this is a consequence of
+Newton's law $F = ma$). In the undamped case,  the barrier force is delivered by the spring. Its
+magnitude is $f_{barr,u} =mA\omega_o^2 = mv_o\omega_o $. In the damped case, the barrier force is
+delivered by both the spring and the damper. At the initial instant of impact, when the fender
+begins to move with velocity $v_o$, but hasn't yet deflected the spring, the entire barrier force
+is delivered by the damper. Its magnitude is $f_{barr,d} = bv_o$ which can be made as large as
+desired by increasing the parameter $b$. This initial damping force will be the {\em same} as the
+peak undamped force if $bv_o = mv_o\omega_o$. This occurs when $\zeta = 0.5$.
+\item [(i)] The peak deceleration is greatest in Case (f), $\zeta = 1.0$.
+\item [(j)] By trial and error with 'crashworthinesssol.m' one finds that `decel' has a fairly flat minimum
+value of slightly more than 106 meters/second$^2$ over the range 0.25 $< \zeta <$ 0.30.
+\end{itemize}

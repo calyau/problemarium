@@ -1,0 +1,108 @@
+
+Let the effective combined stiffness of the four unblocked springs be $k_u$, and let the
+effective combined stiffness of the four blocked springs be $k_b$. In both cases the vehicle weight
+$mg$ is supported by the springs. Since only half of the spring is active in the blocked case
+the static deflection $\Delta_b = mg/k_b$ in the blocked case will be half the static
+deflection $\Delta_u = mg/k_u$ in the unblocked case. Since  we are given that $\Delta_u - 
+\Delta_b =2.5$ inches, we deduce that  $\Delta_u = 5.0$ inches, and  $\Delta_b = 2.5$ inches. 
+
+\begin{itemize}
+\item [(a)]
+The effective stiffnesses are
+$$
+k_u = \frac{2500}{5} = 500 \mbox{ pounds/inch} \qquad \mbox{and} \qquad k_b = \frac{2500}{2.5}
+= 1000 \mbox{ pounds/inch} 
+$$
+in British units. In SI units
+$$
+k_u = 500\frac{4.448)}{0.0254} = 87,560 \mbox{ Newton/meter}  \quad \mbox{and} \quad     
+k_b = 1000\frac{4.448)}{0.0254} = 175,100 \mbox{ Newton/meter} 
+$$
+\item [(b)] The undamped natural frequency $\omega_o$ is given by $\omega_o^2 = k/m$ where $m$
+is the mass of the vehicle. In SI units $m = 2500(0.4536) = 1134$ kg. The natural frequencies
+are
+$$
+(\omega_o)_u = \sqrt{\frac{87,560}{1134}} = 8.787 \mbox{rad/sec} \qquad \mbox{and} \qquad
+(\omega_o)_b = \sqrt{\frac{175,100}{1134}} = 12.437 \mbox{rad/sec}
+$$
+\item [(c)] We are given that the unblocked suspension is critically damped ($\zeta_u = 1.0)$.
+The effective damping coefficient is
+$$
+b = 2\zeta_u (\omega_o)_u m = 2(1.0)(8.787)(1134) = 19,930 \mbox{ Newtons/meter/second}
+$$
+\item [(d)] Assuming that the shock absorbers are unchanged by the blocking operation, the
+damping coefficient remains $b = 19,930$ N/m/s and the new value of $\zeta$ for the system
+with blocked springs is
+$$
+\zeta_b = \frac{b}{2(\omega_o)_b m} = \frac{19,930}{2(12.437)(11340} = 0.7071
+$$ 
+
+\end{itemize}
+\noindent
+If $y$ is measured vertically upward from the equilibrium position, and $v = dy/dt$, the
+constitutive equations are
+$$
+f_m = m\frac{dv}{dt}, \qquad f_d = bv, \qquad \mbox{and} \qquad f_k = ky
+$$
+with appropriate subscripts $u$ and $b$ for the unblocked and blocked cases, respectively. and
+the force-balance requirement is
+$$
+f_m = f(t) -f_d -f_k 
+$$
+where $f(t)$ is the upward driving force applied to the vehicle. These model requirements can
+be organized into the following state equations for a state determined system with state
+variables $y$ and $v$.
+$$
+\frac{d}{dt} \left \{\begin{array}{c} y \\[2ex] v \end{array}\right \} = \left [
+\begin{array}{cc} 0 & 1
+\\[2ex] -\displaystyle\frac{k}{m} & -\displaystyle\frac{b}{m} \end{array}\right ] \left
+\{\begin{array}{c} y \\[2ex] v
+\end{array}\right\} +\left\{ \begin{array}{c} 0\\[2ex]\displaystyle\frac{f(t)}{m}
+\end{array}\right\}
+$$
+The output equation for the displacement response $y(t)$ is
+$$
+y(t) = \{ \begin{array}{cc} 1 &  0 \end{array} \} \left\{\begin{array}{c} y \\[2ex] v
+\end{array}\right \}
+$$
+
+The state equations can be integrated by adapting the scripts `pos.m' and `eqpos.m' for the
+Plate on Springs problem of Assignment 5 to apply to the present problem. The adaptation of
+`pos.m' involved inputting the  specific values of $m$, $b$, $f_a$, $x_o$, and $v_o$ and
+eliminating unecessary plots. The adapted version of 'pos.m' is called `blockedspringssol.m'. It is located at the end of this solution.
+
+\fig{2_003HW_6Sol_2_1}{width=6in}{Response of Unblocked Vehicle}
+%\begin{figure}[h!]
+%  \begin{center}
+%   \includegraphics[scale=0.75,angle=0]{2.003HW_6Sol_2_1.eps} 
+%			 \caption{Response of Unblocked Vehicle}
+%    \end{center}
+%  \end{figure}
+
+
+\fig{2_003HW_6Sol_2_2}{width=6in}{Response of Blocked Vehicle}
+\fig{2_003HW_6Sol_2_3}{width=6in}{Comparison of Responses}
+
+%\begin{figure}[h!]
+% \begin{center}
+%  \includegraphics[scale=0.6,angle=0]{2.003HW_6Sol_2_2.eps} 
+%		 \caption{Response of Unblocked Vehicle}
+%  \end{center}
+
+%\end{figure}
+
+%\begin{figure}[h!]
+%  \begin{center}
+%   \includegraphics[scale=0.6,angle=0]{2.003HW_6Sol_2_3.eps}
+%			 \caption{Comparison of Responses}
+%    \end{center}
+%\end{figure}
+
+
+The adaptation of `eqpos.m' involved only the name change to `Eqblockedspringssol.m'.\\
+
+
+Using these scripts with the stiffness inputs $k_u = 87560$ N/m and $k_b = 175100$ N/m, and an
+integration time of 1.0 second produced the response curve shown in Fig. \figref{2_003HW_6Sol_2_1} for the unblocked
+vehicle, and the response curve shown in Fig. \figref{2_003HW_6Sol_2_2} for the blocked vehicle. The two responses are
+compared in Fig. \figref{2_003HW_6Sol_2_3}. Note the quicker response to a smaller deflection for the blocked vehicle.

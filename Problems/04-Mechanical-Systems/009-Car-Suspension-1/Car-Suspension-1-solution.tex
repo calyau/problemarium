@@ -1,0 +1,91 @@
+%Car Suspension
+
+The
+differential equation for the system is
+\begin{equation}
+m \ddot{x} +c \dot{x}+k x=c \dot{x_0} +k x_0
+\label{eqn_prob1_sys},
+\end{equation}
+where $x_0$ stands for the ground waveform input.  For step input,
+the particular solution will be:
+\begin{equation}
+x_p(t)=1.
+\end{equation}
+The homogenous solution has the form:
+\begin{equation}
+x_h(t)=Ae^{-\zeta \omega_n t}sin(\omega _d t)+Be^{-\zeta \omega_n
+t}cos(\omega _d t)
+\end{equation}
+
+To find the initial velocity, integrate
+equation~\ref{eqn_prob1_sys} from $0^-$ to $0^+$,
+\begin{eqnarray}
+m (\dot{x}(0^+)-\dot{x}(0^-))+c(x(0^+)-x(0^-))+k \times 0 =c
+{x_0(0^+)-x_0(0^-)}\\
+m \dot{x}(0^+) =c {x_0(0^+)} \\
+\dot{x}(0^+) =\frac{c}{m} {x_0}(0^+)=\frac{c}{m}
+\end{eqnarray}
+
+Plugging the initial conditions into the full solution
+\begin{eqnarray}
+x(t)=Ae^{-\zeta \omega_n t}sin(\omega _d t)+Be^{-\zeta \omega_n
+t}cos(\omega _d t)+1 \\
+x(0^+)=0=B+1 \Rightarrow B=-1 \\
+\dot {x}(0^+)= \frac{c}{m} = A \omega_d-\zeta \omega_n B
+\Rightarrow A= (\frac{c}{m  \omega_d} - \frac{\zeta \omega_n} {
+\omega_d})
+\end{eqnarray}
+
+For $m=500 $kg, $k=5\times 10^4$N/m and $c=2 \times 10^3$ Ns/m,
+\begin{eqnarray}
+\omega_n=\sqrt{\frac{k}{m}}=10 \\
+\zeta=\frac{c}{2 \sqrt{km}}=0.2\\
+\omega_d=\omega_n \sqrt{1-\zeta^2}=9.8\\
+\sigma=\zeta \omega_n=2; \\
+A=0.2\\
+x(t)=0.2e^{-2 t}sin(9.8 t)-e^{-2t}cos(9.8 t)+1 \label{underdamped
+solution }
+\end{eqnarray}
+The result is plotted in Figure~\figref{car1}.  The
+passengers will not like this ride because there are too many
+oscillations. when $c=2 \times \sqrt{km}=10000$, the system will
+be critically damped, in this case the complete solution has the
+form:
+\begin{eqnarray}
+x(t)=1+Ae^{-\omega_n t}+Bte^{-\omega_n
+t}\\
+x(0^+)=0=A+1 \Rightarrow A=-1 \\
+\dot {x}(0^+)= \frac{c}{m} = -\omega_n A+ B \Rightarrow B=
+\frac{c}{m}-\omega_n=10 \\
+x(t)=1-e^{-10 t}+10te^{-10 t} \label{critically damped solution}
+\end{eqnarray}
+
+In order to find the acceleration for the under-damped case,
+reformulate equation \ref{underdamped solution },
+\begin{eqnarray}
+x(t)=0.2e^{-2 t}sin(9.8 t)-e^{-2t}cos(9.8 t)+1 \\
+=Re\{ 1-1.02e^{-2t+j(9.8t+0.197)} \} \\
+\ddot{x}(t)=Re \{ -1.02(-2+9.8j)^2 e^{-2t+j(9.8t+0.197)}   \} \\
+\ddot{x}(t)=102e^{-2t}cos(9.8t+0.6)
+\end{eqnarray}
+The maximum acceleration could happen at t=0+ and
+t=$(\pi-0.6)/9.8=0.26$sec,
+\begin{eqnarray}
+\ddot{x}(t=0+)=102cos(0.6)=84 \\
+\ddot{x}(t=0.26)=-102e^{-2*0.26}=-60
+\end{eqnarray}
+So the maximum acceleration is 84m/$\it{sec}^2$.
+
+Similarly, for the critically damped case, differentiating
+equation \ref{critically damped solution} twice,
+\begin{eqnarray}
+\ddot{x}(t)=-300e^{-10t}+1000te^{-10t} \\
+\ddot{x}(0+)=-300
+\end{eqnarray}
+
+So the passenger will have bigger acceleration in the critically
+damped case.   From the step response, the 5$\%$ settling time  is
+1.35sec in the under-damped case and 0.4sec  in the
+critically-damped case.
+
+\fig{car1}{width=4.5in}{Step Response}

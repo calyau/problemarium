@@ -1,0 +1,20 @@
+%Blocked Springs
+
+Figure \figref{Blocked-SpringsFig} depicts the main components of the suspension for one wheel of an automobile. To change the ride and handling qualities,  automobile enthusiasts sometimes insert "blocks" between some of the coils of the spring to prevent that part of it from deflecting. Consider the case where ``blocks'' are added to immobilize exactly {\em half} of the coils of each spring. Assume that:
+\fig{Blocked-SpringsFig}{scale=0.6}{Automobile Suspension}
+%\begin{figure}[htbp]  \begin{center}   \includegraphics[scale=0.6,angle=0]{\problempath Fig.\gmode} 			 \caption {Automobile Suspension}
+%\label{fig:\problempath}  \end{center}\end{figure}
+
+\begin{itemize}\item [] All four wheels are identical and have identical suspensions.\item [] The car moves vertically as a rigid body.\item [] The tire deflections are negligibly small compared to the spring deflections.\item [] The shock absorbers exhibit linear viscous behavior.\end{itemize}
+
+(In practice these assumptions are not especially accurate but they will keep the analysis simple and provide insight to the behavior of the suspension.)
+
+It is known that the vehicle weighs 2,500 pounds, and that before the blocks were added the suspension was critically damped ($\zeta$ = 1). After the blocks were added, the ride height was changed by 2.5 inches. Use these data to estimate the following parameters. Work in SI units.
+\begin{enumerate}
+\item The suspension stiffness before, and after, the blocks were added.
+\item The undamped natural frequency of oscillation before, and after, the blocks were added.
+\item The suspension damping coefficient before the blocks were added.
+\item The suspension damping ratio after the blocks were added.
+\end{enumerate}
+
+Write state equations and output equations to compute the response to an abruptly applied vertical load of 1,000 pounds. Adapt the MATLAB scripts below to provide plots of the vertical displacement of the vehicle from its resting height vs. time, for (i) the suspension without blocks, and for (ii) the suspension with blocks added.

@@ -1,0 +1,51 @@
+\noindent
+Consider the equation of motion of a racecar with mass $m$ on an incline of angle (alpha), acted on
+by the weight component parallel to the track, and by a viscous retarding force $bv$, as shown in
+Figure \figref{2_003HW_1_4}.
+\fig{2_003HW_1_4}{scale=0.7}{Racecar Dynamics Diagram}
+
+$$
+m\frac{dv}{dt} = mg \sin(\mbox{alpha}) -bv
+$$
+or, after dividing through by $m$, and rearranging
+$$
+\frac{dv}{dt} + \frac{b}{m} = g \sin(\mbox{alpha})
+$$
+
+\noindent
+This is the equation treated in the MATLAB scripts `carsol.m' and `carviscsol.m'.
+\begin{enumerate}
+\item For part (a) use the data $m = 0.1418$ kg, (alpha) = inv sin $3/16 = 10.81$ degrees, $b = 0.0303$ kg/sec,
+and
+$T = 2.35$ sec to get the  plot for Part (a).
+\fig{2_003HW_1_4a}{scale=0.6}{Plot for Part (a)}
+
+
+At the end of 2.35 seconds the speed of the car is 3.40 m/s. To indicate the effect of increasing the weight, you can run the program again with all the same data, except with the mass increased to 0.1701 kg (6 ounces) to get a final velocity of 3.53 m/s at the end of 2.35 seconds.\\
+
+\item The limiting speed or `terminal velocity' established in Problem \probref{Pinewood Derby 2} is $v_{ss} = 8.60$ m/s. The speed
+which is 99.9 \% of this is 8.591 m/s. To determine the time it takes to reach this speed, fix the
+values of $m = 0.1418$ kg, (alpha) = 10.81 degrees, and $b = 0.0303$ kg/sec, and run the program for a
+sequence of time intervals, iterating toward a final velocity of 8.591 m/s. For example,
+\begin{itemize}
+\item[] Try T = 10 secs, get V = 7.59 m/s
+\item[] Try T = 20 secs, get V = 8.49 m/s
+\item[] Try T = 30 secs, get V = 8.596 m/s
+\item[] Try T = 29 secs, get V = 8.593 m/s
+\item[] Try T = 28 secs, get V = 8.589 m/s
+\item[] Try T = 28.5 secs, get V = 8.591 m/s
+\end{itemize}
+
+\noindent
+The time history of velocity in the 28.5 second interval is displayed in the plot for Part (b).
+
+\begin{figure}[h]  \begin{center}   \includegraphics[scale=0.6,angle=0]{\problemdir 2_003HW_1_4b.\gmode} 			     \end{center}    \caption{Plot for Part (b)}   \end{figure}
+
+\noindent
+The previous result is not very accurate because of round-off error. If we test the MATLAB progams with
+the given data, we find that for the very large times, T = 70 to T = 100, the final velocity is
+essentially constant at $v = 8.61045$ m/s; {\em i.e.,} the program believes that the terminal velocity is
+not 8.60 m/s, but 8.61045 m/s. If we then iterate to a final velocity of 8.602 m/s, which is 99.9\% of
+8.61045 m/s, we find that the time required is T = 32.5 sec, which is 14\% larger than our previous
+result of 28.5 sec.
+\end{enumerate}

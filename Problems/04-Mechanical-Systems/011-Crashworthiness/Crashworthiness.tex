@@ -1,0 +1,26 @@
+% Crashworthiness 
+
+\fig{CrashworthinessFig}{width=5in}{Model of Vehicle Impacting a Barrier} 
+A vehicle weighing 1 ton is driven into a fixed concrete barrier at 10mph. The vehicle's fender, which strikes the barrier first, is of the type that can deform under this load and  return to its original shape (undamaged) when it is unloaded. If the fender were unable to dissipate energy, its maximum deflection would be 6 inches.
+\begin{itemize}
+\item [(a)]  Estimate the effective stiffness of the fender.
+\item [(b)]  Estimate the peak deceleration of the vehicle in SI units.
+\end{itemize}
+To absorb collision energy, linear dampers are added to the fender. Write state equations and output equations to predict the dynamics of the vehicle-fender system while the fender is in contact with the barrier.  The outputs should include:
+\begin{itemize}
+\item [(i)] The deflection of the fender.
+\item [(ii)] The deceleration of the vehicle.
+\item [(iii)] The total force exerted on the barrier.
+\end{itemize}
+
+Adapt the MATLAB script ``pos2.m'' and ``eqpos2'' shown below to integrate these state equations to find the response of these outputs starting from the moment the fender first contacts the barrier. Make plots of the time histories of these three outputs for the following values of the damping ratio $\zeta$:
+\begin{itemize}
+\item [(c)] $\zeta = 0.25$
+\item [(d)] $\zeta = 0.50$
+\item [(e)] $\zeta = 0.75$
+\item [(f)] $\zeta = 1.00$
+\item [(g)] In which, if any,  of the cases (c) through (f) does the fender remain in contact with the barrier after the impact is over?
+\item [(h)] Can the peak deceleration of a vehicle with a fender with damping ever be greater than the peak deceleration of a vehicle with an undamped fender? Give a brief physical explanation for your answer.
+\item [(i)] In which of the cases (c) through (f) is the peak deceleration the greatest?
+\item [(j)]  Estimate the value of the damping ratio $\zeta$ which would {\em minimize} the peak deceleration.
+\end{itemize}
