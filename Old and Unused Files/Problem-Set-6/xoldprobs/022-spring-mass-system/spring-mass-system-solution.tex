@@ -1,0 +1,57 @@
+\begin{itemize}
+\item[(a)]
+\begin{eqnarray*}
+f(t)&=&u(t-2)-u(t-10)\\
+F(s)&=&\frac{1}{s}(e^{-2s}-e^{-10s})
+\end{eqnarray*}
+\item[(b)]
+\begin{eqnarray*}
+m\ddot x+b\dot x +kx&=&f(t)=u(t-2)-u(t-10)\\
+\mbox{The Laplace transform of this system is}&&\\
+m[s^2X(s)-sx(0)-\dot
+x(0)]+b[sX(s)-x(0)]+kX(s)&=&\frac{1}{s}(e^{-2s}-e^{-10s})\\
+\mbox{Assuming } x(0)=\dot x(0)&=&0\\
+(ms^2+bs+k)X(s)&=&\frac{1}{s}(e^{-2s}-e^{-10s})\\
+X(s)&=&\frac{1}{s(s^2+s+1)}(e^{-2s}-e^{-10s})
+\end{eqnarray*}
+The inverse laplace transform of $1/(s(s^2+s+1))$ can easily be
+seen to be a decaying sinusoid. $e^{-2s}$ and $-e^{-10s}$ are just
+time delays in the real time. Thus
+\begin{eqnarray*}
+{\cal
+L}^{-1}\left[\frac{1}{s(s^2+s+1)}\right]&=&1-\frac{1}{\sqrt{1-0.5^2}}
+e^{-0.5t}\sin(\sqrt{1-0.5^2}t+\phi)\\
+x(t)&=&u(t-2)[1-\frac{1}{\sqrt{1-0.5^2}}
+e^{-0.5(t-2)}\sin(\sqrt{1-0.5^2}(t-2)+\phi)]\\
+&&-u(t-10)[1-\frac{1}{\sqrt{1-0.5^2}}
+e^{-0.5(t-10)}\sin(\sqrt{1-0.5^2}(t-10)+\phi)]\\
+\phi&=&\tan^{-1}(\sqrt{1-0.5^2}/0.5)
+\end{eqnarray*}
+
+\psetfigure{pset_2_p3}{width=3.5in}{x(t) for Part c}
+\item[(c)] Well there are a couple of ways to get this plot using Matlab.
+One is to use the lsim command in which you specify the system
+transfer function (we have not talked about this in class yet),
+the input vector (0 t$<$2, 1 2$<$t$<$10, 0 t$>$10), and the
+calculation time vector (t=[0:0.01:20]). Note this method
+determines the solution by integrating from one time step to the
+next, thus for "Good" results you need to have a relatively fine
+time vector. The advantage of this method is a relatively compact
+.M file.
+
+I calculated the response by nesting an if loop inside a for loop
+and calculated the exact response for each time index. I used the script `springmasssol.m' at the end of this solution. Figure \psetref{fig:pset_2_p3} shows the resulting plot.
+
+\item[(d)] The plot is basically the sum of two separate decaying
+sinusoids. By this I mean, the dynamic response to the first step
+input has largely died away before the response to the negative
+step begins.
+
+\item[(e)] If the pulse were 2 sec. instead of 8 sec., the two sinusoids
+would act destructively with each other. The exact response would
+depend on the phase of the two sinusoid relative to one another
+but the system would not reach 1 but still oscillate about zero.
+Figure \psetref{fig:pset2_3_b} shows this response.
+\end{itemize}
+
+\psetfigure{pset2_3_b}{width=3.5in}{x(t) for Part e}
