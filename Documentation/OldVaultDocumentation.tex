@@ -1,0 +1,154 @@
+\documentclass[12pt]{article}\begin{document}\title{Problem Set Vault Documentation}\author{Ross Hatton}\date{Last updated \today}\maketitle
+
+
+
+\section{Introduction}
+The 2.003 Problem Set Archive is designed both to collect questions posed in past problem sets and provide a means by which new problem sets can be quickly and easily assembled and included in the archive.  This document contains instructions on the use of the Vault and a specification of the format files should be in for inclusion in the vault.
+
+\section{Components of the Vault}
+The contents of the Problem Set Archive are:
+
+\begin{itemize}
+\item{AutoVault:}
+The directory AutoVault contains files associated with the scripts AutoVaultBuilder.pl and AutoVaultBuilderWithSolutions.pl, which build the archive from available problems as detailed below.
+
+\item{CurrentPset:}
+The directory CurrentPset and the script CurrentPsetBuilder.pl work similarly to AutoVault, but produce a single problem set rather than a comprehensive archive.
+
+\item{Documentation:}
+The directory Documentation contains this file and any documentation written in the future.
+
+\item{ProblemSets:}
+Problem sets created by CurrentPsetBuilder.pl.
+
+\item{Vault:}
+The directory Vault contains the problems compiled by AutoVaultBuilder.pl. The first level of directories corresponds to the categories in AutoVault.pdf, and each directory at the second level contains TeX code and figures for an individual problem.
+
+
+\end{itemize}
+
+
+\section{Using the Vault}
+In the Problem Set Archive, the file AutoVault/AutoVault.pdf is a searchable, bookmarked and hyperlinked compilation of the problems stored in the Vault.
+
+\begin{description}
+
+\item [New problems] To add a problem to an existing topic in the Vault:
+
+\begin{enumerate}
+
+\item Create a directory containing the source file for the problem and all figures in accordance with the specifications below.
+
+\item Place the problem directory into a topic directory in the Vault.
+
+\item Run the script AutoVaultBuilder.pl, then typeset the file AutoVault/AutoVault.tex three times (The table of contents is longer than a page, so LaTeX wants the triple typeset).
+\begin{verbatim}athena% perl AutoVaultBuilder.pl
+athena% cd AutoVault
+athena% pdflatex AutoVault.tex
+athena% pdflatex AutoVault.tex
+athena% pdflatex AutoVault.tex
+\end{verbatim}
+
+\item If you are running a system which does not have pdflatex, but does have regular LaTeX, you can comment the line ``\verb!\def\gmode{pdf}!'', uncomment ``\verb!\def\gmode{eps}! '' and substitute ``latex'' for ``pdflatex'' in the example to produce a dvi copy of AutoVault, though finding a system with pdflatex is probably better in the long run.
+
+\item The script AutoVaultBuilderWithSolutions.pl works in exactly the same manner as AutoVaultBuilder.pl, with the addition that if a solution file named ``problemfilename-solution.tex'' exists in a problem directory, its contents will be included after the associated problem.
+
+\item The AutoVault scripts also perform a cleanup function and delete old versions of the LaTeX helper files.
+
+\end{enumerate}
+
+
+\item [New topics] To add a new topic in the Vault:
+
+\begin{enumerate}
+
+\item Create a directory in the Vault for the category.
+
+\item Place problems into the topic as above.
+
+\item Run the script AutoVaultBuilder.pl and typeset AutoVault/AutoVault.tex as above.
+
+\item Directory names should be descriptive of their contents, with dashes in place of spaces.  Also, directory names should not start with `x' as it is a reserved character for directories that are not to be included in the AutoVault files.
+
+\end{enumerate}
+
+
+\item [Making a problem set with scripts] To assemble a problem set:
+
+\begin{enumerate}
+
+\item Copy the problem directories of the problems to be included into the directory Vault/xCurrentPset.
+
+\item Run the script CurrentPsetBuilder.pl with the filename of the problem set you are creating as an argument: ``perl CurrentPsetBuilder.pl filename''. The problem set TeX will be created in the directory ProblemSets.
+
+\item In the header information, enter the number of the problem set and the title you wish it to have  Any changes to the header that you want to be made automatically in future should be made to CurrentPset/CurrentPsetHeader.tex.
+
+\item If the problems are not in the desired order, rearrange the ``inputproblem'' lines.
+
+\item Problems can also be included manually without moving them from their categories.  Use ``\verb!\sourcetopic{Category-Directory}!'' to change the directory in which LaTeX looks for the problem, then ``\verb!\inputproblem{Problem Name}{Problem-Directory}!''  Additional problems can be added in the same manner, though contiguous problems from the same category directory can be added without a ``sourcetopic'' declaration.
+
+\end{enumerate}
+
+\item[Making a problem set manually] To make a problem set by hand without moving the source files:
+
+\begin{enumerate}
+
+\item Copy the contents of ``CurrentPset/CurrentPsetHeader.tex'' into a new LaTeX file, omitting the initial comment line.
+
+\item Use the following commands to include problems:
+
+\begin{enumerate}
+
+\item Use ``\verb!\sourcetopic{Category-Directory}!'' to set the working directory in which LaTeX will look for the problems.
+
+\item Use ``\verb!\inputproblem{Problem Name}{Problem-Directory}!'' to include a problem from the last directory named with ``sourcetopic.''  ``Problem Name'' can be left blank to achieve a titleless problem.
+
+\end{enumerate}
+
+\item Close the file with ``\verb!\end{document}!''
+
+\end{enumerate}
+
+\end{description}
+
+\section{Formatting Specifications}
+
+Problem files added to the Vault will not be included properly or may break in the future if certain formatting requirements are not met:
+
+\begin{description}
+
+\item[Files] For the compilation scripts to correctly find the files:
+
+\begin{enumerate}
+\item Problem files should have the same name as the directory they are in: ``foo.tex'' should be in the directory ``foo''
+
+\item Figure files for problems should be in the directory for their problem, and should be present as both eps and pdf files, to ensure portability between different platforms.
+\end{enumerate}
+
+\item [Source] In the source:
+
+\begin{enumerate}
+
+\item Document headers and problem numbers should be omitted
+
+\item The first line of the file should be a comment, the contents of which will become the table of contents entry for the problem when it is included in the Vault.
+
+\item Figures can be included with the line \begin{verbatim} \psetfigure{figure-file-name}{sizing}{caption} \end{verbatim} where ``figure-file-name' does not include the extension. This line functions within itself as a figure environment, placing captions and creating figure references for later use.
+
+\item References to figures created with ``psetfigure'' should be made with the command ``psetref'' : \begin{verbatim} \psetref{fig:figure-file-name} \end{verbatim}  ``psetref'' and ``psetlabel'' (which is used by ``psetfigure'') protect against problems arising from two problems having the same figure name.
+
+\item Alternately, figures may be created with the usual commands, provided certain requirements are met:
+
+\begin{enumerate}
+
+\item Graphics must be called so as to work with the graphicx package
+
+\item The location argument for \verb+\includegraphics+ should be: \begin{verbatim} {\problemdir figure-file-name.\gmode}\end{verbatim}. 
+\item The commands ``label'' and ``ref'' should be replaced by ``psetlabel'' and ``psetref'' and used as above.
+
+\item The file extension ``\verb!\gmode!'' is present to provide forward compatibility with and easy migration to future graphics formats.  It is set in the headers of AutoVault.tex and script-created problem sets.
+
+\end{enumerate}
+\end{enumerate}
+\end{description}
+\end{document}
