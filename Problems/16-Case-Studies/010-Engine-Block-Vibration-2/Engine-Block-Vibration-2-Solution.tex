@@ -1,0 +1,92 @@
+\noindent
+Repeat Problem \probref{Engine Block Vibration 1}, but with $f(t) = C\Omega^2\sin\Omega t$ with $C = 0.005$
+pound-sec$^2$.
+\begin{itemize}
+\item [(a)] Substitution of $y =
+A\mbox{exp}(i\Omega t)$ into
+$$
+m\frac{d^2y}{dt^2} + b\frac{dy}{dt} + ky = C\Omega^2\mbox{exp}(i\Omega t)$$ yields
+$$
+A = \frac{C\Omega^2}{k + i\Omega b - m\Omega^2}
+$$
+\item [(b)]
+\begin{itemize}
+\item [(i)] At very low frequencies $A \rightarrow C\Omega^2/k$.
+\item [(ii)] At very high frequencies $A \rightarrow - C/m$.
+\item [(iii)] The magnitudes of (b) and (c) become equal when $\Omega^2\rightarrow
+\Omega^2_{break} = k/m = \omega_o^2$.
+\end{itemize}
+\item [(c)] In terms of the behavioral parameters $\omega_o$ and $\zeta$ defined by
+$$
+\omega_o^2 = \frac{k}{m} \qquad \mbox{and} \qquad 2\zeta\omega_o = \frac{b}{m}
+$$
+the ratio $Z$ of $A(\Omega)$ to $A(\infty)$,
+$$
+Z = \frac{A(\Omega)}{A(\infty)} = \frac
+{\frac{\Omega^2}{\omega_o^2 }}{(1-\frac{\Omega^2}{\omega_o^2}) +
+i2\zeta\frac{\Omega}{\omega_o}}
+$$
+is a convenient dimensionless form of the complex amplitude $A$. The engine
+displacement amplitude has its peak magnitude when $|Z|^2$ is a maximum. Now
+$$
+|Z|^2 = \frac{\frac{\Omega^4}{\omega_o^4}}{(1 - \frac{\Omega^2}{\omega_o^2})^2 +
+4\zeta^2\frac{\Omega^2}{\omega_o^2}}
+$$
+and its maximum occurs when its derivative with respect to
+$\Omega^2/\omega_o^2$ vanishes; {\em i.e.,} when
+$$
+2\frac{\Omega^2}{\omega_o^2}[(1 - \frac{\Omega^2}{\omega_o^2})^2 +
+4\zeta^2\frac{\Omega^2}{\omega_o^2}] - \frac{\Omega^4}{\omega_o^4}[-2(1 -
+\frac{\Omega^2}{\omega_o^2}) +4\zeta^2] = 0
+$$
+
+
+%\frac{d|Z|^2}{d\Omega^2/\omega_o^2} = 2(1 - \frac{\Omega^2}{\omega_o^2}) + 4\zeta^2
+%= 0
+%$$
+The solution of this equation for $\Omega^2/\omega_o^2$ yields
+$$
+\frac{\Omega^2}{\omega_o^2} = \frac{1}{1-2\zeta^2}
+$$
+so that
+$$
+\Omega_{peak} = \frac{\omega_o}{\sqrt{1-2\zeta^2}}
+$$
+\item [(d)] To evaluate $|Z(\Omega_{peak})|$, insert $ \Omega_{peak}^2/ \omega_o^2 =
+1/(1-2\zeta^2)$ in the preceding expression for $ |Z|^2$ to get
+$$
+|Z(\Omega_{peak})|^2 =\frac{(\frac{1}{1 -2\zeta^2})^2}{(1 - \frac{1}{1 -2\zeta^2})^2
++\frac{4\zeta^2}{ 1- 2\zeta^2}} =\frac{1}{4\zeta^2(1-\zeta)^2}
+$$
+so that
+$$
+|Z(\Omega_{peak})| = \frac{1}{2\zeta\sqrt{1  - \zeta^2}}
+$$
+
+Comparing this result with that of Problem \probref{Engine Block Vibration 1}, we note that the actual peak here
+occurs at a frequency that is {\em greater} than the undamped natural frequency
+$\omega_o$ by a factor of $1/\sqrt{1-2\zeta^2}$, but the magnitude of the peak is
+the same. It is greater than the magnitude of the response at $\Omega = \omega_o$ by
+the same factor $1/\sqrt{1  - \zeta^2}$.
+
+\fig{2_003HW_9Sol_2_1}{width=4.3in}{Bode Plot of Magnitude of $A(\Omega)/A(0)$ in dB vs. Frequency Ratio
+$\Omega/\omega_o$}
+\fig{2_003HW_9Sol_2_2}{width=4.3in}{Bode Plot of Phase Angle vs. Frequency Ratio $\Omega/\omega_o$}
+
+% \begin{figure}[h!]
+% \begin{center}   \includegraphics[scale=0.6,angle=0]{2.003HW_9Sol_2_1.eps}
+%            \caption{Bode Plot of Magnitude of $A(\Omega)/A(0)$ in dB vs. Frequency Ratio
+%               $\Omega/\omega_o$}
+%    \end{center}
+%                \end{figure}
+
+% \begin{figure}[h!]
+%  \begin{center}   \includegraphics[scale=0.6,angle=0]{2.003HW_9Sol_2_2.eps}
+%   \caption{Bode Plot of Phase Angle vs. Frequency Ratio $\Omega/\omega_o$}
+%     \end{center}
+%                \end{figure}
+
+\item [(e)]  The Bode plots shown in Fig. \figref{2_003HW_9Sol_2_1} and Fig. \figref{2_003HW_9Sol_2_2} were obtained by running the
+following script (adapted from the Script for Problem \probref{Engine Block Vibration 1}):
+
+\end{itemize} 
