@@ -1,0 +1,13 @@
+%Laplace Practice
+
+The Laplace Transform of $x(t)$is defined as
+
+\begin{equation*}
+\mathcal{L}[x(t)] = X(s) = \int_{0}^{\infty}{x(t)e^{-st}dt}
+\end{equation*}
+therefore
+\begin{align*}
+W(s) &= \int_{0}^{\infty}{e^{-st}dt} + \int_{0}^{T}{0dt} + \int_{T}^{\infty}{e^{-st}dt}\\
+ &=  \left. -\frac{1}{s}e^{-st} \right|_0^\infty + 0 + \left.-\frac{1}{s}e^{-st}\right|_T^\infty\\
+ &= \frac{1}{s} - \frac{1}{s}e^{-sT}
+\end{align*}
