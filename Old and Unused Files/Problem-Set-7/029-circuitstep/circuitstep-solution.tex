@@ -1,0 +1,71 @@
+
+
+\fig{circuitfig2}{width=4in}{Circuit Diagram}
+%\includegraphics[width=4in]{inductor}
+
+\begin{itemize}
+\item[(a)]First, write out constituent relationships for each element:
+\begin{align}
+V_L &= L \frac{di_L}{dt}\\
+V_{R1} &= i_{R1} R_1\\
+V_{R2} = V_o &= i_{R2} R_2
+\end{align}
+From the circuit diagram in Figure~\figref{circuitfig2}, notice that
+\begin{align}
+i = i_L = i_{R1} = i_{R2}
+\end{align}
+However, we want the differential equation to be in terms of $V_i$ and $V_o$. Apply KVL to the entire circuit loop to obtain
+\begin{align}
+V_i - V_L - V_{R1} - V_o = 0	%5
+\end{align}
+To get an expression for $V_L$, differentiate equation (3) with respect to time and substitute into equation (1), taking into account (4):
+\begin{align}
+V_L &= \frac{L}{R_2}\frac{dV_o}{dt}	%6
+\end{align}
+To get an expression for $V_{R1}$, substitute equation (3) into equation (2):
+\begin{align}
+V_{R1} = \frac{R_1}{R_2}V_o		%7
+\end{align}
+Substitute equations (6) and (7) back into (5) to obtain the differential equation
+\begin{align*}
+V_i - \frac{L}{R_2}\frac{dV_o}{dt} - \frac{R_1}{R_2}V_o	- V_o &= 0\\
+\frac{L}{R_2}\frac{dV_o}{dt} + \left(1 + \frac{R_1}{R_2}\right) V_o	 &= V_i
+\end{align*}
+To find the transfer, substitue $sV(s)$ for each derivative to obtain:
+\begin{align*}
+V_o(s)\left(\frac{L}{R_2}s + \left(1 + \frac{R_1}{R_2}\right)\right) 	 &= V_i(s)\\
+H(s) = \frac{V_o(s)}{V_i(s)} &= \frac{1}{\frac{L}{R_2}s + \left(1 + \frac{R_1}{R_2}\right)}\\
+H(s) &= \frac{R_2}{R_1+R_2}\frac{1}{\frac{L}{R_1+R_2}s + 1}
+\end{align*}
+The final form of $H(s)$ is the same as the form above it. However, it is in standard form for easier manipulation later. The pole zero plot is shown below.
+\fig{cspole}{width=4in}{Pole Zero plot of circuit}
+
+
+\item[(b)]
+To find $R_1$, apply the Final Value Theorem to the transfer function, using the final value .1 as obtained from the graph. Remember that the Laplace Transform of the unit step function is $\frac{1}{s}$.
+\begin{align*}
+V_o(\infty)=.1 &= \lim_{s \to 0}{s \cdot \frac{R_2}{R_1+R_2}\frac{1}{\frac{L}{R_1+R_2}s + 1} \cdot \frac{1}{s}}\\
+.1 &= \frac{R_2}{R_1+R_2}\\
+R_1 &= 9000 [\Omega]
+\end{align*}
+To find L, recognize that $\tau = \frac{L}{R_1+R_2}$ from the standard form of a transfer function for an exponential decay $\frac{1}{\tau s + 1}$. $\tau$ is found from the graph to be $1\cdot10^{-4}$ seconds.
+\begin{align*}
+1\cdot10^{-4} &= \frac{L}{R_1+R_2}\\
+L &= 1 \textrm{ [H]}
+\end{align*}
+
+\item[(c)]The value $M$ is the magnitude of the transfer function evaluated at $s=j\omega$, and the vaule $\phi$ is the phase of the transfer function evaluated at $s=j\omega$. The magnitude of the transfer function is
+\begin{align*}
+\left\vert H(j\omega) \right\vert =\left\vert \frac{V_o(j\omega)}{V_i(j\omega)} \right\vert &= \frac{1}{\sqrt{\left(\frac{R_1}{R_2}+1\right)^2 + \left(\frac{L}{R_2}\omega\right)^2}}\\
+&=\frac{1}{\sqrt{100 + \frac{1}{10^6}\omega^2}}
+\end{align*}
+The phase of the transfer function is
+\begin{align*}
+\angle H(j\omega) &= \tan^{-1}\left[\frac{\Im H(j\omega)}{\Re H(j\omega)}\right]\\
+&= -\tan^{-1}\left(\frac{\frac{L}{R_2}\omega}{\frac{R_1}{R_2}+1}\right)\\
+&= -\tan^{-1}\left(\frac{\omega}{10000}\right)
+\end{align*}
+\item[(d)]
+The bode plot is shown in Figure~\figref{bodeplot}. The DC gain is the magnitude of the transfer function as $\omega \to 0$, which is $0.1$. The high-frequency asypmtotic gain is the magnitude of the transfer function as $\omega \to \infty$, which is $0$.
+\fig{bodeplot}{width=6in}{Bode Plot, $M$ and $\phi$}
+\end{itemize}

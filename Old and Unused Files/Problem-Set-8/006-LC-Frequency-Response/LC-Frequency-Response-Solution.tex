@@ -1,0 +1,54 @@
+%LC Circuit Frequency Response
+
+\begin{itemize}
+
+\item[(a)]It is easiest to use impedances for this problem. Combine the capacitor and inductor into an equivalent impedance $Z$.
+\[
+Z = \frac{\frac{Ls}{Cs}}{Ls + \frac{1}{Cs}} = \frac{Ls}{LCs^2 + 1}
+\]
+The constitutive relationship for this equivalent impedance is $V_z(s) = ZI_Z(s)$. By definition, $V_Z(s) = V_c(s)$ and $I_Z(s) = I_s(s)$. Combine these equations and take the inverse Laplace transform to derive the differential equation.
+\begin{align*}
+V_c(s)&=\frac{Ls}{LCs^2 + 1}I_s(s)\\
+(LCs^2 +1)V_c(s) &= LsI_s(s)\\
+LC \ddot v_c + v_c &= L \dot I_s
+\end{align*}
+The characteristic equation for this differential equation is $LCs^2 + 1$. This is of the standard form $\frac{1}{\omega_n^2}s^2 + \frac{2 \zeta}{\omega_n} +1$. This yields
+\begin{align*}
+\omega_n &= \sqrt{\frac{1}{LC}} \textrm{ [rad/sec]}\\
+\zeta &= 0\\
+\omega_d &= \sqrt{\frac{1}{LC}} \sqrt{1-\zeta^2} = \sqrt{\frac{1}{LC}} \textrm{ [rad/sec]}\\
+\sigma &= \zeta \omega_n = 0 \textrm{ [1/sec]}
+\end{align*}
+The pole zero plot is shown in Figure~\figref{polezero}
+\fig{polezero}{scale=.7}{Pole Zero Plot}
+\item[(b)]Start with the differential equation and take the Laplace transform, including initial conditions.
+\begin{align*}
+LC \ddot v_c + v_c &= L \dot I_s\\
+V_c(s)(LCs^2 +1)- LC v_c(0^-) - LC \dot v_c(0^-) &=LsI(s) - I(0^-)\\
+V_c(s) &=\frac{LsI(s) + LC \dot v_c(0^-)}{(LCs^2 +1)}\\
+\end{align*}
+We need an expression for $\dot v_c(0^-)$. We know that $i_L(0^-)=-1$ [A]. Summing currents at the top node with $I_s=0$, we find that $i_c=-i_L=1$ [A]. By using the constitutive relationship for a capacitor we find that $\dot v_c(0^-)=1/C$. Therefore
+\[
+V_c(s) =\frac{LsI_s(s) + L}{(LCs^2 +1)}
+\]
+Substitute $I_s(s) = 1/s$ and take the inverse Laplace transform to find an expression for $v_c(t)$.
+\begin{align*}
+V_c(s) &=\frac{2L}{(LCs^2 +1)}\\
+&= \frac{\frac{2}{C}}{s^2 +\frac{1}{LC}}\\
+&=2\sqrt{\frac{L}{C}} \frac{\sqrt{\frac{1}{LC}}}{s^2 +\frac{1}{LC}}\\
+v_c(t) &= 2\sqrt{\frac{L}{C}} \sin{\sqrt{\frac{1}{LC}}t}
+\end{align*}
+This function is plotted in Figure~\figref{stepresponse}
+\fig{stepresponse}{width=4.5in}{Step Response with $v_c(0) = 0$ [V] and $i_L(0) = -1$ [A]}
+\item[(c)]M is simply the magnitude of the transfer function evaluated at $s=j\omega$.
+\begin{align*}
+M=\left|\frac{V_c(s)}{I_s(s)}\right| = \frac{L \omega}{|1-LC\omega^2|}
+\end{align*}
+The phase is
+\begin{align*}
+\phi&=\tan^{-1}{\frac{L\omega}{0}} - \tan^{-1}{\frac{0}{1-LC\omega^2}}\\
+&=90^\circ,\omega^2<\frac{1}{LC} \textrm{ and } -90^\circ,\omega^2>\frac{1}{LC}
+\end{align*}
+\item[(d)]The plot is shown in Figure~\figref{bode}
+\fig{bode}{width=6in}{Bode plot}
+\end{itemize}

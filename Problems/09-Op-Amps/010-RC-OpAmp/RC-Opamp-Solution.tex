@@ -1,0 +1,69 @@
+\fig{p3}{width=3.5in}{RC Op-Amp Circuit}
+\begin{itemize}
+\item[(a)] Figure~\figref{p3} shows the circuit for this problem. I solved
+this using impedance methods. Both $Z_1$ and $Z_2$ share the same
+current $i$. With $a(s)=\infty$, we can make the assumption that
+$V^-=0$.
+\begin{eqnarray*}
+Z_1&=&\left(\frac{1}{R_1}+\frac{C_1s}{R_3C_1s+1}\right)^{-1}=
+\frac{R_1R_3C_1s+R_1}{C_1(R_1+R_3)s+1}\\
+Z_2&=&R_2+\frac{1}{C_2s}=\frac{R_2C_2s+1}{C_2s}\\
+I&=&\frac{C_1(R_1+R_3)s+1}{R_1R_3C_1s+R_1}V_i\\
+I&=&-\frac{C_2s}{R_2C_2s+1}V_o\\
+\frac{V_o}{V_i}&=&-\frac{(R_2C_2s+1)(C_1(R_1+R_3)s+1)}{C_2s(R_1R_3C_1s+R_1)}
+\end{eqnarray*}
+
+\item[(b)]Our transfer function has two poles and two zeros. We need to
+associate these poles and zeros with the breakpoints on the
+frequency response. We have a pole at the origin which is
+associated with the initial negative slope. We then have a zero at
+200 r/s (slope goes to zero). We then have a 2nd zero at 2000 r/s
+and the 2nd pole at 5000 r/s. To start with we note that the low
+frequency response is dominated by the pole at the origin. We can
+express the low frequency magnitude as
+\begin{eqnarray*}
+M(j\omega)&=&\frac{1}{C_2R_1\omega}
+\end{eqnarray*}
+Since we are given $R_1$ if we know the magnitude at some low
+frequency we can find $C_2$. Well we know the magnitude at 200 is
+5 and thus using just the low frequency asymptote
+\begin{eqnarray*}
+5&=&\frac{1}{R_1C_2200}\:\rightarrow\:C_2=\frac{1}{5*10000*200}=0.1\mu
+F
+\end{eqnarray*}
+Now we can tie the $(R_2C_2s+1)$ zero or $(C_1(R_1+R_3)s+1)$ with
+the breakpoint at 200. I chose the following:
+\begin{eqnarray*}
+200=\frac{1}{R_2C_2}\:\rightarrow\:R_2=\frac{1}{200*0.1E-6}=50\:k\Omega.
+\end{eqnarray*}
+Now all that is left is the zero at 2000 and the pole at 5000,
+thus:
+\begin{eqnarray*}
+2000&=&\frac{1}{C_1(R_1+R_3)}\\
+5000&=&\frac{1}{R_3C_1}\\
+2000C_1(R_1+R_3)&=&5000R_3C_1\:\rightarrow\:3000R_3=2000R_1\\
+R_3&=&\frac{2}{3}R_1=6667\:\Omega\\
+C_1&=&\frac{1}{5000*R_3}=0.03\mu F
+\end{eqnarray*}
+Now we need to figure out A. Well we know that the slope of
+magnitude between 2000 and 5000 is +1. Thus
+\begin{eqnarray*}
+A&=&10^{\log(5)+\Delta x}\\
+\Delta x&=&\log(5000)-\log(2000)=3.699-3.301=0.395\\
+A&=&10^{(0.7+0.395)}=12.5
+\end{eqnarray*}
+Alternately, you could use the fact that at high frequencies
+\begin{eqnarray*}
+M(\omega)&=&\frac{R_2(R_1+R_3)}{R_1R_3}=\frac{50000(16667)}{10000*6667}=12.5
+\end{eqnarray*}
+Figure~\figref{p3_1} shows the actual frequency response of this
+circuit with the asymptotes.\\
+If you choose to set the first zero using $(C_1(R_1+R_2)s+1)$ you
+would get the following component values:
+\begin{eqnarray*}
+R_2&=&5000\:\Omega\\
+R_3&=&417\:\Omega\\
+C_1&=&0.48\:\mu F
+\end{eqnarray*}
+\fig{p3_1}{width=3.5in}{Frequency Response}
+\end{itemize}

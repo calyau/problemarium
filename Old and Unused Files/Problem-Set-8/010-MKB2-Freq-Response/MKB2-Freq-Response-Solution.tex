@@ -1,0 +1,25 @@
+\begin{itemize}
+\item[(a)]Begin by writing out two force balance equations, one for each mass. This will yield two differential equations involving $x_1$, $x_2$ and $F$. These simplified equations are
+\begin{align*}
+m_1 \ddot x_1 + (b_1+b_2) \dot x_1 + (k_1+k_2) x_1 &= b_2 \dot x_2 + k_2 x_2 + F\\
+m_2 \ddot x_2 + b_2 \dot x_2 + k_2 x_2 &= b_2 \dot x_1 + k_2 x_1
+\end{align*}
+Next take the Laplace transform of each equation
+\begin{align*}
+X_1(s)\left(m_1s^2 + (b_1+b_2)s + (k_1+k_2)\right)  &= X_2(s)\left(b_2s + k_2\right) + F(s)\\
+X_2(s)\left(m_2s^2 + b_2 s + k_2\right)  &= X_1(s)\left(b_2 s + k_2\right)
+\end{align*}
+To obtain the desired transfer functions, simply substitute one equation into the other. After a lot of messy algebra, this will yield.
+\begin{align*}
+H_1(s) &= \frac{X_1(s)}{F(s)} = \frac{m_2s^2 +b_2 s +k_2}
+{m_1m_2 s^4 + (m_2(b_1+b_2) + m_1b_2)s^3 + (m_2(k_1+k_2) + b_1b_2)s^2 +  (b_1k_2 + b_2k_1)s + k_1k_2}\\
+H_2(s) &= \frac{X_2(s)}{F(s)} = \frac{b_2 s +k_2}
+{m_1m_2 s^4 + (m_2(b_1+b_2) + m_1b_2)s^3 + (m_2(k_1+k_2) + b_1b_2)s^2 +  (b_1k_2 + b_2k_1)s + k_1k_2}\\
+\end{align*}
+\item[(b)]The bode plots and pole/zero plots are shown in Figures~\figref{bode}-\figref{pz2}.
+\fig{bode}{width=4.5in}{Bode plot for $H_1(s)$}
+\fig{pz1}{width=4.5in}{Pole/zero plot for $H_1(s)$}
+\fig{bode2}{width=4.5in}{Bode plot for $H_2(s)$}
+\fig{pz2}{width=4.5in}{Pole/zero plot for $H_1(s)$}
+For both bode plots, peaks appear at the frequencies of the pole locations, that is, the imaginary value of each pole. The imaginary value of a pole is simple the undamped natural frequency, and it makes sense that peaks would occur at damped natural frequencies. $m_1$ is at a relative maximum at about 1.96 [rad/sec]. Both masses oscillate with a magnitude of -5.85 [dB]. $m_1$ is at a relative minimum at about 100 [rad/sec], oscillating at -120 [dB]. $m_2$ is oscillating at -80[dB], which is 100 times the amplitude of $m_1$.
+\end{itemize}

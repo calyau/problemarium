@@ -1,0 +1,32 @@
+%Op-Amp Proportional plus Integral Controller
+
+We are asked to analyze a Proportional plus Integral (PI) circuit. The
+transfer function for this circuit is\begin{equation*}
+\frac{V_o(s)}{V_i(s)}= -\frac{R_fCs+1}{R_iCs}
+\end{equation*}
+\begin{itemize}
+\item[(a)]The pole occurs at $s_p = 0$. The zero is located at $s_z=-1/R_fC = -1$.
+\item[(b)] The magnitude and phase of the transfer function are found
+by evaluating the transfer function at $s = j\omega$. The magnitude is
+\begin{equation*}
+M=\frac{\sqrt{(R_fC\omega)^2+1}}{R_iC\omega} = \frac{\sqrt{\omega^2+1}}{0.1\omega}
+\end{equation*}
+The phase is
+\begin{equation*}
+\phi=\arctan R_fC\omega -\frac{3\pi}{2}=\arctan \omega- \frac{3\pi}{2}
+\end{equation*}
+\item[(c)] The step response is given in Figure~\figref{stepresponse}. The transfer function
+for a PI circuit may be written as
+\begin{equation*}
+H_{PI}(s)=K_p + \frac{K_I}{s}
+\end{equation*}
+The transfer function may be re-written as
+\begin{equation*}
+\frac{V_o(s)}{V_i(s)}=-\frac{R_f}{R_i}-\frac{1}{R_iCs}
+\end{equation*}
+The step response will have a non-zero initial value and then grow linearly
+with time.
+\fig{stepresponse}{width=4.5in}{Step Response}
+\item[(d)] The Bode plot is given in Figure~\figref{bode}. The breakpoint frequency, also known as the corner frequency, is identical to the pole location.
+\fig{bode}{width=4.5in}{Bode Plot}
+\end{itemize}

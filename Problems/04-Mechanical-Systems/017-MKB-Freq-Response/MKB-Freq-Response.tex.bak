@@ -1,0 +1,9 @@
+%Mass Spring Damper System Frequency Response
+
+\fig{mkbsys}{width=2in}{Mass Spring Damper System}
+
+In this problem, $m=1$ [kg], $k=100$ [N/m], $b=1$ [Ns/m] and $F(t)=\sin \omega t$ [N].
+\begin{itemize}
+\item[(a)]Calculate an expression for the steady-state response $x(t) = M \sin (\omega t + \phi)$, with expressions for $M(\omega)$ and $\phi(\omega)$.
+\item[(b)]Make hand sketches of $M(\omega)$ versus $\omega$ on log-log coordinates and $\phi(\omega)$ versus $\omega$ on semi-log coordinates (linear in phase and log in frequency).
+\end{itemize}

@@ -1,0 +1,38 @@
+We want to design an non-inverting summing circuit whose output is
+\begin{equation*}
+V_o = 5V_1 + 3V_2 - 10V_3
+\end{equation*}
+\fig{sumamp}{width=4.5in}{Summing Amplifier}
+We should use the principle of superposition, and we must realize that for
+adding voltages, we should have the inputs go to the non-inverting terminal
+and subtracting a voltage inputs should go to the inverting terminal. The
+non-inverting configuration gives the addition of $V_1$ and $V_2$, while the inverting configuration gives the subtraction of $V_3$. Together, they can realize
+the given equation. The circuit in Figure~\figref{sumamp} gives the desired output for appropriately chosen
+resistors.\\
+
+As always, we start with the equation $V_o = A(s)[V_+ - V_-]$ and find $V_+$ and
+$V_-$. We then plug them back into the equation. Using superposition (i.e.
+setting $V_o = 0$ and solving for $V_-$, then setting $V_3 = 0$ and solving for $V_-$,
+and summing the two) gives
+\begin{equation*}
+V_-=\frac{R_4}{R_4+R_5}V_o + \frac{R_5}{R_4+R_5}V_3
+\end{equation*}
+Using the voltage divider and superposition, we find
+\begin{align*}
+V_+&=\frac{R_2//R_3}{R_2//R_3+R_1}V_2 + \frac{R_1//R_3}{R_1//R_3+R_2}V_1\\
+&=\frac{R_2R_3}{R_2R_3+R_1(R_2+R_3)}V_2 + \frac{R_1R_3}{R_1R_3+R_2(R_1+R_3)}V_1
+\end{align*}
+Plugging these values back into the equation and solving for $V_o$, with $A(s)$ having infinite gain, gives
+\begin{equation*}
+V_o=\frac{R_4+R_5}{R_4}\left[\frac{R_1R_3}{R_1R_3+R_2(R_1+R_3)}V_1 + \frac{R_2R_3}{R_2R_3+R_1(R_2+R_3)}V_2 - \frac{R_5}{R_4+R_5}V_3\right]
+\end{equation*}
+
+The $V_3$ coefficient gives us the constraint that $R_5/R_4 = 10$. We arbitrarily
+choose $R_4 = 1k\Omega$ and this then sets $R_5 = 10k\Omega$. We then choose $R_3 = 1k$,
+and this leaves 2 equations and 2 unknowns for the coefficients of $V_1$ and
+$V_2$. Solving the system of equations gives $R_1 = 1k\Omega$ and $R_2 = 600\Omega$. The
+final solution has the following form:
+\begin{equation*}
+V_o = K\left[C_1V_1 + C_2V_2 - C_3V_3\right]
+\end{equation*}
+where $K = 11$, $C_1 = 0.4545$, $C_2 = 0.2727$, and $C_3 = 0.9091$.
