@@ -1,0 +1,35 @@
+%Motoring with a Capacitor
+
+This problem concerns the motor connection shown in Figure~\figref{motor}. In this system, we assume that the motor torque
+is related linearly to current $\tau_m = Ki_m$, and thus that the motor voltage is given by $v_m =
+K\omega_m$. We further assume that the motor coil has zero resistance~$R=0$ and zero inductance~$L=0$. The
+capacitor~$C$ is connected to the motor terminals as shown. The motor rotor has a moment of inertia~$J$.\\
+
+Assume that the motor is driven with a
+torque source, i.e., that~$\tau_{in}$ is specified as an external input independent of the shaft speed.
+The shaft of the torque source is rigidly connected to the motor output shaft as shown in the figure. The
+torque source is massless. \\
+
+Note that we have defined the reference direction for motor speed~$\omega_m$
+to be the same as that for the source speed~$\omega_{in}$. Further note that with these definitions the
+motor torque is applied to the rotor in the same direction as the reference for~$\omega_m$.\\
+
+\fig{motor}{width=4in}{Motor Diagram}
+
+\begin{itemize}
+\item[(a)]
+Draw a free body diagram for the motor rotor showing the torques acting on it. Write Newton's second law
+for this free body. Note that continuity requires that $\omega_{in} = \omega_m$. 
+\item[(b)]
+How are the motor voltage and current related in light of the capacitor connection?
+\item[(c)]
+Use the information gathered above to
+write a differential equation for this system with~$\tau_{in}$ as the input and the resulting
+speed~$\omega_{in}$ as the output. Be sure to show the steps you used to develop this differential
+equation. The electrical variables should be eliminated in your differential equation.
+\item[(d)]
+What is the equivalent mechanical model seen by the input torque source? Why?
+\item[(e)]
+Let the torque take a step from 0 to~$A$~Nm at~$t=0$ with zero initial rotor velocity. What is the
+resulting velocity~$\omega_{in}$ as a function of time?
+\end{itemize} 
