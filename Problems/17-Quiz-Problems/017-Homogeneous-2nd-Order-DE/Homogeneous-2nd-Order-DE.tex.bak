@@ -1,0 +1,27 @@
+%Homogeneous Second Order DE
+
+Consider the homogeneous differential equation
+$$
+\frac{d^2y}{dt^2} + 2 \frac{dy}{dt} + (1 + 100 \pi^2) = 0.
+$$
+This has poles at $s_1 = -1 + j10\pi$ and $s_2 = -1 - j10\pi$.
+\begin{itemize}
+\item[(a)] What are the values of the damped  natural frequency $w_d$, the natural frequency $w_n$, the attenuation $\sigma$,  and the damping
+ratio $\zeta$?
+
+\item[(b)] The homogeneous solution is of the form
+$$
+y(t) = c_1 e^{s_1 t} + c_2 e^{s_2 t}.
+$$
+For the initial values of $y(0) = \dot{y}(0) = 1$, what are the numerical values of $c_1$ and $c_2$?
+
+\item[(c)]
+The solution can be written in the form
+$$
+y(t) = M e^{- \sigma t} \cos (\omega_d t + \phi).
+$$
+What are the numerical values of $M$ and $\phi$?
+
+\item[(d)]
+Make a reasonably accurate plot of $y(t)$, indicating key values on the time and magnitude axes.
+\end{itemize} 
