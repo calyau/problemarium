@@ -1,0 +1,26 @@
+%Piston and 2nd Order Translation
+\fig{Final_mr2}{width=4in}{Mass Spring Damper System with Hydraulic Piston}
+
+The figure above shows a large stage with mass M (kg) driven by a
+hydraulic piston. The hydraulic piston is driven by a pressure
+source P(t) (N/m$^2$) with a volume flow $Q(t)$ (m$^3$/s) (the flow
+resistance of the piping is ignored). The piston has a
+force/pressure relationship of F=P*A, and thus $Q=A\dot{x}$.
+
+\begin{itemize}
+\item[(a)] Find the differential equation for this system in terms of
+an input P(t) and an output x. Note: Ignore the roller dynamics.
+
+\item[(b)] Given M=5000~kg, K=250,000~N/m , B=75,000~N*s/m , and
+A=0.1~m$^2$ show that the transfer function from the pressure
+input P to flow Q (the fluidic admittance) is given by
+\begin{eqnarray*}
+\frac{Q}{P}(s)=\frac{0.01s}{5000s^2+75,000 s+250,000}
+\end{eqnarray*}
+
+\item[(c)] The system has been held in equilibrium with P~=~500~kPa =
+500,000~N/m$^2$ when the pressure is removed suddenly at t=0. That
+is, P(t)=P$_0$(1-u$_s$(t)). Find and make a dimensioned plot of
+Q(t). Use the transfer function from part b) for this calculation
+even if you were not able to derive it.
+\end{itemize}
