@@ -1,0 +1,56 @@
+
+\psetfigure{p43}{width=1.5in}{Freebody Diagram}
+Figure \psetref{fig:p43} shows the freebody diagram for the inertia of
+the system. For this problem we can ignore all of the dynamics of
+the transformer except for the actual transformer. $T_2$ is the
+transformed input torque $T_1$. In my case I have drawn $T_2$ such
+that $T_2=\frac{r_2}{r_1}T_1$. If you drew $T_2$ acting in the
+positive direction you would get $T_2=-\frac{r_2}{r_1}T_1$.
+\begin{itemize}
+\item[(a)] The equation of motion for this system is
+\begin{eqnarray*}
+T_b&=&b\dot\theta_2\\
+T_k&=&k\theta_2\\
+T_2&=&\frac{r_2}{r_1}T_1\\
+J\ddot\theta_2&=&-T_2-T_b-T_k\\
+J\ddot\theta_2+b\dot\theta_2+k\theta_2&=&-\frac{r_2}{r_1}T_1\\
+\ddot\theta_2+1.25\dot\theta_2+10\theta_2&=&-\frac{r_2}{r_1}T_1
+\end{eqnarray*}
+To determine $\zeta$ and $\omega_n$, we ignore the input thus
+\begin{eqnarray*}
+\omega_n&=&\sqrt{10}=3.16\\
+2\zeta\omega_n&=&1.25\:\rightarrow\:\zeta=0.198\approx0.2
+\end{eqnarray*}
+\item[(b)] To determine the system equation in terms of $\theta_1$,
+we only need to note the characteristics of the transformer. With
+the directions as defined on the picture, we know that
+$\theta_2=-\frac{r_1}{r_2}\theta_1$ (Note: this is the inverse of
+the torque relationship). Since $r_1$ and $r_2$ are constants all
+the derivatives of $\theta_1$ and $\theta_2$ share the same
+relationship. Thus the characteristic equation becomes
+\begin{eqnarray*}
+-\frac{r_1}{r_2}(J\ddot\theta_1+b\dot\theta_1+k\theta_1)
+&=&-\frac{r_2}{r_1}T_1\\
+(\ddot\theta_1+1.25\dot\theta_1+10\theta_1)
+&=&\left(\frac{r_2}{r_1}\right)^2T_1
+\end{eqnarray*}
+You end up with the same coefficients in the characteristic
+equation, thus $\zeta$ and $\omega_n$
+are the same as part a.\\
+\item[(c)]
+\psetfigure{p43c}{width=5in}{Sketch of $\theta_1(t)$ and $\theta_2(t)$}
+Figure \ref{fig:p43_c} shows a sketch of the time response for
+$\theta_1(t)$ and $\theta_2(t)$ (for my sketch $r_2/r_1=2$). Note
+the two responses are in opposite directions with the same phase
+and frequency. The magnitudes are different by $r_2/r_1$.\\
+
+\item[(d)] Since the system only contains dynamic elements on one
+side of the transformer, the transformer only effects the
+magnitude and sign of the system dynamics. If like in problem 1,
+the system contained dynamic elements on both sides of the
+transformer, the transformer would effect the dynamics of the
+system by scaling both the magnitude of the response and the
+equivalent values of the inertia, damping, and stiffness (see
+problem 1 where the equivalent inertia of the transformer is
+$J_1+\frac{r_1}{r_2}J_2$).
+\end{itemize}
