@@ -1,0 +1,22 @@
+\begin{itemize}
+\item[(a)]The differential equation for this system is
+\begin{align*}
+m \ddot x + kx = F
+\end{align*}
+Take the Laplace transform and rearrange to obtain the transfer function
+\begin{align*}
+X(s)(ms^2+k)&=F(s)\\
+\frac{X(s)}{F(s)} = \frac{1}{ms^2+k}
+\end{align*}
+M is simply the magnitude of the transfer function evaluated at $s=j\omega$.
+\begin{align*}
+M=\left|\frac{X(s)}{F(s)}\right| = \frac{1}{\left|100-\omega^2\right|}
+\end{align*}
+The phase is
+\begin{align*}
+\phi&=\tan^{-1}{\frac{0}{1}} - \tan^{-1}{\frac{0}{100-\omega^2}}\\
+&=0^\circ,\omega<10 \textrm{ and } -180^\circ,\omega>10
+\end{align*}
+\item[(d)]The plot is shown in Figure~\figref{bode}.
+\fig{bode}{width=6in}{Bode plot}
+\end{itemize}
