@@ -1,0 +1,35 @@
+%Step-Zero
+
+This problem studies the effect of a real-axis zero on the step
+response of a second-order system. Specifically, consider the
+transfer function$$H(s) = {{{s/ \alpha \zeta }+1}\over{s^2 + 2
+\zeta s + 1}}.$$Note that we have normalized by choosing~$\omega_n
+= 1$. This is the same as allowing a non-unity value of~$\omega_n$
+and making all plots with respect to~$\omega_n t$. For this
+transfer function:
+\begin{itemize}
+\item[(a)]Plot on the s-plane the poles and zero as a function
+of~$\alpha$ for the values $\alpha = 0.1,\ 1,\ 10$,and for $\zeta
+= 0.01,\ 0.1, 0.7$. Make a separate plot for each value
+of~$\zeta$, showing the effect of~$\alpha$ on the zero location.
+Clearly label the pole and zero locations on the real and
+imaginary axes. Note that you cannot use a linearly scaled
+pole/zero plot if you want to show the pole and zero locations
+with adequate resolution.
+
+\item[(b)]Use Laplace techniques to derive an analytical
+expression for the response of this system~$y(t)$ to a unit
+step~$u(t) = u_S(t)$ from initial condition $y(0) = \dot{y}(0) =
+0$. Carefully show all steps. Be sure to include an expression
+which gives the output transform~$Y(s)$ in terms of the input
+transform~$U(s)$. Expand this expression in terms of given entries
+in a table of Laplace Transforms, performing inversion from the
+Laplace Transform to a function of time.
+
+\item[(c)] Use Matlab to plot the response function you have
+derived versus time and for the values of~$\alpha$ and~$\zeta$
+listed in part a). Include separate plots for each value
+of~$\zeta$, which overlay the variation with~$\alpha$. How does
+the zero location affect the step response? Can you see that the
+term~${{s/\alpha \zeta }}$ contributes a derivative effect in the
+step response? Explain.\end{itemize}
