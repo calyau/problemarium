@@ -1,0 +1,24 @@
+The transfer function for this system is
+\begin{align*}
+\frac{\omega(s)}{\phi(s)}&=\frac{k}{Js^2+cs+k}\\
+\mbox{Thus }\omega_n&=\sqrt{\frac{k}{J}}\\
+2\zeta\omega_n&=\frac{c}{J}
+\end{align*}
+\begin{itemize}
+\item[(a)] There are a couple of ways to solve this part of the
+problem. First, you can read $\omega_r=9\: r/s$ and $M_p=5\:dB$
+from the bode plot and use the following relationships
+\begin{align*}
+M_p&=\frac{1}{2\zeta\sqrt{1-\zeta^2}}\\
+\omega_r&=\omega_n\sqrt{1-2\zeta^2}
+\end{align*}
+to find $\zeta\approx 0.3$ and $\omega_n\approx 10 \:r/s$. Or you
+can read $\omega_n=10\:r/s$ directly from the phase plot
+($\theta=-90^\circ$)
+\item[(b)] $k=1500$\:Nm/r, $c=90$ Nms/r
+\item[(c)] \begin{align*}
+\omega=1.1\:r/s\:\:\theta(t)&\approx\sin{(1.1t+0)}\\
+\omega=10\:r/s\:\:\theta(t)&\approx1.58\sin{(10t-\pi/2)}\\
+\omega=20\:r/s\:\:\theta(t)&\approx0.3\sin{(20t-2.75)}
+\end{align*}
+\end{itemize} 
