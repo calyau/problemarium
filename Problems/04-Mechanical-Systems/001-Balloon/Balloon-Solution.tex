@@ -1,0 +1,134 @@
+\noindent
+Assume hovering balloon has mass $m$ and is subject to a buoyancy force $B$ which tends to lift
+the balloon. Consider only vertical motion of the balloon. Let the length  of the string between
+the balloon and the floor be $y$. Assume the string has mass/unit length $\rho$ so that a string
+mass of $\rho y$ must move whenever the balloon moves. Both the balloon mass and the string mass
+experience gravitational attraction pulling them down. Assume that there is no tension in
+the string at the point where the string meets the floor. Finally assume there are damping
+mechanisms ( air drag and losses associated with coiling and uncoiling the string on the floor)
+which can be approximately modeled by a linear damping force
+$f_d = b dy/dt$ opposing the velocity
+$dy/dyt$. These forces are displayed in the free body diagram in Fig. \figref{2_003HW_6Sol_1}.
+
+\fig{2_003HW_6Sol_1}{width=3in}{Free-Body Diagram of Hovering Balloon}
+%\begin{figure}[h!]
+%  \begin{center}
+%   \includegraphics[scale=0.75,angle=0]{2.003HW_6Sol_1.eps} 
+%			 \caption{Free-Body Diagram of Hovering Balloon}
+%    \end{center}
+%  \end{figure}
+
+\noindent
+To construct a model we consider (i) geometric compatibility requirements, (ii) constitutive
+equations, and (iii) force-balance requirements. 
+\begin{itemize}
+\item [(i)] The displacement of the balloon is $y(t)$. The velocity and acceleration are
+$$ 
+v = \frac{dy}{dt} \qquad \qquad a = \frac{dv}{dt} = \frac{d^2y}{dt^2}
+$$
+\item [(ii)] The constitutive equations are 
+$$
+f_m = \frac{d}{dt}[(m + \rho y)v] \qquad f_d = bv \qquad f_{gravity} = (m +\rho y)g
+$$
+\item [(iii)] The force-balance requirement is
+$$
+f_m = B - f_{gravity} - f_d
+$$
+\end{itemize}
+
+\noindent
+An equation of motion for the model is obtained by substituting the constitutive equations into
+the force-balance requirement to get
+\begin{equation}
+\frac{d}{dt}[(m + \rho y)v] + b\frac{dy}{dt} + ( m+ \rho y)g = B
+\end{equation}
+
+
+\begin{itemize}
+\item[(a)] In a steady state  $y$ has a fixed value $y_o$ and all time derivatives. 
+When we set the time derivatives equal to zero in (1) we find that the equation is satisfied
+if 
+$$
+y = y_o = \frac{B-mg}{\rho g}
+$$
+The variable mass term in (1) makes the equation nonlinear. It can be approximated by a linear
+equation if the varying mass of the string, $\rho y$ is replaced by the fixed mass $\rho y_o$ of
+the string in its equilibrium position. This is a reasonable approximation for studying {\em
+small} oscillations about the equilibrium position. The dynamics of such oscillations 
+are clarified if we introduce the displacement $z = y - y_o$ of the balloon from its
+equilibrium position. After inserting $y = y_o + z$ in (1) we find
+$$
+(m + \rho y_o ) \frac{dv}{dt} + b\frac{dz}{dt} + \rho gz = B - (m + \rho y_o)g = 0
+$$
+Finally, introducing the total mass $M = m +\rho y_o$ and putting $v = dy/dt = dz/dt$, we obtain
+\begin{equation}
+M\frac{d^2z}{dt^2} + b\frac{dz}{dt} + \rho gz = 0
+\end{equation}
+This is the standard form for free oscillation of a linear second-order system.
+
+\item[(b)]Physically, when the balloon rises above its equilibrium position it lifts additional
+string whose weight tends to lower the balloon, and when the balloon  descends below its
+equilibrium position it carries a lighter load of string which tends to drive the balloon
+upward. The equivalent stiffness in the equation of motion (2) is $k = \rho g$. This is the
+weight per unit length of the string. This example illustrates the fact that restoring-force
+elements do not always look like springs.
+
+\item[(c)] The second-order equation of motion (2) predicts oscillation if the damping is light
+enough to produce a critical damping factor $\zeta$ smaller than unity.
+
+\item[(d)] A free vibration governed by (2) will eventually decay to zero if there is a
+positive damping parameter $b$.
+
+\end{itemize}
+To obtain the behavioral parameters $\zeta$ and $\omega_o$ we use the equations
+$$
+\zeta^2 = \frac{LDR^2}{\pi^2 + LDR^2} \qquad \mbox{and} \qquad \omega_o =\frac{\omega_d}{\sqrt{1 -
+\zeta^2}}, \qquad \mbox{with} \qquad \omega_d = \frac{2\pi}{T_d}
+$$
+\begin{itemize}
+\item[(e)] From the given data we see that the ratio of successive peak amplitudes is 0.2. Thus
+the LDR is ln(0.2) = -1.609, and the damping ratio is
+$$
+\zeta = \left ( \frac{(1.609)^2}{\pi^2 + (1.609)^2} \right )^{1/2} = 0.456
+$$
+
+\item[(f)] From the given data we see that the damped natural period $T_d$ is 3.0 seconds, so
+that the damped natural frquency is $\omega_d = 2\pi/T_d = $ 2.094 rad/sec, and
+$$
+\omega_o = \frac{2.094}{\sqrt{1- (0.456)^2}} = 2.35 \mbox{ rad/sec}
+$$
+\end{itemize}
+To obtain the model parameters, we begin with the effective stiffness $k$ which is the weight per
+unit length of the string. This is given as 0.5 ounces per foot which is 0.03125 pounds/foot in
+the English system or 
+$$
+k = 0.03125 \cdot \frac{4.448}{0.3048} = 0.456 \mbox{ Newtons/meter}
+$$
+\begin{itemize}
+
+\item[(g)] The effective mass $M$ of the balloon plus the equilibrium length of string, is given
+by
+$$
+M = \frac{k}{\omega_o^2} = \frac{0.456}{(2.35)^2} = 0.0826 \mbox{ kg}
+$$
+in the SI system. In the English system
+$$
+M = \frac{W}{g} = \frac{W}{32.2} = \frac{0.03125}{(2.35)^2} = 0.00566 \mbox{ pound sec$^2$/ft}
+$$
+from which we find $W = 0.1823$ pounds or 2.92 ounces. The weight of 3 feet of string is 1.5
+ounces so the weight of the balloon is 1.42 ounces. In the SI system, the mass of 3 feet of string
+is 3(0.3048)(0.456)/9.81 = 0.0425 kg, so the mass of the balloon is $m$ = 0.0826 - 0.0425 =0.0401
+kg.
+\item[(h)] The effective damping coefficient $b = 2\zeta \omega_o M$ is
+$$
+b = 2(0.456)(2.35)(0.0826) = 0.1770 \mbox{ N/m/s}
+$$ 
+in SI units, or 
+$$
+b = 2(0.456)(2.35)(0.00566) = 0.0121 \mbox{ pounds/ft/sec}
+$$
+
+\item[(i)] The effective stiffness was previously obtained as 0.456 Newtons/meter in SI units or 
+0.03125 pounds/foot in English units.
+
+\end{itemize}
