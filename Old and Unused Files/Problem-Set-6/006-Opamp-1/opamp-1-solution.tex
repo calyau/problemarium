@@ -1,0 +1,20 @@
+\begin{itemize}
+\item[(a)]The governing equation for this op-amp is $V_o=a(v_+-v_-)$. We need to find $v_+$ and $v_-$ in terms of $V_{in}$ and $V_o$. For $v_-$, notice that $v_-$ is in a voltage divider. We can see this because we assume that a very small amount of current flows into the op amp, and therefore can be neglected. Thus
+\begin{equation*}
+v_-=\frac{R_2}{R_2+R_3}V_o
+\end{equation*}
+A similar procedure is used to find $v_+$. The difference in this case is that one resistor has been replaced by a capacitor. We can work around this by using it's impedance $Z_C=\frac{1}{Cs}$. Now $v_+$ has the following voltage divider relationship
+\begin{equation*}
+v_+=\frac{\frac{1}{Cs}}{R_1+\frac{1}{Cs}}V_{in}=\frac{1}{R_1Cs + 1}V_{in}
+\end{equation*}
+Using these relationships, it is now possible to draw the system block diagram as shown in Figure \figref{block1}.
+\psetfigure{block1}{width=5in}{System Block Diagram}
+\item[(b)]Let $B(s)=\frac{1}{R_1Cs + 1}$ and $D(s)=\frac{R_2}{R_2+R_3}$. From the block diagram:
+\begin{align*}
+V_o(s) &= a(s)\big(V_{in}(s)B(s)-V_o(s)D(s)\big)\\
+V_o(s)\left(1+a(s)D(s)\right) &=  V_{in}(s)a(s)B(s)\\
+\frac{V_o(s)}{V_{in}(s)} &= \frac{a(s)B(s)}{1+a(s)D(s)}\\
+&=\frac{\frac{g}{s(R_1Cs+1)}}{1+\frac{gR_2}{s(R_2+R_3)}}\\
+&=\frac{g(R_2+R_3)}{(R_2+R_3)R_1Cs^2 + (R_2+R_3+gR_1R_2C)s + gR_2}
+\end{align*}
+\end{itemize}
