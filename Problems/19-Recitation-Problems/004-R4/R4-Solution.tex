@@ -1,0 +1,40 @@
+% Recitation 4 Problem Solution 
+
+\begin{itemize}
+
+\item[(a)]Just one. We say this system has one degree-of-freedom (DOF). 
+There are multiple choices for the independent variable such as $h_1$, $h_2$ or the pressure at the bottom of tank 1 $P_1$.
+
+\item[(b)]Answers will vary.
+
+\item[(c)]The volume of fluid $V$ is constant, so $h_1A+h_2A=V=2Ah_{eq}$ where $h_{eq}$ is the equilibrium position of the fluid. We can rewrite this as $h_2 = 2h_{eq}-h_1$. Note also that $\dot h_1 + \dot h_2 = 0$.
+
+\item[(d)]The pressure at the bottom of the tank 1 is $P_1 - P_a = \rho g h_1$. Again for tank 2 $P_2 - P_a = \rho g h_2$. Note that atmospheric pressure $P_a$ has a slightly different notation than Pascals, the SI units for pressure are [N/m$^2$].
+
+\item[(e)]Define $q$ positive inward, $q_1$ flowing into tank 1, $q_2$ flowing into tank 2. Flow into and out of tube is conserved $q_1 + q_2 = 0$.
+Resistance in the tube is modeled as
+\begin{align*}
+q_1 = \frac{1}{R} (P_1 - P_2) = \frac{\rho g}{R}(h_1-h_2)
+\end{align*}
+
+\item[(f)]Change in volume in tank 1 $V_1 = h_1A$ equals flow $q_1 = \dot h_1A$. The same is true for tank 2 $q_2 = \dot h_2A$. Is the sign correct? Yes, if $q_1$ goes up, so does $h_1$. Combining:   
+\begin{align*}
+\frac{RA}{2\rho g} \dot h_1 + h_1 = h_{eq}
+\end{align*}
+Could also define $h_1 = h_{eq} + h_{\Delta}$ which leads to $h_{\Delta}=h_1 - h_{eq}$ and $\dot h_{\Delta} = \dot h_1$  
+Or
+\begin{align*}
+\frac{RA}{2\rho g} \dot h_{\Delta} + h_{\Delta} = 0
+\end{align*}
+
+\item[(g)]First-order system so no oscillations.
+
+\item[(h)]Time constant $\tau = RA/2\rho g$ doesn't depend on height, so initial amount of fluid doesn't change how quickly the system responds. 
+
+To double $\tau$, double resistance in tube or double area of tanks, or change the fluid to one that has half the density (or move experiment to another planet and reduce $g$).
+
+\item[(i)]This system has a dissipative element $R$ and a spring-like element due to the potential energy, but even though some mass moves quickly through the tube the bulk of the mass moves very slowly, kinetic energy is small, and we essentially have a spring-damper first-order system.
+
+All the liquid in the tube in class moved together, so that system was an equivalent spring-mass-damper.
+
+\end{itemize} 
