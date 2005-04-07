@@ -1,0 +1,40 @@
+% Recitation 6 Problem Solution 
+
+\begin{itemize}
+
+\item[(a)]Start by redrawing the circuit with current definitions and node names.
+
+\fig{figR6s}{width=3in}{RC Circuit with node names}
+
+Elemental Equations:
+\begin{align*}
+i_{R1} &= \frac{v_{R1}}{R_1} \qquad \qquad i_C = C \frac{dv_C}{dt}\\
+i_{R2} &= \frac{v_{R2}}{R_2} \qquad \qquad i_{R3} = \frac{v_{R3}}{R_3}
+\end{align*}
+Voltages:
+\begin{align*}
+v_o &= v_C \qquad \qquad v_B = v_{R3}\\
+v_C &= v_A - v_B \qquad \qquad v_{R1} = v_{R2} = V_{in} - v_A
+\end{align*}
+Node Equations:
+\begin{align*}
+i_{R1} + i_{R2} - i_C = 0 \quad &\rightarrow \quad \frac{v_{R1}}{R_1} + \frac{v_{R2}}{R_2} - C \frac{dv_C}{dt} = 0\\
+i_C - i_{R3} = 0 \quad &\rightarrow \quad C \frac{dv_C}{dt} - \frac{v_{R3}}{R_3} = 0
+\end{align*}
+After the algebra:
+\begin{align*}
+\left(R_3 + \frac{R_1 R_2}{R_1+R_2}\right)C \frac{dv_o}{dt} + v_o = V_{in}
+\end{align*}
+
+\item[(b)]
+\begin{align*}
+v_o(t) &= V_{in} + A e^{-\frac{t}{R_{eq}C}}\\
+v_o(0) &= V_{in} + A = 0 \quad \rightarrow \quad A = -V_{in}\\
+v_o(t) &= V_{in}\left( 1 + e^{-\frac{t}{R_{eq}C}} \right)
+\end{align*}
+
+\item[(c)]
+\begin{align*}
+R_{eq} = R_3 + \frac{R_1 R_2}{R_1+R_2}
+\end{align*}
+\end{itemize} 
