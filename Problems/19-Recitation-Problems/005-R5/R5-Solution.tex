@@ -1,0 +1,58 @@
+% Recitation 5 Problem Solution
+
+\begin{itemize}
+\item[(a)] $x = R \theta$
+
+\item[(b)]The results are summarized below.\\
+
+\begin{tabular}{|c|c|c|}
+\hline
+Spring & $PE = \frac{1}{2}k_t x^2$ & $F_k = k_t x$ \\
+Mass & $KE = \frac{1}{2} m \dot x^2$ & $F = m \ddot x$ \\
+Inertia & $KE = \frac{1}{2} J \dot \theta^2$ & $T=J \ddot \theta$ \\
+Translational Damper & $P=b_t \dot x^2$ & $F_b=b_t \dot x$ \\
+Rotational Damper & $P=b_{\omega}\dot \theta^2$ & $T_b = b_{\omega} \dot \theta$ \\
+\hline
+\end{tabular}
+
+\item[(c)]
+\begin{align*}
+KE &= \frac{1}{2} m \dot x^2 + \frac{1}{2}J \dot \theta^2 = \frac{1}{2} m R^2 \dot \theta^2 + \frac{1}{2}J \dot \theta^2 = \frac{1}{2} \left( mR^2+J \right) \dot \theta^2 = \frac{1}{2}J_{eq}\dot \theta^2\\
+PE &= \frac{1}{2}k_tx^2 = \frac{1}{2}k_t R^2 \theta^2 = \frac{1}{2} \left( k_tR^2 \right) \theta^2 = \frac{1}{2} k_{eq} \theta^2\\
+P &= b_t \dot x^2 + b_{\omega} \dot \theta^2 = b_t R^2 \dot \theta^2 + b_{\omega} \dot \theta^2 = (b_{\omega} + b_t R^2)\dot \theta^2 = b_{eq} \dot \theta^2
+\end{align*}
+
+\item[(d)]
+\begin{align*}
+J_{eq} \ddot \theta &= -b_{eq} \dot \theta - k_{eq} \theta + T\\
+(J + mR^2) \ddot \theta + (b_{\omega} + b_tR^2) \dot \theta + (k_tR^2)\theta &= T
+\end{align*}
+
+\item[(e)]
+\begin{align*}
+J_{eq} &= J + mR^2    \\
+b_{eq} &= b_{\omega} + b_tR^2    \\
+k_{eq} &= k_tR^2    \\
+\end{align*}
+
+\item[(f)]
+\begin{align*}
+\omega_n &= \sqrt{k_{eq}/J_{eq}} = \sqrt{\frac{k_tR^2}{J+mR^2}}\\
+\frac{2\zeta}{\omega_n} &= \frac{b_{eq}}{k_{eq}}\\
+\zeta &= \frac{b_{eq}}{2\sqrt{k_{eq}J_{eq}}} = \frac{b_{\omega} + b_tR^2}{2\sqrt{k_tR^2(J + mR^2)}}
+\end{align*}
+
+\item[(g)]For large R, translational terms dominate
+\begin{align*}
+\omega_n \rightarrow \sqrt{\frac{k_t}{m}} \qquad \textrm{ and } \qquad \zeta \rightarrow \frac{b_t}{2 \sqrt{k_t m}}
+\end{align*}
+
+\item[(h)]
+\begin{align*}
+\frac{J_{eq}}{R} \ddot x + \frac{b_{eq}}{R} \dot x + \frac{k_{eq}}{R} x = T
+\end{align*}
+$\omega_n$ and $\zeta$ remain the same.
+
+\item[(i)] The response is shown in Figure \figref{figR5s}.
+\fig{figR5s}{width=4.5in}{Underdamped Step Response}
+\end{itemize} 
