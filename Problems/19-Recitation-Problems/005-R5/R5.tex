@@ -1,0 +1,35 @@
+% Recitation 5 Problem 
+
+\fig{figR5}{width=4.5in}{Rack and Pinion}
+
+A rack and pinion converts rotational motion to translational motion and vice-versa. The tracking mechanism in the CD player passed around in class contained a rack and pinion.\\
+
+The figure shows a lumped model where the angular position of the pinion gear is given by $\theta$. The combined shaft and gear inertia is given by $J$, the rotational damping on the shaft is given by $b_{\omega}$ and the applied torque $T(t)$ is a function of time. The rack position is $x$, the mass of the rack is $m$, the linear damping acting on the rack is given by $b_t$, and the linear spring constant is $k_t$. Assume that there is adequate room for the rack to roll back and forth.     
+    
+\begin{itemize}
+\item[(a)]What is the relationship between $x$ and $\theta$?
+
+\item[(b)]For each lumped element in the system find the energy stored or power dissipated. Compare it to the constitutive relationship. For example, the potential energy stored in the spring is: $PE = .5 k_t x^2$     
+The constitutive relationship for the spring is: $F_k = k_t x$          
+
+\item[(c)]Determine the total kinetic energy, potential energy and power dissipated for the system. Express them as a function of $\theta$ (Use part (a) to eliminate $x$).
+
+\item[(d)]Use the energy equations to find the second-order differential equation for the system as a function of $\theta$.
+
+\item[(e)]What is the equivalent inertia, equivalent damping coefficient, and equivalent spring constant for the system? Is the equivalent inertia for the system larger or smaller than $J$?
+
+\item[(f)]Find the damping ratio $\zeta$, undamped natural frequency $\omega_n$ as functions of the system parameters.
+Remember the standard form:        
+\begin{align*}
+f(t) = \frac{1}{\omega_n^2} \ddot \theta + \frac{2\zeta}{\omega_n} \dot \theta + \theta
+\end{align*}  
+\item[(g)]If the radius of the gear $R$ is increased, what happens to the damping ratio $\zeta$ and undamped natural frequency $\omega_n$?
+
+\item[(h)]Rewrite the equations as a function of $x$ instead of $\theta$. What happens to the damping ratio $\zeta$ and undamped natural frequency $\omega_n$?
+
+\item[(i)]Assume the system is underdamped and sketch the response of $\theta$ to a step torque of the form:
+\begin{align*}
+T(t) = T_0 u_s(t)
+\end{align*}
+with zero initial conditions $\theta(0) = \dot \theta(0) = 0$. 
+\end{itemize}
