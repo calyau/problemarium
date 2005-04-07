@@ -1,0 +1,22 @@
+% Recitation 1 Quiz
+ 
+The snow from last week's storm on the flat roof of Building 3 has melted all at once, and now physical plant wants to know how long it will take for all that water to drain. We can model this as a first order system and calculate the time constant.
+\fig{figR1Q}{width=3in}{Fluid Model} 
+
+Consider the system shown in Figure \figref{figR1Q}, which consists of a fluid tank filled to a height $h$. Water is draining out of the tank at a rate $q$ through an opening with resistance $R$. The volume in the tank, $V$, is equal to the area $A$ times the height $V=Ah$. The change in volume is thus:
+\begin{align*}
+\frac{dV}{dt} = A \frac{dh}{dt}
+\end{align*}    
+From conservation of mass, we know that the change in volume of liquid in the tank is equal to the outflow (note the sign is negative because the water is flowing out):
+\begin{align*}
+q = - \frac{dV}{dt}
+\end{align*}
+The pressure $p$ at the bottom of the tank is $p = \rho g h$ where $\rho$ is the (incompressible) fluid mass density and $g$ is acceleration due to gravity. The linear fluid resistance can be written as $p = qR$.        
+
+\begin{itemize}
+\item[(a)]Formulate the first order differential equation describing the height of the water as a function of time.
+
+\item[(b)]What is the time constant for the system?
+
+\item[(c)]If the initial height of the water is $h_0$, what will the height of the water be after one time constant? After 2.3 time constants?
+\end{itemize} 
