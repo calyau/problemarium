@@ -1,0 +1,51 @@
+% Recitation 3 Problem Solution 
+
+\begin{itemize}
+\item[(a)]The second-order differential equation for this system is:
+\begin{align*}
+J \ddot \theta + b \dot \theta + k \theta = T
+\end{align*}
+The characteristic equation is the unforced part:
+\begin{align*}
+J \ddot \theta + b \dot \theta + k \theta = 0
+\end{align*}
+This can also be written in the standard form (from class):
+\begin{align*}
+\frac{1}{\omega_n^2}\ddot \theta + \frac{2 \zeta}{\omega_n} + \theta = f(t) = \frac{T(t)}{k}
+\end{align*}
+
+\item[(b)]
+\begin{align*}
+\zeta &= \frac{b}{2 \sqrt{kJ}}\\
+\omega_n &= \sqrt{\frac{k}{J}}\\
+\omega_d &= \omega_n \sqrt{1-\zeta^2}
+\end{align*}
+
+\item[(c)]Shown below is the MATLAB plot, using $T_0 = 10$ [Nm]
+\fig{figR3s}{width=4.5in}{Angular displacement vs time for the swinging door.}
+
+\item[(d)]For this class, $M_p$ is overshoot (not percent overshoot as elsewhere). Could calculate by finding derivative and looking for first zero, but too complicated for everyday use.
+\begin{align*}
+M_p &= e^{-\sigma \pi / \omega_d} = e^{-\pi \frac{\zeta}{\sqrt{1-\zeta^2}}} = .53
+\end{align*}
+Compare to $M_p$ approximation (valid because $0 < \zeta < 0.6$)  
+\begin{align*}
+M_p &\approx 1 - \frac{\zeta}{0.6} = 0.67\\
+t_p &= \frac{\pi}{\omega_d} = 3.2 \textrm{ [s]}
+\end{align*}
+
+\item[(e)]Rise time is the time it takes for the response to go from 10\% to 90\% of the final value.
+\begin{align*}
+t_r = \frac{1.8}{\omega_n} = 1.8 \textrm{ [s]}
+\end{align*}
+\item[(f)]For this figure, the 1\% settling time is
+\begin{align*}
+t_s \cong \frac{4.6}{\zeta \omega_n} = 23 \textrm{ [s]}
+\end{align*}
+\item[(g)]
+\begin{align*}
+\theta(t) &= \theta_p(t) + \theta_h(t)\\
+\theta_p(t) &= \frac{T_0}{k}u_s(t)\\
+\theta_h(t) &= -\frac{T_0}{k} e^{- \sigma t} \left( \cos{\omega_dt}+\frac{\sigma}{\omega_d}\sin{\omega_dt} \right) = -\frac{T_0}{k} e^{- \sigma t} \left( \frac{\omega_n}{\omega_d}\sin{\omega_dt + \varphi} \right)
+\end{align*}
+\end{itemize} 
