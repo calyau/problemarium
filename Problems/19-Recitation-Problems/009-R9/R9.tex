@@ -1,0 +1,41 @@
+% Recitation 9 Problem 
+
+\fig{figR9}{width=4.5in}{Motor with Rotational Load}
+Figure \figref{figR9} shows a motor connected to a rotational load. The motor's resistance is given by $R$ and the motor's inductance is negligible. The motor is driven by an input voltage $v$ which generates a current $i$ in the circuit. The combined motor and load inertia is given by $J$. The angular position of the load is $\theta$. Flexibility in the load is modeled as rotational spring with constant $k$. Rotational damping from the motor and the load is lumped into the element $b$. The system is initially at rest.\\
+
+The motor applies a torque to the load: $\tau = K_m i$\\
+
+The motor's back emf is: $e= K_m \dot \theta$
+
+\begin{itemize}
+
+\item[(a)]Find the ordinary differential equation (ODE) for the motor circuit in terms of $v$, $\tau$ and $\theta$. Laplace transform this equation and put it in the form: 
+\begin{align*}
+V(s) = H_1(s)T(s) + H_2(s) \Theta(s)
+\end{align*}
+
+\item[(b)]Find the ODE for the load in terms of $\tau$ and $\theta$. Find the transfer function:
+\begin{align*}
+H_3(s) = \frac{\Theta(s)}{T(s)}
+\end{align*}
+
+\item[(c)]Combine the results of parts (a) and (b) to find the system transfer function from $v$ to $\theta$: $H_{\theta}(s) = \frac{\Theta(s)}{V(s)}$. How would you find the transfer function from $v$ to $\tau$? Determine $H_T(s) = \frac{T(s)}{V(s)}$
+
+\item[(d)]If $v(t)$ is a unit step voltage with magnitude $V_0$, use the final value theorem to solve for the steady state value $\theta(\infty)$. What is the steady state angular velocity $\dot \theta(\infty)$? What is the steady state torque $\tau(\infty)$?
+
+\item[(e)]Find the power dissipated by the rotational damper at steady state. Is this surprising? How would you determine when the power reached its maximum? Where is the power coming from?
+
+\item[(f)]Repeat part (d) for a ramp input. What is the power dissipated by the rotational damper at steady state for this case?
+
+\item[(g)]How would you redesign this system to get better behavior?
+
+
+\item[(h)]If $H(s)$ can be written in the form 
+\begin{align*}
+H_{\theta}(s) = \frac{0.7}{s^2+62+25}
+\end{align*}
+sketch the poles and zeros of $H(s)$ in the s-plane. Based on your pole-zero sketch, how would you expect the system to respond to a step input?
+
+\end{itemize} 
+
+holy crap you are a big pain in the ass what the hell is happening to the red sox they are totally sucking some major ass and i hate it. 
