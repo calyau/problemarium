@@ -1,0 +1,42 @@
+% Recitation 10A Problem Solution 
+
+\begin{itemize}
+
+\item[(a)]We have the following closed-loop transfer function.
+\begin{align*}
+\frac{x(s)}{x_{ref}(s)} = \frac{\left( \frac{A}{s} +B\right) \left( \frac{1}{s+1}\right)} {1+\left( \frac{A}{s} +B\right) \left( \frac{1}{s+1}\right)} = \frac{A+Bs}{s^2 + (B+1)s + A}
+\end{align*} 
+
+In order to have the poles at  $s= -10 \pm 100 j$, we must have
+\begin{align*}
+s^2 + (B+1)s + A &= (-10 + 100 j) (-10 - 100 j)\\
+&= s^2 + 20s + 1.01 \times 10^4
+\end{align*}
+therefore
+\begin{align*}
+B &= 19\\
+A &= 1.01 \times 10^4
+\end{align*}
+
+\item[(b)]We have the following closed-loop transfer function.
+\begin{align*}
+\frac{x(s)}{x_{ref}(s)} = \frac{\left( \frac{A}{s} +B\right) \left( \frac{1}{(s+1)(10^{-4}s +1)}\right)} {1+\left( \frac{A}{s} +B\right) \left( \frac{1}{(s+1)(10^{-4}s +1)}\right)} = \frac{1.01 \times 10^4 + 19s}{10^{-4}s^3 + 1.0001s^2 + 20s + 1.01 \times 10^4}
+\end{align*} 
+Its roots are
+\begin{align*}
+s &= -9.982 \times 10^3\\
+s &= -9.51 \pm 100.1j
+\end{align*}
+Note that the dominate poles in the second system are very close to the poles in the first system, and we expect them to exhibit similar behavior.
+
+\item[(c)]For the second transfer function, note that
+\begin{align*}
+\frac{x(s)}{x_{ref}(s)} = \frac{-18.05}{s + 9.982 \times 10^3} + \frac{18.05s + 1.0137 \times 10^4}{s^2 + 19s + 2.0118 \times 10^4}
+\end{align*}
+
+\fig{figR10A-1}{width=6in}{System 1 Bode Plot}
+\fig{figR10A-2}{width=6in}{System 2 Bode Plot}
+\fig{figR10A-3}{width=3in}{Step Response}
+Note that the step responses are virtually identical and the only differences are with high frequency input. 
+
+\end{itemize} 
