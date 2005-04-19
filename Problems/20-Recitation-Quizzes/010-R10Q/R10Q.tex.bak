@@ -1,0 +1,6 @@
+% Recitation 10 Quiz Spring 2005
+\fig{figR10Q}{width=2in}{Mass Spring Damper System}
+The input force $F$ to the mass spring damper system shown above 
+is $F(t) = \sin{\omega t}$. The output position steady state response is $x(t) = M \sin{\omega t + \phi}$. Let $m=1$, $b=1$, and $k=1$.\\
+
+Find $M$ and $\phi$ for $\omega =1$.
