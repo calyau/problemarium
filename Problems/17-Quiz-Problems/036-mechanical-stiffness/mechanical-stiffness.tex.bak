@@ -1,0 +1,30 @@
+% Mechanical Stiffness
+
+The stiffness of a mechanical system at a point is defined
+as\[S(s)=\frac{F(s)}{X(s)}\] where $x(t)$ and $f(t)$ are the
+motion of the point, and the force applied to the system at that
+point, respectively, as shown below:
+
+\noindent \centerline {
+\includegraphics[scale=1.0]{mech_sys.pdf}
+}
+
+To make things specific, consider the second-order mechanical
+system shown below:
+
+\noindent \centerline {
+\includegraphics[scale=1.0]{spec_sys.pdf}
+}
+
+\begin{itemize}
+
+\item[(a)] Write an expression for
+\[S(s)=\frac{F(s)}{X(s)}\] in terms of the system parameters. Show your reasoning.
+
+\item[(b)] Assume the system has a damping ratio of $\zeta=0.05$
+and a natural frequency $\omega_n = 100~[\rm{rad/sec}]$. Make an
+accurately-dimensioned sketch of $|S(j\omega)|$ and $\angle
+S(j\omega)$ in a Bode plot format. What is the DC gain of this
+system? What are the values of the magnitude and phase at
+$\omega=500~[\rm{rad/sec}]$?
+\end{itemize}
