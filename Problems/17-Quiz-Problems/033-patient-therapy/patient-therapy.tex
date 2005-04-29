@@ -1,0 +1,43 @@
+% Patient Rehabilitation
+
+\noindent Robot arms can be used to provide a controlled motion
+for exercises, for example in rehabilitation of stroke victims.
+This
+problem considers a single-link arm as shown below.\\
+
+\fig{robot_arm}{width=4.5in}{Schematic of single link arm.}
+
+\noindent The arm rotates about the indicated axis, with an arm
+angle of $\theta_0$.  The arm is driven by an input angle source
+$\theta_i$ through a thin drive shaft, which has a torsional
+spring constant $k_a\ \rm[Nm/rad]$.  The arm has a moment of
+inertia $J\
+\rm[kgm^2]$ about the axis of rotation.\\
+
+\noindent We model the patient, who is gripping the arm at a
+radius R, by the spring $k_p\ \rm[N/m]$ and a damper $b_p\
+\rm[Ns/m]$.  For
+this problem, all rotations are small, and gravity is neglected.\\
+\begin{itemize}
+\item[a)] Draw the free body diagram for the arm showing
+all applied torques and indicating their dependence on system motion.\\
+
+\item[b)] Use this free body diagram to write a differential
+equation for the system in terms of $\theta_0(t)$, with input $\theta_i(t)$.\\
+
+\item[c)] Now, let the numerical parameters take the values:
+\end{itemize}
+
+\begin{eqnarray*}
+% \nonumber to remove numbering (before each equation)
+   J&=&0.25\ \rm kg-m^2  \\
+   k_a&=&72\ \rm Nm/rad  \\
+   R&=&0.5\ \rm m  \\
+   k_p&=&288\ \rm N/m  \\
+   b_p&=&0.12\ \rm Ns/m
+\end{eqnarray*}
+
+Assume initial rest conditions. For an input step
+$\theta_i(t)=0.1u_s(t)\ \rm [rad]$, sketch the output
+$\theta_0(t)$ as a function of time.  Be sure to show relevant
+parameters of the response.
