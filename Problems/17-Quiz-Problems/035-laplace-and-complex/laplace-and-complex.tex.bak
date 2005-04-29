@@ -1,0 +1,19 @@
+% Laplace and Complex Numbers
+
+Consider the transform
+\begin{equation}
+    X(s) = \frac{10}{(s+3-j4)(s+3+j4)}
+\end{equation}
+
+\item[a)] Write $X(s)$ in a partial fraction expansion as
+\begin{equation}\
+    X(s) = \frac{A_1}{s+3-j4}+\frac{A_2}{s+3+j4}
+\end{equation}
+What are the values of $A_1$ and $A_2$?
+
+\item[b)] Take the inverse Laplace transform of the partial
+fraction expansion to find an expression for $x(t)$, $t\geq0$;
+this must be simplified to purely real terms.
+
+\item[c)] Make an accurately dimensioned sketch of $x(t)$ as a
+function of $t$.
