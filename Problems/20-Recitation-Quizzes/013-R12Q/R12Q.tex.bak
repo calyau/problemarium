@@ -1,0 +1,7 @@
+% Recitation 12 Quiz Spring 2005
+\fig{fig-R12Q-1}{width=4in}{Bode Diagram for part (a).}
+\begin{itemize}
+\item[(a)]The bode plots above were generated from the transfer function $G(s)$. Find the magnitude and phase for $\omega=1$.
+\item[(b)]The figure below shows the block diagram for this system. If the input to this linear time-invariant system is $f(t) = \sin{\omega t}$, what is the output $x(t)$ for $\omega = 1$?
+\fig{fig-R12Q-2}{width=3in}{Block Diagram}
+\end{itemize}
