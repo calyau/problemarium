@@ -1,0 +1,6 @@
+% Recitation 11 Quiz Spring 2005
+
+Sketch the magnitude and phase Bode plots for the transfer function $G(s)$
+\begin{align*}
+G(s) = \frac{10}{0.5s+1}
+\end{align*}
