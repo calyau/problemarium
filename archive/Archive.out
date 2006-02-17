@@ -1,0 +1,468 @@
+\BOOKMARK [0][]{chapter.2}{ Problems}{}
+\BOOKMARK [1][-]{section.3}{1 1st Order Systems}{chapter.2}
+\BOOKMARK [2][-]{subsection.4}{1.1 First Order Time Constant}{section.3}
+\BOOKMARK [2][-]{subsection.8}{1.2 Rise and Settling Times}{section.3}
+\BOOKMARK [2][-]{subsection.9}{1.3 First Order System Response}{section.3}
+\BOOKMARK [1][-]{section.10}{2 2nd Order Systems}{chapter.2}
+\BOOKMARK [2][-]{subsection.11}{2.1 Second-Order System Response}{section.10}
+\BOOKMARK [2][-]{subsection.12}{2.2 Second Order Responses}{section.10}
+\BOOKMARK [2][-]{subsection.15}{2.3 Second Order Derivation}{section.10}
+\BOOKMARK [2][-]{subsection.16}{2.4 Second Order Derivation Continued}{section.10}
+\BOOKMARK [1][-]{section.17}{3 Higher Order Systems}{chapter.2}
+\BOOKMARK [2][-]{subsection.18}{3.1 Structure of Higher Order System Solutions}{section.17}
+\BOOKMARK [2][-]{subsection.19}{3.2 Structure of Higher Order System Solutions}{section.17}
+\BOOKMARK [1][-]{section.20}{4 Mechanical Systems}{chapter.2}
+\BOOKMARK [2][-]{subsection.21}{4.1 Balloon}{section.20}
+\BOOKMARK [2][-]{subsection.23}{4.2 Bungee Jumper}{section.20}
+\BOOKMARK [2][-]{subsection.24}{4.3 Elevator Model}{section.20}
+\BOOKMARK [2][-]{subsection.26}{4.4 Hoisting for Engineers}{section.20}
+\BOOKMARK [2][-]{subsection.29}{4.5 Blocked Springs}{section.20}
+\BOOKMARK [2][-]{subsection.35}{4.6 Engine Vibration}{section.20}
+\BOOKMARK [2][-]{subsection.36}{4.7 Garage Door}{section.20}
+\BOOKMARK [2][-]{subsection.39}{4.8 Rotating Damped}{section.20}
+\BOOKMARK [2][-]{subsection.41}{4.9 Car Suspension 1}{section.20}
+\BOOKMARK [2][-]{subsection.43}{4.10 Disk Drive}{section.20}
+\BOOKMARK [2][-]{subsection.50}{4.11 Crashworthiness}{section.20}
+\BOOKMARK [2][-]{subsection.52}{4.12 Nonlinear Rotational System}{section.20}
+\BOOKMARK [2][-]{subsection.54}{4.13 Developing Differential Equations}{section.20}
+\BOOKMARK [2][-]{subsection.56}{4.14 Mass Spring System Frequency Response}{section.20}
+\BOOKMARK [2][-]{subsection.58}{4.15 Modeling Practice}{section.20}
+\BOOKMARK [2][-]{subsection.62}{4.16 Small Motion Transfer Function}{section.20}
+\BOOKMARK [2][-]{subsection.64}{4.17 Mass Spring Damper System Frequency Response 1}{section.20}
+\BOOKMARK [2][-]{subsection.66}{4.18 Mass Spring Damper System Frequency Response 2}{section.20}
+\BOOKMARK [2][-]{subsection.68}{4.19 Propeller Shaft Vibration}{section.20}
+\BOOKMARK [2][-]{subsection.69}{4.20 Safe Packaging}{section.20}
+\BOOKMARK [2][-]{subsection.71}{4.21 Sliding Damped}{section.20}
+\BOOKMARK [2][-]{subsection.73}{4.22 Toy Flywheel}{section.20}
+\BOOKMARK [2][-]{subsection.75}{4.23 Truck Shocks}{section.20}
+\BOOKMARK [2][-]{subsection.76}{4.24 Car Suspension 2}{section.20}
+\BOOKMARK [2][-]{subsection.82}{4.25 Kid-Skid}{section.20}
+\BOOKMARK [2][-]{subsection.84}{4.26 Rolling Machine}{section.20}
+\BOOKMARK [2][-]{subsection.87}{4.27 Sunday Bike Ride}{section.20}
+\BOOKMARK [2][-]{subsection.89}{4.28 Compound Mass Spring Damper System 1}{section.20}
+\BOOKMARK [2][-]{subsection.91}{4.29 Compound Mass Spring Damper System 2}{section.20}
+\BOOKMARK [2][-]{subsection.93}{4.30 Wind Induced Building Vibrations}{section.20}
+\BOOKMARK [1][-]{section.96}{5 Electrical Systems}{chapter.2}
+\BOOKMARK [2][-]{subsection.97}{5.1 Camera Flash Circuit}{section.96}
+\BOOKMARK [2][-]{subsection.98}{5.2 Batteries and Capacitors}{section.96}
+\BOOKMARK [2][-]{subsection.112}{5.3 Loaded Motor}{section.96}
+\BOOKMARK [1][-]{section.114}{6 Fluid Systems}{chapter.2}
+\BOOKMARK [2][-]{subsection.115}{6.1 Rotational Fluid System}{section.114}
+\BOOKMARK [2][-]{subsection.117}{6.2 Fluid Leak}{section.114}
+\BOOKMARK [2][-]{subsection.119}{6.3 Where'd the water go?}{section.114}
+\BOOKMARK [1][-]{section.122}{7 Thermal Systems}{chapter.2}
+\BOOKMARK [2][-]{subsection.123}{7.1 Thermal Block Question}{section.122}
+\BOOKMARK [2][-]{subsection.125}{7.2 The Hot Copper Block 1}{section.122}
+\BOOKMARK [2][-]{subsection.127}{7.3 The Hot Copper Block 2}{section.122}
+\BOOKMARK [2][-]{subsection.129}{7.4 Transistor on heat sink}{section.122}
+\BOOKMARK [1][-]{section.131}{8 Circuits}{chapter.2}
+\BOOKMARK [2][-]{subsection.132}{8.1 RC Transfer Function}{section.131}
+\BOOKMARK [2][-]{subsection.134}{8.2 RLC Transfer Function}{section.131}
+\BOOKMARK [2][-]{subsection.136}{8.3 Bandpass Filter}{section.131}
+\BOOKMARK [2][-]{subsection.138}{8.4 LC Circuit Differential Equations}{section.131}
+\BOOKMARK [2][-]{subsection.140}{8.5 Equivalent Impedance}{section.131}
+\BOOKMARK [2][-]{subsection.142}{8.6 Circuit Response}{section.131}
+\BOOKMARK [2][-]{subsection.147}{8.7 LRC Circuit 1}{section.131}
+\BOOKMARK [2][-]{subsection.149}{8.8 LRC Circuit 2}{section.131}
+\BOOKMARK [2][-]{subsection.151}{8.9 LR Circuit Step}{section.131}
+\BOOKMARK [1][-]{section.154}{9 Op Amps}{chapter.2}
+\BOOKMARK [2][-]{subsection.155}{9.1 Opamp Arithmetic}{section.154}
+\BOOKMARK [2][-]{subsection.156}{9.2 Inverting Op-Amp}{section.154}
+\BOOKMARK [2][-]{subsection.158}{9.3 Opamp Transfer Function}{section.154}
+\BOOKMARK [2][-]{subsection.159}{9.4 Op-Amp Differentiator 1}{section.154}
+\BOOKMARK [2][-]{subsection.161}{9.5 Op-Amp Proportional plus Integral Controller}{section.154}
+\BOOKMARK [2][-]{subsection.163}{9.6 Op-Amp Circuit Design 1}{section.154}
+\BOOKMARK [2][-]{subsection.164}{9.7 Op-Amp Block Diagram}{section.154}
+\BOOKMARK [2][-]{subsection.166}{9.8 Op-Amp Circuit Design 2}{section.154}
+\BOOKMARK [2][-]{subsection.168}{9.9 Op-Amp Differentiator 2}{section.154}
+\BOOKMARK [2][-]{subsection.170}{9.10 RC Op-Amp Frequency Response}{section.154}
+\BOOKMARK [1][-]{section.173}{10 Differential Equations}{chapter.2}
+\BOOKMARK [2][-]{subsection.174}{10.1 Differential Equations 1}{section.173}
+\BOOKMARK [2][-]{subsection.175}{10.2 Differential Equations 2}{section.173}
+\BOOKMARK [2][-]{subsection.176}{10.3 Differential Equations 3}{section.173}
+\BOOKMARK [2][-]{subsection.177}{10.4 Euler's Theorem 1}{section.173}
+\BOOKMARK [2][-]{subsection.178}{10.5 Euler's Theorem 2}{section.173}
+\BOOKMARK [2][-]{subsection.179}{10.6 Force Steps}{section.173}
+\BOOKMARK [2][-]{subsection.180}{10.7 Input for Zero Output}{section.173}
+\BOOKMARK [2][-]{subsection.182}{10.8 Zero Input Response}{section.173}
+\BOOKMARK [2][-]{subsection.184}{10.9 Zero Step Response 1}{section.173}
+\BOOKMARK [2][-]{subsection.186}{10.10 Zero Step Response 2}{section.173}
+\BOOKMARK [2][-]{subsection.187}{10.11 Nonlinear String System}{section.173}
+\BOOKMARK [2][-]{subsection.189}{10.12 Homogenous and Particular Solutions}{section.173}
+\BOOKMARK [1][-]{section.192}{11 Frequency Response}{chapter.2}
+\BOOKMARK [2][-]{subsection.193}{11.1 Circuit Bode Plots}{section.192}
+\BOOKMARK [2][-]{subsection.195}{11.2 Sketch Bode Plots}{section.192}
+\BOOKMARK [2][-]{subsection.196}{11.3 LC Circuit Frequency Response}{section.192}
+\BOOKMARK [2][-]{subsection.198}{11.4 LRC Circuit Frequency Response}{section.192}
+\BOOKMARK [2][-]{subsection.200}{11.5 Pole-Zero Plots}{section.192}
+\BOOKMARK [1][-]{section.202}{12 Signals, Transforms, and Transfer Functions}{chapter.2}
+\BOOKMARK [2][-]{subsection.203}{12.1 First Order Zeros}{section.202}
+\BOOKMARK [2][-]{subsection.204}{12.2 Laplace Practice}{section.202}
+\BOOKMARK [2][-]{subsection.205}{12.3 Step-Zero}{section.202}
+\BOOKMARK [2][-]{subsection.206}{12.4 Laplace to Time}{section.202}
+\BOOKMARK [2][-]{subsection.207}{12.5 Time to Laplace}{section.202}
+\BOOKMARK [2][-]{subsection.208}{12.6 Laplace Transform}{section.202}
+\BOOKMARK [2][-]{subsection.209}{12.7 Signal in Time and Frequency Domain}{section.202}
+\BOOKMARK [2][-]{subsection.210}{12.8 Transfer Function and Time Constants}{section.202}
+\BOOKMARK [2][-]{subsection.212}{12.9 Fourier Series Input}{section.202}
+\BOOKMARK [2][-]{subsection.214}{12.10 Spring Mass System}{section.202}
+\BOOKMARK [2][-]{subsection.222}{12.11 Transfer Function}{section.202}
+\BOOKMARK [1][-]{section.224}{13 Controls}{chapter.2}
+\BOOKMARK [2][-]{subsection.225}{13.1 Rooftop Antenna}{section.224}
+\BOOKMARK [2][-]{subsection.227}{13.2 Lead Controller}{section.224}
+\BOOKMARK [2][-]{subsection.229}{13.3 Third Order}{section.224}
+\BOOKMARK [2][-]{subsection.230}{13.4 Error Constants}{section.224}
+\BOOKMARK [2][-]{subsection.232}{13.5 System Type}{section.224}
+\BOOKMARK [2][-]{subsection.234}{13.6 Unity Feedback}{section.224}
+\BOOKMARK [2][-]{subsection.236}{13.7 P and PI Controllers}{section.224}
+\BOOKMARK [1][-]{section.237}{14 Motors and Transformers}{chapter.2}
+\BOOKMARK [2][-]{subsection.238}{14.1 Locked Load}{section.237}
+\BOOKMARK [2][-]{subsection.242}{14.2 Motoring with a Capacitor}{section.237}
+\BOOKMARK [2][-]{subsection.244}{14.3 Leadscrew with Translating Stage}{section.237}
+\BOOKMARK [2][-]{subsection.246}{14.4 Mass Pulley System}{section.237}
+\BOOKMARK [2][-]{subsection.248}{14.5 DC Motors}{section.237}
+\BOOKMARK [2][-]{subsection.251}{14.6 Gear Train}{section.237}
+\BOOKMARK [2][-]{subsection.253}{14.7 Non-Ideal Transformer}{section.237}
+\BOOKMARK [2][-]{subsection.255}{14.8 Equivalent Mass and Inertia}{section.237}
+\BOOKMARK [2][-]{subsection.259}{14.9 Inertia in Geartrain}{section.237}
+\BOOKMARK [2][-]{subsection.261}{14.10 Motor Driving Inertia Through Gear Train}{section.237}
+\BOOKMARK [1][-]{section.263}{15 MATLAB and Simulink}{chapter.2}
+\BOOKMARK [2][-]{subsection.264}{15.1 Matlab Spirograph}{section.263}
+\BOOKMARK [2][-]{subsection.265}{15.2 MATLAB Plotting}{section.263}
+\BOOKMARK [2][-]{subsection.266}{15.3 Simulink Introduction}{section.263}
+\BOOKMARK [2][-]{subsection.269}{15.4 Wackygraph}{section.263}
+\BOOKMARK [1][-]{section.270}{16 Case Studies}{chapter.2}
+\BOOKMARK [2][-]{subsection.271}{16.1 CD Player 1}{section.270}
+\BOOKMARK [2][-]{subsection.272}{16.2 CD Player 2}{section.270}
+\BOOKMARK [2][-]{subsection.273}{16.3 CD Player 3}{section.270}
+\BOOKMARK [2][-]{subsection.274}{16.4 Pinewood Derby 1}{section.270}
+\BOOKMARK [2][-]{subsection.276}{16.5 Pinewood Derby 2}{section.270}
+\BOOKMARK [2][-]{subsection.277}{16.6 Pinewood Derby 3}{section.270}
+\BOOKMARK [2][-]{subsection.280}{16.7 Pinewood Derby 4}{section.270}
+\BOOKMARK [2][-]{subsection.281}{16.8 Pinewood Derby 5}{section.270}
+\BOOKMARK [2][-]{subsection.282}{16.9 Engine Block Vibration 1}{section.270}
+\BOOKMARK [2][-]{subsection.283}{16.10 Engine Block Vibration 2}{section.270}
+\BOOKMARK [2][-]{subsection.284}{16.11 Engine Block Vibration 3}{section.270}
+\BOOKMARK [2][-]{subsection.285}{16.12 Plate On Springs 1}{section.270}
+\BOOKMARK [2][-]{subsection.287}{16.13 Plate On Springs 2}{section.270}
+\BOOKMARK [2][-]{subsection.288}{16.14 Mousetrap Dynamics 1}{section.270}
+\BOOKMARK [2][-]{subsection.289}{16.15 Mousetrap Dynamics 2}{section.270}
+\BOOKMARK [2][-]{subsection.290}{16.16 Mousetrap Dynamics 3}{section.270}
+\BOOKMARK [2][-]{subsection.291}{16.17 Mousetrap Dynamics 4}{section.270}
+\BOOKMARK [2][-]{subsection.292}{16.18 Hydraulic Elevator Design}{section.270}
+\BOOKMARK [2][-]{subsection.298}{16.19 Servo Position Control}{section.270}
+\BOOKMARK [2][-]{subsection.300}{16.20 Servo Frequency Compensation}{section.270}
+\BOOKMARK [2][-]{subsection.302}{16.21 Servo Torque Disturbance}{section.270}
+\BOOKMARK [2][-]{subsection.304}{16.22 Plate On Springs Damped 1}{section.270}
+\BOOKMARK [2][-]{subsection.314}{16.23 Plate On Springs Damped 2}{section.270}
+\BOOKMARK [2][-]{subsection.315}{16.24 Plate On Springs Damped 3}{section.270}
+\BOOKMARK [2][-]{subsection.316}{16.25 Plate On Springs Damped 4}{section.270}
+\BOOKMARK [2][-]{subsection.318}{16.26 Plate On Springs Damped 5}{section.270}
+\BOOKMARK [2][-]{subsection.319}{16.27 Plate On Springs Damped 6}{section.270}
+\BOOKMARK [2][-]{subsection.320}{16.28 Shipping Crate 1}{section.270}
+\BOOKMARK [2][-]{subsection.322}{16.29 Shipping Crate 2}{section.270}
+\BOOKMARK [1][-]{section.323}{17 Quiz Problems}{chapter.2}
+\BOOKMARK [2][-]{subsection.324}{17.1 Fun with Block Diagrams}{section.323}
+\BOOKMARK [2][-]{subsection.327}{17.2 Complex Translation}{section.323}
+\BOOKMARK [2][-]{subsection.329}{17.3 Cylinder Step Response}{section.323}
+\BOOKMARK [2][-]{subsection.332}{17.4 JKC Frequency Response 1}{section.323}
+\BOOKMARK [2][-]{subsection.335}{17.5 Mass Spring Damper Dynamics}{section.323}
+\BOOKMARK [2][-]{subsection.337}{17.6 Op-Amp Analysis}{section.323}
+\BOOKMARK [2][-]{subsection.339}{17.7 RLC Circuit Analysis}{section.323}
+\BOOKMARK [2][-]{subsection.342}{17.8 Sailing for Engineers}{section.323}
+\BOOKMARK [2][-]{subsection.344}{17.9 Second Order Step Response}{section.323}
+\BOOKMARK [2][-]{subsection.346}{17.10 Spring Damper Dynamics}{section.323}
+\BOOKMARK [2][-]{subsection.348}{17.11 Derive Blocks for Op-amp Circuit}{section.323}
+\BOOKMARK [2][-]{subsection.351}{17.12 Automobile Fender Spring/Damper System}{section.323}
+\BOOKMARK [2][-]{subsection.353}{17.13 Cu Flywheel with Eddy Current Damper}{section.323}
+\BOOKMARK [2][-]{subsection.355}{17.14 Current Driven RC Circuit}{section.323}
+\BOOKMARK [2][-]{subsection.357}{17.15 Driven Mass Spring System}{section.323}
+\BOOKMARK [2][-]{subsection.359}{17.16 Flywheel Driven by Hanging Mass}{section.323}
+\BOOKMARK [2][-]{subsection.361}{17.17 Homogeneous Second Order DE}{section.323}
+\BOOKMARK [2][-]{subsection.362}{17.18 Match Pole/Zero Plots with Step Response}{section.323}
+\BOOKMARK [2][-]{subsection.365}{17.19 Opamp Block Transfer Functions}{section.323}
+\BOOKMARK [2][-]{subsection.368}{17.20 Piston with 2nd Order Translation}{section.323}
+\BOOKMARK [2][-]{subsection.370}{17.21 Pole Zero Bode Matching}{section.323}
+\BOOKMARK [2][-]{subsection.373}{17.22 Power Semiconductor Thermal Problem}{section.323}
+\BOOKMARK [2][-]{subsection.375}{17.23 Submersible Capsule Hoist System}{section.323}
+\BOOKMARK [2][-]{subsection.378}{17.24 Transfer Function from Pole Zero Plot}{section.323}
+\BOOKMARK [2][-]{subsection.380}{17.25 Vaccine Cooler}{section.323}
+\BOOKMARK [2][-]{subsection.383}{17.26 Voltage Driven RRC Circuit}{section.323}
+\BOOKMARK [2][-]{subsection.386}{17.27 Linear Mechanical System with Position Input}{section.323}
+\BOOKMARK [2][-]{subsection.388}{17.28 Tank with Pump Inlet Lower than Outlet}{section.323}
+\BOOKMARK [2][-]{subsection.391}{17.29 Thermal Power Chip Analysis}{section.323}
+\BOOKMARK [2][-]{subsection.393}{17.30 Current Divider in Simple Network}{section.323}
+\BOOKMARK [2][-]{subsection.395}{17.31 Voltage and Current Source Driving network}{section.323}
+\BOOKMARK [2][-]{subsection.397}{17.32 Rotary Motor with Damper}{section.323}
+\BOOKMARK [2][-]{subsection.399}{17.33 Patient Rehabilitation}{section.323}
+\BOOKMARK [2][-]{subsection.401}{17.34 Delay Transfer Function}{section.323}
+\BOOKMARK [2][-]{subsection.403}{17.35 Laplace and Complex Numbers}{section.323}
+\BOOKMARK [2][-]{subsection.406}{17.36 Mechanical Stiffness}{section.323}
+\BOOKMARK [1][-]{section.409}{18 Math Techniques}{chapter.2}
+\BOOKMARK [2][-]{subsection.410}{18.1 Complex Expression Reduction}{section.409}
+\BOOKMARK [2][-]{subsection.411}{18.2 Complex Expressions}{section.409}
+\BOOKMARK [2][-]{subsection.412}{18.3 Matrix Operation Practice}{section.409}
+\BOOKMARK [1][-]{section.413}{19 Recitation Problems}{chapter.2}
+\BOOKMARK [2][-]{subsection.414}{19.1 Recitation 1 Problem}{section.413}
+\BOOKMARK [2][-]{subsection.416}{19.2 Recitation 2 Problem}{section.413}
+\BOOKMARK [2][-]{subsection.418}{19.3 Recitation 3 Problem}{section.413}
+\BOOKMARK [2][-]{subsection.420}{19.4 Recitation 4 Problem}{section.413}
+\BOOKMARK [2][-]{subsection.422}{19.5 Recitation 5 Problem}{section.413}
+\BOOKMARK [2][-]{subsection.424}{19.6 Recitation 6 Problem}{section.413}
+\BOOKMARK [2][-]{subsection.426}{19.7 Recitation 7 Problem}{section.413}
+\BOOKMARK [2][-]{subsection.428}{19.8 Recitation 8 Problem}{section.413}
+\BOOKMARK [2][-]{subsection.430}{19.9 Recitation 9 Problem}{section.413}
+\BOOKMARK [2][-]{subsection.432}{19.10 Recitation 10 Problem}{section.413}
+\BOOKMARK [2][-]{subsection.433}{19.11 Recitation 10A Problem}{section.413}
+\BOOKMARK [2][-]{subsection.435}{19.12 Recitation 11 Problem}{section.413}
+\BOOKMARK [2][-]{subsection.436}{19.13 Recitation 12 Problem}{section.413}
+\BOOKMARK [2][-]{subsection.438}{19.14 Recitation 13 Problem}{section.413}
+\BOOKMARK [1][-]{section.440}{20 Recitation Quizzes}{chapter.2}
+\BOOKMARK [2][-]{subsection.441}{20.1 Recitation 1 Quiz}{section.440}
+\BOOKMARK [2][-]{subsection.443}{20.2 Recitation 2 Quiz}{section.440}
+\BOOKMARK [2][-]{subsection.445}{20.3 Recitation 3 Quiz}{section.440}
+\BOOKMARK [2][-]{subsection.447}{20.4 Recitation 4 Quiz}{section.440}
+\BOOKMARK [2][-]{subsection.449}{20.5 Recitation 5 Quiz}{section.440}
+\BOOKMARK [2][-]{subsection.451}{20.6 Recitation 6 Quiz}{section.440}
+\BOOKMARK [2][-]{subsection.453}{20.7 Recitation 7 Quiz}{section.440}
+\BOOKMARK [2][-]{subsection.455}{20.8 Recitation 8 Quiz}{section.440}
+\BOOKMARK [2][-]{subsection.457}{20.9 Recitation 9 Quiz}{section.440}
+\BOOKMARK [2][-]{subsection.458}{20.10 Recitation 10 Quiz}{section.440}
+\BOOKMARK [2][-]{subsection.460}{20.11 Recitation 10A Quiz}{section.440}
+\BOOKMARK [2][-]{subsection.462}{20.12 Recitation 11 Quiz}{section.440}
+\BOOKMARK [2][-]{subsection.463}{20.13 Recitation 12}{section.440}
+\BOOKMARK [2][-]{subsection.466}{20.14 Recitation 12}{section.440}
+\BOOKMARK [0][]{chapter.468}{ Solutions}{}
+\BOOKMARK [1][-]{section.469}{1 1st Order Systems}{chapter.468}
+\BOOKMARK [2][-]{subsection.470}{1.1 First Order Time Constant}{section.469}
+\BOOKMARK [2][-]{subsection.471}{1.2 Rise and Settling Times}{section.469}
+\BOOKMARK [2][-]{subsection.476}{1.3 First Order System Response}{section.469}
+\BOOKMARK [1][-]{section.479}{2 2nd Order Systems}{chapter.468}
+\BOOKMARK [2][-]{subsection.480}{2.1 Second-Order System Response}{section.479}
+\BOOKMARK [2][-]{subsection.487}{2.2 Second Order Responses}{section.479}
+\BOOKMARK [2][-]{subsection.489}{2.3 Second Order Derivation}{section.479}
+\BOOKMARK [2][-]{subsection.490}{2.4 Second Order Derivation Continued}{section.479}
+\BOOKMARK [1][-]{section.491}{3 Higher Order Systems}{chapter.468}
+\BOOKMARK [2][-]{subsection.492}{3.1 Structure of Higher Order System Solutions}{section.491}
+\BOOKMARK [2][-]{subsection.493}{3.2 Structure of Higher Order System Solutions}{section.491}
+\BOOKMARK [1][-]{section.500}{4 Mechanical Systems}{chapter.468}
+\BOOKMARK [2][-]{subsection.501}{4.1 Balloon}{section.500}
+\BOOKMARK [2][-]{subsection.505}{4.2 Bungee Jumper}{section.500}
+\BOOKMARK [2][-]{subsection.507}{4.3 Elevator Model}{section.500}
+\BOOKMARK [2][-]{subsection.509}{4.4 Hoisting for Engineers}{section.500}
+\BOOKMARK [2][-]{subsection.510}{4.5 Blocked Springs}{section.500}
+\BOOKMARK [2][-]{subsection.514}{4.6 Engine Vibration}{section.500}
+\BOOKMARK [2][-]{subsection.515}{4.7 Garage Door}{section.500}
+\BOOKMARK [2][-]{subsection.517}{4.8 Rotating Damped}{section.500}
+\BOOKMARK [2][-]{subsection.521}{4.9 Car Suspension 1}{section.500}
+\BOOKMARK [2][-]{subsection.533}{4.10 Disk Drive}{section.500}
+\BOOKMARK [2][-]{subsection.542}{4.11 Crashworthiness}{section.500}
+\BOOKMARK [2][-]{subsection.547}{4.12 Nonlinear Rotational System}{section.500}
+\BOOKMARK [2][-]{subsection.548}{4.13 Developing Differential Equations}{section.500}
+\BOOKMARK [2][-]{subsection.553}{4.14 Mass Spring System Frequency Response}{section.500}
+\BOOKMARK [2][-]{subsection.555}{4.15 Modeling Practice}{section.500}
+\BOOKMARK [2][-]{subsection.556}{4.16 Small Motion Transfer Function}{section.500}
+\BOOKMARK [2][-]{subsection.557}{4.17 Mass Spring Damper System Frequency Response 1}{section.500}
+\BOOKMARK [2][-]{subsection.559}{4.18 Mass Spring Damper System Frequency Response 2}{section.500}
+\BOOKMARK [2][-]{subsection.564}{4.19 Propeller Shaft Vibration}{section.500}
+\BOOKMARK [2][-]{subsection.566}{4.20 Safe Packaging}{section.500}
+\BOOKMARK [2][-]{subsection.568}{4.21 Sliding Damped}{section.500}
+\BOOKMARK [2][-]{subsection.572}{4.22 Toy Flywheel}{section.500}
+\BOOKMARK [2][-]{subsection.576}{4.23 Truck Shocks}{section.500}
+\BOOKMARK [2][-]{subsection.578}{4.24 Car Suspension 2}{section.500}
+\BOOKMARK [2][-]{subsection.613}{4.25 Kid-Skid}{section.500}
+\BOOKMARK [2][-]{subsection.617}{4.26 Rolling Machine}{section.500}
+\BOOKMARK [2][-]{subsection.620}{4.27 Sunday Bike Ride}{section.500}
+\BOOKMARK [2][-]{subsection.624}{4.28 Compound Mass Spring Damper System 1}{section.500}
+\BOOKMARK [2][-]{subsection.643}{4.29 Compound Mass Spring Damper System 2}{section.500}
+\BOOKMARK [2][-]{subsection.645}{4.30 Wind Induced Building Vibrations}{section.500}
+\BOOKMARK [1][-]{section.649}{5 Electrical Systems}{chapter.468}
+\BOOKMARK [2][-]{subsection.650}{5.1 Camera Flash Circuit}{section.649}
+\BOOKMARK [2][-]{subsection.651}{5.2 Batteries and Capacitors}{section.649}
+\BOOKMARK [2][-]{subsection.664}{5.3 Loaded Motor}{section.649}
+\BOOKMARK [1][-]{section.665}{6 Fluid Systems}{chapter.468}
+\BOOKMARK [2][-]{subsection.666}{6.1 Rotational Fluid System}{section.665}
+\BOOKMARK [2][-]{subsection.668}{6.2 Fluid Leak}{section.665}
+\BOOKMARK [2][-]{subsection.669}{6.3 Where'd the water go?}{section.665}
+\BOOKMARK [1][-]{section.673}{7 Thermal Systems}{chapter.468}
+\BOOKMARK [2][-]{subsection.674}{7.1 Thermal Block Question}{section.673}
+\BOOKMARK [2][-]{subsection.683}{7.2 The Hot Copper Block 1}{section.673}
+\BOOKMARK [2][-]{subsection.698}{7.3 The Hot Copper Block 2}{section.673}
+\BOOKMARK [2][-]{subsection.711}{7.4 Transistor on heat sink}{section.673}
+\BOOKMARK [1][-]{section.715}{8 Circuits}{chapter.468}
+\BOOKMARK [2][-]{subsection.716}{8.1 RC Transfer Function}{section.715}
+\BOOKMARK [2][-]{subsection.718}{8.2 RLC Transfer Function}{section.715}
+\BOOKMARK [2][-]{subsection.721}{8.3 Bandpass Filter}{section.715}
+\BOOKMARK [2][-]{subsection.724}{8.4 LC Circuit Differential Equations}{section.715}
+\BOOKMARK [2][-]{subsection.728}{8.5 Equivalent Impedance}{section.715}
+\BOOKMARK [2][-]{subsection.730}{8.6 Circuit Response}{section.715}
+\BOOKMARK [2][-]{subsection.735}{8.7 LRC Circuit 1}{section.715}
+\BOOKMARK [2][-]{subsection.737}{8.8 LRC Circuit 2}{section.715}
+\BOOKMARK [2][-]{subsection.748}{8.9 LR Circuit Step}{section.715}
+\BOOKMARK [1][-]{section.759}{9 Op Amps}{chapter.468}
+\BOOKMARK [2][-]{subsection.760}{9.1 Opamp Arithmetic}{section.759}
+\BOOKMARK [2][-]{subsection.761}{9.2 Inverting Op-Amp}{section.759}
+\BOOKMARK [2][-]{subsection.762}{9.3 Opamp Transfer Function}{section.759}
+\BOOKMARK [2][-]{subsection.763}{9.4 Op-Amp Differentiator 1}{section.759}
+\BOOKMARK [2][-]{subsection.766}{9.5 Op-Amp Proportional plus Integral Controller}{section.759}
+\BOOKMARK [2][-]{subsection.769}{9.6 Op-Amp Circuit Design 1}{section.759}
+\BOOKMARK [2][-]{subsection.771}{9.7 Op-Amp Block Diagram}{section.759}
+\BOOKMARK [2][-]{subsection.772}{9.8 Op-Amp Circuit Design 2}{section.759}
+\BOOKMARK [2][-]{subsection.775}{9.9 Op-Amp Differentiator 2}{section.759}
+\BOOKMARK [2][-]{subsection.784}{9.10 RC Op-Amp Frequency Response}{section.759}
+\BOOKMARK [1][-]{section.787}{10 Differential Equations}{chapter.468}
+\BOOKMARK [2][-]{subsection.788}{10.1 Differential Equations 1}{section.787}
+\BOOKMARK [2][-]{subsection.797}{10.2 Differential Equations 2}{section.787}
+\BOOKMARK [2][-]{subsection.805}{10.3 Differential Equations 3}{section.787}
+\BOOKMARK [2][-]{subsection.810}{10.4 Euler's Theorem 1}{section.787}
+\BOOKMARK [2][-]{subsection.812}{10.5 Euler's Theorem 2}{section.787}
+\BOOKMARK [2][-]{subsection.815}{10.6 Force Steps}{section.787}
+\BOOKMARK [2][-]{subsection.820}{10.7 Input for Zero Output}{section.787}
+\BOOKMARK [2][-]{subsection.821}{10.8 Zero Input Response}{section.787}
+\BOOKMARK [2][-]{subsection.822}{10.9 Zero Step Response 1}{section.787}
+\BOOKMARK [2][-]{subsection.823}{10.10 Zero Step Response 2}{section.787}
+\BOOKMARK [2][-]{subsection.830}{10.11 Nonlinear String System}{section.787}
+\BOOKMARK [2][-]{subsection.831}{10.12 Homogenous and Particular Solutions}{section.787}
+\BOOKMARK [1][-]{section.851}{11 Frequency Response}{chapter.468}
+\BOOKMARK [2][-]{subsection.852}{11.1 Circuit Bode Plots}{section.851}
+\BOOKMARK [2][-]{subsection.853}{11.2 Sketch Bode Plots}{section.851}
+\BOOKMARK [2][-]{subsection.856}{11.3 LC Circuit Frequency Response}{section.851}
+\BOOKMARK [2][-]{subsection.860}{11.4 LRC Circuit Frequency Response}{section.851}
+\BOOKMARK [2][-]{subsection.864}{11.5 Pole-Zero Plots}{section.851}
+\BOOKMARK [1][-]{section.865}{12 Signals, Transforms, and Transfer Functions}{chapter.468}
+\BOOKMARK [2][-]{subsection.866}{12.1 First Order Zeros}{section.865}
+\BOOKMARK [2][-]{subsection.877}{12.2 Laplace Practice}{section.865}
+\BOOKMARK [2][-]{subsection.878}{12.3 Step-Zero}{section.865}
+\BOOKMARK [2][-]{subsection.886}{12.4 Laplace to Time}{section.865}
+\BOOKMARK [2][-]{subsection.887}{12.5 Time to Laplace}{section.865}
+\BOOKMARK [2][-]{subsection.888}{12.6 Laplace Transform}{section.865}
+\BOOKMARK [2][-]{subsection.889}{12.7 Signal in Time and Frequency Domain}{section.865}
+\BOOKMARK [2][-]{subsection.892}{12.8 Transfer Function and Time Constants}{section.865}
+\BOOKMARK [2][-]{subsection.897}{12.9 Fourier Series Input}{section.865}
+\BOOKMARK [2][-]{subsection.906}{12.10 Spring Mass System}{section.865}
+\BOOKMARK [2][-]{subsection.909}{12.11 Transfer Function}{section.865}
+\BOOKMARK [1][-]{section.912}{13 Controls}{chapter.468}
+\BOOKMARK [2][-]{subsection.913}{13.1 Rooftop Antenna}{section.912}
+\BOOKMARK [2][-]{subsection.924}{13.2 Lead Controller}{section.912}
+\BOOKMARK [2][-]{subsection.925}{13.3 Third Order}{section.912}
+\BOOKMARK [2][-]{subsection.931}{13.4 Error Constants}{section.912}
+\BOOKMARK [2][-]{subsection.933}{13.5 System Type}{section.912}
+\BOOKMARK [2][-]{subsection.939}{13.6 Unity Feedback}{section.912}
+\BOOKMARK [2][-]{subsection.942}{13.7 P and PI Controllers}{section.912}
+\BOOKMARK [1][-]{section.943}{14 Motors and Transformers}{chapter.468}
+\BOOKMARK [2][-]{subsection.944}{14.1 Locked Load}{section.943}
+\BOOKMARK [2][-]{subsection.947}{14.2 Motoring with a Capacitor}{section.943}
+\BOOKMARK [2][-]{subsection.949}{14.3 Leadscrew with Translating Stage}{section.943}
+\BOOKMARK [2][-]{subsection.956}{14.4 Mass Pulley System}{section.943}
+\BOOKMARK [2][-]{subsection.958}{14.5 DC Motors}{section.943}
+\BOOKMARK [2][-]{subsection.959}{14.6 Gear Train}{section.943}
+\BOOKMARK [2][-]{subsection.962}{14.7 Non-Ideal Transformer}{section.943}
+\BOOKMARK [2][-]{subsection.965}{14.8 Equivalent Mass and Inertia}{section.943}
+\BOOKMARK [2][-]{subsection.969}{14.9 Inertia in Geartrain}{section.943}
+\BOOKMARK [2][-]{subsection.970}{14.10 Motor Driving Inertia Through Gear Train}{section.943}
+\BOOKMARK [1][-]{section.971}{15 MATLAB and Simulink}{chapter.468}
+\BOOKMARK [2][-]{subsection.972}{15.1 Matlab Spirograph}{section.971}
+\BOOKMARK [2][-]{subsection.976}{15.2 MATLAB Plotting}{section.971}
+\BOOKMARK [2][-]{subsection.979}{15.3 Simulink Introduction}{section.971}
+\BOOKMARK [2][-]{subsection.980}{15.4 Wackygraph}{section.971}
+\BOOKMARK [1][-]{section.985}{16 Case Studies}{chapter.468}
+\BOOKMARK [2][-]{subsection.986}{16.1 CD Player 1}{section.985}
+\BOOKMARK [2][-]{subsection.987}{16.2 CD Player 2}{section.985}
+\BOOKMARK [2][-]{subsection.989}{16.3 CD Player 3}{section.985}
+\BOOKMARK [2][-]{subsection.992}{16.4 Pinewood Derby 1}{section.985}
+\BOOKMARK [2][-]{subsection.994}{16.5 Pinewood Derby 2}{section.985}
+\BOOKMARK [2][-]{subsection.995}{16.6 Pinewood Derby 3}{section.985}
+\BOOKMARK [2][-]{subsection.1001}{16.7 Pinewood Derby 4}{section.985}
+\BOOKMARK [2][-]{subsection.1003}{16.8 Pinewood Derby 5}{section.985}
+\BOOKMARK [2][-]{subsection.1006}{16.9 Engine Block Vibration 1}{section.985}
+\BOOKMARK [2][-]{subsection.1010}{16.10 Engine Block Vibration 2}{section.985}
+\BOOKMARK [2][-]{subsection.1013}{16.11 Engine Block Vibration 3}{section.985}
+\BOOKMARK [2][-]{subsection.1017}{16.12 Plate On Springs 1}{section.985}
+\BOOKMARK [2][-]{subsection.1019}{16.13 Plate On Springs 2}{section.985}
+\BOOKMARK [2][-]{subsection.1020}{16.14 Mousetrap Dynamics 1}{section.985}
+\BOOKMARK [2][-]{subsection.1021}{16.15 Mousetrap Dynamics 2}{section.985}
+\BOOKMARK [2][-]{subsection.1022}{16.16 Mousetrap Dynamics 3}{section.985}
+\BOOKMARK [2][-]{subsection.1023}{16.17 Mousetrap Dynamics 4}{section.985}
+\BOOKMARK [2][-]{subsection.1024}{16.18 Hydraulic Elevator Design}{section.985}
+\BOOKMARK [2][-]{subsection.1028}{16.19 Servo Position Control}{section.985}
+\BOOKMARK [2][-]{subsection.1029}{16.20 Servo Frequency Compensation}{section.985}
+\BOOKMARK [2][-]{subsection.1030}{16.21 Servo Torque Disturbance}{section.985}
+\BOOKMARK [2][-]{subsection.1031}{16.22 Plate On Springs Damped 1}{section.985}
+\BOOKMARK [2][-]{subsection.1038}{16.23 Plate On Springs Damped 2}{section.985}
+\BOOKMARK [2][-]{subsection.1042}{16.24 Plate On Springs Damped 3}{section.985}
+\BOOKMARK [2][-]{subsection.1044}{16.25 Plate On Springs Damped 4}{section.985}
+\BOOKMARK [2][-]{subsection.1045}{16.26 Plate On Springs Damped 5}{section.985}
+\BOOKMARK [2][-]{subsection.1046}{16.27 Plate On Springs Damped 6}{section.985}
+\BOOKMARK [2][-]{subsection.1050}{16.28 Shipping Crate 1}{section.985}
+\BOOKMARK [2][-]{subsection.1051}{16.29 Shipping Crate 2}{section.985}
+\BOOKMARK [1][-]{section.1053}{17 Quiz Problems}{chapter.468}
+\BOOKMARK [2][-]{subsection.1054}{17.1 Fun with Block Diagrams}{section.1053}
+\BOOKMARK [2][-]{subsection.1055}{17.2 Complex Translation}{section.1053}
+\BOOKMARK [2][-]{subsection.1056}{17.3 Cylinder Step Response}{section.1053}
+\BOOKMARK [2][-]{subsection.1057}{17.4 JKC Frequency Response 1}{section.1053}
+\BOOKMARK [2][-]{subsection.1058}{17.5 Mass Spring Damper Dynamics}{section.1053}
+\BOOKMARK [2][-]{subsection.1059}{17.6 Op-Amp Analysis}{section.1053}
+\BOOKMARK [2][-]{subsection.1062}{17.7 RLC Circuit Analysis}{section.1053}
+\BOOKMARK [2][-]{subsection.1065}{17.8 Sailing for Engineers}{section.1053}
+\BOOKMARK [2][-]{subsection.1066}{17.9 Second Order Step Response}{section.1053}
+\BOOKMARK [2][-]{subsection.1067}{17.10 Spring Damper Dynamics}{section.1053}
+\BOOKMARK [2][-]{subsection.1068}{17.11 Derive Blocks for Op-amp Circuit}{section.1053}
+\BOOKMARK [2][-]{subsection.1069}{17.12 Automobile Fender Spring/Damper System}{section.1053}
+\BOOKMARK [2][-]{subsection.1070}{17.13 Cu Flywheel with Eddy Current Damper}{section.1053}
+\BOOKMARK [2][-]{subsection.1071}{17.14 Current Driven RC Circuit}{section.1053}
+\BOOKMARK [2][-]{subsection.1072}{17.15 Driven Mass Spring System}{section.1053}
+\BOOKMARK [2][-]{subsection.1073}{17.16 Flywheel Driven by Hanging Mass}{section.1053}
+\BOOKMARK [2][-]{subsection.1074}{17.17 Homogeneous Second Order DE}{section.1053}
+\BOOKMARK [2][-]{subsection.1075}{17.18 Match Pole/Zero Plots with Step Response}{section.1053}
+\BOOKMARK [2][-]{subsection.1076}{17.19 Opamp Block Transfer Functions}{section.1053}
+\BOOKMARK [2][-]{subsection.1077}{17.20 Piston with 2nd Order Translation}{section.1053}
+\BOOKMARK [2][-]{subsection.1078}{17.21 Pole Zero Bode Matching}{section.1053}
+\BOOKMARK [2][-]{subsection.1079}{17.22 Power Semiconductor Thermal Problem}{section.1053}
+\BOOKMARK [2][-]{subsection.1080}{17.23 Submersible Capsule Hoist System}{section.1053}
+\BOOKMARK [2][-]{subsection.1081}{17.24 Transfer Function from Pole Zero Plot}{section.1053}
+\BOOKMARK [2][-]{subsection.1082}{17.25 Vaccine Cooler}{section.1053}
+\BOOKMARK [2][-]{subsection.1083}{17.26 Voltage Driven RRC Circuit}{section.1053}
+\BOOKMARK [2][-]{subsection.1084}{17.27 Linear Mechanical System with Position Input}{section.1053}
+\BOOKMARK [2][-]{subsection.1085}{17.28 Tank with Pump Inlet Lower than Outlet}{section.1053}
+\BOOKMARK [2][-]{subsection.1086}{17.29 Thermal Power Chip Analysis}{section.1053}
+\BOOKMARK [2][-]{subsection.1087}{17.30 Current Divider in Simple Network}{section.1053}
+\BOOKMARK [2][-]{subsection.1088}{17.31 Voltage and Current Source Driving network}{section.1053}
+\BOOKMARK [2][-]{subsection.1089}{17.32 Rotary Motor with Damper}{section.1053}
+\BOOKMARK [2][-]{subsection.1090}{17.33 Patient Rehabilitation}{section.1053}
+\BOOKMARK [2][-]{subsection.1091}{17.34 Delay Transfer Function}{section.1053}
+\BOOKMARK [2][-]{subsection.1092}{17.35 Laplace and Complex Numbers}{section.1053}
+\BOOKMARK [2][-]{subsection.1093}{17.36 Mechanical Stiffness}{section.1053}
+\BOOKMARK [1][-]{section.1094}{18 Math Techniques}{chapter.468}
+\BOOKMARK [2][-]{subsection.1095}{18.1 Complex Expression Reduction}{section.1094}
+\BOOKMARK [2][-]{subsection.1099}{18.2 Complex Expressions}{section.1094}
+\BOOKMARK [2][-]{subsection.1101}{18.3 Matrix Operation Practice}{section.1094}
+\BOOKMARK [1][-]{section.1103}{19 Recitation Problems}{chapter.468}
+\BOOKMARK [2][-]{subsection.1104}{19.1 Recitation 1 Problem}{section.1103}
+\BOOKMARK [2][-]{subsection.1105}{19.2 Recitation 2 Problem}{section.1103}
+\BOOKMARK [2][-]{subsection.1114}{19.3 Recitation 3 Problem}{section.1103}
+\BOOKMARK [2][-]{subsection.1116}{19.4 Recitation 4 Problem}{section.1103}
+\BOOKMARK [2][-]{subsection.1117}{19.5 Recitation 5 Problem}{section.1103}
+\BOOKMARK [2][-]{subsection.1119}{19.6 Recitation 6 Problem}{section.1103}
+\BOOKMARK [2][-]{subsection.1121}{19.7 Recitation 7 Problem}{section.1103}
+\BOOKMARK [2][-]{subsection.1122}{19.8 Recitation 8 Problem}{section.1103}
+\BOOKMARK [2][-]{subsection.1123}{19.9 Recitation 9 Problem}{section.1103}
+\BOOKMARK [2][-]{subsection.1124}{19.10 Recitation 10 Problem}{section.1103}
+\BOOKMARK [2][-]{subsection.1125}{19.11 Recitation 10A Problem}{section.1103}
+\BOOKMARK [2][-]{subsection.1129}{19.12 Recitation 11 Problem}{section.1103}
+\BOOKMARK [2][-]{subsection.1130}{19.13 Recitation 12 Problem}{section.1103}
+\BOOKMARK [2][-]{subsection.1131}{19.14 Recitation 13 Problem}{section.1103}
+\BOOKMARK [1][-]{section.1132}{20 Recitation Quizzes}{chapter.468}
+\BOOKMARK [2][-]{subsection.1133}{20.1 Recitation 1 Quiz}{section.1132}
+\BOOKMARK [2][-]{subsection.1134}{20.2 Recitation 2 Quiz}{section.1132}
+\BOOKMARK [2][-]{subsection.1136}{20.3 Recitation 3 Quiz}{section.1132}
+\BOOKMARK [2][-]{subsection.1138}{20.4 Recitation 4 Quiz}{section.1132}
+\BOOKMARK [2][-]{subsection.1140}{20.5 Recitation 5 Quiz}{section.1132}
+\BOOKMARK [2][-]{subsection.1142}{20.6 Recitation 6 Quiz}{section.1132}
+\BOOKMARK [2][-]{subsection.1143}{20.7 Recitation 7 Quiz}{section.1132}
+\BOOKMARK [2][-]{subsection.1144}{20.8 Recitation 8 Quiz}{section.1132}
+\BOOKMARK [2][-]{subsection.1145}{20.9 Recitation 9 Quiz}{section.1132}
+\BOOKMARK [2][-]{subsection.1146}{20.10 Recitation 10 Quiz}{section.1132}
+\BOOKMARK [2][-]{subsection.1147}{20.11 Recitation 10A Quiz}{section.1132}
+\BOOKMARK [2][-]{subsection.1148}{20.12 Recitation 11 Quiz}{section.1132}
+\BOOKMARK [2][-]{subsection.1149}{20.13 Recitation 12}{section.1132}
+\BOOKMARK [2][-]{subsection.1150}{20.14 Recitation 12}{section.1132}
