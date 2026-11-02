@@ -1,0 +1,2 @@
+# Preserve imported bytes, including original line endings.
+* -text
