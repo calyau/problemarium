@@ -5,11 +5,46 @@ preserve, organise, and share them.
 
 This repository starts with David Trumper's surviving MIT problem archive.
 The original directory structure and file contents have been retained.
-The mathematics, problems, solutions, figures, MATLAB models and other teaching
-material are credited to **David Trumper <trumper@mit.edu>**, as directed by Duncan.
+Version **1.0.0** preserves this legacy archive as a foundation for future work.
+A downloadable CLI for maintaining and exploring the collection is a future goal;
+no new CLI has been implemented yet. The legacy Perl tools remain as archived.
 
-The downloadable CLI is a future goal; no new CLI has been implemented yet.
-The legacy Perl tools have been preserved and have not been executed during import.
+## Copyright and credits
+
+Copyright © David Trumper and the respective contributors.
+
+The mathematics, problems, solutions, figures, MATLAB models and other teaching
+material are credited to **David Trumper <trumper@mit.edu>**, with contributions
+from his students and **MIT mechanical engineering faculty**. We also acknowledge
+a **succession of teaching assistants** for their fixes and improvements to the
+problem sets over the years.
+
+The historical archive also credits:
+
+- **Ross Hatton** (also spelled **Ross Hatten** in the original files), for
+  creating the original archive scripts and documentation.
+- **Larry Hawe**, for modifications to the archive scripts and documentation,
+  and contributions to MATLAB teaching material.
+- **Justin Verdirame**, for MATLAB solution material.
+- **David Cuff**, for contributions to the historical archive workflow; the
+  preserved Windows launchers refer to his working environment.
+- **Rainer Hillebrand**, for the replacement utilities included in the archive.
+  Their original notices and usage terms are preserved in the source files.
+
+David Trumper confirmed the contributor list, as relayed by Duncan McGreggor
+on 2026-11-04. Historical source credits remain intact; [.mailmap](.mailmap)
+normalises the Hatton/Hatten spelling in Git's contributor display.
+See [contributor provenance](docs/provenance/CONTRIBUTORS.md) for the evidence
+and the scope of the reconstructed Git credits.
+
+## License
+
+The repository includes an [MIT License](LICENSE). Imported material also retains
+its original copyright notices, source acknowledgements and any separately stated
+terms, including those in `replace.pl` and `larryreplace.pl`.
+
+## Archive provenance
 
 See [import provenance](docs/provenance/IMPORT.md) for the timestamp reconstruction,
-file manifest, contributor leads, and verification boundaries.
+file manifest and preservation checks. The Git history reconstructs the surviving
+snapshot from file modification times; it is not recovered original history.

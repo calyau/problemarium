@@ -29,11 +29,18 @@ Duncan explicitly directed that all mathematics, professorial and teaching mater
 be credited to `David Trumper <trumper@mit.edu>`. This includes problems, solutions,
 figures, models, and generated teaching documents.
 
-The four files under `Documentation/`, eight Perl scripts, two Windows batch files,
-`pattern.txt` and the Finder icon use a clearly labelled archive-import placeholder
-identity pending contributor confirmation. Duncan is the committer for the import;
-that does not claim he wrote the historical material. Placeholder identities can
-be replaced after David confirms the contributors and their applicable scope.
+The initial import assigned four files under `Documentation/`, eight Perl
+scripts, two Windows batch files, `pattern.txt` and the Finder icon to a neutral
+archive-import identity pending contributor confirmation. On 2026-11-04 Duncan
+relayed David's confirmation. Ten files now carry the documented individual
+authors; six unsigned or incidental files retain the neutral import identity.
+Larry Hawe is additionally credited in co-author trailers where the surviving
+notices explicitly name him as a modifier. Duncan remains the import committer.
+
+See [confirmed contributor provenance](CONTRIBUTORS.md) for the complete scope,
+name mappings, original and corrected history tips, and preservation evidence.
+The captured manifest's `git_author` values and the original import script remain
+unchanged records of the initial import.
 
 Primary local attribution evidence (line numbers count CR, LF and CRLF as lines):
 
@@ -43,18 +50,21 @@ Primary local attribution evidence (line numbers count CR, LF and CRLF as lines)
 - `Documentation/OldVaultDocumentation.tex:5`: Ross Hatton.
 - `replace.pl:5-13` and `larryreplace.pl:5-13`: Rainer Hillebrand and original usage terms.
 
-The Hatton/Hatten spelling discrepancy is retained, not silently corrected.
-A plausible identity is Ross L. Hatton at Oregon State University. His official
-profile lists an MIT SB in Mechanical Engineering (2005), followed by a Carnegie
-Mellon MS (2007) and PhD (2011). That fits the period, but does not establish the
-identity of the archive author. If it is him, he was likely an MIT undergraduate
-at the time rather than a graduate student. Ask David to confirm.
-
-Official profile, consulted 2026-11-02:
+The Hatton/Hatten spelling discrepancy is retained in the archived source;
+`.mailmap` supplies the canonical contributor display name, Ross Hatton.
+The original identity lead was Ross L. Hatton at Oregon State University;
+David has now confirmed the contributor list. His official profile was consulted
+on 2026-11-02:
 https://engineering.oregonstate.edu/about/directory/ross-hatton
 
-No licence was added and existing notices remain intact. No material has been
-published to GitHub. The broader code/content audit and planning setup are pending.
+The diagnosis-only audit and Octave follow-up were completed on 2026-11-02.
+Their working reports and evidence remain in the separate local planning
+worktree; they are not part of the archived teaching collection.
+
+The GitHub destination already contained an initial commit with an MIT license.
+That commit is preserved by joining the two histories for publication, without
+force-pushing. Existing source notices and separately stated terms remain intact;
+see the README's copyright and license sections.
 
 ## Verification
 
