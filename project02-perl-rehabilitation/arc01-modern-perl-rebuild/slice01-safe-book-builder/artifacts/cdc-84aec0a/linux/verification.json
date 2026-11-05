@@ -1,0 +1,53 @@
+{
+  "source_pin": "84aec0a3cd6c25ac172d2d37bbd3bf2d561b7e67",
+  "source_copy": "/workspace/cdc-84aec0a/source with spaces",
+  "uid": 65534,
+  "texmf_casefold_search": "0",
+  "before": {
+    "files": 1865,
+    "directories": 309,
+    "symlinks": 0,
+    "sha256_paths_types_contents": "f193d2127e1f4ed4ccaf7f40afd090b7ee697e711162630fb6d64676bdda900f"
+  },
+  "after": {
+    "files": 1865,
+    "directories": 309,
+    "symlinks": 0,
+    "sha256_paths_types_contents": "f193d2127e1f4ed4ccaf7f40afd090b7ee697e711162630fb6d64676bdda900f"
+  },
+  "focused_suite_exit": 0,
+  "builds": [
+    {
+      "label": "main",
+      "problems": 213,
+      "solutions": 150,
+      "attachments": 40,
+      "pages": 691,
+      "exact_path_errors": [],
+      "pdf": "/workspace/cdc-84aec0a/out/main/archive/Archive.pdf"
+    },
+    {
+      "label": "staged",
+      "problems": 1,
+      "solutions": 1,
+      "attachments": 0,
+      "pages": 6,
+      "exact_path_errors": [],
+      "pdf": "/workspace/cdc-84aec0a/out/staged/archivenew/ArchiveNew.pdf"
+    }
+  ],
+  "collision_controls": [
+    {
+      "case": "ambiguous-primary",
+      "exit": 1,
+      "diagnostic": "Problemarium build: ambiguous case-insensitive match for 'Case.tex' in '/workspace/cc-safe-linux/ambiguous-primary/Problems/01-Topic/001-Case': Case.tex, cASE.TEX",
+      "published": false
+    },
+    {
+      "case": "ambiguous-figure",
+      "exit": 1,
+      "diagnostic": "Problemarium build: ambiguous figure 'Shape.pdf' referenced by '/workspace/cc-safe-linux/ambiguous-figure/Problems/01-Topic/001-Case/Case.tex': Shape.pdf, shape.PDF",
+      "published": false
+    }
+  ]
+}

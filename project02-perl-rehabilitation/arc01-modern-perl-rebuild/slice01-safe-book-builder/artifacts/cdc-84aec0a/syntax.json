@@ -1,0 +1,47 @@
+[
+  {
+    "path": "Archive.pl",
+    "exit": 0,
+    "diagnostic": "Archive.pl syntax OK"
+  },
+  {
+    "path": "ArchiveNew.pl",
+    "exit": 0,
+    "diagnostic": "ArchiveNew.pl syntax OK"
+  },
+  {
+    "path": "Old and Unused Files/Errors in Problems/ArchiveWithSolutions2.pl",
+    "exit": 0,
+    "diagnostic": "Old and Unused Files/Errors in Problems/ArchiveWithSolutions2.pl syntax OK"
+  },
+  {
+    "path": "Old and Unused Files/Errors in Problems/Archivenosolutions.pl",
+    "exit": 0,
+    "diagnostic": "Old and Unused Files/Errors in Problems/Archivenosolutions.pl syntax OK"
+  },
+  {
+    "path": "Old and Unused Files/Problem-Set-6/xeps2pdf.pl",
+    "exit": 0,
+    "diagnostic": "Old and Unused Files/Problem-Set-6/xeps2pdf.pl syntax OK"
+  },
+  {
+    "path": "Old and Unused Files/Working Files/xnew.pl",
+    "exit": 0,
+    "diagnostic": "Old and Unused Files/Working Files/xnew.pl syntax OK"
+  },
+  {
+    "path": "larryreplace.pl",
+    "exit": 0,
+    "diagnostic": "larryreplace.pl syntax OK"
+  },
+  {
+    "path": "replace.pl",
+    "exit": 0,
+    "diagnostic": "replace.pl syntax OK"
+  },
+  {
+    "path": "lib/Problemarium/Builder.pm",
+    "exit": 0,
+    "diagnostic": "lib/Problemarium/Builder.pm syntax OK"
+  }
+]

@@ -1,0 +1,176 @@
+t/build.t .. 
+Built 2 problems in '/tmp/problemarium fixture with spaces ;LVbsyd/first output' (generate-only)
+ok 1 - generate-only public CLI accepts metacharacter source path
+ok 2 - positive generation preserves complete source paths and bytes
+ok 3 - workspace links read-only source collection
+ok 4 - primary input carries exact selected complete filename
+ok 5 - case-folded solution selection carries exact complete filename
+ok 6 - case-folded figure maps to actual complete PDF filename
+ok 7 - comment-only and even-backslash commented figures are not required inputs
+ok 8 - escaped percent preserves active figure call after it
+ok 9 - x-prefixed attachment omitted
+ok 10 - solution script appears in solutions portion
+ok 11 - solution scripts do not leak into problem portion
+ok 12 - initial inventory includes the two preexisting problems
+ok 13 - ordering preserves IDs despite reverse creation order
+ok 14 - driver consumes exact inventory primary filename for 001-Zebra
+ok 15 - driver consumes exact inventory solution filename for 001-Zebra
+ok 16 - driver consumes exact inventory primary filename for 002-Alpha
+ok 17 - direct output beneath source is rejected
+ok 18 - direct source output rejection creates no corpus path
+ok 19 - symlink alias output into source is rejected
+ok 20 - symlink source output rejection creates no corpus path
+ok 21 - lexical dot-dot output resolving inside source is rejected
+ok 22 - lexical source output rejection creates no corpus path
+Built 2 problems in '/tmp/problemarium fixture with spaces ;LVbsyd/line-ending-LF' (generate-only)
+ok 23 - LF comments ignored and escaped-percent active figure accepted
+ok 24 - LF title is exactly the first logical line
+ok 25 - LF active figure maps to exact available alias
+ok 26 - LF active missing figure after comment fails
+Built 2 problems in '/tmp/problemarium fixture with spaces ;LVbsyd/line-ending-CRLF' (generate-only)
+ok 27 - CRLF comments ignored and escaped-percent active figure accepted
+ok 28 - CRLF title is exactly the first logical line
+ok 29 - CRLF active figure maps to exact available alias
+ok 30 - CRLF active missing figure after comment fails
+Built 2 problems in '/tmp/problemarium fixture with spaces ;LVbsyd/line-ending-CR' (generate-only)
+ok 31 - CR comments ignored and escaped-percent active figure accepted
+ok 32 - CR title is exactly the first logical line
+ok 33 - CR active figure maps to exact available alias
+ok 34 - CR active missing figure after comment fails
+Built 2 problems in '/tmp/problemarium fixture with spaces ;LVbsyd/line-ending-Mixed' (generate-only)
+ok 35 - Mixed comments ignored and escaped-percent active figure accepted
+ok 36 - Mixed title is exactly the first logical line
+ok 37 - Mixed active figure maps to exact available alias
+ok 38 - Mixed active missing figure after comment fails
+ok 39 - source paths and bytes remain stable after the preserved-input cases and containment rejections
+Built 2 problems in '/tmp/problemarium fixture with spaces ;LVbsyd/normalized-outside-iteration03' (generate-only)
+ok 40 - normalized lexical path starting under source and resolving outside builds
+ok 41 - normalized outside output is published at its resolved destination
+ok 42 - normalized outside request creates no transient source path
+ok 43 - complete source path and content snapshot remains unchanged after normalized outside generation
+Built 3 problems in '/tmp/problemarium fixture with spaces ;LVbsyd/after append' (generate-only)
+ok 44 - adding a new numbered problem builds into another fresh workspace
+ok 45 - adding 003 preserves existing IDs and appends in numeric order
+ok 46 - ordinary script copied into nested attachment path
+ok 47 - solution script copied into nested attachment path
+ok 48 - movie copied into nested attachment path
+ok 49 - existing successful workspace is refused
+ok 50 - refusal preserves prior successful output bytes
+ok 51 - shell metacharacters in source path do not execute a command
+Built 2 problems in '/tmp/problemarium fixture with spaces ;LVbsyd/staged output' (generate-only)
+ok 52 - staged public CLI builds unnumbered fixture
+ok 53 - staged solution scripts are absent from problem portion
+ok 54 - staged solution scripts appear in solutions portion
+ok 55 - same attachment basename in separate problems retains distinct bytes
+ok 56 - staged inventory counts both fixture problems
+ok 57 - published attachment inventory destinations remain valid workspace-relative paths
+ok 58 - missing required primary fails before publication
+ok 59 - unreadable primary input fails before publication
+ok 60 - unreadable attachment copy fails before publication
+ok 61 - blocked output parent fails safely
+ok 62 - duplicate numeric IDs fail before publication
+ok 63 - missing TeX executable fails safely
+ok 64 - missing TeX executable does not publish output
+ok 65 - nonzero TeX child status propagates
+ok 66 - failed render is not published
+ok 67 - relative executable path with spaces resolves before child chdir
+ok 68 - relative pdflatex executable actually ran from the staged book directory
+ok 69 - failed staging is retained for diagnosis
+ok 70 - real PDF fixture asset is available
+ok 71 - copied maintained main ArchiveHeader.tex
+ok 72 - copied maintained main nosolution.tex
+ok 73 - copied valid matrix PDF somefigure.pdf
+ok 74 - copied valid matrix PDF somefigure.pdF
+ok 75 - copied valid matrix PDF somefigure.pDf
+ok 76 - copied valid matrix PDF somefigure.pDF
+ok 77 - copied valid matrix PDF somefigure.Pdf
+ok 78 - copied valid matrix PDF somefigure.PdF
+ok 79 - copied valid matrix PDF somefigure.PDf
+ok 80 - copied valid matrix PDF somefigure.PDF
+Built 8 problems in '/tmp/problemarium fixture with spaces ;LVbsyd/reader matrix main output'
+ok 81 - real main builder and TeX render all extension-case variants
+ok 82 - real main extension matrix PDF exists
+ok 83 - main inventory covers all eight extension variants
+ok 84 - main driver carries exact primary filename case01.tex
+ok 85 - main driver carries exact solution filename CASE01-sOLUTION.teX
+ok 86 - main full figure filename is inventoried for 001-Case01
+ok 87 - main driver carries exact primary filename case02.teX
+ok 88 - main driver carries exact solution filename CASE02-sOLUTION.tEx
+ok 89 - main full figure filename is inventoried for 002-Case02
+ok 90 - main driver carries exact primary filename case03.tEx
+ok 91 - main driver carries exact solution filename CASE03-sOLUTION.tEX
+ok 92 - main full figure filename is inventoried for 003-Case03
+ok 93 - main driver carries exact primary filename case04.tEX
+ok 94 - main driver carries exact solution filename CASE04-sOLUTION.Tex
+ok 95 - main full figure filename is inventoried for 004-Case04
+ok 96 - main driver carries exact primary filename case05.Tex
+ok 97 - main driver carries exact solution filename CASE05-sOLUTION.TeX
+ok 98 - main full figure filename is inventoried for 005-Case05
+ok 99 - main driver carries exact primary filename case06.TeX
+ok 100 - main driver carries exact solution filename CASE06-sOLUTION.TEx
+ok 101 - main full figure filename is inventoried for 006-Case06
+ok 102 - main driver carries exact primary filename case07.TEx
+ok 103 - main driver carries exact solution filename CASE07-sOLUTION.TEX
+ok 104 - main full figure filename is inventoried for 007-Case07
+ok 105 - main driver carries exact primary filename case08.TEX
+ok 106 - main driver carries exact solution filename CASE08-sOLUTION.tex
+ok 107 - main full figure filename is inventoried for 008-Case08
+ok 108 - copied maintained staged ArchiveNewHeader.tex
+ok 109 - copied maintained staged nosolution.tex
+ok 110 - copied valid matrix PDF somefigure.pdf
+ok 111 - copied valid matrix PDF somefigure.pdF
+ok 112 - copied valid matrix PDF somefigure.pDf
+ok 113 - copied valid matrix PDF somefigure.pDF
+ok 114 - copied valid matrix PDF somefigure.Pdf
+ok 115 - copied valid matrix PDF somefigure.PdF
+ok 116 - copied valid matrix PDF somefigure.PDf
+ok 117 - copied valid matrix PDF somefigure.PDF
+Built 8 problems in '/tmp/problemarium fixture with spaces ;LVbsyd/reader matrix staged output'
+ok 118 - real staged builder and TeX render all extension-case variants
+ok 119 - real staged extension matrix PDF exists
+ok 120 - staged inventory covers all eight extension variants
+ok 121 - staged driver carries exact primary filename case01.tex
+ok 122 - staged driver carries exact solution filename CASE01-sOLUTION.teX
+ok 123 - staged full figure filename is inventoried for Case01
+ok 124 - staged driver carries exact primary filename case02.teX
+ok 125 - staged driver carries exact solution filename CASE02-sOLUTION.tEx
+ok 126 - staged full figure filename is inventoried for Case02
+ok 127 - staged driver carries exact primary filename case03.tEx
+ok 128 - staged driver carries exact solution filename CASE03-sOLUTION.tEX
+ok 129 - staged full figure filename is inventoried for Case03
+ok 130 - staged driver carries exact primary filename case04.tEX
+ok 131 - staged driver carries exact solution filename CASE04-sOLUTION.Tex
+ok 132 - staged full figure filename is inventoried for Case04
+ok 133 - staged driver carries exact primary filename case05.Tex
+ok 134 - staged driver carries exact solution filename CASE05-sOLUTION.TeX
+ok 135 - staged full figure filename is inventoried for Case05
+ok 136 - staged driver carries exact primary filename case06.TeX
+ok 137 - staged driver carries exact solution filename CASE06-sOLUTION.TEx
+ok 138 - staged full figure filename is inventoried for Case06
+ok 139 - staged driver carries exact primary filename case07.TEx
+ok 140 - staged driver carries exact solution filename CASE07-sOLUTION.TEX
+ok 141 - staged full figure filename is inventoried for Case07
+ok 142 - staged driver carries exact primary filename case08.TEX
+ok 143 - staged driver carries exact solution filename CASE08-sOLUTION.tex
+ok 144 - staged full figure filename is inventoried for Case08
+1..144
+ok
+All tests successful.
+Files=1, Tests=144,  2 wallclock secs ( 0.01 usr  0.00 sys +  1.72 cusr  0.18 csys =  1.91 CPU)
+Result: PASS
+Problemarium build: output must be outside selected source tree '/tmp/problemarium fixture with spaces ;LVbsyd/source ; should-not-run'
+Problemarium build: output must be outside selected source tree '/tmp/problemarium fixture with spaces ;LVbsyd/source ; should-not-run'
+Problemarium build: output must be outside selected source tree '/tmp/problemarium fixture with spaces ;LVbsyd/source ; should-not-run'
+Problemarium build: missing figure 'ActiveMissingLineEnding.pdf' referenced by '/tmp/problemarium fixture with spaces ;LVbsyd/source ; should-not-run/Problems/01-Topic/002-Alpha/Alpha.tex'
+Problemarium build: missing figure 'ActiveMissingLineEnding.pdf' referenced by '/tmp/problemarium fixture with spaces ;LVbsyd/source ; should-not-run/Problems/01-Topic/002-Alpha/Alpha.tex'
+Problemarium build: missing figure 'ActiveMissingLineEnding.pdf' referenced by '/tmp/problemarium fixture with spaces ;LVbsyd/source ; should-not-run/Problems/01-Topic/002-Alpha/Alpha.tex'
+Problemarium build: missing figure 'ActiveMissingLineEnding.pdf' referenced by '/tmp/problemarium fixture with spaces ;LVbsyd/source ; should-not-run/Problems/01-Topic/002-Alpha/Alpha.tex'
+Problemarium build: output already exists (including symlink): '/tmp/problemarium fixture with spaces ;LVbsyd/first output'
+Problemarium build: missing required input 'Missing.tex' in '/tmp/problemarium fixture with spaces ;LVbsyd/missing primary/Problems/01-Topic/001-Missing'
+Problemarium build: cannot read title '/tmp/problemarium fixture with spaces ;LVbsyd/unreadable primary source/Problems/01-Topic/001-Read/Read.tex': Permission denied
+Problemarium build: cannot copy '/tmp/problemarium fixture with spaces ;LVbsyd/unreadable attachment source/Problems/01-Topic/001-Read/data.m' to '/tmp/problemarium fixture with spaces ;LVbsyd/.problemarium-build-9KzMop/Auxfiles/01-Topic/001-Read/data.m': Permission denied
+Error in tempdir() using /tmp/problemarium fixture with spaces ;LVbsyd/blocked-parent/.problemarium-build-XXXXXX: Could not create directory /tmp/problemarium fixture with spaces ;LVbsyd/blocked-parent/.problemarium-build-3w0RAk: Permission denied at /workspace/cdc-84aec0a/source with spaces/lib/Problemarium/Builder.pm line 95.
+Problemarium build: duplicate problem identifier 001
+Problemarium build: cannot find pdflatex 'problemarium-no-such-pdflatex' on PATH
+Problemarium build: pdflatex pass 1 exited 9; see retained log '/tmp/problemarium fixture with spaces ;LVbsyd/.problemarium-build-Q1_OTQ/archive/pdflatex-pass-1.log'
+Problemarium build: pdflatex pass 1 exited 9; see retained log '/tmp/problemarium fixture with spaces ;LVbsyd/.problemarium-build-hsftaJ/archive/pdflatex-pass-1.log'

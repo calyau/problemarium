@@ -1,0 +1,54 @@
+{
+  "source_pin": "84aec0a3cd6c25ac172d2d37bbd3bf2d561b7e67",
+  "fresh_source_root": "/private/tmp/problemarium cdc fresh uqxh12f2/source with spaces",
+  "before": {
+    "files": 1865,
+    "directories": 309,
+    "symlinks": 0,
+    "sha256_paths_types_contents": "f193d2127e1f4ed4ccaf7f40afd090b7ee697e711162630fb6d64676bdda900f"
+  },
+  "after": {
+    "files": 1865,
+    "directories": 309,
+    "symlinks": 0,
+    "sha256_paths_types_contents": "f193d2127e1f4ed4ccaf7f40afd090b7ee697e711162630fb6d64676bdda900f"
+  },
+  "changed_path_records": [],
+  "git_status_after": "",
+  "focused_suite_exit": 0,
+  "syntax_script_count": 8,
+  "builds": [
+    {
+      "label": "main",
+      "pdf": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc01-modern-perl-rebuild/slice01-safe-book-builder/artifacts/cdc-84aec0a/main/archive/Archive.pdf",
+      "pages": 691,
+      "problems": 213,
+      "topics": 20,
+      "solutions": 150,
+      "attachments": 40,
+      "exact_path_errors": [],
+      "undefined_reference_diagnostics": 0,
+      "duplicate_label_diagnostics": 18,
+      "pdf_sha256": "3feb136d0f87f595e7c73ae40623823685642a8c84f31729842293ff8172436b",
+      "problems_heading_in_text": true,
+      "solutions_heading_in_text": true
+    },
+    {
+      "label": "staged",
+      "pdf": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc01-modern-perl-rebuild/slice01-safe-book-builder/artifacts/cdc-84aec0a/staged/archivenew/ArchiveNew.pdf",
+      "pages": 6,
+      "problems": 1,
+      "topics": 1,
+      "solutions": 1,
+      "attachments": 0,
+      "exact_path_errors": [],
+      "undefined_reference_diagnostics": 0,
+      "duplicate_label_diagnostics": 0,
+      "pdf_sha256": "06e1abb865b7183d09e2775083a7db7eb7e50b837d097b6e5f13fb201907732e",
+      "problems_heading_in_text": true,
+      "solutions_heading_in_text": true
+    }
+  ],
+  "texmf_casefold_search": "0",
+  "perl": "/opt/homebrew/bin/perl"
+}

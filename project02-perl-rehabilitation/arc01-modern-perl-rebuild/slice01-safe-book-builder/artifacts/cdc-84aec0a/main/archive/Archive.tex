@@ -1,0 +1,2351 @@
+%This file was created by the perlscript Archive.pl and any changes made by hand will be overwritten the next time the script is run unless the file is moved / renamed% 
+
+%ArchiveHeader.tex and variants created by Ross Hatten.
+%Modified by Larry Hawe.
+%Last Modified by Larry Hawe.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+ 
+\documentclass[11pt]{report}
+\usepackage[cp1252]{inputenc}
+\usepackage[margin=1.0in,nohead, foot=.5in]{geometry}	%Sets 1 inch margins
+\usepackage{graphicx}				%Allows graphic usage
+\DeclareGraphicsRule{.pdf}{pdf}{.pdf}{}
+\DeclareGraphicsRule{.pdF}{pdf}{.pdF}{}
+\DeclareGraphicsRule{.pDf}{pdf}{.pDf}{}
+\DeclareGraphicsRule{.pDF}{pdf}{.pDF}{}
+\DeclareGraphicsRule{.Pdf}{pdf}{.Pdf}{}
+\DeclareGraphicsRule{.PdF}{pdf}{.PdF}{}
+\DeclareGraphicsRule{.PDf}{pdf}{.PDf}{}
+\DeclareGraphicsRule{.PDF}{pdf}{.PDF}{}
+\usepackage{amssymb}				%AMS Math Library
+\usepackage{verbatim}				%Package for verbatim input for script inclusion
+\usepackage{float}					%Advanced Package for floating figures ([H] produces better results than [htbp])
+\usepackage{amsmath}				%AMS Math Library
+\usepackage[bookmarksopen, bookmarksopenlevel=1, bookmarksnumbered, colorlinks, linkcolor=black,
+  					pdfstartview=FitH, hypertexnames=false]{hyperref}
+  						 							%Hyperlinking in the PDF document, see hyperref documentation
+  						 							%bookmarksopen					PDF opens with bookmarks open
+  						 							%bookmarksopenlevel=1   PDF opens with bookmarks open to first level
+  						 							%bookmarksnumbered			Problem Numbering Scheme
+  						 							%colorlinks							Color hyperlinks. Prevents red box around links.
+  						 							%linkcolor=black				PDF hyperlink color black (default was red)
+  						 							%pdfstartview=FitH			PDF starting view fits to page height
+  						 							%hypertexnames=false		Prevents hyperref from trying to automatically name links. Do not remove! 
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%Define numbering scheme for document.
+\def\thesection{\arabic{section}}
+\def\theequation{\arabic{equation}}
+\def\thefigure{\arabic{section}.\arabic{subsection}.\arabic{figure}}
+\def\thechapter{}
+\renewcommand{\labelenumi}{(\alph{enumi})}
+\renewcommand{\labelenumii}{(\roman{enumii})}
+
+
+%Paragraph formatting standard with no indentation.
+\parindent=0in
+
+%Gmode. Defines extension to use for graphics. Set to either pdf or eps.
+\def\gmode{pdf}
+
+%Hyperbaseurl, location where archive folder is stored. Needed for proper linking to files.
+\hyperbaseurl{http://web.mit.edu/2.003/www/archive/}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%Define new commands used to create Archive. These commands are not used in individual tex files.
+
+%Topic, command provide tree structure. Topics correspond to directories in ``Problems'' folder.
+\newcommand{\topic}[2]{\clearpage \newpage \section{#1} \def\topicdir{../Problems/#2/}}
+
+%Inputproblem, command to input single tex file into document. Used for Problems.
+\newcommand{\inputproblem}[3]{\subsection{#1} \def\problemdir{\topicdir #2/} \def\problempath{\problemdir #3} \def\problemfiglabel{\problemdir Prob} \problabel{#1} \input{\problempath} \def\problem{#2} \setcounter{figure}{0} \setcounter{equation}{0}}
+
+%Inputsolution, command to input single tex file into document. Used for Solutions.
+\newcommand{\inputsolution}[3]{\subsection{#1} \def\problemdir{\topicdir #2/} \def\problempath{\problemdir #3} \def\problemfiglabel{\problemdir Sol}\problabel{#1 Solution} \input{\problempath} \def\problem{#2} \setcounter{figure}{0} \setcounter{equation}{0}}
+
+%Inputnosolution, command to input default tex file when solution not present.  
+\newcommand{\inputnosolution}[2]{\subsection{#1} \def\problemdir{} \def\problempath{nosolution} \problabel{#1 Solution} \input{\problempath} \def\problem{#2} \setcounter{figure}{0} \setcounter{equation}{0}}
+
+%Inputscript, command to input MATLAB m-file into document at end of a problem.
+\newcommand{\inputscript}[3]{ \subsubsection{#1} \href{Auxfiles/#3}{Download} \def\problemdir{\topicdir #2/} \fontsize{8}{10} \verbatiminput{\problemdir/#1} \normalsize }
+
+%Inputfile, command for a video or other downloadable attachment.
+\newcommand{\inputfile}[1]{\subsubsection{Attachment} \href{Auxfiles/#1}{Download}}
+
+%Problabel, command to label problems. Used by Inputproblem and	Inputnosolution.
+\newcommand{\problabel}[1]{\label{prob:#1}}
+%Figlable, command to label figures. Used by Fig.
+\newcommand{\figlabel}[1]{\label{fig:#1 \problemfiglabel}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%User Commands. These commands are used in individual tex files. Editing command names will require editing all tex source files.
+
+%Fig, command to place figures. First input is file name (no extension), second is size parameters (width, height, scale, rotation etc), and third is caption. 
+\newcommand{\pmfigresolve}[1]{\ifcsname pmfig:#1\endcsname\csname pmfig:#1\endcsname\else #1.\gmode\fi}
+\newcommand{\fig}[3]{\def\figpath{\problemdir \pmfigresolve{#1}} \begin{figure}[H] \begin{center}\includegraphics[#2]{\figpath} \caption{#3}\figlabel{#1}\end{center}\end{figure}}
+
+%Figref, command used to refer to figures. Single argument is figure file name (no extension).
+\newcommand{\figref}[1]{\ref{fig:#1 \problemfiglabel}}
+
+%Probref, used to refer to another problem in archive. Single argument is the problem name (as written on first line of problem tex file, or as seen in archive table of contents). If refering to the solution, add ``Solution'' to the problem name (with spaces). \probref{Pinewood Derby 4}, \probref{Pinewood Derby 5 Solution}
+\newcommand{\probref}[1]{\ref{prob:#1}}
+
+%Fileref, command to add hyperlink in document to a file in the ``Auxfiles'' Directory. First input is file name with extension, second is text to be displayed. 
+\newcommand{\fileref}[2]{\href{Auxfiles/#1}{#2}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% 
+ \begin{document}
+ 
+ \title{2.003 Problem Archive}
+ \author{David Trumper}
+ \date{Last Updated \today}
+ \maketitle
+ 
+ %Start next page, start numbering from title page (easier to print pages).
+ \newpage
+ \setcounter{page}{2}
+ \tableofcontents
+ 
+ %End of Header
+ %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\chapter{Problems}
+\topic{1st Order Systems}{01-1st-Order-Systems}
+\begingroup
+\expandafter\def\csname pmfig:Amp-Time\endcsname{Amp-Time.pdf}
+\inputproblem{First Order Time Constant}{001-First-Order}{First-Order.tex}
+\endgroup\newpage
+\begingroup
+\inputproblem{Rise and Settling Times}{002-Rise-Settle}{Rise-Settle.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:pset1_sol_1\endcsname{pset1_sol_1.pdf}
+\expandafter\def\csname pmfig:pset1_sol_2\endcsname{pset1_sol_2.pdf}
+\inputproblem{First Order System Response}{003-First-order-system-response}{First-order-system-response.tex}
+\endgroup\newpage
+\topic{2nd Order Systems}{02-2nd-Order-Systems}
+\begingroup
+\expandafter\def\csname pmfig:2sys_sol1\endcsname{2sys_sol1.pdf}
+\expandafter\def\csname pmfig:2sys_sol2\endcsname{2sys_sol2.pdf}
+\expandafter\def\csname pmfig:2sys_sol3\endcsname{2sys_sol3.pdf}
+\expandafter\def\csname pmfig:2sys_sol4\endcsname{2sys_sol4.pdf}
+\expandafter\def\csname pmfig:2sys_sol5\endcsname{2sys_sol5.pdf}
+\expandafter\def\csname pmfig:2sys_sol6\endcsname{2sys_sol6.pdf}
+\inputproblem{Second-Order System Response}{001-Second-order-system-response}{Second-order-system-response.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:Settling\endcsname{Settling.pdf}
+\expandafter\def\csname pmfig:Zoomed\endcsname{Zoomed.pdf}
+\inputproblem{Second Order Responses}{002-Second-Order}{Second-Order.tex}
+\endgroup\newpage
+\begingroup
+\inputproblem{Second Order Derivation}{003-Second-Order-Derivation}{Second-Order-Derivation.tex}
+\endgroup\newpage
+\begingroup
+\inputproblem{Second Order Derivation Continued}{004-Second-Order-Derivation-2}{Second-Order-Derivation-2.tex}
+\endgroup\newpage
+\topic{Higher Order Systems}{03-Higher-Order-Systems}
+\begingroup
+\inputproblem{Structure of Higher Order System Solutions}{001-structure-higher}{structure-higher.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:pset_2_p1_case1_1\endcsname{pset_2_p1_case1_1.pdf}
+\expandafter\def\csname pmfig:pset_2_p1_case1_xi\endcsname{pset_2_p1_case1_xi.pdf}
+\expandafter\def\csname pmfig:pset_2_p1_case2_1\endcsname{pset_2_p1_case2_1.pdf}
+\expandafter\def\csname pmfig:pset_2_p1_case2_xi\endcsname{pset_2_p1_case2_xi.pdf}
+\expandafter\def\csname pmfig:pset_2_p1_case3_1\endcsname{pset_2_p1_case3_1.pdf}
+\expandafter\def\csname pmfig:pset_2_p1_case3_xi\endcsname{pset_2_p1_case3_xi.pdf}
+\inputproblem{Structure of Higher Order System Solutions}{002-structure-higher}{structure-higher.tex}
+\endgroup\newpage
+\topic{Mechanical Systems}{04-Mechanical-Systems}
+\begingroup
+\expandafter\def\csname pmfig:2_003HW_6Sol_1\endcsname{2_003HW_6Sol_1.pdf}
+\expandafter\def\csname pmfig:balloonfig\endcsname{BalloonFig.pdf}
+\inputproblem{Balloon}{001-Balloon}{Balloon.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:2_003HW_4Sol_3\endcsname{2_003HW_4Sol_3.pdf}
+\inputproblem{Bungee Jumper}{002-Bungee-Jumper}{Bungee-Jumper.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:Elevator-ModelFig\endcsname{Elevator-ModelFig.pdf}
+\inputproblem{Elevator Model}{003-Elevator-Model}{Elevator-Model.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:hoist\endcsname{hoist.pdf}
+\inputproblem{Hoisting for Engineers}{004-Hoisting-for-Engineers}{Hoisting-for-Engineers.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:2_003HW_6Sol_2_1\endcsname{2_003HW_6Sol_2_1.pdf}
+\expandafter\def\csname pmfig:2_003HW_6Sol_2_2\endcsname{2_003HW_6Sol_2_2.pdf}
+\expandafter\def\csname pmfig:2_003HW_6Sol_2_3\endcsname{2_003HW_6Sol_2_3.pdf}
+\expandafter\def\csname pmfig:Blocked-SpringsFig\endcsname{Blocked-SpringsFig.pdf}
+\inputproblem{Blocked Springs}{005-Blocked-Springs}{Blocked-Springs.tex}
+\inputscript{eqpos.m}{005-Blocked-Springs}{04-Mechanical-Systems/005-Blocked-Springs/eqpos.m}
+\inputscript{pos.m}{005-Blocked-Springs}{04-Mechanical-Systems/005-Blocked-Springs/pos.m}
+\endgroup\newpage
+\begingroup
+\inputproblem{Engine Vibration}{006-Engine-Vibration}{Engine-Vibration.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:2_003HW_5Sol_2\endcsname{2_003HW_5Sol_2.pdf}
+\expandafter\def\csname pmfig:Garage-DoorFig\endcsname{Garage-DoorFig.pdf}
+\expandafter\def\csname pmfig:Garage-DoorFig2\endcsname{Garage-DoorFig2.pdf}
+\inputproblem{Garage Door}{007-Garage-Door}{Garage-Door.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:2_003HW_8Sol_2_M\endcsname{2_003HW_8Sol_2_M.pdf}
+\expandafter\def\csname pmfig:2_003HW_8Sol_2_p\endcsname{2_003HW_8Sol_2_p.pdf}
+\expandafter\def\csname pmfig:Rotating-DampedFig\endcsname{Rotating-DampedFig.pdf}
+\inputproblem{Rotating Damped}{008-Rotating-Damped}{Rotating-Damped.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:Car-Suspension\endcsname{Car-Suspension.pdf}
+\expandafter\def\csname pmfig:car1\endcsname{car1.pdf}
+\inputproblem{Car Suspension 1}{009-Car-Suspension-1}{Car-Suspension-1.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:disk_drive\endcsname{disk_drive.pdf}
+\expandafter\def\csname pmfig:disk_drive_d\endcsname{disk_drive_d.pdf}
+\expandafter\def\csname pmfig:disk_drive_e\endcsname{disk_drive_e.pdf}
+\expandafter\def\csname pmfig:disk_drive_f1\endcsname{disk_drive_f1.pdf}
+\inputproblem{Disk Drive}{010-disk-drive}{disk-drive.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:2_003HW_6Sol_3_2\endcsname{2_003HW_6Sol_3_2.pdf}
+\expandafter\def\csname pmfig:2_003HW_6Sol_3_3\endcsname{2_003HW_6Sol_3_3.pdf}
+\expandafter\def\csname pmfig:2_003HW_6Sol_3_4\endcsname{2_003HW_6Sol_3_4.pdf}
+\expandafter\def\csname pmfig:CrashworthinessFig\endcsname{CrashworthinessFig.pdf}
+\inputproblem{Crashworthiness}{011-Crashworthiness}{Crashworthiness.tex}
+\inputscript{eqpos2.m}{011-Crashworthiness}{04-Mechanical-Systems/011-Crashworthiness/eqpos2.m}
+\inputscript{pos2.m}{011-Crashworthiness}{04-Mechanical-Systems/011-Crashworthiness/pos2.m}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:nonlinear_rot\endcsname{nonlinear_rot.pdf}
+\inputproblem{Nonlinear Rotational System}{012-Nonlinear-Rotational-System}{Nonlinear-Rotational-System.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:ddefig\endcsname{ddefig.pdf}
+\expandafter\def\csname pmfig:rotate\endcsname{rotate.pdf}
+\expandafter\def\csname pmfig:rotatefbd\endcsname{rotatefbd.pdf}
+\expandafter\def\csname pmfig:trans\endcsname{trans.pdf}
+\expandafter\def\csname pmfig:transfbd\endcsname{transfbd.pdf}
+\inputproblem{Developing Differential Equations}{013-developing-diffeq}{developing-diffeq.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:bode\endcsname{bode.pdf}
+\expandafter\def\csname pmfig:mksys\endcsname{mksys.pdf}
+\inputproblem{Mass Spring System Frequency Response}{014-MK-Freq-Response}{MK-Freq-Response.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:spring-mass-damper\endcsname{spring-mass-damper.pdf}
+\inputproblem{Modeling Practice}{015-Modeling}{Modeling.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:springmasslink\endcsname{springmasslink.pdf}
+\inputproblem{Small Motion Transfer Function}{016-Small-Motion}{Small-Motion.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:bode\endcsname{bode.pdf}
+\expandafter\def\csname pmfig:mkbsys\endcsname{mkbsys.pdf}
+\inputproblem{Mass Spring Damper System Frequency Response 1}{017-MKB-Freq-Response}{MKB-Freq-Response.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:bode\endcsname{bode.pdf}
+\expandafter\def\csname pmfig:bode2\endcsname{bode2.pdf}
+\expandafter\def\csname pmfig:mkb2sys\endcsname{mkb2sys.pdf}
+\expandafter\def\csname pmfig:pz1\endcsname{pz1.pdf}
+\expandafter\def\csname pmfig:pz2\endcsname{pz2.pdf}
+\inputproblem{Mass Spring Damper System Frequency Response 2}{018-MKB2-Freq-Response}{MKB2-Freq-Response.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:2_003HW_9Sol_4_1\endcsname{2_003HW_9Sol_4_1.pdf}
+\inputproblem{Propeller Shaft Vibration}{019-Propeller-Shaft-Vibration}{Propeller-Shaft-Vibration.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:p2\endcsname{p2.pdf}
+\expandafter\def\csname pmfig:packaging\endcsname{packaging.pdf}
+\inputproblem{Safe Packaging}{020-safe-packaging}{safe-packaging.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:2_003HW_8Sol_1_M\endcsname{2_003HW_8Sol_1_M.pdf}
+\expandafter\def\csname pmfig:2_003HW_8Sol_1_p\endcsname{2_003HW_8Sol_1_p.pdf}
+\expandafter\def\csname pmfig:sliding-dampedfig\endcsname{Sliding-DampedFig.pdf}
+\inputproblem{Sliding Damped}{021-Sliding-Damped}{Sliding-Damped.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:fbd2\endcsname{fbd2.pdf}
+\expandafter\def\csname pmfig:figp2\endcsname{figp2.pdf}
+\expandafter\def\csname pmfig:stepr\endcsname{stepr.pdf}
+\expandafter\def\csname pmfig:stepr2\endcsname{stepr2.pdf}
+\inputproblem{Toy Flywheel}{022-Toy-Flywheel}{Toy-Flywheel.tex}
+\endgroup\newpage
+\begingroup
+\inputproblem{Truck Shocks}{023-Truck-Shocks}{Truck-Shocks.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:Car-Suspension\endcsname{Car-Suspension.pdf}
+\expandafter\def\csname pmfig:car1\endcsname{car1.pdf}
+\inputproblem{Car Suspension 2}{024-Car-Suspension-2}{Car-Suspension-2.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:kid_skid_sol1\endcsname{kid_skid_sol1.pdf}
+\expandafter\def\csname pmfig:kid_skid_sol2\endcsname{kid_skid_sol2.pdf}
+\expandafter\def\csname pmfig:kid_skid_sol3\endcsname{kid_skid_sol3.pdf}
+\expandafter\def\csname pmfig:kidskid\endcsname{kidskid.pdf}
+\inputproblem{Kid-Skid}{025-Kid-Skid}{Kid-Skid.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:rollerstep\endcsname{rollerstep.pdf}
+\expandafter\def\csname pmfig:rollingmachine\endcsname{rollingmachine.pdf}
+\expandafter\def\csname pmfig:rollingmachine_sol1\endcsname{rollingmachine_sol1.pdf}
+\expandafter\def\csname pmfig:rollingmachine_sol2\endcsname{rollingmachine_sol2.pdf}
+\inputproblem{Rolling Machine}{026-Rolling-Machine}{Rolling-Machine.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:pset1_sol_1\endcsname{pset1_sol_1.pdf}
+\expandafter\def\csname pmfig:pset1_sol_2\endcsname{pset1_sol_2.pdf}
+\expandafter\def\csname pmfig:pset1_sol_3\endcsname{pset1_sol_3.pdf}
+\inputproblem{Sunday Bike Ride}{027-Sunday-Bike-Ride}{Sunday-Bike-Ride.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:msdfbd1\endcsname{msdfbd1.pdf}
+\expandafter\def\csname pmfig:msdfbd2\endcsname{msdfbd2.pdf}
+\expandafter\def\csname pmfig:msdfbd3\endcsname{msdfbd3.pdf}
+\expandafter\def\csname pmfig:msdfig1\endcsname{msdfig1.pdf}
+\expandafter\def\csname pmfig:msdplot1\endcsname{msdplot1.pdf}
+\expandafter\def\csname pmfig:msdplot2\endcsname{msdplot2.pdf}
+\inputproblem{Compound Mass Spring Damper System 1}{028-massspringdampers-1}{massspringdampers-1.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:msd2plot\endcsname{msd2plot.pdf}
+\expandafter\def\csname pmfig:msdfig1\endcsname{msdfig1.pdf}
+\inputproblem{Compound Mass Spring Damper System 2}{029-massspringdampers-2}{massspringdampers-2.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:buildingsway\endcsname{buildingsway.pdf}
+\expandafter\def\csname pmfig:sway_sol_1\endcsname{sway_sol_1.pdf}
+\expandafter\def\csname pmfig:sway_sol_2\endcsname{sway_sol_2.pdf}
+\expandafter\def\csname pmfig:sway_sol_3\endcsname{sway_sol_3.pdf}
+\expandafter\def\csname pmfig:windinput\endcsname{windinput.pdf}
+\inputproblem{Wind Induced Building Vibrations}{030-Wind-Induced-Building-Vibrations}{Wind-Induced-Building-Vibrations.tex}
+\endgroup\newpage
+\topic{Electrical Systems}{05-Electrical-Systems}
+\begingroup
+\inputproblem{Camera Flash Circuit}{001-Camera-Flash}{Camera-Flash.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:AABatt2\endcsname{AABatt2.pdf}
+\expandafter\def\csname pmfig:Battcap\endcsname{BattCap.pdf}
+\expandafter\def\csname pmfig:Battcapch\endcsname{Battcapch.pdf}
+\expandafter\def\csname pmfig:Battcirc\endcsname{Battcirc.pdf}
+\expandafter\def\csname pmfig:Battschem2\endcsname{Battschem2.pdf}
+\expandafter\def\csname pmfig:Cap2\endcsname{Cap2.pdf}
+\expandafter\def\csname pmfig:capdisch\endcsname{capdisch.pdf}
+\expandafter\def\csname pmfig:eleccapcirc\endcsname{eleccapcirc.pdf}
+\expandafter\def\csname pmfig:eleccapschem\endcsname{eleccapschem.pdf}
+\expandafter\def\csname pmfig:pole1\endcsname{pole1.pdf}
+\expandafter\def\csname pmfig:pole2\endcsname{pole2.pdf}
+\inputproblem{Batteries and Capacitors}{002-battery}{battery.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:motorload\endcsname{motorload.pdf}
+\inputproblem{Loaded Motor}{003-Loaded-Motor}{Loaded-Motor.tex}
+\endgroup\newpage
+\topic{Fluid Systems}{06-Fluid-Systems}
+\begingroup
+\expandafter\def\csname pmfig:FBD1\endcsname{FBD1.pdf}
+\expandafter\def\csname pmfig:figp1\endcsname{figp1.pdf}
+\inputproblem{Rotational Fluid System}{001-Rotational-Fluid-System}{Rotational-Fluid-System.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:fluidfig1\endcsname{fluidfig1.pdf}
+\inputproblem{Fluid Leak}{002-fluid-leak}{fluid-leak.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:showercir\endcsname{showercir.pdf}
+\expandafter\def\csname pmfig:showerfig\endcsname{showerfig.pdf}
+\expandafter\def\csname pmfig:showerplot1\endcsname{showerplot1.pdf}
+\expandafter\def\csname pmfig:showerplot2\endcsname{showerplot2.pdf}
+\expandafter\def\csname pmfig:showerstep\endcsname{showerstep.pdf}
+\inputproblem{Where'd the water go?}{003-shower}{shower.tex}
+\endgroup\newpage
+\topic{Thermal Systems}{07-Thermal-Systems}
+\begingroup
+\expandafter\def\csname pmfig:thermal_diagram\endcsname{thermal_diagram.pdf}
+\expandafter\def\csname pmfig:thermalprob\endcsname{thermalprob.pdf}
+\inputproblem{Thermal Block Question}{001-thermal-block}{thermal-block.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:syspoles\endcsname{syspoles.pdf}
+\expandafter\def\csname pmfig:thermalblockfig\endcsname{thermalblockfig.pdf}
+\expandafter\def\csname pmfig:thermalfig1\endcsname{thermalfig1.pdf}
+\expandafter\def\csname pmfig:time1\endcsname{time1.pdf}
+\expandafter\def\csname pmfig:time2\endcsname{time2.pdf}
+\inputproblem{The Hot Copper Block 1}{002-thermalblock1}{thermalblock1.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:tb2fig1\endcsname{tb2fig1.pdf}
+\expandafter\def\csname pmfig:tb2plot\endcsname{tb2plot.pdf}
+\expandafter\def\csname pmfig:tbdiagram\endcsname{tbdiagram.pdf}
+\inputproblem{The Hot Copper Block 2}{003-thermalblock2}{thermalblock2.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:transcir1\endcsname{transcir1.pdf}
+\expandafter\def\csname pmfig:transcir2\endcsname{transcir2.pdf}
+\expandafter\def\csname pmfig:transfig\endcsname{transfig.pdf}
+\expandafter\def\csname pmfig:transplots\endcsname{transplots.pdf}
+\inputproblem{Transistor on heat sink}{004-transistor}{transistor.tex}
+\endgroup\newpage
+\topic{Circuits}{08-Circuits}
+\begingroup
+\expandafter\def\csname pmfig:circuit1\endcsname{Circuit1.pdf}
+\expandafter\def\csname pmfig:rcpoles\endcsname{rcpoles.pdf}
+\inputproblem{RC Transfer Function}{001-RC-Transfer-Function}{RC-Transfer-Function.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:circuit2\endcsname{Circuit2.pdf}
+\expandafter\def\csname pmfig:lrcpoles\endcsname{lrcpoles.pdf}
+\expandafter\def\csname pmfig:lrcstep\endcsname{lrcstep.pdf}
+\inputproblem{RLC Transfer Function}{002-RLC-Transfer-Function}{RLC-Transfer-Function.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:attenuation\endcsname{attenuation.pdf}
+\expandafter\def\csname pmfig:bandpassfilter\endcsname{bandpassfilter.pdf}
+\expandafter\def\csname pmfig:bode\endcsname{bode.pdf}
+\inputproblem{Bandpass Filter}{003-Bandpass-Filter}{Bandpass-Filter.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:LCcircsolution\endcsname{LCcircsolution.pdf}
+\expandafter\def\csname pmfig:lccircuit\endcsname{lccircuit.pdf}
+\inputproblem{LC Circuit Differential Equations}{004-LC-Circuit-Differential-Equations}{LC-Circuit-Differential-Equations.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:equivimp\endcsname{equivimp.pdf}
+\inputproblem{Equivalent Impedance}{005-equivalent-impedance}{equivalent-impedance.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:circuit1\endcsname{circuit1.pdf}
+\expandafter\def\csname pmfig:circuit2\endcsname{circuit2.pdf}
+\expandafter\def\csname pmfig:circuit3\endcsname{circuit3.pdf}
+\expandafter\def\csname pmfig:circuit4\endcsname{circuit4.pdf}
+\expandafter\def\csname pmfig:p11\endcsname{p11.pdf}
+\expandafter\def\csname pmfig:p12\endcsname{p12.pdf}
+\expandafter\def\csname pmfig:p13\endcsname{p13.pdf}
+\expandafter\def\csname pmfig:p14\endcsname{p14.pdf}
+\inputproblem{Circuit Response}{006-Circuit-Response}{Circuit-Response.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:circuit5\endcsname{circuit5.pdf}
+\inputproblem{LRC Circuit 1}{007-LRC-Circuit-1}{LRC-Circuit-1.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:circuit5\endcsname{circuit5.pdf}
+\expandafter\def\csname pmfig:lrc2plot\endcsname{lrc2plot.pdf}
+\inputproblem{LRC Circuit 2}{008-LRC-Circuit-2}{LRC-Circuit-2.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:bodeplot\endcsname{bodeplot.pdf}
+\expandafter\def\csname pmfig:circuitfig1\endcsname{circuitfig1.pdf}
+\expandafter\def\csname pmfig:circuitfig2\endcsname{circuitfig2.pdf}
+\expandafter\def\csname pmfig:cspole\endcsname{cspole.pdf}
+\expandafter\def\csname pmfig:indstep\endcsname{indstep.pdf}
+\inputproblem{LR Circuit Step}{009-circuitstep}{circuitstep.tex}
+\endgroup\newpage
+\topic{Op Amps}{09-Op-Amps}
+\begingroup
+\inputproblem{Opamp Arithmetic}{001-Opamp-Arithmetic}{Opamp-Arithmetic.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:opamp\endcsname{opamp.pdf}
+\inputproblem{Inverting Op-Amp}{002-Inverting-Op-Amp}{Inverting-Op-Amp.tex}
+\endgroup\newpage
+\begingroup
+\inputproblem{Opamp Transfer Function}{003-Opamp-Transfer-Function}{Opamp-Transfer-Function.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:bode\endcsname{bode.pdf}
+\expandafter\def\csname pmfig:opamp1\endcsname{opamp1.pdf}
+\expandafter\def\csname pmfig:stepresponse\endcsname{stepresponse.pdf}
+\inputproblem{Op-Amp Differentiator 1}{004-Op-Amp-Diff-1}{op-amp-diff-1.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:bode\endcsname{bode.pdf}
+\expandafter\def\csname pmfig:opamp2\endcsname{opamp2.pdf}
+\expandafter\def\csname pmfig:stepresponse\endcsname{stepresponse.pdf}
+\inputproblem{Op-Amp Proportional plus Integral Controller}{005-Op-Amp-PI}{op-amp-pi.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:sumamp\endcsname{sumamp.pdf}
+\inputproblem{Op-Amp Circuit Design 1}{006-Op-Amp-Circuit-Design-1}{op-amp-circuit-design-1.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:opamp\endcsname{opamp.pdf}
+\inputproblem{Op-Amp Block Diagram}{007-Op-Amp-Block}{Op-Amp-Block.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:firststage\endcsname{firststage.pdf}
+\expandafter\def\csname pmfig:negunity\endcsname{negunity.pdf}
+\inputproblem{Op-Amp Circuit Design 2}{008-Op-Amp-Circuit-Design-2}{op-amp-circuit-design-2.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:blockcascade\endcsname{blockcascade.pdf}
+\expandafter\def\csname pmfig:blockd\endcsname{blockd.pdf}
+\expandafter\def\csname pmfig:blockinv\endcsname{blockinv.pdf}
+\expandafter\def\csname pmfig:bode\endcsname{bode.pdf}
+\expandafter\def\csname pmfig:circuitcascade\endcsname{circuitcascade.pdf}
+\expandafter\def\csname pmfig:opamp1\endcsname{opamp1.pdf}
+\expandafter\def\csname pmfig:polezero\endcsname{polezero.pdf}
+\expandafter\def\csname pmfig:stepexact\endcsname{stepexact.pdf}
+\expandafter\def\csname pmfig:stepwithoutdynamics\endcsname{stepwithoutdynamics.pdf}
+\inputproblem{Op-Amp Differentiator 2}{009-Op-Amp-Diff-2}{op-amp-diff-2.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:RCopamp\endcsname{RCopamp.pdf}
+\expandafter\def\csname pmfig:bodemag\endcsname{bodemag.pdf}
+\expandafter\def\csname pmfig:p3\endcsname{p3.pdf}
+\expandafter\def\csname pmfig:p3_1\endcsname{p3_1.pdf}
+\inputproblem{RC Op-Amp Frequency Response}{010-RC-OpAmp}{RC-Opamp.tex}
+\endgroup\newpage
+\topic{Differential Equations}{10-Differential-Equations}
+\begingroup
+\expandafter\def\csname pmfig:diffplot1\endcsname{diffplot1.pdf}
+\expandafter\def\csname pmfig:diffsystem\endcsname{diffsystem.pdf}
+\expandafter\def\csname pmfig:splane1\endcsname{splane1.pdf}
+\inputproblem{Differential Equations 1}{001-diff-eq-1}{diff-eq-1.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:diff2fig1\endcsname{diff2fig1.pdf}
+\expandafter\def\csname pmfig:diff2fig2\endcsname{diff2fig2.pdf}
+\expandafter\def\csname pmfig:diff2fig3\endcsname{diff2fig3.pdf}
+\inputproblem{Differential Equations 2}{002-diff-eq-2}{diff-eq-2.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:diff3plots\endcsname{diff3plots.pdf}
+\expandafter\def\csname pmfig:diff3poles\endcsname{diff3poles.pdf}
+\inputproblem{Differential Equations 3}{003-diff-eq-3}{diff-eq-3.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:eulerfig\endcsname{eulerfig.pdf}
+\inputproblem{Euler's Theorem 1}{004-euler-theorem-1}{euler-theorem-1.tex}
+\endgroup\newpage
+\begingroup
+\inputproblem{Euler's Theorem 2}{005-euler-theorem-2}{euler-theorem-2.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:force1\endcsname{force1.pdf}
+\inputproblem{Force Steps}{006-Force-Step}{Force-Step.tex}
+\endgroup\newpage
+\begingroup
+\inputproblem{Input for Zero Output}{007-Input-Output}{Input-Output.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:zirfig\endcsname{zirfig.pdf}
+\inputproblem{Zero Input Response}{008-zir}{zir.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:zsrfig\endcsname{zsrfig.pdf}
+\inputproblem{Zero Step Response 1}{009-zsr1}{zsr1.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:rotary_step\endcsname{rotary_step.pdf}
+\expandafter\def\csname pmfig:rotary_step_sketch\endcsname{rotary_step_sketch.pdf}
+\expandafter\def\csname pmfig:trans_step\endcsname{trans_step.pdf}
+\expandafter\def\csname pmfig:trans_step_sketch\endcsname{trans_step_sketch.pdf}
+\inputproblem{Zero Step Response 2}{010-zsr-2}{zsr-2.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:nonlinear_string\endcsname{nonlinear_string.pdf}
+\inputproblem{Nonlinear String System}{011-Nonlinear-String-System}{Nonlinear-String-System.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:assembly\endcsname{assembly.pdf}
+\expandafter\def\csname pmfig:lumped\endcsname{lumped.pdf}
+\expandafter\def\csname pmfig:rotationalfbd\endcsname{rotationalfbd.pdf}
+\expandafter\def\csname pmfig:rotationalsys\endcsname{rotationalsys.pdf}
+\expandafter\def\csname pmfig:rotstepresponse\endcsname{rotstepresponse.pdf}
+\expandafter\def\csname pmfig:sinresponse\endcsname{sinresponse.pdf}
+\inputproblem{Homogenous and Particular Solutions}{012-homogenous}{homogenous.tex}
+\endgroup\newpage
+\topic{Frequency Response}{11-Frequency-Response}
+\begingroup
+\expandafter\def\csname pmfig:Circuits\endcsname{Circuits.pdf}
+\inputproblem{Circuit Bode Plots}{001-Circuit-Bode-Plots}{Circuit-Bode-Plots.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:sketch_sol_1\endcsname{sketch_sol_1.pdf}
+\expandafter\def\csname pmfig:sketch_sol_2\endcsname{sketch_sol_2.pdf}
+\inputproblem{Sketch Bode Plots}{002-Sketch-Bode-Plots}{Sketch-Bode-Plots.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:LC\endcsname{LC.pdf}
+\expandafter\def\csname pmfig:bode\endcsname{bode.pdf}
+\expandafter\def\csname pmfig:polezero\endcsname{polezero.pdf}
+\expandafter\def\csname pmfig:stepresponse\endcsname{stepresponse.pdf}
+\inputproblem{LC Circuit Frequency Response}{003-LC-Frequency-Response}{LC-Frequency-Response.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:LRC\endcsname{LRC.pdf}
+\expandafter\def\csname pmfig:bode\endcsname{bode.pdf}
+\expandafter\def\csname pmfig:polezero\endcsname{polezero.pdf}
+\expandafter\def\csname pmfig:stepresponse\endcsname{stepresponse.pdf}
+\inputproblem{LRC Circuit Frequency Response}{004-LRC-Frequency-Response}{LRC-Frequency-Response.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:PZplots\endcsname{PZplots.pdf}
+\inputproblem{Pole-Zero Plots}{005-Pole-Zero-Plots}{Pole-Zero-Plots.tex}
+\endgroup\newpage
+\topic{Signals, Transforms, and Transfer Functions}{12-Signals,-Transforms,-and-Transfer-Functions}
+\begingroup
+\expandafter\def\csname pmfig:first1\endcsname{first1.pdf}
+\expandafter\def\csname pmfig:first2\endcsname{first2.pdf}
+\expandafter\def\csname pmfig:first3\endcsname{first3.pdf}
+\inputproblem{First Order Zeros}{001-First-Order-Zeros}{First-Order-Zeros.tex}
+\endgroup\newpage
+\begingroup
+\inputproblem{Laplace Practice}{002-Laplace}{Laplace.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:steppoles\endcsname{steppoles.pdf}
+\inputproblem{Step-Zero}{003-Step-Zero}{Step-Zero.tex}
+\endgroup\newpage
+\begingroup
+\inputproblem{Laplace to Time}{004-laplace-to-time}{laplace-to-time.tex}
+\endgroup\newpage
+\begingroup
+\inputproblem{Time to Laplace}{005-time-to-laplace}{time-to-laplace.tex}
+\endgroup\newpage
+\begingroup
+\inputproblem{Laplace Transform}{006-laplace-transform}{laplace-transform.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:sketchsignal\endcsname{sketchsignal.pdf}
+\inputproblem{Signal in Time and Frequency Domain}{007-signal-in-time-and-frequency-domain}{signal-in-time-and-frequency-domain.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:casei\endcsname{casei.pdf}
+\expandafter\def\csname pmfig:caseii\endcsname{caseii.pdf}
+\expandafter\def\csname pmfig:caseiii\endcsname{caseiii.pdf}
+\expandafter\def\csname pmfig:polezerosym\endcsname{polezerosym.pdf}
+\expandafter\def\csname pmfig:transfunccircuit\endcsname{transfunccircuit.pdf}
+\inputproblem{Transfer Function and Time Constants}{008-transfer-function-and-time-constants}{transfer-function-and-time-constants.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:pset9_sol_1\endcsname{pset9_sol_1.pdf}
+\expandafter\def\csname pmfig:pset9_sol_2\endcsname{pset9_sol_2.pdf}
+\expandafter\def\csname pmfig:pset9_sol_3\endcsname{pset9_sol_3.pdf}
+\expandafter\def\csname pmfig:pset9_sol_4\endcsname{pset9_sol_4.pdf}
+\expandafter\def\csname pmfig:pset9_sol_5\endcsname{pset9_sol_5.pdf}
+\expandafter\def\csname pmfig:pset9_sol_6\endcsname{pset9_sol_6.pdf}
+\expandafter\def\csname pmfig:pset9_sol_7\endcsname{pset9_sol_7.pdf}
+\expandafter\def\csname pmfig:pset9_sol_8\endcsname{pset9_sol_8.pdf}
+\expandafter\def\csname pmfig:triwave\endcsname{triwave.pdf}
+\inputproblem{Fourier Series Input}{009-Fourier-Series-Inputs}{Fourier-Series-Inputs.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:fig1\endcsname{fig1.pdf}
+\expandafter\def\csname pmfig:fig2\endcsname{fig2.pdf}
+\expandafter\def\csname pmfig:pset2_3_b\endcsname{pset2_3_b.pdf}
+\expandafter\def\csname pmfig:pset_2_p3\endcsname{pset_2_p3.pdf}
+\inputproblem{Spring Mass System}{010-spring-mass-system}{spring-mass-system.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:tfsfig1\endcsname{tfsfig1.pdf}
+\expandafter\def\csname pmfig:tfsfig2\endcsname{tfsfig2.pdf}
+\inputproblem{Transfer Function}{011-Transfer-Function}{Transfer-Function.tex}
+\endgroup\newpage
+\topic{Controls}{13-Controls}
+\begingroup
+\expandafter\def\csname pmfig:antenna\endcsname{antenna.pdf}
+\expandafter\def\csname pmfig:blockdiagram\endcsname{blockdiagram.pdf}
+\expandafter\def\csname pmfig:bode10\endcsname{bode10.pdf}
+\expandafter\def\csname pmfig:bode100\endcsname{bode100.pdf}
+\expandafter\def\csname pmfig:bode1000\endcsname{bode1000.pdf}
+\expandafter\def\csname pmfig:bode2\endcsname{bode2.pdf}
+\expandafter\def\csname pmfig:bodeneg100\endcsname{bodeneg100.pdf}
+\expandafter\def\csname pmfig:bodeneg1000\endcsname{bodeneg1000.pdf}
+\expandafter\def\csname pmfig:polestep\endcsname{polestep.pdf}
+\expandafter\def\csname pmfig:polestep100\endcsname{polestep100.pdf}
+\expandafter\def\csname pmfig:polestep1000\endcsname{polestep1000.pdf}
+\inputproblem{Rooftop Antenna}{001-Rooftop-Antenna}{Rooftop-Antenna.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:poslooplab\endcsname{poslooplab.pdf}
+\inputproblem{Lead Controller}{002-Lead-Controller}{Lead-Controller.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:2_003HW_7Sol_4\endcsname{2_003HW_7Sol_4.pdf}
+\inputproblem{Third Order}{003-Third-Order}{Third-Order.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:error\endcsname{error.pdf}
+\expandafter\def\csname pmfig:error_solution\endcsname{error_solution.pdf}
+\inputproblem{Error Constants}{004-Error-Constants}{Error-Constants.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:systype\endcsname{systype.pdf}
+\expandafter\def\csname pmfig:systype_sol1\endcsname{systype_sol1.pdf}
+\expandafter\def\csname pmfig:systype_sol2\endcsname{systype_sol2.pdf}
+\expandafter\def\csname pmfig:systype_sol3\endcsname{systype_sol3.pdf}
+\expandafter\def\csname pmfig:systype_sol4\endcsname{systype_sol4.pdf}
+\expandafter\def\csname pmfig:systype_sol5\endcsname{systype_sol5.pdf}
+\inputproblem{System Type}{005-System-Type}{System-Type.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:sol_unity\endcsname{sol_unity.pdf}
+\expandafter\def\csname pmfig:sol_unity2\endcsname{sol_unity2.pdf}
+\expandafter\def\csname pmfig:unityblock\endcsname{unityblock.pdf}
+\inputproblem{Unity Feedback}{006-Unity-Feedback}{Unity-Feedback.tex}
+\endgroup\newpage
+\begingroup
+\inputproblem{P and PI Controllers}{007-P-and-PI}{P-and-PI.tex}
+\endgroup\newpage
+\topic{Motors and Transformers}{14-Motors-and-Transformers}
+\begingroup
+\expandafter\def\csname pmfig:2_003HW_7Sol_3\endcsname{2_003HW_7Sol_3.pdf}
+\expandafter\def\csname pmfig:Locked-LoadFig\endcsname{Locked-LoadFig.pdf}
+\inputproblem{Locked Load}{001-Locked-Load}{Locked-Load.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:fbd\endcsname{fbd.pdf}
+\expandafter\def\csname pmfig:motor\endcsname{motor.pdf}
+\inputproblem{Motoring with a Capacitor}{002-Motoring-with-a-Capacitor}{Motoring-with-a-Capacitor.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:Leadscrew\endcsname{Leadscrew.pdf}
+\inputproblem{Leadscrew with Translating Stage}{003-Stage-Leadscrew}{Stage-Leadscrew.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:fig1\endcsname{fig1.pdf}
+\expandafter\def\csname pmfig:pulleyfbd\endcsname{pulleyfbd.pdf}
+\inputproblem{Mass Pulley System}{004-mass-and-pulley}{mass-and-pulley.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:dcmotor1\endcsname{dcmotor1.pdf}
+\expandafter\def\csname pmfig:dcmotor2\endcsname{dcmotor2.pdf}
+\inputproblem{DC Motors}{005-DC-Motors}{DC-Motors.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:geartrain1\endcsname{geartrain1.pdf}
+\expandafter\def\csname pmfig:geartrain2\endcsname{geartrain2.pdf}
+\expandafter\def\csname pmfig:geartrain3\endcsname{geartrain3.pdf}
+\inputproblem{Gear Train}{006-Gear-Train}{Gear-Train.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:nitfig1\endcsname{nitfig1.pdf}
+\expandafter\def\csname pmfig:nitfig2\endcsname{nitfig2.pdf}
+\expandafter\def\csname pmfig:transfig1\endcsname{transfig1.pdf}
+\inputproblem{Non-Ideal Transformer}{007-Non-Ideal-Transformer}{Non-Ideal-Transformer.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:cantileveredmass\endcsname{cantileveredmass.pdf}
+\expandafter\def\csname pmfig:cart\endcsname{cart.pdf}
+\expandafter\def\csname pmfig:p1a\endcsname{p1a.pdf}
+\expandafter\def\csname pmfig:p1b\endcsname{p1b.pdf}
+\expandafter\def\csname pmfig:p1c\endcsname{p1c.pdf}
+\expandafter\def\csname pmfig:pulleysys\endcsname{pulleysys.pdf}
+\inputproblem{Equivalent Mass and Inertia}{008-equivalent-mass-and-inertia2}{equivalent-mass-and-inertia2.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:gearinertia\endcsname{gearinertia.pdf}
+\inputproblem{Inertia in Geartrain}{009-inertiagear}{inertiagear.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:motorload\endcsname{motorload.pdf}
+\inputproblem{Motor Driving Inertia Through Gear Train}{010-motordrivenload}{motordrivenload.tex}
+\endgroup\newpage
+\topic{MATLAB and Simulink}{15-MATLAB-and-Simulink}
+\begingroup
+\expandafter\def\csname pmfig:graph1\endcsname{graph1.pdf}
+\expandafter\def\csname pmfig:graph2\endcsname{graph2.pdf}
+\expandafter\def\csname pmfig:graph3\endcsname{graph3.pdf}
+\inputproblem{Matlab Spirograph}{001-Spirograph}{Spirograph.tex}
+\inputscript{spirograph.m}{001-Spirograph}{15-MATLAB-and-Simulink/001-Spirograph/spirograph.m}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:matlabplot_soln1\endcsname{matlabplot_soln1.pdf}
+\expandafter\def\csname pmfig:matlabplot_soln2\endcsname{matlabplot_soln2.pdf}
+\inputproblem{MATLAB Plotting}{002-Matlab-Plotting}{Matlab-Plotting.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:sim_intro\endcsname{sim_intro.pdf}
+\expandafter\def\csname pmfig:sim_intro2\endcsname{sim_intro2.pdf}
+\inputproblem{Simulink Introduction}{003-Simulink-Introduction}{Simulink-Introduction.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:fig1_wacky_sol\endcsname{fig1_wacky_sol.pdf}
+\expandafter\def\csname pmfig:fig2_wacky_sol\endcsname{fig2_wacky_sol.pdf}
+\expandafter\def\csname pmfig:fig3_wacky_sol\endcsname{fig3_wacky_sol.pdf}
+\inputproblem{Wackygraph}{004-Wackygraph}{Wackygraph.tex}
+\endgroup\newpage
+\topic{Case Studies}{16-Case-Studies}
+\begingroup
+\inputproblem{CD Player 1}{001-CD-Player-1}{CD-Player-1.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:2_003HW_7Sol_2\endcsname{2_003HW_7Sol_2.pdf}
+\inputproblem{CD Player 2}{002-CD-Player-2}{CD-Player-2.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:2_003HW_8Sol_3_M\endcsname{2_003HW_8Sol_3_M.pdf}
+\expandafter\def\csname pmfig:2_003HW_8Sol_3_p\endcsname{2_003HW_8Sol_3_p.pdf}
+\inputproblem{CD Player 3}{003-CD-Player-3}{CD-Player-3.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:pinewood-derbyfig\endcsname{Pinewood-DerbyFig.pdf}
+\inputproblem{Pinewood Derby 1}{004-Pinewood-Derby-1}{Pinewood-Derby-1.tex}
+\endgroup\newpage
+\begingroup
+\inputproblem{Pinewood Derby 2}{005-Pinewood-Derby-2}{Pinewood-Derby-2.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:2_003HW_1_4\endcsname{2_003HW_1_4.pdf}
+\expandafter\def\csname pmfig:2_003HW_1_4a\endcsname{2_003HW_1_4a.pdf}
+\inputproblem{Pinewood Derby 3}{006-Pinewood-Derby-3}{Pinewood-Derby-3.tex}
+\inputscript{car.m}{006-Pinewood-Derby-3}{16-Case-Studies/006-Pinewood-Derby-3/car.m}
+\inputscript{carvisc.m}{006-Pinewood-Derby-3}{16-Case-Studies/006-Pinewood-Derby-3/carvisc.m}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:2_003HW_2_1a\endcsname{2_003HW_2_1a.pdf}
+\inputproblem{Pinewood Derby 4}{007-Pinewood-Derby-4}{Pinewood-Derby-4.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:2_003HW-2-2d_1\endcsname{2_003HW-2-2d_1.pdf}
+\expandafter\def\csname pmfig:2_003HW_2_2d_2\endcsname{2_003HW_2_2d_2.pdf}
+\inputproblem{Pinewood Derby 5}{008-Pinewood-Derby-5}{Pinewood-Derby-5.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:2_003HW_9Sol_1\endcsname{2_003HW_9Sol_1.pdf}
+\expandafter\def\csname pmfig:2_003HW_9Sol_1_2\endcsname{2_003HW_9Sol_1_2.pdf}
+\expandafter\def\csname pmfig:2_003HW_9Sol_1_3\endcsname{2_003HW_9Sol_1_3.pdf}
+\inputproblem{Engine Block Vibration 1}{009-Engine-Block-Vibration-1}{Engine-Block-Vibration-1.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:2_003HW_9Sol_2_1\endcsname{2_003HW_9Sol_2_1.pdf}
+\expandafter\def\csname pmfig:2_003HW_9Sol_2_2\endcsname{2_003HW_9Sol_2_2.pdf}
+\inputproblem{Engine Block Vibration 2}{010-Engine-Block-Vibration-2}{Engine-Block-Vibration-2.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:2_003HW_9Sol_3_1\endcsname{2_003HW_9Sol_3_1.pdf}
+\expandafter\def\csname pmfig:2_003HW_9Sol_3_2\endcsname{2_003HW_9Sol_3_2.pdf}
+\expandafter\def\csname pmfig:2_003HW_9Sol_3_3\endcsname{2_003HW_9Sol_3_3.pdf}
+\inputproblem{Engine Block Vibration 3}{011-Engine-Block-Vibration-3}{Engine-Block-Vibration-3.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:Plate-On-SpringsFig\endcsname{Plate-On-SpringsFig.pdf}
+\inputproblem{Plate On Springs 1}{012-Plate-On-Springs-1}{Plate-On-Springs-1.tex}
+\endgroup\newpage
+\begingroup
+\inputproblem{Plate On Springs 2}{013-Plate-On-Springs-2}{Plate-On-Springs-2.tex}
+\endgroup\newpage
+\begingroup
+\inputproblem{Mousetrap Dynamics 1}{014-Mousetrap-1}{Mousetrap-1.tex}
+\endgroup\newpage
+\begingroup
+\inputproblem{Mousetrap Dynamics 2}{015-Mousetrap-2}{Mousetrap-2.tex}
+\endgroup\newpage
+\begingroup
+\inputproblem{Mousetrap Dynamics 3}{016-Mousetrap-3}{Mousetrap-3.tex}
+\endgroup\newpage
+\begingroup
+\inputproblem{Mousetrap Dynamics 4}{017-Mousetrap-4}{Mousetrap-4.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:elevatorplot1\endcsname{elevatorplot1.pdf}
+\expandafter\def\csname pmfig:elevatorplot2\endcsname{elevatorplot2.pdf}
+\expandafter\def\csname pmfig:elevatorplot3\endcsname{elevatorplot3.pdf}
+\inputproblem{Hydraulic Elevator Design}{018-Hydraulic-Elevator}{Hydraulic-Elevator.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:servo\endcsname{servo.pdf}
+\inputproblem{Servo Position Control}{019-Servo-Position-Control}{Servo-Position-Control.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:servo_freq\endcsname{servo_freq.pdf}
+\inputproblem{Servo Frequency Compensation}{020-Servo-Frequency-Compensation}{Servo-Frequency-Compensation.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:servo_4\endcsname{servo_4.pdf}
+\inputproblem{Servo Torque Disturbance}{021-Servo-Torque-Disturbance}{Servo-Torque-Disturbance.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:2_003HW_3_1a1\endcsname{2_003HW_3_1a1.pdf}
+\expandafter\def\csname pmfig:2_003HW_3_1a2\endcsname{2_003HW_3_1a2.pdf}
+\expandafter\def\csname pmfig:2_003HW_3_1b1\endcsname{2_003HW_3_1b1.pdf}
+\expandafter\def\csname pmfig:2_003HW_3_1b2\endcsname{2_003HW_3_1b2.pdf}
+\expandafter\def\csname pmfig:2_003HW_3_1c\endcsname{2_003HW_3_1c.pdf}
+\expandafter\def\csname pmfig:Plate-On-Springs-DampedFig\endcsname{Plate-On-Springs-DampedFig.pdf}
+\expandafter\def\csname pmfig:Plate-On-Springs-DampedFiga1\endcsname{Plate-On-Springs-DampedFiga1.pdf}
+\expandafter\def\csname pmfig:Plate-On-Springs-DampedFiga2\endcsname{Plate-On-Springs-DampedFiga2.pdf}
+\expandafter\def\csname pmfig:Plate-On-Springs-DampedFigb1\endcsname{Plate-On-Springs-DampedFigb1.pdf}
+\expandafter\def\csname pmfig:Plate-On-Springs-DampedFigb2\endcsname{Plate-On-Springs-DampedFigb2.pdf}
+\expandafter\def\csname pmfig:Plate-On-Springs-DampedFigc\endcsname{Plate-On-Springs-DampedFigc.pdf}
+\inputproblem{Plate On Springs Damped 1}{022-Plate-On-Springs-Damped-1}{Plate-On-Springs-Damped-1.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:2_003HW_3_2a\endcsname{2_003HW_3_2a.pdf}
+\expandafter\def\csname pmfig:2_003HW_3_2b\endcsname{2_003HW_3_2b.pdf}
+\expandafter\def\csname pmfig:2_003HW_3_2c\endcsname{2_003HW_3_2c.pdf}
+\inputproblem{Plate On Springs Damped 2}{023-Plate-On-Springs-Damped-2}{Plate-On-Springs-Damped-2.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:2_003HW_3_3\endcsname{2_003HW_3_3.pdf}
+\inputproblem{Plate On Springs Damped 3}{024-Plate-On-Springs-Damped-3}{Plate-On-Springs-Damped-3.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:Plate-On-Springs-Damped-4Fig\endcsname{Plate-On-Springs-Damped-4Fig.pdf}
+\inputproblem{Plate On Springs Damped 4}{025-Plate-On-Springs-Damped-4}{Plate-On-Springs-Damped-4.tex}
+\endgroup\newpage
+\begingroup
+\inputproblem{Plate On Springs Damped 5}{026-Plate-On-Springs-Damped-5}{Plate-On-Springs-Damped-5.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:2_003HW_5Sol_3_1\endcsname{2_003HW_5Sol_3_1.pdf}
+\expandafter\def\csname pmfig:2_003HW_5Sol_3_2\endcsname{2_003HW_5Sol_3_2.pdf}
+\expandafter\def\csname pmfig:2_003HW_5Sol_3_3\endcsname{2_003HW_5Sol_3_3.pdf}
+\inputproblem{Plate On Springs Damped 6}{027-Plate-On-Springs-Damped-6}{Plate-On-Springs-Damped-6.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:shipping-cratefig\endcsname{Shipping-CrateFig.pdf}
+\inputproblem{Shipping Crate 1}{028-Shipping-Crate-1}{Shipping-Crate-1.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:2_003HW_5Sol_1\endcsname{2_003HW_5Sol_1.pdf}
+\inputproblem{Shipping Crate 2}{029-Shipping-Crate-2}{Shipping-Crate-2.tex}
+\endgroup\newpage
+\topic{Quiz Problems}{17-Quiz-Problems}
+\begingroup
+\expandafter\def\csname pmfig:block1\endcsname{block1.pdf}
+\expandafter\def\csname pmfig:block2\endcsname{block2.pdf}
+\inputproblem{Fun with Block Diagrams}{001-Block-Diagrams}{Block-Diagrams.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:cart\endcsname{cart.pdf}
+\inputproblem{Complex Translation}{002-Complex-Translation}{Complex-Translation.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:model\endcsname{model.pdf}
+\expandafter\def\csname pmfig:step\endcsname{step.pdf}
+\inputproblem{Cylinder Step Response}{003-Cylinder-Step}{Cylinder-Step.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:bode\endcsname{bode.pdf}
+\expandafter\def\csname pmfig:model\endcsname{model.pdf}
+\inputproblem{JKC Frequency Response 1}{004-JKC-Frequency-Response}{JKC-Frequency-Response.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:sys\endcsname{sys.pdf}
+\inputproblem{Mass Spring Damper Dynamics}{005-Mass-Spring-Damper-Dynamics}{Mass-Spring-Damper-Dynamics.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:bode\endcsname{bode.pdf}
+\expandafter\def\csname pmfig:opamp\endcsname{opamp.pdf}
+\expandafter\def\csname pmfig:pole\endcsname{pole.pdf}
+\inputproblem{Op-Amp Analysis}{006-Op-Amp-Analysis}{Op-Amp-Analysis.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:RLCfig1\endcsname{RLCfig1.pdf}
+\expandafter\def\csname pmfig:RLCfig2\endcsname{RLCfig2.pdf}
+\expandafter\def\csname pmfig:bode\endcsname{bode.pdf}
+\expandafter\def\csname pmfig:step\endcsname{step.pdf}
+\inputproblem{RLC Circuit Analysis}{007-RLC-Circuit-Analysis}{RLC-Circuit-Analysis.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:boat\endcsname{boat.pdf}
+\inputproblem{Sailing for Engineers}{008-Sailing-For-Engineers}{Sailing-for-engineers.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:stepfig\endcsname{stepfig.pdf}
+\inputproblem{Second Order Step Response}{009-Second-Order-Step}{second-order-step.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:sys\endcsname{sys.pdf}
+\inputproblem{Spring Damper Dynamics}{010-Spring-Damper-Dynamics}{Spring-Damper-Dynamics.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:block\endcsname{block.pdf}
+\expandafter\def\csname pmfig:circuit\endcsname{circuit.pdf}
+\inputproblem{Derive Blocks for Op-amp Circuit}{011-Blocks-for-op-amp-circuit}{Blocks-for-op-amp-circuit.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:barrier\endcsname{barrier.pdf}
+\inputproblem{Automobile Fender Spring/Damper System}{012-Car-Fender-Protection}{Car-Fender-Protection.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:rotaryflywheel\endcsname{rotaryflywheel.pdf}
+\inputproblem{Cu Flywheel with Eddy Current Damper}{013-Cu-Flywheel-with-Eddy-Current-Damper}{Cu-Flywheel-with-Eddy-Current-Damper.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:parallelRC\endcsname{parallelRC.pdf}
+\inputproblem{Current Driven RC Circuit}{014-Current-Driven-RC-Circuit}{Current-Driven-RC-Circuit.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:Massandspring\endcsname{Massandspring.pdf}
+\inputproblem{Driven Mass Spring System}{015-Driven-Mass-Spring-System}{Driven-Mass-Spring-System.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:pulleyweight\endcsname{pulleyweight.pdf}
+\inputproblem{Flywheel Driven by Hanging Mass}{016-Flywheel-Driven-by-Hanging-Mass}{Flywheel-Driven-by-Hanging-Mass.tex}
+\endgroup\newpage
+\begingroup
+\inputproblem{Homogeneous Second Order DE}{017-Homogeneous-2nd-Order-DE}{Homogeneous-2nd-Order-DE.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:PZMAPFinal\endcsname{PZMAPFinal.pdf}
+\expandafter\def\csname pmfig:STEPFinal\endcsname{STEPFinal.pdf}
+\inputproblem{Match Pole/Zero Plots with Step Response}{018-Match-Pole-Zero-with-Step}{Match-Pole-Zero-with-Step.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:opampblock\endcsname{opampblock.pdf}
+\expandafter\def\csname pmfig:opamploop\endcsname{opamploop.pdf}
+\inputproblem{Opamp Block Transfer Functions}{019-Opamp-Block-Transfer-Functions}{Opamp-Block-Transfer-Functions.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:Final_mr2\endcsname{Final_mr2.pdf}
+\inputproblem{Piston with 2nd Order Translation}{020-Piston-with-2nd-Order-Translation}{Piston-with-2nd-Order-Translation.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:Pole-Zero-Bode-Matching\endcsname{Pole-Zero-Bode-Matching.pdf}
+\expandafter\def\csname pmfig:Polezerobode2\endcsname{Polezerobode2.pdf}
+\inputproblem{Pole Zero Bode Matching}{021-Pole-Zero-Bode-Matching}{Pole-Zero-Bode-Matching.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:PowerDevice\endcsname{Powerdevice.pdf}
+\inputproblem{Power Semiconductor Thermal Problem}{022-Power-Semiconductor-Thermal-Problem}{Power-Semiconductor-Thermal-Problem.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:bodeplothoist2\endcsname{bodeplothoist2.pdf}
+\expandafter\def\csname pmfig:caphoist\endcsname{caphoist.pdf}
+\inputproblem{Submersible Capsule Hoist System}{023-Submersible-Hoist-System}{Submersible-Hoist-System.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:quiz3bode\endcsname{quiz3bode.pdf}
+\inputproblem{Transfer Function from Pole Zero Plot}{024-Transfer-Function-from-Pole-Zero-Plot}{Transfer-Function-from-Pole-Zero-Plot.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:controlplot\endcsname{controlplot.pdf}
+\expandafter\def\csname pmfig:vaccinecooler\endcsname{vaccinecooler.pdf}
+\inputproblem{Vaccine Cooler}{025-Vaccine-cooler}{Vaccine-Cooler.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:RandparallelRC\endcsname{RandparallelRC.pdf}
+\expandafter\def\csname pmfig:waveform\endcsname{waveform.pdf}
+\inputproblem{Voltage Driven RRC Circuit}{026-Voltage-Driven-RRC-Circuit}{Voltage-Driven-RRC-Circuit.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:mechsys\endcsname{mechsys.pdf}
+\inputproblem{Linear Mechanical System with Position Input}{027-Linear-Mech-Pos-Source}{Linear-Mech-Pos-Source.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:fluid\endcsname{fluid.pdf}
+\expandafter\def\csname pmfig:height2\endcsname{height2.pdf}
+\inputproblem{Tank with Pump Inlet Lower than Outlet}{028-Nonlinear-Fluid-Response}{Nonlinear-Fluid-Response.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:chip\endcsname{chip.pdf}
+\inputproblem{Thermal Power Chip Analysis}{029-Thermal-Power-Chip-Analysis}{Thermal-Power-Chip-Analysis.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:circuit2\endcsname{circuit2.pdf}
+\inputproblem{Current Divider in Simple Network}{030-current-divider}{current-divider.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:circuit1\endcsname{circuit1.pdf}
+\inputproblem{Voltage and Current Source Driving network}{031-current-voltage-network}{current-voltage-network.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:torque_speed\endcsname{torque_speed.pdf}
+\inputproblem{Rotary Motor with Damper}{032-motorwithdamper}{motorwithdamper.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:robot_arm\endcsname{robot_arm.pdf}
+\inputproblem{Patient Rehabilitation}{033-patient-therapy}{patient-therapy.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:delay\endcsname{delay.pdf}
+\inputproblem{Delay Transfer Function}{034-delay-transfer-function}{delay-transfer-function.tex}
+\endgroup\newpage
+\begingroup
+\inputproblem{Laplace and Complex Numbers}{035-laplace-and-complex}{laplace-and-complex.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:mech_sys\endcsname{mech_sys.pdf}
+\expandafter\def\csname pmfig:spec_sys\endcsname{spec_sys.pdf}
+\inputproblem{Mechanical Stiffness}{036-mechanical-stiffness}{mechanical-stiffness.tex}
+\endgroup\newpage
+\topic{Math Techniques}{18-Math-Techniques}
+\begingroup
+\inputproblem{Complex Expression Reduction}{001-complex-expression-reduction}{complex-expression-reduction.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:hw1_soln1\endcsname{hw1_soln1.pdf}
+\inputproblem{Complex Expressions}{002-Complex-Expressions}{complex-expressions.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:matrix_soln3\endcsname{matrix_soln3.pdf}
+\inputproblem{Matrix Operation Practice}{003-Matrix-Operation-Practice}{Matrix-Operation-Practice.tex}
+\endgroup\newpage
+\topic{Recitation Problems}{19-Recitation-Problems}
+\begingroup
+\expandafter\def\csname pmfig:figR1\endcsname{figR1.pdf}
+\inputproblem{Recitation 1 Problem}{001-R1}{R1.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:figR2\endcsname{figR2.pdf}
+\expandafter\def\csname pmfig:figR2s-1\endcsname{figR2s-1.pdf}
+\expandafter\def\csname pmfig:figR2s-2\endcsname{figR2s-2.pdf}
+\expandafter\def\csname pmfig:figR2s-3\endcsname{figR2s-3.pdf}
+\expandafter\def\csname pmfig:figR2s-4\endcsname{figR2s-4.pdf}
+\expandafter\def\csname pmfig:figR2s-5\endcsname{figR2s-5.pdf}
+\expandafter\def\csname pmfig:figR2s-6\endcsname{figR2s-6.pdf}
+\expandafter\def\csname pmfig:figR2s-7\endcsname{figR2s-7.pdf}
+\expandafter\def\csname pmfig:figR2s-8\endcsname{figR2s-8.pdf}
+\inputproblem{Recitation 2 Problem}{002-R2}{R2.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:figR3\endcsname{figR3.pdf}
+\expandafter\def\csname pmfig:figR3s\endcsname{figR3s.pdf}
+\inputproblem{Recitation 3 Problem}{003-R3}{R3.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:figR4\endcsname{figR4.pdf}
+\inputproblem{Recitation 4 Problem}{004-R4}{R4.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:figR5\endcsname{figR5.pdf}
+\expandafter\def\csname pmfig:figR5s\endcsname{figR5s.pdf}
+\inputproblem{Recitation 5 Problem}{005-R5}{R5.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:figR6\endcsname{figR6.pdf}
+\expandafter\def\csname pmfig:figR6s\endcsname{figR6s.pdf}
+\inputproblem{Recitation 6 Problem}{006-R6}{R6.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:figR7\endcsname{figR7.pdf}
+\inputproblem{Recitation 7 Problem}{007-R7}{R7.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:figR8\endcsname{figR8.pdf}
+\inputproblem{Recitation 8 Problem}{008-R8}{R8.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:figR9\endcsname{figR9.pdf}
+\inputproblem{Recitation 9 Problem}{009-R9}{R9.tex}
+\endgroup\newpage
+\begingroup
+\inputproblem{Recitation 10 Problem}{010-R10}{R10.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:figR10A\endcsname{figR10A.pdf}
+\expandafter\def\csname pmfig:figR10A-1\endcsname{figR10A-1.pdf}
+\expandafter\def\csname pmfig:figR10A-2\endcsname{figR10A-2.pdf}
+\expandafter\def\csname pmfig:figR10A-3\endcsname{figR10A-3.pdf}
+\inputproblem{Recitation 10A Problem}{011-R10A}{R10A.tex}
+\endgroup\newpage
+\begingroup
+\inputproblem{Recitation 11 Problem}{012-R11}{R11.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:fig-R12\endcsname{fig-R12.pdf}
+\inputproblem{Recitation 12 Problem}{013-R12}{R12.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:fig-R13\endcsname{fig-R13.pdf}
+\inputproblem{Recitation 13 Problem}{014-R13}{R13.tex}
+\endgroup\newpage
+\topic{Recitation Quizzes}{20-Recitation-Quizzes}
+\begingroup
+\expandafter\def\csname pmfig:figR1Q\endcsname{figR1Q.pdf}
+\inputproblem{Recitation 1 Quiz}{001-R1Q}{R1Q.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:figR2Q\endcsname{figR2Q.pdf}
+\expandafter\def\csname pmfig:figR2Qs\endcsname{figR2Qs.pdf}
+\inputproblem{Recitation 2 Quiz}{002-R2Q}{R2Q.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:figR3Q\endcsname{figR3Q.pdf}
+\expandafter\def\csname pmfig:figR3Qs\endcsname{figR3Qs.pdf}
+\inputproblem{Recitation 3 Quiz}{003-R3Q}{R3Q.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:figR4Q\endcsname{figR4Q.pdf}
+\expandafter\def\csname pmfig:figR4Qs\endcsname{figR4Qs.pdf}
+\inputproblem{Recitation 4 Quiz}{004-R4Q}{R4Q.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:figR5Q\endcsname{figR5Q.pdf}
+\expandafter\def\csname pmfig:figR5Qs\endcsname{figR5Qs.pdf}
+\inputproblem{Recitation 5 Quiz}{005-R5Q}{R5Q.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:figR6Q\endcsname{figR6Q.pdf}
+\inputproblem{Recitation 6 Quiz}{006-R6Q}{R6Q.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:figR7Q\endcsname{figR7Q.pdf}
+\inputproblem{Recitation 7 Quiz}{007-R7Q}{R7Q.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:figR8Q\endcsname{figR8Q.pdf}
+\inputproblem{Recitation 8 Quiz}{008-R8Q}{R8Q.tex}
+\endgroup\newpage
+\begingroup
+\inputproblem{Recitation 9 Quiz}{009-R9Q}{R9Q.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:figR10Q\endcsname{figR10Q.pdf}
+\inputproblem{Recitation 10 Quiz}{010-R10Q}{R10Q.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:figR10AQ\endcsname{figR10AQ.pdf}
+\inputproblem{Recitation 10A Quiz}{011-R10AQ}{R10AQ.tex}
+\endgroup\newpage
+\begingroup
+\inputproblem{Recitation 11 Quiz}{012-R11Q}{R11Q.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:fig-R12Q-1\endcsname{fig-R12Q-1.pdf}
+\expandafter\def\csname pmfig:fig-R12Q-2\endcsname{fig-R12Q-2.pdf}
+\inputproblem{Recitation 12}{013-R12Q}{R12Q.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:fig-R13Q\endcsname{fig-R13Q.pdf}
+\inputproblem{Recitation 12}{014-R13Q}{R13Q.tex}
+\endgroup\newpage
+\chapter{Solutions}
+\topic{1st Order Systems}{01-1st-Order-Systems}
+\begingroup
+\expandafter\def\csname pmfig:Amp-Time\endcsname{Amp-Time.pdf}
+\inputnosolution{First Order Time Constant}{001-First-Order}
+\endgroup\newpage
+\begingroup
+\inputsolution{Rise and Settling Times}{002-Rise-Settle}{Rise-Settle-Solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:pset1_sol_1\endcsname{pset1_sol_1.pdf}
+\expandafter\def\csname pmfig:pset1_sol_2\endcsname{pset1_sol_2.pdf}
+\inputsolution{First Order System Response}{003-First-order-system-response}{First-order-system-response-solution.tex}
+\endgroup\newpage
+\topic{2nd Order Systems}{02-2nd-Order-Systems}
+\begingroup
+\expandafter\def\csname pmfig:2sys_sol1\endcsname{2sys_sol1.pdf}
+\expandafter\def\csname pmfig:2sys_sol2\endcsname{2sys_sol2.pdf}
+\expandafter\def\csname pmfig:2sys_sol3\endcsname{2sys_sol3.pdf}
+\expandafter\def\csname pmfig:2sys_sol4\endcsname{2sys_sol4.pdf}
+\expandafter\def\csname pmfig:2sys_sol5\endcsname{2sys_sol5.pdf}
+\expandafter\def\csname pmfig:2sys_sol6\endcsname{2sys_sol6.pdf}
+\inputsolution{Second-Order System Response}{001-Second-order-system-response}{Second-order-system-response-solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:Settling\endcsname{Settling.pdf}
+\expandafter\def\csname pmfig:Zoomed\endcsname{Zoomed.pdf}
+\inputsolution{Second Order Responses}{002-Second-Order}{second-order-solution.tex}
+\endgroup\newpage
+\begingroup
+\inputnosolution{Second Order Derivation}{003-Second-Order-Derivation}
+\endgroup\newpage
+\begingroup
+\inputnosolution{Second Order Derivation Continued}{004-Second-Order-Derivation-2}
+\endgroup\newpage
+\topic{Higher Order Systems}{03-Higher-Order-Systems}
+\begingroup
+\inputnosolution{Structure of Higher Order System Solutions}{001-structure-higher}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:pset_2_p1_case1_1\endcsname{pset_2_p1_case1_1.pdf}
+\expandafter\def\csname pmfig:pset_2_p1_case1_xi\endcsname{pset_2_p1_case1_xi.pdf}
+\expandafter\def\csname pmfig:pset_2_p1_case2_1\endcsname{pset_2_p1_case2_1.pdf}
+\expandafter\def\csname pmfig:pset_2_p1_case2_xi\endcsname{pset_2_p1_case2_xi.pdf}
+\expandafter\def\csname pmfig:pset_2_p1_case3_1\endcsname{pset_2_p1_case3_1.pdf}
+\expandafter\def\csname pmfig:pset_2_p1_case3_xi\endcsname{pset_2_p1_case3_xi.pdf}
+\inputsolution{Structure of Higher Order System Solutions}{002-structure-higher}{structure-higher-solution.tex}
+\inputscript{structurehighersol.m}{002-structure-higher}{03-Higher-Order-Systems/002-structure-higher/structurehighersol.m}
+\endgroup\newpage
+\topic{Mechanical Systems}{04-Mechanical-Systems}
+\begingroup
+\expandafter\def\csname pmfig:2_003HW_6Sol_1\endcsname{2_003HW_6Sol_1.pdf}
+\expandafter\def\csname pmfig:balloonfig\endcsname{BalloonFig.pdf}
+\inputsolution{Balloon}{001-Balloon}{Balloon-Solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:2_003HW_4Sol_3\endcsname{2_003HW_4Sol_3.pdf}
+\inputsolution{Bungee Jumper}{002-Bungee-Jumper}{Bungee-Jumper-Solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:Elevator-ModelFig\endcsname{Elevator-ModelFig.pdf}
+\inputsolution{Elevator Model}{003-Elevator-Model}{Elevator-Model-Solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:hoist\endcsname{hoist.pdf}
+\inputnosolution{Hoisting for Engineers}{004-Hoisting-for-Engineers}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:2_003HW_6Sol_2_1\endcsname{2_003HW_6Sol_2_1.pdf}
+\expandafter\def\csname pmfig:2_003HW_6Sol_2_2\endcsname{2_003HW_6Sol_2_2.pdf}
+\expandafter\def\csname pmfig:2_003HW_6Sol_2_3\endcsname{2_003HW_6Sol_2_3.pdf}
+\expandafter\def\csname pmfig:Blocked-SpringsFig\endcsname{Blocked-SpringsFig.pdf}
+\inputsolution{Blocked Springs}{005-Blocked-Springs}{Blocked-Springs-Solution.tex}
+\inputscript{Eqblockedspringssol.m}{005-Blocked-Springs}{04-Mechanical-Systems/005-Blocked-Springs/Eqblockedspringssol.m}
+\inputscript{blockedspringssol.m}{005-Blocked-Springs}{04-Mechanical-Systems/005-Blocked-Springs/blockedspringssol.m}
+\endgroup\newpage
+\begingroup
+\inputnosolution{Engine Vibration}{006-Engine-Vibration}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:2_003HW_5Sol_2\endcsname{2_003HW_5Sol_2.pdf}
+\expandafter\def\csname pmfig:Garage-DoorFig\endcsname{Garage-DoorFig.pdf}
+\expandafter\def\csname pmfig:Garage-DoorFig2\endcsname{Garage-DoorFig2.pdf}
+\inputsolution{Garage Door}{007-Garage-Door}{Garage-Door-Solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:2_003HW_8Sol_2_M\endcsname{2_003HW_8Sol_2_M.pdf}
+\expandafter\def\csname pmfig:2_003HW_8Sol_2_p\endcsname{2_003HW_8Sol_2_p.pdf}
+\expandafter\def\csname pmfig:Rotating-DampedFig\endcsname{Rotating-DampedFig.pdf}
+\inputsolution{Rotating Damped}{008-Rotating-Damped}{Rotating-Damped-Solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:Car-Suspension\endcsname{Car-Suspension.pdf}
+\expandafter\def\csname pmfig:car1\endcsname{car1.pdf}
+\inputsolution{Car Suspension 1}{009-Car-Suspension-1}{Car-Suspension-1-solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:disk_drive\endcsname{disk_drive.pdf}
+\expandafter\def\csname pmfig:disk_drive_d\endcsname{disk_drive_d.pdf}
+\expandafter\def\csname pmfig:disk_drive_e\endcsname{disk_drive_e.pdf}
+\expandafter\def\csname pmfig:disk_drive_f1\endcsname{disk_drive_f1.pdf}
+\inputsolution{Disk Drive}{010-disk-drive}{disk-drive-solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:2_003HW_6Sol_3_2\endcsname{2_003HW_6Sol_3_2.pdf}
+\expandafter\def\csname pmfig:2_003HW_6Sol_3_3\endcsname{2_003HW_6Sol_3_3.pdf}
+\expandafter\def\csname pmfig:2_003HW_6Sol_3_4\endcsname{2_003HW_6Sol_3_4.pdf}
+\expandafter\def\csname pmfig:CrashworthinessFig\endcsname{CrashworthinessFig.pdf}
+\inputsolution{Crashworthiness}{011-Crashworthiness}{Crashworthiness-Solution.tex}
+\inputscript{Eqcrashworthinesssol.m}{011-Crashworthiness}{04-Mechanical-Systems/011-Crashworthiness/Eqcrashworthinesssol.m}
+\inputscript{crashworthinesssol.m}{011-Crashworthiness}{04-Mechanical-Systems/011-Crashworthiness/crashworthinesssol.m}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:nonlinear_rot\endcsname{nonlinear_rot.pdf}
+\inputnosolution{Nonlinear Rotational System}{012-Nonlinear-Rotational-System}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:ddefig\endcsname{ddefig.pdf}
+\expandafter\def\csname pmfig:rotate\endcsname{rotate.pdf}
+\expandafter\def\csname pmfig:rotatefbd\endcsname{rotatefbd.pdf}
+\expandafter\def\csname pmfig:trans\endcsname{trans.pdf}
+\expandafter\def\csname pmfig:transfbd\endcsname{transfbd.pdf}
+\inputsolution{Developing Differential Equations}{013-developing-diffeq}{developing-diffeq-solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:bode\endcsname{bode.pdf}
+\expandafter\def\csname pmfig:mksys\endcsname{mksys.pdf}
+\inputsolution{Mass Spring System Frequency Response}{014-MK-Freq-Response}{MK-Freq-Response-Solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:spring-mass-damper\endcsname{spring-mass-damper.pdf}
+\inputnosolution{Modeling Practice}{015-Modeling}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:springmasslink\endcsname{springmasslink.pdf}
+\inputnosolution{Small Motion Transfer Function}{016-Small-Motion}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:bode\endcsname{bode.pdf}
+\expandafter\def\csname pmfig:mkbsys\endcsname{mkbsys.pdf}
+\inputsolution{Mass Spring Damper System Frequency Response 1}{017-MKB-Freq-Response}{MKB-Freq-Response-Solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:bode\endcsname{bode.pdf}
+\expandafter\def\csname pmfig:bode2\endcsname{bode2.pdf}
+\expandafter\def\csname pmfig:mkb2sys\endcsname{mkb2sys.pdf}
+\expandafter\def\csname pmfig:pz1\endcsname{pz1.pdf}
+\expandafter\def\csname pmfig:pz2\endcsname{pz2.pdf}
+\inputsolution{Mass Spring Damper System Frequency Response 2}{018-MKB2-Freq-Response}{MKB2-Freq-Response-Solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:2_003HW_9Sol_4_1\endcsname{2_003HW_9Sol_4_1.pdf}
+\inputsolution{Propeller Shaft Vibration}{019-Propeller-Shaft-Vibration}{Propeller-Shaft-Vibration-Solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:p2\endcsname{p2.pdf}
+\expandafter\def\csname pmfig:packaging\endcsname{packaging.pdf}
+\inputsolution{Safe Packaging}{020-safe-packaging}{safe-packaging-solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:2_003HW_8Sol_1_M\endcsname{2_003HW_8Sol_1_M.pdf}
+\expandafter\def\csname pmfig:2_003HW_8Sol_1_p\endcsname{2_003HW_8Sol_1_p.pdf}
+\expandafter\def\csname pmfig:sliding-dampedfig\endcsname{Sliding-DampedFig.pdf}
+\inputsolution{Sliding Damped}{021-Sliding-Damped}{Sliding-Damped-Solution.tex}
+\inputscript{slidingsol.m}{021-Sliding-Damped}{04-Mechanical-Systems/021-Sliding-Damped/slidingsol.m}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:fbd2\endcsname{fbd2.pdf}
+\expandafter\def\csname pmfig:figp2\endcsname{figp2.pdf}
+\expandafter\def\csname pmfig:stepr\endcsname{stepr.pdf}
+\expandafter\def\csname pmfig:stepr2\endcsname{stepr2.pdf}
+\inputsolution{Toy Flywheel}{022-Toy-Flywheel}{Toy-Flywheel-Solution.tex}
+\endgroup\newpage
+\begingroup
+\inputsolution{Truck Shocks}{023-Truck-Shocks}{Truck-Shocks-Solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:Car-Suspension\endcsname{Car-Suspension.pdf}
+\expandafter\def\csname pmfig:car1\endcsname{car1.pdf}
+\inputsolution{Car Suspension 2}{024-Car-Suspension-2}{Car-Suspension-2-solution.tex}
+\inputscript{carsuspension2sol.m}{024-Car-Suspension-2}{04-Mechanical-Systems/024-Car-Suspension-2/carsuspension2sol.m}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:kid_skid_sol1\endcsname{kid_skid_sol1.pdf}
+\expandafter\def\csname pmfig:kid_skid_sol2\endcsname{kid_skid_sol2.pdf}
+\expandafter\def\csname pmfig:kid_skid_sol3\endcsname{kid_skid_sol3.pdf}
+\expandafter\def\csname pmfig:kidskid\endcsname{kidskid.pdf}
+\inputsolution{Kid-Skid}{025-Kid-Skid}{Kid-Skid-solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:rollerstep\endcsname{rollerstep.pdf}
+\expandafter\def\csname pmfig:rollingmachine\endcsname{rollingmachine.pdf}
+\expandafter\def\csname pmfig:rollingmachine_sol1\endcsname{rollingmachine_sol1.pdf}
+\expandafter\def\csname pmfig:rollingmachine_sol2\endcsname{rollingmachine_sol2.pdf}
+\inputsolution{Rolling Machine}{026-Rolling-Machine}{Rolling-Machine-solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:pset1_sol_1\endcsname{pset1_sol_1.pdf}
+\expandafter\def\csname pmfig:pset1_sol_2\endcsname{pset1_sol_2.pdf}
+\expandafter\def\csname pmfig:pset1_sol_3\endcsname{pset1_sol_3.pdf}
+\inputsolution{Sunday Bike Ride}{027-Sunday-Bike-Ride}{Sunday-Bike-Ride-solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:msdfbd1\endcsname{msdfbd1.pdf}
+\expandafter\def\csname pmfig:msdfbd2\endcsname{msdfbd2.pdf}
+\expandafter\def\csname pmfig:msdfbd3\endcsname{msdfbd3.pdf}
+\expandafter\def\csname pmfig:msdfig1\endcsname{msdfig1.pdf}
+\expandafter\def\csname pmfig:msdplot1\endcsname{msdplot1.pdf}
+\expandafter\def\csname pmfig:msdplot2\endcsname{msdplot2.pdf}
+\inputsolution{Compound Mass Spring Damper System 1}{028-massspringdampers-1}{massspringdampers-1-solution.tex}
+\inputscript{msdsol.m}{028-massspringdampers-1}{04-Mechanical-Systems/028-massspringdampers-1/msdsol.m}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:msd2plot\endcsname{msd2plot.pdf}
+\expandafter\def\csname pmfig:msdfig1\endcsname{msdfig1.pdf}
+\inputsolution{Compound Mass Spring Damper System 2}{029-massspringdampers-2}{massspringdampers-2-solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:buildingsway\endcsname{buildingsway.pdf}
+\expandafter\def\csname pmfig:sway_sol_1\endcsname{sway_sol_1.pdf}
+\expandafter\def\csname pmfig:sway_sol_2\endcsname{sway_sol_2.pdf}
+\expandafter\def\csname pmfig:sway_sol_3\endcsname{sway_sol_3.pdf}
+\expandafter\def\csname pmfig:windinput\endcsname{windinput.pdf}
+\inputsolution{Wind Induced Building Vibrations}{030-Wind-Induced-Building-Vibrations}{Wind-Induced-Building-Vibrations-solution.tex}
+\endgroup\newpage
+\topic{Electrical Systems}{05-Electrical-Systems}
+\begingroup
+\inputnosolution{Camera Flash Circuit}{001-Camera-Flash}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:AABatt2\endcsname{AABatt2.pdf}
+\expandafter\def\csname pmfig:Battcap\endcsname{BattCap.pdf}
+\expandafter\def\csname pmfig:Battcapch\endcsname{Battcapch.pdf}
+\expandafter\def\csname pmfig:Battcirc\endcsname{Battcirc.pdf}
+\expandafter\def\csname pmfig:Battschem2\endcsname{Battschem2.pdf}
+\expandafter\def\csname pmfig:Cap2\endcsname{Cap2.pdf}
+\expandafter\def\csname pmfig:capdisch\endcsname{capdisch.pdf}
+\expandafter\def\csname pmfig:eleccapcirc\endcsname{eleccapcirc.pdf}
+\expandafter\def\csname pmfig:eleccapschem\endcsname{eleccapschem.pdf}
+\expandafter\def\csname pmfig:pole1\endcsname{pole1.pdf}
+\expandafter\def\csname pmfig:pole2\endcsname{pole2.pdf}
+\inputsolution{Batteries and Capacitors}{002-battery}{battery-solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:motorload\endcsname{motorload.pdf}
+\inputnosolution{Loaded Motor}{003-Loaded-Motor}
+\endgroup\newpage
+\topic{Fluid Systems}{06-Fluid-Systems}
+\begingroup
+\expandafter\def\csname pmfig:FBD1\endcsname{FBD1.pdf}
+\expandafter\def\csname pmfig:figp1\endcsname{figp1.pdf}
+\inputsolution{Rotational Fluid System}{001-Rotational-Fluid-System}{Rotational-Fluid-System-Solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:fluidfig1\endcsname{fluidfig1.pdf}
+\inputnosolution{Fluid Leak}{002-fluid-leak}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:showercir\endcsname{showercir.pdf}
+\expandafter\def\csname pmfig:showerfig\endcsname{showerfig.pdf}
+\expandafter\def\csname pmfig:showerplot1\endcsname{showerplot1.pdf}
+\expandafter\def\csname pmfig:showerplot2\endcsname{showerplot2.pdf}
+\expandafter\def\csname pmfig:showerstep\endcsname{showerstep.pdf}
+\inputsolution{Where'd the water go?}{003-shower}{shower-solution.tex}
+\inputscript{showersol.m}{003-shower}{06-Fluid-Systems/003-shower/showersol.m}
+\endgroup\newpage
+\topic{Thermal Systems}{07-Thermal-Systems}
+\begingroup
+\expandafter\def\csname pmfig:thermal_diagram\endcsname{thermal_diagram.pdf}
+\expandafter\def\csname pmfig:thermalprob\endcsname{thermalprob.pdf}
+\inputsolution{Thermal Block Question}{001-thermal-block}{thermal-block-solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:syspoles\endcsname{syspoles.pdf}
+\expandafter\def\csname pmfig:thermalblockfig\endcsname{thermalblockfig.pdf}
+\expandafter\def\csname pmfig:thermalfig1\endcsname{thermalfig1.pdf}
+\expandafter\def\csname pmfig:time1\endcsname{time1.pdf}
+\expandafter\def\csname pmfig:time2\endcsname{time2.pdf}
+\inputsolution{The Hot Copper Block 1}{002-thermalblock1}{thermalblock1-solution.tex}
+\inputscript{thermalblocksol.m}{002-thermalblock1}{07-Thermal-Systems/002-thermalblock1/thermalblocksol.m}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:tb2fig1\endcsname{tb2fig1.pdf}
+\expandafter\def\csname pmfig:tb2plot\endcsname{tb2plot.pdf}
+\expandafter\def\csname pmfig:tbdiagram\endcsname{tbdiagram.pdf}
+\inputsolution{The Hot Copper Block 2}{003-thermalblock2}{thermalblock2-solution.tex}
+\inputscript{thermalblock2sol.m}{003-thermalblock2}{07-Thermal-Systems/003-thermalblock2/thermalblock2sol.m}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:transcir1\endcsname{transcir1.pdf}
+\expandafter\def\csname pmfig:transcir2\endcsname{transcir2.pdf}
+\expandafter\def\csname pmfig:transfig\endcsname{transfig.pdf}
+\expandafter\def\csname pmfig:transplots\endcsname{transplots.pdf}
+\inputsolution{Transistor on heat sink}{004-transistor}{transistor-solution.tex}
+\inputscript{transistorsol.m}{004-transistor}{07-Thermal-Systems/004-transistor/transistorsol.m}
+\endgroup\newpage
+\topic{Circuits}{08-Circuits}
+\begingroup
+\expandafter\def\csname pmfig:circuit1\endcsname{Circuit1.pdf}
+\expandafter\def\csname pmfig:rcpoles\endcsname{rcpoles.pdf}
+\inputsolution{RC Transfer Function}{001-RC-Transfer-Function}{RC-Transfer-Function-Solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:circuit2\endcsname{Circuit2.pdf}
+\expandafter\def\csname pmfig:lrcpoles\endcsname{lrcpoles.pdf}
+\expandafter\def\csname pmfig:lrcstep\endcsname{lrcstep.pdf}
+\inputsolution{RLC Transfer Function}{002-RLC-Transfer-Function}{RLC-Transfer-Function-solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:attenuation\endcsname{attenuation.pdf}
+\expandafter\def\csname pmfig:bandpassfilter\endcsname{bandpassfilter.pdf}
+\expandafter\def\csname pmfig:bode\endcsname{bode.pdf}
+\inputsolution{Bandpass Filter}{003-Bandpass-Filter}{Bandpass-Filter-Solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:LCcircsolution\endcsname{LCcircsolution.pdf}
+\expandafter\def\csname pmfig:lccircuit\endcsname{lccircuit.pdf}
+\inputsolution{LC Circuit Differential Equations}{004-LC-Circuit-Differential-Equations}{LC-Circuit-Differential-Equations-solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:equivimp\endcsname{equivimp.pdf}
+\inputsolution{Equivalent Impedance}{005-equivalent-impedance}{equivalent-impedance-solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:circuit1\endcsname{circuit1.pdf}
+\expandafter\def\csname pmfig:circuit2\endcsname{circuit2.pdf}
+\expandafter\def\csname pmfig:circuit3\endcsname{circuit3.pdf}
+\expandafter\def\csname pmfig:circuit4\endcsname{circuit4.pdf}
+\expandafter\def\csname pmfig:p11\endcsname{p11.pdf}
+\expandafter\def\csname pmfig:p12\endcsname{p12.pdf}
+\expandafter\def\csname pmfig:p13\endcsname{p13.pdf}
+\expandafter\def\csname pmfig:p14\endcsname{p14.pdf}
+\inputsolution{Circuit Response}{006-Circuit-Response}{Circuit-Response-Solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:circuit5\endcsname{circuit5.pdf}
+\inputsolution{LRC Circuit 1}{007-LRC-Circuit-1}{LRC-Circuit-1-Solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:circuit5\endcsname{circuit5.pdf}
+\expandafter\def\csname pmfig:lrc2plot\endcsname{lrc2plot.pdf}
+\inputsolution{LRC Circuit 2}{008-LRC-Circuit-2}{LRC-Circuit-2-Solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:bodeplot\endcsname{bodeplot.pdf}
+\expandafter\def\csname pmfig:circuitfig1\endcsname{circuitfig1.pdf}
+\expandafter\def\csname pmfig:circuitfig2\endcsname{circuitfig2.pdf}
+\expandafter\def\csname pmfig:cspole\endcsname{cspole.pdf}
+\expandafter\def\csname pmfig:indstep\endcsname{indstep.pdf}
+\inputsolution{LR Circuit Step}{009-circuitstep}{circuitstep-solution.tex}
+\endgroup\newpage
+\topic{Op Amps}{09-Op-Amps}
+\begingroup
+\inputnosolution{Opamp Arithmetic}{001-Opamp-Arithmetic}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:opamp\endcsname{opamp.pdf}
+\inputnosolution{Inverting Op-Amp}{002-Inverting-Op-Amp}
+\endgroup\newpage
+\begingroup
+\inputnosolution{Opamp Transfer Function}{003-Opamp-Transfer-Function}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:bode\endcsname{bode.pdf}
+\expandafter\def\csname pmfig:opamp1\endcsname{opamp1.pdf}
+\expandafter\def\csname pmfig:stepresponse\endcsname{stepresponse.pdf}
+\inputsolution{Op-Amp Differentiator 1}{004-Op-Amp-Diff-1}{op-amp-diff-1-solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:bode\endcsname{bode.pdf}
+\expandafter\def\csname pmfig:opamp2\endcsname{opamp2.pdf}
+\expandafter\def\csname pmfig:stepresponse\endcsname{stepresponse.pdf}
+\inputsolution{Op-Amp Proportional plus Integral Controller}{005-Op-Amp-PI}{op-amp-pi-solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:sumamp\endcsname{sumamp.pdf}
+\inputsolution{Op-Amp Circuit Design 1}{006-Op-Amp-Circuit-Design-1}{op-amp-circuit-design-1-solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:opamp\endcsname{opamp.pdf}
+\inputnosolution{Op-Amp Block Diagram}{007-Op-Amp-Block}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:firststage\endcsname{firststage.pdf}
+\expandafter\def\csname pmfig:negunity\endcsname{negunity.pdf}
+\inputsolution{Op-Amp Circuit Design 2}{008-Op-Amp-Circuit-Design-2}{op-amp-circuit-design-2-solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:blockcascade\endcsname{blockcascade.pdf}
+\expandafter\def\csname pmfig:blockd\endcsname{blockd.pdf}
+\expandafter\def\csname pmfig:blockinv\endcsname{blockinv.pdf}
+\expandafter\def\csname pmfig:bode\endcsname{bode.pdf}
+\expandafter\def\csname pmfig:circuitcascade\endcsname{circuitcascade.pdf}
+\expandafter\def\csname pmfig:opamp1\endcsname{opamp1.pdf}
+\expandafter\def\csname pmfig:polezero\endcsname{polezero.pdf}
+\expandafter\def\csname pmfig:stepexact\endcsname{stepexact.pdf}
+\expandafter\def\csname pmfig:stepwithoutdynamics\endcsname{stepwithoutdynamics.pdf}
+\inputsolution{Op-Amp Differentiator 2}{009-Op-Amp-Diff-2}{op-amp-diff-2-solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:RCopamp\endcsname{RCopamp.pdf}
+\expandafter\def\csname pmfig:bodemag\endcsname{bodemag.pdf}
+\expandafter\def\csname pmfig:p3\endcsname{p3.pdf}
+\expandafter\def\csname pmfig:p3_1\endcsname{p3_1.pdf}
+\inputsolution{RC Op-Amp Frequency Response}{010-RC-OpAmp}{RC-Opamp-Solution.tex}
+\endgroup\newpage
+\topic{Differential Equations}{10-Differential-Equations}
+\begingroup
+\expandafter\def\csname pmfig:diffplot1\endcsname{diffplot1.pdf}
+\expandafter\def\csname pmfig:diffsystem\endcsname{diffsystem.pdf}
+\expandafter\def\csname pmfig:splane1\endcsname{splane1.pdf}
+\inputsolution{Differential Equations 1}{001-diff-eq-1}{diff-eq-1-solution.tex}
+\inputscript{diffplot1sol.m}{001-diff-eq-1}{10-Differential-Equations/001-diff-eq-1/diffplot1sol.m}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:diff2fig1\endcsname{diff2fig1.pdf}
+\expandafter\def\csname pmfig:diff2fig2\endcsname{diff2fig2.pdf}
+\expandafter\def\csname pmfig:diff2fig3\endcsname{diff2fig3.pdf}
+\inputsolution{Differential Equations 2}{002-diff-eq-2}{diff-eq-2-solution.tex}
+\inputscript{diff2sol.m}{002-diff-eq-2}{10-Differential-Equations/002-diff-eq-2/diff2sol.m}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:diff3plots\endcsname{diff3plots.pdf}
+\expandafter\def\csname pmfig:diff3poles\endcsname{diff3poles.pdf}
+\inputsolution{Differential Equations 3}{003-diff-eq-3}{diff-eq-3-solution.tex}
+\inputscript{diff3sol.m}{003-diff-eq-3}{10-Differential-Equations/003-diff-eq-3/diff3sol.m}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:eulerfig\endcsname{eulerfig.pdf}
+\inputsolution{Euler's Theorem 1}{004-euler-theorem-1}{euler-theorem-1-solution.tex}
+\inputscript{euler1sol.m}{004-euler-theorem-1}{10-Differential-Equations/004-euler-theorem-1/euler1sol.m}
+\endgroup\newpage
+\begingroup
+\inputsolution{Euler's Theorem 2}{005-euler-theorem-2}{euler-theorem-2-solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:force1\endcsname{force1.pdf}
+\inputsolution{Force Steps}{006-Force-Step}{Force-Step-solution.tex}
+\endgroup\newpage
+\begingroup
+\inputnosolution{Input for Zero Output}{007-Input-Output}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:zirfig\endcsname{zirfig.pdf}
+\inputsolution{Zero Input Response}{008-zir}{zir-solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:zsrfig\endcsname{zsrfig.pdf}
+\inputsolution{Zero Step Response 1}{009-zsr1}{zsr1-solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:rotary_step\endcsname{rotary_step.pdf}
+\expandafter\def\csname pmfig:rotary_step_sketch\endcsname{rotary_step_sketch.pdf}
+\expandafter\def\csname pmfig:trans_step\endcsname{trans_step.pdf}
+\expandafter\def\csname pmfig:trans_step_sketch\endcsname{trans_step_sketch.pdf}
+\inputsolution{Zero Step Response 2}{010-zsr-2}{zsr-2-solution.tex}
+\inputscript{zsrsol.m}{010-zsr-2}{10-Differential-Equations/010-zsr-2/zsrsol.m}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:nonlinear_string\endcsname{nonlinear_string.pdf}
+\inputnosolution{Nonlinear String System}{011-Nonlinear-String-System}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:assembly\endcsname{assembly.pdf}
+\expandafter\def\csname pmfig:lumped\endcsname{lumped.pdf}
+\expandafter\def\csname pmfig:rotationalfbd\endcsname{rotationalfbd.pdf}
+\expandafter\def\csname pmfig:rotationalsys\endcsname{rotationalsys.pdf}
+\expandafter\def\csname pmfig:rotstepresponse\endcsname{rotstepresponse.pdf}
+\expandafter\def\csname pmfig:sinresponse\endcsname{sinresponse.pdf}
+\inputsolution{Homogenous and Particular Solutions}{012-homogenous}{homogenous-solution.tex}
+\endgroup\newpage
+\topic{Frequency Response}{11-Frequency-Response}
+\begingroup
+\expandafter\def\csname pmfig:Circuits\endcsname{Circuits.pdf}
+\inputnosolution{Circuit Bode Plots}{001-Circuit-Bode-Plots}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:sketch_sol_1\endcsname{sketch_sol_1.pdf}
+\expandafter\def\csname pmfig:sketch_sol_2\endcsname{sketch_sol_2.pdf}
+\inputsolution{Sketch Bode Plots}{002-Sketch-Bode-Plots}{Sketch-Bode-Plots-solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:LC\endcsname{LC.pdf}
+\expandafter\def\csname pmfig:bode\endcsname{bode.pdf}
+\expandafter\def\csname pmfig:polezero\endcsname{polezero.pdf}
+\expandafter\def\csname pmfig:stepresponse\endcsname{stepresponse.pdf}
+\inputsolution{LC Circuit Frequency Response}{003-LC-Frequency-Response}{LC-Frequency-Response-Solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:LRC\endcsname{LRC.pdf}
+\expandafter\def\csname pmfig:bode\endcsname{bode.pdf}
+\expandafter\def\csname pmfig:polezero\endcsname{polezero.pdf}
+\expandafter\def\csname pmfig:stepresponse\endcsname{stepresponse.pdf}
+\inputsolution{LRC Circuit Frequency Response}{004-LRC-Frequency-Response}{LRC-Frequency-Response-Solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:PZplots\endcsname{PZplots.pdf}
+\inputnosolution{Pole-Zero Plots}{005-Pole-Zero-Plots}
+\endgroup\newpage
+\topic{Signals, Transforms, and Transfer Functions}{12-Signals,-Transforms,-and-Transfer-Functions}
+\begingroup
+\expandafter\def\csname pmfig:first1\endcsname{first1.pdf}
+\expandafter\def\csname pmfig:first2\endcsname{first2.pdf}
+\expandafter\def\csname pmfig:first3\endcsname{first3.pdf}
+\inputsolution{First Order Zeros}{001-First-Order-Zeros}{First-Order-Zeros-solution.tex}
+\endgroup\newpage
+\begingroup
+\inputsolution{Laplace Practice}{002-Laplace}{Laplace-solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:steppoles\endcsname{steppoles.pdf}
+\inputsolution{Step-Zero}{003-Step-Zero}{Step-Zero-Solution.tex}
+\endgroup\newpage
+\begingroup
+\inputsolution{Laplace to Time}{004-laplace-to-time}{laplace-to-time-solution.tex}
+\endgroup\newpage
+\begingroup
+\inputsolution{Time to Laplace}{005-time-to-laplace}{time-to-laplace-solution.tex}
+\endgroup\newpage
+\begingroup
+\inputsolution{Laplace Transform}{006-laplace-transform}{laplace-transform-solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:sketchsignal\endcsname{sketchsignal.pdf}
+\inputsolution{Signal in Time and Frequency Domain}{007-signal-in-time-and-frequency-domain}{signal-in-time-and-frequency-domain-solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:casei\endcsname{casei.pdf}
+\expandafter\def\csname pmfig:caseii\endcsname{caseii.pdf}
+\expandafter\def\csname pmfig:caseiii\endcsname{caseiii.pdf}
+\expandafter\def\csname pmfig:polezerosym\endcsname{polezerosym.pdf}
+\expandafter\def\csname pmfig:transfunccircuit\endcsname{transfunccircuit.pdf}
+\inputsolution{Transfer Function and Time Constants}{008-transfer-function-and-time-constants}{transfer-function-and-time-constants-solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:pset9_sol_1\endcsname{pset9_sol_1.pdf}
+\expandafter\def\csname pmfig:pset9_sol_2\endcsname{pset9_sol_2.pdf}
+\expandafter\def\csname pmfig:pset9_sol_3\endcsname{pset9_sol_3.pdf}
+\expandafter\def\csname pmfig:pset9_sol_4\endcsname{pset9_sol_4.pdf}
+\expandafter\def\csname pmfig:pset9_sol_5\endcsname{pset9_sol_5.pdf}
+\expandafter\def\csname pmfig:pset9_sol_6\endcsname{pset9_sol_6.pdf}
+\expandafter\def\csname pmfig:pset9_sol_7\endcsname{pset9_sol_7.pdf}
+\expandafter\def\csname pmfig:pset9_sol_8\endcsname{pset9_sol_8.pdf}
+\expandafter\def\csname pmfig:triwave\endcsname{triwave.pdf}
+\inputsolution{Fourier Series Input}{009-Fourier-Series-Inputs}{Fourier-Series-Inputs-solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:fig1\endcsname{fig1.pdf}
+\expandafter\def\csname pmfig:fig2\endcsname{fig2.pdf}
+\expandafter\def\csname pmfig:pset2_3_b\endcsname{pset2_3_b.pdf}
+\expandafter\def\csname pmfig:pset_2_p3\endcsname{pset_2_p3.pdf}
+\inputsolution{Spring Mass System}{010-spring-mass-system}{spring-mass-system-solution.tex}
+\inputscript{springmasssol.m}{010-spring-mass-system}{12-Signals,-Transforms,-and-Transfer-Functions/010-spring-mass-system/springmasssol.m}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:tfsfig1\endcsname{tfsfig1.pdf}
+\expandafter\def\csname pmfig:tfsfig2\endcsname{tfsfig2.pdf}
+\inputsolution{Transfer Function}{011-Transfer-Function}{Transfer-Function-Solution.tex}
+\inputscript{tfsol.m}{011-Transfer-Function}{12-Signals,-Transforms,-and-Transfer-Functions/011-Transfer-Function/tfsol.m}
+\endgroup\newpage
+\topic{Controls}{13-Controls}
+\begingroup
+\expandafter\def\csname pmfig:antenna\endcsname{antenna.pdf}
+\expandafter\def\csname pmfig:blockdiagram\endcsname{blockdiagram.pdf}
+\expandafter\def\csname pmfig:bode10\endcsname{bode10.pdf}
+\expandafter\def\csname pmfig:bode100\endcsname{bode100.pdf}
+\expandafter\def\csname pmfig:bode1000\endcsname{bode1000.pdf}
+\expandafter\def\csname pmfig:bode2\endcsname{bode2.pdf}
+\expandafter\def\csname pmfig:bodeneg100\endcsname{bodeneg100.pdf}
+\expandafter\def\csname pmfig:bodeneg1000\endcsname{bodeneg1000.pdf}
+\expandafter\def\csname pmfig:polestep\endcsname{polestep.pdf}
+\expandafter\def\csname pmfig:polestep100\endcsname{polestep100.pdf}
+\expandafter\def\csname pmfig:polestep1000\endcsname{polestep1000.pdf}
+\inputsolution{Rooftop Antenna}{001-Rooftop-Antenna}{rooftop-antenna-solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:poslooplab\endcsname{poslooplab.pdf}
+\inputnosolution{Lead Controller}{002-Lead-Controller}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:2_003HW_7Sol_4\endcsname{2_003HW_7Sol_4.pdf}
+\inputsolution{Third Order}{003-Third-Order}{Third-Order-Solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:error\endcsname{error.pdf}
+\expandafter\def\csname pmfig:error_solution\endcsname{error_solution.pdf}
+\inputsolution{Error Constants}{004-Error-Constants}{Error-Constants-solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:systype\endcsname{systype.pdf}
+\expandafter\def\csname pmfig:systype_sol1\endcsname{systype_sol1.pdf}
+\expandafter\def\csname pmfig:systype_sol2\endcsname{systype_sol2.pdf}
+\expandafter\def\csname pmfig:systype_sol3\endcsname{systype_sol3.pdf}
+\expandafter\def\csname pmfig:systype_sol4\endcsname{systype_sol4.pdf}
+\expandafter\def\csname pmfig:systype_sol5\endcsname{systype_sol5.pdf}
+\inputsolution{System Type}{005-System-Type}{System-Type-solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:sol_unity\endcsname{sol_unity.pdf}
+\expandafter\def\csname pmfig:sol_unity2\endcsname{sol_unity2.pdf}
+\expandafter\def\csname pmfig:unityblock\endcsname{unityblock.pdf}
+\inputsolution{Unity Feedback}{006-Unity-Feedback}{Unity-Feedback-solution.tex}
+\endgroup\newpage
+\begingroup
+\inputnosolution{P and PI Controllers}{007-P-and-PI}
+\endgroup\newpage
+\topic{Motors and Transformers}{14-Motors-and-Transformers}
+\begingroup
+\expandafter\def\csname pmfig:2_003HW_7Sol_3\endcsname{2_003HW_7Sol_3.pdf}
+\expandafter\def\csname pmfig:Locked-LoadFig\endcsname{Locked-LoadFig.pdf}
+\inputsolution{Locked Load}{001-Locked-Load}{Locked-Load-Solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:fbd\endcsname{fbd.pdf}
+\expandafter\def\csname pmfig:motor\endcsname{motor.pdf}
+\inputsolution{Motoring with a Capacitor}{002-Motoring-with-a-Capacitor}{Motoring-with-a-Capacitor-solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:Leadscrew\endcsname{Leadscrew.pdf}
+\inputsolution{Leadscrew with Translating Stage}{003-Stage-Leadscrew}{Stage-Leadscrew-Solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:fig1\endcsname{fig1.pdf}
+\expandafter\def\csname pmfig:pulleyfbd\endcsname{pulleyfbd.pdf}
+\inputsolution{Mass Pulley System}{004-mass-and-pulley}{mass-and-pulley-solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:dcmotor1\endcsname{dcmotor1.pdf}
+\expandafter\def\csname pmfig:dcmotor2\endcsname{dcmotor2.pdf}
+\inputsolution{DC Motors}{005-DC-Motors}{DC-Motors-Solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:geartrain1\endcsname{geartrain1.pdf}
+\expandafter\def\csname pmfig:geartrain2\endcsname{geartrain2.pdf}
+\expandafter\def\csname pmfig:geartrain3\endcsname{geartrain3.pdf}
+\inputsolution{Gear Train}{006-Gear-Train}{Gear-Train-Solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:nitfig1\endcsname{nitfig1.pdf}
+\expandafter\def\csname pmfig:nitfig2\endcsname{nitfig2.pdf}
+\expandafter\def\csname pmfig:transfig1\endcsname{transfig1.pdf}
+\inputsolution{Non-Ideal Transformer}{007-Non-Ideal-Transformer}{Non-Ideal-Transformer-Solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:cantileveredmass\endcsname{cantileveredmass.pdf}
+\expandafter\def\csname pmfig:cart\endcsname{cart.pdf}
+\expandafter\def\csname pmfig:p1a\endcsname{p1a.pdf}
+\expandafter\def\csname pmfig:p1b\endcsname{p1b.pdf}
+\expandafter\def\csname pmfig:p1c\endcsname{p1c.pdf}
+\expandafter\def\csname pmfig:pulleysys\endcsname{pulleysys.pdf}
+\inputsolution{Equivalent Mass and Inertia}{008-equivalent-mass-and-inertia2}{equivalent-mass-and-inertia2-solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:gearinertia\endcsname{gearinertia.pdf}
+\inputnosolution{Inertia in Geartrain}{009-inertiagear}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:motorload\endcsname{motorload.pdf}
+\inputnosolution{Motor Driving Inertia Through Gear Train}{010-motordrivenload}
+\endgroup\newpage
+\topic{MATLAB and Simulink}{15-MATLAB-and-Simulink}
+\begingroup
+\expandafter\def\csname pmfig:graph1\endcsname{graph1.pdf}
+\expandafter\def\csname pmfig:graph2\endcsname{graph2.pdf}
+\expandafter\def\csname pmfig:graph3\endcsname{graph3.pdf}
+\inputsolution{Matlab Spirograph}{001-Spirograph}{Spirograph-solution.tex}
+\inputscript{spirographsol.m}{001-Spirograph}{15-MATLAB-and-Simulink/001-Spirograph/spirographsol.m}
+\inputscript{spisol.m}{001-Spirograph}{15-MATLAB-and-Simulink/001-Spirograph/spisol.m}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:matlabplot_soln1\endcsname{matlabplot_soln1.pdf}
+\expandafter\def\csname pmfig:matlabplot_soln2\endcsname{matlabplot_soln2.pdf}
+\inputsolution{MATLAB Plotting}{002-Matlab-Plotting}{Matlab-Plotting-solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:sim_intro\endcsname{sim_intro.pdf}
+\expandafter\def\csname pmfig:sim_intro2\endcsname{sim_intro2.pdf}
+\inputnosolution{Simulink Introduction}{003-Simulink-Introduction}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:fig1_wacky_sol\endcsname{fig1_wacky_sol.pdf}
+\expandafter\def\csname pmfig:fig2_wacky_sol\endcsname{fig2_wacky_sol.pdf}
+\expandafter\def\csname pmfig:fig3_wacky_sol\endcsname{fig3_wacky_sol.pdf}
+\inputsolution{Wackygraph}{004-Wackygraph}{Wackygraph-solution.tex}
+\endgroup\newpage
+\topic{Case Studies}{16-Case-Studies}
+\begingroup
+\inputsolution{CD Player 1}{001-CD-Player-1}{CD-Player-1-Solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:2_003HW_7Sol_2\endcsname{2_003HW_7Sol_2.pdf}
+\inputsolution{CD Player 2}{002-CD-Player-2}{CD-Player-2-Solution.tex}
+\inputscript{EqVelFdbksol.m}{002-CD-Player-2}{16-Case-Studies/002-CD-Player-2/EqVelFdbksol.m}
+\inputscript{velfdbksol.m}{002-CD-Player-2}{16-Case-Studies/002-CD-Player-2/velfdbksol.m}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:2_003HW_8Sol_3_M\endcsname{2_003HW_8Sol_3_M.pdf}
+\expandafter\def\csname pmfig:2_003HW_8Sol_3_p\endcsname{2_003HW_8Sol_3_p.pdf}
+\inputsolution{CD Player 3}{003-CD-Player-3}{CD-Player-3-Solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:pinewood-derbyfig\endcsname{Pinewood-DerbyFig.pdf}
+\inputsolution{Pinewood Derby 1}{004-Pinewood-Derby-1}{Pinewood-Derby-1-Solution.tex}
+\endgroup\newpage
+\begingroup
+\inputsolution{Pinewood Derby 2}{005-Pinewood-Derby-2}{Pinewood-Derby-2-Solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:2_003HW_1_4\endcsname{2_003HW_1_4.pdf}
+\expandafter\def\csname pmfig:2_003HW_1_4a\endcsname{2_003HW_1_4a.pdf}
+\inputsolution{Pinewood Derby 3}{006-Pinewood-Derby-3}{Pinewood-Derby-3-Solution.tex}
+\inputscript{carsol.m}{006-Pinewood-Derby-3}{16-Case-Studies/006-Pinewood-Derby-3/carsol.m}
+\inputscript{carviscsol.m}{006-Pinewood-Derby-3}{16-Case-Studies/006-Pinewood-Derby-3/carviscsol.m}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:2_003HW_2_1a\endcsname{2_003HW_2_1a.pdf}
+\inputsolution{Pinewood Derby 4}{007-Pinewood-Derby-4}{Pinewood-Derby-4-Solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:2_003HW-2-2d_1\endcsname{2_003HW-2-2d_1.pdf}
+\expandafter\def\csname pmfig:2_003HW_2_2d_2\endcsname{2_003HW_2_2d_2.pdf}
+\inputsolution{Pinewood Derby 5}{008-Pinewood-Derby-5}{Pinewood-Derby-5-Solution.tex}
+\inputscript{car2sol.m}{008-Pinewood-Derby-5}{16-Case-Studies/008-Pinewood-Derby-5/car2sol.m}
+\inputscript{cardragsol.m}{008-Pinewood-Derby-5}{16-Case-Studies/008-Pinewood-Derby-5/cardragsol.m}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:2_003HW_9Sol_1\endcsname{2_003HW_9Sol_1.pdf}
+\expandafter\def\csname pmfig:2_003HW_9Sol_1_2\endcsname{2_003HW_9Sol_1_2.pdf}
+\expandafter\def\csname pmfig:2_003HW_9Sol_1_3\endcsname{2_003HW_9Sol_1_3.pdf}
+\inputsolution{Engine Block Vibration 1}{009-Engine-Block-Vibration-1}{Engine-Block-Vibration-1-Solution.tex}
+\inputscript{enginebodesol.m}{009-Engine-Block-Vibration-1}{16-Case-Studies/009-Engine-Block-Vibration-1/enginebodesol.m}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:2_003HW_9Sol_2_1\endcsname{2_003HW_9Sol_2_1.pdf}
+\expandafter\def\csname pmfig:2_003HW_9Sol_2_2\endcsname{2_003HW_9Sol_2_2.pdf}
+\inputsolution{Engine Block Vibration 2}{010-Engine-Block-Vibration-2}{Engine-Block-Vibration-2-Solution.tex}
+\inputscript{enginevibration2sol.m}{010-Engine-Block-Vibration-2}{16-Case-Studies/010-Engine-Block-Vibration-2/enginevibration2sol.m}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:2_003HW_9Sol_3_1\endcsname{2_003HW_9Sol_3_1.pdf}
+\expandafter\def\csname pmfig:2_003HW_9Sol_3_2\endcsname{2_003HW_9Sol_3_2.pdf}
+\expandafter\def\csname pmfig:2_003HW_9Sol_3_3\endcsname{2_003HW_9Sol_3_3.pdf}
+\inputsolution{Engine Block Vibration 3}{011-Engine-Block-Vibration-3}{Engine-Block-Vibration-3-Solution.tex}
+\inputscript{EqEngStartsol.m}{011-Engine-Block-Vibration-3}{16-Case-Studies/011-Engine-Block-Vibration-3/EqEngStartsol.m}
+\inputscript{engstartsol.m}{011-Engine-Block-Vibration-3}{16-Case-Studies/011-Engine-Block-Vibration-3/engstartsol.m}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:Plate-On-SpringsFig\endcsname{Plate-On-SpringsFig.pdf}
+\inputsolution{Plate On Springs 1}{012-Plate-On-Springs-1}{Plate-On-Springs-1-Solution.tex}
+\endgroup\newpage
+\begingroup
+\inputsolution{Plate On Springs 2}{013-Plate-On-Springs-2}{Plate-On-Springs-2-Solution.tex}
+\endgroup\newpage
+\begingroup
+\inputnosolution{Mousetrap Dynamics 1}{014-Mousetrap-1}
+\endgroup\newpage
+\begingroup
+\inputnosolution{Mousetrap Dynamics 2}{015-Mousetrap-2}
+\endgroup\newpage
+\begingroup
+\inputnosolution{Mousetrap Dynamics 3}{016-Mousetrap-3}
+\endgroup\newpage
+\begingroup
+\inputnosolution{Mousetrap Dynamics 4}{017-Mousetrap-4}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:elevatorplot1\endcsname{elevatorplot1.pdf}
+\expandafter\def\csname pmfig:elevatorplot2\endcsname{elevatorplot2.pdf}
+\expandafter\def\csname pmfig:elevatorplot3\endcsname{elevatorplot3.pdf}
+\inputsolution{Hydraulic Elevator Design}{018-Hydraulic-Elevator}{Hydraulic-Elevator-solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:servo\endcsname{servo.pdf}
+\inputnosolution{Servo Position Control}{019-Servo-Position-Control}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:servo_freq\endcsname{servo_freq.pdf}
+\inputnosolution{Servo Frequency Compensation}{020-Servo-Frequency-Compensation}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:servo_4\endcsname{servo_4.pdf}
+\inputnosolution{Servo Torque Disturbance}{021-Servo-Torque-Disturbance}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:2_003HW_3_1a1\endcsname{2_003HW_3_1a1.pdf}
+\expandafter\def\csname pmfig:2_003HW_3_1a2\endcsname{2_003HW_3_1a2.pdf}
+\expandafter\def\csname pmfig:2_003HW_3_1b1\endcsname{2_003HW_3_1b1.pdf}
+\expandafter\def\csname pmfig:2_003HW_3_1b2\endcsname{2_003HW_3_1b2.pdf}
+\expandafter\def\csname pmfig:2_003HW_3_1c\endcsname{2_003HW_3_1c.pdf}
+\expandafter\def\csname pmfig:Plate-On-Springs-DampedFig\endcsname{Plate-On-Springs-DampedFig.pdf}
+\expandafter\def\csname pmfig:Plate-On-Springs-DampedFiga1\endcsname{Plate-On-Springs-DampedFiga1.pdf}
+\expandafter\def\csname pmfig:Plate-On-Springs-DampedFiga2\endcsname{Plate-On-Springs-DampedFiga2.pdf}
+\expandafter\def\csname pmfig:Plate-On-Springs-DampedFigb1\endcsname{Plate-On-Springs-DampedFigb1.pdf}
+\expandafter\def\csname pmfig:Plate-On-Springs-DampedFigb2\endcsname{Plate-On-Springs-DampedFigb2.pdf}
+\expandafter\def\csname pmfig:Plate-On-Springs-DampedFigc\endcsname{Plate-On-Springs-DampedFigc.pdf}
+\inputsolution{Plate On Springs Damped 1}{022-Plate-On-Springs-Damped-1}{Plate-On-Springs-Damped-1-Solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:2_003HW_3_2a\endcsname{2_003HW_3_2a.pdf}
+\expandafter\def\csname pmfig:2_003HW_3_2b\endcsname{2_003HW_3_2b.pdf}
+\expandafter\def\csname pmfig:2_003HW_3_2c\endcsname{2_003HW_3_2c.pdf}
+\inputsolution{Plate On Springs Damped 2}{023-Plate-On-Springs-Damped-2}{Plate-On-Springs-Damped-2-Solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:2_003HW_3_3\endcsname{2_003HW_3_3.pdf}
+\inputsolution{Plate On Springs Damped 3}{024-Plate-On-Springs-Damped-3}{Plate-On-Springs-Damped-3-Solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:Plate-On-Springs-Damped-4Fig\endcsname{Plate-On-Springs-Damped-4Fig.pdf}
+\inputsolution{Plate On Springs Damped 4}{025-Plate-On-Springs-Damped-4}{Plate-On-Springs-Damped-4-Solution.tex}
+\endgroup\newpage
+\begingroup
+\inputsolution{Plate On Springs Damped 5}{026-Plate-On-Springs-Damped-5}{Plate-On-Springs-Damped-5-Solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:2_003HW_5Sol_3_1\endcsname{2_003HW_5Sol_3_1.pdf}
+\expandafter\def\csname pmfig:2_003HW_5Sol_3_2\endcsname{2_003HW_5Sol_3_2.pdf}
+\expandafter\def\csname pmfig:2_003HW_5Sol_3_3\endcsname{2_003HW_5Sol_3_3.pdf}
+\inputsolution{Plate On Springs Damped 6}{027-Plate-On-Springs-Damped-6}{Plate-On-Springs-Damped-6-Solution.tex}
+\inputscript{eqpossol.m}{027-Plate-On-Springs-Damped-6}{16-Case-Studies/027-Plate-On-Springs-Damped-6/eqpossol.m}
+\inputscript{possol.m}{027-Plate-On-Springs-Damped-6}{16-Case-Studies/027-Plate-On-Springs-Damped-6/possol.m}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:shipping-cratefig\endcsname{Shipping-CrateFig.pdf}
+\inputsolution{Shipping Crate 1}{028-Shipping-Crate-1}{Shipping-Crate-1-Solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:2_003HW_5Sol_1\endcsname{2_003HW_5Sol_1.pdf}
+\inputsolution{Shipping Crate 2}{029-Shipping-Crate-2}{Shipping-Crate-2-Solution.tex}
+\endgroup\newpage
+\topic{Quiz Problems}{17-Quiz-Problems}
+\begingroup
+\expandafter\def\csname pmfig:block1\endcsname{block1.pdf}
+\expandafter\def\csname pmfig:block2\endcsname{block2.pdf}
+\inputsolution{Fun with Block Diagrams}{001-Block-Diagrams}{Block-Diagrams-solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:cart\endcsname{cart.pdf}
+\inputnosolution{Complex Translation}{002-Complex-Translation}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:model\endcsname{model.pdf}
+\expandafter\def\csname pmfig:step\endcsname{step.pdf}
+\inputsolution{Cylinder Step Response}{003-Cylinder-Step}{Cylinder-Step-solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:bode\endcsname{bode.pdf}
+\expandafter\def\csname pmfig:model\endcsname{model.pdf}
+\inputsolution{JKC Frequency Response 1}{004-JKC-Frequency-Response}{JKC-Frequency-Response-solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:sys\endcsname{sys.pdf}
+\inputnosolution{Mass Spring Damper Dynamics}{005-Mass-Spring-Damper-Dynamics}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:bode\endcsname{bode.pdf}
+\expandafter\def\csname pmfig:opamp\endcsname{opamp.pdf}
+\expandafter\def\csname pmfig:pole\endcsname{pole.pdf}
+\inputsolution{Op-Amp Analysis}{006-Op-Amp-Analysis}{Op-Amp-Analysis-solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:RLCfig1\endcsname{RLCfig1.pdf}
+\expandafter\def\csname pmfig:RLCfig2\endcsname{RLCfig2.pdf}
+\expandafter\def\csname pmfig:bode\endcsname{bode.pdf}
+\expandafter\def\csname pmfig:step\endcsname{step.pdf}
+\inputsolution{RLC Circuit Analysis}{007-RLC-Circuit-Analysis}{RLC-Circuit-Analysis-solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:boat\endcsname{boat.pdf}
+\inputnosolution{Sailing for Engineers}{008-Sailing-For-Engineers}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:stepfig\endcsname{stepfig.pdf}
+\inputnosolution{Second Order Step Response}{009-Second-Order-Step}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:sys\endcsname{sys.pdf}
+\inputnosolution{Spring Damper Dynamics}{010-Spring-Damper-Dynamics}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:block\endcsname{block.pdf}
+\expandafter\def\csname pmfig:circuit\endcsname{circuit.pdf}
+\inputnosolution{Derive Blocks for Op-amp Circuit}{011-Blocks-for-op-amp-circuit}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:barrier\endcsname{barrier.pdf}
+\inputnosolution{Automobile Fender Spring/Damper System}{012-Car-Fender-Protection}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:rotaryflywheel\endcsname{rotaryflywheel.pdf}
+\inputnosolution{Cu Flywheel with Eddy Current Damper}{013-Cu-Flywheel-with-Eddy-Current-Damper}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:parallelRC\endcsname{parallelRC.pdf}
+\inputnosolution{Current Driven RC Circuit}{014-Current-Driven-RC-Circuit}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:Massandspring\endcsname{Massandspring.pdf}
+\inputnosolution{Driven Mass Spring System}{015-Driven-Mass-Spring-System}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:pulleyweight\endcsname{pulleyweight.pdf}
+\inputnosolution{Flywheel Driven by Hanging Mass}{016-Flywheel-Driven-by-Hanging-Mass}
+\endgroup\newpage
+\begingroup
+\inputnosolution{Homogeneous Second Order DE}{017-Homogeneous-2nd-Order-DE}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:PZMAPFinal\endcsname{PZMAPFinal.pdf}
+\expandafter\def\csname pmfig:STEPFinal\endcsname{STEPFinal.pdf}
+\inputnosolution{Match Pole/Zero Plots with Step Response}{018-Match-Pole-Zero-with-Step}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:opampblock\endcsname{opampblock.pdf}
+\expandafter\def\csname pmfig:opamploop\endcsname{opamploop.pdf}
+\inputnosolution{Opamp Block Transfer Functions}{019-Opamp-Block-Transfer-Functions}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:Final_mr2\endcsname{Final_mr2.pdf}
+\inputnosolution{Piston with 2nd Order Translation}{020-Piston-with-2nd-Order-Translation}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:Pole-Zero-Bode-Matching\endcsname{Pole-Zero-Bode-Matching.pdf}
+\expandafter\def\csname pmfig:Polezerobode2\endcsname{Polezerobode2.pdf}
+\inputnosolution{Pole Zero Bode Matching}{021-Pole-Zero-Bode-Matching}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:PowerDevice\endcsname{Powerdevice.pdf}
+\inputnosolution{Power Semiconductor Thermal Problem}{022-Power-Semiconductor-Thermal-Problem}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:bodeplothoist2\endcsname{bodeplothoist2.pdf}
+\expandafter\def\csname pmfig:caphoist\endcsname{caphoist.pdf}
+\inputnosolution{Submersible Capsule Hoist System}{023-Submersible-Hoist-System}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:quiz3bode\endcsname{quiz3bode.pdf}
+\inputnosolution{Transfer Function from Pole Zero Plot}{024-Transfer-Function-from-Pole-Zero-Plot}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:controlplot\endcsname{controlplot.pdf}
+\expandafter\def\csname pmfig:vaccinecooler\endcsname{vaccinecooler.pdf}
+\inputnosolution{Vaccine Cooler}{025-Vaccine-cooler}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:RandparallelRC\endcsname{RandparallelRC.pdf}
+\expandafter\def\csname pmfig:waveform\endcsname{waveform.pdf}
+\inputnosolution{Voltage Driven RRC Circuit}{026-Voltage-Driven-RRC-Circuit}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:mechsys\endcsname{mechsys.pdf}
+\inputnosolution{Linear Mechanical System with Position Input}{027-Linear-Mech-Pos-Source}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:fluid\endcsname{fluid.pdf}
+\expandafter\def\csname pmfig:height2\endcsname{height2.pdf}
+\inputnosolution{Tank with Pump Inlet Lower than Outlet}{028-Nonlinear-Fluid-Response}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:chip\endcsname{chip.pdf}
+\inputnosolution{Thermal Power Chip Analysis}{029-Thermal-Power-Chip-Analysis}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:circuit2\endcsname{circuit2.pdf}
+\inputnosolution{Current Divider in Simple Network}{030-current-divider}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:circuit1\endcsname{circuit1.pdf}
+\inputnosolution{Voltage and Current Source Driving network}{031-current-voltage-network}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:torque_speed\endcsname{torque_speed.pdf}
+\inputnosolution{Rotary Motor with Damper}{032-motorwithdamper}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:robot_arm\endcsname{robot_arm.pdf}
+\inputnosolution{Patient Rehabilitation}{033-patient-therapy}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:delay\endcsname{delay.pdf}
+\inputnosolution{Delay Transfer Function}{034-delay-transfer-function}
+\endgroup\newpage
+\begingroup
+\inputnosolution{Laplace and Complex Numbers}{035-laplace-and-complex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:mech_sys\endcsname{mech_sys.pdf}
+\expandafter\def\csname pmfig:spec_sys\endcsname{spec_sys.pdf}
+\inputnosolution{Mechanical Stiffness}{036-mechanical-stiffness}
+\endgroup\newpage
+\topic{Math Techniques}{18-Math-Techniques}
+\begingroup
+\inputsolution{Complex Expression Reduction}{001-complex-expression-reduction}{complex-expression-reduction-solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:hw1_soln1\endcsname{hw1_soln1.pdf}
+\inputsolution{Complex Expressions}{002-Complex-Expressions}{complex-expressions-solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:matrix_soln3\endcsname{matrix_soln3.pdf}
+\inputsolution{Matrix Operation Practice}{003-Matrix-Operation-Practice}{Matrix-Operation-Practice-solution.tex}
+\endgroup\newpage
+\topic{Recitation Problems}{19-Recitation-Problems}
+\begingroup
+\expandafter\def\csname pmfig:figR1\endcsname{figR1.pdf}
+\inputsolution{Recitation 1 Problem}{001-R1}{R1-Solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:figR2\endcsname{figR2.pdf}
+\expandafter\def\csname pmfig:figR2s-1\endcsname{figR2s-1.pdf}
+\expandafter\def\csname pmfig:figR2s-2\endcsname{figR2s-2.pdf}
+\expandafter\def\csname pmfig:figR2s-3\endcsname{figR2s-3.pdf}
+\expandafter\def\csname pmfig:figR2s-4\endcsname{figR2s-4.pdf}
+\expandafter\def\csname pmfig:figR2s-5\endcsname{figR2s-5.pdf}
+\expandafter\def\csname pmfig:figR2s-6\endcsname{figR2s-6.pdf}
+\expandafter\def\csname pmfig:figR2s-7\endcsname{figR2s-7.pdf}
+\expandafter\def\csname pmfig:figR2s-8\endcsname{figR2s-8.pdf}
+\inputsolution{Recitation 2 Problem}{002-R2}{R2-Solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:figR3\endcsname{figR3.pdf}
+\expandafter\def\csname pmfig:figR3s\endcsname{figR3s.pdf}
+\inputsolution{Recitation 3 Problem}{003-R3}{R3-Solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:figR4\endcsname{figR4.pdf}
+\inputsolution{Recitation 4 Problem}{004-R4}{R4-Solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:figR5\endcsname{figR5.pdf}
+\expandafter\def\csname pmfig:figR5s\endcsname{figR5s.pdf}
+\inputsolution{Recitation 5 Problem}{005-R5}{R5-Solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:figR6\endcsname{figR6.pdf}
+\expandafter\def\csname pmfig:figR6s\endcsname{figR6s.pdf}
+\inputsolution{Recitation 6 Problem}{006-R6}{R6-Solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:figR7\endcsname{figR7.pdf}
+\inputsolution{Recitation 7 Problem}{007-R7}{R7-Solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:figR8\endcsname{figR8.pdf}
+\inputsolution{Recitation 8 Problem}{008-R8}{R8-Solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:figR9\endcsname{figR9.pdf}
+\inputsolution{Recitation 9 Problem}{009-R9}{R9-Solution.tex}
+\endgroup\newpage
+\begingroup
+\inputsolution{Recitation 10 Problem}{010-R10}{R10-Solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:figR10A\endcsname{figR10A.pdf}
+\expandafter\def\csname pmfig:figR10A-1\endcsname{figR10A-1.pdf}
+\expandafter\def\csname pmfig:figR10A-2\endcsname{figR10A-2.pdf}
+\expandafter\def\csname pmfig:figR10A-3\endcsname{figR10A-3.pdf}
+\inputsolution{Recitation 10A Problem}{011-R10A}{R10A-Solution.tex}
+\endgroup\newpage
+\begingroup
+\inputsolution{Recitation 11 Problem}{012-R11}{R11-Solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:fig-R12\endcsname{fig-R12.pdf}
+\inputsolution{Recitation 12 Problem}{013-R12}{R12-Solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:fig-R13\endcsname{fig-R13.pdf}
+\inputsolution{Recitation 13 Problem}{014-R13}{R13-Solution.tex}
+\endgroup\newpage
+\topic{Recitation Quizzes}{20-Recitation-Quizzes}
+\begingroup
+\expandafter\def\csname pmfig:figR1Q\endcsname{figR1Q.pdf}
+\inputsolution{Recitation 1 Quiz}{001-R1Q}{R1Q-Solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:figR2Q\endcsname{figR2Q.pdf}
+\expandafter\def\csname pmfig:figR2Qs\endcsname{figR2Qs.pdf}
+\inputsolution{Recitation 2 Quiz}{002-R2Q}{R2Q-Solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:figR3Q\endcsname{figR3Q.pdf}
+\expandafter\def\csname pmfig:figR3Qs\endcsname{figR3Qs.pdf}
+\inputsolution{Recitation 3 Quiz}{003-R3Q}{R3Q-Solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:figR4Q\endcsname{figR4Q.pdf}
+\expandafter\def\csname pmfig:figR4Qs\endcsname{figR4Qs.pdf}
+\inputsolution{Recitation 4 Quiz}{004-R4Q}{R4Q-Solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:figR5Q\endcsname{figR5Q.pdf}
+\expandafter\def\csname pmfig:figR5Qs\endcsname{figR5Qs.pdf}
+\inputsolution{Recitation 5 Quiz}{005-R5Q}{R5Q-Solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:figR6Q\endcsname{figR6Q.pdf}
+\inputsolution{Recitation 6 Quiz}{006-R6Q}{R6Q-Solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:figR7Q\endcsname{figR7Q.pdf}
+\inputsolution{Recitation 7 Quiz}{007-R7Q}{R7Q-Solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:figR8Q\endcsname{figR8Q.pdf}
+\inputsolution{Recitation 8 Quiz}{008-R8Q}{R8Q-Solution.tex}
+\endgroup\newpage
+\begingroup
+\inputsolution{Recitation 9 Quiz}{009-R9Q}{R9Q-Solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:figR10Q\endcsname{figR10Q.pdf}
+\inputsolution{Recitation 10 Quiz}{010-R10Q}{R10Q-Solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:figR10AQ\endcsname{figR10AQ.pdf}
+\inputsolution{Recitation 10A Quiz}{011-R10AQ}{R10AQ-Solution.tex}
+\endgroup\newpage
+\begingroup
+\inputsolution{Recitation 11 Quiz}{012-R11Q}{R11Q-Solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:fig-R12Q-1\endcsname{fig-R12Q-1.pdf}
+\expandafter\def\csname pmfig:fig-R12Q-2\endcsname{fig-R12Q-2.pdf}
+\inputsolution{Recitation 12}{013-R12Q}{R12Q-Solution.tex}
+\endgroup\newpage
+\begingroup
+\expandafter\def\csname pmfig:fig-R13Q\endcsname{fig-R13Q.pdf}
+\inputsolution{Recitation 12}{014-R13Q}{R13Q-Solution.tex}
+\endgroup\newpage
+\end{document}
