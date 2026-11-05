@@ -1,9 +1,9 @@
 # Slice3 — Distributed MATLAB runtime repairs
 
 status: active
-plan-version: 1.0
+plan-version: 1.1
 source-baseline: 80234b7dbfdb6dcdbe3cd7c6253ac44da43090ab
-current-assignment: cc-prompt.md
+current-assignment: cc-prompt-iteration01.md
 workflow: two-contributor Autonomous Mode, Expedited; fresh approved CDC numerical-output gate
 
 Repair the known distributed syntax, sharedmass and duration-to-interval defects plus two Octave compatibility failures, preserving mathematical equations/constants, original source notices and legacy byte/newline spans. Exact19M paths (10canonical,7flatAux,2named historical copies) and2new test/doc paths are detailed in prompt; source-copy-map.json independently rebinds their unchanged input bytes to accepted maintenance pin. Historical variants remain explicitly unsupported; named duplicate fixes satisfy whole100ordinary parsing/current representative compatibility, not a general archive rewrite.
@@ -17,3 +17,5 @@ Approved roles/models/branch/worktree/localcommit authority unchanged; exclusive
 ## Assignment history
 
 - 2026-11-05 — initial concrete prompt issued after all8maintenance rows independently done at80234b7; same approved LunaHigh CC and SolHigh CDC, serialized source ownership. All8runtime criteria open.
+
+- 2026-11-05 — iteration01: owningCDC full d8source review found omitted assigned handle changes in3canonical+3copies, maintainer-name typo, and actual harness source-output/TMPDIR writes reproduced independently. Consolidated8path repair preserves numerical/model scope; fresh reviewer held until corrected immutable source.

@@ -1,5 +1,7 @@
 # Fresh CDC review — actual frozen MATLAB runtime
 
+**Dispatch HOLD:** d8c633c needs preserved iteration01 corrections. Root has not dispatched this packet; await corrected frozen pins and explicit owningCDC update. Earlier candidate details below remain historical, not accepted.
+
 ISSUED2026-11-05 against independently inspected clean frozen source. Existing approved `/root/project02_arc01_review`, fork-none gpt-6.1-sol high, is a fresh CDC context for this gate, not a new role/model. Owning CDC `/root/project02_cdc` retains source judgment/ledger acceptance; root transports and packages. Same user-approved Autonomous Mode/local verification, no new permission, no push/tag/merge/publication/external messaging.
 
 ## Why this separate actual-output gate

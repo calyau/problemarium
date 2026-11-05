@@ -1,0 +1,44 @@
+{
+  "pin": "d8c633c404e0c8afeeea88787246f6d29c8d36ac",
+  "callbacks": [
+    {
+      "path": "Problems/16-Case-Studies/006-Pinewood-Derby-3/car.m",
+      "old_string_call_count": 1,
+      "assigned_function_handle_count": 0,
+      "sha256": "e689ebeaea8bd7f4c51c1164becfe1dcc0d693fba6ebea74d65e2ec1477d6193"
+    },
+    {
+      "path": "archive/Auxfiles/car.m",
+      "old_string_call_count": 1,
+      "assigned_function_handle_count": 0,
+      "sha256": "e689ebeaea8bd7f4c51c1164becfe1dcc0d693fba6ebea74d65e2ec1477d6193"
+    },
+    {
+      "path": "Problems/16-Case-Studies/006-Pinewood-Derby-3/carsol.m",
+      "old_string_call_count": 1,
+      "assigned_function_handle_count": 0,
+      "sha256": "f0fa7a2098b5d3f14f0214ffb95c6b5b8569708e6d6aa315d31ddf8928313d64"
+    },
+    {
+      "path": "archive/Auxfiles/carsol.m",
+      "old_string_call_count": 1,
+      "assigned_function_handle_count": 0,
+      "sha256": "f0fa7a2098b5d3f14f0214ffb95c6b5b8569708e6d6aa315d31ddf8928313d64"
+    },
+    {
+      "path": "Problems/16-Case-Studies/002-CD-Player-2/velfdbksol.m",
+      "old_string_call_count": 1,
+      "assigned_function_handle_count": 0,
+      "sha256": "f94f46b6e648b8b97bc50459c160ac147b2c9ccfe590aefdf282adf186829d3d"
+    },
+    {
+      "path": "archive/Auxfiles/velfdbksol.m",
+      "old_string_call_count": 1,
+      "assigned_function_handle_count": 0,
+      "sha256": "f94f46b6e648b8b97bc50459c160ac147b2c9ccfe590aefdf282adf186829d3d"
+    }
+  ],
+  "wrong_maintainer_literal_count": 1,
+  "actual_maintainer": "Duncan McGreggor",
+  "scope": "Exact issued function-handle requirements omitted; all numerical doer results remain attributed, not erased."
+}

@@ -1,0 +1,43 @@
+{
+  "pin": "d8c633c404e0c8afeeea88787246f6d29c8d36ac",
+  "copied_harness_sha256": "bd33db7c2a7c435043bcc4f77d94e772ba675594708936eec6feec6a3349a022",
+  "fixture": "/private/tmp/problemarium-cdc-harness-boundary-820bl43y",
+  "output_boundary": {
+    "command": [
+      "/opt/homebrew/bin/python3",
+      "-B",
+      "/private/tmp/problemarium-cdc-harness-boundary-820bl43y/test_matlab_runtime.py",
+      "--source",
+      "/private/tmp/problemarium-cdc-harness-boundary-820bl43y/source",
+      "--output",
+      "/private/tmp/problemarium-cdc-harness-boundary-820bl43y/source/created-output",
+      "--octave",
+      "/private/tmp/problemarium-cdc-harness-boundary-820bl43y/missing-octave"
+    ],
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": "Octave executable not found: /private/tmp/problemarium-cdc-harness-boundary-820bl43y/missing-octave\n",
+    "in_source_output_created": true,
+    "source_directory_mtime_changed": true
+  },
+  "temp_boundary": {
+    "command": [
+      "/opt/homebrew/bin/python3",
+      "-B",
+      "/private/tmp/problemarium-cdc-harness-boundary-820bl43y/test_matlab_runtime.py",
+      "--source",
+      "/private/tmp/problemarium-cdc-harness-boundary-820bl43y/source",
+      "--output",
+      "/private/tmp/problemarium-cdc-harness-boundary-820bl43y/outside-output",
+      "--octave",
+      "/opt/homebrew/bin/octave-cli"
+    ],
+    "TMPDIR": "/private/tmp/problemarium-cdc-harness-boundary-820bl43y/source/temp-parent",
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"/private/tmp/problemarium-cdc-harness-boundary-820bl43y/test_matlab_runtime.py\", line 535, in <module>\n    raise SystemExit(main())\n                     ~~~~^^\n  File \"/private/tmp/problemarium-cdc-harness-boundary-820bl43y/test_matlab_runtime.py\", line 414, in main\n    raise AssertionError(f\"alternate/zip source population was not discovered: {inv}\")\nAssertionError: alternate/zip source population was not discovered: {'ordinary_m_paths': 1, 'unique_m_contents': 1, 'alternate_paths': [], 'zip_m_members': [], 'asv_paths': []}\n",
+    "temporary_parent_mtime_changed": true,
+    "temporary_children_after": []
+  },
+  "limits": "Synthetic copied helper/source only. These prove precreation boundary writes, not numerical results; temp run deliberately ends at missing alternate/zip population after private copies were created/cleaned. No live source changes."
+}
