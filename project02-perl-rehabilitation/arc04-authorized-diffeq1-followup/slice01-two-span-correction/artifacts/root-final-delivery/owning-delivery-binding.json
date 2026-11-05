@@ -1,0 +1,87 @@
+{
+  "attribution": "Actual root final artifacts; owning CDC independently rehashed all10files and5proofs and bound all7editableZIPmembers to actual sibling sources; fresh final acceptance remains separate",
+  "source_pin": "b6ee9d2cae3c3cd5046fa07e198b23b5c29a051a",
+  "handoff_sha256": "74bb6088bbfc9b9ac74f73c291b6623a1071bfe13bc1230407d3fc30791ee5f7",
+  "verified_files": [
+    {
+      "path": "/Users/oubiwann/Documents/ChatGPT/David Trumper/Problemarium Editorial Addendum/main.tex",
+      "sha256": "17d45fc6c8708e845b7ccaf054d4a0c56ecb75e269855de2a23f3b8b7fc12293",
+      "bytes": 4857
+    },
+    {
+      "path": "/Users/oubiwann/Documents/ChatGPT/David Trumper/Problemarium Editorial Addendum/report-header.tex",
+      "sha256": "82b9558346b8f4f9ade52fd3fd861952b67c62cbd329d3599dd7b96230177d9d",
+      "bytes": 788
+    },
+    {
+      "path": "/Users/oubiwann/Documents/ChatGPT/David Trumper/Problemarium Editorial Addendum/build-addendum.sh",
+      "sha256": "0fa6076714aabb7a78697948f6b09b82f9d4d181dde8581e48070178ec93c938",
+      "bytes": 316
+    },
+    {
+      "path": "/Users/oubiwann/Documents/ChatGPT/David Trumper/Problemarium Editorial Addendum/canonical-record.md",
+      "sha256": "b473afbfc421aa8d3d497dd782ccb8442d5e121507f5911e8ff328b5154c03ac",
+      "bytes": 6495
+    },
+    {
+      "path": "/Users/oubiwann/Documents/ChatGPT/David Trumper/Problemarium Editorial Addendum/applied-diffeq1.patch",
+      "sha256": "a31e367b97b99e2a9e1c05e9d32da6d18920ee913fe9e35386c54166b7c270a8",
+      "bytes": 1364
+    },
+    {
+      "path": "/Users/oubiwann/Documents/ChatGPT/David Trumper/Problemarium Editorial Addendum/patch-provenance.json",
+      "sha256": "bce36a471679cc19bf11c6951280f3953d67ddfdd380de8620d0a88de40c8da6",
+      "bytes": 1797
+    },
+    {
+      "path": "/Users/oubiwann/Documents/ChatGPT/David Trumper/Problemarium Editorial Addendum/README.md",
+      "sha256": "d6a7d2ce3fb235fee8e686e1886b50b17da69f2b5bb054e24f55c4ac8cedb143",
+      "bytes": 1678
+    },
+    {
+      "path": "/Users/oubiwann/Documents/ChatGPT/David Trumper/Problemarium Editorial Addendum/Problemarium-DiffEq1-Addendum.pdf",
+      "sha256": "34b344a9d08b47750e9b7ac57dadeddffd225fea0d3a973c1eece1502ee7dc08",
+      "bytes": 102084
+    },
+    {
+      "path": "/Users/oubiwann/Documents/ChatGPT/David Trumper/Problemarium Editorial Addendum/Problemarium-DiffEq1-Addendum-LaTeX.zip",
+      "sha256": "9113849986cb240564b7a25ab5b3d82bb50ecb4268bfadbc3d9f2268891f12c0",
+      "bytes": 9111
+    },
+    {
+      "path": "/Users/oubiwann/Documents/ChatGPT/David Trumper/Problemarium-Corrected-Books-DiffEq1.zip",
+      "sha256": "b74dd893233d2c38feb876d8394308f33ba3326fccda625bd60685711bba338d",
+      "bytes": 12035560
+    }
+  ],
+  "verified_proofs": [
+    {
+      "path": "/private/tmp/problemarium-book-qa/p2-12-followup/root-report-proof.json",
+      "sha256": "ba096d09857a7929e5363b54a2f785f1c2bce883a358f818b13af448e83a2c1f",
+      "bytes": 2367
+    },
+    {
+      "path": "/private/tmp/problemarium-book-qa/p2-12-followup/root-final-bundle-verification.json",
+      "sha256": "a061ccc8b1eafd573347669d2e72b8fa2ad283bb1e1982e1d439f95fefa68da8",
+      "bytes": 893
+    },
+    {
+      "path": "/private/tmp/problemarium-book-qa/p2-12-followup/root-patch-proof.json",
+      "sha256": "34ac919bc045a265202444e45548e8e1e04cf478faba00f02bbd5b457acc5ebe",
+      "bytes": 3845
+    },
+    {
+      "path": "/private/tmp/problemarium-book-qa/p2-12-followup/root-saved-main-binding.json",
+      "sha256": "a26a0c355bdffb93be78a857c8c48850939f337ffc0df5b73e22e48f9020524c",
+      "bytes": 1078
+    },
+    {
+      "path": "/private/tmp/problemarium-book-qa/p2-12-followup/root-output-qa.json",
+      "sha256": "b7a50d510cfa2ccd1bce69528b9309322c148598748b63beac88a989990ca9d5",
+      "bytes": 30091
+    }
+  ],
+  "all7editable_members_exact": true,
+  "book_members": 56,
+  "status": "PASS own final root identity readback; final fresh source/companion/close gate pending"
+}

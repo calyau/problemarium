@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "source_pin": "b6ee9d2cae3c3cd5046fa07e198b23b5c29a051a",
+  "zip": "/Users/oubiwann/Documents/ChatGPT/David Trumper/Problemarium-Corrected-Books-DiffEq1.zip",
+  "zip_sha256": "b74dd893233d2c38feb876d8394308f33ba3326fccda625bd60685711bba338d",
+  "bytes": 12035560,
+  "files": 56,
+  "verified_manifest_entries": 55,
+  "source_identical_members": 52,
+  "verified_active_payloads": 42,
+  "canonical_downloads": 40,
+  "extracted_to": "/private/tmp/problemarium-book-qa/p2-12-followup/final updated \u0394 handoff qxhwh64v",
+  "offline_markdown_links": "PASS",
+  "confirmed_credits": "PASS",
+  "exact_source_delta": {
+    "Problems/10-Differential-Equations/001-diff-eq-1/diff-eq-1-solution.tex": "M",
+    "archive/Archive.pdf": "M",
+    "docs/changes/2026-11-05-diffeq1-corrections.md": "A"
+  },
+  "main_pages": 683,
+  "staged_pages": 6,
+  "prior_handoff_preserved": true
+}

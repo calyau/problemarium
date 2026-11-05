@@ -1,0 +1,58 @@
+{
+  "status": "PASS - final report actual visual/layout/source/patch/package checks",
+  "saved_main_commit": "e91cebd0feb4504b55b1622f2eca928f01f034b1",
+  "canonical_record_commit": "b6ee9d2cae3c3cd5046fa07e198b23b5c29a051a",
+  "report_directory": "/Users/oubiwann/Documents/ChatGPT/David Trumper/Problemarium Editorial Addendum",
+  "files": {
+    "main.tex": {
+      "sha256": "17d45fc6c8708e845b7ccaf054d4a0c56ecb75e269855de2a23f3b8b7fc12293",
+      "bytes": 4857
+    },
+    "report-header.tex": {
+      "sha256": "82b9558346b8f4f9ade52fd3fd861952b67c62cbd329d3599dd7b96230177d9d",
+      "bytes": 788
+    },
+    "build-addendum.sh": {
+      "sha256": "0fa6076714aabb7a78697948f6b09b82f9d4d181dde8581e48070178ec93c938",
+      "bytes": 316
+    },
+    "canonical-record.md": {
+      "sha256": "b473afbfc421aa8d3d497dd782ccb8442d5e121507f5911e8ff328b5154c03ac",
+      "bytes": 6495
+    },
+    "applied-diffeq1.patch": {
+      "sha256": "a31e367b97b99e2a9e1c05e9d32da6d18920ee913fe9e35386c54166b7c270a8",
+      "bytes": 1364
+    },
+    "patch-provenance.json": {
+      "sha256": "bce36a471679cc19bf11c6951280f3953d67ddfdd380de8620d0a88de40c8da6",
+      "bytes": 1797
+    },
+    "README.md": {
+      "sha256": "d6a7d2ce3fb235fee8e686e1886b50b17da69f2b5bb054e24f55c4ac8cedb143",
+      "bytes": 1678
+    },
+    "Problemarium-DiffEq1-Addendum.pdf": {
+      "sha256": "34b344a9d08b47750e9b7ac57dadeddffd225fea0d3a973c1eece1502ee7dc08",
+      "bytes": 102084
+    },
+    "Problemarium-DiffEq1-Addendum-LaTeX.zip": {
+      "sha256": "9113849986cb240564b7a25ab5b3d82bb50ecb4268bfadbc3d9f2268891f12c0",
+      "bytes": 9111
+    }
+  },
+  "actual_report_pages": 2,
+  "embedded_font_resources": 9,
+  "latex_final_warnings": 0,
+  "actual_visual_review_pages": [
+    1,
+    2
+  ],
+  "rendered_images": {
+    "/private/tmp/problemarium-book-qa/p2-12-followup/addendum-final-1.png": "5d0689b8749a41f05710fc5df111e7821442bc845b98727e5294bb12beb6503e",
+    "/private/tmp/problemarium-book-qa/p2-12-followup/addendum-final-2.png": "f38c38aa5cf089cdbb9065a3d91d536433802f6df62f175f2721a29be4b9cfbb"
+  },
+  "canonical_refresh_preserves_reviewed_tex_and_pdf": true,
+  "strict_patch_application_proof": "/private/tmp/problemarium-book-qa/p2-12-followup/root-patch-proof.json",
+  "scope": "Source/book technical checks and authoring QA only; fresh final companion/project acceptance separate."
+}
