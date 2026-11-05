@@ -3,7 +3,7 @@
 project: project02-perl-rehabilitation
 status: active
 created: 2026-11-04
-plan-version: 1.13
+plan-version: 1.14
 owner: Duncan McGreggor
 content-owner: David Trumper
 source-baseline: 24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0
@@ -384,6 +384,10 @@ The preceding supplied equation is `500\dot y+1000y=0`; the next line already fa
 
 CDC read the complete statement, solution and actual script and confirmed the missing-operator span occurs only in this canonical TeX source. Verification after authorization would check the two exact byte spans, unchanged model/script/plot bytes, the pole/initial condition, and actual rendered solution/attached filename. No absent answer or new teaching derivation is proposed. If authorized, schedule a separate scoped editorial follow-up and report addendum; do not silently expand the six-file assignment or claim David personally approved.
 
+## New explicit P2-12 authorization
+
+On2026-11-05 Duncan explicitly authorized the two exact DiffEq1 spans above, as relayed by root (async response call6be670…); this supersedes the P2-12hold only for those two edits. They are authorized, not yet applied/accepted. Supplemental arc04-authorized-diffeq1-followup owns exact source/addendum/mainPDF propagation and fresh/root verification; original three accepted arcs and six-file report remain at their actual pins. P2-DODOperator and original PUB/P2-05deferrals remain unchanged. No model/script/plot or other content edit is authorized.
+
 ## Version history
 
 - 2026-11-04 — Plan 1.0: translate Duncan's six requested steps into three
@@ -418,3 +422,5 @@ CDC read the complete statement, solution and actual script and confirmed the mi
 - 2026-11-05 — Plan1.12: all ten corrected-book and six Arc2 criteria independently accepted6926593, with exact46saved products,683/6books,234assertions/full strictLinux, root689page/40download QA and actual140M/54contents/154parser census. Project ledger30done/6open/2explicitdeferrals. Select five-path Arc3 Windows retirement; retain accepted second PDFs by exact unchanged runtime/product identity. P2-12remains open/held; no model, content or publication authority inferred.
 
 - 2026-11-05 — Plan1.13: Arc3sixchild/threearc and final composed engineering capability independently accepted4b51208; exact five-path retirement, actual post-removal Mac/strictLinux source/consumer proof, all46accepted products retained. Source1915payloads and55fileofflinebundle verified. Project ledger34done/2open/2explicitdeferrals; P2-DODOperator acceptance andP2-12OPEN/HELD remain, PUB/P2-05deferred. All unblocked engineering work complete; no push/tag/mainmerge/publication or content decision inferred.
+
+- 2026-11-05 — Plan1.14: record Duncan explicit P2-12two-span authorization; open bounded supplemental arc4 at4b, exact three source paths, separate canonical addendum/root companion and checked main-only propagation. P2-12remains open until actual acceptance; prior records/products preserved.

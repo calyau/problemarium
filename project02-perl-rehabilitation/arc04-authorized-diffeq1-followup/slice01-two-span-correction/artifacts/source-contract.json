@@ -1,0 +1,22 @@
+{
+  "baseline": "4b51208eea7a47f1772775b5aab9b857270cac08",
+  "teaching_source": "Problems/10-Differential-Equations/001-diff-eq-1/diff-eq-1-solution.tex",
+  "source_before_sha256": "678d8a6230b0fc923d2f5d24f3bdd2003ac245deefe4784ec1a445b739d4d391",
+  "source_expected_after_sha256": "0ea60028d1592ca9e4f9d17cc1f14520e852bba627b0849e137606edf6ad9e7e",
+  "source_mode": "100755",
+  "crlf_count": 36,
+  "exact_source_allowlist": [
+    "Problems/10-Differential-Equations/001-diff-eq-1/diff-eq-1-solution.tex",
+    "docs/changes/2026-11-05-diffeq1-corrections.md",
+    "archive/Archive.pdf"
+  ],
+  "unchanged_saved_paths": [
+    "archive/Archive.tex",
+    "archive/inventory.json",
+    "archivenew/ArchiveNew.tex",
+    "archivenew/ArchiveNew.pdf",
+    "archivenew/inventory.json"
+  ],
+  "authority": "Duncan explicitly authorized exactly these two P2-12 edits, relayed by root 2026-11-05. No personal David approval inferred.",
+  "status": "Authorized, not yet applied"
+}
