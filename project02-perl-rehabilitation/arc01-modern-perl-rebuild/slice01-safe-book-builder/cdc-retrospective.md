@@ -1,6 +1,6 @@
 # CDC retrospective — Safe book builder
 
-2026-11-05; CDC `/root/project02_cdc`, SolHigh. Implementation verification passed at84aec0a; documentation/arc fresh gates pending. This analyzes the observed workflow, not a model comparison.
+2026-11-05; CDC `/root/project02_cdc`, SolHigh. Implementation verification passed at84aec0a; subsequent fresh documentation/arc gates passed atb4cb930 (see closing follow-through). This analyzes the observed workflow, not a model comparison.
 
 Real reader/subprocess checks did the most useful work: they caught pdflatex invocation-name semantics, exact-extension dispatch, TeX's independent case-fold fallback, and a missing header terminal newline. A passing filesystem-case test or inventory assertion alone did not prove reader consumption. Recommendation for subsequent slices: prescribe the complete consumer boundary and require one real public-path fixture before scaling to full corpus. The actual8case matrix and nonroot source snapshots now discriminate those failures.
 

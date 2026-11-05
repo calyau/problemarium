@@ -1,6 +1,6 @@
 # CDC verification — Safe book builder
 
-Reviewer: `/root/project02_cdc`, approved OpenAI gpt-6.1-sol high, separate from implementing CC `/root/project02_cdc/project02_cc` (gpt-6-luna high). Two-contributor Autonomous Mode. **Current verdict: pending stable source/CC handoff and full independent reproduction.** This record begins with actual preliminary review, not a pre-filled acceptance.
+Reviewer: `/root/project02_cdc`, approved OpenAI gpt-6.1-sol high, separate from implementing CC `/root/project02_cdc/project02_cc` (gpt-6-luna high). Two-contributor Autonomous Mode. **Current verdict: accepted and closed at b4cb930cf5adc44502db263fc4a874da07f08ec9.** Functional implementation was independently reproduced at84aec0a; the sole CDC-authored documentation delta and fresh Arc1 composition passed a separate approved CDC context. The chronological preliminary/failed reviews below are retained history; the final reproduction and closure sections give current disposition.
 
 ## Preliminary inspection during implementation, 2026-11-04
 

@@ -1,6 +1,6 @@
-# Arc1 closing packet — pending independent gate
+# Arc1 closing report — accepted
 
-Candidate b4cb930cf5adc44502db263fc4a874da07f08ec9 delivers the proposed safe modern-Perl rebuild and retained first comparison books. **Arc remains open until fresh independent composition review.**
+Candidate b4cb930cf5adc44502db263fc4a874da07f08ec9 delivers the proposed safe modern-Perl rebuild and retained first comparison books. **Arc accepted and closed after fresh independent composition PASS on2026-11-05.** The original assembled packet below is retained with its then-pending gate descriptions; the accepted closure section and actual cdc-verification.md supersede those statuses.
 
 Only planned child is slice01-safe-book-builder. Functional implementation independently accepted at84aec0a; seven child rows done, S1-07 awaiting fresh review of the sole CDC-authored documentation amendment. No slice dropped/deferred. Fresh reviewer must verify that amendment first, then execute assembled main/staged commands on a fresh output at candidate pin; instructions in `cdc-composition-prompt.md`.
 
