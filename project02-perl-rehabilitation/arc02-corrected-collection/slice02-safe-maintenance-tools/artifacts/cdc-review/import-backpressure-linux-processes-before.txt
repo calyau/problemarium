@@ -1,0 +1,42 @@
+    PID    PPID S WCHAN  COMMAND
+      1       0 S -      sleep infinity
+   1091       1 Z -      [git] <defunct>
+   1101       1 Z -      [git] <defunct>
+   1122       1 Z -      [git] <defunct>
+   1145       1 Z -      [git] <defunct>
+   1169       1 Z -      [git] <defunct>
+   1201       1 Z -      [git] <defunct>
+   1252       1 Z -      [git] <defunct>
+   1324       1 Z -      [git] <defunct>
+   1334       1 Z -      [git] <defunct>
+   1355       1 Z -      [git] <defunct>
+   1397       1 Z -      [git] <defunct>
+   1421       1 Z -      [git] <defunct>
+   1470       1 Z -      [git] <defunct>
+   1535       1 Z -      [git] <defunct>
+   1589       1 Z -      [git] <defunct>
+   1599       1 Z -      [git] <defunct>
+   1620       1 Z -      [git] <defunct>
+   1643       1 Z -      [git] <defunct>
+   1667       1 Z -      [git] <defunct>
+   1699       1 Z -      [git] <defunct>
+   1752       1 Z -      [git] <defunct>
+   1907       1 Z -      [git] <defunct>
+   1918       1 Z -      [git] <defunct>
+   1951       1 Z -      [git] <defunct>
+   1986       1 Z -      [git] <defunct>
+   2010       1 Z -      [git] <defunct>
+   2042       1 Z -      [git] <defunct>
+   2095       1 Z -      [git] <defunct>
+   2203       1 Z -      [git] <defunct>
+   2213       1 Z -      [git] <defunct>
+   2234       1 Z -      [git] <defunct>
+   2257       1 Z -      [git] <defunct>
+   2281       1 Z -      [git] <defunct>
+   2313       1 Z -      [git] <defunct>
+   2366       1 Z -      [git] <defunct>
+   2587       0 S poll_s python3 -B -
+   2593    2587 S anon_p python3 -B /tmp/cdc-importer-3bb.py --source /tmp/cdc-import-backpressure-uvl62__3/source --destination /tmp/cdc-import-backpressure-uvl62__3/destination
+   2619       1 Z -      [git] <defunct>
+   2621    2593 S anon_p git cat-file --batch
+   2622    2587 R -      ps -axo pid,ppid,state,wchan,command

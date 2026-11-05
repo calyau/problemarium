@@ -1,0 +1,18 @@
+{
+  "timeout": true,
+  "returncode": -15,
+  "base": "/tmp/cdc-import-backpressure-uvl62__3",
+  "files": 1800,
+  "bytes": 7372800,
+  "elapsed": 15.02971858996898,
+  "source_commit": "3bb071fc09a12cdabf3ed6c1c844c42e3fec06d4",
+  "command": [
+    "python3",
+    "-B",
+    "/tmp/cdc-importer-3bb.py",
+    "--source",
+    "/tmp/cdc-import-backpressure-uvl62__3/source",
+    "--destination",
+    "/tmp/cdc-import-backpressure-uvl62__3/destination"
+  ]
+}

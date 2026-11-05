@@ -1,0 +1,18 @@
+{
+  "timeout": false,
+  "returncode": 0,
+  "base": "/private/tmp/problemarium-cdc-import-backpressure-ivvl_574",
+  "files": 1800,
+  "bytes": 7372800,
+  "elapsed": 0.9255180424079299,
+  "source_commit": "3bb071fc09a12cdabf3ed6c1c844c42e3fec06d4",
+  "command": [
+    "python3",
+    "-B",
+    "/Users/oubiwann/lab/calyau/problemarium/.worktrees/release-1.1.x/docs/provenance/import_archive.py",
+    "--source",
+    "/private/tmp/problemarium-cdc-import-backpressure-ivvl_574/source",
+    "--destination",
+    "/private/tmp/problemarium-cdc-import-backpressure-ivvl_574/destination"
+  ]
+}
