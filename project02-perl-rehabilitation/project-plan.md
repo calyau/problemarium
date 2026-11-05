@@ -3,7 +3,7 @@
 project: project02-perl-rehabilitation
 status: active
 created: 2026-11-04
-plan-version: 1.2
+plan-version: 1.3
 owner: Duncan McGreggor
 content-owner: David Trumper
 source-baseline: 24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0
@@ -256,7 +256,7 @@ their runtime and coverage limits; they cannot be reported as MATLAB certificati
 
 ## Pending content-owner decisions — reviewable proposals, not applied
 
-Prepared by CDC on 2026-11-04 against source baseline `24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0`. Duncan coordinates David's decisions. The following exact proposal is **not applied to release source**; approval must be recorded before the affected changes. The first PDF retains baseline mathematics.
+Prepared by CDC on 2026-11-04 against source baseline `24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0`. Duncan coordinates David's decisions. The following exact proposal is **approved but not yet applied to release source**. On 2026-11-04 Duncan explicitly answered “Authorize these specific edits” to the asynchronous review of this exact section. This supersedes the David-review hold for these listed changes only, with mathematical/model checks retained. Apply them in Arc 2 after preserving the first PDF; all other source/reuse and historical-register decisions remain held. The first PDF retains baseline mathematics.
 
 - **TEX-006:** replace the second repeated second derivative in both higher-order variants with `a_1 dx/dt`. The supplied coefficient vector is `[1,10,35,50,24]`; its polynomial factors as `(s+1)(s+2)(s+3)(s+4)`. Preserve both variants and their different exposition.
 - **MATLAB-004:** change only three displayed plot titles from `1000y` to `10000y` (two in diff2sol, one in diff3sol), matching the supplied statements/models; computed solutions are unchanged.
@@ -351,3 +351,5 @@ Other held decisions remain separate: PUB-001's source acknowledgements/terms, a
   preserve David's editorial gates and separate merge/publication authority.
 
 - 2026-11-04 — Plan 1.2: source-grounded unapplied content proposals prepared during Arc 1; record P2-08 (missing answer/isolated time typo) for Arc 2, retaining owner approval gates.
+
+- 2026-11-04 — Plan 1.3: Duncan explicitly authorized the exact pending mathematical/editorial patch via content-review reply. Supersede the David-review hold only for these listed edits; application waits until after the first-PDF baseline.
