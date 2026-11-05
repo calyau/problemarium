@@ -7,6 +7,7 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
  
 \documentclass[11pt]{report}
+\usepackage[cp1252]{inputenc}
 \usepackage[margin=1.0in,nohead, foot=.5in]{geometry}	%Sets 1 inch margins
 \usepackage{graphicx}				%Allows graphic usage
 \usepackage{amssymb}				%AMS Math Library
@@ -61,7 +62,10 @@
 \newcommand{\inputnosolution}[2]{\subsection{#1} \def\problemdir{} \def\problempath{nosolution} \problabel{#1 Solution} \input{\problempath} \def\problem{#2} \setcounter{figure}{0} \setcounter{equation}{0}}
 
 %Inputscript, command to input MATLAB m-file into document at end of a problem.
-\newcommand{\inputscript}[2]{ \subsubsection{#1} \href{Auxfiles/#1}{Download} \def\problemdir{\topicdir #2/} \fontsize{8}{10} \verbatiminput{\problemdir/#1} \normalsize }
+\newcommand{\inputscript}[3]{ \subsubsection{#1} \href{Auxfiles/#3}{Download} \def\problemdir{\topicdir #2/} \fontsize{8}{10} \verbatiminput{\problemdir/#1} \normalsize }
+
+%Inputfile, command for a video or other downloadable attachment.
+\newcommand{\inputfile}[1]{\subsubsection{Attachment} \href{Auxfiles/#1}{Download}}
 
 %Problabel, command to label problems. Used by Inputproblem and	Inputnosolution.
 \newcommand{\problabel}[1]{\label{prob:#1}}
@@ -73,7 +77,8 @@
 %User Commands. These commands are used in individual tex files. Editing command names will require editing all tex source files.
 
 %Fig, command to place figures. First input is file name (no extension), second is size parameters (width, height, scale, rotation etc), and third is caption. 
-\newcommand{\fig}[3]{\def\figpath{\problemdir #1} \begin{figure}[H] \begin{center}\includegraphics[#2]{\figpath.\gmode} \caption{#3}\figlabel{#1}\end{center}\end{figure}} 
+\newcommand{\pmfigresolve}[1]{\ifcsname pmfig:#1\endcsname\csname pmfig:#1\endcsname\else #1\fi}
+\newcommand{\fig}[3]{\def\figpath{\problemdir \pmfigresolve{#1}} \begin{figure}[H] \begin{center}\includegraphics[#2]{\figpath.\gmode} \caption{#3}\figlabel{#1}\end{center}\end{figure}}
 
 %Figref, command used to refer to figures. Single argument is figure file name (no extension).
 \newcommand{\figref}[1]{\ref{fig:#1 \problemfiglabel}}

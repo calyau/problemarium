@@ -48,3 +48,23 @@ terms, including those in `replace.pl` and `larryreplace.pl`.
 See [import provenance](docs/provenance/IMPORT.md) for the timestamp reconstruction,
 file manifest and preservation checks. The Git history reconstructs the surviving
 snapshot from file modification times; it is not recovered original history.
+
+## Rebuilding the books
+
+The maintained entrypoints are `Archive.pl` for `Problems/` and `ArchiveNew.pl`
+for the staged `ProblemsNew/` collection. Use Perl 5.44.0 and a TeX installation
+with `pdflatex` available on `PATH`:
+
+```sh
+perl Archive.pl --output /path/to/new-main-build
+perl ArchiveNew.pl --output /path/to/new-staged-build
+```
+
+Each output path must be new. The builder discovers sources without changing
+them and keeps the PDF, generated driver, input inventory, diagnostics and
+nested `Auxfiles/` in that workspace. `--source-root ROOT` selects another
+checkout; `--pdflatex EXECUTABLE` selects the TeX executable. `--generate-only`
+creates the driver and attachments without claiming a PDF build. See
+[`docs/BUILDING.md`](docs/BUILDING.md) for details and known first-build
+limitations. The scripts in `Old and Unused Files/` and EPS conversion helpers
+are historical and are not supported build commands.

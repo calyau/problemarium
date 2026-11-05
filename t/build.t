@@ -1,0 +1,159 @@
+use strict;
+use warnings;
+use Test::More;
+use File::Temp qw(tempdir);
+use File::Path qw(make_path);
+use File::Spec;
+use Cwd qw(abs_path getcwd);
+use JSON::PP qw(decode_json);
+use Encode qw(encode);
+
+my $repo = abs_path(File::Spec->catdir(File::Spec->curdir));
+my $perl = $^X;
+my $tmp = tempdir('problemarium fixture with spaces ;XXXXXX', TMPDIR => 1, CLEANUP => 1);
+my $root = File::Spec->catdir($tmp, 'source ; should-not-run');
+my $output = File::Spec->catdir($tmp, 'first output');
+make_path(File::Spec->catdir($root, 'Problems', '01-Topic', '002-Alpha'));
+make_path(File::Spec->catdir($root, 'Problems', '01-Topic', '001-Zebra'));
+make_path(File::Spec->catdir($root, 'Problems', 'xignored'));
+open my $ordinary,'>',File::Spec->catfile($root,'Problems','ordinary.txt') or die $!; print {$ordinary} 'not a topic'; close $ordinary;
+open my $f, '>', File::Spec->catfile($root,'Problems','01-Topic','001-Zebra','zebra.tex') or die $!;
+print {$f} encode('cp1252', "% Zebra\x{00AE} title\n\\fig{Diagram}{width=1in}{fixture}\n"); close $f;
+open $f, '>', File::Spec->catfile($root,'Problems','01-Topic','001-Zebra','zEBra-sOLUTION.tex') or die $!;
+print {$f} "% Solution\n"; close $f;
+open $f, '>', File::Spec->catfile($root,'Problems','01-Topic','001-Zebra','diagram.pdf') or die $!; print {$f} 'pdf'; close $f;
+for my $name ('car.m','sol.m','carsol.m','xdebug.m','shared.mov') {
+  open $f, '>', File::Spec->catfile($root,'Problems','01-Topic','001-Zebra',$name) or die $!;
+  print {$f} "$name from zebra\n"; close $f;
+}
+for my $p ('002-Alpha') {
+  my $stem = substr($p,4); make_path(File::Spec->catdir($root,'Problems','01-Topic',$p));
+  open $f, '>', File::Spec->catfile($root,'Problems','01-Topic',$p,"$stem.tex") or die $!;
+  print {$f} "% $stem title\n"; close $f;
+  open $f, '>', File::Spec->catfile($root,'Problems','01-Topic',$p,'car.m') or die $!;
+  print {$f} "car from $p\n"; close $f;
+}
+make_path(File::Spec->catdir($root,'archive'));
+open $f, '>', File::Spec->catfile($root,'archive','ArchiveHeader.tex') or die $!; print {$f} "% header\n"; close $f;
+open $f, '>', File::Spec->catfile($root,'archive','nosolution.tex') or die $!; print {$f} "No solution\n"; close $f;
+
+sub invoke {
+  my ($script,@args)=@_;
+  my $code = system {$perl} $perl, File::Spec->catfile($repo,$script), @args;
+  return $code == -1 ? 255 : $code >> 8;
+}
+
+is(invoke('Archive.pl','--source-root',$root,'--output',$output,'--generate-only'),0,'generate-only public CLI accepts metacharacter source path');
+ok(-l File::Spec->catfile($output,'Problems'),'workspace links read-only source collection');
+my $driver = do { local $/; open my $fh,'<',File::Spec->catfile($output,'archive','Archive.tex') or die $!; <$fh> };
+like($driver,qr/\\inputproblem\{Zebra\xAE title\}\{001-Zebra\}\{Zebra\}/,'primary input uses stable ID and title');
+like($driver,qr/\\inputsolution\{Zebra\xAE title\}\{001-Zebra\}\{zEBra-sOLUTION\}/,'case-folded solution selection uses actual stem');
+like($driver,qr/pmfig:Diagram\\endcsname\{diagram\}/,'case-folded figure is mapped to actual PDF stem');
+unlike($driver,qr/xdebug\.m/,'x-prefixed attachment omitted');
+like($driver,qr/\\inputscript\{carsol\.m\}/,'solution script appears in solutions portion');
+unlike(substr($driver,0,index($driver,'\\chapter{Solutions}')),qr/carsol\.m|sol\.m/,'solution scripts do not leak into problem portion');
+my $inv = decode_json(do { local $/; open my $fh,'<',File::Spec->catfile($output,'inventory.json') or die $!; <$fh> });
+is($inv->{problems},2,'initial inventory includes the two preexisting problems');
+is_deeply([map { $_->{problem} } @{$inv->{inputs}}],[qw(001-Zebra 002-Alpha)],'ordering preserves IDs despite reverse creation order');
+make_path(File::Spec->catdir($root,'Problems','01-Topic','003-Beta'));
+open $f,'>',File::Spec->catfile($root,'Problems','01-Topic','003-Beta','Beta.tex') or die $!; print {$f} '% Beta title\n'; close $f;
+my $after_add=File::Spec->catdir($tmp,'after append');
+is(invoke('Archive.pl','--source-root',$root,'--output',$after_add,'--generate-only'),0,'adding a new numbered problem builds into another fresh workspace');
+my $added=decode_json(do { local $/; open my $fh,'<',File::Spec->catfile($after_add,'inventory.json') or die $!; <$fh> });
+is_deeply([map { $_->{problem} } @{$added->{inputs}}],[qw(001-Zebra 002-Alpha 003-Beta)],'adding 003 preserves existing IDs and appends in numeric order');
+ok(-f File::Spec->catfile($output,'Auxfiles','01-Topic','001-Zebra','car.m'),'ordinary script copied into nested attachment path');
+ok(-f File::Spec->catfile($output,'Auxfiles','01-Topic','001-Zebra','carsol.m'),'solution script copied into nested attachment path');
+ok(-f File::Spec->catfile($output,'Auxfiles','01-Topic','001-Zebra','shared.mov'),'movie copied into nested attachment path');
+open $f,'>',File::Spec->catfile($output,'keep.bin'); print {$f} 'prior bytes'; close $f;
+is(invoke('Archive.pl','--source-root',$root,'--output',$output,'--generate-only'),1,'existing successful workspace is refused');
+open my $keep,'<',File::Spec->catfile($output,'keep.bin') or die $!; is(<$keep>,'prior bytes','refusal preserves prior successful output bytes'); close $keep;
+ok(!-e File::Spec->catfile($tmp,'should-not-run'),'shell metacharacters in source path do not execute a command');
+
+# The staged public entrypoint uses unnumbered names and the same role policy.
+make_path(File::Spec->catdir($root,'ProblemsNew','New','Car'),File::Spec->catdir($root,'ProblemsNew','New','Other'),File::Spec->catdir($root,'archivenew'));
+open $f,'>',File::Spec->catfile($root,'archivenew','ArchiveNewHeader.tex') or die $!; print {$f} "% header\n"; close $f;
+open $f,'>',File::Spec->catfile($root,'archivenew','nosolution.tex') or die $!; print {$f} "No solution\n"; close $f;
+for my $p (qw(Car Other)) {
+  open $f,'>',File::Spec->catfile($root,'ProblemsNew','New',$p,"$p.tex") or die $!;
+  print {$f} "% $p title\n"; close $f;
+  for my $n ('car.m','sol.m','carsol.m','xdebug.m') {
+    open $f,'>',File::Spec->catfile($root,'ProblemsNew','New',$p,$n) or die $!;
+    print {$f} "$p:$n\n"; close $f;
+  }
+}
+my $staged_output=File::Spec->catdir($tmp,'staged output');
+is(invoke('ArchiveNew.pl','--source-root',$root,'--output',$staged_output,'--generate-only'),0,'staged public CLI builds unnumbered fixture');
+my $staged_driver=do { local $/; open my $fh,'<',File::Spec->catfile($staged_output,'archivenew','ArchiveNew.tex') or die $!; <$fh> };
+unlike(substr($staged_driver,0,index($staged_driver,'\\chapter{Solutions}')),qr/carsol\.m|sol\.m/,'staged solution scripts are absent from problem portion');
+like(substr($staged_driver,index($staged_driver,'\\chapter{Solutions}')),qr/carsol\.m/,'staged solution scripts appear in solutions portion');
+my $car_one=File::Spec->catfile($staged_output,'Auxfiles','New','Car','car.m');
+my $car_two=File::Spec->catfile($staged_output,'Auxfiles','New','Other','car.m');
+open my $c1,'<',$car_one or die $!; my $b1=<$c1>; close $c1;
+open my $c2,'<',$car_two or die $!; my $b2=<$c2>; close $c2;
+isnt($b1,$b2,'same attachment basename in separate problems retains distinct bytes');
+my $staged_inv=decode_json(do { local $/; open my $fh,'<',File::Spec->catfile($staged_output,'inventory.json') or die $!; <$fh> });
+is($staged_inv->{problems},2,'staged inventory counts both fixture problems');
+ok(!grep({ !-f File::Spec->catfile($staged_output,$_->{destination}) } @{$staged_inv->{attachments}}),'published attachment inventory destinations remain valid workspace-relative paths');
+
+my $badroot = File::Spec->catdir($tmp,'missing primary');
+make_path(File::Spec->catdir($badroot,'Problems','01-Topic','001-Missing'),File::Spec->catdir($badroot,'archive'));
+open $f,'>',File::Spec->catfile($badroot,'archive','ArchiveHeader.tex'); print {$f} '% header'; close $f;
+open $f,'>',File::Spec->catfile($badroot,'archive','nosolution.tex'); print {$f} 'none'; close $f;
+is(invoke('Archive.pl','--source-root',$badroot,'--output',File::Spec->catdir($tmp,'bad-output'),'--generate-only'),1,'missing required primary fails before publication');
+
+my $unreadable_primary_root=File::Spec->catdir($tmp,'unreadable primary source');
+my $unreadable_primary=File::Spec->catdir($unreadable_primary_root,'Problems','01-Topic','001-Read');
+make_path($unreadable_primary,File::Spec->catdir($unreadable_primary_root,'archive'));
+for my $name ('ArchiveHeader.tex','nosolution.tex') { open $f,'>',File::Spec->catfile($unreadable_primary_root,'archive',$name) or die $!; print {$f} '% file'; close $f }
+my $bad_primary=File::Spec->catfile($unreadable_primary,'Read.tex'); open $f,'>',$bad_primary or die $!; print {$f} "% title\n"; close $f; chmod 0000,$bad_primary;
+is(invoke('Archive.pl','--source-root',$unreadable_primary_root,'--output',File::Spec->catdir($tmp,'unreadable-primary-output'),'--generate-only'),1,'unreadable primary input fails before publication');
+chmod 0644,$bad_primary;
+
+my $unreadable_root=File::Spec->catdir($tmp,'unreadable attachment source');
+my $unreadable_problem=File::Spec->catdir($unreadable_root,'Problems','01-Topic','001-Read');
+make_path($unreadable_problem,File::Spec->catdir($unreadable_root,'archive'));
+for my $name ('ArchiveHeader.tex','nosolution.tex') { open $f,'>',File::Spec->catfile($unreadable_root,'archive',$name) or die $!; print {$f} '% file'; close $f }
+open $f,'>',File::Spec->catfile($unreadable_problem,'Read.tex') or die $!; print {$f} "% title\n"; close $f;
+my $unreadable_attachment=File::Spec->catfile($unreadable_problem,'data.m');
+open $f,'>',$unreadable_attachment or die $!; print {$f} 'attachment'; close $f; chmod 0000,$unreadable_attachment;
+is(invoke('Archive.pl','--source-root',$unreadable_root,'--output',File::Spec->catdir($tmp,'copy-failure'),'--generate-only'),1,'unreadable attachment copy fails before publication');
+chmod 0644,$unreadable_attachment;
+
+my $blocked_parent=File::Spec->catdir($tmp,'blocked-parent'); make_path($blocked_parent); chmod 0555,$blocked_parent;
+is(invoke('Archive.pl','--source-root',$root,'--output',File::Spec->catdir($blocked_parent,'output'),'--generate-only'),1,'blocked output parent fails safely');
+chmod 0755,$blocked_parent;
+
+my $duplicate_root=File::Spec->catdir($tmp,'duplicate numeric ids');
+make_path(File::Spec->catdir($duplicate_root,'Problems','01-Topic','001-First'),File::Spec->catdir($duplicate_root,'Problems','01-Topic','001-Second'),File::Spec->catdir($duplicate_root,'archive'));
+for my $name ('ArchiveHeader.tex','nosolution.tex') { open $f,'>',File::Spec->catfile($duplicate_root,'archive',$name) or die $!; print {$f} '% file'; close $f }
+for my $name ('First','Second') { open $f,'>',File::Spec->catfile($duplicate_root,'Problems','01-Topic',"001-$name","$name.tex") or die $!; print {$f} "% title\\n"; close $f }
+is(invoke('Archive.pl','--source-root',$duplicate_root,'--output',File::Spec->catdir($tmp,'duplicate-output'),'--generate-only'),1,'duplicate numeric IDs fail before publication');
+
+my $child = File::Spec->catfile($tmp,'fake pdflatex');
+my $child_target=File::Spec->catfile($tmp,'fake-pdflatex-runner');
+open $f,'>',$child_target or die $!;
+print {$f} <<'SH';
+#!/bin/sh
+name=${0##*/}
+[ "$name" = "fake pdflatex" ] || exit 17
+touch relative-executable-ran
+exit 9
+SH
+close $f; chmod 0755,$child_target;
+symlink($child_target,$child) or die $!;
+my $missing_tool=File::Spec->catdir($tmp,'missing tool');
+is(invoke('Archive.pl','--source-root',$root,'--output',$missing_tool,'--pdflatex','problemarium-no-such-pdflatex'),1,'missing TeX executable fails safely');
+ok(!-e $missing_tool,'missing TeX executable does not publish output');
+my $failed = File::Spec->catdir($tmp,'failed render');
+is(invoke('Archive.pl','--source-root',$root,'--output',$failed,'--pdflatex',$child),1,'nonzero TeX child status propagates');
+ok(!-e $failed,'failed render is not published');
+my $start=getcwd(); chdir $tmp or die $!;
+my $relative_failed=File::Spec->catdir($tmp,'relative executable render');
+is(invoke('Archive.pl','--source-root',$root,'--output',$relative_failed,'--pdflatex','./fake pdflatex'),1,'relative executable path with spaces resolves before child chdir');
+chdir $start or die $!;
+my @relative_marks=glob(File::Spec->catfile($tmp,'.problemarium-build-*','archive','relative-executable-ran'));
+ok(@relative_marks,'relative pdflatex executable actually ran from the staged book directory');
+my @staging = glob(File::Spec->catfile($tmp,'.problemarium-build-*'));
+ok(@staging >= 1,'failed staging is retained for diagnosis');
+
+done_testing();

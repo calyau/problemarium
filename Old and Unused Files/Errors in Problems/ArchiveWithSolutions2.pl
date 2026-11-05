@@ -8,8 +8,8 @@ use strict;
 
 
 my $dir = "Problems"; #sets initial search directory
-my @topiclist = do dirlisterx($dir); #maps initial search direcory
-my $titledreturn= do topicspacer(@topiclist);
+my @topiclist = dirlisterx($dir); #maps initial search direcory
+my $titledreturn= topicspacer(@topiclist);
 my %topichash = %{$titledreturn};
 
 my @topicpaths= sort keys %topichash; # pulls sorted list of topics
@@ -17,8 +17,8 @@ my @topicpaths= sort keys %topichash; # pulls sorted list of topics
 foreach my $topicvar (@topicpaths)
 {
         my $dir = "Problems/$topicvar";
-        my @problemlist = do dirlister($dir);
-        my $titledproblem = do problemspacer($topicvar, @problemlist);
+        my @problemlist = dirlister($dir);
+        my $titledproblem = problemspacer($topicvar, @problemlist);
         @{$topichash{$topicvar}}[1] = $titledproblem;
 
 }
@@ -61,7 +61,7 @@ open(outfile, ">ArchiveWithSolutions2.tex")  or die "Can't create ArchiveWithSol
 print outfile "@latex";
 close outfile;
 
-system "mkdir \outfiles";
+system "mkdir outfiles";
 system "pdflatex ArchiveWithSolutions2.tex -aux-directory outfiles"; #launches pdflatex to create ArchiveWithSoluctions.pdf. Ran 3 times.
 system "pdflatex ArchiveWithSolutions2.tex -aux-directory outfiles"; #launches pdflatex to create ArchiveWithSoluctions.pdf. Ran 3 times.
 system "pdflatex ArchiveWithSolutions2.tex -aux-directory outfiles"; #launches pdflatex to create ArchiveWithSoluctions.pdf. Ran 3 times.
