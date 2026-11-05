@@ -1,0 +1,14 @@
+[
+  {
+    "label": "prob:Recitation 13 Problem",
+    "scope": "ProblemsNew/New/014-R13/P",
+    "page": 4,
+    "destination": "subsection.4"
+  },
+  {
+    "label": "prob:Recitation 13 Problem Solution",
+    "scope": "ProblemsNew/New/014-R13/S",
+    "page": 6,
+    "destination": "subsection.8"
+  }
+]

@@ -1,0 +1,48 @@
+{
+  "pin": "692659383ed977a87129d379873342c839b4c1fe",
+  "branch": "release/1.1.x",
+  "clean_at_intake": true,
+  "peeled_1.0.0": "24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0",
+  "paths": [
+    {
+      "path": "Archive.bat",
+      "bytes": 205,
+      "sha256": "415fd6795a0479fa26c30f3bf740fb74b067e14b6c66c2e6e576348249ccfe7b",
+      "mode": "0755",
+      "git_blob": "5f6040896e596a1b79599a43163348aecf4e70b7",
+      "tag_blob": "5f6040896e596a1b79599a43163348aecf4e70b7"
+    },
+    {
+      "path": "Autorunperl.bat",
+      "bytes": 200,
+      "sha256": "9f10d86cf6e531005abdab2aa4273c30e060c21055ceefa927636aadcb50f291",
+      "mode": "0755",
+      "git_blob": "9c469962b69c5f7a96e77906e94a19b920dfc751",
+      "tag_blob": "9c469962b69c5f7a96e77906e94a19b920dfc751"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4991,
+      "sha256": "3964700aa92e2eac62d9c66f1f78e66c82a06263cf1c1fe4769d32fc14d31563",
+      "mode": "0644",
+      "git_blob": "a400e152eb7d60022c7d3a7d032bef1124570150",
+      "tag_blob": null
+    },
+    {
+      "path": "docs/BUILDING.md",
+      "bytes": 6681,
+      "sha256": "5c77d57f4b2d6b4fd9db188866a41a55f8bcb11d6d22ffd6e0ba35e9dab85f5d",
+      "mode": "0644",
+      "git_blob": "fea2779933ac7a3683657d95d921e6e9db58bbd6",
+      "tag_blob": null
+    },
+    {
+      "path": "docs/provenance/CONTRIBUTORS.md",
+      "bytes": 5194,
+      "sha256": "a236c33b18e6bbdb80cfdbdc5711c9a9bd48719e911143acdf60b29fa7cf3aa2",
+      "mode": "0644",
+      "git_blob": "01315580668c2c3f549fcbde4da4541ade33554b",
+      "tag_blob": null
+    }
+  ]
+}

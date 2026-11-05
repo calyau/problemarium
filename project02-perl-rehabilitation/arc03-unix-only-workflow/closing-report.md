@@ -1,0 +1,7 @@
+# Arc3 closure proposal — final macOS/Linux workflow
+
+Candidate4b51208eea7a47f1772775b5aab9b857270cac08 deletes exactly the two historical root Windows launchers and changes only three platform/credit docs. Owning immutable-source checks and root independent binding pass; actual post-removal hostMac main/staged builds/consumers pass. Fresh actual final Linux composition now passes with complete source/consumer preservation; final closing/retrospective verdict readback remains the acceptance gate, not a prefilled verdict.
+
+All46accepted Arc2 products and all other production inputs remain byte/mode-identical to692. Saved683/6PDFs retain the existing root whole-page/real40download evidence and are not regenerated for commit movement. Original Windows bytes remain recoverable at1.0.0; main/tag/manifest/mailmap/credits/notices are preserved. Current platform instructions are macOS/Linux; historical manuals and cp1252 are preserved as history/encoding.
+
+The child has six criteria and the arc three; their actual independent verdict must support canonical closure. Planned engineering outcome is34done/2open/2explicitdeferred among38project rows: BAT-001,P2-06,P2-07,P2-A3close after final proof; P2-12remains held and P2-DODstill needs finalOperator acceptance. PUB/P2-05remain the two explicit owner deferrals. Final packaging/Operator/content gates do not disappear during a software cleanup.

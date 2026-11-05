@@ -1,0 +1,110 @@
+{
+  "casefold_setting": "0",
+  "evidence_directory": "/private/tmp/problemarium-arc3-mac-4b51208-run01/evidence",
+  "git_metadata_scope": "The .git worktree pointer file is included as a source file; the Git object database is stored outside the checkout and is not traversed.",
+  "runs": [
+    {
+      "argv": [
+        "/opt/homebrew/bin/perl",
+        "Archive.pl",
+        "--output",
+        "/private/tmp/problemarium-arc3-mac-4b51208-run01/main-output",
+        "--pdflatex",
+        "/Library/TeX/texbin/pdflatex"
+      ],
+      "cwd": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/release-1.1.x",
+      "environment": {
+        "texmf_casefold_search": "0"
+      },
+      "exit_code": 0,
+      "label": "main",
+      "output": "/private/tmp/problemarium-arc3-mac-4b51208-run01/main-output",
+      "output_exists": true,
+      "seconds": 6.412,
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_bytes": 85,
+      "stdout_sha256": "717f174b78804e141ddcc335768173856339b37e602ff774b04b5a82ad4c4166"
+    },
+    {
+      "argv": [
+        "/opt/homebrew/bin/perl",
+        "ArchiveNew.pl",
+        "--output",
+        "/private/tmp/problemarium-arc3-mac-4b51208-run01/staged-output",
+        "--pdflatex",
+        "/Library/TeX/texbin/pdflatex"
+      ],
+      "cwd": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/release-1.1.x",
+      "environment": {
+        "texmf_casefold_search": "0"
+      },
+      "exit_code": 0,
+      "label": "staged",
+      "output": "/private/tmp/problemarium-arc3-mac-4b51208-run01/staged-output",
+      "output_exists": true,
+      "seconds": 1.163,
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_bytes": 85,
+      "stdout_sha256": "05dafbd695f7df20e15d66c8921a5800ec9075dc472862a86ea8f0fe25903c28"
+    }
+  ],
+  "source": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/release-1.1.x",
+  "source_after_sha256": "30dc72bd6a2134c72cb2bebd4fd729851998bfd6604f71763b4751b17536f33a",
+  "source_before_sha256": "30dc72bd6a2134c72cb2bebd4fd729851998bfd6604f71763b4751b17536f33a",
+  "source_entries_after": 2259,
+  "source_entries_before": 2259,
+  "source_entry_types_after": {
+    "dir": 343,
+    "file": 1916
+  },
+  "source_entry_types_before": {
+    "dir": 343,
+    "file": 1916
+  },
+  "source_head": "4b51208eea7a47f1772775b5aab9b857270cac08",
+  "source_snapshots_equal": true,
+  "versions": {
+    "host": {
+      "machine": "arm64",
+      "platform": "macOS-15.6.1-arm64-arm-64bit-Mach-O"
+    },
+    "pdflatex": {
+      "argv": [
+        "/Library/TeX/texbin/pdflatex",
+        "--version"
+      ],
+      "exit_code": 0,
+      "first_lines": [
+        "pdfTeX 3.14159265-2.6-1.40.21 (TeX Live 2020)",
+        "kpathsea version 6.3.2",
+        "Copyright 2020 Han The Thanh (pdfTeX) et al.",
+        "There is NO warranty.  Redistribution of this software is",
+        "covered by the terms of both the pdfTeX copyright and",
+        "the Lesser GNU General Public License."
+      ],
+      "sha256": "8b011e88fec3babf2a4ccbe57518fc230dcb9ef3a2b247035df9030333a9aa08"
+    },
+    "perl": {
+      "argv": [
+        "/opt/homebrew/bin/perl",
+        "-v"
+      ],
+      "exit_code": 0,
+      "first_lines": [
+        "",
+        "This is perl 5, version 44, subversion 0 (v5.44.0) built for darwin-thread-multi-2level",
+        "",
+        "Copyright 1987-2026, Larry Wall",
+        "",
+        "Perl may be copied only under the terms of either the Artistic License or the"
+      ],
+      "sha256": "243cc366d98ce36d8c0494ddb0d0f97f902e715776ce06cfd6f49f1cc37a7a1a"
+    },
+    "python": {
+      "executable": "/opt/homebrew/opt/python@3.14/bin/python3.14",
+      "version": "3.14.6 (main, Jun 10 2026, 10:03:53) [Clang 17.0.0 (clang-1700.6.4.2)]"
+    }
+  }
+}

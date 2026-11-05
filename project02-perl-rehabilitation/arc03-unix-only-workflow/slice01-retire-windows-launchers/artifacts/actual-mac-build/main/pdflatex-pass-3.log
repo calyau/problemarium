@@ -1,0 +1,1581 @@
+This is pdfTeX, Version 3.14159265-2.6-1.40.21 (TeX Live 2020) (preloaded format=pdflatex)
+entering extended mode
+(./Archive.tex
+LaTeX2e <2020-02-02> patch level 5
+L3 programming layer <2020-03-06>
+(/usr/local/texlive/2020/texmf-dist/tex/latex/base/report.cls
+Document Class: report 2019/12/20 v1.4l Standard LaTeX document class
+(/usr/local/texlive/2020/texmf-dist/tex/latex/base/size11.clo))
+(/usr/local/texlive/2020/texmf-dist/tex/latex/base/inputenc.sty
+(/usr/local/texlive/2020/texmf-dist/tex/latex/base/cp1252.def))
+(/usr/local/texlive/2020/texmf-dist/tex/latex/geometry/geometry.sty
+(/usr/local/texlive/2020/texmf-dist/tex/latex/graphics/keyval.sty)
+(/usr/local/texlive/2020/texmf-dist/tex/generic/iftex/ifvtex.sty
+(/usr/local/texlive/2020/texmf-dist/tex/generic/iftex/iftex.sty)))
+(/usr/local/texlive/2020/texmf-dist/tex/latex/graphics/graphicx.sty
+(/usr/local/texlive/2020/texmf-dist/tex/latex/graphics/graphics.sty
+(/usr/local/texlive/2020/texmf-dist/tex/latex/graphics/trig.sty)
+(/usr/local/texlive/2020/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)
+(/usr/local/texlive/2020/texmf-dist/tex/latex/graphics-def/pdftex.def)))
+(/usr/local/texlive/2020/texmf-dist/tex/latex/amsfonts/amssymb.sty
+(/usr/local/texlive/2020/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+(/usr/local/texlive/2020/texmf-dist/tex/latex/tools/verbatim.sty)
+(/usr/local/texlive/2020/texmf-dist/tex/latex/float/float.sty)
+(/usr/local/texlive/2020/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(/usr/local/texlive/2020/texmf-dist/tex/latex/amsmath/amstext.sty
+(/usr/local/texlive/2020/texmf-dist/tex/latex/amsmath/amsgen.sty))
+(/usr/local/texlive/2020/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+(/usr/local/texlive/2020/texmf-dist/tex/latex/amsmath/amsopn.sty))
+(/usr/local/texlive/2020/texmf-dist/tex/latex/hyperref/hyperref.sty
+(/usr/local/texlive/2020/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+(/usr/local/texlive/2020/texmf-dist/tex/latex/pdftexcmds/pdftexcmds.sty
+(/usr/local/texlive/2020/texmf-dist/tex/generic/infwarerr/infwarerr.sty))
+(/usr/local/texlive/2020/texmf-dist/tex/generic/kvsetkeys/kvsetkeys.sty)
+(/usr/local/texlive/2020/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+(/usr/local/texlive/2020/texmf-dist/tex/generic/pdfescape/pdfescape.sty)
+(/usr/local/texlive/2020/texmf-dist/tex/latex/hycolor/hycolor.sty)
+(/usr/local/texlive/2020/texmf-dist/tex/latex/letltxmacro/letltxmacro.sty)
+(/usr/local/texlive/2020/texmf-dist/tex/latex/auxhook/auxhook.sty)
+(/usr/local/texlive/2020/texmf-dist/tex/latex/kvoptions/kvoptions.sty)
+(/usr/local/texlive/2020/texmf-dist/tex/latex/hyperref/pd1enc.def)
+(/usr/local/texlive/2020/texmf-dist/tex/generic/intcalc/intcalc.sty)
+(/usr/local/texlive/2020/texmf-dist/tex/generic/etexcmds/etexcmds.sty)
+(/usr/local/texlive/2020/texmf-dist/tex/latex/url/url.sty)
+(/usr/local/texlive/2020/texmf-dist/tex/generic/bitset/bitset.sty
+(/usr/local/texlive/2020/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty))
+(/usr/local/texlive/2020/texmf-dist/tex/generic/atbegshi/atbegshi.sty))
+(/usr/local/texlive/2020/texmf-dist/tex/latex/hyperref/hpdftex.def
+(/usr/local/texlive/2020/texmf-dist/tex/latex/atveryend/atveryend.sty)
+(/usr/local/texlive/2020/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+
+(/usr/local/texlive/2020/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty
+)))
+(/usr/local/texlive/2020/texmf-dist/tex/latex/l3backend/l3backend-pdfmode.def)
+(./Archive.aux)
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+(/usr/local/texlive/2020/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+) (/usr/local/texlive/2020/texmf-dist/tex/latex/graphics/color.sty
+(/usr/local/texlive/2020/texmf-dist/tex/latex/graphics-cfg/color.cfg))
+(/usr/local/texlive/2020/texmf-dist/tex/latex/hyperref/nameref.sty
+(/usr/local/texlive/2020/texmf-dist/tex/latex/refcount/refcount.sty)
+(/usr/local/texlive/2020/texmf-dist/tex/generic/gettitlestring/gettitlestring.s
+ty)) (./Archive.out) (./Archive.out)
+(/usr/local/texlive/2020/texmf-dist/tex/latex/amsfonts/umsa.fd)
+(/usr/local/texlive/2020/texmf-dist/tex/latex/amsfonts/umsb.fd) [1{/usr/local/t
+exlive/2020/texmf-var/fonts/map/pdftex/updmap/pdftex.map}] (./Archive.toc
+[2] [3] [4] [5] [6] [7] [8] [9] [10]) [11]
+Chapter .
+[12] (../Problems/01-1st-Order-Systems/001-First-Order/First-Order.tex)
+[13 <../Problems/01-1st-Order-Systems/001-First-Order/Amp-Time.pdf>]
+(../Problems/01-1st-Order-Systems/002-Rise-Settle/Rise-Settle.tex) [14]
+(../Problems/01-1st-Order-Systems/003-First-order-system-response/First-order-s
+ystem-response.tex) [15]
+(../Problems/02-2nd-Order-Systems/001-Second-order-system-response/Second-order
+-system-response.tex) [16]
+(../Problems/02-2nd-Order-Systems/002-Second-Order/Second-Order.tex [17 <../Pro
+blems/02-2nd-Order-Systems/002-Second-Order/Settling.pdf> <../Problems/02-2nd-O
+rder-Systems/002-Second-Order/Zoomed.pdf>]) [18]
+(../Problems/02-2nd-Order-Systems/003-Second-Order-Derivation/Second-Order-Deri
+vation.tex) [19]
+(../Problems/02-2nd-Order-Systems/004-Second-Order-Derivation-2/Second-Order-De
+rivation-2.tex) [20]
+(../Problems/03-Higher-Order-Systems/001-structure-higher/structure-higher.tex
+
+Package amsmath Warning: Foreign command \over;
+(amsmath)                \frac or \genfrac should be used instead
+(amsmath)                 on input line 6.
+
+) [21]
+(../Problems/03-Higher-Order-Systems/002-structure-higher/structure-higher.tex
+Underfull \hbox (badness 10000) in paragraph at lines 9--11
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 16--17
+
+) [22] (../Problems/04-Mechanical-Systems/001-Balloon/Balloon.tex) [23 <../Prob
+lems/04-Mechanical-Systems/001-Balloon/BalloonFig.pdf>]
+(../Problems/04-Mechanical-Systems/002-Bungee-Jumper/Bungee-Jumper.tex
+Underfull \hbox (badness 10000) in paragraph at lines 8--9
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 16--17
+
+) [24] (../Problems/04-Mechanical-Systems/003-Elevator-Model/Elevator-Model.tex
+)
+Underfull \hbox (badness 10000) in paragraph at lines 7--1099
+
+[25 <../Problems/04-Mechanical-Systems/003-Elevator-Model/Elevator-ModelFig.pdf
+>]
+(../Problems/04-Mechanical-Systems/004-Hoisting-for-Engineers/Hoisting-for-Engi
+neers.tex
+Underfull \hbox (badness 10000) in paragraph at lines 4--10
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 11--16
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 17--24
+
+[26 <../Problems/04-Mechanical-Systems/004-Hoisting-for-Engineers/hoist.pdf>])
+[27] (../Problems/04-Mechanical-Systems/005-Blocked-Springs/Blocked-Springs.tex
+) [28 <../Problems/04-Mechanical-Systems/005-Blocked-Springs/Blocked-SpringsFig
+.pdf>] [29]
+(../Problems/04-Mechanical-Systems/006-Engine-Vibration/Engine-Vibration.tex
+Underfull \hbox (badness 10000) in paragraph at lines 7--8
+
+) [30] (../Problems/04-Mechanical-Systems/007-Garage-Door/Garage-Door.tex
+Underfull \hbox (badness 10000) in paragraph at lines 10--11
+
+[31 <../Problems/04-Mechanical-Systems/007-Garage-Door/Garage-DoorFig.pdf> <../
+Problems/04-Mechanical-Systems/007-Garage-Door/Garage-DoorFig2.pdf>]) [32]
+(../Problems/04-Mechanical-Systems/008-Rotating-Damped/Rotating-Damped.tex
+Underfull \hbox (badness 10000) in paragraph at lines 16--17
+
+) [33 <../Problems/04-Mechanical-Systems/008-Rotating-Damped/Rotating-DampedFig
+.pdf>]
+(../Problems/04-Mechanical-Systems/009-Car-Suspension-1/Car-Suspension-1.tex)
+[34 <../Problems/04-Mechanical-Systems/009-Car-Suspension-1/Car-Suspension.pdf>
+] (../Problems/04-Mechanical-Systems/010-disk-drive/disk-drive.tex) [35 <../Pro
+blems/04-Mechanical-Systems/010-disk-drive/disk_drive.pdf>] [36]
+(../Problems/04-Mechanical-Systems/011-Crashworthiness/Crashworthiness.tex)
+[37 <../Problems/04-Mechanical-Systems/011-Crashworthiness/CrashworthinessFig.p
+df>] [38]
+(../Problems/04-Mechanical-Systems/012-Nonlinear-Rotational-System/Nonlinear-Ro
+tational-System.tex) [39 <../Problems/04-Mechanical-Systems/012-Nonlinear-Rotat
+ional-System/nonlinear_rot.pdf>]
+(../Problems/04-Mechanical-Systems/013-developing-diffeq/developing-diffeq.tex)
+ [40 <../Problems/04-Mechanical-Systems/013-developing-diffeq/ddefig.pdf>]
+(../Problems/04-Mechanical-Systems/014-MK-Freq-Response/MK-Freq-Response.tex)
+[41 <../Problems/04-Mechanical-Systems/014-MK-Freq-Response/mksys.pdf>]
+(../Problems/04-Mechanical-Systems/015-Modeling/Modeling.tex) [42 <../Problems/
+04-Mechanical-Systems/015-Modeling/spring-mass-damper.pdf>]
+(../Problems/04-Mechanical-Systems/016-Small-Motion/Small-Motion.tex
+Underfull \hbox (badness 10000) in paragraph at lines 3--4
+
+) [43 <../Problems/04-Mechanical-Systems/016-Small-Motion/springmasslink.pdf>]
+(../Problems/04-Mechanical-Systems/017-MKB-Freq-Response/MKB-Freq-Response.tex)
+ [44 <../Problems/04-Mechanical-Systems/017-MKB-Freq-Response/mkbsys.pdf>]
+(../Problems/04-Mechanical-Systems/018-MKB2-Freq-Response/MKB2-Freq-Response.te
+x) [45 <../Problems/04-Mechanical-Systems/018-MKB2-Freq-Response/mkb2sys.pdf>]
+(../Problems/04-Mechanical-Systems/019-Propeller-Shaft-Vibration/Propeller-Shaf
+t-Vibration.tex) [46]
+(../Problems/04-Mechanical-Systems/020-safe-packaging/safe-packaging.tex)
+[47 <../Problems/04-Mechanical-Systems/020-safe-packaging/packaging.pdf>]
+(../Problems/04-Mechanical-Systems/021-Sliding-Damped/Sliding-Damped.tex)
+[48 <../Problems/04-Mechanical-Systems/021-Sliding-Damped/Sliding-DampedFig.pdf
+>] (../Problems/04-Mechanical-Systems/022-Toy-Flywheel/Toy-Flywheel.tex)
+[49 <../Problems/04-Mechanical-Systems/022-Toy-Flywheel/figp2.pdf>]
+(../Problems/04-Mechanical-Systems/023-Truck-Shocks/Truck-Shocks.tex) [50]
+(../Problems/04-Mechanical-Systems/024-Car-Suspension-2/Car-Suspension-2.tex)
+[51 <../Problems/04-Mechanical-Systems/024-Car-Suspension-2/Car-Suspension.pdf>
+] (../Problems/04-Mechanical-Systems/025-Kid-Skid/Kid-Skid.tex) [52 <../Problem
+s/04-Mechanical-Systems/025-Kid-Skid/kidskid.pdf>]
+(../Problems/04-Mechanical-Systems/026-Rolling-Machine/Rolling-Machine.tex)
+[53 <../Problems/04-Mechanical-Systems/026-Rolling-Machine/rollingmachine.pdf> 
+<../Problems/04-Mechanical-Systems/026-Rolling-Machine/rollerstep.pdf>]
+(../Problems/04-Mechanical-Systems/027-Sunday-Bike-Ride/Sunday-Bike-Ride.tex
+Underfull \hbox (badness 10000) in paragraph at lines 3--10
+
+) [54]
+(../Problems/04-Mechanical-Systems/028-massspringdampers-1/massspringdampers-1.
+tex [55 <../Problems/04-Mechanical-Systems/028-massspringdampers-1/msdfig1.pdf>
+]) [56]
+(../Problems/04-Mechanical-Systems/029-massspringdampers-2/massspringdampers-2.
+tex) [57 <../Problems/04-Mechanical-Systems/029-massspringdampers-2/msdfig1.pdf
+>]
+(../Problems/04-Mechanical-Systems/030-Wind-Induced-Building-Vibrations/Wind-In
+duced-Building-Vibrations.tex) [58 <../Problems/04-Mechanical-Systems/030-Wind-
+Induced-Building-Vibrations/windinput.pdf>] [59 <../Problems/04-Mechanical-Syst
+ems/030-Wind-Induced-Building-Vibrations/buildingsway.pdf>]
+(../Problems/05-Electrical-Systems/001-Camera-Flash/Camera-Flash.tex) [60]
+(../Problems/05-Electrical-Systems/002-battery/battery.tex [61 <../Problems/05-
+Electrical-Systems/002-battery/AABatt2.pdf>]
+Underfull \hbox (badness 10000) in paragraph at lines 49--55
+
+[62 <../Problems/05-Electrical-Systems/002-battery/Battschem2.pdf> <../Problems
+/05-Electrical-Systems/002-battery/Battcirc.pdf>] [63 <../Problems/05-Electrica
+l-Systems/002-battery/Cap2.pdf> <../Problems/05-Electrical-Systems/002-battery/
+eleccapschem.pdf>]) [64 <../Problems/05-Electrical-Systems/002-battery/eleccapc
+irc.pdf>] (../Problems/05-Electrical-Systems/003-Loaded-Motor/Loaded-Motor.tex
+Underfull \hbox (badness 10000) in paragraph at lines 3--4
+
+) [65 <../Problems/05-Electrical-Systems/003-Loaded-Motor/motorload.pdf>]
+(../Problems/06-Fluid-Systems/001-Rotational-Fluid-System/Rotational-Fluid-Syst
+em.tex
+Underfull \hbox (badness 10000) in paragraph at lines 7--9
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 10--16
+
+) [66 <../Problems/06-Fluid-Systems/001-Rotational-Fluid-System/figp1.pdf>]
+(../Problems/06-Fluid-Systems/002-fluid-leak/fluid-leak.tex) [67 <../Problems/0
+6-Fluid-Systems/002-fluid-leak/fluidfig1.pdf>]
+(../Problems/06-Fluid-Systems/003-shower/shower.tex
+Underfull \hbox (badness 10000) in paragraph at lines 7--8
+
+[68 <../Problems/06-Fluid-Systems/003-shower/showerfig.pdf> <../Problems/06-Flu
+id-Systems/003-shower/showerstep.pdf>]) [69]
+(../Problems/07-Thermal-Systems/001-thermal-block/thermal-block.tex) [70 <../Pr
+oblems/07-Thermal-Systems/001-thermal-block/thermalprob.pdf>]
+(../Problems/07-Thermal-Systems/002-thermalblock1/thermalblock1.tex
+Underfull \hbox (badness 10000) in paragraph at lines 6--7
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 8--9
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 10--11
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 12--13
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 14--15
+
+[71 <../Problems/07-Thermal-Systems/002-thermalblock1/thermalblockfig.pdf>])
+[72] (../Problems/07-Thermal-Systems/003-thermalblock2/thermalblock2.tex)
+[73 <../Problems/07-Thermal-Systems/003-thermalblock2/tb2fig1.pdf>]
+(../Problems/07-Thermal-Systems/004-transistor/transistor.tex
+Underfull \hbox (badness 10000) in paragraph at lines 3--4
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 7--8
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 9--10
+
+[74 <../Problems/07-Thermal-Systems/004-transistor/transfig.pdf>]) [75]
+(../Problems/08-Circuits/001-RC-Transfer-Function/RC-Transfer-Function.tex
+Underfull \hbox (badness 10000) in paragraph at lines 3--4
+
+) [76 <../Problems/08-Circuits/001-RC-Transfer-Function/Circuit1.pdf>]
+(../Problems/08-Circuits/002-RLC-Transfer-Function/RLC-Transfer-Function.tex
+Underfull \hbox (badness 10000) in paragraph at lines 3--4
+
+) [77 <../Problems/08-Circuits/002-RLC-Transfer-Function/Circuit2.pdf>]
+(../Problems/08-Circuits/003-Bandpass-Filter/Bandpass-Filter.tex
+Underfull \hbox (badness 10000) in paragraph at lines 3--4
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 7--8
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 9--10
+
+[78 <../Problems/08-Circuits/003-Bandpass-Filter/bandpassfilter.pdf>]) [79]
+(../Problems/08-Circuits/004-LC-Circuit-Differential-Equations/LC-Circuit-Diffe
+rential-Equations.tex) [80 <../Problems/08-Circuits/004-LC-Circuit-Differential
+-Equations/lccircuit.pdf, page is rotated 270 degrees>]
+(../Problems/08-Circuits/005-equivalent-impedance/equivalent-impedance.tex)
+[81 <../Problems/08-Circuits/005-equivalent-impedance/equivimp.pdf>]
+(../Problems/08-Circuits/006-Circuit-Response/Circuit-Response.tex [82 <../Prob
+lems/08-Circuits/006-Circuit-Response/circuit1.pdf> <../Problems/08-Circuits/00
+6-Circuit-Response/circuit2.pdf> <../Problems/08-Circuits/006-Circuit-Response/
+circuit3.pdf> <../Problems/08-Circuits/006-Circuit-Response/circuit4.pdf>])
+[83] (../Problems/08-Circuits/007-LRC-Circuit-1/LRC-Circuit-1.tex
+Underfull \hbox (badness 10000) in paragraph at lines 2--3
+
+) [84 <../Problems/08-Circuits/007-LRC-Circuit-1/circuit5.pdf>]
+(../Problems/08-Circuits/008-LRC-Circuit-2/LRC-Circuit-2.tex
+Underfull \hbox (badness 10000) in paragraph at lines 2--3
+
+) [85 <../Problems/08-Circuits/008-LRC-Circuit-2/circuit5.pdf>]
+(../Problems/08-Circuits/009-circuitstep/circuitstep.tex [86 <../Problems/08-Ci
+rcuits/009-circuitstep/circuitfig1.pdf> <../Problems/08-Circuits/009-circuitste
+p/indstep.pdf>]) [87]
+(../Problems/09-Op-Amps/001-Opamp-Arithmetic/Opamp-Arithmetic.tex) [88]
+(../Problems/09-Op-Amps/002-Inverting-Op-Amp/Inverting-Op-Amp.tex
+Underfull \hbox (badness 10000) in paragraph at lines 3--4
+
+) [89 <../Problems/09-Op-Amps/002-Inverting-Op-Amp/opamp.pdf>]
+(../Problems/09-Op-Amps/003-Opamp-Transfer-Function/Opamp-Transfer-Function.tex
+) [90] (../Problems/09-Op-Amps/004-Op-Amp-Diff-1/op-amp-diff-1.tex) [91 <../Pro
+blems/09-Op-Amps/004-Op-Amp-Diff-1/opamp1.pdf>]
+(../Problems/09-Op-Amps/005-Op-Amp-PI/op-amp-pi.tex) [92 <../Problems/09-Op-Amp
+s/005-Op-Amp-PI/opamp2.pdf>]
+(../Problems/09-Op-Amps/006-Op-Amp-Circuit-Design-1/op-amp-circuit-design-1.tex
+) [93] (../Problems/09-Op-Amps/007-Op-Amp-Block/Op-Amp-Block.tex
+Underfull \hbox (badness 10000) in paragraph at lines 3--5
+
+) [94 <../Problems/09-Op-Amps/007-Op-Amp-Block/opamp.pdf>]
+(../Problems/09-Op-Amps/008-Op-Amp-Circuit-Design-2/op-amp-circuit-design-2.tex
+) [95] (../Problems/09-Op-Amps/009-Op-Amp-Diff-2/op-amp-diff-2.tex) [96 <../Pro
+blems/09-Op-Amps/009-Op-Amp-Diff-2/opamp1.pdf>]
+(../Problems/09-Op-Amps/010-RC-OpAmp/RC-Opamp.tex) [97 <../Problems/09-Op-Amps/
+010-RC-OpAmp/RCopamp.pdf> <../Problems/09-Op-Amps/010-RC-OpAmp/bodemag.pdf>]
+(../Problems/10-Differential-Equations/001-diff-eq-1/diff-eq-1.tex) [98]
+(../Problems/10-Differential-Equations/002-diff-eq-2/diff-eq-2.tex) [99]
+(../Problems/10-Differential-Equations/003-diff-eq-3/diff-eq-3.tex) [100]
+(../Problems/10-Differential-Equations/004-euler-theorem-1/euler-theorem-1.tex)
+[101]
+(../Problems/10-Differential-Equations/005-euler-theorem-2/euler-theorem-2.tex)
+[102] (../Problems/10-Differential-Equations/006-Force-Step/Force-Step.tex
+Underfull \hbox (badness 10000) in paragraph at lines 3--4
+
+) [103]
+(../Problems/10-Differential-Equations/007-Input-Output/Input-Output.tex)
+[104] (../Problems/10-Differential-Equations/008-zir/zir.tex
+Underfull \hbox (badness 10000) in paragraph at lines 9--10
+
+) [105 <../Problems/10-Differential-Equations/008-zir/zirfig.pdf>]
+(../Problems/10-Differential-Equations/009-zsr1/zsr1.tex)
+Underfull \hbox (badness 10000) in paragraph at lines 9--1475
+
+[106 <../Problems/10-Differential-Equations/009-zsr1/zsrfig.pdf>]
+(../Problems/10-Differential-Equations/010-zsr-2/zsr-2.tex) [107]
+(../Problems/10-Differential-Equations/011-Nonlinear-String-System/Nonlinear-St
+ring-System.tex
+Underfull \hbox (badness 10000) in paragraph at lines 11--12
+
+) [108 <../Problems/10-Differential-Equations/011-Nonlinear-String-System/nonli
+near_string.pdf>]
+(../Problems/10-Differential-Equations/012-homogenous/homogenous.tex [109 <../P
+roblems/10-Differential-Equations/012-homogenous/assembly.pdf> <../Problems/10-
+Differential-Equations/012-homogenous/lumped.pdf>]) [110]
+(../Problems/11-Frequency-Response/001-Circuit-Bode-Plots/Circuit-Bode-Plots.te
+x
+Underfull \hbox (badness 10000) in paragraph at lines 8--10
+
+) [111 <../Problems/11-Frequency-Response/001-Circuit-Bode-Plots/Circuits.pdf>]
+ (../Problems/11-Frequency-Response/002-Sketch-Bode-Plots/Sketch-Bode-Plots.tex
+) [112]
+(../Problems/11-Frequency-Response/003-LC-Frequency-Response/LC-Frequency-Respo
+nse.tex) [113 <../Problems/11-Frequency-Response/003-LC-Frequency-Response/LC.p
+df>]
+(../Problems/11-Frequency-Response/004-LRC-Frequency-Response/LRC-Frequency-Res
+ponse.tex) [114 <../Problems/11-Frequency-Response/004-LRC-Frequency-Response/L
+RC.pdf>]
+(../Problems/11-Frequency-Response/005-Pole-Zero-Plots/Pole-Zero-Plots.tex)
+[115 <../Problems/11-Frequency-Response/005-Pole-Zero-Plots/PZplots.pdf>]
+(../Problems/12-Signals,-Transforms,-and-Transfer-Functions/001-First-Order-Zer
+os/First-Order-Zeros.tex
+Overfull \hbox (6.39667pt too wide) in paragraph at lines 7--8
+\OT1/cmr/m/n/10.95 0\OML/cmm/m/it/10.95 :\OT1/cmr/m/n/10.95 1$ sec,and sketch t
+he step re-sponse for each the fol-low-ing val-ues: $\OML/cmm/m/it/10.95 a \OT1
+/cmr/m/n/10.95 = 0\OML/cmm/m/it/10.95 :\OT1/cmr/m/n/10.95 05\OML/cmm/m/it/10.95
+ ; \OT1/cmr/m/n/10.95 0\OML/cmm/m/it/10.95 :\OT1/cmr/m/n/10.95 09\OML/cmm/m/it/
+10.95 ; \OT1/cmr/m/n/10.95 0\OML/cmm/m/it/10.95 :\OT1/cmr/m/n/10.95 11\OML/cmm/
+m/it/10.95 ; \OT1/cmr/m/n/10.95 1\OML/cmm/m/it/10.95 ; \OMS/cmsy/m/n/10.95 ^^@\
+OT1/cmr/m/n/10.95 1\OML/cmm/m/it/10.95 ; \OMS/cmsy/m/n/10.95 ^^@\OML/cmm/m/it/1
+0.95 :\OT1/cmr/m/n/10.95 1$.
+) [116]
+(../Problems/12-Signals,-Transforms,-and-Transfer-Functions/002-Laplace/Laplace
+.tex) [117]
+(../Problems/12-Signals,-Transforms,-and-Transfer-Functions/003-Step-Zero/Step-
+Zero.tex) [118]
+(../Problems/12-Signals,-Transforms,-and-Transfer-Functions/004-laplace-to-time
+/laplace-to-time.tex) [119]
+(../Problems/12-Signals,-Transforms,-and-Transfer-Functions/005-time-to-laplace
+/time-to-laplace.tex) [120]
+(../Problems/12-Signals,-Transforms,-and-Transfer-Functions/006-laplace-transfo
+rm/laplace-transform.tex) [121]
+(../Problems/12-Signals,-Transforms,-and-Transfer-Functions/007-signal-in-time-
+and-frequency-domain/signal-in-time-and-frequency-domain.tex) [122]
+(../Problems/12-Signals,-Transforms,-and-Transfer-Functions/008-transfer-functi
+on-and-time-constants/transfer-function-and-time-constants.tex) [123 <../Proble
+ms/12-Signals,-Transforms,-and-Transfer-Functions/008-transfer-function-and-tim
+e-constants/transfunccircuit.pdf, page is rotated 270 degrees>]
+(../Problems/12-Signals,-Transforms,-and-Transfer-Functions/009-Fourier-Series-
+Inputs/Fourier-Series-Inputs.tex
+Underfull \hbox (badness 10000) in paragraph at lines 25--30
+
+) [124] [125 <../Problems/12-Signals,-Transforms,-and-Transfer-Functions/009-Fo
+urier-Series-Inputs/triwave.pdf>]
+(../Problems/12-Signals,-Transforms,-and-Transfer-Functions/010-spring-mass-sys
+tem/spring-mass-system.tex) [126 <../Problems/12-Signals,-Transforms,-and-Trans
+fer-Functions/010-spring-mass-system/fig1.pdf> <../Problems/12-Signals,-Transfo
+rms,-and-Transfer-Functions/010-spring-mass-system/fig2.pdf>]
+(../Problems/12-Signals,-Transforms,-and-Transfer-Functions/011-Transfer-Functi
+on/Transfer-Function.tex) [127]
+(../Problems/13-Controls/001-Rooftop-Antenna/Rooftop-Antenna.tex
+Underfull \hbox (badness 10000) in paragraph at lines 3--5
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 8--9
+
+[128 <../Problems/13-Controls/001-Rooftop-Antenna/antenna.pdf>]) [129]
+(../Problems/13-Controls/002-Lead-Controller/Lead-Controller.tex) [130 <../Prob
+lems/13-Controls/002-Lead-Controller/poslooplab.pdf>]
+(../Problems/13-Controls/003-Third-Order/Third-Order.tex) [131]
+(../Problems/13-Controls/004-Error-Constants/Error-Constants.tex) [132 <../Prob
+lems/13-Controls/004-Error-Constants/error.pdf>]
+(../Problems/13-Controls/005-System-Type/System-Type.tex) [133 <../Problems/13-
+Controls/005-System-Type/systype.pdf>]
+(../Problems/13-Controls/006-Unity-Feedback/Unity-Feedback.tex) [134 <../Proble
+ms/13-Controls/006-Unity-Feedback/unityblock.pdf>]
+(../Problems/13-Controls/007-P-and-PI/P-and-PI.tex
+Underfull \hbox (badness 10000) in paragraph at lines 16--18
+
+) [135] (../Problems/14-Motors-and-Transformers/001-Locked-Load/Locked-Load.tex
+
+Underfull \hbox (badness 10000) in paragraph at lines 8--8
+
+[136 <../Problems/14-Motors-and-Transformers/001-Locked-Load/Locked-LoadFig.pdf
+>]) [137]
+(../Problems/14-Motors-and-Transformers/002-Motoring-with-a-Capacitor/Motoring-
+with-a-Capacitor.tex
+Underfull \hbox (badness 10000) in paragraph at lines 3--7
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 8--12
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 13--16
+
+) [138 <../Problems/14-Motors-and-Transformers/002-Motoring-with-a-Capacitor/mo
+tor.pdf>]
+(../Problems/14-Motors-and-Transformers/003-Stage-Leadscrew/Stage-Leadscrew.tex
+
+Underfull \hbox (badness 10000) in paragraph at lines 3--4
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 5--10
+
+) [139 <../Problems/14-Motors-and-Transformers/003-Stage-Leadscrew/Leadscrew.pd
+f>]
+(../Problems/14-Motors-and-Transformers/004-mass-and-pulley/mass-and-pulley.tex
+) [140 <../Problems/14-Motors-and-Transformers/004-mass-and-pulley/fig1.pdf>]
+(../Problems/14-Motors-and-Transformers/005-DC-Motors/DC-Motors.tex) [141 <../P
+roblems/14-Motors-and-Transformers/005-DC-Motors/dcmotor1.pdf> <../Problems/14-
+Motors-and-Transformers/005-DC-Motors/dcmotor2.pdf>]
+(../Problems/14-Motors-and-Transformers/006-Gear-Train/Gear-Train.tex) [142 <..
+/Problems/14-Motors-and-Transformers/006-Gear-Train/geartrain1.pdf>]
+(../Problems/14-Motors-and-Transformers/007-Non-Ideal-Transformer/Non-Ideal-Tra
+nsformer.tex) [143 <../Problems/14-Motors-and-Transformers/007-Non-Ideal-Transf
+ormer/transfig1.pdf>]
+(../Problems/14-Motors-and-Transformers/008-equivalent-mass-and-inertia2/equiva
+lent-mass-and-inertia2.tex) [144 <../Problems/14-Motors-and-Transformers/008-eq
+uivalent-mass-and-inertia2/cantileveredmass.pdf> <../Problems/14-Motors-and-Tra
+nsformers/008-equivalent-mass-and-inertia2/cart.pdf> <../Problems/14-Motors-and
+-Transformers/008-equivalent-mass-and-inertia2/pulleysys.pdf>]
+(../Problems/14-Motors-and-Transformers/009-inertiagear/inertiagear.tex
+Underfull \hbox (badness 10000) in paragraph at lines 3--4
+
+) [145 <../Problems/14-Motors-and-Transformers/009-inertiagear/gearinertia.pdf>
+]
+(../Problems/14-Motors-and-Transformers/010-motordrivenload/motordrivenload.tex
+
+Underfull \hbox (badness 10000) in paragraph at lines 2--3
+
+) [146 <../Problems/14-Motors-and-Transformers/010-motordrivenload/motorload.pd
+f>] (../Problems/15-MATLAB-and-Simulink/001-Spirograph/Spirograph.tex
+Underfull \hbox (badness 10000) in paragraph at lines 3--4
+
+) [147]
+(../Problems/15-MATLAB-and-Simulink/002-Matlab-Plotting/Matlab-Plotting.tex)
+[148]
+(../Problems/15-MATLAB-and-Simulink/003-Simulink-Introduction/Simulink-Introduc
+tion.tex) [149 <../Problems/15-MATLAB-and-Simulink/003-Simulink-Introduction/si
+m_intro.pdf>] [150 <../Problems/15-MATLAB-and-Simulink/003-Simulink-Introductio
+n/sim_intro2.pdf>]
+(../Problems/15-MATLAB-and-Simulink/004-Wackygraph/Wackygraph.tex) [151]
+(../Problems/16-Case-Studies/001-CD-Player-1/CD-Player-1.tex) [152]
+(../Problems/16-Case-Studies/002-CD-Player-2/CD-Player-2.tex
+(/usr/local/texlive/2020/texmf-dist/tex/latex/base/omscmr.fd)
+Underfull \hbox (badness 10000) in paragraph at lines 3--3
+
+) [153] (../Problems/16-Case-Studies/003-CD-Player-3/CD-Player-3.tex
+Underfull \hbox (badness 10000) in paragraph at lines 3--3
+
+) [154] (../Problems/16-Case-Studies/004-Pinewood-Derby-1/Pinewood-Derby-1.tex
+Underfull \hbox (badness 10000) in paragraph at lines 5--5
+
+) [155 <../Problems/16-Case-Studies/004-Pinewood-Derby-1/Pinewood-DerbyFig.pdf>
+] (../Problems/16-Case-Studies/005-Pinewood-Derby-2/Pinewood-Derby-2.tex)
+Underfull \hbox (badness 10000) in paragraph at lines 5--1726
+
+[156] (../Problems/16-Case-Studies/006-Pinewood-Derby-3/Pinewood-Derby-3.tex)
+[157] [158]
+(../Problems/16-Case-Studies/007-Pinewood-Derby-4/Pinewood-Derby-4.tex
+Underfull \hbox (badness 10000) in paragraph at lines 4--4
+
+) [159] (../Problems/16-Case-Studies/008-Pinewood-Derby-5/Pinewood-Derby-5.tex)
+[160]
+(../Problems/16-Case-Studies/009-Engine-Block-Vibration-1/Engine-Block-Vibratio
+n-1.tex
+Underfull \hbox (badness 10000) in paragraph at lines 3--3
+
+)
+Underfull \hbox (badness 10000) in paragraph at lines 3--1748
+
+[161]
+(../Problems/16-Case-Studies/010-Engine-Block-Vibration-2/Engine-Block-Vibratio
+n-2.tex
+Underfull \hbox (badness 10000) in paragraph at lines 3--3
+
+)
+Underfull \hbox (badness 10000) in paragraph at lines 3--1753
+
+[162]
+(../Problems/16-Case-Studies/011-Engine-Block-Vibration-3/Engine-Block-Vibratio
+n-3.tex)
+Underfull \hbox (badness 10000) in paragraph at lines 3--1759
+
+[163]
+(../Problems/16-Case-Studies/012-Plate-On-Springs-1/Plate-On-Springs-1.tex)
+Underfull \hbox (badness 10000) in paragraph at lines 6--1763
+
+[164 <../Problems/16-Case-Studies/012-Plate-On-Springs-1/Plate-On-SpringsFig.pd
+f>] (../Problems/16-Case-Studies/013-Plate-On-Springs-2/Plate-On-Springs-2.tex)
+[165] (../Problems/16-Case-Studies/014-Mousetrap-1/Mousetrap-1.tex
+Underfull \hbox (badness 10000) in paragraph at lines 3--4
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 5--6
+
+[166]) [167] (../Problems/16-Case-Studies/015-Mousetrap-2/Mousetrap-2.tex)
+[168] (../Problems/16-Case-Studies/016-Mousetrap-3/Mousetrap-3.tex) [169]
+(../Problems/16-Case-Studies/017-Mousetrap-4/Mousetrap-4.tex) [170]
+(../Problems/16-Case-Studies/018-Hydraulic-Elevator/Hydraulic-Elevator.tex)
+[171]
+(../Problems/16-Case-Studies/019-Servo-Position-Control/Servo-Position-Control.
+tex) [172 <../Problems/16-Case-Studies/019-Servo-Position-Control/servo.pdf>]
+(../Problems/16-Case-Studies/020-Servo-Frequency-Compensation/Servo-Frequency-C
+ompensation.tex) [173 <../Problems/16-Case-Studies/020-Servo-Frequency-Compensa
+tion/servo_freq.pdf>]
+(../Problems/16-Case-Studies/021-Servo-Torque-Disturbance/Servo-Torque-Disturba
+nce.tex) [174 <../Problems/16-Case-Studies/021-Servo-Torque-Disturbance/servo_4
+.pdf>]
+(../Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/Plate-On-Springs-Dam
+ped-1.tex [175 <../Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/Plate
+-On-Springs-DampedFig.pdf>] [176 <../Problems/16-Case-Studies/022-Plate-On-Spri
+ngs-Damped-1/Plate-On-Springs-DampedFiga1.pdf> <../Problems/16-Case-Studies/022
+-Plate-On-Springs-Damped-1/Plate-On-Springs-DampedFiga2.pdf>] [177 <../Problems
+/16-Case-Studies/022-Plate-On-Springs-Damped-1/Plate-On-Springs-DampedFigb1.pdf
+>]
+Underfull \hbox (badness 10000) in paragraph at lines 20--21
+
+[178 <../Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/Plate-On-Spring
+s-DampedFigb2.pdf>]) [179 <../Problems/16-Case-Studies/022-Plate-On-Springs-Dam
+ped-1/Plate-On-Springs-DampedFigc.pdf>]
+(../Problems/16-Case-Studies/023-Plate-On-Springs-Damped-2/Plate-On-Springs-Dam
+ped-2.tex)
+Underfull \hbox (badness 10000) in paragraph at lines 3--1816
+
+[180]
+(../Problems/16-Case-Studies/024-Plate-On-Springs-Damped-3/Plate-On-Springs-Dam
+ped-3.tex) [181]
+(../Problems/16-Case-Studies/025-Plate-On-Springs-Damped-4/Plate-On-Springs-Dam
+ped-4.tex
+Underfull \hbox (badness 10000) in paragraph at lines 3--4
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 12--13
+
+) [182 <../Problems/16-Case-Studies/025-Plate-On-Springs-Damped-4/Plate-On-Spri
+ngs-Damped-4Fig.pdf>]
+(../Problems/16-Case-Studies/026-Plate-On-Springs-Damped-5/Plate-On-Springs-Dam
+ped-5.tex
+Underfull \hbox (badness 10000) in paragraph at lines 7--8
+
+) [183]
+(../Problems/16-Case-Studies/027-Plate-On-Springs-Damped-6/Plate-On-Springs-Dam
+ped-6.tex) [184]
+(../Problems/16-Case-Studies/028-Shipping-Crate-1/Shipping-Crate-1.tex)
+[185 <../Problems/16-Case-Studies/028-Shipping-Crate-1/Shipping-CrateFig.pdf>]
+(../Problems/16-Case-Studies/029-Shipping-Crate-2/Shipping-Crate-2.tex
+Underfull \hbox (badness 10000) in paragraph at lines 3--3
+
+) [186] (../Problems/17-Quiz-Problems/001-Block-Diagrams/Block-Diagrams.tex)
+[187 <../Problems/17-Quiz-Problems/001-Block-Diagrams/block1.pdf> <../Problems/
+17-Quiz-Problems/001-Block-Diagrams/block2.pdf>]
+(../Problems/17-Quiz-Problems/002-Complex-Translation/Complex-Translation.tex)
+[188 <../Problems/17-Quiz-Problems/002-Complex-Translation/cart.pdf>]
+(../Problems/17-Quiz-Problems/003-Cylinder-Step/Cylinder-Step.tex
+Underfull \hbox (badness 10000) in paragraph at lines 8--14
+
+) [189 <../Problems/17-Quiz-Problems/003-Cylinder-Step/model.pdf> <../Problems/
+17-Quiz-Problems/003-Cylinder-Step/step.pdf>]
+(../Problems/17-Quiz-Problems/004-JKC-Frequency-Response/JKC-Frequency-Response
+.tex) [190 <../Problems/17-Quiz-Problems/004-JKC-Frequency-Response/model.pdf> 
+<../Problems/17-Quiz-Problems/004-JKC-Frequency-Response/bode.pdf>]
+(../Problems/17-Quiz-Problems/005-Mass-Spring-Damper-Dynamics/Mass-Spring-Dampe
+r-Dynamics.tex
+Underfull \hbox (badness 10000) in paragraph at lines 6--7
+
+) [191 <../Problems/17-Quiz-Problems/005-Mass-Spring-Damper-Dynamics/sys.pdf>]
+(../Problems/17-Quiz-Problems/006-Op-Amp-Analysis/Op-Amp-Analysis.tex) [192 <..
+/Problems/17-Quiz-Problems/006-Op-Amp-Analysis/opamp.pdf>]
+(../Problems/17-Quiz-Problems/007-RLC-Circuit-Analysis/RLC-Circuit-Analysis.tex
+) [193 <../Problems/17-Quiz-Problems/007-RLC-Circuit-Analysis/RLCfig1.pdf> <../
+Problems/17-Quiz-Problems/007-RLC-Circuit-Analysis/RLCfig2.pdf>]
+(../Problems/17-Quiz-Problems/008-Sailing-For-Engineers/Sailing-for-engineers.t
+ex) [194 <../Problems/17-Quiz-Problems/008-Sailing-For-Engineers/boat.pdf>]
+(../Problems/17-Quiz-Problems/009-Second-Order-Step/second-order-step.tex)
+[195 <../Problems/17-Quiz-Problems/009-Second-Order-Step/stepfig.pdf>]
+(../Problems/17-Quiz-Problems/010-Spring-Damper-Dynamics/Spring-Damper-Dynamics
+.tex
+Underfull \hbox (badness 10000) in paragraph at lines 6--7
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 19--21
+
+) [196 <../Problems/17-Quiz-Problems/010-Spring-Damper-Dynamics/sys.pdf>]
+(../Problems/17-Quiz-Problems/011-Blocks-for-op-amp-circuit/Blocks-for-op-amp-c
+ircuit.tex [197 <../Problems/17-Quiz-Problems/011-Blocks-for-op-amp-circuit/cir
+cuit.pdf>]) [198 <../Problems/17-Quiz-Problems/011-Blocks-for-op-amp-circuit/bl
+ock.pdf, page is rotated 270 degrees>]
+(../Problems/17-Quiz-Problems/012-Car-Fender-Protection/Car-Fender-Protection.t
+ex
+Underfull \hbox (badness 10000) in paragraph at lines 2--3
+
+) [199 <../Problems/17-Quiz-Problems/012-Car-Fender-Protection/barrier.pdf>]
+(../Problems/17-Quiz-Problems/013-Cu-Flywheel-with-Eddy-Current-Damper/Cu-Flywh
+eel-with-Eddy-Current-Damper.tex
+Underfull \hbox (badness 10000) in paragraph at lines 3--6
+
+) [200 <../Problems/17-Quiz-Problems/013-Cu-Flywheel-with-Eddy-Current-Damper/r
+otaryflywheel.pdf>]
+(../Problems/17-Quiz-Problems/014-Current-Driven-RC-Circuit/Current-Driven-RC-C
+ircuit.tex
+Underfull \hbox (badness 10000) in paragraph at lines 3--4
+
+) [201 <../Problems/17-Quiz-Problems/014-Current-Driven-RC-Circuit/parallelRC.p
+df>]
+(../Problems/17-Quiz-Problems/015-Driven-Mass-Spring-System/Driven-Mass-Spring-
+System.tex
+Underfull \hbox (badness 10000) in paragraph at lines 2--4
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 8--11
+
+) [202 <../Problems/17-Quiz-Problems/015-Driven-Mass-Spring-System/Massandsprin
+g.pdf>]
+(../Problems/17-Quiz-Problems/016-Flywheel-Driven-by-Hanging-Mass/Flywheel-Driv
+en-by-Hanging-Mass.tex
+Underfull \hbox (badness 10000) in paragraph at lines 3--5
+
+) [203 <../Problems/17-Quiz-Problems/016-Flywheel-Driven-by-Hanging-Mass/pulley
+weight.pdf>]
+(../Problems/17-Quiz-Problems/017-Homogeneous-2nd-Order-DE/Homogeneous-2nd-Orde
+r-DE.tex) [204]
+(../Problems/17-Quiz-Problems/018-Match-Pole-Zero-with-Step/Match-Pole-Zero-wit
+h-Step.tex [205 <../Problems/17-Quiz-Problems/018-Match-Pole-Zero-with-Step/PZM
+APFinal.pdf>]) [206 <../Problems/17-Quiz-Problems/018-Match-Pole-Zero-with-Step
+/STEPFinal.pdf>]
+(../Problems/17-Quiz-Problems/019-Opamp-Block-Transfer-Functions/Opamp-Block-Tr
+ansfer-Functions.tex
+Underfull \hbox (badness 10000) in paragraph at lines 3--5
+
+) [207 <../Problems/17-Quiz-Problems/019-Opamp-Block-Transfer-Functions/opamplo
+op.pdf>] [208 <../Problems/17-Quiz-Problems/019-Opamp-Block-Transfer-Functions/
+opampblock.pdf>]
+(../Problems/17-Quiz-Problems/020-Piston-with-2nd-Order-Translation/Piston-with
+-2nd-Order-Translation.tex) [209 <../Problems/17-Quiz-Problems/020-Piston-with-
+2nd-Order-Translation/Final_mr2.pdf>]
+(../Problems/17-Quiz-Problems/021-Pole-Zero-Bode-Matching/Pole-Zero-Bode-Matchi
+ng.tex) [210 <../Problems/17-Quiz-Problems/021-Pole-Zero-Bode-Matching/Pole-Zer
+o-Bode-Matching.pdf>] [211 <../Problems/17-Quiz-Problems/021-Pole-Zero-Bode-Mat
+ching/Polezerobode2.pdf>]
+(../Problems/17-Quiz-Problems/022-Power-Semiconductor-Thermal-Problem/Power-Sem
+iconductor-Thermal-Problem.tex
+Underfull \hbox (badness 10000) in paragraph at lines 3--13
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3--13
+
+) [212 <../Problems/17-Quiz-Problems/022-Power-Semiconductor-Thermal-Problem/Po
+werdevice.pdf>]
+(../Problems/17-Quiz-Problems/023-Submersible-Hoist-System/Submersible-Hoist-Sy
+stem.tex) [213 <../Problems/17-Quiz-Problems/023-Submersible-Hoist-System/capho
+ist.pdf>] [214 <../Problems/17-Quiz-Problems/023-Submersible-Hoist-System/bodep
+lothoist2.pdf>]
+(../Problems/17-Quiz-Problems/024-Transfer-Function-from-Pole-Zero-Plot/Transfe
+r-Function-from-Pole-Zero-Plot.tex) [215 <../Problems/17-Quiz-Problems/024-Tran
+sfer-Function-from-Pole-Zero-Plot/quiz3bode.pdf>]
+(../Problems/17-Quiz-Problems/025-Vaccine-cooler/Vaccine-Cooler.tex) [216 <../P
+roblems/17-Quiz-Problems/025-Vaccine-cooler/vaccinecooler.pdf>] [217 <../Proble
+ms/17-Quiz-Problems/025-Vaccine-cooler/controlplot.pdf>]
+(../Problems/17-Quiz-Problems/026-Voltage-Driven-RRC-Circuit/Voltage-Driven-RRC
+-Circuit.tex
+Underfull \hbox (badness 10000) in paragraph at lines 3--5
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 18--21
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 23--25
+
+) [218 <../Problems/17-Quiz-Problems/026-Voltage-Driven-RRC-Circuit/Randparalle
+lRC.pdf> <../Problems/17-Quiz-Problems/026-Voltage-Driven-RRC-Circuit/waveform.
+pdf>]
+(../Problems/17-Quiz-Problems/027-Linear-Mech-Pos-Source/Linear-Mech-Pos-Source
+.tex
+Underfull \hbox (badness 10000) in paragraph at lines 3--4
+
+) [219 <../Problems/17-Quiz-Problems/027-Linear-Mech-Pos-Source/mechsys.pdf>]
+(../Problems/17-Quiz-Problems/028-Nonlinear-Fluid-Response/Nonlinear-Fluid-Resp
+onse.tex
+Underfull \hbox (badness 10000) in paragraph at lines 3--4
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 7--10
+
+[220 <../Problems/17-Quiz-Problems/028-Nonlinear-Fluid-Response/fluid.pdf, page
+ is rotated 180 degrees>]) [221 <../Problems/17-Quiz-Problems/028-Nonlinear-Flu
+id-Response/height2.pdf>]
+(../Problems/17-Quiz-Problems/029-Thermal-Power-Chip-Analysis/Thermal-Power-Chi
+p-Analysis.tex
+Underfull \hbox (badness 10000) in paragraph at lines 3--9
+
+) [222 <../Problems/17-Quiz-Problems/029-Thermal-Power-Chip-Analysis/chip.pdf>]
+(../Problems/17-Quiz-Problems/030-current-divider/current-divider.tex) [223 <..
+/Problems/17-Quiz-Problems/030-current-divider/circuit2.pdf>]
+(../Problems/17-Quiz-Problems/031-current-voltage-network/current-voltage-netwo
+rk.tex) [224 <../Problems/17-Quiz-Problems/031-current-voltage-network/circuit1
+.pdf>] (../Problems/17-Quiz-Problems/032-motorwithdamper/motorwithdamper.tex
+Underfull \hbox (badness 10000) in paragraph at lines 3--10
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 14--15
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 16--19
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 20--23
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 24--25
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 26--30
+
+) [225 <../Problems/17-Quiz-Problems/032-motorwithdamper/torque_speed.pdf>]
+(../Problems/17-Quiz-Problems/033-patient-therapy/patient-therapy.tex
+Underfull \hbox (badness 10000) in paragraph at lines 3--7
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 10--16
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 17--21
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 22--24
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 25--27
+
+) [226 <../Problems/17-Quiz-Problems/033-patient-therapy/robot_arm.pdf>]
+(../Problems/17-Quiz-Problems/034-delay-transfer-function/delay-transfer-functi
+on.tex
+Underfull \hbox (badness 10000) in paragraph at lines 3--5
+
+) [227 <../Problems/17-Quiz-Problems/034-delay-transfer-function/delay.pdf>]
+(../Problems/17-Quiz-Problems/035-laplace-and-complex/laplace-and-complex.tex)
+[228]
+(../Problems/17-Quiz-Problems/036-mechanical-stiffness/mechanical-stiffness.tex
+
+Overfull \hbox (2.01228pt too wide) in paragraph at lines 20--26
+[]\OT1/cmr/m/n/10.95 Assume the sys-tem has a damp-ing ra-tio of $\OML/cmm/m/it
+/10.95 ^^P \OT1/cmr/m/n/10.95 = 0\OML/cmm/m/it/10.95 :\OT1/cmr/m/n/10.95 05$ an
+d a nat-u-ral fre-quency $\OML/cmm/m/it/10.95 ![] \OT1/cmr/m/n/10.95 = 100 [][[
+]]$.
+) [229 <../Problems/17-Quiz-Problems/036-mechanical-stiffness/mech_sys.pdf> <..
+/Problems/17-Quiz-Problems/036-mechanical-stiffness/spec_sys.pdf>]
+(../Problems/18-Math-Techniques/001-complex-expression-reduction/complex-expres
+sion-reduction.tex) [230]
+(../Problems/18-Math-Techniques/002-Complex-Expressions/complex-expressions.tex
+
+Underfull \hbox (badness 10000) in paragraph at lines 4--5
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 6--7
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 7--8
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 8--9
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 9--10
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 11--12
+
+) [231]
+(../Problems/18-Math-Techniques/003-Matrix-Operation-Practice/Matrix-Operation-
+Practice.tex) [232] (../Problems/19-Recitation-Problems/001-R1/R1.tex) [233 <..
+/Problems/19-Recitation-Problems/001-R1/figR1.pdf>]
+(../Problems/19-Recitation-Problems/002-R2/R2.tex) [234 <../Problems/19-Recitat
+ion-Problems/002-R2/figR2.pdf>]
+(../Problems/19-Recitation-Problems/003-R3/R3.tex) [235 <../Problems/19-Recitat
+ion-Problems/003-R3/figR3.pdf>]
+(../Problems/19-Recitation-Problems/004-R4/R4.tex
+Underfull \hbox (badness 10000) in paragraph at lines 3--4
+
+) [236 <../Problems/19-Recitation-Problems/004-R4/figR4.pdf>]
+(../Problems/19-Recitation-Problems/005-R5/R5.tex
+Underfull \hbox (badness 10000) in paragraph at lines 5--6
+
+[237 <../Problems/19-Recitation-Problems/005-R5/figR5.pdf>]) [238]
+(../Problems/19-Recitation-Problems/006-R6/R6.tex) [239 <../Problems/19-Recitat
+ion-Problems/006-R6/figR6.pdf>]
+(../Problems/19-Recitation-Problems/007-R7/R7.tex) [240 <../Problems/19-Recitat
+ion-Problems/007-R7/figR7.pdf>]
+(../Problems/19-Recitation-Problems/008-R8/R8.tex) [241 <../Problems/19-Recitat
+ion-Problems/008-R8/figR8.pdf>]
+(../Problems/19-Recitation-Problems/009-R9/R9.tex
+Underfull \hbox (badness 10000) in paragraph at lines 4--5
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 6--7
+
+[242 <../Problems/19-Recitation-Problems/009-R9/figR9.pdf>]) [243]
+(../Problems/19-Recitation-Problems/010-R10/R10.tex) [244]
+(../Problems/19-Recitation-Problems/011-R10A/R10A.tex) [245 <../Problems/19-Rec
+itation-Problems/011-R10A/figR10A.pdf>]
+(../Problems/19-Recitation-Problems/012-R11/R11.tex) [246]
+(../Problems/19-Recitation-Problems/013-R12/R12.tex) [247 <../Problems/19-Recit
+ation-Problems/013-R12/fig-R12.pdf>]
+(../Problems/19-Recitation-Problems/014-R13/R13.tex) [248 <../Problems/19-Recit
+ation-Problems/014-R13/fig-R13.pdf>]
+(../Problems/20-Recitation-Quizzes/001-R1Q/R1Q.tex) [249 <../Problems/20-Recita
+tion-Quizzes/001-R1Q/figR1Q.pdf>]
+(../Problems/20-Recitation-Quizzes/002-R2Q/R2Q.tex) [250 <../Problems/20-Recita
+tion-Quizzes/002-R2Q/figR2Q.pdf>]
+(../Problems/20-Recitation-Quizzes/003-R3Q/R3Q.tex) [251 <../Problems/20-Recita
+tion-Quizzes/003-R3Q/figR3Q.pdf>]
+(../Problems/20-Recitation-Quizzes/004-R4Q/R4Q.tex
+Underfull \hbox (badness 10000) in paragraph at lines 5--6
+
+) [252 <../Problems/20-Recitation-Quizzes/004-R4Q/figR4Q.pdf>]
+(../Problems/20-Recitation-Quizzes/005-R5Q/R5Q.tex) [253 <../Problems/20-Recita
+tion-Quizzes/005-R5Q/figR5Q.pdf>]
+(../Problems/20-Recitation-Quizzes/006-R6Q/R6Q.tex) [254 <../Problems/20-Recita
+tion-Quizzes/006-R6Q/figR6Q.pdf>]
+(../Problems/20-Recitation-Quizzes/007-R7Q/R7Q.tex
+Underfull \hbox (badness 10000) in paragraph at lines 4--5
+
+) [255 <../Problems/20-Recitation-Quizzes/007-R7Q/figR7Q.pdf>]
+(../Problems/20-Recitation-Quizzes/008-R8Q/R8Q.tex
+Underfull \hbox (badness 10000) in paragraph at lines 4--5
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 11--15
+
+) [256 <../Problems/20-Recitation-Quizzes/008-R8Q/figR8Q.pdf>]
+(../Problems/20-Recitation-Quizzes/009-R9Q/R9Q.tex) [257]
+(../Problems/20-Recitation-Quizzes/010-R10Q/R10Q.tex
+Underfull \hbox (badness 10000) in paragraph at lines 3--5
+
+) [258 <../Problems/20-Recitation-Quizzes/010-R10Q/figR10Q.pdf>]
+(../Problems/20-Recitation-Quizzes/011-R10AQ/R10AQ.tex) [259 <../Problems/20-Re
+citation-Quizzes/011-R10AQ/figR10AQ.pdf>]
+(../Problems/20-Recitation-Quizzes/012-R11Q/R11Q.tex) [260]
+(../Problems/20-Recitation-Quizzes/013-R12Q/R12Q.tex) [261 <../Problems/20-Reci
+tation-Quizzes/013-R12Q/fig-R12Q-1.pdf> <../Problems/20-Recitation-Quizzes/013-
+R12Q/fig-R12Q-2.pdf>] (../Problems/20-Recitation-Quizzes/014-R13Q/R13Q.tex)
+[262 <../Problems/20-Recitation-Quizzes/014-R13Q/fig-R13Q.pdf>]
+Chapter .
+[263] (./nosolution.tex) [264]
+(../Problems/01-1st-Order-Systems/002-Rise-Settle/Rise-Settle-Solution.tex)
+[265]
+(../Problems/01-1st-Order-Systems/003-First-order-system-response/First-order-s
+ystem-response-solution.tex) [266 <../Problems/01-1st-Order-Systems/003-First-o
+rder-system-response/pset1_sol_1.pdf>] [267 <../Problems/01-1st-Order-Systems/0
+03-First-order-system-response/pset1_sol_2.pdf>]
+(../Problems/02-2nd-Order-Systems/001-Second-order-system-response/Second-order
+-system-response-solution.tex [268 <../Problems/02-2nd-Order-Systems/001-Second
+-order-system-response/2sys_sol1.pdf>] [269 <../Problems/02-2nd-Order-Systems/0
+01-Second-order-system-response/2sys_sol2.pdf>] [270 <../Problems/02-2nd-Order-
+Systems/001-Second-order-system-response/2sys_sol3.pdf>] [271 <../Problems/02-2
+nd-Order-Systems/001-Second-order-system-response/2sys_sol4.pdf>]) [272 <../Pro
+blems/02-2nd-Order-Systems/001-Second-order-system-response/2sys_sol5.pdf>]
+[273 <../Problems/02-2nd-Order-Systems/001-Second-order-system-response/2sys_so
+l6.pdf>]
+(../Problems/02-2nd-Order-Systems/002-Second-Order/second-order-solution.tex)
+[274] (./nosolution.tex) [275] (./nosolution.tex) [276] (./nosolution.tex)
+[277]
+(../Problems/03-Higher-Order-Systems/002-structure-higher/structure-higher-solu
+tion.tex [278 <../Problems/03-Higher-Order-Systems/002-structure-higher/pset_2_
+p1_case1_xi.pdf> <../Problems/03-Higher-Order-Systems/002-structure-higher/pset
+_2_p1_case2_xi.pdf>] [279 <../Problems/03-Higher-Order-Systems/002-structure-hi
+gher/pset_2_p1_case3_xi.pdf>]) [280 <../Problems/03-Higher-Order-Systems/002-st
+ructure-higher/pset_2_p1_case1_1.pdf> <../Problems/03-Higher-Order-Systems/002-
+structure-higher/pset_2_p1_case2_1.pdf>] [281 <../Problems/03-Higher-Order-Syst
+ems/002-structure-higher/pset_2_p1_case3_1.pdf>]
+(../Problems/04-Mechanical-Systems/001-Balloon/Balloon-Solution.tex [282 <../Pr
+oblems/04-Mechanical-Systems/001-Balloon/2_003HW_6Sol_1.pdf>] [283]) [284]
+(../Problems/04-Mechanical-Systems/002-Bungee-Jumper/Bungee-Jumper-Solution.tex
+
+Underfull \hbox (badness 10000) in paragraph at lines 15--20
+
+[285]) [286 <../Problems/04-Mechanical-Systems/002-Bungee-Jumper/2_003HW_4Sol_3
+.pdf>]
+(../Problems/04-Mechanical-Systems/003-Elevator-Model/Elevator-Model-Solution.t
+ex [287]
+Underfull \hbox (badness 10000) in paragraph at lines 34--36
+
+)
+Underfull \hbox (badness 10000) in paragraph at lines 37--2205
+
+[288] (./nosolution.tex) [289]
+(../Problems/04-Mechanical-Systems/005-Blocked-Springs/Blocked-Springs-Solution
+.tex [290] [291 <../Problems/04-Mechanical-Systems/005-Blocked-Springs/2_003HW_
+6Sol_2_1.pdf>] [292 <../Problems/04-Mechanical-Systems/005-Blocked-Springs/2_00
+3HW_6Sol_2_2.pdf>]
+Underfull \hbox (badness 10000) in paragraph at lines 102--103
+
+) [293 <../Problems/04-Mechanical-Systems/005-Blocked-Springs/2_003HW_6Sol_2_3.
+pdf>] [294] (./nosolution.tex) [295]
+(../Problems/04-Mechanical-Systems/007-Garage-Door/Garage-Door-Solution.tex
+Underfull \hbox (badness 10000) in paragraph at lines 9--19
+
+[296 <../Problems/04-Mechanical-Systems/007-Garage-Door/2_003HW_5Sol_2.pdf>])
+[297]
+(../Problems/04-Mechanical-Systems/008-Rotating-Damped/Rotating-Damped-Solution
+.tex [298] [299 <../Problems/04-Mechanical-Systems/008-Rotating-Damped/2_003HW_
+8Sol_2_M.pdf>]
+Underfull \hbox (badness 10000) in paragraph at lines 85--87
+
+) [300 <../Problems/04-Mechanical-Systems/008-Rotating-Damped/2_003HW_8Sol_2_p.
+pdf>]
+(../Problems/04-Mechanical-Systems/009-Car-Suspension-1/Car-Suspension-1-soluti
+on.tex [301]) [302 <../Problems/04-Mechanical-Systems/009-Car-Suspension-1/car1
+.pdf>]
+(../Problems/04-Mechanical-Systems/010-disk-drive/disk-drive-solution.tex
+Underfull \hbox (badness 10000) in paragraph at lines 8--11
+
+[303 <../Problems/04-Mechanical-Systems/010-disk-drive/disk_drive_f1.pdf>]
+[304 <../Problems/04-Mechanical-Systems/010-disk-drive/disk_drive_d.pdf> <../Pr
+oblems/04-Mechanical-Systems/010-disk-drive/disk_drive_e.pdf>]) [305]
+(../Problems/04-Mechanical-Systems/011-Crashworthiness/Crashworthiness-Solution
+.tex [306] [307]
+Underfull \hbox (badness 10000) in paragraph at lines 98--99
+
+[308 <../Problems/04-Mechanical-Systems/011-Crashworthiness/2_003HW_6Sol_3_2.pd
+f>] [309 <../Problems/04-Mechanical-Systems/011-Crashworthiness/2_003HW_6Sol_3_
+3.pdf>]) [310 <../Problems/04-Mechanical-Systems/011-Crashworthiness/2_003HW_6S
+ol_3_4.pdf>] [311] (./nosolution.tex) [312]
+(../Problems/04-Mechanical-Systems/013-developing-diffeq/developing-diffeq-solu
+tion.tex [313 <../Problems/04-Mechanical-Systems/013-developing-diffeq/rotate.p
+df> <../Problems/04-Mechanical-Systems/013-developing-diffeq/trans.pdf>]
+[314 <../Problems/04-Mechanical-Systems/013-developing-diffeq/rotatefbd.pdf> <.
+./Problems/04-Mechanical-Systems/013-developing-diffeq/transfbd.pdf>]) [315]
+(../Problems/04-Mechanical-Systems/014-MK-Freq-Response/MK-Freq-Response-Soluti
+on.tex) [316 <../Problems/04-Mechanical-Systems/014-MK-Freq-Response/bode.pdf>]
+ (./nosolution.tex) [317] (./nosolution.tex) [318]
+(../Problems/04-Mechanical-Systems/017-MKB-Freq-Response/MKB-Freq-Response-Solu
+tion.tex) [319 <../Problems/04-Mechanical-Systems/017-MKB-Freq-Response/bode.pd
+f>]
+(../Problems/04-Mechanical-Systems/018-MKB2-Freq-Response/MKB2-Freq-Response-So
+lution.tex
+Overfull \hbox (41.17534pt too wide) detected at line 18
+[]
+[320 <../Problems/04-Mechanical-Systems/018-MKB2-Freq-Response/bode.pdf>]
+[321 <../Problems/04-Mechanical-Systems/018-MKB2-Freq-Response/pz1.pdf> <../Pro
+blems/04-Mechanical-Systems/018-MKB2-Freq-Response/bode2.pdf>]) [322 <../Proble
+ms/04-Mechanical-Systems/018-MKB2-Freq-Response/pz2.pdf>]
+(../Problems/04-Mechanical-Systems/019-Propeller-Shaft-Vibration/Propeller-Shaf
+t-Vibration-Solution.tex [323 <../Problems/04-Mechanical-Systems/019-Propeller-
+Shaft-Vibration/2_003HW_9Sol_4_1.pdf>] [324]) [325]
+(../Problems/04-Mechanical-Systems/020-safe-packaging/safe-packaging-solution.t
+ex [326 <../Problems/04-Mechanical-Systems/020-safe-packaging/p2.pdf>])
+[327]
+(../Problems/04-Mechanical-Systems/021-Sliding-Damped/Sliding-Damped-Solution.t
+ex [328] [329 <../Problems/04-Mechanical-Systems/021-Sliding-Damped/2_003HW_8So
+l_1_M.pdf>]) [330 <../Problems/04-Mechanical-Systems/021-Sliding-Damped/2_003HW
+_8Sol_1_p.pdf>]
+(../Problems/04-Mechanical-Systems/022-Toy-Flywheel/Toy-Flywheel-Solution.tex
+[331 <../Problems/04-Mechanical-Systems/022-Toy-Flywheel/fbd2.pdf>] [332 <../Pr
+oblems/04-Mechanical-Systems/022-Toy-Flywheel/stepr.pdf>]) [333 <../Problems/04
+-Mechanical-Systems/022-Toy-Flywheel/stepr2.pdf>]
+(../Problems/04-Mechanical-Systems/023-Truck-Shocks/Truck-Shocks-Solution.tex
+Underfull \hbox (badness 10000) in paragraph at lines 2--7
+
+) [334]
+(../Problems/04-Mechanical-Systems/024-Car-Suspension-2/Car-Suspension-2-soluti
+on.tex [335]) [336 <../Problems/04-Mechanical-Systems/024-Car-Suspension-2/car1
+.pdf>] [337]
+(../Problems/04-Mechanical-Systems/025-Kid-Skid/Kid-Skid-solution.tex [338 <../
+Problems/04-Mechanical-Systems/025-Kid-Skid/kid_skid_sol1.pdf>]) [339 <../Probl
+ems/04-Mechanical-Systems/025-Kid-Skid/kid_skid_sol2.pdf>] [340 <../Problems/04
+-Mechanical-Systems/025-Kid-Skid/kid_skid_sol3.pdf, page is rotated 90 degrees>
+]
+(../Problems/04-Mechanical-Systems/026-Rolling-Machine/Rolling-Machine-solution
+.tex) [341 <../Problems/04-Mechanical-Systems/026-Rolling-Machine/rollingmachin
+e_sol1.pdf>] [342 <../Problems/04-Mechanical-Systems/026-Rolling-Machine/rollin
+gmachine_sol2.pdf>]
+(../Problems/04-Mechanical-Systems/027-Sunday-Bike-Ride/Sunday-Bike-Ride-soluti
+on.tex [343 <../Problems/04-Mechanical-Systems/027-Sunday-Bike-Ride/pset1_sol_1
+.pdf>] [344 <../Problems/04-Mechanical-Systems/027-Sunday-Bike-Ride/pset1_sol_2
+.pdf>]) [345 <../Problems/04-Mechanical-Systems/027-Sunday-Bike-Ride/pset1_sol_
+3.pdf>]
+(../Problems/04-Mechanical-Systems/028-massspringdampers-1/massspringdampers-1-
+solution.tex [346 <../Problems/04-Mechanical-Systems/028-massspringdampers-1/ms
+dfbd1.pdf> <../Problems/04-Mechanical-Systems/028-massspringdampers-1/msdfbd2.p
+df>] [347] [348 <../Problems/04-Mechanical-Systems/028-massspringdampers-1/msdf
+bd3.pdf>] [349 <../Problems/04-Mechanical-Systems/028-massspringdampers-1/msdpl
+ot1.pdf>]) [350 <../Problems/04-Mechanical-Systems/028-massspringdampers-1/msdp
+lot2.pdf>]
+(../Problems/04-Mechanical-Systems/029-massspringdampers-2/massspringdampers-2-
+solution.tex) [351] [352 <../Problems/04-Mechanical-Systems/029-massspringdampe
+rs-2/msd2plot.pdf>]
+(../Problems/04-Mechanical-Systems/030-Wind-Induced-Building-Vibrations/Wind-In
+duced-Building-Vibrations-solution.tex [353 <../Problems/04-Mechanical-Systems/
+030-Wind-Induced-Building-Vibrations/sway_sol_1.pdf>]) [354 <../Problems/04-Mec
+hanical-Systems/030-Wind-Induced-Building-Vibrations/sway_sol_2.pdf>] [355 <../
+Problems/04-Mechanical-Systems/030-Wind-Induced-Building-Vibrations/sway_sol_3.
+pdf>] (./nosolution.tex) [356]
+(../Problems/05-Electrical-Systems/002-battery/battery-solution.tex [357 <../Pr
+oblems/05-Electrical-Systems/002-battery/BattCap.pdf>] [358] [359 <../Problems/
+05-Electrical-Systems/002-battery/Battcapch.pdf> <../Problems/05-Electrical-Sys
+tems/002-battery/pole1.pdf>] [360 <../Problems/05-Electrical-Systems/002-batter
+y/capdisch.pdf>]) [361 <../Problems/05-Electrical-Systems/002-battery/pole2.pdf
+>] (./nosolution.tex) [362]
+(../Problems/06-Fluid-Systems/001-Rotational-Fluid-System/Rotational-Fluid-Syst
+em-Solution.tex
+Underfull \hbox (badness 10000) in paragraph at lines 9--16
+
+[363 <../Problems/06-Fluid-Systems/001-Rotational-Fluid-System/FBD1.pdf>])
+[364] (./nosolution.tex) [365]
+(../Problems/06-Fluid-Systems/003-shower/shower-solution.tex [366 <../Problems/
+06-Fluid-Systems/003-shower/showercir.pdf>]) [367 <../Problems/06-Fluid-Systems
+/003-shower/showerplot1.pdf> <../Problems/06-Fluid-Systems/003-shower/showerplo
+t2.pdf>] [368]
+(../Problems/07-Thermal-Systems/001-thermal-block/thermal-block-solution.tex
+[369 <../Problems/07-Thermal-Systems/001-thermal-block/thermal_diagram.pdf>])
+[370]
+(../Problems/07-Thermal-Systems/002-thermalblock1/thermalblock1-solution.tex
+[371 <../Problems/07-Thermal-Systems/002-thermalblock1/thermalfig1.pdf>]
+[372] [373 <../Problems/07-Thermal-Systems/002-thermalblock1/syspoles.pdf>]
+[374 <../Problems/07-Thermal-Systems/002-thermalblock1/time1.pdf>]) [375 <../Pr
+oblems/07-Thermal-Systems/002-thermalblock1/time2.pdf>] [376]
+(../Problems/07-Thermal-Systems/003-thermalblock2/thermalblock2-solution.tex
+[377 <../Problems/07-Thermal-Systems/003-thermalblock2/tbdiagram.pdf>]
+Overfull \hbox (8.04044pt too wide) detected at line 41
+[]
+[378]) [379 <../Problems/07-Thermal-Systems/003-thermalblock2/tb2plot.pdf>]
+[380] (../Problems/07-Thermal-Systems/004-transistor/transistor-solution.tex
+[381 <../Problems/07-Thermal-Systems/004-transistor/transcir1.pdf> <../Problems
+/07-Thermal-Systems/004-transistor/transcir2.pdf>]
+Underfull \hbox (badness 10000) in paragraph at lines 46--48
+
+[382]
+Underfull \hbox (badness 10000) in paragraph at lines 66--68
+
+[383]) [384 <../Problems/07-Thermal-Systems/004-transistor/transplots.pdf>]
+[385]
+(../Problems/08-Circuits/001-RC-Transfer-Function/RC-Transfer-Function-Solution
+.tex [386]) [387 <../Problems/08-Circuits/001-RC-Transfer-Function/rcpoles.pdf>
+]
+(../Problems/08-Circuits/002-RLC-Transfer-Function/RLC-Transfer-Function-soluti
+on.tex [388 <../Problems/08-Circuits/002-RLC-Transfer-Function/lrcpoles.pdf>])
+[389 <../Problems/08-Circuits/002-RLC-Transfer-Function/lrcstep.pdf>]
+(../Problems/08-Circuits/003-Bandpass-Filter/Bandpass-Filter-Solution.tex
+[390] [391 <../Problems/08-Circuits/003-Bandpass-Filter/bode.pdf>]) [392 <../Pr
+oblems/08-Circuits/003-Bandpass-Filter/attenuation.pdf>]
+(../Problems/08-Circuits/004-LC-Circuit-Differential-Equations/LC-Circuit-Diffe
+rential-Equations-solution.tex) [393 <../Problems/08-Circuits/004-LC-Circuit-Di
+fferential-Equations/LCcircsolution.pdf>]
+(../Problems/08-Circuits/005-equivalent-impedance/equivalent-impedance-solution
+.tex) [394]
+(../Problems/08-Circuits/006-Circuit-Response/Circuit-Response-Solution.tex
+[395 <../Problems/08-Circuits/006-Circuit-Response/p11.pdf>] [396 <../Problems/
+08-Circuits/006-Circuit-Response/p12.pdf>] [397 <../Problems/08-Circuits/006-Ci
+rcuit-Response/p13.pdf> <../Problems/08-Circuits/006-Circuit-Response/p14.pdf>]
+) [398] (../Problems/08-Circuits/007-LRC-Circuit-1/LRC-Circuit-1-Solution.tex)
+[399] (../Problems/08-Circuits/008-LRC-Circuit-2/LRC-Circuit-2-Solution.tex
+[400] [401 <../Problems/08-Circuits/008-LRC-Circuit-2/lrc2plot.pdf>]) [402]
+(../Problems/08-Circuits/009-circuitstep/circuitstep-solution.tex [403 <../Prob
+lems/08-Circuits/009-circuitstep/circuitfig2.pdf>] [404 <../Problems/08-Circuit
+s/009-circuitstep/cspole.pdf>] [405]) [406 <../Problems/08-Circuits/009-circuit
+step/bodeplot.pdf>] (./nosolution.tex) [407] (./nosolution.tex) [408]
+(./nosolution.tex) [409]
+(../Problems/09-Op-Amps/004-Op-Amp-Diff-1/op-amp-diff-1-solution.tex [410 <../P
+roblems/09-Op-Amps/004-Op-Amp-Diff-1/stepresponse.pdf>]) [411 <../Problems/09-O
+p-Amps/004-Op-Amp-Diff-1/bode.pdf>]
+(../Problems/09-Op-Amps/005-Op-Amp-PI/op-amp-pi-solution.tex [412 <../Problems/
+09-Op-Amps/005-Op-Amp-PI/stepresponse.pdf>]) [413 <../Problems/09-Op-Amps/005-O
+p-Amp-PI/bode.pdf>]
+(../Problems/09-Op-Amps/006-Op-Amp-Circuit-Design-1/op-amp-circuit-design-1-sol
+ution.tex
+Underfull \hbox (badness 10000) in paragraph at lines 6--12
+
+[414 <../Problems/09-Op-Amps/006-Op-Amp-Circuit-Design-1/sumamp.pdf>]) [415]
+(./nosolution.tex) [416]
+(../Problems/09-Op-Amps/008-Op-Amp-Circuit-Design-2/op-amp-circuit-design-2-sol
+ution.tex
+Underfull \hbox (badness 10000) in paragraph at lines 4--7
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 8--13
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 21--24
+
+) [417 <../Problems/09-Op-Amps/008-Op-Amp-Circuit-Design-2/firststage.pdf>]
+[418 <../Problems/09-Op-Amps/008-Op-Amp-Circuit-Design-2/negunity.pdf>]
+(../Problems/09-Op-Amps/009-Op-Amp-Diff-2/op-amp-diff-2-solution.tex [419 <../P
+roblems/09-Op-Amps/009-Op-Amp-Diff-2/circuitcascade.pdf> <../Problems/09-Op-Amp
+s/009-Op-Amp-Diff-2/blockd.pdf>] [420 <../Problems/09-Op-Amps/009-Op-Amp-Diff-2
+/blockinv.pdf> <../Problems/09-Op-Amps/009-Op-Amp-Diff-2/blockcascade.pdf, page
+ is rotated 270 degrees>] [421 <../Problems/09-Op-Amps/009-Op-Amp-Diff-2/poleze
+ro.pdf> <../Problems/09-Op-Amps/009-Op-Amp-Diff-2/stepwithoutdynamics.pdf>]
+[422 <../Problems/09-Op-Amps/009-Op-Amp-Diff-2/stepexact.pdf>]) [423 <../Proble
+ms/09-Op-Amps/009-Op-Amp-Diff-2/bode.pdf>]
+(../Problems/09-Op-Amps/010-RC-OpAmp/RC-Opamp-Solution.tex [424 <../Problems/09
+-Op-Amps/010-RC-OpAmp/p3.pdf>] [425]) [426 <../Problems/09-Op-Amps/010-RC-OpAmp
+/p3_1.pdf>]
+(../Problems/10-Differential-Equations/001-diff-eq-1/diff-eq-1-solution.tex
+[427 <../Problems/10-Differential-Equations/001-diff-eq-1/splane1.pdf>])
+[428 <../Problems/10-Differential-Equations/001-diff-eq-1/diffplot1.pdf> <../Pr
+oblems/10-Differential-Equations/001-diff-eq-1/diffsystem.pdf>] [429]
+(../Problems/10-Differential-Equations/002-diff-eq-2/diff-eq-2-solution.tex
+[430 <../Problems/10-Differential-Equations/002-diff-eq-2/diff2fig1.pdf>])
+[431 <../Problems/10-Differential-Equations/002-diff-eq-2/diff2fig2.pdf> <../Pr
+oblems/10-Differential-Equations/002-diff-eq-2/diff2fig3.pdf>]
+Overfull \hbox (57.25255pt too wide) in paragraph at lines 2562--2562
+[]\OT1/cmtt/m/n/8 -sigma*exp(-t1*sigma)*cos(wd*t1)-wd*sin(wd*t1)*exp(-sigma*t1)
+ -sigma*exp(-t1*sigma)*sin(wd*t1)+wd*cos(wd*t1)*exp(-sigma*t1)][] 
+[432]
+(../Problems/10-Differential-Equations/003-diff-eq-3/diff-eq-3-solution.tex
+Underfull \hbox (badness 10000) in paragraph at lines 16--17
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 24--25
+
+[433 <../Problems/10-Differential-Equations/003-diff-eq-3/diff3poles.pdf>])
+[434 <../Problems/10-Differential-Equations/003-diff-eq-3/diff3plots.pdf>]
+[435]
+(../Problems/10-Differential-Equations/004-euler-theorem-1/euler-theorem-1-solu
+tion.tex
+Overfull \hbox (57.05379pt too wide) in alignment at lines 9--16
+ [][][] []
+[436]) [437 <../Problems/10-Differential-Equations/004-euler-theorem-1/eulerfig
+.pdf>]
+(../Problems/10-Differential-Equations/005-euler-theorem-2/euler-theorem-2-solu
+tion.tex) [438]
+(../Problems/10-Differential-Equations/006-Force-Step/Force-Step-solution.tex)
+[439 <../Problems/10-Differential-Equations/006-Force-Step/force1.pdf>]
+(./nosolution.tex) [440]
+(../Problems/10-Differential-Equations/008-zir/zir-solution.tex [441]) [442]
+(../Problems/10-Differential-Equations/009-zsr1/zsr1-solution.tex
+Underfull \hbox (badness 10000) in paragraph at lines 1--3
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 23--25
+
+) [443] (../Problems/10-Differential-Equations/010-zsr-2/zsr-2-solution.tex
+Underfull \hbox (badness 10000) in paragraph at lines 3--10
+
+[444 <../Problems/10-Differential-Equations/010-zsr-2/rotary_step_sketch.pdf> <
+../Problems/10-Differential-Equations/010-zsr-2/trans_step_sketch.pdf>])
+[445 <../Problems/10-Differential-Equations/010-zsr-2/rotary_step.pdf> <../Prob
+lems/10-Differential-Equations/010-zsr-2/trans_step.pdf>] [446]
+(./nosolution.tex) [447]
+(../Problems/10-Differential-Equations/012-homogenous/homogenous-solution.tex
+Underfull \hbox (badness 10000) in paragraph at lines 3--10
+
+[448 <../Problems/10-Differential-Equations/012-homogenous/rotationalsys.pdf>]
+Underfull \hbox (badness 10000) in paragraph at lines 58--67
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 58--67
+
+[449 <../Problems/10-Differential-Equations/012-homogenous/rotationalfbd.pdf>]
+Underfull \hbox (badness 10000) in paragraph at lines 89--90
+
+[450 <../Problems/10-Differential-Equations/012-homogenous/rotstepresponse.pdf>
+]
+Underfull \hbox (badness 10000) in paragraph at lines 107--108
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 107--108
+
+) [451 <../Problems/10-Differential-Equations/012-homogenous/sinresponse.pdf>]
+(./nosolution.tex) [452]
+(../Problems/11-Frequency-Response/002-Sketch-Bode-Plots/Sketch-Bode-Plots-solu
+tion.tex) [453 <../Problems/11-Frequency-Response/002-Sketch-Bode-Plots/sketch_
+sol_1.pdf>] [454 <../Problems/11-Frequency-Response/002-Sketch-Bode-Plots/sketc
+h_sol_2.pdf>]
+(../Problems/11-Frequency-Response/003-LC-Frequency-Response/LC-Frequency-Respo
+nse-Solution.tex [455 <../Problems/11-Frequency-Response/003-LC-Frequency-Respo
+nse/polezero.pdf>] [456 <../Problems/11-Frequency-Response/003-LC-Frequency-Res
+ponse/stepresponse.pdf>]) [457 <../Problems/11-Frequency-Response/003-LC-Freque
+ncy-Response/bode.pdf>]
+(../Problems/11-Frequency-Response/004-LRC-Frequency-Response/LRC-Frequency-Res
+ponse-Solution.tex [458] [459 <../Problems/11-Frequency-Response/004-LRC-Freque
+ncy-Response/polezero.pdf>] [460 <../Problems/11-Frequency-Response/004-LRC-Fre
+quency-Response/stepresponse.pdf>]) [461 <../Problems/11-Frequency-Response/004
+-LRC-Frequency-Response/bode.pdf>] (./nosolution.tex) [462]
+(../Problems/12-Signals,-Transforms,-and-Transfer-Functions/001-First-Order-Zer
+os/First-Order-Zeros-solution.tex [463] [464 <../Problems/12-Signals,-Transform
+s,-and-Transfer-Functions/001-First-Order-Zeros/first1.pdf> <../Problems/12-Sig
+nals,-Transforms,-and-Transfer-Functions/001-First-Order-Zeros/first2.pdf>])
+[465 <../Problems/12-Signals,-Transforms,-and-Transfer-Functions/001-First-Orde
+r-Zeros/first3.pdf>]
+(../Problems/12-Signals,-Transforms,-and-Transfer-Functions/002-Laplace/Laplace
+-solution.tex) [466]
+(../Problems/12-Signals,-Transforms,-and-Transfer-Functions/003-Step-Zero/Step-
+Zero-Solution.tex) [467] [468 <../Problems/12-Signals,-Transforms,-and-Transfer
+-Functions/003-Step-Zero/steppoles.pdf>]
+(../Problems/12-Signals,-Transforms,-and-Transfer-Functions/004-laplace-to-time
+/laplace-to-time-solution.tex) [469]
+(../Problems/12-Signals,-Transforms,-and-Transfer-Functions/005-time-to-laplace
+/time-to-laplace-solution.tex) [470]
+(../Problems/12-Signals,-Transforms,-and-Transfer-Functions/006-laplace-transfo
+rm/laplace-transform-solution.tex) [471]
+(../Problems/12-Signals,-Transforms,-and-Transfer-Functions/007-signal-in-time-
+and-frequency-domain/signal-in-time-and-frequency-domain-solution.tex) [472 <..
+/Problems/12-Signals,-Transforms,-and-Transfer-Functions/007-signal-in-time-and
+-frequency-domain/sketchsignal.pdf>]
+(../Problems/12-Signals,-Transforms,-and-Transfer-Functions/008-transfer-functi
+on-and-time-constants/transfer-function-and-time-constants-solution.tex
+[473] [474 <../Problems/12-Signals,-Transforms,-and-Transfer-Functions/008-tran
+sfer-function-and-time-constants/polezerosym.pdf>] [475 <../Problems/12-Signals
+,-Transforms,-and-Transfer-Functions/008-transfer-function-and-time-constants/c
+asei.pdf> <../Problems/12-Signals,-Transforms,-and-Transfer-Functions/008-trans
+fer-function-and-time-constants/caseii.pdf>]) [476 <../Problems/12-Signals,-Tra
+nsforms,-and-Transfer-Functions/008-transfer-function-and-time-constants/caseii
+i.pdf>]
+(../Problems/12-Signals,-Transforms,-and-Transfer-Functions/009-Fourier-Series-
+Inputs/Fourier-Series-Inputs-solution.tex [477 <../Problems/12-Signals,-Transfo
+rms,-and-Transfer-Functions/009-Fourier-Series-Inputs/pset9_sol_1.pdf>]
+[478 <../Problems/12-Signals,-Transforms,-and-Transfer-Functions/009-Fourier-Se
+ries-Inputs/pset9_sol_2.pdf>] [479 <../Problems/12-Signals,-Transforms,-and-Tra
+nsfer-Functions/009-Fourier-Series-Inputs/pset9_sol_3.pdf>] [480 <../Problems/1
+2-Signals,-Transforms,-and-Transfer-Functions/009-Fourier-Series-Inputs/pset9_s
+ol_4.pdf>] [481 <../Problems/12-Signals,-Transforms,-and-Transfer-Functions/009
+-Fourier-Series-Inputs/pset9_sol_5.pdf>] [482 <../Problems/12-Signals,-Transfor
+ms,-and-Transfer-Functions/009-Fourier-Series-Inputs/pset9_sol_6.pdf>])
+[483 <../Problems/12-Signals,-Transforms,-and-Transfer-Functions/009-Fourier-Se
+ries-Inputs/pset9_sol_7.pdf>] [484 <../Problems/12-Signals,-Transforms,-and-Tra
+nsfer-Functions/009-Fourier-Series-Inputs/pset9_sol_8.pdf>]
+(../Problems/12-Signals,-Transforms,-and-Transfer-Functions/010-spring-mass-sys
+tem/spring-mass-system-solution.tex [485 <../Problems/12-Signals,-Transforms,-a
+nd-Transfer-Functions/010-spring-mass-system/pset_2_p3.pdf>]) [486 <../Problems
+/12-Signals,-Transforms,-and-Transfer-Functions/010-spring-mass-system/pset2_3_
+b.pdf>] [487]
+(../Problems/12-Signals,-Transforms,-and-Transfer-Functions/011-Transfer-Functi
+on/Transfer-Function-Solution.tex
+Underfull \hbox (badness 10000) in paragraph at lines 15--16
+
+[488 <../Problems/12-Signals,-Transforms,-and-Transfer-Functions/011-Transfer-F
+unction/tfsfig1.pdf>]) [489 <../Problems/12-Signals,-Transforms,-and-Transfer-F
+unctions/011-Transfer-Function/tfsfig2.pdf>]
+(../Problems/13-Controls/001-Rooftop-Antenna/rooftop-antenna-solution.tex
+[490]
+Underfull \hbox (badness 10000) in paragraph at lines 60--63
+
+[491 <../Problems/13-Controls/001-Rooftop-Antenna/blockdiagram.pdf>] [492 <../P
+roblems/13-Controls/001-Rooftop-Antenna/polestep.pdf> <../Problems/13-Controls/
+001-Rooftop-Antenna/bode10.pdf>] [493 <../Problems/13-Controls/001-Rooftop-Ante
+nna/bode2.pdf>] [494 <../Problems/13-Controls/001-Rooftop-Antenna/polestep100.p
+df>] [495 <../Problems/13-Controls/001-Rooftop-Antenna/bode100.pdf> <../Problem
+s/13-Controls/001-Rooftop-Antenna/bodeneg100.pdf>] [496 <../Problems/13-Control
+s/001-Rooftop-Antenna/polestep1000.pdf>]) [497 <../Problems/13-Controls/001-Roo
+ftop-Antenna/bode1000.pdf> <../Problems/13-Controls/001-Rooftop-Antenna/bodeneg
+1000.pdf>] (./nosolution.tex) [498]
+(../Problems/13-Controls/003-Third-Order/Third-Order-Solution.tex
+Underfull \hbox (badness 10000) in paragraph at lines 17--20
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 21--25
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 26--30
+
+[499 <../Problems/13-Controls/003-Third-Order/2_003HW_7Sol_4.pdf>]
+Overfull \hbox (8.93163pt too wide) in alignment at lines 78--87
+ [][][] []
+[500]) [501]
+(../Problems/13-Controls/004-Error-Constants/Error-Constants-solution.tex)
+[502 <../Problems/13-Controls/004-Error-Constants/error_solution.pdf>]
+(../Problems/13-Controls/005-System-Type/System-Type-solution.tex [503 <../Prob
+lems/13-Controls/005-System-Type/systype_sol1.pdf>] [504 <../Problems/13-Contro
+ls/005-System-Type/systype_sol2.pdf>] [505 <../Problems/13-Controls/005-System-
+Type/systype_sol3.pdf>]) [506 <../Problems/13-Controls/005-System-Type/systype_
+sol4.pdf>] [507 <../Problems/13-Controls/005-System-Type/systype_sol5.pdf>]
+(../Problems/13-Controls/006-Unity-Feedback/Unity-Feedback-solution.tex)
+[508 <../Problems/13-Controls/006-Unity-Feedback/sol_unity.pdf>] [509 <../Probl
+ems/13-Controls/006-Unity-Feedback/sol_unity2.pdf, page is rotated 90 degrees>]
+(./nosolution.tex) [510]
+(../Problems/14-Motors-and-Transformers/001-Locked-Load/Locked-Load-Solution.te
+x [511 <../Problems/14-Motors-and-Transformers/001-Locked-Load/2_003HW_7Sol_3.p
+df>]
+Overfull \hbox (3.18513pt too wide) detected at line 74
+\OML/cmm/m/it/10.95 ![] \OT1/cmr/m/n/10.95 = [] = [] = 15\OML/cmm/m/it/10.95 :\
+OT1/cmr/m/n/10.95 75[] [] \OML/cmm/m/it/10.95 ^^P \OT1/cmr/m/n/10.95 = [] = [] 
+= 0\OML/cmm/m/it/10.95 :\OT1/cmr/m/n/10.95 0762
+[512]
+Underfull \hbox (badness 10000) in paragraph at lines 170--175
+
+) [513]
+(../Problems/14-Motors-and-Transformers/002-Motoring-with-a-Capacitor/Motoring-
+with-a-Capacitor-solution.tex) [514 <../Problems/14-Motors-and-Transformers/002
+-Motoring-with-a-Capacitor/fbd.pdf>]
+(../Problems/14-Motors-and-Transformers/003-Stage-Leadscrew/Stage-Leadscrew-Sol
+ution.tex) [515]
+(../Problems/14-Motors-and-Transformers/004-mass-and-pulley/mass-and-pulley-sol
+ution.tex [516 <../Problems/14-Motors-and-Transformers/004-mass-and-pulley/pull
+eyfbd.pdf>]) [517]
+(../Problems/14-Motors-and-Transformers/005-DC-Motors/DC-Motors-Solution.tex)
+[518]
+(../Problems/14-Motors-and-Transformers/006-Gear-Train/Gear-Train-Solution.tex
+Underfull \hbox (badness 10000) in paragraph at lines 38--42
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 44--48
+
+[519 <../Problems/14-Motors-and-Transformers/006-Gear-Train/geartrain2.pdf>])
+[520 <../Problems/14-Motors-and-Transformers/006-Gear-Train/geartrain3.pdf>]
+(../Problems/14-Motors-and-Transformers/007-Non-Ideal-Transformer/Non-Ideal-Tra
+nsformer-Solution.tex [521 <../Problems/14-Motors-and-Transformers/007-Non-Idea
+l-Transformer/nitfig1.pdf>] [522]) [523 <../Problems/14-Motors-and-Transformers
+/007-Non-Ideal-Transformer/nitfig2.pdf>]
+(../Problems/14-Motors-and-Transformers/008-equivalent-mass-and-inertia2/equiva
+lent-mass-and-inertia2-solution.tex [524 <../Problems/14-Motors-and-Transformer
+s/008-equivalent-mass-and-inertia2/p1a.pdf> <../Problems/14-Motors-and-Transfor
+mers/008-equivalent-mass-and-inertia2/p1b.pdf>]) [525 <../Problems/14-Motors-an
+d-Transformers/008-equivalent-mass-and-inertia2/p1c.pdf>] (./nosolution.tex)
+[526] (./nosolution.tex) [527]
+(../Problems/15-MATLAB-and-Simulink/001-Spirograph/Spirograph-solution.tex
+[528 <../Problems/15-MATLAB-and-Simulink/001-Spirograph/graph1.pdf>]
+Underfull \hbox (badness 10000) in paragraph at lines 36--37
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 38--39
+
+[529 <../Problems/15-MATLAB-and-Simulink/001-Spirograph/graph2.pdf>]) [530 <../
+Problems/15-MATLAB-and-Simulink/001-Spirograph/graph3.pdf>] [531]
+(../Problems/15-MATLAB-and-Simulink/002-Matlab-Plotting/Matlab-Plotting-solutio
+n.tex) [532 <../Problems/15-MATLAB-and-Simulink/002-Matlab-Plotting/matlabplot_
+soln1.pdf>] [533 <../Problems/15-MATLAB-and-Simulink/002-Matlab-Plotting/matlab
+plot_soln2.pdf>] (./nosolution.tex) [534]
+(../Problems/15-MATLAB-and-Simulink/004-Wackygraph/Wackygraph-solution.tex
+[535 <../Problems/15-MATLAB-and-Simulink/004-Wackygraph/fig1_wacky_sol.pdf>]
+[536 <../Problems/15-MATLAB-and-Simulink/004-Wackygraph/fig2_wacky_sol.pdf>]
+[537]) [538 <../Problems/15-MATLAB-and-Simulink/004-Wackygraph/fig3_wacky_sol.p
+df>] (../Problems/16-Case-Studies/001-CD-Player-1/CD-Player-1-Solution.tex
+Underfull \hbox (badness 10000) in paragraph at lines 63--72
+
+[539]) [540]
+(../Problems/16-Case-Studies/002-CD-Player-2/CD-Player-2-Solution.tex [541])
+[542 <../Problems/16-Case-Studies/002-CD-Player-2/2_003HW_7Sol_2.pdf>] [543]
+(../Problems/16-Case-Studies/003-CD-Player-3/CD-Player-3-Solution.tex [544]
+[545 <../Problems/16-Case-Studies/003-CD-Player-3/2_003HW_8Sol_3_M.pdf>]
+Underfull \hbox (badness 10000) in paragraph at lines 91--93
+
+) [546 <../Problems/16-Case-Studies/003-CD-Player-3/2_003HW_8Sol_3_p.pdf>]
+(../Problems/16-Case-Studies/004-Pinewood-Derby-1/Pinewood-Derby-1-Solution.tex
+
+Underfull \hbox (badness 10000) in paragraph at lines 33--35
+
+[547]) [548]
+(../Problems/16-Case-Studies/005-Pinewood-Derby-2/Pinewood-Derby-2-Solution.tex
+) [549]
+(../Problems/16-Case-Studies/006-Pinewood-Derby-3/Pinewood-Derby-3-Solution.tex
+
+Underfull \hbox (badness 10000) in paragraph at lines 24--25
+
+[550 <../Problems/16-Case-Studies/006-Pinewood-Derby-3/2_003HW_1_4.pdf> <../Pro
+blems/16-Case-Studies/006-Pinewood-Derby-3/2_003HW_1_4a.pdf>]) [551 <../Problem
+s/16-Case-Studies/006-Pinewood-Derby-3/2_003HW_1_4b.pdf>] [552] [553]
+(../Problems/16-Case-Studies/007-Pinewood-Derby-4/Pinewood-Derby-4-Solution.tex
+
+Underfull \hbox (badness 10000) in paragraph at lines 21--23
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 50--53
+
+[554 <../Problems/16-Case-Studies/007-Pinewood-Derby-4/2_003HW_2_1a.pdf>])
+[555]
+(../Problems/16-Case-Studies/008-Pinewood-Derby-5/Pinewood-Derby-5-Solution.tex
+[556]
+Underfull \hbox (badness 10000) in paragraph at lines 59--69
+
+[557 <../Problems/16-Case-Studies/008-Pinewood-Derby-5/2_003HW-2-2d_1.pdf>])
+Underfull \hbox (badness 10000) in paragraph at lines 72--2865
+
+[558 <../Problems/16-Case-Studies/008-Pinewood-Derby-5/2_003HW_2_2d_2.pdf>]
+[559]
+(../Problems/16-Case-Studies/009-Engine-Block-Vibration-1/Engine-Block-Vibratio
+n-1-Solution.tex [560 <../Problems/16-Case-Studies/009-Engine-Block-Vibration-1
+/2_003HW_9Sol_1.pdf>] [561 <../Problems/16-Case-Studies/009-Engine-Block-Vibrat
+ion-1/2_003HW_9Sol_1_2.pdf>]) [562 <../Problems/16-Case-Studies/009-Engine-Bloc
+k-Vibration-1/2_003HW_9Sol_1_3.pdf>]
+(../Problems/16-Case-Studies/010-Engine-Block-Vibration-2/Engine-Block-Vibratio
+n-2-Solution.tex [563] [564 <../Problems/16-Case-Studies/010-Engine-Block-Vibra
+tion-2/2_003HW_9Sol_2_1.pdf>]) [565 <../Problems/16-Case-Studies/010-Engine-Blo
+ck-Vibration-2/2_003HW_9Sol_2_2.pdf>]
+(../Problems/16-Case-Studies/011-Engine-Block-Vibration-3/Engine-Block-Vibratio
+n-3-Solution.tex [566 <../Problems/16-Case-Studies/011-Engine-Block-Vibration-3
+/2_003HW_9Sol_3_1.pdf>] [567 <../Problems/16-Case-Studies/011-Engine-Block-Vibr
+ation-3/2_003HW_9Sol_3_2.pdf>]) [568 <../Problems/16-Case-Studies/011-Engine-Bl
+ock-Vibration-3/2_003HW_9Sol_3_3.pdf>] [569]
+(../Problems/16-Case-Studies/012-Plate-On-Springs-1/Plate-On-Springs-1-Solution
+.tex
+Overfull \hbox (9.9711pt too wide) in paragraph at lines 28--31
+\OT1/cmr/m/n/10.95 An al-ter-na-tive form of the gen-eral so-lu-tion can be ob-
+tained by in-tro-duc-ing \OT1/cmr/m/it/10.95 Eu-ler's for-mula $[]\OT1/cmr/m/n/
+10.95 (\OML/cmm/m/it/10.95 i![]t\OT1/cmr/m/n/10.95 ) =
+[570]) [571]
+(../Problems/16-Case-Studies/013-Plate-On-Springs-2/Plate-On-Springs-2-Solution
+.tex) [572] (./nosolution.tex) [573] (./nosolution.tex) [574] (./nosolution.tex
+) [575] (./nosolution.tex) [576]
+(../Problems/16-Case-Studies/018-Hydraulic-Elevator/Hydraulic-Elevator-solution
+.tex
+Underfull \hbox (badness 10000) in paragraph at lines 14--18
+
+[577] [578]
+Underfull \hbox (badness 10000) in paragraph at lines 105--109
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 110--114
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 115--117
+
+[579 <../Problems/16-Case-Studies/018-Hydraulic-Elevator/elevatorplot1.pdf>]
+Underfull \hbox (badness 10000) in paragraph at lines 129--137
+
+[580 <../Problems/16-Case-Studies/018-Hydraulic-Elevator/elevatorplot2.pdf>]
+Underfull \hbox (badness 10000) in paragraph at lines 139--141
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 143--147
+
+[581]) [582 <../Problems/16-Case-Studies/018-Hydraulic-Elevator/elevatorplot3.p
+df>] (./nosolution.tex) [583] (./nosolution.tex) [584] (./nosolution.tex)
+[585]
+(../Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/Plate-On-Springs-Dam
+ped-1-Solution.tex [586]
+Underfull \hbox (badness 10000) in paragraph at lines 94--97
+
+[587] [588 <../Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/2_003HW_3
+_1a1.pdf>] [589 <../Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/2_00
+3HW_3_1a2.pdf>] [590 <../Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1
+/2_003HW_3_1b1.pdf>] [591 <../Problems/16-Case-Studies/022-Plate-On-Springs-Dam
+ped-1/2_003HW_3_1b2.pdf>]) [592 <../Problems/16-Case-Studies/022-Plate-On-Sprin
+gs-Damped-1/2_003HW_3_1c.pdf>]
+(../Problems/16-Case-Studies/023-Plate-On-Springs-Damped-2/Plate-On-Springs-Dam
+ped-2-Solution.tex [593 <../Problems/16-Case-Studies/023-Plate-On-Springs-Dampe
+d-2/2_003HW_3_2a.pdf>]) [594 <../Problems/16-Case-Studies/023-Plate-On-Springs-
+Damped-2/2_003HW_3_2b.pdf> <../Problems/16-Case-Studies/023-Plate-On-Springs-Da
+mped-2/2_003HW_3_2c.pdf>]
+(../Problems/16-Case-Studies/024-Plate-On-Springs-Damped-3/Plate-On-Springs-Dam
+ped-3-Solution.tex
+Underfull \hbox (badness 10000) in paragraph at lines 32--42
+
+[595 <../Problems/16-Case-Studies/024-Plate-On-Springs-Damped-3/2_003HW_3_3.pdf
+>]) [596]
+(../Problems/16-Case-Studies/025-Plate-On-Springs-Damped-4/Plate-On-Springs-Dam
+ped-4-Solution.tex) [597]
+(../Problems/16-Case-Studies/026-Plate-On-Springs-Damped-5/Plate-On-Springs-Dam
+ped-5-Solution.tex) [598]
+(../Problems/16-Case-Studies/027-Plate-On-Springs-Damped-6/Plate-On-Springs-Dam
+ped-6-Solution.tex [599] [600 <../Problems/16-Case-Studies/027-Plate-On-Springs
+-Damped-6/2_003HW_5Sol_3_1.pdf> <../Problems/16-Case-Studies/027-Plate-On-Sprin
+gs-Damped-6/2_003HW_5Sol_3_2.pdf>]) [601 <../Problems/16-Case-Studies/027-Plate
+-On-Springs-Damped-6/2_003HW_5Sol_3_3.pdf>] [602]
+(../Problems/16-Case-Studies/028-Shipping-Crate-1/Shipping-Crate-1-Solution.tex
+) [603]
+(../Problems/16-Case-Studies/029-Shipping-Crate-2/Shipping-Crate-2-Solution.tex
+[604 <../Problems/16-Case-Studies/029-Shipping-Crate-2/2_003HW_5Sol_1.pdf>])
+[605]
+(../Problems/17-Quiz-Problems/001-Block-Diagrams/Block-Diagrams-solution.tex)
+[606] (./nosolution.tex) [607]
+(../Problems/17-Quiz-Problems/003-Cylinder-Step/Cylinder-Step-solution.tex)
+[608]
+(../Problems/17-Quiz-Problems/004-JKC-Frequency-Response/JKC-Frequency-Response
+-solution.tex) [609] (./nosolution.tex) [610]
+(../Problems/17-Quiz-Problems/006-Op-Amp-Analysis/Op-Amp-Analysis-solution.tex
+[611 <../Problems/17-Quiz-Problems/006-Op-Amp-Analysis/bode.pdf>]) [612 <../Pro
+blems/17-Quiz-Problems/006-Op-Amp-Analysis/pole.pdf>]
+(../Problems/17-Quiz-Problems/007-RLC-Circuit-Analysis/RLC-Circuit-Analysis-sol
+ution.tex [613 <../Problems/17-Quiz-Problems/007-RLC-Circuit-Analysis/step.pdf>
+]) [614 <../Problems/17-Quiz-Problems/007-RLC-Circuit-Analysis/bode.pdf>]
+(./nosolution.tex) [615] (./nosolution.tex) [616] (./nosolution.tex) [617]
+(./nosolution.tex) [618] (./nosolution.tex) [619] (./nosolution.tex) [620]
+(./nosolution.tex) [621] (./nosolution.tex) [622] (./nosolution.tex) [623]
+(./nosolution.tex) [624] (./nosolution.tex) [625] (./nosolution.tex) [626]
+(./nosolution.tex) [627] (./nosolution.tex) [628] (./nosolution.tex) [629]
+(./nosolution.tex) [630] (./nosolution.tex) [631] (./nosolution.tex) [632]
+(./nosolution.tex) [633] (./nosolution.tex) [634] (./nosolution.tex) [635]
+(./nosolution.tex) [636] (./nosolution.tex) [637] (./nosolution.tex) [638]
+(./nosolution.tex) [639] (./nosolution.tex) [640] (./nosolution.tex) [641]
+(./nosolution.tex) [642] (./nosolution.tex) [643]
+(../Problems/18-Math-Techniques/001-complex-expression-reduction/complex-expres
+sion-reduction-solution.tex) [644]
+(../Problems/18-Math-Techniques/002-Complex-Expressions/complex-expressions-sol
+ution.tex) [645 <../Problems/18-Math-Techniques/002-Complex-Expressions/hw1_sol
+n1.pdf>]
+(../Problems/18-Math-Techniques/003-Matrix-Operation-Practice/Matrix-Operation-
+Practice-solution.tex) [646 <../Problems/18-Math-Techniques/003-Matrix-Operatio
+n-Practice/matrix_soln3.pdf>] (./nosolution.tex) [647]
+(../Problems/19-Recitation-Problems/002-R2/R2-Solution.tex [648] [649 <../Probl
+ems/19-Recitation-Problems/002-R2/figR2s-1.pdf> <../Problems/19-Recitation-Prob
+lems/002-R2/figR2s-2.pdf>] [650 <../Problems/19-Recitation-Problems/002-R2/figR
+2s-3.pdf>] [651 <../Problems/19-Recitation-Problems/002-R2/figR2s-4.pdf> <../Pr
+oblems/19-Recitation-Problems/002-R2/figR2s-5.pdf>] [652 <../Problems/19-Recita
+tion-Problems/002-R2/figR2s-6.pdf> <../Problems/19-Recitation-Problems/002-R2/f
+igR2s-7.pdf>]
+Underfull \hbox (badness 10000) in paragraph at lines 66--69
+
+) [653 <../Problems/19-Recitation-Problems/002-R2/figR2s-8.pdf>]
+(../Problems/19-Recitation-Problems/003-R3/R3-Solution.tex [654 <../Problems/19
+-Recitation-Problems/003-R3/figR3s.pdf>]) [655]
+(../Problems/19-Recitation-Problems/004-R4/R4-Solution.tex) [656]
+(../Problems/19-Recitation-Problems/005-R5/R5-Solution.tex
+Underfull \hbox (badness 10000) in paragraph at lines 6--7
+
+[657]) [658 <../Problems/19-Recitation-Problems/005-R5/figR5s.pdf>]
+(../Problems/19-Recitation-Problems/006-R6/R6-Solution.tex [659 <../Problems/19
+-Recitation-Problems/006-R6/figR6s.pdf>]) [660] (./nosolution.tex) [661]
+(./nosolution.tex) [662] (./nosolution.tex) [663] (./nosolution.tex) [664]
+(../Problems/19-Recitation-Problems/011-R10A/R10A-Solution.tex [665 <../Problem
+s/19-Recitation-Problems/011-R10A/figR10A-1.pdf>]) [666 <../Problems/19-Recitat
+ion-Problems/011-R10A/figR10A-2.pdf> <../Problems/19-Recitation-Problems/011-R1
+0A/figR10A-3.pdf>] (./nosolution.tex) [667] (./nosolution.tex) [668]
+(./nosolution.tex) [669]
+(../Problems/20-Recitation-Quizzes/001-R1Q/R1Q-Solution.tex) [670]
+(../Problems/20-Recitation-Quizzes/002-R2Q/R2Q-Solution.tex
+Underfull \hbox (badness 10000) in paragraph at lines 5--6
+
+) [671 <../Problems/20-Recitation-Quizzes/002-R2Q/figR2Qs.pdf>]
+(../Problems/20-Recitation-Quizzes/003-R3Q/R3Q-Solution.tex) [672 <../Problems/
+20-Recitation-Quizzes/003-R3Q/figR3Qs.pdf>]
+(../Problems/20-Recitation-Quizzes/004-R4Q/R4Q-Solution.tex) [673 <../Problems/
+20-Recitation-Quizzes/004-R4Q/figR4Qs.pdf>]
+(../Problems/20-Recitation-Quizzes/005-R5Q/R5Q-Solution.tex) [674 <../Problems/
+20-Recitation-Quizzes/005-R5Q/figR5Qs.pdf>]
+(../Problems/20-Recitation-Quizzes/006-R6Q/R6Q-Solution.tex) [675]
+(./nosolution.tex) [676] (./nosolution.tex) [677] (./nosolution.tex) [678]
+(./nosolution.tex) [679] (./nosolution.tex) [680] (./nosolution.tex) [681]
+(./nosolution.tex) [682] (./nosolution.tex) [683] (./Archive.aux) )
+(see the transcript file for additional information){/usr/local/texlive/2020/te
+xmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc}</usr/local/texlive/2020/tex
+mf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb></usr/local/texlive/2020/texm
+f-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb></usr/local/texlive/2020/texmf
+-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/local/texlive/2020/texmf-
+dist/fonts/type1/public/amsfonts/cmextra/cmex8.pfb></usr/local/texlive/2020/tex
+mf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/local/texlive/2020/texm
+f-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb></usr/local/texlive/2020/texmf
+-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb></usr/local/texlive/2020/texmf-d
+ist/fonts/type1/public/amsfonts/cm/cmmi7.pfb></usr/local/texlive/2020/texmf-dis
+t/fonts/type1/public/amsfonts/cm/cmmi8.pfb></usr/local/texlive/2020/texmf-dist/
+fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/local/texlive/2020/texmf-dist/fo
+nts/type1/public/amsfonts/cm/cmr12.pfb></usr/local/texlive/2020/texmf-dist/font
+s/type1/public/amsfonts/cm/cmr17.pfb></usr/local/texlive/2020/texmf-dist/fonts/
+type1/public/amsfonts/cm/cmr6.pfb></usr/local/texlive/2020/texmf-dist/fonts/typ
+e1/public/amsfonts/cm/cmr7.pfb></usr/local/texlive/2020/texmf-dist/fonts/type1/
+public/amsfonts/cm/cmr8.pfb></usr/local/texlive/2020/texmf-dist/fonts/type1/pub
+lic/amsfonts/cm/cmr9.pfb></usr/local/texlive/2020/texmf-dist/fonts/type1/public
+/amsfonts/cm/cmsy10.pfb></usr/local/texlive/2020/texmf-dist/fonts/type1/public/
+amsfonts/cm/cmsy6.pfb></usr/local/texlive/2020/texmf-dist/fonts/type1/public/am
+sfonts/cm/cmsy8.pfb></usr/local/texlive/2020/texmf-dist/fonts/type1/public/amsf
+onts/cm/cmti10.pfb></usr/local/texlive/2020/texmf-dist/fonts/type1/public/amsfo
+nts/cm/cmti8.pfb></usr/local/texlive/2020/texmf-dist/fonts/type1/public/amsfont
+s/cm/cmtt10.pfb></usr/local/texlive/2020/texmf-dist/fonts/type1/public/amsfonts
+/cm/cmtt8.pfb></usr/local/texlive/2020/texmf-dist/fonts/type1/public/amsfonts/s
+ymbols/msam10.pfb></usr/local/texlive/2020/texmf-dist/fonts/type1/public/cm-sup
+er/sfrm1095.pfb>
+Output written on Archive.pdf (683 pages, 13153941 bytes).
+Transcript written on Archive.log.

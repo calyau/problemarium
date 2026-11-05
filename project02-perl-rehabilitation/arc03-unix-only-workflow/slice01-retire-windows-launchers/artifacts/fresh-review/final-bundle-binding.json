@@ -1,0 +1,33 @@
+{
+  "status": "PASS independently rebound final bundle candidate; delivery/Operator acceptance still separate",
+  "source_pin": "4b51208eea7a47f1772775b5aab9b857270cac08",
+  "zip": "/Users/oubiwann/Documents/ChatGPT/David Trumper/Problemarium-Corrected-Books.zip",
+  "zip_sha256": "320a0a8ab082fb5ba412b8bba4a83790cda0bf75f5bab01bfafc9b5a99328c06",
+  "zip_bytes": 12032021,
+  "exact_files": 55,
+  "manifested_files_verified": 54,
+  "source_identical_files": 51,
+  "active_payloads": 42,
+  "all_extracted_files_rehashed": true,
+  "root_custom_readme_credits_provenance_read_completely": true,
+  "credits_exact_source_readme_block": true,
+  "all_offline_markdown_links_resolve": [
+    {
+      "from": "CREDITS.md",
+      "target": ".mailmap",
+      "resolved": ".mailmap"
+    },
+    {
+      "from": "CREDITS.md",
+      "target": "docs/provenance/CONTRIBUTORS.md",
+      "resolved": "docs/provenance/CONTRIBUTORS.md"
+    },
+    {
+      "from": "docs/provenance/SOURCE-NOTICES.md",
+      "target": "../../LICENSE",
+      "resolved": "LICENSE"
+    }
+  ],
+  "no_new_UI_claim": "Retain actual accepted42payload reader/layout evidence by exact source/product bytes.",
+  "root_verification_sha256": "315bfd6dc70a233e3a1ebb4a18da64c54354f0c36898d21970d2cb2b1234c6e6"
+}

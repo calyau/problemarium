@@ -1,0 +1,14 @@
+{
+  "pin": "4b51208eea7a47f1772775b5aab9b857270cac08",
+  "verdict": "PASS all6child/all3arc and final engineering readiness",
+  "project_dispositions": {
+    "done": 34,
+    "deferred": 2,
+    "open": 2
+  },
+  "P2_DOD": "OPEN final Operator acceptance",
+  "P2_12": "OPEN/HELD unauthorized/unapplied",
+  "PUB_P2_05": "explicit owner-authorized deferrals",
+  "source_container": "returned to owningCDC/root",
+  "source_ledger_rootreport_edits": false
+}

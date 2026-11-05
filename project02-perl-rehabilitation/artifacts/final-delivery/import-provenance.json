@@ -1,0 +1,23 @@
+{
+  "attribution": "Root independently prepared and verified the final local bundle/source. CDC imported byte-identical evidence; no source or delivery claim changed.",
+  "records": [
+    {
+      "source": "/private/tmp/problemarium-book-qa/frozen-54596d1/root-final-source-binding.json",
+      "destination": "project02-perl-rehabilitation/artifacts/final-delivery/root-final-source-binding.json",
+      "sha256": "94f112c0e472832cc46bd2ac88d6f9dd6f2decf50bb946d086d2b6800b7b58f4",
+      "bytes": 7352
+    },
+    {
+      "source": "/private/tmp/problemarium-book-qa/frozen-54596d1/root-final-bundle-verification.json",
+      "destination": "project02-perl-rehabilitation/artifacts/final-delivery/root-final-bundle-verification.json",
+      "sha256": "315bfd6dc70a233e3a1ebb4a18da64c54354f0c36898d21970d2cb2b1234c6e6",
+      "bytes": 8611
+    }
+  ],
+  "book_bundle": {
+    "path": "/Users/oubiwann/Documents/ChatGPT/David Trumper/Problemarium-Corrected-Books.zip",
+    "sha256": "320a0a8ab082fb5ba412b8bba4a83790cda0bf75f5bab01bfafc9b5a99328c06",
+    "bytes": 12032021
+  },
+  "status": "Candidate prepared; final independent closure and Operator/content gates remain separately recorded."
+}

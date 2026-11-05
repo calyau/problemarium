@@ -1,0 +1,21 @@
+[
+  {
+    "scope": "ProblemsNew/New/014-R13/P",
+    "token": "fig-R13",
+    "actual_filename": "fig-R13.pdf",
+    "original_width": "361.34999pt",
+    "original_totalheight": "100.98618pt",
+    "render_width": "361.34999pt",
+    "render_totalheight": "100.98618pt",
+    "linewidth": "469.75502pt",
+    "heightlimit": "520.34598pt",
+    "scaled": "no",
+    "original_image_totalheight": "81.25285pt",
+    "render_image_totalheight": "81.25285pt",
+    "caption_totalheight": "19.73332pt",
+    "original_depth": "0.0pt",
+    "render_depth": "0.0pt",
+    "page": 4,
+    "destination": "figure.5"
+  }
+]

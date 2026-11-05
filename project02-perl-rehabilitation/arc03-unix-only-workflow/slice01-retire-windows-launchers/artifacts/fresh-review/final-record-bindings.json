@@ -1,0 +1,72 @@
+[
+  {
+    "path": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc03-unix-only-workflow/slice01-retire-windows-launchers/closing-report.md",
+    "sha256": "c7f50768f789bd13ffe4db9540d16b80a11a2dc6c00a976093bbc504edcd04e8",
+    "bytes": 8775
+  },
+  {
+    "path": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc03-unix-only-workflow/slice01-retire-windows-launchers/artifacts/cc-execution.md",
+    "sha256": "cc8bdcfc2a062b3cd34ac64bd2fc69a3260f15551cc9e09e1ac8693295b9aabb",
+    "bytes": 15561
+  },
+  {
+    "path": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc03-unix-only-workflow/slice01-retire-windows-launchers/cdc-verification.md",
+    "sha256": "ea4a8d10eaa82c6e3aae39684bc8face51d8f7ed4582abf9e7c22467b3b72dd9",
+    "bytes": 3234
+  },
+  {
+    "path": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc03-unix-only-workflow/slice01-retire-windows-launchers/cdc-retrospective.md",
+    "sha256": "6be40af2f9ab2c4ea50ec4fe3286f9fbdbb5586e4546e3cbefe77b97f412caba",
+    "bytes": 1411
+  },
+  {
+    "path": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc03-unix-only-workflow/closing-report.md",
+    "sha256": "966be2948ffc4d71d79385fca72344e404ef55e28ac0370163730e611668e340",
+    "bytes": 1407
+  },
+  {
+    "path": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc03-unix-only-workflow/cdc-retrospective.md",
+    "sha256": "b5bd58331ec9ba95e36a1efed043171afa2ed2897068c2dd40d1e2fd8e3ed665",
+    "bytes": 1146
+  },
+  {
+    "path": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc03-unix-only-workflow/arc-plan.md",
+    "sha256": "987eeb37244b4f9c6d5787e5921dd2f027d814f66977398b958afd56f1a8a788",
+    "bytes": 1840
+  },
+  {
+    "path": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc03-unix-only-workflow/ledger.md",
+    "sha256": "d8ec28bc36834a9f9149462e2e19871efc46df76d21cefbb30b7e55dd4bfa38a",
+    "bytes": 917
+  },
+  {
+    "path": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc03-unix-only-workflow/slice01-retire-windows-launchers/slice-plan.md",
+    "sha256": "55de35d9541024e5b174fc80555ecdc6b10bd891947a70ebf40fdcc97e003fec",
+    "bytes": 739
+  },
+  {
+    "path": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc03-unix-only-workflow/slice01-retire-windows-launchers/ledger.md",
+    "sha256": "b36b8b262c3f4b5d32ebbed216ae89561ca128110b6548c10754c03b8346c2b2",
+    "bytes": 1449
+  },
+  {
+    "path": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/closing-report.md",
+    "sha256": "79b833cbc7a8ffc65a1067204c8687d480500d24ca1cfe5834fc8a0c72a6620a",
+    "bytes": 5117
+  },
+  {
+    "path": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/cdc-retrospective.md",
+    "sha256": "536cd4405af2d5a539121630573b37f8f8921b5856db1d3fa159244892f8baaa",
+    "bytes": 3138
+  },
+  {
+    "path": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/project-plan.md",
+    "sha256": "dccd05d858031e476a11d8c63c44d0254c7948d26952b9cc3b7f35f22d02bf76",
+    "bytes": 34231
+  },
+  {
+    "path": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/ledger.md",
+    "sha256": "8a919dacee78fa9a7aa09b007b0ee29d509d1363e5d31b625381dced2919658a",
+    "bytes": 20106
+  }
+]

@@ -1,0 +1,402 @@
+{
+  "source_pin": "4b51208eea7a47f1772775b5aab9b857270cac08",
+  "source_worktree_clean": true,
+  "runtime": {
+    "perl": "This is perl 5, version 44, subversion 0 (v5.44.0) built for darwin-thread-multi-2level",
+    "pdflatex": "pdfTeX 3.14159265-2.6-1.40.21 (TeX Live 2020)",
+    "texmf_casefold_search": "0",
+    "host": {
+      "machine": "arm64",
+      "platform": "macOS-15.6.1-arm64-arm-64bit-Mach-O"
+    }
+  },
+  "source_snapshot": {
+    "entries": 2259,
+    "types": {
+      "dir": 343,
+      "file": 1916
+    },
+    "before_sha256": "30dc72bd6a2134c72cb2bebd4fd729851998bfd6604f71763b4751b17536f33a",
+    "after_sha256": "30dc72bd6a2134c72cb2bebd4fd729851998bfd6604f71763b4751b17536f33a",
+    "unchanged": true,
+    "git_metadata_scope": "The .git worktree pointer file is included as a source file; the Git object database is stored outside the checkout and is not traversed."
+  },
+  "main": {
+    "command": [
+      "/opt/homebrew/bin/perl",
+      "Archive.pl",
+      "--output",
+      "/private/tmp/problemarium-arc3-mac-4b51208-run01/main-output",
+      "--pdflatex",
+      "/Library/TeX/texbin/pdflatex"
+    ],
+    "exit_code": 0,
+    "seconds": 6.412,
+    "output": "/private/tmp/problemarium-arc3-mac-4b51208-run01/main-output",
+    "verification_pdf": "/private/tmp/problemarium-arc3-mac-4b51208-run01/main-output/archive/Archive.pdf",
+    "verification_pdf_sha256": "59864cf1db52f6354715e894ae24eda3d948dafc280f6e615b44e0c0d28e31f4",
+    "pages": 683,
+    "inventory_semantically_matches_saved": true,
+    "state_counts": {
+      "absent": 63,
+      "nonempty": 134,
+      "placeholder": 16
+    },
+    "references": 371,
+    "reference_classes": {
+      "problem": 58,
+      "ordinary": 41,
+      "figure": 272
+    },
+    "stable_headings": 426,
+    "unique_aliases": 418,
+    "figures": 445,
+    "local_actions": 40,
+    "historical_actions": 2,
+    "attachments": 40,
+    "TeX_diagnostics": false
+  },
+  "staged": {
+    "command": [
+      "/opt/homebrew/bin/perl",
+      "ArchiveNew.pl",
+      "--output",
+      "/private/tmp/problemarium-arc3-mac-4b51208-run01/staged-output",
+      "--pdflatex",
+      "/Library/TeX/texbin/pdflatex"
+    ],
+    "exit_code": 0,
+    "seconds": 1.163,
+    "output": "/private/tmp/problemarium-arc3-mac-4b51208-run01/staged-output",
+    "verification_pdf": "/private/tmp/problemarium-arc3-mac-4b51208-run01/staged-output/archivenew/ArchiveNew.pdf",
+    "verification_pdf_sha256": "1b9bd1429fcfec8a404f31d47a1d2b2b95f9499554dae55c5f8ce00c980a2298",
+    "pages": 6,
+    "inventory_semantically_matches_saved": true,
+    "state_counts": {
+      "placeholder": 1
+    },
+    "references": 0,
+    "stable_headings": 2,
+    "unique_aliases": 2,
+    "figures": 1,
+    "local_actions": 0,
+    "historical_actions": 0,
+    "attachments": 0,
+    "TeX_diagnostics": false
+  },
+  "independent_actual_pdf_check": {
+    "interpreter": "/Users/oubiwann/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "pypdf_version": "6.10.0",
+    "status": "PASS bounded actual source/reference/action/geometry checks; whole-slice/Arc2 gates pending",
+    "main_expected_reference_calls": 371,
+    "main_missing": 0,
+    "main_actual_goto_rectangles": 372,
+    "footnote_extra": [
+      {
+        "scope": "Problems/04-Mechanical-Systems/027-Sunday-Bike-Ride/P",
+        "destination": "Hfootnote.92",
+        "count": 1
+      }
+    ],
+    "staged_expected_reference_calls": 0,
+    "staged_missing": 0
+  },
+  "source_preservation": {
+    "exact_changed_paths": [
+      "Archive.bat",
+      "Autorunperl.bat",
+      "README.md",
+      "docs/BUILDING.md",
+      "docs/provenance/CONTRIBUTORS.md"
+    ],
+    "exact_five_path_delta": true,
+    "unchanged_common_path_count": 1912,
+    "tracked_files_before": 1917,
+    "tracked_files_after": 1915,
+    "preservation_groups": {
+      "saved_products_46": 46,
+      "selected_teaching_tex_365": 365,
+      "selected_assets_439": 439,
+      "canonical_export_sources_40": 40,
+      "runtime_wrappers_modules_headers_messages": 7
+    },
+    "group_mismatch_count": 0,
+    "historical_launchers": [
+      {
+        "path": "Archive.bat",
+        "baseline_692_mode": "100755",
+        "baseline_692_oid": "5f6040896e596a1b79599a43163348aecf4e70b7",
+        "peeled_1_0_0_oid": "5f6040896e596a1b79599a43163348aecf4e70b7",
+        "peeled_1_0_0_sha256": "415fd6795a0479fa26c30f3bf740fb74b067e14b6c66c2e6e576348249ccfe7b",
+        "sha256_matches_pre_edit": true,
+        "absent_from_final_tree": true
+      },
+      {
+        "path": "Autorunperl.bat",
+        "baseline_692_mode": "100755",
+        "baseline_692_oid": "9c469962b69c5f7a96e77906e94a19b920dfc751",
+        "peeled_1_0_0_oid": "9c469962b69c5f7a96e77906e94a19b920dfc751",
+        "peeled_1_0_0_sha256": "9f10d86cf6e531005abdab2aa4273c30e060c21055ceefa927636aadcb50f291",
+        "sha256_matches_pre_edit": true,
+        "absent_from_final_tree": true
+      }
+    ],
+    "protected_refs": {
+      "main": "24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0",
+      "origin/main": "24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0",
+      "1.0.0^{}": "24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0"
+    },
+    "status": "PASS"
+  },
+  "accepted_saved_pdfs_unchanged": {
+    "main": "3a5d5f0c26dc338baeee4cd8933169a358c907abe0f0c482bd9a1667f5b64fba",
+    "staged": "8ceae940854d75f45f90a8921d6287cf57ab15d7477bb6c998c47c467f0f66a7"
+  },
+  "detailed_evidence_files": [
+    {
+      "path": "artifacts/actual-mac-build/mac-consumer-summary.json",
+      "bytes": 5922,
+      "sha256": "b2e49571b2e9b637d02f16bdca609bc0892133088ad141649fcc10011c7f4952"
+    },
+    {
+      "path": "artifacts/actual-mac-build/main/Archive.aux",
+      "bytes": 319409,
+      "sha256": "af1410a89394cc26c6cc83f9a9d3bf4349be48a8e1f435746cd5cdb72503d96f"
+    },
+    {
+      "path": "artifacts/actual-mac-build/main/Archive.log",
+      "bytes": 307871,
+      "sha256": "85df3da481eaa78cab141d38005ae18fa0bfd5c3a65ea0301643460dcdc668da"
+    },
+    {
+      "path": "artifacts/actual-mac-build/main/Archive.out",
+      "bytes": 36842,
+      "sha256": "b65a7f15f7a8be8d6d8dde45b648673af9c0c541f28aa8b78aa0ddc931f14a40"
+    },
+    {
+      "path": "artifacts/actual-mac-build/main/Archive.tex",
+      "bytes": 209297,
+      "sha256": "be3481bfeda96da316256ca446f072acd9b47d825aab19c5a3f245c4bbd18d2c"
+    },
+    {
+      "path": "artifacts/actual-mac-build/main/Archive.toc",
+      "bytes": 44488,
+      "sha256": "7f4b4ae350ee3535933d06f7fdd9e5e2e6621d74838f9e658f0ff62f49932825"
+    },
+    {
+      "path": "artifacts/actual-mac-build/main/ArchiveHeader.tex",
+      "bytes": 11981,
+      "sha256": "06e9c870d0f0419f88f4ff65218ad27cb5f47a98d19a7390545ad4d7b06d579d"
+    },
+    {
+      "path": "artifacts/actual-mac-build/main/figure-geometry.tsv",
+      "bytes": 87888,
+      "sha256": "57a78740da6a5a2cad4dcb3d222538d704e8045449631efe2439fd0a2f302cf4"
+    },
+    {
+      "path": "artifacts/actual-mac-build/main/inventory.json",
+      "bytes": 156820,
+      "sha256": "b58ab3b35116df5e0392f4cb054db45c03d4123df465d03e35f4faf65afb37c2"
+    },
+    {
+      "path": "artifacts/actual-mac-build/main/nosolution.tex",
+      "bytes": 193,
+      "sha256": "5541314acaa34ee63f771b96cbe1d49523977e95d746a23520cef24eb0e3cb66"
+    },
+    {
+      "path": "artifacts/actual-mac-build/main/pdflatex-pass-1.log",
+      "bytes": 150868,
+      "sha256": "a168554c271cbcf1203e13c7636d607b4445d5cb5dd732ab9dc34225be83d0e9"
+    },
+    {
+      "path": "artifacts/actual-mac-build/main/pdflatex-pass-2.log",
+      "bytes": 84234,
+      "sha256": "eab979b169c734067ebfa338cfa3804fe6324acc5d6706e67884377b93363b95"
+    },
+    {
+      "path": "artifacts/actual-mac-build/main/pdflatex-pass-3.log",
+      "bytes": 84152,
+      "sha256": "c76919b78f1ef25e61f426efe9e46203d142fe256e432fcd1bbdb31b69d14863"
+    },
+    {
+      "path": "artifacts/actual-mac-build/main.stderr.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "artifacts/actual-mac-build/main.stdout.bin",
+      "bytes": 85,
+      "sha256": "717f174b78804e141ddcc335768173856339b37e602ff774b04b5a82ad4c4166"
+    },
+    {
+      "path": "artifacts/actual-mac-build/pdflatex-version.txt",
+      "bytes": 539,
+      "sha256": "8b011e88fec3babf2a4ccbe57518fc230dcb9ef3a2b247035df9030333a9aa08"
+    },
+    {
+      "path": "artifacts/actual-mac-build/perl-version.txt",
+      "bytes": 499,
+      "sha256": "243cc366d98ce36d8c0494ddb0d0f97f902e715776ce06cfd6f49f1cc37a7a1a"
+    },
+    {
+      "path": "artifacts/actual-mac-build/run-summary.json",
+      "bytes": 3864,
+      "sha256": "612ffa5db43bd967745537b778b9c75ce5b5c51c61f8a776afdfc2408f9bdca8"
+    },
+    {
+      "path": "artifacts/actual-mac-build/source-after.json",
+      "bytes": 565668,
+      "sha256": "30dc72bd6a2134c72cb2bebd4fd729851998bfd6604f71763b4751b17536f33a"
+    },
+    {
+      "path": "artifacts/actual-mac-build/source-before.json",
+      "bytes": 565668,
+      "sha256": "30dc72bd6a2134c72cb2bebd4fd729851998bfd6604f71763b4751b17536f33a"
+    },
+    {
+      "path": "artifacts/actual-mac-build/source-preservation-summary.json",
+      "bytes": 11116,
+      "sha256": "cb79d1eaebed1d4c0a9eb4dc96546128278a4ac83a06854822ad665cfe24d114"
+    },
+    {
+      "path": "artifacts/actual-mac-build/staged/ArchiveNew.aux",
+      "bytes": 2111,
+      "sha256": "88388b62bf6b6ca8781d2ada1200cf105d34fc299c16dd8c9a7b12dfe71209e9"
+    },
+    {
+      "path": "artifacts/actual-mac-build/staged/ArchiveNew.log",
+      "bytes": 17447,
+      "sha256": "ccd870279aae3625ada0e7bcd3c5ffb9232e9d7bf2023ef727e453e59141a5ea"
+    },
+    {
+      "path": "artifacts/actual-mac-build/staged/ArchiveNew.out",
+      "bytes": 329,
+      "sha256": "7d1103a5fcd39a50ad3b301d4f987c564c53f2a950776a0f391404750bb2ef18"
+    },
+    {
+      "path": "artifacts/actual-mac-build/staged/ArchiveNew.tex",
+      "bytes": 12672,
+      "sha256": "3635dbc21c6735c8a7f9ad89781d6e4122506918dd89deb283fbc66f906ef39b"
+    },
+    {
+      "path": "artifacts/actual-mac-build/staged/ArchiveNew.toc",
+      "bytes": 415,
+      "sha256": "1efddcd7aa990997454c40c3f8f9f04c62db26b09a87826420a68cb4a3b4f19c"
+    },
+    {
+      "path": "artifacts/actual-mac-build/staged/ArchiveNewHeader.tex",
+      "bytes": 11989,
+      "sha256": "267d45a29c548c45f4f8a9d239b8943ce54ffa0bd5a2645c3db80cc96e9f3be1"
+    },
+    {
+      "path": "artifacts/actual-mac-build/staged/figure-geometry.tsv",
+      "bytes": 391,
+      "sha256": "cba76fcb7c15cd0bdf18ea9f881a8f9e906dbbecfa325473adb3a8f30aebd6af"
+    },
+    {
+      "path": "artifacts/actual-mac-build/staged/inventory.json",
+      "bytes": 749,
+      "sha256": "b59879469b91474f17f3c707187817b4c6feed1de2c7d08dfadfaeadf348e1dd"
+    },
+    {
+      "path": "artifacts/actual-mac-build/staged/nosolution.tex",
+      "bytes": 193,
+      "sha256": "5541314acaa34ee63f771b96cbe1d49523977e95d746a23520cef24eb0e3cb66"
+    },
+    {
+      "path": "artifacts/actual-mac-build/staged/pdflatex-pass-1.log",
+      "bytes": 5063,
+      "sha256": "0a2c20ac1fe7c424c200b6e9c4f86ad026df6bd9af2232cac22d5e8c6168afd0"
+    },
+    {
+      "path": "artifacts/actual-mac-build/staged/pdflatex-pass-2.log",
+      "bytes": 4925,
+      "sha256": "df56a37f8095b4e8ad962d3467325a02aa0b92d312d05ac3cf0dd0f872763a42"
+    },
+    {
+      "path": "artifacts/actual-mac-build/staged/pdflatex-pass-3.log",
+      "bytes": 4925,
+      "sha256": "df56a37f8095b4e8ad962d3467325a02aa0b92d312d05ac3cf0dd0f872763a42"
+    },
+    {
+      "path": "artifacts/actual-mac-build/staged.stderr.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "artifacts/actual-mac-build/staged.stdout.bin",
+      "bytes": 85,
+      "sha256": "05dafbd695f7df20e15d66c8921a5800ec9075dc472862a86ea8f0fe25903c28"
+    },
+    {
+      "path": "artifacts/actual-mac-pdf-consumer/main-aliases.json",
+      "bytes": 74613,
+      "sha256": "3ce5721c00d27fa40726ae770181148e36d64fe0b1192fdab4690a277e8610bc"
+    },
+    {
+      "path": "artifacts/actual-mac-pdf-consumer/main-body-goto-rectangles.json",
+      "bytes": 40649,
+      "sha256": "237c0f3d22f3028e37941e99a3f867cffc2916ca9abf340f3daffa5dd7514869"
+    },
+    {
+      "path": "artifacts/actual-mac-pdf-consumer/main-geometry-pages.json",
+      "bytes": 280320,
+      "sha256": "336a850cd487d1f540d0b3e6a3fa391b0317985f3a64f2cb46ba159c2f3cf761"
+    },
+    {
+      "path": "artifacts/actual-mac-pdf-consumer/main-headings.json",
+      "bytes": 97440,
+      "sha256": "a55dc4212743a7583cc5c822432cd0994fb63132364c2bc7742b3b2b0b60a0fb"
+    },
+    {
+      "path": "artifacts/actual-mac-pdf-consumer/main-references.json",
+      "bytes": 123510,
+      "sha256": "ea39f7dbc27b30178f8c7df35522992f69f22ad13df2543fd1b85ed576202045"
+    },
+    {
+      "path": "artifacts/actual-mac-pdf-consumer/main-summary.json",
+      "bytes": 1205,
+      "sha256": "bc4aeb1e6a06eaded469ebd325aa39840c2fdcf81aa403892dcc8b652ba38b6c"
+    },
+    {
+      "path": "artifacts/actual-mac-pdf-consumer/main-uris.json",
+      "bytes": 23956,
+      "sha256": "7a1f0cd86930932e4880562a53ffcdde24b5a329188c52ff1c4da592658fc1ba"
+    },
+    {
+      "path": "artifacts/actual-mac-pdf-consumer/staged-aliases.json",
+      "bytes": 298,
+      "sha256": "a0c8963f554688350a2956c16c6a05a7b1023a6a856638ddc15b5381e7bbf471"
+    },
+    {
+      "path": "artifacts/actual-mac-pdf-consumer/staged-body-goto-rectangles.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "artifacts/actual-mac-pdf-consumer/staged-geometry-pages.json",
+      "bytes": 598,
+      "sha256": "c21d14c75b83546270602f2181b7a66e3133943f2422a625d23be865513fd479"
+    },
+    {
+      "path": "artifacts/actual-mac-pdf-consumer/staged-headings.json",
+      "bytes": 345,
+      "sha256": "e39a50a0df8737ccef7274168ad1c7e6eeb92c033feb6c320b90c2a0ec143658"
+    },
+    {
+      "path": "artifacts/actual-mac-pdf-consumer/staged-references.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "artifacts/actual-mac-pdf-consumer/staged-summary.json",
+      "bytes": 778,
+      "sha256": "dca5ddbca23aa8891f1e01a59267810c8a93c5ed17d84b8aa9b97c2e5c14fdd7"
+    },
+    {
+      "path": "artifacts/actual-mac-pdf-consumer/staged-uris.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    }
+  ]
+}

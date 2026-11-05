@@ -1,0 +1,24 @@
+{
+  "status": "PASS bounded actual source/reference/action/geometry checks; whole-slice/Arc2 gates pending",
+  "built_from": "4b51208eea7a47f1772775b5aab9b857270cac08",
+  "pdf": "/private/tmp/problemarium fresh Arc3 4b51208 md6u8ep5/staged/archivenew/ArchiveNew.pdf",
+  "sha256": "effb15073972e30438e21ce349142d6180df3a154945efb2c2e52c46a467899f",
+  "pages": 6,
+  "stable": 2,
+  "unique_aliases": 2,
+  "ambiguous_strings": [],
+  "expected_reference_calls": 0,
+  "expected_reference_classes": {},
+  "actual_body_goto_rectangles": 0,
+  "missing": [],
+  "extra_rectangles": [],
+  "local_uri_actions": 0,
+  "external_uri_actions": 0,
+  "other_link_actions": [],
+  "figures": 1,
+  "scaled": 0,
+  "maximum_aspect_ratio_delta": 0.0,
+  "solution_states": {
+    "placeholder": 1
+  }
+}

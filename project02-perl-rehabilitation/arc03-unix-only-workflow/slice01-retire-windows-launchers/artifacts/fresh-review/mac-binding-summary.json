@@ -1,0 +1,17 @@
+{
+  "status": "PASS actual CC Mac execution identity and fresh independent PDF consumer reassessment",
+  "pin": "4b51208eea7a47f1772775b5aab9b857270cac08",
+  "actual_build_executor": "CC hostMac; this reviewer inspected outputs and bound recorded execution",
+  "all_indexed_artifacts_verified": 49,
+  "mac_snapshot_entries": 2259,
+  "mac_snapshot_files_including_dotgit_administrative_pointer": 1916,
+  "mac_payload_files": 1915,
+  "mac_directories": 343,
+  "mac_snapshots_equal": true,
+  "both_public_commands_exit_zero": true,
+  "mac_casefold": 0,
+  "full_extracted_text_exact_accepted545Mac": true,
+  "all_actual_ref_state_action_geometry_bindings_exact_accepted545Mac": true,
+  "index_sha256": "437c6b6f6543ef9ae4b59126b0515b760f685ecf46ed5e399cf750153ee1b3d7",
+  "source_preservation_attempt_history": "Two retained checker attempts report FAIL solely for numerically identical octal mode strings (0755 versus0o755, then0755 versus755). Final indexed preservation summary reports PASS; own Git/blob/mode proof independently passes all46. These are checker-format failures, not source mutations."
+}

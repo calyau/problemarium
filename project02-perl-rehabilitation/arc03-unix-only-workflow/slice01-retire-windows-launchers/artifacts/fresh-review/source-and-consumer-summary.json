@@ -1,0 +1,88 @@
+{
+  "status": "PASS executed scope/preservation/Linux consumers; closure-record reads and final verdict pending",
+  "pin": "4b51208eea7a47f1772775b5aab9b857270cac08",
+  "baseline": "692659383ed977a87129d379873342c839b4c1fe",
+  "exact_five_changed_paths": [
+    "Archive.bat",
+    "Autorunperl.bat",
+    "README.md",
+    "docs/BUILDING.md",
+    "docs/provenance/CONTRIBUTORS.md"
+  ],
+  "deleted": [
+    "Archive.bat",
+    "Autorunperl.bat"
+  ],
+  "unchanged_existing_payloads_outside_scope": 1912,
+  "source_files": 1915,
+  "all46accepted_products_bytes_modes_unchanged": true,
+  "all_production_teaching_assets_scripts_and_test_inputs_unchanged": true,
+  "full_contributor_history_prefix_retained": true,
+  "build_commands_reader_encoding_and_limits_unchanged": true,
+  "copyright_credits_and_software_license_preserved": true,
+  "launcher_recovery_at_1_0_0": [
+    {
+      "path": "Archive.bat",
+      "git_blob": "5f6040896e596a1b79599a43163348aecf4e70b7",
+      "mode": "100755",
+      "bytes": 205,
+      "sha256": "415fd6795a0479fa26c30f3bf740fb74b067e14b6c66c2e6e576348249ccfe7b"
+    },
+    {
+      "path": "Autorunperl.bat",
+      "git_blob": "9c469962b69c5f7a96e77906e94a19b920dfc751",
+      "mode": "100755",
+      "bytes": 200,
+      "sha256": "9f10d86cf6e531005abdab2aa4273c30e060c21055ceefa927636aadcb50f291"
+    }
+  ],
+  "protected_refs": {
+    "main": "24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0",
+    "origin/main": "24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0",
+    "1.0.0^{}": "24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0",
+    "1.0.0": "5fd3b0b2cfb4c0b86d70edfa8a284c0acce23b01"
+  },
+  "maintenance_attribution": "Duncan McGreggor <oubiwann@gmail.com>\nDuncan McGreggor <oubiwann@gmail.com>\nRetire Windows book launchers\n\nDocument the maintained macOS and Linux workflow while preserving historical launcher bytes and attribution in 1.0.0.\n\n",
+  "actual_linux_consumers": "428stable/420aliases/371refs/446figures/40local+2historical; all correct; full text exact prior Linux545",
+  "all_state_text_pages_exact_prior_linux": true,
+  "reused_consumer_helper": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice04-corrected-books/artifacts/fresh-review/check_actual_books.py",
+  "helper_sha256": "b236c5d0b35197b61d3e9b9c33e45eda244c81d2facdfec6c38efa187a9abe43",
+  "supported_code_platform_scan": [
+    {
+      "path": "Archive.pl",
+      "matches": []
+    },
+    {
+      "path": "ArchiveNew.pl",
+      "matches": []
+    },
+    {
+      "path": "lib/Problemarium/Builder.pm",
+      "matches": []
+    },
+    {
+      "path": "lib/Problemarium/Replace.pm",
+      "matches": []
+    },
+    {
+      "path": "replace.pl",
+      "matches": []
+    },
+    {
+      "path": "larryreplace.pl",
+      "matches": []
+    },
+    {
+      "path": "docs/provenance/import_archive.py",
+      "matches": [
+        {
+          "line": 120,
+          "text": "            or path.suffix.lower() in {\".pl\", \".bat\", \".txt\"}"
+        }
+      ]
+    }
+  ],
+  "supporting_root_binding_sha256": "94f112c0e472832cc46bd2ac88d6f9dd6f2decf50bb946d086d2b6800b7b58f4",
+  "root_witness_compared_after_own_proof": true,
+  "supported_code_scan_interpretation": "Only .bat suffix classification in historical importer attribution remains; no Windows execution branch. Drive-path detection requires a standalone drive letter, excluding LaTeX Warning regex text."
+}
