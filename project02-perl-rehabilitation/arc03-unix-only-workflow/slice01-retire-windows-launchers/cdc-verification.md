@@ -1,6 +1,6 @@
 # Owning CDC — final Windows retirement
 
-Production/source and actual Mac plus fresh Linux composition pass at `4b51208eea7a47f1772775b5aab9b857270cac08`; final closing-record/verdict readback remains pending. Owning reviewer is approved SolHigh; implementation is separate LunaHigh CC, with separately configured fresh SolHigh final composition.
+**Accepted at `4b51208eea7a47f1772775b5aab9b857270cac08` after complete separate fresh six-row/three-row/project verdict.** Owning reviewer is approved SolHigh; implementation is separate LunaHigh CC, with separately configured fresh SolHigh final composition.
 
 Read the complete actual five-path commit/diff and recorded complete pre-edit readback. Exactly Archive.bat and Autorunperl.bat are deleted; README, BUILDING and CONTRIBUTORS contain accurate current macOS/Linux guidance and dated historical launcher attribution. David/student/faculty/TA/tool/Cuff credits and original notices remain. No blanket Windows-string purge, encoding change, runtime refactor, math edit, version mechanism or publication action occurred.
 
@@ -13,3 +13,7 @@ Accepted saved main/staged remain exact692bytes (3a5d5f…/8ceae9…), as requir
 ## Actual fresh Linux result
 
 The separate approved reviewer executed both final public three-pass commands at4b, producing683/6pages with all2258source entries(1915files+343directories) unchanged in path/type/mode/nsmtime/bytes. Its independent consumer checker reproduces428stable/420aliases/371references/446figures/40local+2historical actions; complete extracted text equals its accepted prior Linux output, including every unavailable-state notice. All1912otherbaseline blobs/modes and all46saved products stay exact692. No unchanged tests/parser/models were rerun. The CC physical snapshot also includes the .gitpointer and therefore has2259entries; this is a documented representation difference, not an extra teaching source. Final doer close, separate fresh six/three-row verdict and owning canonical ledger updates remain the closing gate.
+
+## Final owning acceptance
+
+Read the complete final independent child/arc/project records and complete doer close/execution/handback. All six child and three arc criteria pass at clean4b, with all1915payloads/343directories,1912unchanged baseline records and46accepted products independently bound. Final55filebundle/54manifest entries/42active payloads/offline credits/links are independently verified; root delivery is ready. The exact reviewed proposed records are preserved in planningefc1a2e before this status update. Canonical project accounting is34done/2open/2explicitdeferrals. P2-DODOperator andP2-12held stay open; no new math/legal/publication authority is inferred.

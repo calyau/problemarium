@@ -1,6 +1,6 @@
 # Windows-retirement slice retrospective
 
-Prepared from the actual five-path change, post-removal Mac execution and completed fresh Linux composition; final verdict/ledger readback remains pending.
+Closed after the actual five-path change, Mac/fresh Linux composition and final independent six/three-row verdict.
 
 The scope stayed small because actual source classification separated a supported runtime dependency from encoding and provenance. Only two obsolete launchers were removed; Windows-1252, historical importer attribution, original manifests/notices and Cuff's confirmed credit stayed truthful. The three documentation edits explain that distinction rather than trying to erase the word Windows from history.
 

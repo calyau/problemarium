@@ -3,7 +3,7 @@
 project: project02-perl-rehabilitation
 status: active
 created: 2026-11-04
-plan-version: 1.12
+plan-version: 1.13
 owner: Duncan McGreggor
 content-owner: David Trumper
 source-baseline: 24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0
@@ -416,3 +416,5 @@ CDC read the complete statement, solution and actual script and confirmed the mi
 - 2026-11-05 — Plan1.11: Arc2slice03 all eight rows independently accepted at6ea8929 after exact19teaching/21path source proof and actual fresh bounded Octave runtime/model/plot review. Default-engine peak-scaled velocity error about5.35% stays explicit; no nativeMATLAB certification or physics/tolerance change. Corrected books selected next; P2-05/PUBdeferred and P2-12held remain unchanged.
 
 - 2026-11-05 — Plan1.12: all ten corrected-book and six Arc2 criteria independently accepted6926593, with exact46saved products,683/6books,234assertions/full strictLinux, root689page/40download QA and actual140M/54contents/154parser census. Project ledger30done/6open/2explicitdeferrals. Select five-path Arc3 Windows retirement; retain accepted second PDFs by exact unchanged runtime/product identity. P2-12remains open/held; no model, content or publication authority inferred.
+
+- 2026-11-05 — Plan1.13: Arc3sixchild/threearc and final composed engineering capability independently accepted4b51208; exact five-path retirement, actual post-removal Mac/strictLinux source/consumer proof, all46accepted products retained. Source1915payloads and55fileofflinebundle verified. Project ledger34done/2open/2explicitdeferrals; P2-DODOperator acceptance andP2-12OPEN/HELD remain, PUB/P2-05deferred. All unblocked engineering work complete; no push/tag/mainmerge/publication or content decision inferred.

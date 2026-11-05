@@ -1,6 +1,6 @@
 # Arc3 retrospective
 
-Prepared after actual final independent Linux composition; its formal verdict and owning ledger closure remain separate.
+Closed after actual final independent Linux composition and formal three-row acceptance; project owner/operator gates remain separate.
 
 A removal arc still needed an executed capability check: reading the source diff alone could not prove that the documented public workflow survives. The separation of CC hostMac generation and fresh nonroot/case-sensitive Linux composition supplies actual platform evidence without competing source writers. Exact input/product identity preserves the already accepted second books and full reader/layout evidence rather than generating a third set of deliverables solely to update metadata.
 

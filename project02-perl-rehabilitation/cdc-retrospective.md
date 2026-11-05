@@ -1,6 +1,6 @@
 # Project2 engineering retrospective
 
-Prepared after all requested implementation capabilities executed; the final independent engineering seal and owner/operator acceptance remain distinct.
+Closed for the independently accepted engineering scope after all three arcs executed. Owner/operator acceptance and the held content proposal remain distinct open gates.
 
 The project succeeded by keeping substrate, content authority and delivery separate. Minimum safe Perl/filesystem fixes preceded the first comparison PDF without pretending the original mathematics was already corrected. Duncan's exact six-file authorization then supported a reviewable applied editorial report, while unrelated historical/source-term questions kept explicit owner/reentry dispositions. The later DiffEq1 proposal remains held instead of borrowing authority from the earlier approval.
 
