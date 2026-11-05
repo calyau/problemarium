@@ -21,7 +21,7 @@ v0 = input('Enter the initial velocity in SI units: ')
 tspan = input('Enter time interval of integration in seconds: ');
 
 %	Call a numerical integration algorithm.
-[t,v] = ode45('carviscsol', tspan, v0);
+[t,v] = ode45(@carviscsol, tspan, v0);
 
 %	Plot the results.
 plot(t,v)

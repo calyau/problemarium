@@ -35,7 +35,7 @@ r= (( Bm + G ) / G) * ss;
 %
 %	Call a numerical integration algorithm.
 % 
-[t,v] = ode45('EqVelFdbksol', tspan, v0);
+[t,v] = ode45(@EqVelFdbksol, tspan, v0);
 %
 %   Calculate motor torque
 %
