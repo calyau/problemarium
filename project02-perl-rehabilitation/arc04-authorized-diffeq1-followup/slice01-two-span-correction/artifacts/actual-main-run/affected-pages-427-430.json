@@ -1,0 +1,72 @@
+{
+  "old": [
+    {
+      "physical_page": 427,
+      "actions": [],
+      "text_sha256": "87d1028189967998a3846e6554730c02e172c8351b5be54c31b57c76cf9d29e0",
+      "text": "10 Diﬀerential Equations\n10.1 Diﬀerential Equations 1\n(a) 500 ˙y + 1000y = 0\nyh(t) = c1es1tand dyh\ndt = c1s1es1t\n500c1s1es1t1000c1es1t = 0\n(500s1 + 1000)c1es1t = 0\ntherefore s1 =−2\n2.003 \nFall 2003 \nPS 1 \n \nb) 10)3( =−y  \n( ) ts\nh ecty 1\n1=  \n( ) t\nh eety\nec\nec\n2\n6\n6\n6\n1\n10\n101\n10\n−=\n=\n=\n \nc) ( ) 610−<tyh  \n06.5\n)10ln(2\n10\n1010\n67\n672\n62\n6\n>\n<−\n<\n<\n−\n−−\n−−\nt\net\nee\nee\nt\nt\n \nd) Using units of meters for y, we have the following plot: \n \nRe \nIm \n-2 \nx \nFigure 10.1.1: Plot of poles for part (a)\n(b) y(−3) = 10\nyh(t) = c1es1t\nc1e6 = 10\nc1 = 10\ne6\nyh(t) = 10\ne6 e−2t\n(c) yh(t) < 10−6\n10\ne6 e−2t < 10−6\ne−2t < 10−7e6\n−2t < ln(10−7e6)\nt > 5.06\n(d) Using units of meters for y, we have the following plot shown in Figure 10.1.2, made with the\nscript ‘diﬀ2sol.m’ found at the end of the solution.\n427"
+    },
+    {
+      "physical_page": 428,
+      "actions": [
+        {
+          "uri": "http://web.mit.edu/2.003/www/activlab/activlab.html",
+          "subtype": "/URI"
+        },
+        {
+          "uri": "Auxfiles/10-Differential-Equations/001-diff-eq-1/diffplot1sol.m",
+          "subtype": "/URI"
+        }
+      ],
+      "text_sha256": "87e0516c428278193f8a8f1c9ff5d78fd02d14c5cc5011b0ee38ad30c0463e6a",
+      "text": "-4 -3.5 -3 -2.5 -2 -1.5 -1 -0.5 0 0.5 1\n0\n10\n20\n30\n40\n50\n60\n70\n80\n500dy/dt+1000y=0 with y(-3 s)=10 m\ntime (s)\nposition (m)\nFigure 10.1.2: Plot for Part (d)\n(e) One physical system would be a spring-dashpot system like the one modeled in Lab 1. The\nvariable y would represent the displacement in units of meters (m). The dashpot would have\na viscous damping constant (b) of 500 Ns/m, and the spring would have a spring constant (k)\nof 1000 N/m. First order systems are not just limited to springs and dashpots but describe\nelectrical systems, ﬂuid ﬂow, and many other natural behaviors. Figure 10.1.3 is taken from\nthe ActivLab website.\ny(t)\nb\nFigure 10.1.3: Physical System\ndiﬀplot1sol.m\nDownload\nt=[-4:.01:1];\ny=10*exp(-6)*exp(-2*t);\nfigure(2)\nplot(t,y)\ntitle(’500dy/dt+1000y=0 with y(-3 s)=10 m’)\nxlabel(’time (s)’)\n428"
+    },
+    {
+      "physical_page": 429,
+      "actions": [],
+      "text_sha256": "9bf94bb3717db8231844f5e421110163b2831a2b3c22ce95b700745361bb3833",
+      "text": "ylabel(’position (m)’)\n429"
+    },
+    {
+      "physical_page": 430,
+      "actions": [],
+      "text_sha256": "9f2834c98df02855ce7b5a40377c928940de420120e68df681d4449c64228078",
+      "text": "10.2 Diﬀerential Equations 2\n(a) ¨y + 10 ˙y + 10000y = 0\nωn =\n√\nk\nm and ζ = b\n2\n√\nkm\nand ωd = ωn\n√\n1− ζ2\nso\nωn = 100rad/s\nζ = 0.05\nωd = 99.9rad/s\n(b) y(0.1) =−3 and ˙y(0.1) = 0\nFrom lecture for an underdamped system:\nyh(t) = c1e−σt cos ωdt + c2e−σt sin ωdt\nso\n˙yh(t) =−c1σe−σt cos ωdt− c1ωde−σt sin ωdt− c2σe−σt sin ωdt + c2ωde−σt cos ωdt\nFrom part (a), we know ωn, ζ, and ωd. We also know σ = ζωn. Therefore we can solve for c1\nand c2 based on the initial conditions.\nc1 = 4.051\nc2 = 2.848\n-0.5 0 0.5 1\n-60\n-40\n-20\n0\n20\n40\n60\nd2y/dt2+10dy/dt+10000y=0 with dy/dt(0.1 s)=0 m/s and y(0.1 s)= -3 m\ntime (s)\nposition (m)\nFigure 10.2.1: Plot of Position vs. time\n(c) We can zoom in on the plot shown in Figure 10.2.1 near the given initial conditions to look\nat ˙y and y at t = 0.1s. This zoomed plot is shown in Figure 10.2.2.\n430"
+    }
+  ],
+  "new": [
+    {
+      "physical_page": 427,
+      "actions": [],
+      "text_sha256": "2719ba82e38a17ca7a5baf32730971c00d8f352bcea8d9dba7fdbf7b2b35f9e8",
+      "text": "10 Diﬀerential Equations\n10.1 Diﬀerential Equations 1\n(a) 500 ˙y + 1000y = 0\nyh(t) = c1es1tand dyh\ndt = c1s1es1t\n500c1s1es1t + 1000c1es1t = 0\n(500s1 + 1000)c1es1t = 0\ntherefore s1 =−2\n2.003 \nFall 2003 \nPS 1 \n \nb) 10)3( =−y  \n( ) ts\nh ecty 1\n1=  \n( ) t\nh eety\nec\nec\n2\n6\n6\n6\n1\n10\n101\n10\n−=\n=\n=\n \nc) ( ) 610−<tyh  \n06.5\n)10ln(2\n10\n1010\n67\n672\n62\n6\n>\n<−\n<\n<\n−\n−−\n−−\nt\net\nee\nee\nt\nt\n \nd) Using units of meters for y, we have the following plot: \n \nRe \nIm \n-2 \nx \nFigure 10.1.1: Plot of poles for part (a)\n(b) y(−3) = 10\nyh(t) = c1es1t\nc1e6 = 10\nc1 = 10\ne6\nyh(t) = 10\ne6 e−2t\n(c) yh(t) < 10−6\n10\ne6 e−2t < 10−6\ne−2t < 10−7e6\n−2t < ln(10−7e6)\nt > 5.06\n(d) Using units of meters for y, we have the following plot shown in Figure 10.1.2, made with the\nscript ‘diﬀplot1sol.m’ found at the end of the solution.\n427"
+    },
+    {
+      "physical_page": 428,
+      "actions": [
+        {
+          "uri": "http://web.mit.edu/2.003/www/activlab/activlab.html",
+          "subtype": "/URI"
+        },
+        {
+          "uri": "Auxfiles/10-Differential-Equations/001-diff-eq-1/diffplot1sol.m",
+          "subtype": "/URI"
+        }
+      ],
+      "text_sha256": "87e0516c428278193f8a8f1c9ff5d78fd02d14c5cc5011b0ee38ad30c0463e6a",
+      "text": "-4 -3.5 -3 -2.5 -2 -1.5 -1 -0.5 0 0.5 1\n0\n10\n20\n30\n40\n50\n60\n70\n80\n500dy/dt+1000y=0 with y(-3 s)=10 m\ntime (s)\nposition (m)\nFigure 10.1.2: Plot for Part (d)\n(e) One physical system would be a spring-dashpot system like the one modeled in Lab 1. The\nvariable y would represent the displacement in units of meters (m). The dashpot would have\na viscous damping constant (b) of 500 Ns/m, and the spring would have a spring constant (k)\nof 1000 N/m. First order systems are not just limited to springs and dashpots but describe\nelectrical systems, ﬂuid ﬂow, and many other natural behaviors. Figure 10.1.3 is taken from\nthe ActivLab website.\ny(t)\nb\nFigure 10.1.3: Physical System\ndiﬀplot1sol.m\nDownload\nt=[-4:.01:1];\ny=10*exp(-6)*exp(-2*t);\nfigure(2)\nplot(t,y)\ntitle(’500dy/dt+1000y=0 with y(-3 s)=10 m’)\nxlabel(’time (s)’)\n428"
+    },
+    {
+      "physical_page": 429,
+      "actions": [],
+      "text_sha256": "9bf94bb3717db8231844f5e421110163b2831a2b3c22ce95b700745361bb3833",
+      "text": "ylabel(’position (m)’)\n429"
+    },
+    {
+      "physical_page": 430,
+      "actions": [],
+      "text_sha256": "9f2834c98df02855ce7b5a40377c928940de420120e68df681d4449c64228078",
+      "text": "10.2 Diﬀerential Equations 2\n(a) ¨y + 10 ˙y + 10000y = 0\nωn =\n√\nk\nm and ζ = b\n2\n√\nkm\nand ωd = ωn\n√\n1− ζ2\nso\nωn = 100rad/s\nζ = 0.05\nωd = 99.9rad/s\n(b) y(0.1) =−3 and ˙y(0.1) = 0\nFrom lecture for an underdamped system:\nyh(t) = c1e−σt cos ωdt + c2e−σt sin ωdt\nso\n˙yh(t) =−c1σe−σt cos ωdt− c1ωde−σt sin ωdt− c2σe−σt sin ωdt + c2ωde−σt cos ωdt\nFrom part (a), we know ωn, ζ, and ωd. We also know σ = ζωn. Therefore we can solve for c1\nand c2 based on the initial conditions.\nc1 = 4.051\nc2 = 2.848\n-0.5 0 0.5 1\n-60\n-40\n-20\n0\n20\n40\n60\nd2y/dt2+10dy/dt+10000y=0 with dy/dt(0.1 s)=0 m/s and y(0.1 s)= -3 m\ntime (s)\nposition (m)\nFigure 10.2.1: Plot of Position vs. time\n(c) We can zoom in on the plot shown in Figure 10.2.1 near the given initial conditions to look\nat ˙y and y at t = 0.1s. This zoomed plot is shown in Figure 10.2.2.\n430"
+    }
+  ]
+}

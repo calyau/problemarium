@@ -1,0 +1,13 @@
+Attempt 1 — existing consumer verifier argument error
+Date: 2026-11-05
+Exit: 1
+
+Command passed the generated PDF file as --main instead of the main workspace root:
+
+  /Users/oubiwann/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B .../check_actual_books.py --main '/private/tmp/problemarium arc4 diffeq1 9bf7f13 main run01/archive/Archive.pdf' --staged '/private/tmp/problemarium-arc3-mac-4b51208-run01/staged-output/archivenew/ArchiveNew.pdf' --output ... --pin f213c60b304c3ef799f6cd1a566a82df3fa8996a
+
+Observed error:
+
+  NotADirectoryError: [Errno 20] Not a directory: '/private/tmp/problemarium arc4 diffeq1 9bf7f13 main run01/archive/Archive.pdf/archive/Archive.pdf'
+
+The verifier expects a workspace root and appends `archive/Archive.pdf` itself. No source or product was changed. The corrected invocation uses both workspace roots and is preserved under `consumer-check-corrected/`.

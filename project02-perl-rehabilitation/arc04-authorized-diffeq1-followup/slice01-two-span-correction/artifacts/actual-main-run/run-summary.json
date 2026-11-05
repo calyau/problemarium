@@ -1,0 +1,44 @@
+{
+  "source_head": "f213c60b304c3ef799f6cd1a566a82df3fa8996a",
+  "source_status": "",
+  "source": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/release-1.1.x",
+  "output": "/private/tmp/problemarium arc4 diffeq1 9bf7f13 main run01",
+  "evidence": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc04-authorized-diffeq1-followup/slice01-two-span-correction/artifacts/actual-main-run",
+  "argv": [
+    "/opt/homebrew/bin/perl",
+    "Archive.pl",
+    "--output",
+    "/private/tmp/problemarium arc4 diffeq1 9bf7f13 main run01",
+    "--pdflatex",
+    "/Library/TeX/texbin/pdflatex"
+  ],
+  "environment": {
+    "texmf_casefold_search": "0"
+  },
+  "started_utc": "2026-11-05T16:27:35.396372+00:00",
+  "elapsed_seconds": 7.068,
+  "exit_code": 0,
+  "stdout_bytes": 82,
+  "stdout_sha256": "11673d73a45fac4eb0ab0743eb1519d55f0f766a5b33efa8116fbdcca63093ed",
+  "stderr_bytes": 0,
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "versions": {
+    "perl": "version='5.44.0';\n",
+    "pdflatex": "pdfTeX 3.14159265-2.6-1.40.21 (TeX Live 2020)\nkpathsea version 6.3.2\nCopyright 2020 Han The Thanh (pdfTeX) et al.\nThere is NO warranty.  Redistribution of this software is\ncovered by the terms of both the pdfTeX copyright and\nthe Lesser GNU General Public License.\nFor more information about these matters, see the file\nnamed COPYING and the pdfTeX source.\nPrimary author of pdfTeX: Han The Thanh (pdfTeX) et al.\nCompiled with libpng 1.6.37; using libpng 1.6.37\nCompiled with zlib 1.2.11; using zlib 1.2.11\nCompiled with xpdf version 4.02\n",
+    "pdfinfo": "pdfinfo version 26.04.0\nCopyright 2005-2026 The Poppler Developers - http://poppler.freedesktop.org\nCopyright 1996-2011, 2022 Glyph & Cog, LLC\n"
+  },
+  "source_before_sha256": "b862fc1884b83c35abf8a5d7956ce398d06f57bf959d25278ec7820e4a967ef0",
+  "source_after_sha256": "b862fc1884b83c35abf8a5d7956ce398d06f57bf959d25278ec7820e4a967ef0",
+  "source_snapshots_equal": true,
+  "source_before_entry_count": 2260,
+  "source_after_entry_count": 2260,
+  "output_entry_count": 89,
+  "pdf": "/private/tmp/problemarium arc4 diffeq1 9bf7f13 main run01/archive/Archive.pdf",
+  "pdf_sha256": "1d7046fd7c9c3a7f241cb2588c72bd8acf157285440b8db1321e7fa9f38fc7af",
+  "pdf_bytes": 13153930,
+  "pdfinfo": {
+    "exit_code": 0,
+    "stdout": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.21\nCreationDate:    Thu Nov  5 10:27:40 2026 CST\nModDate:         Thu Nov  5 10:27:40 2026 CST\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           683\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       13153930 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "stderr": ""
+  }
+}

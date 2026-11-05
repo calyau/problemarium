@@ -1,0 +1,243 @@
+{
+  "baseline_source_pin": "4b51208eea7a47f1772775b5aab9b857270cac08",
+  "candidate_source_pin": "f213c60b304c3ef799f6cd1a566a82df3fa8996a",
+  "source_changes_since_baseline": [
+    "M\tProblems/10-Differential-Equations/001-diff-eq-1/diff-eq-1-solution.tex",
+    "A\tdocs/changes/2026-11-05-diffeq1-corrections.md"
+  ],
+  "old_pdf": {
+    "path": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/release-1.1.x/archive/Archive.pdf",
+    "sha256": "3a5d5f0c26dc338baeee4cd8933169a358c907abe0f0c482bd9a1667f5b64fba",
+    "bytes": 13153941,
+    "pages": 683
+  },
+  "new_pdf": {
+    "path": "/private/tmp/problemarium arc4 diffeq1 9bf7f13 main run01/archive/Archive.pdf",
+    "sha256": "1d7046fd7c9c3a7f241cb2588c72bd8acf157285440b8db1321e7fa9f38fc7af",
+    "bytes": 13153930,
+    "pages": 683
+  },
+  "page_count_equal": true,
+  "raw_extracted_page_text_equal_count": 682,
+  "raw_extracted_page_text_changed_pages": [
+    427
+  ],
+  "page_text_differences_file": "page-text-differences.json",
+  "full_raw_page_text_files": [
+    "accepted-main-pages.jsonl",
+    "new-main-pages.jsonl"
+  ],
+  "targeted_filename_assertion": {
+    "normalization_scope": "NFKC applied only for targeted filename assertions; complete raw page text remains preserved and compared without normalization",
+    "old_page_427_contains_diff2sol_m": true,
+    "new_page_427_contains_diffplot1sol_m": true,
+    "new_page_427_still_contains_diff2sol_m": false,
+    "old_diff2sol_m_occurrence_pages": [
+      427,
+      432
+    ],
+    "new_diff2sol_m_occurrence_pages": [
+      432
+    ],
+    "legitimate_diff2sol_m_outside_changed_page_retained": [
+      432
+    ],
+    "old_page_430_raw_unchanged": true
+  },
+  "affected_pages_file": "affected-pages-427-430.json",
+  "whole_book_raw_layout_text": {
+    "old_sha256": "ab9e75c562f2ae348fe5188f3d73faceb737bebfc712378f5671a315a246184b",
+    "new_sha256": "ed4db153bee62ae98768be14df5aa150e09bdc89e81533c06c64712c88420e5a",
+    "equal": false,
+    "diff_file": "whole-book-layout.diff"
+  },
+  "output_path_set_equal": true,
+  "output_changed_paths": [
+    {
+      "path": "archive/Archive.log",
+      "old": {
+        "mode": "0o644",
+        "size": 307871,
+        "kind": "file",
+        "sha256": "85df3da481eaa78cab141d38005ae18fa0bfd5c3a65ea0301643460dcdc668da"
+      },
+      "new": {
+        "mode": "0o644",
+        "size": 307871,
+        "kind": "file",
+        "sha256": "cdd7d0f8a86d79025922c21de0455d9f98f8c90c82532285b17dd721cc1a6729"
+      }
+    },
+    {
+      "path": "archive/Archive.pdf",
+      "old": {
+        "mode": "0o644",
+        "size": 13153941,
+        "kind": "file",
+        "sha256": "59864cf1db52f6354715e894ae24eda3d948dafc280f6e615b44e0c0d28e31f4"
+      },
+      "new": {
+        "mode": "0o644",
+        "size": 13153930,
+        "kind": "file",
+        "sha256": "1d7046fd7c9c3a7f241cb2588c72bd8acf157285440b8db1321e7fa9f38fc7af"
+      }
+    },
+    {
+      "path": "archive/pdflatex-pass-1.log",
+      "old": {
+        "mode": "0o644",
+        "size": 150868,
+        "kind": "file",
+        "sha256": "a168554c271cbcf1203e13c7636d607b4445d5cb5dd732ab9dc34225be83d0e9"
+      },
+      "new": {
+        "mode": "0o644",
+        "size": 150868,
+        "kind": "file",
+        "sha256": "1b85b165ed1b85a1ab75c7f0d15f103e5d6d5873de5a4a668f625c0a49477e9b"
+      }
+    },
+    {
+      "path": "archive/pdflatex-pass-2.log",
+      "old": {
+        "mode": "0o644",
+        "size": 84234,
+        "kind": "file",
+        "sha256": "eab979b169c734067ebfa338cfa3804fe6324acc5d6706e67884377b93363b95"
+      },
+      "new": {
+        "mode": "0o644",
+        "size": 84234,
+        "kind": "file",
+        "sha256": "dafe246fd7c679f8c6d931fdaea134f51358e8397932d2a26db73555b4c50239"
+      }
+    },
+    {
+      "path": "archive/pdflatex-pass-3.log",
+      "old": {
+        "mode": "0o644",
+        "size": 84152,
+        "kind": "file",
+        "sha256": "c76919b78f1ef25e61f426efe9e46203d142fe256e432fcd1bbdb31b69d14863"
+      },
+      "new": {
+        "mode": "0o644",
+        "size": 84152,
+        "kind": "file",
+        "sha256": "0b1231f864e478b1466917c0bc008b91a52d1738740e7c7696694a9a86514f7e"
+      }
+    },
+    {
+      "path": "inventory.json",
+      "old": {
+        "mode": "0o644",
+        "size": 156820,
+        "kind": "file",
+        "sha256": "b58ab3b35116df5e0392f4cb054db45c03d4123df465d03e35f4faf65afb37c2"
+      },
+      "new": {
+        "mode": "0o644",
+        "size": 156820,
+        "kind": "file",
+        "sha256": "2ef504a2c3722871983d36b46fc0b2b9b997bfca91257580d0abfffba974e111"
+      }
+    }
+  ],
+  "inventory": {
+    "semantic_equal": true,
+    "old_sha256": "f2226ce50a3d2e08cec92a60c8bf29033e94ac31c1bd4ad9330463b5e0268494",
+    "new_sha256": "2ef504a2c3722871983d36b46fc0b2b9b997bfca91257580d0abfffba974e111",
+    "problems": 213,
+    "topics": 20,
+    "inputs": 213,
+    "attachments": 40,
+    "attachment_records_equal": true,
+    "attachment_files_equal": true
+  },
+  "attachment_rows": 40,
+  "attachments_all_bytes_and_records_equal": true,
+  "generated_driver": {
+    "accepted_generated_sha256": "be3481bfeda96da316256ca446f072acd9b47d825aab19c5a3f245c4bbd18d2c",
+    "new_generated_sha256": "be3481bfeda96da316256ca446f072acd9b47d825aab19c5a3f245c4bbd18d2c",
+    "accepted_saved_sha256": "be3481bfeda96da316256ca446f072acd9b47d825aab19c5a3f245c4bbd18d2c",
+    "generated_driver_bytes_equal": true,
+    "saved_driver_unchanged_from_baseline_commit": true
+  },
+  "bookkeeping_file_comparisons": {
+    "Archive.aux": {
+      "equal": true,
+      "old_sha256": "af1410a89394cc26c6cc83f9a9d3bf4349be48a8e1f435746cd5cdb72503d96f",
+      "new_sha256": "af1410a89394cc26c6cc83f9a9d3bf4349be48a8e1f435746cd5cdb72503d96f",
+      "old_bytes": 319409,
+      "new_bytes": 319409
+    },
+    "Archive.out": {
+      "equal": true,
+      "old_sha256": "b65a7f15f7a8be8d6d8dde45b648673af9c0c541f28aa8b78aa0ddc931f14a40",
+      "new_sha256": "b65a7f15f7a8be8d6d8dde45b648673af9c0c541f28aa8b78aa0ddc931f14a40",
+      "old_bytes": 36842,
+      "new_bytes": 36842
+    },
+    "Archive.toc": {
+      "equal": true,
+      "old_sha256": "7f4b4ae350ee3535933d06f7fdd9e5e2e6621d74838f9e658f0ff62f49932825",
+      "new_sha256": "7f4b4ae350ee3535933d06f7fdd9e5e2e6621d74838f9e658f0ff62f49932825",
+      "old_bytes": 44488,
+      "new_bytes": 44488
+    },
+    "figure-geometry.tsv": {
+      "equal": true,
+      "old_sha256": "57a78740da6a5a2cad4dcb3d222538d704e8045449631efe2439fd0a2f302cf4",
+      "new_sha256": "57a78740da6a5a2cad4dcb3d222538d704e8045449631efe2439fd0a2f302cf4",
+      "old_bytes": 87888,
+      "new_bytes": 87888
+    },
+    "pdflatex-pass-1.log": {
+      "equal": false,
+      "old_sha256": "a168554c271cbcf1203e13c7636d607b4445d5cb5dd732ab9dc34225be83d0e9",
+      "new_sha256": "1b85b165ed1b85a1ab75c7f0d15f103e5d6d5873de5a4a668f625c0a49477e9b",
+      "old_bytes": 150868,
+      "new_bytes": 150868
+    },
+    "pdflatex-pass-2.log": {
+      "equal": false,
+      "old_sha256": "eab979b169c734067ebfa338cfa3804fe6324acc5d6706e67884377b93363b95",
+      "new_sha256": "dafe246fd7c679f8c6d931fdaea134f51358e8397932d2a26db73555b4c50239",
+      "old_bytes": 84234,
+      "new_bytes": 84234
+    },
+    "pdflatex-pass-3.log": {
+      "equal": false,
+      "old_sha256": "c76919b78f1ef25e61f426efe9e46203d142fe256e432fcd1bbdb31b69d14863",
+      "new_sha256": "0b1231f864e478b1466917c0bc008b91a52d1738740e7c7696694a9a86514f7e",
+      "old_bytes": 84152,
+      "new_bytes": 84152
+    }
+  },
+  "new_final_log_diagnostics": {
+    "Archive.log": {
+      "sha256": "cdd7d0f8a86d79025922c21de0455d9f98f8c90c82532285b17dd721cc1a6729",
+      "undefined_reference_lines": [],
+      "duplicate_label_lines": []
+    },
+    "pdflatex-pass-1.log": {
+      "sha256": "1b85b165ed1b85a1ab75c7f0d15f103e5d6d5873de5a4a668f625c0a49477e9b",
+      "undefined_reference_lines": [
+        "LaTeX Warning: There were undefined references."
+      ],
+      "duplicate_label_lines": []
+    },
+    "pdflatex-pass-2.log": {
+      "sha256": "dafe246fd7c679f8c6d931fdaea134f51358e8397932d2a26db73555b4c50239",
+      "undefined_reference_lines": [],
+      "duplicate_label_lines": []
+    },
+    "pdflatex-pass-3.log": {
+      "sha256": "0b1231f864e478b1466917c0bc008b91a52d1738740e7c7696694a9a86514f7e",
+      "undefined_reference_lines": [],
+      "duplicate_label_lines": []
+    }
+  },
+  "interpretation": "This is doer comparison evidence. PDF/output acceptance and affected-page review remain with root and fresh reviewer; no saved PDF was copied."
+}

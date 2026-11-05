@@ -1,0 +1,36 @@
+{
+  "baseline": "4b51208eea7a47f1772775b5aab9b857270cac08",
+  "path": "Problems/10-Differential-Equations/001-diff-eq-1/diff-eq-1-solution.tex",
+  "before": {
+    "sha256": "678d8a6230b0fc923d2f5d24f3bdd2003ac245deefe4784ec1a445b739d4d391",
+    "bytes": 1420,
+    "mode": "100755",
+    "crlf": 36,
+    "bare_lf": 0
+  },
+  "after": {
+    "sha256": "0ea60028d1592ca9e4f9d17cc1f14520e852bba627b0849e137606edf6ad9e7e",
+    "bytes": 1425,
+    "mode": "100755",
+    "crlf": 36,
+    "bare_lf": 0
+  },
+  "expected_after_sha256": "0ea60028d1592ca9e4f9d17cc1f14520e852bba627b0849e137606edf6ad9e7e",
+  "exact_replacements": [
+    {
+      "before": "500c_1s_1e^{s_1t}1000c_1e^{s_1t}&=0",
+      "after": "500c_1s_1e^{s_1t}+1000c_1e^{s_1t}&=0",
+      "before_count": 1,
+      "after_count": 1
+    },
+    {
+      "before": "diff2sol.m",
+      "after": "diffplot1sol.m",
+      "before_count": 1,
+      "after_count": 1
+    }
+  ],
+  "inverse_replacements_recover_exact_original": true,
+  "diff_check": "PASS with git core.whitespace=cr-at-eol; default check reports retained CR bytes as trailing whitespace",
+  "source_path_is_only_modified_path_before_commit": true
+}

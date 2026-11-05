@@ -1,0 +1,84 @@
+{
+  "baseline": "4b51208eea7a47f1772775b5aab9b857270cac08",
+  "candidate": "f213c60b304c3ef799f6cd1a566a82df3fa8996a",
+  "tracked_entries_baseline": 1915,
+  "tracked_entries_candidate": 1916,
+  "tree_changes": [
+    {
+      "path": "Problems/10-Differential-Equations/001-diff-eq-1/diff-eq-1-solution.tex",
+      "before": {
+        "mode": "100755",
+        "kind": "blob",
+        "oid": "f7cd88a63fd5f60d7ada8f57d8c3aa727aff518c"
+      },
+      "after": {
+        "mode": "100755",
+        "kind": "blob",
+        "oid": "0bf98f157e106272ff1c1d920b60f8488c5e3de5"
+      }
+    },
+    {
+      "path": "docs/changes/2026-11-05-diffeq1-corrections.md",
+      "before": null,
+      "after": {
+        "mode": "100644",
+        "kind": "blob",
+        "oid": "72765b453017e98dd161262c66199f0794ea2633"
+      }
+    }
+  ],
+  "git_name_status": [
+    "M\tProblems/10-Differential-Equations/001-diff-eq-1/diff-eq-1-solution.tex",
+    "A\tdocs/changes/2026-11-05-diffeq1-corrections.md"
+  ],
+  "exact_expected_delta": true,
+  "unmodified_tree_entries": 1914,
+  "all_140_tracked_M_scripts": {
+    "count": 140,
+    "all_path_mode_blob_equal": true
+  },
+  "all_tracked_collection_figure_assets": {
+    "count": 720,
+    "all_path_mode_blob_equal": true
+  },
+  "previously_reconciled_selected_populations": {
+    "selected_teaching_tex": 365,
+    "selected_assets": 439,
+    "canonical_export_sources": 40,
+    "basis": "Accepted Arc3 exact tree comparison at 4b; current full Git tree delta lists only the authorized TeX source modification and new canonical addendum, so every other tracked path/mode/blob remains identical."
+  },
+  "saved_products": {
+    "archive/Archive.pdf": {
+      "mode": "100755",
+      "blob": "ed2702bad8a4b11e4415bd67285f547628f418da",
+      "unchanged": true
+    },
+    "archive/Archive.tex": {
+      "mode": "100755",
+      "blob": "3e5b0af2e697300090f5aa901394cde651448405",
+      "unchanged": true
+    },
+    "archive/inventory.json": {
+      "mode": "100644",
+      "blob": "1e38982dccbcd9bc8fd94d119068fcdc0037199d",
+      "unchanged": true
+    },
+    "archivenew/ArchiveNew.pdf": {
+      "mode": "100755",
+      "blob": "be1a9fe61f3add024e9f53977c0bad643a283ef0",
+      "unchanged": true
+    },
+    "archivenew/ArchiveNew.tex": {
+      "mode": "100755",
+      "blob": "5104b82d1723dcf1e64c6f765d2681ee8ceb6ead",
+      "unchanged": true
+    },
+    "archivenew/inventory.json": {
+      "mode": "100644",
+      "blob": "ef8a8d3e51bfd120a2a153991f3c038f4cbb5af8",
+      "unchanged": true
+    }
+  },
+  "worktree_porcelain": "",
+  "status": "PASS"
+}
