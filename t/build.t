@@ -7,6 +7,8 @@ use File::Spec;
 use Cwd qw(abs_path getcwd);
 use JSON::PP qw(decode_json);
 use Encode qw(encode);
+use File::Find qw(find);
+use Digest::SHA qw(sha256_hex);
 
 my $repo = abs_path(File::Spec->catdir(File::Spec->curdir));
 my $perl = $^X;
@@ -18,7 +20,7 @@ make_path(File::Spec->catdir($root, 'Problems', '01-Topic', '001-Zebra'));
 make_path(File::Spec->catdir($root, 'Problems', 'xignored'));
 open my $ordinary,'>',File::Spec->catfile($root,'Problems','ordinary.txt') or die $!; print {$ordinary} 'not a topic'; close $ordinary;
 open my $f, '>', File::Spec->catfile($root,'Problems','01-Topic','001-Zebra','zebra.tex') or die $!;
-print {$f} encode('cp1252', "% Zebra\x{00AE} title\n\\fig{Diagram}{width=1in}{fixture}\n"); close $f;
+print {$f} encode('cp1252', "% Zebra\x{00AE} title\n% \\fig{CommentOnlyMissing}\n\\% \\fig{Diagram}{width=1in}{fixture}\n\\\\% \\fig{EvenSlashCommentMissing}\n"); close $f;
 open $f, '>', File::Spec->catfile($root,'Problems','01-Topic','001-Zebra','zEBra-sOLUTION.tex') or die $!;
 print {$f} "% Solution\n"; close $f;
 open $f, '>', File::Spec->catfile($root,'Problems','01-Topic','001-Zebra','diagram.pdf') or die $!; print {$f} 'pdf'; close $f;
@@ -46,15 +48,47 @@ sub invoke {
 is(invoke('Archive.pl','--source-root',$root,'--output',$output,'--generate-only'),0,'generate-only public CLI accepts metacharacter source path');
 ok(-l File::Spec->catfile($output,'Problems'),'workspace links read-only source collection');
 my $driver = do { local $/; open my $fh,'<',File::Spec->catfile($output,'archive','Archive.tex') or die $!; <$fh> };
-like($driver,qr/\\inputproblem\{Zebra\xAE title\}\{001-Zebra\}\{Zebra\}/,'primary input uses stable ID and title');
+like($driver,qr/\\inputproblem\{Zebra\xAE title\}\{001-Zebra\}\{zebra\}/,'primary input uses exact selected primary filename stem');
 like($driver,qr/\\inputsolution\{Zebra\xAE title\}\{001-Zebra\}\{zEBra-sOLUTION\}/,'case-folded solution selection uses actual stem');
 like($driver,qr/pmfig:Diagram\\endcsname\{diagram\}/,'case-folded figure is mapped to actual PDF stem');
+unlike($driver,qr/CommentOnlyMissing|EvenSlashCommentMissing/,'comment-only and even-backslash commented figures are not required inputs');
+like($driver,qr/pmfig:Diagram\\endcsname\{diagram\}/,'escaped percent preserves active figure call after it');
 unlike($driver,qr/xdebug\.m/,'x-prefixed attachment omitted');
 like($driver,qr/\\inputscript\{carsol\.m\}/,'solution script appears in solutions portion');
 unlike(substr($driver,0,index($driver,'\\chapter{Solutions}')),qr/carsol\.m|sol\.m/,'solution scripts do not leak into problem portion');
 my $inv = decode_json(do { local $/; open my $fh,'<',File::Spec->catfile($output,'inventory.json') or die $!; <$fh> });
 is($inv->{problems},2,'initial inventory includes the two preexisting problems');
 is_deeply([map { $_->{problem} } @{$inv->{inputs}}],[qw(001-Zebra 002-Alpha)],'ordering preserves IDs despite reverse creation order');
+for my $row (@{$inv->{inputs}}) {
+  my ($filename) = $row->{source} =~ m{([^/]+)\z}; $filename =~ s/\.tex\z//i;
+  like($driver,qr/\\inputproblem\{[^}]*\}\{$row->{problem}\}\{$filename\}/,"driver consumes exact inventory primary stem for $row->{problem}");
+}
+sub tree_digest {
+  my ($dir)=@_; my @rows;
+  find({no_chdir=>1,wanted=>sub { return if $File::Find::name eq $dir; my $rel=File::Spec->abs2rel($File::Find::name,$dir); if (-f $File::Find::name) { open my $fh,'<:raw',$File::Find::name or die $!; local $/; push @rows,"$rel ".sha256_hex(<$fh>//'') } elsif (-d $File::Find::name) { push @rows,"$rel/" } }},$dir);
+  return join "\n",sort @rows;
+}
+my $source_before_rejections=tree_digest($root);
+my $inside=File::Spec->catdir($root,'Problems','01-Topic','004-Direct');
+is(invoke('Archive.pl','--source-root',$root,'--output',$inside,'--generate-only'),1,'direct output beneath source is rejected');
+ok(!-e $inside,'direct source output rejection creates no corpus path');
+my $source_alias=File::Spec->catfile($tmp,'source alias'); symlink($root,$source_alias) or die $!;
+my $alias_output=File::Spec->catdir($source_alias,'Problems','01-Topic','005-Alias');
+is(invoke('Archive.pl','--source-root',$root,'--output',$alias_output,'--generate-only'),1,'symlink alias output into source is rejected');
+ok(!-e File::Spec->catdir($root,'Problems','01-Topic','005-Alias'),'symlink source output rejection creates no corpus path');
+my $lexical_output=File::Spec->catdir($root,'Problems','01-Topic','..','01-Topic','006-Lexical');
+is(invoke('Archive.pl','--source-root',$root,'--output',$lexical_output,'--generate-only'),1,'lexical dot-dot output resolving inside source is rejected');
+ok(!-e File::Spec->catdir($root,'Problems','01-Topic','006-Lexical'),'lexical source output rejection creates no corpus path');
+is(tree_digest($root),$source_before_rejections,'source path and content snapshot is unchanged after containment rejections');
+my $alpha_tex=File::Spec->catfile($root,'Problems','01-Topic','002-Alpha','Alpha.tex');
+open my $af,'<:raw',$alpha_tex or die $!; my $alpha_original=do { local $/; <$af> }; close $af;
+open $af,'>>:raw',$alpha_tex or die $!; print {$af} "\n\\fig{ActiveMissingFigure}\n"; close $af;
+is(invoke('Archive.pl','--source-root',$root,'--output',File::Spec->catdir($tmp,'active missing figure'),'--generate-only'),1,'active missing figure still fails discovery');
+open $af,'>:raw',$alpha_tex or die $!; print {$af} $alpha_original; close $af;
+my $normalized_out=File::Spec->catdir($tmp,'not-created-parent','..','normalized outside');
+is(invoke('Archive.pl','--source-root',$root,'--output',$normalized_out,'--generate-only'),0,'normalized lexical outside path builds successfully');
+ok(-d File::Spec->catdir($tmp,'normalized outside'),'normalized outside output is published at resolved path');
+ok(!-e File::Spec->catdir($root,'not-created-parent'),'normalization creates no transient path beneath source');
 make_path(File::Spec->catdir($root,'Problems','01-Topic','003-Beta'));
 open $f,'>',File::Spec->catfile($root,'Problems','01-Topic','003-Beta','Beta.tex') or die $!; print {$f} '% Beta title\n'; close $f;
 my $after_add=File::Spec->catdir($tmp,'after append');

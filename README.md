@@ -6,8 +6,9 @@ preserve, organise, and share them.
 This repository starts with David Trumper's surviving MIT problem archive.
 The original directory structure and file contents have been retained.
 Version **1.0.0** preserves this legacy archive as a foundation for future work.
-A downloadable CLI for maintaining and exploring the collection is a future goal;
-no new CLI has been implemented yet. The legacy Perl tools remain as archived.
+The maintained root generators have since been rehabilitated to rebuild the
+main and staged books safely; historical generator variants remain preserved
+as archive material and are not supported build commands.
 
 ## Copyright and credits
 
