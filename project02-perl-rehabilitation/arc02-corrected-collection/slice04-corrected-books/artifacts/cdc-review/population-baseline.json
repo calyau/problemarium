@@ -1,0 +1,74 @@
+{
+  "baseline": "6ea89292546a5dc8bf4137fcce57c6aba9a8ec47",
+  "pin": "6ea89292546a5dc8bf4137fcce57c6aba9a8ec47",
+  "phase": "baseline",
+  "source_files": 1874,
+  "changed_paths": [],
+  "checks": [
+    {
+      "check": "changed paths confined to phase allowlist",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "no baseline payload deleted",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "existing Git modes preserved",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "365 selected TeX inputs preserve all bytes outside two URL spans",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "439 selected asset blobs and modes unchanged",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "all 40 canonical export source blobs/modes/leaves/hashes unchanged",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "ordinary MATLAB population",
+      "pass": true,
+      "detail": {
+        "paths": 100,
+        "unique_contents": 54
+      }
+    },
+    {
+      "check": "54 unique ordinary MATLAB contents",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "protected ref main",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "protected ref 1.0.0^{}",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "protected payload .mailmap",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "protected payload docs/provenance/archive-manifest.json",
+      "pass": true,
+      "detail": null
+    }
+  ],
+  "pass": true,
+  "limits": "Committed-tree population/byte/mode checks only; not runtime, TeX, PDF, reference, viewer or layout acceptance."
+}
