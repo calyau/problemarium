@@ -69,16 +69,19 @@ sub _reference_model {
 sub _driver {
  my ($collection,$records)=@_; my ($stable,$aliases)=_reference_model($collection,$records); my $s='';
  for my $id (sort keys %$stable) { $s.="\\pmDeclareStable{"._tex_escape_arg($id)."}\n" }
- for my $alias (sort keys %$aliases) { my @targets=sort keys %{$aliases->{$alias}}; $s.=@targets==1 ? "\\pmDeclareAlias{"._tex_escape_arg($alias)."}{"._tex_escape_arg($targets[0])."}\n" : "\\pmDeclareAmbiguous{"._tex_escape_arg($alias)."}\n" }
+ my %unique_alias;
+ for my $alias (sort keys %$aliases) { my @targets=sort keys %{$aliases->{$alias}}; if (@targets==1) { $s.="\\pmDeclareAlias{"._tex_escape_arg($alias)."}{"._tex_escape_arg($targets[0])."}\n"; $unique_alias{$targets[0]}=$alias } else { $s.="\\pmDeclareAmbiguous{"._tex_escape_arg($alias)."}\n" } }
  $s.="\\chapter{Problems}\n"; my %topic_seen;
  for my $r (@$records) { if (!$topic_seen{$r->{topic}}++) { $s.="\\topic{$r->{topic_title}}{$r->{topic}}\n" }
-  $s.="\\begingroup\n"._figtex($r->{figures}); $s.="\\inputproblem{$r->{title}}{$r->{problem}}{$r->{primary}}\n";
+  my $p='id:'._scope_id($collection,$r,'P'); my $pa=$unique_alias{$p}//'';
+  $s.="\\begingroup\n"._figtex($r->{figures}); $s.="\\inputproblem{$r->{title}}{$r->{problem}}{$r->{primary}}{"._tex_escape_arg($pa)."}\n";
   my @files=(@{$r->{problem_scripts}},@{$r->{movies}}); for my $f (@files) { my $rel=join '/', $r->{topic},$r->{problem},$f; $s.="\\inputfile{$rel}\n" if $f =~ /\.mov\z/i; $s.="\\inputscript{$f}{$r->{problem}}{$rel}\n" if $f =~ /\.m\z/i }
   $s.="\\endgroup\\newpage\n";
  }
  $s.="\\chapter{Solutions}\n"; %topic_seen=();
  for my $r (@$records) { if (!$topic_seen{$r->{topic}}++) { $s.="\\topic{$r->{topic_title}}{$r->{topic}}\n" }
-  $s.="\\begingroup\n"._figtex($r->{figures}); $s.=$r->{solution_state} eq 'nonempty' ? "\\inputsolution{$r->{title}}{$r->{problem}}{$r->{solution}}\n" : "\\inputnosolution{$r->{title}}{$r->{problem}}{$r->{solution_state}}\n";
+  my $sid='id:'._scope_id($collection,$r,'S'); my $sa=$unique_alias{$sid}//'';
+  $s.="\\begingroup\n"._figtex($r->{figures}); $s.=$r->{solution_state} eq 'nonempty' ? "\\inputsolution{$r->{title}}{$r->{problem}}{$r->{solution}}{"._tex_escape_arg($sa)."}\n" : "\\inputnosolution{$r->{title}}{$r->{problem}}{$r->{solution_state}}{"._tex_escape_arg($sa)."}\n";
   for my $f (@{$r->{solution_scripts}}) { my $rel=join '/', $r->{topic},$r->{problem},$f; $s.="\\inputscript{$f}{$r->{problem}}{$rel}\n" }
   $s.="\\endgroup\\newpage\n";
  }

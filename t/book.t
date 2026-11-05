@@ -38,6 +38,8 @@ Stable problem: \probref{id:Problems/01-Topic/002-Second/P}.
 Direct stable label ref: \ref{prob:id:Problems/01-Topic/002-Second/P}.
 Stable solution: \probref{id:Problems/01-Topic/001-First/S}.
 Unique alias: \probref{Third title}.
+Direct unique problem alias: \ref{prob:Third title}.
+Direct unique solution alias: \ref{prob:Third title Solution}.
 \fig{wide}{width=6.5in}{A deliberately long caption that checks that caption height is included in the page fit calculation and is reused once.}
 \fig{rotated}{angle=90,origin=c,width=6.5in}{A rotated caller image.}
 TEX
@@ -68,8 +70,9 @@ is_deeply($inv->{inputs}[2]{references}{problem_aliases},['Third title'],'unique
 my $driver=do { local $/; open my $fh,'<:raw',File::Spec->catfile($output,'archive','Archive.tex') or die $!; <$fh> };
 like($driver,qr/\\pmDeclareAmbiguous\{Repeated title\}/,'driver marks ambiguous problem alias for hard failure');
 like($driver,qr/\\pmDeclareAmbiguous\{Repeated title Solution\}/,'driver marks ambiguous solution alias for hard failure');
-like($driver,qr/\\inputnosolution\{Repeated title\}\{002-Second\}\{placeholder\}/,'placeholder solution gets explicit state dispatch');
-like($driver,qr/\\inputnosolution\{Third title\}\{003-Absent\}\{absent\}/,'absent solution gets distinct state dispatch');
+like($driver,qr/\\inputnosolution\{Repeated title\}\{002-Second\}\{placeholder\}\{\}/,'ambiguous placeholder alias is suppressed');
+like($driver,qr/\\inputnosolution\{Third title\}\{003-Absent\}\{absent\}\{Third title Solution\}/,'absent solution keeps its unique global alias');
+like($driver,qr/\\inputproblem\{Third title\}\{003-Absent\}\{Absent\.tex\}\{Third title\}/,'unique problem alias is passed to its heading');
 like(substr($driver,index($driver,'\\chapter{Solutions}')),qr/\\inputscript\{SecondSol\.m\}/,'placeholder solution retains its solution script listing');
 like(substr($driver,index($driver,'\\chapter{Solutions}')),qr/\\inputscript\{AbsentSol\.m\}/,'absent solution retains its solution script listing');
 my $render_header=do { local $/; open my $hh,'<:raw',File::Spec->catfile($output,'archive','ArchiveHeader.tex') or die $!; <$hh> };
@@ -81,6 +84,8 @@ is($attachment->{destination},'archive/Auxfiles/01-Topic/001-First/download.m','
 is(sha256_hex(do { local $/; open my $af,'<:raw',$download or die $!; <$af> }),$attachment->{sha256},'exported attachment bytes match the inventory digest');
 
 my $aux=do { local $/; open my $fh,'<:raw',File::Spec->catfile($output,'archive','Archive.aux') or die $!; <$fh> };
+like($aux,qr/\\newlabel\{prob:Third title\}/,'unique problem alias is a real global TeX label');
+like($aux,qr/\\newlabel\{prob:Third title Solution\}/,'unique solution alias is a real global TeX label');
 for my $id (qw(001-First 002-Second 003-Absent)) {
   like($aux,qr/\\newlabel\{prob:id:Problems\/01-Topic\/\Q$id\E\/P\}/,"stable P anchor exists for $id");
   like($aux,qr/\\newlabel\{prob:id:Problems\/01-Topic\/\Q$id\E\/S\}/,"stable S anchor exists for $id");

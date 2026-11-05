@@ -58,13 +58,13 @@
 \newcommand{\topic}[2]{\clearpage \newpage \section{#1} \def\topicdir{../ProblemsNew/#2/} \def\pmTopic{#2}}
 
 %Inputproblem, command to input single tex file into document. Used for Problems.
-\newcommand{\inputproblem}[3]{\subsection{#1} \def\problemdir{\topicdir #2/} \def\problempath{\problemdir #3} \def\problemfiglabel{\problemdir Prob} \def\pmProblem{#2}\def\pmRole{P}\def\pmActive{1}\pmStableLabel{\pmCollection/\pmTopic/#2/P} \input{\problempath} \def\problem{#2} \setcounter{figure}{0} \setcounter{equation}{0}}
+\newcommand{\inputproblem}[4]{\subsection{#1} \def\problemdir{\topicdir #2/} \def\problempath{\problemdir #3} \def\problemfiglabel{\problemdir Prob} \def\pmProblem{#2}\def\pmRole{P}\def\pmActive{1}\pmStableLabel{\pmCollection/\pmTopic/#2/P}\pmAliasLabel{#4} \input{\problempath} \def\problem{#2} \setcounter{figure}{0} \setcounter{equation}{0}}
 
 %Inputsolution, command to input single tex file into document. Used for Solutions.
-\newcommand{\inputsolution}[3]{\subsection{#1} \def\problemdir{\topicdir #2/} \def\problempath{\problemdir #3} \def\problemfiglabel{\problemdir Sol}\def\pmProblem{#2}\def\pmRole{S}\def\pmActive{1}\pmStableLabel{\pmCollection/\pmTopic/#2/S} \input{\problempath} \def\problem{#2} \setcounter{figure}{0} \setcounter{equation}{0}}
+\newcommand{\inputsolution}[4]{\subsection{#1} \def\problemdir{\topicdir #2/} \def\problempath{\problemdir #3} \def\problemfiglabel{\problemdir Sol}\def\pmProblem{#2}\def\pmRole{S}\def\pmActive{1}\pmStableLabel{\pmCollection/\pmTopic/#2/S}\pmAliasLabel{#4} \input{\problempath} \def\problem{#2} \setcounter{figure}{0} \setcounter{equation}{0}}
 
 %Inputnosolution, command to input default tex file when solution not present.  
-\newcommand{\inputnosolution}[3]{\subsection{#1} \def\problemdir{} \def\problempath{nosolution} \def\pmProblem{#2}\def\pmRole{S}\def\pmActive{1}\def\pmSolutionState{#3}\pmStableLabel{\pmCollection/\pmTopic/#2/S} \input{\problempath} \def\problem{#2} \setcounter{figure}{0} \setcounter{equation}{0}}
+\newcommand{\inputnosolution}[4]{\subsection{#1} \def\problemdir{} \def\problempath{nosolution} \def\pmProblem{#2}\def\pmRole{S}\def\pmActive{1}\def\pmSolutionState{#3}\pmStableLabel{\pmCollection/\pmTopic/#2/S}\pmAliasLabel{#4} \input{\problempath} \def\problem{#2} \setcounter{figure}{0} \setcounter{equation}{0}}
 
 %Inputscript, command to input MATLAB m-file into document at end of a problem.
 \newcommand{\inputscript}[3]{ \subsubsection{#1} \href{Auxfiles/#3}{Download} \def\problemdir{\topicdir #2/} \fontsize{8}{10} \verbatiminput{\problemdir/#1} \normalsize }
@@ -83,12 +83,13 @@
 \def\pmCollection{ProblemsNew}
 \def\pmPlaceholderState{placeholder}
 \def\pmDeclareStable#1{\edef\pmHash{\pdfmdfivesum{\detokenize{#1}}}\expandafter\gdef\csname pm:reference:\pmHash\endcsname{#1}\edef\pmHash{\pdfmdfivesum{\detokenize{prob:#1}}}\expandafter\gdef\csname pm:global:\pmHash\endcsname{1}}
-\def\pmDeclareAlias#1#2{\edef\pmHash{\pdfmdfivesum{\detokenize{#1}}}\expandafter\gdef\csname pm:reference:\pmHash\endcsname{#2}}
+\def\pmDeclareAlias#1#2{\edef\pmHash{\pdfmdfivesum{\detokenize{#1}}}\expandafter\gdef\csname pm:reference:\pmHash\endcsname{#2}\edef\pmHash{\pdfmdfivesum{\detokenize{prob:#1}}}\expandafter\gdef\csname pm:global:\pmHash\endcsname{1}}
 \def\pmDeclareAmbiguous#1{\edef\pmHash{\pdfmdfivesum{\detokenize{#1}}}\expandafter\gdef\csname pm:reference:\pmHash\endcsname{!ambiguous!}}
 \def\pmAmbiguousValue{!ambiguous!}
 \def\pmResolveProbref#1{\edef\pmHash{\pdfmdfivesum{\detokenize{#1}}}\ifcsname pm:reference:\pmHash\endcsname\edef\pmResolved{\csname pm:reference:\pmHash\endcsname}\ifx\pmResolved\pmAmbiguousValue\PackageError{Problemarium}{Ambiguous problem reference `#1'}{Use a stable id:Problems/.../P or /S reference.}\else\begingroup\pmBypassScopetrue\ref{prob:\pmResolved}\endgroup\fi\else\PackageError{Problemarium}{Unknown problem reference `#1'}{Use a stable id:Problems/.../P or /S reference.}\fi}
 \newcommand{\probref}[1]{\pmResolveProbref{#1}}
 \def\pmStableLabel#1{\begingroup\pmBypassScopetrue\label{prob:id:#1}\endgroup}
+\def\pmAliasLabel#1{\if\relax\detokenize{#1}\relax\else\begingroup\pmBypassScopetrue\label{prob:#1}\endgroup\fi}
 \newif\ifpmBypassScope
 \makeatletter
 \def\pmScopedKey#1{\ifpmBypassScope#1\else\ifx\pmActive\undefined#1\else\ifcsname pm:global:\pdfmdfivesum{\detokenize{#1}}\endcsname#1\else pm:\pmCollection/\pmTopic/\pmProblem/\pmRole:#1\fi\fi\fi}

@@ -56,8 +56,8 @@ is(invoke('Archive.pl','--source-root',$root,'--output',$output,'--generate-only
 is(tree_digest($root),$source_before_positive,'positive generation preserves complete source paths and bytes');
 ok(-l File::Spec->catfile($output,'Problems'),'workspace links read-only source collection');
 my $driver = do { local $/; open my $fh,'<',File::Spec->catfile($output,'archive','Archive.tex') or die $!; <$fh> };
-like($driver,qr/\\inputproblem\{Zebra\xAE title\}\{001-Zebra\}\{zebra\.tex\}/,'primary input carries exact selected complete filename');
-like($driver,qr/\\inputsolution\{Zebra\xAE title\}\{001-Zebra\}\{zEBra-sOLUTION\.tex\}/,'case-folded solution selection carries exact complete filename');
+like($driver,qr/\\inputproblem\{Zebra\xAE title\}\{001-Zebra\}\{zebra\.tex\}\{Zebra\xAE title\}/,'primary input carries exact selected filename and unique global alias');
+like($driver,qr/\\inputsolution\{Zebra\xAE title\}\{001-Zebra\}\{zEBra-sOLUTION\.tex\}\{Zebra\xAE title Solution\}/,'case-folded solution carries exact selected filename and unique global alias');
 like($driver,qr/pmfig:Diagram\\endcsname\{diagram\.pdf\}/,'case-folded figure maps to actual complete PDF filename');
 unlike($driver,qr/CommentOnlyMissing|EvenSlashCommentMissing/,'comment-only and even-backslash commented figures are not required inputs');
 like($driver,qr/pmfig:Diagram\\endcsname\{diagram\.pdf\}/,'escaped percent preserves active figure call after it');
@@ -78,8 +78,8 @@ is($inv->{attachments}[0]{sha256},sha256_hex("car.m from zebra\n"),'attachment i
 is_deeply([map { $_->{problem} } @{$inv->{inputs}}],[qw(001-Zebra 002-Alpha)],'ordering preserves IDs despite reverse creation order');
 for my $row (@{$inv->{inputs}}) {
   my ($filename) = $row->{source} =~ m{([^/]+)\z};
-  like($driver,qr/\\inputproblem\{[^}]*\}\{\Q$row->{problem}\E\}\{\Q$filename\E\}/,"driver consumes exact inventory primary filename for $row->{problem}");
-  if ($row->{solution}) { my ($solution)= $row->{solution}=~m{([^/]+)\z}; like($driver,qr/\\inputsolution\{[^}]*\}\{\Q$row->{problem}\E\}\{\Q$solution\E\}/,"driver consumes exact inventory solution filename for $row->{problem}") }
+  like($driver,qr/\\inputproblem\{[^}]*\}\{\Q$row->{problem}\E\}\{\Q$filename\E\}\{[^}]*\}/,"driver consumes exact inventory primary filename for $row->{problem}");
+  if ($row->{solution}) { my ($solution)= $row->{solution}=~m{([^/]+)\z}; like($driver,qr/\\inputsolution\{[^}]*\}\{\Q$row->{problem}\E\}\{\Q$solution\E\}\{[^}]*\}/,"driver consumes exact inventory solution filename for $row->{problem}") }
 }
 my $source_before_rejections=tree_digest($root);
 my $inside=File::Spec->catdir($root,'Problems','01-Topic','004-Direct');
