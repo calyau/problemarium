@@ -1,0 +1,21 @@
+{
+  "baseline": "4b51208eea7a47f1772775b5aab9b857270cac08",
+  "teaching_commit": "9bf7e13baa241b4285986c451e9d4c82296bf2eb",
+  "document_commit": "f213c60b304c3ef799f6cd1a566a82df3fa8996a",
+  "pass": true,
+  "exact_changed_paths": [
+    "Problems/10-Differential-Equations/001-diff-eq-1/diff-eq-1-solution.tex",
+    "docs/changes/2026-11-05-diffeq1-corrections.md"
+  ],
+  "unchanged_existing_payloads": 1914,
+  "source_after_sha256": "0ea60028d1592ca9e4f9d17cc1f14520e852bba627b0849e137606edf6ad9e7e",
+  "teaching_bytes_before_after": [
+    1420,
+    1425
+  ],
+  "crlf_count": 36,
+  "mode": "100755",
+  "all_staged_driver_inventory_download_asset_M_bytes_unchanged": true,
+  "preliminary_metadata_error": "Relayed full documentation SHA f213c6085e771e3b2a040239f249ee3263d6b59c was rejected by Git; actual f213c60 was resolved from Git and corrected. No source change occurred.",
+  "limits": "Source/addendum proof only; new main/root report/saved-product/final acceptance pending."
+}
