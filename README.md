@@ -8,7 +8,8 @@ The original directory structure and file contents have been retained.
 Version **1.0.0** preserves this legacy archive as a foundation for future work.
 The maintained root generators have since been rehabilitated to rebuild the
 main and staged books safely; historical generator variants remain preserved
-as archive material and are not supported build commands.
+as archive material and are not supported build commands. A downloadable binary
+CLI for maintaining and exploring the collection remains a separate future goal.
 
 ## Copyright and credits
 

@@ -23,9 +23,9 @@ sub _copy { my ($from,$to)=@_; _mkdir((File::Spec->splitpath($to))[1]); copy($fr
 sub _display { my ($s,$main)=@_; $s =~ s/^\d{2}-// if $main; $s =~ s/-/ /g; return $s }
 sub _idcheck { my ($names,$kind,$main)=@_; return unless $main; my %seen; for (@$names) { my $re=$kind eq 'topic' ? qr/^(\d{2})-/ : qr/^(\d{3})-/; _fail("malformed $kind identifier '$_' (expected numeric prefix and hyphen)") unless /$re/; my $id=$1; _fail("duplicate $kind identifier $id") if $seen{$id}++ } }
 sub _stem { my ($dir,$main)=@_; return $main ? substr($dir,4) : ($dir =~ /^\d/ ? substr($dir,4) : $dir) }
-sub _title { my ($path)=@_; open my $fh, '<:encoding(cp1252)', $path or _fail("cannot read title '$path': $!"); my $s=<$fh>; close $fh or _fail("cannot close title '$path': $!"); $s='' unless defined $s; $s =~ s/%//g; $s =~ s/^\s+|\s+$//g; return $s }
+sub _title { my ($path)=@_; open my $fh, '<:encoding(cp1252)', $path or _fail("cannot read title '$path': $!"); local $/; my $s=<$fh>; close $fh or _fail("cannot close title '$path': $!"); $s='' unless defined $s; ($s)=split /\r\n|\r|\n/,$s,2; $s =~ s/%//g; $s =~ s/^\s+|\s+$//g; return $s }
 sub _tex_uncomment {
- my ($s)=@_; my $out=''; my $slashes=0; my $comment=0;
+ my ($s)=@_; $s =~ s/\r\n?/\n/g; my $out=''; my $slashes=0; my $comment=0;
  for my $ch (split //,$s) {
   if ($ch eq "\n") { $out.=$ch; $comment=0; $slashes=0; next }
   if ($comment) { next }

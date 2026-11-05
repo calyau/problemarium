@@ -15,7 +15,9 @@ perl /path/to/problemarium/Archive.pl --output /path/to/new-main-build
 perl /path/to/problemarium/ArchiveNew.pl --output /path/to/new-staged-build
 ```
 
-Both commands require a previously nonexistent output path. Optional flags are
+Both commands require a previously nonexistent output path outside the selected
+source checkout; the builder refuses to write anywhere inside that source tree.
+Optional flags are
 `--source-root ROOT` (defaults to the wrapper's repository),
 `--pdflatex EXECUTABLE` (defaults to `pdflatex` on `PATH`), and
 `--generate-only` (write the driver, inventory and attachments without rendering

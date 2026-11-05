@@ -45,7 +45,14 @@ sub invoke {
   return $code == -1 ? 255 : $code >> 8;
 }
 
+sub tree_digest {
+  my ($dir)=@_; my @rows;
+  find({no_chdir=>1,wanted=>sub { return if $File::Find::name eq $dir; my $rel=File::Spec->abs2rel($File::Find::name,$dir); if (-f $File::Find::name) { open my $fh,'<:raw',$File::Find::name or die $!; local $/; push @rows,"$rel ".sha256_hex(<$fh>//'') } elsif (-d $File::Find::name) { push @rows,"$rel/" } }},$dir);
+  return join "\n",sort @rows;
+}
+my $source_before_positive=tree_digest($root);
 is(invoke('Archive.pl','--source-root',$root,'--output',$output,'--generate-only'),0,'generate-only public CLI accepts metacharacter source path');
+is(tree_digest($root),$source_before_positive,'positive generation preserves complete source paths and bytes');
 ok(-l File::Spec->catfile($output,'Problems'),'workspace links read-only source collection');
 my $driver = do { local $/; open my $fh,'<',File::Spec->catfile($output,'archive','Archive.tex') or die $!; <$fh> };
 like($driver,qr/\\inputproblem\{Zebra\xAE title\}\{001-Zebra\}\{zebra\}/,'primary input uses exact selected primary filename stem');
@@ -63,11 +70,6 @@ for my $row (@{$inv->{inputs}}) {
   my ($filename) = $row->{source} =~ m{([^/]+)\z}; $filename =~ s/\.tex\z//i;
   like($driver,qr/\\inputproblem\{[^}]*\}\{$row->{problem}\}\{$filename\}/,"driver consumes exact inventory primary stem for $row->{problem}");
 }
-sub tree_digest {
-  my ($dir)=@_; my @rows;
-  find({no_chdir=>1,wanted=>sub { return if $File::Find::name eq $dir; my $rel=File::Spec->abs2rel($File::Find::name,$dir); if (-f $File::Find::name) { open my $fh,'<:raw',$File::Find::name or die $!; local $/; push @rows,"$rel ".sha256_hex(<$fh>//'') } elsif (-d $File::Find::name) { push @rows,"$rel/" } }},$dir);
-  return join "\n",sort @rows;
-}
 my $source_before_rejections=tree_digest($root);
 my $inside=File::Spec->catdir($root,'Problems','01-Topic','004-Direct');
 is(invoke('Archive.pl','--source-root',$root,'--output',$inside,'--generate-only'),1,'direct output beneath source is rejected');
@@ -79,16 +81,32 @@ ok(!-e File::Spec->catdir($root,'Problems','01-Topic','005-Alias'),'symlink sour
 my $lexical_output=File::Spec->catdir($root,'Problems','01-Topic','..','01-Topic','006-Lexical');
 is(invoke('Archive.pl','--source-root',$root,'--output',$lexical_output,'--generate-only'),1,'lexical dot-dot output resolving inside source is rejected');
 ok(!-e File::Spec->catdir($root,'Problems','01-Topic','006-Lexical'),'lexical source output rejection creates no corpus path');
-is(tree_digest($root),$source_before_rejections,'source path and content snapshot is unchanged after containment rejections');
 my $alpha_tex=File::Spec->catfile($root,'Problems','01-Topic','002-Alpha','Alpha.tex');
 open my $af,'<:raw',$alpha_tex or die $!; my $alpha_original=do { local $/; <$af> }; close $af;
-open $af,'>>:raw',$alpha_tex or die $!; print {$af} "\n\\fig{ActiveMissingFigure}\n"; close $af;
-is(invoke('Archive.pl','--source-root',$root,'--output',File::Spec->catdir($tmp,'active missing figure'),'--generate-only'),1,'active missing figure still fails discovery');
-open $af,'>:raw',$alpha_tex or die $!; print {$af} $alpha_original; close $af;
-my $normalized_out=File::Spec->catdir($tmp,'not-created-parent','..','normalized outside');
-is(invoke('Archive.pl','--source-root',$root,'--output',$normalized_out,'--generate-only'),0,'normalized lexical outside path builds successfully');
-ok(-d File::Spec->catdir($tmp,'normalized outside'),'normalized outside output is published at resolved path');
-ok(!-e File::Spec->catdir($root,'not-created-parent'),'normalization creates no transient path beneath source');
+my $alpha_pdf=File::Spec->catfile($root,'Problems','01-Topic','002-Alpha','alphaDiagram.PDF');
+open $af,'>',$alpha_pdf or die $!; print {$af} 'pdf'; close $af;
+for my $ending ([LF=>"\n","\n","\n"],[CRLF=>"\r\n","\r\n","\r\n"],[CR=>"\r","\r","\r"],[Mixed=>"\r\n","\r","\r"]) {
+  my ($label,$title_nl,$comment_nl,$active_nl)=@$ending;
+  open $af,'>:raw',$alpha_tex or die $!;
+  print {$af} '% Alpha title'.$title_nl.'% \fig{CommentOnlyMissing}'.$comment_nl.'\\% \fig{AlphaDiagram}{width=1in}{fixture}'.$active_nl;
+  close $af;
+  my $line_output=File::Spec->catdir($tmp,"line-ending-$label");
+  is(invoke('Archive.pl','--source-root',$root,'--output',$line_output,'--generate-only'),0,"$label comments ignored and escaped-percent active figure accepted");
+  my $line_driver=do { local $/; open my $df,'<:raw',File::Spec->catfile($line_output,'archive','Archive.tex') or die $!; <$df> };
+  like($line_driver,qr/\\inputproblem\{Alpha title\}\{002-Alpha\}\{Alpha\}/,"$label title is exactly the first logical line");
+  like($line_driver,qr/pmfig:AlphaDiagram\\endcsname\{alphaDiagram\}/,"$label active figure maps to exact available alias");
+  open $af,'>:raw',$alpha_tex or die $!;
+  print {$af} '% Alpha title'.$title_nl.'% comment ends at this logical newline'.$comment_nl.'\\fig{ActiveMissingLineEnding}{}{}'.$active_nl;
+  close $af;
+  is(invoke('Archive.pl','--source-root',$root,'--output',File::Spec->catdir($tmp,"line-ending-missing-$label"),'--generate-only'),1,"$label active missing figure after comment fails");
+}
+open $af,'>:raw',$alpha_tex or die $!; print {$af} $alpha_original; close $af; unlink $alpha_pdf or die $!;
+is(tree_digest($root),$source_before_rejections,'source paths and bytes remain stable after the preserved-input cases and containment rejections');
+my $normalized_out=File::Spec->catdir($root,'not-created-parent','..','..','normalized-outside-iteration03');
+is(invoke('Archive.pl','--source-root',$root,'--output',$normalized_out,'--generate-only'),0,'normalized lexical path starting under source and resolving outside builds');
+ok(-d File::Spec->catdir($tmp,'normalized-outside-iteration03'),'normalized outside output is published at its resolved destination');
+ok(!-e File::Spec->catdir($root,'not-created-parent'),'normalized outside request creates no transient source path');
+is(tree_digest($root),$source_before_rejections,'complete source path and content snapshot remains unchanged after normalized outside generation');
 make_path(File::Spec->catdir($root,'Problems','01-Topic','003-Beta'));
 open $f,'>',File::Spec->catfile($root,'Problems','01-Topic','003-Beta','Beta.tex') or die $!; print {$f} '% Beta title\n'; close $f;
 my $after_add=File::Spec->catdir($tmp,'after append');
