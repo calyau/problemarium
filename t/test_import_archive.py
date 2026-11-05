@@ -4,6 +4,7 @@ import json
 import os
 from pathlib import Path
 import shutil
+import signal
 import stat
 import subprocess
 import sys
@@ -62,6 +63,31 @@ class ImportArchiveTests(unittest.TestCase):
             cmd.append("--verify-only")
         cmd.extend(["--source", str(source or self.source), "--destination", str(destination or self.destination)])
         return subprocess.run(cmd, env=self.env, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
+
+    def bounded_cli(self, *, verify=False, optimized=False, timeout=30):
+        cmd = [sys.executable]
+        if optimized:
+            cmd.append("-O")
+        cmd.append(str(SCRIPT))
+        if verify:
+            cmd.append("--verify-only")
+        cmd.extend(["--source", str(self.source), "--destination", str(self.destination)])
+        process = subprocess.Popen(cmd, env=self.env, stdout=subprocess.PIPE,
+                                   stderr=subprocess.PIPE, text=True, start_new_session=True)
+        try:
+            stdout, stderr = process.communicate(timeout=timeout)
+        except subprocess.TimeoutExpired:
+            if os.name == "posix":
+                try:
+                    os.killpg(process.pid, signal.SIGKILL)
+                except ProcessLookupError:
+                    pass
+            else:
+                process.kill()
+            stdout, stderr = process.communicate()
+            self.fail(f"public importer command exceeded {timeout}s and its process group was terminated; "
+                      f"stdout={stdout[-500:]!r}, stderr={stderr[-1000:]!r}")
+        return subprocess.CompletedProcess(cmd, process.returncode, stdout, stderr)
 
     def git(self, destination, *args):
         return subprocess.run(["git", *args], cwd=destination,
@@ -206,6 +232,99 @@ class ImportArchiveTests(unittest.TestCase):
             self.assertEqual(changed, {}, f"verification changed destination entries: {changed}")
             self.assertEqual(self.git(self.destination, "status", "--porcelain", "--untracked-files=all").stdout,
                              before_status)
+
+    def test_large_public_import_streams_blobs_and_verifies_read_only(self):
+        count = 1800
+        size = 4096
+        mtime_ns = 1_700_000_123_000_000_000
+        large_dir = self.source / "large"
+        large_dir.mkdir()
+        expected = {}
+        source_bytes = 0
+        payload_hashes = set()
+        for index in range(count):
+            payload = hashlib.sha256(f"Problemarium streaming fixture {index:04d}".encode()).digest() * 128
+            self.assertEqual(len(payload), size)
+            rel = f"large/{index:04d}.tex"
+            path = self.source / rel
+            path.write_bytes(payload)
+            path.chmod(0o644)
+            os.utime(path, ns=(mtime_ns, mtime_ns))
+            digest = hashlib.sha256(payload).hexdigest()
+            payload_hashes.add(digest)
+            blob_oid = hashlib.sha1(b"blob " + str(size).encode("ascii") + b"\0" + payload).hexdigest()
+            expected[rel] = (digest, blob_oid)
+            source_bytes += len(payload)
+        self.assertEqual(count, len(expected))
+        self.assertEqual(count, len(payload_hashes), "all generated 4 KiB payloads must be distinct")
+        self.assertEqual(source_bytes, count * size)
+
+        source_before = self.snapshot(self.source)
+        imported = self.bounded_cli(timeout=30)
+        self.assertEqual(imported.returncode, 0, imported.stderr)
+        import_result = json.loads(imported.stdout)
+        self.assertEqual(import_result["verified"]["files"], count)
+        self.assertEqual(import_result["verified"]["bytes"], source_bytes)
+        self.assertEqual(import_result["verified"]["committed_blobs"], count)
+        manifest = json.loads((self.destination / "docs/provenance/archive-manifest.json").read_text())
+        self.assertEqual(manifest["file_count"], count)
+        self.assertEqual(manifest["total_bytes"], source_bytes)
+        self.assertEqual(manifest["historical_commit_count"], 1)
+        self.assertTrue(all(entry["mtime_ns"] == mtime_ns for entry in manifest["files"]))
+        self.assertEqual(self.snapshot(self.source), source_before)
+
+        tree = self.git(self.destination, "ls-tree", "-r", "-z", "HEAD").stdout
+        records = self.records(tree)
+        metadata = {b".gitattributes", b"README.md", b"docs/provenance/archive-manifest.json",
+                    b"docs/provenance/import_archive.py", b"docs/provenance/IMPORT.md"}
+        self.assertEqual(set(records), {os.fsencode(rel) for rel in expected} | metadata)
+        self.assertEqual(sum(1 for raw in records if raw.endswith(b".tex")), count)
+        self.assertEqual(sum(len(self.source.joinpath(os.fsdecode(raw)).read_bytes())
+                             for raw in records if raw.endswith(b".tex")), source_bytes)
+        for rel, (expected_sha256, expected_oid) in expected.items():
+            raw = os.fsencode(rel)
+            mode, kind, oid = records[raw]
+            self.assertEqual((mode, kind), (b"100644", b"blob"), rel)
+            self.assertEqual(oid.decode("ascii"), expected_oid, rel)
+            source_file, copied_file = self.source / rel, self.destination / rel
+            self.assertEqual(hashlib.sha256(source_file.read_bytes()).hexdigest(), expected_sha256, rel)
+            self.assertEqual(hashlib.sha256(copied_file.read_bytes()).hexdigest(), expected_sha256, rel)
+            self.assertEqual(stat.S_IMODE(copied_file.stat().st_mode), 0o644, rel)
+            self.assertEqual(copied_file.stat().st_mtime_ns, mtime_ns, rel)
+
+        before_source = self.snapshot(self.source)
+        before_destination = self.snapshot(self.destination)
+        before_status = self.git(self.destination, "status", "--porcelain", "--untracked-files=all").stdout
+        for optimized in (False, True):
+            verified = self.bounded_cli(verify=True, optimized=optimized, timeout=30)
+            self.assertEqual(verified.returncode, 0, verified.stderr)
+            verified_result = json.loads(verified.stdout)["verified"]
+            self.assertEqual(verified_result["files"], count)
+            self.assertEqual(verified_result["bytes"], source_bytes)
+            self.assertEqual(verified_result["committed_blobs"], count)
+            self.assertEqual(self.snapshot(self.source), before_source)
+            self.assertEqual(self.snapshot(self.destination), before_destination)
+            self.assertEqual(self.git(self.destination, "status", "--porcelain", "--untracked-files=all").stdout,
+                             before_status)
+
+        tampered = self.destination / "large/0000.tex"
+        original_payload = hashlib.sha256(b"Problemarium streaming fixture 0000").digest() * 128
+        tampered.write_bytes(b"X" * size)
+        os.utime(tampered, ns=(mtime_ns, mtime_ns))
+        self.git(self.destination, "add", "--", "large/0000.tex")
+        self.git(self.destination, "commit", "-m", "tamper large streaming verifier fixture")
+        tampered.write_bytes(original_payload)
+        os.chmod(tampered, 0o644)
+        os.utime(tampered, ns=(mtime_ns, mtime_ns))
+        before_rejected_source = self.snapshot(self.source)
+        before_rejected_destination = self.snapshot(self.destination)
+        for optimized in (False, True):
+            rejected = self.bounded_cli(verify=True, optimized=optimized, timeout=30)
+            self.assertNotEqual(rejected.returncode, 0, rejected.stdout)
+            self.assertIn("committed blob SHA-256 mismatch for 'large/0000.tex'", rejected.stderr)
+            self.assertNotIn('"verified"', rejected.stdout)
+            self.assertEqual(self.snapshot(self.source), before_rejected_source)
+            self.assertEqual(self.snapshot(self.destination), before_rejected_destination)
 
     def fail_both_modes(self, reason):
         outcomes = []

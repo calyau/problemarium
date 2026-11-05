@@ -376,8 +376,6 @@ def verify_manifest(source: Path, destination: Path, env: dict[str, str]
             fail(f"Git tree repeats path: {rel!r}")
         git_entries[rel] = (mode.decode("ascii"), oid.decode("ascii"))
     cat_data: dict[str, bytes] = {}
-    requests = "".join(git_entries[rel][1] + "\n" for rel in expected_by_path
-                       if rel in git_entries).encode("ascii")
     missing_git = sorted(set(expected_by_path) - set(git_entries))
     if missing_git:
         fail(f"committed Git tree is missing archive path: {missing_git[0]!r}")
@@ -400,39 +398,66 @@ def verify_manifest(source: Path, destination: Path, env: dict[str, str]
             process.kill()
             process.wait()
             fail("git cat-file --batch did not provide its required input/output streams")
-        try:
-            written = process.stdin.write(requests)
-            process.stdin.close()
-        except OSError as exc:
-            process.kill()
-            process.wait()
-            fail(f"cannot send blob requests to git cat-file --batch: {exc}")
-        if written != len(requests):
-            process.kill()
-            process.wait()
-            fail(f"git cat-file --batch accepted {written} of {len(requests)} request bytes")
-        for rel in expected_by_path:
-            header = process.stdout.readline()
-            parts = header.rstrip(b"\n").split(b" ")
-            if len(parts) != 3 or parts[1] != b"blob":
-                process.kill()
-                process.wait()
-                fail(f"git cat-file returned invalid blob header for {rel!r}: {header!r}")
+
+        def abort_cat_file(message: str) -> None:
             try:
-                size = int(parts[2])
-            except ValueError:
-                process.kill()
+                if process.poll() is None:
+                    process.kill()
+            except OSError:
+                pass
+            for stream in (process.stdin, process.stdout):
+                try:
+                    if stream is not None:
+                        stream.close()
+                except OSError:
+                    pass
+            try:
                 process.wait()
-                fail(f"git cat-file returned invalid blob size for {rel!r}")
-            data = process.stdout.read(size)
-            separator = process.stdout.read(1)
+            except OSError as exc:
+                message += f"; cannot wait for git cat-file: {exc}"
+            stderr_file.seek(0)
+            stderr = stderr_file.read().decode("utf-8", "backslashreplace").strip()
+            if stderr:
+                message += f"; git cat-file stderr: {stderr}"
+            fail(message)
+
+        for rel, entry in expected_by_path.items():
+            oid = git_entries[rel][1].encode("ascii")
+            request = oid + b"\n"
+            try:
+                written = process.stdin.write(request)
+                if written != len(request):
+                    abort_cat_file(
+                        f"git cat-file --batch accepted {written} of {len(request)} request bytes for {rel!r}")
+                process.stdin.flush()
+                header = process.stdout.readline()
+            except (OSError, ValueError) as exc:
+                abort_cat_file(f"git cat-file request/read failed for {rel!r}: {exc}")
+            if not header.endswith(b"\n"):
+                abort_cat_file(f"git cat-file returned an incomplete blob header for {rel!r}: {header!r}")
+            parts = header[:-1].split(b" ")
+            if len(parts) != 3 or parts[0] != oid or parts[1] != b"blob":
+                abort_cat_file(f"git cat-file returned invalid blob header for {rel!r}: {header!r}")
+            if re.fullmatch(rb"[0-9]+", parts[2]) is None:
+                abort_cat_file(f"git cat-file returned invalid blob size for {rel!r}: {parts[2]!r}")
+            size = int(parts[2])
+            if size != entry["size"]:
+                abort_cat_file(
+                    f"git cat-file blob size mismatch for {rel!r}: expected {entry['size']}, got {size}")
+            try:
+                data = process.stdout.read(size)
+                separator = process.stdout.read(1)
+            except (OSError, ValueError) as exc:
+                abort_cat_file(f"git cat-file blob read failed for {rel!r}: {exc}")
             if len(data) != size or separator != b"\n":
-                process.kill()
-                process.wait()
-                fail(f"git cat-file framing failure for {rel!r}")
+                abort_cat_file(f"git cat-file framing failure for {rel!r}")
             cat_data[rel] = data
-        trailing = process.stdout.read()
-        exit_code = process.wait()
+        try:
+            process.stdin.close()
+            trailing = process.stdout.read()
+            exit_code = process.wait()
+        except (OSError, ValueError) as exc:
+            abort_cat_file(f"git cat-file completion failed: {exc}")
         stderr_file.seek(0)
         stderr = stderr_file.read().decode("utf-8", "backslashreplace").strip()
     if exit_code != 0 or trailing:

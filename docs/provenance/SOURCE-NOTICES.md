@@ -6,7 +6,7 @@ review.
 
 ## Separate notices and confirmed credits
 
-The repository's current [MIT License](../../LICENSE) applies as its recorded
+The repository's current [MIT License](../../LICENSE) is its recorded
 software-license statement. The original Rainer Hillebrand notice remains in
 both `replace.pl` and `larryreplace.pl`, and is retained in their shared
 implementation derivative. Its text includes a public-domain statement and
