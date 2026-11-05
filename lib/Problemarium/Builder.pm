@@ -102,7 +102,6 @@ sub _publish_geometry {
  my ($book)=@_; my $raw=File::Spec->catfile($book,'figure-geometry.raw'); return unless -e $raw;
  my $text=_slurp($raw); my @rows;
  for my $line (split /\n/,$text) { next unless $line =~ /^PMFIG\|/; $line =~ s/\r\z//; my @f=split /\|/,$line,-1; _fail("malformed figure geometry record in '$raw'") unless @f==17 && $f[0] eq 'PMFIG' && $f[16] eq 'END'; push @rows,\@f }
- _fail("figure geometry file '$raw' contains no figure records") unless @rows;
  my $tsv=join("\t",qw(scope token actual_filename original_width original_totalheight render_width render_totalheight linewidth heightlimit scaled original_image_totalheight render_image_totalheight caption_totalheight original_depth render_depth))."\n";
  for my $r (@rows) { $tsv.=join("\t",@$r[1..15])."\n" }
  _write(File::Spec->catfile($book,'figure-geometry.tsv'),$tsv);

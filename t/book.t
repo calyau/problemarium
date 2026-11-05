@@ -86,6 +86,13 @@ is(sha256_hex(do { local $/; open my $af,'<:raw',$download or die $!; <$af> }),$
 my $aux=do { local $/; open my $fh,'<:raw',File::Spec->catfile($output,'archive','Archive.aux') or die $!; <$fh> };
 like($aux,qr/\\newlabel\{prob:Third title\}/,'unique problem alias is a real global TeX label');
 like($aux,qr/\\newlabel\{prob:Third title Solution\}/,'unique solution alias is a real global TeX label');
+sub label_location {
+  my ($text,$key)=@_; my ($line)=$text =~ /^\\newlabel\{\Q$key\E\}(.*)$/m; return unless defined $line;
+  my ($number,$page,$anchor)=$line =~ /^\{\{([^}]*)\}\{([^}]*)\}\{[^}]*\}\{([^}]*)\}/;
+  return unless defined $anchor; return [$number,$page,$anchor];
+}
+is_deeply(label_location($aux,'prob:Third title'),label_location($aux,'prob:id:Problems/01-Topic/003-Absent/P'),'direct legacy problem alias shares its stable heading destination');
+is_deeply(label_location($aux,'prob:Third title Solution'),label_location($aux,'prob:id:Problems/01-Topic/003-Absent/S'),'direct unavailable-solution alias shares its stable heading destination');
 for my $id (qw(001-First 002-Second 003-Absent)) {
   like($aux,qr/\\newlabel\{prob:id:Problems\/01-Topic\/\Q$id\E\/P\}/,"stable P anchor exists for $id");
   like($aux,qr/\\newlabel\{prob:id:Problems\/01-Topic\/\Q$id\E\/S\}/,"stable S anchor exists for $id");
@@ -139,5 +146,22 @@ write_file($first,$before."\\ref{missing-ordinary-label}\n");
 my $undefined_out=File::Spec->catdir($tmp,'undefined ordinary reference output');
 is(invoke('Archive.pl','--source-root',$root,'--output',$undefined_out),1,'ordinary undefined ref after three TeX passes fails publication');
 ok(!-e $undefined_out,'final-pass reference diagnostic publishes no PDF workspace');
+
+my $no_fig_root=File::Spec->catdir($tmp,'figureless source');
+my $no_fig_problem=File::Spec->catdir($no_fig_root,'Problems','01-Text','001-Text');
+make_path(File::Spec->catdir($no_fig_root,'archive'),$no_fig_problem);
+for my $name ('ArchiveHeader.tex','nosolution.tex') {
+  ok(copy(File::Spec->catfile($repo,'archive',$name),File::Spec->catfile($no_fig_root,'archive',$name)),"copy $name for figureless build");
+}
+my $text_only=File::Spec->catfile($no_fig_problem,'Text.tex');
+write_file($text_only,"% Text only\nA valid problem without any figures.\n");
+my $source_before=sha256_hex(do { local $/; open my $fh,'<:raw',$text_only or die $!; <$fh> });
+my $no_fig_out=File::Spec->catdir($tmp,'figureless output');
+is(invoke('Archive.pl','--source-root',$no_fig_root,'--output',$no_fig_out),0,'public builder publishes a valid figureless book');
+ok(-s File::Spec->catfile($no_fig_out,'archive','Archive.pdf'),'figureless build produces its PDF');
+my $empty_geometry=do { local $/; open my $fh,'<:raw',File::Spec->catfile($no_fig_out,'archive','figure-geometry.tsv') or die $!; <$fh> };
+my $geometry_header=join("\t",qw(scope token actual_filename original_width original_totalheight render_width render_totalheight linewidth heightlimit scaled original_image_totalheight render_image_totalheight caption_totalheight original_depth render_depth))."\n";
+is($empty_geometry,$geometry_header,'figureless geometry TSV contains the exact header and zero data rows');
+is(sha256_hex(do { local $/; open my $fh,'<:raw',$text_only or die $!; <$fh> }),$source_before,'figureless public build leaves its selected source bytes unchanged');
 
 done_testing();
