@@ -23,13 +23,13 @@ c1=x(1)
 c2=x(2)
 y=c1*exp(-sigma*t).*cos(wd*t)+c2*exp(-sigma*t).*sin(wd*t);
 plot(t,y)
-title('d^2y/dt^2+10dy/dt+1000y=0 with dy/dt(0.1 s)=0 m/s and y(0.1 s)= -3 m')
+title('d^2y/dt^2+10dy/dt+10000y=0 with dy/dt(0.1 s)=0 m/s and y(0.1 s)= -3 m')
 xlabel('time (s)')
 ylabel('position (m)')
 figure(2)
 t=[.1:.001:1];
 y=c1*exp(-sigma*t).*cos(wd*t)+c2*exp(-sigma*t).*sin(wd*t);
 plot(t,y)
-title('d^2y/dt^2+10dy/dt+1000y=0 with dy/dt(0.1 s)=0 m/s and y(0.1 s)= -3 m')
+title('d^2y/dt^2+10dy/dt+10000y=0 with dy/dt(0.1 s)=0 m/s and y(0.1 s)= -3 m')
 xlabel('time (s)')
 ylabel('position (m)')

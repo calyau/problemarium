@@ -7,7 +7,7 @@ t=[-.05:.001:.05];
 y=exp(-100*t)+101*t.*exp(-100*t);
 subplot(3,1,1)
 plot(t,y)
-title('d^2y/dt^2+200dy/dt+1000y=0 with dy/dt(0 s)=1 m/s and y(0 s)= 1 m')
+title('d^2y/dt^2+200dy/dt+10000y=0 with dy/dt(0 s)=1 m/s and y(0 s)= 1 m')
 xlabel('time (s)')
 ylabel('position (m)')
 t=[0:.001:.1];
