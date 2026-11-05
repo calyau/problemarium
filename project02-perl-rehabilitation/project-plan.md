@@ -3,7 +3,7 @@
 project: project02-perl-rehabilitation
 status: active
 created: 2026-11-04
-plan-version: 1.14
+plan-version: 1.15
 owner: Duncan McGreggor
 content-owner: David Trumper
 source-baseline: 24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0
@@ -360,7 +360,7 @@ These are source-grounded candidate identities, not David's confirmation or proo
 PUB-001's remaining source evidence is similarly concrete. Both replacement tools retain Rainer Hillebrand's original notice at lines8–17, which combines a public-domain statement with separately stated commercial-use, resale and derivative-source conditions. Preserve that notice; the repository MIT file is not evidence that the separate conditions vanished. Historical Sheet1 labels include From Crandall, Marty2.003/F03/spring04 and Ogata Problems. Those labels establish source-register provenance, not a complete ownership/permission determination. The proposed technical treatment is a source-notice record retaining exact witness paths, these historical labels and the scope limits, with third-party notices kept separate from the repository's software-license statement. On2026-11-04 Duncan explicitly selected “Document notices; defer clarification”. PUB-001 is deferred for remaining applicability/acknowledgement decisions, owner David via Duncan, re-entry on owner-supplied clarification. The source-notice documentation itself remains a required open deliverable (P2-11), with original Rainer notices retained and Crandall/Marty/Ogata labels separately documented; deferral does not omit that work. No legal conclusion or external message is being made.
  Software syntax and interface corrections may continue without changing these mathematical statements. This proposal does not certify the rest of the mathematics.
 
-## Newly held content proposal — Differential Equations 1 (P2-12)
+## Preserved originally held proposal — Differential Equations 1 (P2-12)
 
 Prepared 2026-11-05 from immutable accepted Arc1 source `b4cb930cf5adc44502db263fc4a874da07f08ec9`, following root's concrete link-witness inspection. **Proposed only; not authorized or applied.** This is separate from the already-approved six-canonical-file editorial slice and does not amend its issued source allowlist. Duncan coordinates the content disposition; hold these two exact spans pending his explicit answer, while unaffected software work continues.
 
@@ -386,7 +386,7 @@ CDC read the complete statement, solution and actual script and confirmed the mi
 
 ## New explicit P2-12 authorization
 
-On2026-11-05 Duncan explicitly authorized the two exact DiffEq1 spans above, as relayed by root (async response call6be670…); this supersedes the P2-12hold only for those two edits. They are authorized, not yet applied/accepted. Supplemental arc04-authorized-diffeq1-followup owns exact source/addendum/mainPDF propagation and fresh/root verification; original three accepted arcs and six-file report remain at their actual pins. P2-DODOperator and original PUB/P2-05deferrals remain unchanged. No model/script/plot or other content edit is authorized.
+On2026-11-05 Duncan explicitly authorized the two exact DiffEq1 spans above, as relayed by root (async response call6be670…); this supersedes the P2-12hold only for those two edits. They are now applied and independently accepted in supplemental Arc4 at final source b6ee9d2cae3c3cd5046fa07e198b23b5c29a051a (teaching 9bf7e13, productionf213c60, checked main producte91cebd). The preserved proposal records its earlier held state; it is not a current authorization hold. Supplemental arc04-authorized-diffeq1-followup owns exact source/addendum/mainPDF propagation and fresh/root verification; original three accepted arcs and six-file report remain at their actual pins. P2-DODOperator and original PUB/P2-05deferrals remain unchanged. No model/script/plot or other content edit is authorized.
 
 ## Version history
 
@@ -424,3 +424,5 @@ On2026-11-05 Duncan explicitly authorized the two exact DiffEq1 spans above, as 
 - 2026-11-05 — Plan1.13: Arc3sixchild/threearc and final composed engineering capability independently accepted4b51208; exact five-path retirement, actual post-removal Mac/strictLinux source/consumer proof, all46accepted products retained. Source1915payloads and55fileofflinebundle verified. Project ledger34done/2open/2explicitdeferrals; P2-DODOperator acceptance andP2-12OPEN/HELD remain, PUB/P2-05deferred. All unblocked engineering work complete; no push/tag/mainmerge/publication or content decision inferred.
 
 - 2026-11-05 — Plan1.14: record Duncan explicit P2-12two-span authorization; open bounded supplemental arc4 at4b, exact three source paths, separate canonical addendum/root companion and checked main-only propagation. P2-12remains open until actual acceptance; prior records/products preserved.
+
+- 2026-11-05 — Plan1.15: supplemental Arc4 all six child and three arc criteria independently accepted at b6ee9d2; exact two teaching spans and separate canonical record, real Mac/freshLinux main-only propagation, root 683-page / 40-download QA, checked saved main and separate two-page / seven-member / 56-file companions accepted. All 38 project rows reconciled: 35 done / 1 open / 2 explicit deferrals. P2-12 done; only P2-DOD Operator open; PUB/P2-05 remain deferred. Original reports/bundles/three-arc history and main/tag preserved; no publication authority inferred.

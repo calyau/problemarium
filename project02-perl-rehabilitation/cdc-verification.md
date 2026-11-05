@@ -1,3 +1,64 @@
+# Supplemental P2-12 final independent engineering acceptance — current
+
+**PASS at clean `b6ee9d2cae3c3cd5046fa07e198b23b5c29a051a` — the authorized P2-12 followup, actual updated main and separate final sharing artifacts are accepted.** Same user-approved independent CDC `/root/project02_arc01_review`, OpenAI gpt-6.1-sol/high, 2026-11-05. This supplemental result preserves the original three-arc4b acceptance verbatim below. It updates P2-12's disposition after Duncan's explicit later authorization and actual verification; it does not infer Operator acceptance.
+
+[Final six-row child verification](arc04-authorized-diffeq1-followup/slice01-two-span-correction/fresh-cdc-verification.md) and [three-row Arc4 verification](arc04-authorized-diffeq1-followup/cdc-verification.md) pass. Independently checked final source1916payloads/modes/three-pathdelta/1913retainedbaseline, exact teaching9bf two spans, corrected canonicalb6ee, exact e91 saved main, own strict indexed patch and final2page/7member companion. One actual own strict Linux main-only build atf213 and independent CC Mac-output review both pass683pages; only427changes, all reference/action/geometry/state/40download invariants persist. Root actual all683pixel comparison/affected-page viewing/40UI downloads remain attributed to root. Original staged545 product and unrelated executable/model/test inputs are unchanged, carrying previous234/154/numerical evidence by exact identity.
+
+The delivered main SHA256 is1d7046fd7c9c3a7f241cb2588c72bd8acf157285440b8db1321e7fa9f38fc7af; staged remains8ceae940854d75f45f90a8921d6287cf57ab15d7477bb6c998c47c467f0f66a7. Separate final56file bookZIPb74dd893233d2c38feb876d8394308f33ba3326fccda625bd60685711bba338d,2page addendum34b344a9d08b47750e9b7ac57dadeddffd225fea0d3a973c1eece1502ee7dc08 and7member editableZIP9113849986cb240564b7a25ab5b3d82bb50ecb4268bfadbc3d9f2268891f12c0 pass actual fidelity/visual/member/hash checks. Original5page report/8memberZIP/55filebookZIP are retained unchanged. Full final closing and retrospective records were read, including honest doer-attested chronology limits. [Complete record hashes and independent38row dataset](arc04-authorized-diffeq1-followup/slice01-two-span-correction/artifacts/fresh-review/final-delivery-closure-binding.json).
+
+## Current complete 38-row reconciliation
+
+These are independent acceptance dispositions; the observed source ledger is separately captured in evidence and is left for owningCDC to update. All prior accepted rows retain their actual attributed evidence and applicability; only P2-12 changes from open to eligible done.
+
+| ID | Independent final disposition |
+|---|---|
+| PERL-001 | done |
+| PERL-002 | done |
+| PERL-003 | done |
+| PERL-004 | done |
+| PERL-005 | done |
+| PERL-006 | done |
+| TEX-001 | done |
+| TEX-002 | done |
+| TEX-003 | done |
+| TEX-004 | done |
+| TEX-005 | done |
+| TEX-006 | done |
+| TEX-007 | done |
+| TEX-008 | done |
+| MATLAB-001 | done |
+| MATLAB-002 | done |
+| MATLAB-003 | done |
+| MATLAB-004 | done |
+| PY-001 | done |
+| PY-002 | done |
+| BAT-001 | done |
+| PUB-001 | deferred |
+| P2-01 | done |
+| P2-02 | done |
+| P2-03 | done |
+| P2-04 | done |
+| P2-05 | deferred |
+| P2-06 | done |
+| P2-07 | done |
+| P2-A1 | done |
+| P2-A2 | done |
+| P2-A3 | done |
+| P2-DOD | open |
+| P2-08 | done |
+| P2-09 | done |
+| P2-10 | done |
+| P2-11 | done |
+| P2-12 | done |
+
+**35done/1open/2explicitdeferrals.** P2-DOD remains open for Duncan's Operator acceptance of the concrete final handoff. PUB-001 andP2-05 retain David-via-Duncan owner/reentry dispositions, not fixes or new licensing conclusions. No nativeMATLAB/Simulink, complete mathematics or universal local-reader support claim. Existing absent answers/placeholders, inherited typography/scans/fonts, numerical/error/parser/bbox limits remain. David is teaching author; Duncan authorized maintenance; no personal David execution/review inferred.
+
+Source/container ownership is returned to owningCDC/root at cleanb6ee; no further runtime/source work pending. No ledgers, source or root outputs were edited by this final review, and no release/mainmerge/tag/push/publication occurred. Engineering handoff is ready; final Operator authority remains separate.
+
+---
+
+## Preserved original three-arc engineering verification at4b
+
 # Project2 independent engineering verification
 
 **PASS — composed engineering capability and concrete handoff are ready at clean `4b51208eea7a47f1772775b5aab9b857270cac08`. Final Operator acceptance is not granted by this review.** Reviewer `/root/project02_arc01_review`, explicitly user-approved OpenAI gpt-6.1-sol/high. All three arcs have actual independent execution/review evidence; Arc3six-child/three-arc gates pass. P2-DODremainsOPEN pending Operator acceptance; P2-12remainsOPEN/HELD, and PUB/P2-05remain explicit deferrals. This is not a release/mainmerge/publication verdict.

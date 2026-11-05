@@ -1,0 +1,25 @@
+{
+  "project02-perl-rehabilitation/ledger.md": {
+    "rows": 38,
+    "statuses": {
+      "done": 35,
+      "open": 1,
+      "deferred": 2
+    },
+    "criteria_verify_significance_origin_preserved": true
+  },
+  "project02-perl-rehabilitation/arc04-authorized-diffeq1-followup/ledger.md": {
+    "rows": 3,
+    "statuses": {
+      "done": 3
+    },
+    "criteria_verify_significance_origin_preserved": true
+  },
+  "project02-perl-rehabilitation/arc04-authorized-diffeq1-followup/slice01-two-span-correction/ledger.md": {
+    "rows": 6,
+    "statuses": {
+      "done": 6
+    },
+    "criteria_verify_significance_origin_preserved": true
+  }
+}

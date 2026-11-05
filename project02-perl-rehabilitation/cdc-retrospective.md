@@ -1,3 +1,11 @@
+# Final retrospective closure — supplemental authorized followup
+
+The actual final independent review accepts source b6ee9d2, all six child and three arc criteria, the complete corrected-main/companion/bundle handoff and all required retrospective/closing records. The final ledger reconciliation is 35 done / one Operator-open / two explicit deferrals. No source/runtime action remains. P2-DOD Operator authority and David-owned historical/source-term clarification remain distinct from implementation acceptance; no release/publication action is inferred.
+
+The phased observations below were read before that final verdict and retain earlier readiness/pending language as chronological context. The original pre-seal records remain recoverable at planning3c4ee299; this paragraph records the actual final closure rather than inventing earlier acceptance.
+
+---
+
 # Supplemental followup retrospective — current phase
 
 Duncan's later explicit two-span authorization is carried in supplemental Arc4, preserving the original accepted engineering outcome below. Exact byte-preserving teaching and main-only propagation pass actual Mac/Linux and root visual/configured-reader gates, with all unrelated executable/script/staged/download identities retained. A separate canonical addendum and separate polished sharing artifacts preserve the earlier six-file report. Final source/copy/root companion access facts are now recorded in the supplemental arc close; fresh final composition remains a separate gate, and P2-DODOperator and the two explicit David clarifications remain separate.

@@ -1,3 +1,15 @@
+# Supplemental Arc4 — independently accepted engineering close
+
+**Accepted at clean source `b6ee9d2cae3c3cd5046fa07e198b23b5c29a051a`, 2026-11-05.** The approved fresh Sol High CDC independently accepts all six child and three arc rows, the exact source/main product, separate two-page addendum and seven-member editable package, strict teaching patch, and final 56-file book bundle. [Final independent arc verdict](cdc-verification.md), [complete child verdict](slice01-two-span-correction/fresh-cdc-verification.md).
+
+Owning ledgers are reconciled to actual acceptance: project 35 done / one open / two explicitly deferred among 38 rows. P2-12 is done. P2-DOD alone remains open for Duncan's final Operator acceptance; PUB/P2-05 retain David-via-Duncan owner/reentry deferrals, not fixes. No source/runtime operation remains, and no push/tag/merge/release/publication is inferred. Actual final source and all sharing-artifact identities below remain unchanged by this planning closure.
+
+The complete owning pre-seal close below was independently read at planning3c4ee299 before the final verdict. Its pending/proposed language is historical, superseded by the actual acceptance above; its commands, provenance and access facts remain useful.
+
+---
+
+## Preserved owning pre-seal close
+
 # Supplemental Arc4 engineering close proposal
 
 **Engineering close proposed at clean b6ee9d2cae3c3cd5046fa07e198b23b5c29a051a: actual source/main and separate root final companions/bundle are ready; final fresh composition acceptance remains pending.** Same approved CDC Sol High/CC Luna High. All previous three-arc records and delivered artifacts remain historically accepted and preserved.

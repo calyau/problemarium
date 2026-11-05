@@ -1,0 +1,379 @@
+{
+  "status": "PASS final complete companion/bundle and current-record binding",
+  "reviewer": "/root/project02_arc01_review, OpenAI gpt-6.1-sol/high, independent CDC",
+  "source_pin": "b6ee9d2cae3c3cd5046fa07e198b23b5c29a051a",
+  "final_handoff_sha256": "74bb6088bbfc9b9ac74f73c291b6623a1071bfe13bc1230407d3fc30791ee5f7",
+  "final_files_rehashed": 10,
+  "actual_proofs_rehashed": 5,
+  "book_zip_sha256": "b74dd893233d2c38feb876d8394308f33ba3326fccda625bd60685711bba338d",
+  "book_zip_bytes": 12035560,
+  "book_zip_members": 56,
+  "manifest_entries_checked": 55,
+  "source_identical_members": 52,
+  "all56own_and_root_Unicode_space_extracted_bytes_match": true,
+  "own_extraction": "/private/tmp/problemarium independent final \u0394 bundle with spaces j33rfjlf",
+  "active_payloads_checked": 42,
+  "canonical_downloads": 40,
+  "offline_links_checked": [
+    [
+      "CREDITS.md",
+      ".mailmap",
+      ".mailmap"
+    ],
+    [
+      "CREDITS.md",
+      "docs/provenance/CONTRIBUTORS.md",
+      "docs/provenance/CONTRIBUTORS.md"
+    ],
+    [
+      "docs/provenance/SOURCE-NOTICES.md",
+      "../../LICENSE",
+      "LICENSE"
+    ]
+  ],
+  "prior55file_bundle_unchanged": true,
+  "completed_records": {
+    "arc04-authorized-diffeq1-followup/slice01-two-span-correction/closing-report.md": {
+      "sha256": "2034610d698a27dc838686cb429e987a68844807626438f4938642f096f7b408",
+      "bytes": 4496,
+      "lines": 28,
+      "read_complete": true
+    },
+    "arc04-authorized-diffeq1-followup/slice01-two-span-correction/artifacts/cc-execution.md": {
+      "sha256": "21d39a2386e0c5379ce61a000ffabb7494b7475e58fa6c2d5877f924beeb7d3e",
+      "bytes": 33617,
+      "lines": 133,
+      "read_complete": true
+    },
+    "arc04-authorized-diffeq1-followup/slice01-two-span-correction/cdc-owning-verification.md": {
+      "sha256": "ef6a2399e135a240810e24db702b00dfd5287fff7637dd9d74f441432a151e14",
+      "bytes": 8386,
+      "lines": 31,
+      "read_complete": true
+    },
+    "arc04-authorized-diffeq1-followup/slice01-two-span-correction/cdc-retrospective.md": {
+      "sha256": "9afbbe245c83fd5fecd8cd52f131124e678810d9b5a07b248131e5b6dae3741a",
+      "bytes": 3919,
+      "lines": 19,
+      "read_complete": true
+    },
+    "arc04-authorized-diffeq1-followup/closing-report.md": {
+      "sha256": "318fe930500cc05aaf606eb33676c271adaaa06174f39ed69fb67ddda8abbfce",
+      "bytes": 5933,
+      "lines": 27,
+      "read_complete": true
+    },
+    "arc04-authorized-diffeq1-followup/cdc-retrospective.md": {
+      "sha256": "ba0160f31c7c0e397b3bbe16978676aee924ab13a3fbe82fb5b012354e8f4036",
+      "bytes": 2014,
+      "lines": 11,
+      "read_complete": true
+    },
+    "closing-report.md": {
+      "sha256": "9b174e6a51241adf1637f7f2237594abf91ea8305bbff7c2bdcd3f62d181e199",
+      "bytes": 6982,
+      "lines": 35,
+      "read_complete": true
+    },
+    "cdc-retrospective.md": {
+      "sha256": "632bd54e9504a7cc48c94dd51ea872599430cc5eda581dd6e14a57f94d2781c7",
+      "bytes": 4931,
+      "lines": 23,
+      "read_complete": true
+    },
+    "ledger.md": {
+      "sha256": "bec1bc7d1d0b8c64a8b3c9d8924451cc37a5bd7b034cb20c03a5649908364144",
+      "bytes": 21760,
+      "lines": 53,
+      "read_complete": true
+    },
+    "arc04-authorized-diffeq1-followup/ledger.md": {
+      "sha256": "a5acd046e0b63b6c86300cae69619a5915074f8f4023ea50c875e1fdaf684957",
+      "bytes": 824,
+      "lines": 7,
+      "read_complete": true
+    },
+    "arc04-authorized-diffeq1-followup/slice01-two-span-correction/ledger.md": {
+      "sha256": "66bcbf2c450392fb0a14eef095a7b3c254c2e207c7302cf235b2804026292b50",
+      "bytes": 1422,
+      "lines": 10,
+      "read_complete": true
+    }
+  },
+  "project_rows": [
+    {
+      "id": "PERL-001",
+      "criterion": "All eight Perl files parse on selected current stable Perl; maintained generators complete the documented build.",
+      "observed_ledger_status": "done",
+      "independent_disposition": "done",
+      "basis": "prior independently accepted evidence retained by exact source-input identity; explicit original authority limits retained"
+    },
+    {
+      "id": "PERL-002",
+      "criterion": "Discovery is read-only and deterministic; existing IDs remain unchanged.",
+      "observed_ledger_status": "done",
+      "independent_disposition": "done",
+      "basis": "prior independently accepted evidence retained by exact source-input identity; explicit original authority limits retained"
+    },
+    {
+      "id": "PERL-003",
+      "criterion": "Supported generation uses portable exact paths and argument-list processes.",
+      "observed_ledger_status": "done",
+      "independent_disposition": "done",
+      "basis": "prior independently accepted evidence retained by exact source-input identity; explicit original authority limits retained"
+    },
+    {
+      "id": "PERL-004",
+      "criterion": "Failed preparation/rendering never destroys source or the last good outputs.",
+      "observed_ledger_status": "done",
+      "independent_disposition": "done",
+      "basis": "prior independently accepted evidence retained by exact source-input identity; explicit original authority limits retained"
+    },
+    {
+      "id": "PERL-005",
+      "criterion": "Replacement utilities reject missing or invalid patterns before writing and preserve unaffected bytes.",
+      "observed_ledger_status": "done",
+      "independent_disposition": "done",
+      "basis": "prior independently accepted evidence retained by exact source-input identity; explicit original authority limits retained"
+    },
+    {
+      "id": "PERL-006",
+      "criterion": "Solution scripts never leak into the problem-only portion or attachment role.",
+      "observed_ledger_status": "done",
+      "independent_disposition": "done",
+      "basis": "prior independently accepted evidence retained by exact source-input identity; explicit original authority limits retained"
+    },
+    {
+      "id": "TEX-001",
+      "criterion": "Problem, solution and figure paths resolve with exact case without renumbering.",
+      "observed_ledger_status": "done",
+      "independent_disposition": "done",
+      "basis": "prior independently accepted evidence retained by exact source-input identity; explicit original authority limits retained"
+    },
+    {
+      "id": "TEX-002",
+      "criterion": "The supported build declares its encoding and renders legacy text correctly.",
+      "observed_ledger_status": "done",
+      "independent_disposition": "done",
+      "basis": "prior independently accepted evidence retained by exact source-input identity; explicit original authority limits retained"
+    },
+    {
+      "id": "TEX-003",
+      "criterion": "Current main/staged drivers use current sources; obsolete book variants are explicitly superseded.",
+      "observed_ledger_status": "done",
+      "independent_disposition": "done",
+      "basis": "prior independently accepted evidence retained by exact source-input identity; explicit original authority limits retained"
+    },
+    {
+      "id": "TEX-004",
+      "criterion": "Distinct problems and equations have unambiguous reference identities.",
+      "observed_ledger_status": "done",
+      "independent_disposition": "done",
+      "basis": "prior independently accepted evidence retained by exact source-input identity; explicit original authority limits retained"
+    },
+    {
+      "id": "TEX-005",
+      "criterion": "Missing, placeholder and nonempty solutions are represented distinctly.",
+      "observed_ledger_status": "done",
+      "independent_disposition": "done",
+      "basis": "prior independently accepted evidence retained by exact source-input identity; explicit original authority limits retained"
+    },
+    {
+      "id": "TEX-006",
+      "criterion": "Both higher-order statements have reviewed, consistent coefficients and derivative terms.",
+      "observed_ledger_status": "done",
+      "independent_disposition": "done",
+      "basis": "prior independently accepted evidence retained by exact source-input identity; explicit original authority limits retained"
+    },
+    {
+      "id": "TEX-007",
+      "criterion": "Current attachment links resolve in the delivered bundle without the historical MIT base URL.",
+      "observed_ledger_status": "done",
+      "independent_disposition": "done",
+      "basis": "prior independently accepted evidence retained by exact source-input identity; explicit original authority limits retained"
+    },
+    {
+      "id": "TEX-008",
+      "criterion": "Differential Equations 2 has correct, unique part lettering.",
+      "observed_ledger_status": "done",
+      "independent_disposition": "done",
+      "basis": "prior independently accepted evidence retained by exact source-input identity; explicit original authority limits retained"
+    },
+    {
+      "id": "MATLAB-001",
+      "criterion": "Distributed supported scripts contain no known syntax-breaking text.",
+      "observed_ledger_status": "done",
+      "independent_disposition": "done",
+      "basis": "prior independently accepted evidence retained by exact source-input identity; explicit original authority limits retained"
+    },
+    {
+      "id": "MATLAB-002",
+      "criterion": "The solution driver and its callback receive the same intended mass.",
+      "observed_ledger_status": "done",
+      "independent_disposition": "done",
+      "basis": "prior independently accepted evidence retained by exact source-input identity; explicit original authority limits retained"
+    },
+    {
+      "id": "MATLAB-003",
+      "criterion": "ODE examples convert the requested duration into a valid integration interval.",
+      "observed_ledger_status": "done",
+      "independent_disposition": "done",
+      "basis": "prior independently accepted evidence retained by exact source-input identity; explicit original authority limits retained"
+    },
+    {
+      "id": "MATLAB-004",
+      "criterion": "Plot titles match the actual equations and reviewed teaching statements.",
+      "observed_ledger_status": "done",
+      "independent_disposition": "done",
+      "basis": "prior independently accepted evidence retained by exact source-input identity; explicit original authority limits retained"
+    },
+    {
+      "id": "PY-001",
+      "criterion": "The repaired import helper handles non-ASCII and quoted Git paths correctly.",
+      "observed_ledger_status": "done",
+      "independent_disposition": "done",
+      "basis": "prior independently accepted evidence retained by exact source-input identity; explicit original authority limits retained"
+    },
+    {
+      "id": "PY-002",
+      "criterion": "Integrity failures cannot disappear under Python optimization.",
+      "observed_ledger_status": "done",
+      "independent_disposition": "done",
+      "basis": "prior independently accepted evidence retained by exact source-input identity; explicit original authority limits retained"
+    },
+    {
+      "id": "BAT-001",
+      "criterion": "The personal Windows launchers are removed from the supported tree.",
+      "observed_ledger_status": "done",
+      "independent_disposition": "done",
+      "basis": "prior independently accepted evidence retained by exact source-input identity; explicit original authority limits retained"
+    },
+    {
+      "id": "PUB-001",
+      "criterion": "Remaining source notices, acknowledgements and applicable reuse terms have explicit owner-approved treatment.",
+      "observed_ledger_status": "deferred",
+      "independent_disposition": "deferred",
+      "basis": "prior independently accepted evidence retained by exact source-input identity; explicit original authority limits retained"
+    },
+    {
+      "id": "P2-01",
+      "criterion": "The conditional 1.1.0-dev version step is completed or justified as a no-op.",
+      "observed_ledger_status": "done",
+      "independent_disposition": "done",
+      "basis": "prior independently accepted evidence retained by exact source-input identity; explicit original authority limits retained"
+    },
+    {
+      "id": "P2-02",
+      "criterion": "The first PDF is generated by repaired Perl and retained as a useful comparison baseline.",
+      "observed_ledger_status": "done",
+      "independent_disposition": "done",
+      "basis": "prior independently accepted evidence retained by exact source-input identity; explicit original authority limits retained"
+    },
+    {
+      "id": "P2-03",
+      "criterion": "The corrected second PDF and staged book contain the intended complete source population.",
+      "observed_ledger_status": "done",
+      "independent_disposition": "done",
+      "basis": "prior independently accepted evidence retained by exact source-input identity; explicit original authority limits retained"
+    },
+    {
+      "id": "P2-04",
+      "criterion": "Octave tfsol and xp4 compatibility failures have explicit tested resolutions.",
+      "observed_ledger_status": "done",
+      "independent_disposition": "done",
+      "basis": "prior independently accepted evidence retained by exact source-input identity; explicit original authority limits retained"
+    },
+    {
+      "id": "P2-05",
+      "criterion": "Historical issue-register notes are reconciled without confusing old numbers with current IDs.",
+      "observed_ledger_status": "deferred",
+      "independent_disposition": "deferred",
+      "basis": "prior independently accepted evidence retained by exact source-input identity; explicit original authority limits retained"
+    },
+    {
+      "id": "P2-06",
+      "criterion": "The final maintained workflow has no Windows support or execution dependency.",
+      "observed_ledger_status": "done",
+      "independent_disposition": "done",
+      "basis": "prior independently accepted evidence retained by exact source-input identity; explicit original authority limits retained"
+    },
+    {
+      "id": "P2-07",
+      "criterion": "The original release, source provenance and contributor credits remain recoverable and accurate.",
+      "observed_ledger_status": "done",
+      "independent_disposition": "done",
+      "basis": "prior independently accepted evidence retained by exact source-input identity; explicit original authority limits retained"
+    },
+    {
+      "id": "P2-A1",
+      "criterion": "Arc 1 is independently accepted and delivers the first usable rebuild.",
+      "observed_ledger_status": "done",
+      "independent_disposition": "done",
+      "basis": "prior independently accepted evidence retained by exact source-input identity; explicit original authority limits retained"
+    },
+    {
+      "id": "P2-A2",
+      "criterion": "Arc 2 is independently accepted and its fixes compose into the second corrected book.",
+      "observed_ledger_status": "done",
+      "independent_disposition": "done",
+      "basis": "prior independently accepted evidence retained by exact source-input identity; explicit original authority limits retained"
+    },
+    {
+      "id": "P2-A3",
+      "criterion": "Arc 3 is independently accepted and the corrected build survives Windows removal.",
+      "observed_ledger_status": "done",
+      "independent_disposition": "done",
+      "basis": "prior independently accepted evidence retained by exact source-input identity; explicit original authority limits retained"
+    },
+    {
+      "id": "P2-DOD",
+      "criterion": "The three arcs compose into the agreed maintained Perl/PDF capability.",
+      "observed_ledger_status": "open",
+      "independent_disposition": "open",
+      "basis": "prior independently accepted evidence retained by exact source-input identity; explicit original authority limits retained"
+    },
+    {
+      "id": "P2-08",
+      "criterion": "Differential Equations 2 solution lettering reflects the five-part statement and the time annotation matches its conditions; unavailable part answer remains explicit.",
+      "observed_ledger_status": "done",
+      "independent_disposition": "done",
+      "basis": "prior independently accepted evidence retained by exact source-input identity; explicit original authority limits retained"
+    },
+    {
+      "id": "P2-09",
+      "criterion": "A shareable editorial change record/report explains all approved corrections and applied provenance for David.",
+      "observed_ledger_status": "done",
+      "independent_disposition": "done",
+      "basis": "prior independently accepted evidence retained by exact source-input identity; explicit original authority limits retained"
+    },
+    {
+      "id": "P2-10",
+      "criterion": "Supported book figures/captions fit the page without colliding with the footer or clipping required content.",
+      "observed_ledger_status": "done",
+      "independent_disposition": "done",
+      "basis": "prior independently accepted evidence retained by exact source-input identity; explicit original authority limits retained"
+    },
+    {
+      "id": "P2-11",
+      "criterion": "Source-facing records preserve deferred historical notes, candidate mappings, absent solution state and identified source notices/labels.",
+      "observed_ledger_status": "done",
+      "independent_disposition": "done",
+      "basis": "prior independently accepted evidence retained by exact source-input identity; explicit original authority limits retained"
+    },
+    {
+      "id": "P2-12",
+      "criterion": "Differential Equations 1 substitution has its missing addition operator and prose names the actual matching plot script, subject to explicit content disposition.",
+      "observed_ledger_status": "open",
+      "independent_disposition": "done",
+      "basis": "new Arc4 exact source/main/companion/bundle/closure PASS"
+    }
+  ],
+  "independent_project_dispositions": {
+    "done": 35,
+    "deferred": 2,
+    "open": 1
+  },
+  "ledger_mutations": 0,
+  "runtime_reruns": 0,
+  "source_container_ownership": "returned to owning CDC/root; no pending runtime or source work"
+}

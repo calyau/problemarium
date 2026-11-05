@@ -1,0 +1,38 @@
+{
+  "status": "PASS final source/canonical5corrections/PDFcopy/companion identities and own strict patch; visual56ZIP/closure final gates pending",
+  "pin": "b6ee9d2cae3c3cd5046fa07e198b23b5c29a051a",
+  "content_pin": "9bf7e13baa241b4285986c451e9d4c82296bf2eb",
+  "production_pin": "f213c60b304c3ef799f6cd1a566a82df3fa8996a",
+  "product_pin": "e91cebd0feb4504b55b1622f2eca928f01f034b1",
+  "exact_three_paths": [
+    "Problems/10-Differential-Equations/001-diff-eq-1/diff-eq-1-solution.tex",
+    "archive/Archive.pdf",
+    "docs/changes/2026-11-05-diffeq1-corrections.md"
+  ],
+  "source_payloads": 1916,
+  "all1913other_baseline_records_identical": true,
+  "all_live1916payload_bytes_modes_match_Git": true,
+  "five_canonical_replacements_counted_once_and_allotherbytes_exact": true,
+  "canonical_sha256": "b473afbfc421aa8d3d497dd782ccb8442d5e121507f5911e8ff328b5154c03ac",
+  "two_TeX_fences_match_actual_two_backslash_source_lines": true,
+  "saved_main_sha256": "1d7046fd7c9c3a7f241cb2588c72bd8acf157285440b8db1321e7fa9f38fc7af",
+  "saved_main_bytes": 13153930,
+  "saved_main_mode": "100755",
+  "all45unaffected_saved_product_downloads_retained": true,
+  "all_code_model_script_plot_test_staged_inputs_unchanged": true,
+  "protected_refs": {
+    "main": "24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0",
+    "origin/main": "24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0",
+    "1.0.0^{}": "24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0",
+    "1.0.0": "5fd3b0b2cfb4c0b86d70edfa8a284c0acce23b01"
+  },
+  "companion_files_rehashed": 9,
+  "ZIP_exact_members": 7,
+  "actual_report_pages": 2,
+  "all9font_resources_embedded": true,
+  "report_pdf_sha256": "34b344a9d08b47750e9b7ac57dadeddffd225fea0d3a973c1eece1502ee7dc08",
+  "report_zip_sha256": "9113849986cb240564b7a25ab5b3d82bb50ecb4268bfadbc3d9f2268891f12c0",
+  "own_strict_patch_apply_bytes_index_mode_match": true,
+  "root_report_proof_sha256": "ba096d09857a7929e5363b54a2f785f1c2bce883a358f818b13af448e83a2c1f",
+  "runtime_reruns": 0
+}
