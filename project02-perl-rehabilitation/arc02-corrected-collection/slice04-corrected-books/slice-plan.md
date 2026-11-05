@@ -3,7 +3,7 @@
 status: active
 plan-version: 1.0
 source-baseline: 6ea89292546a5dc8bf4137fcce57c6aba9a8ec47
-current-assignment: cc-prompt-iteration01.md
+current-assignment: cc-prompt-iteration02.md
 workflow: two-contributor Autonomous Mode; root final viewer/layout QA; fresh actual book/Arc2 composition gate
 
 Deliver the requested second main/staged PDFs after approved repairs, with stable global problem IDs and scoped local equation/figure references, distinct written-solution states, physically correct local download bundles and rendering-only figure fit. Preserve all problem IDs, selected filenames, historical variants, teaching assets and credits. Exact59source paths are in source-readiness-and-allowlist.json; functional changes precede checked derived-product publication.
@@ -17,3 +17,5 @@ Root owns the final actual configured PDF.js click/download probe, complete cont
 - 2026-11-05 — opened after all8MATLAB rows independently accepted at6ea8929. Same approved LunaHigh CC/SolHigh CDC; root QA and existing fresh SolHigh composition role remain authorized, no new model or permission step.
 
 - 2026-11-05 — corrective iteration01 after immutable b290 review and paired accepted-baseline reproductions: restore actual unique global legacy heading labels and allow valid zero-figure books. Same scope and content holds; no success prefilled.
+
+- 2026-11-05 — corrective iteration02 completes contrastive actual reference/strict geometry fixtures and explicit saved-bundle/viewer documentation. Test/docs only; retain 13eed full runtime evidence by exact unchanged-input identity, without redundant full rebuilds.

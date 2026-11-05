@@ -1,0 +1,106 @@
+{
+  "pin": "13eed67df07f2705e997ea601ea6a7a7201c3319",
+  "temporary_root": "/private/tmp/problemarium contract probe haf17yv1",
+  "cases": [
+    {
+      "case": "legacy-alias",
+      "command": [
+        "/opt/homebrew/bin/perl",
+        "/private/tmp/problemarium contract probe haf17yv1/legacy-alias/source/Archive.pl",
+        "--output",
+        "/private/tmp/problemarium contract probe haf17yv1/legacy-alias/output",
+        "--pdflatex",
+        "/Library/TeX/texbin/pdflatex"
+      ],
+      "exit": 0,
+      "output_published": true,
+      "source_snapshot_before": [
+        {
+          "path": "Archive.pl",
+          "mode": 420,
+          "sha256": "7d2c5636eede7660e55fba8dce5482eb1e02203adda6de229968da5a02580768"
+        },
+        {
+          "path": "Problems/01-Topic/001-Alias/Alias.tex",
+          "mode": 420,
+          "sha256": "5cede44d2283969f60063d16a714093c7d2a96c2e4435282db067924981b80ca"
+        },
+        {
+          "path": "Problems/01-Topic/001-Alias/asset.pdf",
+          "mode": 420,
+          "sha256": "2ec5ee0ac1d5136edca13b7e7f14b1a0b58c1b860b221131d6d644b78e624dd2"
+        },
+        {
+          "path": "archive/ArchiveHeader.tex",
+          "mode": 420,
+          "sha256": "06e9c870d0f0419f88f4ff65218ad27cb5f47a98d19a7390545ad4d7b06d579d"
+        },
+        {
+          "path": "archive/nosolution.tex",
+          "mode": 420,
+          "sha256": "d3e974c4b5242a212e3f73a97634033bab681a63324bda1704b79414a707886a"
+        },
+        {
+          "path": "lib/Problemarium/Builder.pm",
+          "mode": 420,
+          "sha256": "9f8bc172cead591c05b0435c993c5e336bff501ade3a7c4080793b71ba21714a"
+        }
+      ],
+      "source_unchanged": true,
+      "fixture_body": "% Alias Fixture\nDirect legacy alias: \\ref{prob:Alias Fixture}. Legacy public resolver: \\probref{Alias Fixture}.\n\\fig{asset}{width=1in}{Fixture graphic}\n",
+      "geometry_lines": [
+        "scope\ttoken\tactual_filename\toriginal_width\toriginal_totalheight\trender_width\trender_totalheight\tlinewidth\theightlimit\tscaled\toriginal_image_totalheight\trender_image_totalheight\tcaption_totalheight\toriginal_depth\trender_depth",
+        "Problems/01-Topic/001-Alias/P\tasset\tasset.pdf\t72.26999pt\t78.88948pt\t72.26999pt\t78.88948pt\t469.75502pt\t520.34598pt\tno\t59.15616pt\t59.15616pt\t19.73332pt\t0.0pt\t0.0pt"
+      ],
+      "stderr": ""
+    },
+    {
+      "case": "no-figures",
+      "command": [
+        "/opt/homebrew/bin/perl",
+        "/private/tmp/problemarium contract probe haf17yv1/no-figures/source/Archive.pl",
+        "--output",
+        "/private/tmp/problemarium contract probe haf17yv1/no-figures/output",
+        "--pdflatex",
+        "/Library/TeX/texbin/pdflatex"
+      ],
+      "exit": 0,
+      "output_published": true,
+      "source_snapshot_before": [
+        {
+          "path": "Archive.pl",
+          "mode": 420,
+          "sha256": "7d2c5636eede7660e55fba8dce5482eb1e02203adda6de229968da5a02580768"
+        },
+        {
+          "path": "Problems/01-Topic/001-Alias/Alias.tex",
+          "mode": 420,
+          "sha256": "793a4ddb6a13d45e7cd54fdaf6e63532394b1289ee56ba97d35445f2eb7b3fe7"
+        },
+        {
+          "path": "archive/ArchiveHeader.tex",
+          "mode": 420,
+          "sha256": "06e9c870d0f0419f88f4ff65218ad27cb5f47a98d19a7390545ad4d7b06d579d"
+        },
+        {
+          "path": "archive/nosolution.tex",
+          "mode": 420,
+          "sha256": "d3e974c4b5242a212e3f73a97634033bab681a63324bda1704b79414a707886a"
+        },
+        {
+          "path": "lib/Problemarium/Builder.pm",
+          "mode": 420,
+          "sha256": "9f8bc172cead591c05b0435c993c5e336bff501ade3a7c4080793b71ba21714a"
+        }
+      ],
+      "source_unchanged": true,
+      "fixture_body": "% Figureless Fixture\nThis valid problem contains text and no figure.\n",
+      "geometry_lines": [
+        "scope\ttoken\tactual_filename\toriginal_width\toriginal_totalheight\trender_width\trender_totalheight\tlinewidth\theightlimit\tscaled\toriginal_image_totalheight\trender_image_totalheight\tcaption_totalheight\toriginal_depth\trender_depth"
+      ],
+      "stderr": ""
+    }
+  ],
+  "pass": true,
+  "limits": "Actual isolated public build regression proof, not full-corpus, layout, viewer or final book acceptance."
+}
