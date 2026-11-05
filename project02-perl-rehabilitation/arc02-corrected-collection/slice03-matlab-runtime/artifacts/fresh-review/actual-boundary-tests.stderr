@@ -1,0 +1,10 @@
+test_source_boundary_precedes_missing_octave_diagnostic (t.test_matlab_runtime.OutputBoundaryPrecedenceTests.test_source_boundary_precedes_missing_octave_diagnostic) ... ok
+test_case_alias_rejects_when_host_filesystem_supports_it (t.test_matlab_runtime.OutputBoundaryTests.test_case_alias_rejects_when_host_filesystem_supports_it) ... ok
+test_external_sibling_and_posix_literal_backslash_are_valid (t.test_matlab_runtime.OutputBoundaryTests.test_external_sibling_and_posix_literal_backslash_are_valid) ... ok
+test_hostile_source_tmpdir_does_not_receive_private_copies (t.test_matlab_runtime.OutputBoundaryTests.test_hostile_source_tmpdir_does_not_receive_private_copies) ... ok
+test_source_self_child_symlink_and_lexical_alias_reject_before_write (t.test_matlab_runtime.OutputBoundaryTests.test_source_self_child_symlink_and_lexical_alias_reject_before_write) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.576s
+
+OK

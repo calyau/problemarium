@@ -1,0 +1,13 @@
+s =
+
+  -8.8730
+  -1.1270
+
+
+Transfer function 'sys3' from input 'u1' to output ...
+
+           100      
+ y1:  --------------
+      10 s^2 + 100 s
+
+Continuous-time model.

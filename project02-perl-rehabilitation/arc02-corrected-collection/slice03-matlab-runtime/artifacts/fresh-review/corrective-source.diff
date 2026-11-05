@@ -1,0 +1,374 @@
+diff --git a/Problems/16-Case-Studies/002-CD-Player-2/velfdbksol.m b/Problems/16-Case-Studies/002-CD-Player-2/velfdbksol.m
+index eaa8780..f4fcef2 100755
+--- a/Problems/16-Case-Studies/002-CD-Player-2/velfdbksol.m
++++ b/Problems/16-Case-Studies/002-CD-Player-2/velfdbksol.m
+@@ -35,7 +35,7 @@ r= (( Bm + G ) / G) * ss;
+ %
+ %	Call a numerical integration algorithm.
+ % 
+-[t,v] = ode45('EqVelFdbksol', tspan, v0);
++[t,v] = ode45(@EqVelFdbksol, tspan, v0);
+ %
+ %   Calculate motor torque
+ %
+diff --git a/Problems/16-Case-Studies/006-Pinewood-Derby-3/car.m b/Problems/16-Case-Studies/006-Pinewood-Derby-3/car.m
+index 4628e38..8e5cca0 100755
+--- a/Problems/16-Case-Studies/006-Pinewood-Derby-3/car.m
++++ b/Problems/16-Case-Studies/006-Pinewood-Derby-3/car.m
+@@ -22,7 +22,7 @@ v0 = input('Enter the initial velocity in SI units: ');
+ tspan = input('Enter time interval of integration in seconds: ');
+ 
+ %	Call a numerical integration algorithm
+-[t,v] = ode45('carvisc', tspan, v0);
++[t,v] = ode45(@carvisc, tspan, v0);
+ 
+ %	Plot the results.
+ plot(t,v)
+diff --git a/Problems/16-Case-Studies/006-Pinewood-Derby-3/carsol.m b/Problems/16-Case-Studies/006-Pinewood-Derby-3/carsol.m
+index c3b780a..1d2276c 100755
+--- a/Problems/16-Case-Studies/006-Pinewood-Derby-3/carsol.m
++++ b/Problems/16-Case-Studies/006-Pinewood-Derby-3/carsol.m
+@@ -21,7 +21,7 @@ v0 = input('Enter the initial velocity in SI units: ')
+ tspan = input('Enter time interval of integration in seconds: ');
+ 
+ %	Call a numerical integration algorithm.
+-[t,v] = ode45('carviscsol', tspan, v0);
++[t,v] = ode45(@carviscsol, tspan, v0);
+ 
+ %	Plot the results.
+ plot(t,v)
+diff --git a/archive/Auxfiles/car.m b/archive/Auxfiles/car.m
+index 4628e38..8e5cca0 100755
+--- a/archive/Auxfiles/car.m
++++ b/archive/Auxfiles/car.m
+@@ -22,7 +22,7 @@ v0 = input('Enter the initial velocity in SI units: ');
+ tspan = input('Enter time interval of integration in seconds: ');
+ 
+ %	Call a numerical integration algorithm
+-[t,v] = ode45('carvisc', tspan, v0);
++[t,v] = ode45(@carvisc, tspan, v0);
+ 
+ %	Plot the results.
+ plot(t,v)
+diff --git a/archive/Auxfiles/carsol.m b/archive/Auxfiles/carsol.m
+index c3b780a..1d2276c 100755
+--- a/archive/Auxfiles/carsol.m
++++ b/archive/Auxfiles/carsol.m
+@@ -21,7 +21,7 @@ v0 = input('Enter the initial velocity in SI units: ')
+ tspan = input('Enter time interval of integration in seconds: ');
+ 
+ %	Call a numerical integration algorithm.
+-[t,v] = ode45('carviscsol', tspan, v0);
++[t,v] = ode45(@carviscsol, tspan, v0);
+ 
+ %	Plot the results.
+ plot(t,v)
+diff --git a/archive/Auxfiles/velfdbksol.m b/archive/Auxfiles/velfdbksol.m
+index eaa8780..f4fcef2 100755
+--- a/archive/Auxfiles/velfdbksol.m
++++ b/archive/Auxfiles/velfdbksol.m
+@@ -35,7 +35,7 @@ r= (( Bm + G ) / G) * ss;
+ %
+ %	Call a numerical integration algorithm.
+ % 
+-[t,v] = ode45('EqVelFdbksol', tspan, v0);
++[t,v] = ode45(@EqVelFdbksol, tspan, v0);
+ %
+ %   Calculate motor torque
+ %
+diff --git a/docs/MATLAB.md b/docs/MATLAB.md
+index b694ca3..b958e3d 100644
+--- a/docs/MATLAB.md
++++ b/docs/MATLAB.md
+@@ -16,7 +16,9 @@ python3 t/test_matlab_runtime.py \
+   --octave /opt/homebrew/bin/octave-cli
+ ```
+ 
+-The output directory must be empty when the harness starts. A nonzero exit means a required parser, script, driver, analytical, graphics, or source-preservation assertion failed; inspect `parse-console.txt`, `parse-results.json`, `eligible-runs/*/console.txt`, `drivers/*/console.txt`, `callback-console.txt`, and `plots/*/console.txt`. The harness derives its path and duplicate-content populations from `git ls-files`; it does not bake current file counts into its selector. Its `--skip-population-runs` switch is for local harness debugging only and does not satisfy the full runtime check.
++The output directory must be empty when the harness starts and must be outside the selected source tree. The harness checks physical directory ancestry before creating output and keeps its temporary input snapshot under that validated output directory; it does not use `TMPDIR` for private copies. A nonzero exit means a required parser, script, driver, analytical, graphics, or source-preservation assertion failed; inspect `parse-console.txt`, `parse-results.json`, `eligible-runs/*/console.txt`, `drivers/*/console.txt`, `callback-console.txt`, and `plots/*/console.txt`. The harness derives its path and duplicate-content populations from `git ls-files`; it does not bake current file counts into its selector. Its `--skip-population-runs` switch is for local harness debugging only and does not satisfy the full runtime check.
++
++Run the stdlib output-boundary regressions separately with `python3 -B -m unittest -v t.test_matlab_runtime`. They check that source, child, symlink, and supported case aliases are rejected before writes, that external sibling paths remain usable, and that a hostile source-local `TMPDIR` receives no temporary copies. The hostile-`TMPDIR` fixture intentionally stops later when its minimal Git source lacks the full alternate/zip population; that fixture is a boundary check, not a numerical runtime pass.
+ 
+ The parser calls Octave's internal `__parse_file__` as an audit probe. That helper is not a stable public Octave API. The parser projection includes ordinary `.m` files, tracked `.mnot`/`.mfile`/`.asv` alternatives, and `.m` members extracted from tracked zip files. The current source pin had 100 ordinary `.m` paths, 13 alternate paths, one `.m` zip member, and 54 distinct `.m` byte contents. The damaged historical `Old and Unused Files/Working Files/hw2_prob1.asv` remains a known parser-failure exclusion; other parse failures are reported as test failures. A separate eligibility pass deduplicates ordinary scripts by content and excludes interactive drivers and function callbacks, which receive explicit fixtures. At the MATLAB-repair slice pin, that pass selected 33 noninteractive scripts; the actual run result records the derived population and each path.
+ 
+@@ -44,4 +46,4 @@ The actual transfer-function script is run and its plotted step response is comp
+ 
+ ## Attribution and limits
+ 
+-The examples' teaching content and mathematics are by David Trumper, `<trumper@mit.edu>`. Octave compatibility repairs and the test harness are AI-assisted maintenance committed by Duncan Trumper. This attribution does not claim David personally executed or reviewed the Octave checks. The selected numerical fixtures cover the listed parameters and intervals; they do not certify every model regime, every historical file, or native MATLAB/Simulink behavior.
++The examples' teaching content and mathematics are by David Trumper, `<trumper@mit.edu>`. Octave compatibility repairs and the test harness are AI-assisted maintenance committed by Duncan McGreggor. This attribution does not claim David personally executed or reviewed the Octave checks. The selected numerical fixtures cover the listed parameters and intervals; they do not certify every model regime, every historical file, or native MATLAB/Simulink behavior.
+diff --git a/t/test_matlab_runtime.py b/t/test_matlab_runtime.py
+index 5be5a80..bcdfb15 100644
+--- a/t/test_matlab_runtime.py
++++ b/t/test_matlab_runtime.py
+@@ -13,9 +13,12 @@ import os
+ from pathlib import Path
+ import re
+ import shutil
++import stat
+ import subprocess
++import sys
+ import tempfile
+ import time
++import unittest
+ import zipfile
+ 
+ DURATION_DRIVERS = {
+@@ -84,6 +87,64 @@ def tracked_paths(source: Path) -> list[str]:
+     return [p.decode("utf-8", "surrogateescape") for p in raw.split(b"\0") if p]
+ 
+ 
++def _stat_or_missing(path: Path, *, label: str):
++    try:
++        return path.stat()
++    except FileNotFoundError:
++        return None
++    except OSError as exc:
++        raise ValueError(f"cannot stat {label} path {path}: {exc}") from exc
++
++
++def validate_workspace(source_arg: Path, output_arg: Path) -> tuple[Path, Path]:
++    """Resolve source/output and reject physical output ancestry inside source."""
++    try:
++        source = source_arg.expanduser().resolve(strict=True)
++    except (OSError, RuntimeError) as exc:
++        raise ValueError(f"source must resolve to an existing directory: {exc}") from exc
++    try:
++        source_stat = source.stat()
++    except OSError as exc:
++        raise ValueError(f"cannot stat resolved source directory {source}: {exc}") from exc
++    if not stat.S_ISDIR(source_stat.st_mode):
++        raise ValueError(f"source must resolve to an existing directory: {source}")
++
++    try:
++        output = output_arg.expanduser().resolve(strict=False)
++    except (OSError, RuntimeError) as exc:
++        raise ValueError(f"cannot resolve output path: {exc}") from exc
++
++    # Walk upward from the resolved candidate until the nearest existing
++    # directory is found. A missing output may have several missing parents.
++    ancestor = output
++    while True:
++        ancestor_stat = _stat_or_missing(ancestor, label="output ancestor")
++        if ancestor_stat is not None and stat.S_ISDIR(ancestor_stat.st_mode):
++            break
++        parent = ancestor.parent
++        if parent == ancestor:
++            raise ValueError(f"cannot find an existing directory ancestor for output: {output}")
++        ancestor = parent
++
++    source_identity = (source_stat.st_dev, source_stat.st_ino)
++    current = ancestor
++    while True:
++        current_stat = _stat_or_missing(current, label="output ancestry")
++        if current_stat is None or not stat.S_ISDIR(current_stat.st_mode):
++            raise ValueError(f"cannot verify output ancestry at directory: {current}")
++        if (current_stat.st_dev, current_stat.st_ino) == source_identity:
++            raise ValueError(f"output must be outside selected source tree: {output}")
++        parent = current.parent
++        if parent == current:
++            break
++        current = parent
++
++    output_stat = _stat_or_missing(output, label="output")
++    if output_stat is not None and not stat.S_ISDIR(output_stat.st_mode):
++        raise ValueError(f"output must be a directory: {output}")
++    return source, output
++
++
+ def snapshot_inputs(source: Path, scratch: Path, paths: list[str]) -> list[dict]:
+     records = []
+     for name in paths:
+@@ -375,6 +436,136 @@ def zip_member_records(source: Path, scratch: Path, paths: list[str]) -> list[di
+     return records
+ 
+ 
++def _fixture_tree_snapshot(root: Path) -> dict[str, tuple]:
++    """Capture names, types, modes, bytes/targets, and directory mtimes."""
++    result = {}
++    for current, dirnames, filenames in os.walk(root, followlinks=False):
++        base = Path(current)
++        relbase = base.relative_to(root)
++        for name in [*dirnames, *filenames]:
++            path = base / name
++            rel = (relbase / name).as_posix()
++            info = path.lstat()
++            mode = stat.S_IMODE(info.st_mode)
++            if stat.S_ISLNK(info.st_mode):
++                detail = ("symlink", os.readlink(path))
++            elif stat.S_ISDIR(info.st_mode):
++                detail = ("directory",)
++            elif stat.S_ISREG(info.st_mode):
++                detail = ("file", hashlib.sha256(path.read_bytes()).hexdigest())
++            else:
++                detail = ("other",)
++            result[rel] = (*detail, mode, info.st_mtime_ns)
++    root_info = root.stat()
++    result["."] = ("directory", stat.S_IMODE(root_info.st_mode), root_info.st_mtime_ns)
++    return result
++
++
++class OutputBoundaryTests(unittest.TestCase):
++    def setUp(self):
++        self.temp = tempfile.TemporaryDirectory(prefix="problemarium-boundary-test-")
++        self.base = Path(self.temp.name)
++        self.source = self.base / "selected-source"
++        self.source.mkdir()
++        (self.source / "nested").mkdir()
++        (self.source / "temp-parent").mkdir()
++        (self.source / "Example.m").write_text("disp('fixture');\n", encoding="utf-8")
++        subprocess.run(["git", "init", "-q"], cwd=self.source, check=True)
++        subprocess.run(["git", "add", "Example.m"], cwd=self.source, check=True)
++        self.script = Path(__file__).resolve()
++
++    def tearDown(self):
++        self.temp.cleanup()
++
++    def run_harness(self, output: Path, *, octave="/missing/octave", env=None):
++        process_env = os.environ.copy()
++        if env:
++            process_env.update(env)
++        return subprocess.run(
++            [sys.executable, "-B", str(self.script), "--source", str(self.source),
++             "--output", str(output), "--octave", octave],
++            cwd=self.base, capture_output=True, text=True, errors="replace",
++            env=process_env, timeout=30)
++
++    def assert_rejected_without_source_change(self, output: Path):
++        before = _fixture_tree_snapshot(self.source)
++        result = self.run_harness(output)
++        self.assertNotEqual(result.returncode, 0, result.stdout + result.stderr)
++        self.assertIn("outside selected source tree", result.stderr)
++        self.assertEqual(_fixture_tree_snapshot(self.source), before)
++
++    def test_source_self_child_symlink_and_lexical_alias_reject_before_write(self):
++        self.assert_rejected_without_source_change(self.source)
++        self.assert_rejected_without_source_change(self.source / "new-output")
++        self.assert_rejected_without_source_change(self.source / "nested" / ".." / "new-output")
++        link = self.base / "source-alias"
++        link.symlink_to(self.source / "nested", target_is_directory=True)
++        self.assert_rejected_without_source_change(link / "new-output")
++
++    def test_case_alias_rejects_when_host_filesystem_supports_it(self):
++        alias = self.source.with_name(self.source.name.swapcase())
++        if not alias.exists() or not os.path.samefile(alias, self.source):
++            self.skipTest("host filesystem does not resolve case aliases")
++        self.assert_rejected_without_source_change(alias / "new-output")
++
++    def test_external_sibling_and_posix_literal_backslash_are_valid(self):
++        octave = "/opt/homebrew/bin/octave-cli"
++        if not Path(octave).exists():
++            self.skipTest("installed Octave executable is unavailable")
++        sibling = self.base / "selected-source-neighbor"
++        source_mtime = self.source.stat().st_mtime_ns
++        result = self.run_harness(sibling, octave=octave)
++        self.assertIn("alternate/zip source population was not discovered", result.stderr)
++        self.assertNotIn("outside selected source tree", result.stderr)
++        self.assertTrue(sibling.is_dir())
++        self.assertEqual(self.source.stat().st_mtime_ns, source_mtime)
++        if os.name == "posix":
++            backslash = self.base / "outside\\literal"
++            result = self.run_harness(backslash, octave=octave)
++            self.assertIn("alternate/zip source population was not discovered", result.stderr)
++            self.assertNotIn("outside selected source tree", result.stderr)
++            self.assertTrue(backslash.is_dir())
++
++    def test_hostile_source_tmpdir_does_not_receive_private_copies(self):
++        octave = "/opt/homebrew/bin/octave-cli"
++        if not Path(octave).exists():
++            self.skipTest("installed Octave executable is unavailable")
++        temp_parent = self.source / "temp-parent"
++        parent_mtime = temp_parent.stat().st_mtime_ns
++        source_before = _fixture_tree_snapshot(self.source)
++        output = self.base / "external output"
++        result = self.run_harness(output, octave=octave, env={"TMPDIR": str(temp_parent)})
++        # The deliberately minimal Git fixture reaches the later population
++        # contract after copies are complete; it is not a numerical test pass.
++        self.assertNotEqual(result.returncode, 0)
++        self.assertIn("alternate/zip source population was not discovered", result.stderr)
++        root = Path((output / "scratch-root.txt").read_text(encoding="utf-8"))
++        self.assertTrue(root.is_relative_to(output.resolve()))
++        inputs = json.loads((output / "scratch-inputs.json").read_text(encoding="utf-8"))
++        self.assertTrue(inputs)
++        self.assertTrue(all(Path(item["scratch"]).is_relative_to(root) for item in inputs))
++        self.assertFalse(root.exists(), "TemporaryDirectory should remove external scratch")
++        self.assertEqual(list(temp_parent.iterdir()), [])
++        self.assertEqual(temp_parent.stat().st_mtime_ns, parent_mtime)
++        self.assertEqual(_fixture_tree_snapshot(self.source), source_before)
++
++
++class OutputBoundaryPrecedenceTests(unittest.TestCase):
++    def test_source_boundary_precedes_missing_octave_diagnostic(self):
++        with tempfile.TemporaryDirectory(prefix="problemarium-boundary-order-") as tmp:
++            source = Path(tmp) / "source"
++            source.mkdir()
++            output = source / "child"
++            result = subprocess.run(
++                [sys.executable, "-B", str(Path(__file__).resolve()), "--source", str(source),
++                 "--output", str(output), "--octave", "/missing/octave"],
++                cwd=tmp, capture_output=True, text=True, errors="replace", timeout=30)
++            self.assertNotEqual(result.returncode, 0)
++            self.assertIn("outside selected source tree", result.stderr)
++            self.assertNotIn("Octave executable not found", result.stderr)
++            self.assertFalse(output.exists())
++
++
+ def main() -> int:
+     parser = argparse.ArgumentParser(description=__doc__)
+     parser.add_argument("--source", type=Path, default=Path(__file__).resolve().parents[1])
+@@ -384,13 +575,20 @@ def main() -> int:
+     parser.add_argument("--skip-population-runs", action="store_true",
+                         help="debugging only; does not satisfy the full slice gate")
+     args = parser.parse_args()
+-    source = args.source.resolve()
+-    out = args.output.resolve()
+-    if out.exists() and any(out.iterdir()):
+-        raise SystemExit(f"output must be fresh and empty: {out}")
+-    out.mkdir(parents=True, exist_ok=True)
++    try:
++        source, out = validate_workspace(args.source, args.output)
++    except ValueError as exc:
++        raise SystemExit(str(exc)) from exc
++    out_stat = _stat_or_missing(out, label="output")
++    if out_stat is not None:
++        try:
++            if any(out.iterdir()):
++                raise SystemExit(f"output must be fresh and empty: {out}")
++        except OSError as exc:
++            raise SystemExit(f"cannot inspect output directory {out}: {exc}") from exc
+     if not Path(args.octave).exists():
+         raise SystemExit(f"Octave executable not found: {args.octave}")
++    out.mkdir(parents=True, exist_ok=True)
+ 
+     paths = tracked_paths(source)
+     identity_paths = sorted(set(paths) | {"t/test_matlab_runtime.py", "docs/MATLAB.md"})
+@@ -400,13 +598,19 @@ def main() -> int:
+         if p.is_file():
+             raw = p.read_bytes()
+             source_state[name] = (hashlib.sha256(raw).hexdigest(), p.stat().st_mode & 0o777)
+-    with tempfile.TemporaryDirectory(prefix="problemarium-matlab-") as tmp:
++    with tempfile.TemporaryDirectory(prefix="problemarium-matlab-", dir=out) as tmp:
+         scratch = Path(tmp) / "snapshot"
++        (out / "scratch-root.txt").write_text(str(Path(tmp).resolve()), encoding="utf-8")
+         scratch.mkdir()
+         records = snapshot_inputs(source, scratch, paths)
+         ordinary_records = [r for r in records if Path(r["path"]).suffix.lower() == ".m"]
+         alternate_records = [r for r in records if Path(r["path"]).suffix.lower() in {".mnot", ".mfile", ".asv"}]
+         zip_records = zip_member_records(source, scratch, paths)
++        scratch_inputs = records + zip_records
++        (out / "scratch-inputs.json").write_text(
++            json.dumps([{"path": item["path"], "scratch": item["scratch"]}
++                        for item in scratch_inputs], indent=2) + "\n",
++            encoding="utf-8")
+         inv = inventory(source, paths)
+         if not ordinary_records:
+             raise AssertionError("no tracked ordinary .m inputs were selected")
+@@ -516,6 +720,8 @@ def main() -> int:
+             "plot_compatibility_results": plots,
+             "source_unchanged_during_tests": True,
+             "evidence_directory": str(out),
++            "scratch_root": str(scratch.parent.resolve()),
++            "scratch_root_within_output": scratch.parent.resolve().is_relative_to(out),
+         }
+         source_identity = [{"path": name, "sha256": digest, "mode": mode}
+                            for name, (digest, mode) in sorted(source_state.items())]

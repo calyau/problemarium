@@ -1,0 +1,11 @@
+{
+  "reviewer": "/root/project02_arc01_review",
+  "timestamp_utc": "2026-11-05T11:09:21.059599+00:00",
+  "protected_source_head": "6ea89292546a5dc8bf4137fcce57c6aba9a8ec47",
+  "protected_source_status": "",
+  "main": "24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0",
+  "peeled_1_0_0": "24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0",
+  "original_manifest_mailmap_unchanged": true,
+  "isolated_clone_git_clean_after_all_checks": true,
+  "old_candidate_harness_executed": false
+}

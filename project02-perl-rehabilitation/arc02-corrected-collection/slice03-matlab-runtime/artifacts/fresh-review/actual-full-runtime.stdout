@@ -1,0 +1,15 @@
+{
+  "ordinary_m_paths": 100,
+  "unique_m_contents": 54,
+  "parsed": 114,
+  "eligible": 33,
+  "population_run": 33,
+  "callbacks_max_error": 4.761889771387473e-10,
+  "drivers": 34,
+  "plots": [
+    "springmasssol",
+    "tfsol",
+    "xp4"
+  ],
+  "evidence": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice03-matlab-runtime/artifacts/fresh-review/actual final runtime"
+}

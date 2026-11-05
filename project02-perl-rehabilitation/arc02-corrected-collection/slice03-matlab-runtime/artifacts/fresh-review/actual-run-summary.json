@@ -1,0 +1,60 @@
+{
+  "source_pin": "6ea89292546a5dc8bf4137fcce57c6aba9a8ec47",
+  "started_from_clean_detached_candidate": true,
+  "before": {
+    "sha256": "f039e52e09d74d473779110f451be3991a31c705168e59b8d9951f7e823fc6ae",
+    "files": 1874,
+    "directories": 310,
+    "symlinks": 0
+  },
+  "after_units": {
+    "sha256": "f039e52e09d74d473779110f451be3991a31c705168e59b8d9951f7e823fc6ae",
+    "files": 1874,
+    "directories": 310,
+    "symlinks": 0
+  },
+  "after_full": {
+    "sha256": "f039e52e09d74d473779110f451be3991a31c705168e59b8d9951f7e823fc6ae",
+    "files": 1874,
+    "directories": 310,
+    "symlinks": 0
+  },
+  "source_unchanged": true,
+  "git_clean_after": true,
+  "commands": [
+    {
+      "argv": [
+        "/opt/homebrew/bin/python3",
+        "-B",
+        "-m",
+        "unittest",
+        "-v",
+        "t.test_matlab_runtime"
+      ],
+      "cwd": "/private/tmp/problemarium fresh matlab readiness 5yumxsu6/final source with spaces",
+      "exit": 0,
+      "seconds": 0.6344530582427979,
+      "stdout": "actual-boundary-tests.stdout",
+      "stderr": "actual-boundary-tests.stderr"
+    },
+    {
+      "argv": [
+        "/opt/homebrew/bin/python3",
+        "-B",
+        "/private/tmp/problemarium fresh matlab readiness 5yumxsu6/final source with spaces/t/test_matlab_runtime.py",
+        "--source",
+        "/private/tmp/problemarium fresh matlab readiness 5yumxsu6/final source with spaces",
+        "--output",
+        "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice03-matlab-runtime/artifacts/fresh-review/actual final runtime",
+        "--octave",
+        "/opt/homebrew/bin/octave-cli"
+      ],
+      "cwd": "/private/tmp/problemarium fresh matlab readiness 5yumxsu6/final source with spaces",
+      "exit": 0,
+      "seconds": 56.864304065704346,
+      "stdout": "actual-full-runtime.stdout",
+      "stderr": "actual-full-runtime.stderr"
+    }
+  ],
+  "completed_utc": "2026-11-05T11:01:30.149598+00:00"
+}

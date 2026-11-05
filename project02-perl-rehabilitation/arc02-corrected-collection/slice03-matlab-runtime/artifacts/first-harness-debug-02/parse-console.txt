@@ -1,0 +1,113 @@
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Old and Unused Files/Problem-Set-6/xoldprobs/004-shower/showersol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Old and Unused Files/Problem-Set-6/xoldprobs/022-spring-mass-system/springmasssol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Old and Unused Files/Problem-Set-6/xoldprobs/033-Transfer-Function/tfsol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Old and Unused Files/Problem-Set-6/xoldprobs/transistor/transistorsol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Old and Unused Files/Problem-Set-8/007-LRC-Frequency-Response/xLCR.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Old and Unused Files/Problem-Set-8/008-MK-Freq-Response/xMKsol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Old and Unused Files/Problem-Set-8/009-MKB-Freq-Response/xMKB.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Old and Unused Files/Problem-Set-8/010-MKB2-Freq-Response/xmkb2.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Old and Unused Files/Working Files/2003Q1_1.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Old and Unused Files/Working Files/P2003Q1_1.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Old and Unused Files/Working Files/P2003Q1_2.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Old and Unused Files/Working Files/hw2_prob1.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Old and Unused Files/Working Files/hw3_prob1.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Old and Unused Files/Working Files/hw3_prob2.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Old and Unused Files/Working Files/prob5.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Problems/03-Higher-Order-Systems/002-structure-higher/structurehighersol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Problems/04-Mechanical-Systems/005-Blocked-Springs/Eqblockedspringssol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Problems/04-Mechanical-Systems/005-Blocked-Springs/blockedspringssol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Problems/04-Mechanical-Systems/005-Blocked-Springs/eqpos.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Problems/04-Mechanical-Systems/005-Blocked-Springs/pos.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Problems/04-Mechanical-Systems/011-Crashworthiness/Eqcrashworthinesssol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Problems/04-Mechanical-Systems/011-Crashworthiness/crashworthinesssol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Problems/04-Mechanical-Systems/011-Crashworthiness/eqpos2.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Problems/04-Mechanical-Systems/011-Crashworthiness/pos2.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Problems/04-Mechanical-Systems/014-MK-Freq-Response/xMKsol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Problems/04-Mechanical-Systems/017-MKB-Freq-Response/xMKB.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Problems/04-Mechanical-Systems/018-MKB2-Freq-Response/xmkb2.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Problems/04-Mechanical-Systems/021-Sliding-Damped/slidingsol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Problems/04-Mechanical-Systems/024-Car-Suspension-2/carsuspension2sol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Problems/04-Mechanical-Systems/028-massspringdampers-1/msdsol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Problems/06-Fluid-Systems/003-shower/showersol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Problems/07-Thermal-Systems/002-thermalblock1/thermalblocksol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Problems/07-Thermal-Systems/003-thermalblock2/thermalblock2sol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Problems/07-Thermal-Systems/004-transistor/transistorsol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Problems/10-Differential-Equations/001-diff-eq-1/diffplot1sol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Problems/10-Differential-Equations/002-diff-eq-2/diff2sol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Problems/10-Differential-Equations/003-diff-eq-3/diff3sol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Problems/10-Differential-Equations/004-euler-theorem-1/euler1sol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Problems/10-Differential-Equations/010-zsr-2/zsrsol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Problems/11-Frequency-Response/004-LRC-Frequency-Response/xLCR.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Problems/12-Signals,-Transforms,-and-Transfer-Functions/007-signal-in-time-and-frequency-domain/xsketchsignal.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Problems/12-Signals,-Transforms,-and-Transfer-Functions/008-transfer-function-and-time-constants/xsketches.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Problems/12-Signals,-Transforms,-and-Transfer-Functions/010-spring-mass-system/springmasssol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Problems/12-Signals,-Transforms,-and-Transfer-Functions/011-Transfer-Function/tfsol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Problems/13-Controls/001-Rooftop-Antenna/xp4.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Problems/15-MATLAB-and-Simulink/001-Spirograph/spirograph.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Problems/15-MATLAB-and-Simulink/001-Spirograph/spirographsol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Problems/15-MATLAB-and-Simulink/001-Spirograph/spisol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Problems/16-Case-Studies/002-CD-Player-2/EqVelFdbksol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Problems/16-Case-Studies/002-CD-Player-2/velfdbksol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Problems/16-Case-Studies/006-Pinewood-Derby-3/car.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Problems/16-Case-Studies/006-Pinewood-Derby-3/carsol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Problems/16-Case-Studies/006-Pinewood-Derby-3/carvisc.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Problems/16-Case-Studies/006-Pinewood-Derby-3/carviscsol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Problems/16-Case-Studies/008-Pinewood-Derby-5/car2sol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Problems/16-Case-Studies/008-Pinewood-Derby-5/cardragsol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Problems/16-Case-Studies/009-Engine-Block-Vibration-1/enginebodesol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Problems/16-Case-Studies/010-Engine-Block-Vibration-2/enginevibration2sol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Problems/16-Case-Studies/011-Engine-Block-Vibration-3/EqEngStartsol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Problems/16-Case-Studies/011-Engine-Block-Vibration-3/engstartsol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Problems/16-Case-Studies/027-Plate-On-Springs-Damped-6/eqpossol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/Problems/16-Case-Studies/027-Plate-On-Springs-Damped-6/possol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/archive/Auxfiles/EqEngStartsol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/archive/Auxfiles/EqVelFdbksol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/archive/Auxfiles/Eqblockedspringssol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/archive/Auxfiles/Eqcrashworthinesssol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/archive/Auxfiles/blockedspringssol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/archive/Auxfiles/car.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/archive/Auxfiles/car2sol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/archive/Auxfiles/cardragsol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/archive/Auxfiles/carsol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/archive/Auxfiles/carsuspension2sol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/archive/Auxfiles/carvisc.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/archive/Auxfiles/carviscsol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/archive/Auxfiles/crashworthinesssol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/archive/Auxfiles/diff2sol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/archive/Auxfiles/diff3sol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/archive/Auxfiles/diffplot1sol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/archive/Auxfiles/enginebodesol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/archive/Auxfiles/enginevibration2sol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/archive/Auxfiles/engstartsol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/archive/Auxfiles/eqpos.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/archive/Auxfiles/eqpos2.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/archive/Auxfiles/eqpossol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/archive/Auxfiles/euler1sol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/archive/Auxfiles/msdsol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/archive/Auxfiles/pos.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/archive/Auxfiles/pos2.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/archive/Auxfiles/possol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/archive/Auxfiles/showersol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/archive/Auxfiles/slidingsol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/archive/Auxfiles/spirograph.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/archive/Auxfiles/spirographsol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/archive/Auxfiles/spisol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/archive/Auxfiles/structurehighersol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/archive/Auxfiles/thermalblock2sol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/archive/Auxfiles/thermalblocksol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/archive/Auxfiles/transistorsol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/archive/Auxfiles/velfdbksol.m
+parsing /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-x9gl5z3g/snapshot/archive/Auxfiles/zsrsol.m
+OCTAVE_VERSION=11.3.0
+warning: Invalid UTF-8 byte sequences have been replaced.
+warning: called from
+    parse_all at line 6 column 3
+
+warning: Invalid UTF-8 byte sequences have been replaced.
+warning: called from
+    parse_all at line 6 column 3
+
+warning: Invalid UTF-8 byte sequences have been replaced.
+warning: called from
+    parse_all at line 6 column 3
+

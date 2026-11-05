@@ -1,0 +1,3 @@
+graphics_toolkit('gnuplot'); set(0,'defaultfigurevisible','off'); pause('off'); cd('/private/tmp/problemarium-matlab-final-03/plots/springmasssol'); run('/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-matlab-u70rkm3y/snapshot/Problems/12-Signals,-Transforms,-and-Transfer-Functions/010-spring-mass-system/springmasssol.m'); drawnow;
+figs=findall(0,'type','figure'); assert(~isempty(figs)); graphics_toolkit(figs(1),'gnuplot'); print(figs(1),'/private/tmp/problemarium-matlab-final-03/plots/springmasssol/springmass.png','-dpng');
+fid=fopen('/private/tmp/problemarium-matlab-final-03/plots/springmasssol/result.json','w'); fputs(fid,jsonencode(struct('figures',numel(figs)))); fclose(fid);

@@ -1,0 +1,331 @@
+diff --git a/Old and Unused Files/Problem-Set-6/xoldprobs/022-spring-mass-system/springmasssol.m b/Old and Unused Files/Problem-Set-6/xoldprobs/022-spring-mass-system/springmasssol.m
+index a538d00..c536ba3 100755
+--- a/Old and Unused Files/Problem-Set-6/xoldprobs/022-spring-mass-system/springmasssol.m	
++++ b/Old and Unused Files/Problem-Set-6/xoldprobs/022-spring-mass-system/springmasssol.m	
+@@ -15,4 +15,5 @@ else
+         -(1-C*exp(-0.5*(t(i)-10))*sin(wd*(t(i)-10)+phi));
+ end
+ X=[X,x]; %Adds new x(t_i) to matrix x(t)
+-end plot(t,X)
++end
++plot(t,X)
+diff --git a/Old and Unused Files/Problem-Set-6/xoldprobs/033-Transfer-Function/tfsol.m b/Old and Unused Files/Problem-Set-6/xoldprobs/033-Transfer-Function/tfsol.m
+index 212f846..a4af357 100755
+--- a/Old and Unused Files/Problem-Set-6/xoldprobs/033-Transfer-Function/tfsol.m	
++++ b/Old and Unused Files/Problem-Set-6/xoldprobs/033-Transfer-Function/tfsol.m	
+@@ -6,4 +6,4 @@ plot(Ar,Ai,'o',Br,Bi,'x')
+ 
+ grid on;
+ figure(2)
+-step(num,den)
+\ No newline at end of file
++step(tf(num,den))
+\ No newline at end of file
+diff --git a/Problems/04-Mechanical-Systems/005-Blocked-Springs/blockedspringssol.m b/Problems/04-Mechanical-Systems/005-Blocked-Springs/blockedspringssol.m
+index 181a2b6..46f7b6f 100755
+--- a/Problems/04-Mechanical-Systems/005-Blocked-Springs/blockedspringssol.m
++++ b/Problems/04-Mechanical-Systems/005-Blocked-Springs/blockedspringssol.m
+@@ -15,10 +15,16 @@ fa= 4448;
+ %	Input initial conditions.
+ y0= 0;
+ v0= 0;
+-tspan = input('Enter the duration "T" of the desired time history, in seconds ');
++T = input('Enter the duration "T" of the desired time history, in seconds ');
++if ~(isnumeric(T) && isreal(T) && isscalar(T) && ...
++        ~isnan(T) && ~isinf(T) && T > 0)
++    error('Problemarium:InvalidDuration', ...
++        'T must be a positive finite real numeric scalar.');
++end
++tspan = [0 double(T)];
+ X0 = [ y0 ; v0 ];
+ % Integrate equations of motion
+-[t,X] = ode45('Eqblockedspringssol', tspan, X0);
++[t,X] = ode45(@Eqblockedspringssol, tspan, X0);
+ % Plot results
+ plot(t,X(:,1)), title('Time History of Displacement'),
+ xlabel('Time  [Seconds]'), ylabel('Displacement  [meters]'), pause
+\ No newline at end of file
+diff --git a/Problems/04-Mechanical-Systems/011-Crashworthiness/crashworthinesssol.m b/Problems/04-Mechanical-Systems/011-Crashworthiness/crashworthinesssol.m
+index 1da7815..0126def 100755
+--- a/Problems/04-Mechanical-Systems/011-Crashworthiness/crashworthinesssol.m
++++ b/Problems/04-Mechanical-Systems/011-Crashworthiness/crashworthinesssol.m
+@@ -18,10 +18,16 @@ b = 2*zeta*29.33*907.2;
+ %	Input initial conditions.
+ x0= 0;
+ v0= 4.470;
+-tspan = input('Enter the duration "T" of the desired time history, in seconds ');
++T = input('Enter the duration "T" of the desired time history, in seconds ');
++if ~(isnumeric(T) && isreal(T) && isscalar(T) && ...
++        ~isnan(T) && ~isinf(T) && T > 0)
++    error('Problemarium:InvalidDuration', ...
++        'T must be a positive finite real numeric scalar.');
++end
++tspan = [0 double(T)];
+ X0 = [ x0 ; v0 ];
+ % Integrate equations of motion
+-[t,X] = ode45('Eqcrashworthinesssol.m', tspan, X0);
++[t,X] = ode45(@Eqcrashworthinesssol, tspan, X0);
+ % Obtain outputs
+ disp = X(:,1);
+ decel = (k/m)*X(:,1) + (b/m)*X(:,2);
+diff --git a/Problems/12-Signals,-Transforms,-and-Transfer-Functions/010-spring-mass-system/springmasssol.m b/Problems/12-Signals,-Transforms,-and-Transfer-Functions/010-spring-mass-system/springmasssol.m
+index a538d00..c536ba3 100755
+--- a/Problems/12-Signals,-Transforms,-and-Transfer-Functions/010-spring-mass-system/springmasssol.m
++++ b/Problems/12-Signals,-Transforms,-and-Transfer-Functions/010-spring-mass-system/springmasssol.m
+@@ -15,4 +15,5 @@ else
+         -(1-C*exp(-0.5*(t(i)-10))*sin(wd*(t(i)-10)+phi));
+ end
+ X=[X,x]; %Adds new x(t_i) to matrix x(t)
+-end plot(t,X)
++end
++plot(t,X)
+diff --git a/Problems/12-Signals,-Transforms,-and-Transfer-Functions/011-Transfer-Function/tfsol.m b/Problems/12-Signals,-Transforms,-and-Transfer-Functions/011-Transfer-Function/tfsol.m
+index 212f846..a4af357 100755
+--- a/Problems/12-Signals,-Transforms,-and-Transfer-Functions/011-Transfer-Function/tfsol.m
++++ b/Problems/12-Signals,-Transforms,-and-Transfer-Functions/011-Transfer-Function/tfsol.m
+@@ -6,4 +6,4 @@ plot(Ar,Ai,'o',Br,Bi,'x')
+ 
+ grid on;
+ figure(2)
+-step(num,den)
+\ No newline at end of file
++step(tf(num,den))
+\ No newline at end of file
+diff --git a/Problems/13-Controls/001-Rooftop-Antenna/xp4.m b/Problems/13-Controls/001-Rooftop-Antenna/xp4.m
+index c3bdb45..a268fcc 100755
+--- a/Problems/13-Controls/001-Rooftop-Antenna/xp4.m
++++ b/Problems/13-Controls/001-Rooftop-Antenna/xp4.m
+@@ -7,7 +7,7 @@ xt=1+1.01*exp(-5*t).*sin(31.22*t-1.73);
+ figure(1)
+ subplot(211)
+ 
+-plot(real(s),imag(s),'X')
++plot(real(s),imag(s),'x')
+ axis([-10 0 -35 35]); axis square; 
+ xlabel('Re')
+ ylabel('Im')
+diff --git a/Problems/16-Case-Studies/002-CD-Player-2/velfdbksol.m b/Problems/16-Case-Studies/002-CD-Player-2/velfdbksol.m
+index 8505b48..eaa8780 100755
+--- a/Problems/16-Case-Studies/002-CD-Player-2/velfdbksol.m
++++ b/Problems/16-Case-Studies/002-CD-Player-2/velfdbksol.m
+@@ -46,4 +46,4 @@ plot(t,Tm)
+ xlabel('Time [seconds]')
+ ylabel('Motor Torque [Newton meters]')
+ title('Time History of Motor Torque')
+-grid\\
++grid
+diff --git a/Problems/16-Case-Studies/006-Pinewood-Derby-3/car.m b/Problems/16-Case-Studies/006-Pinewood-Derby-3/car.m
+index f259a4d..4628e38 100755
+--- a/Problems/16-Case-Studies/006-Pinewood-Derby-3/car.m
++++ b/Problems/16-Case-Studies/006-Pinewood-Derby-3/car.m
+@@ -26,9 +26,9 @@ tspan = input('Enter time interval of integration in seconds: ');
+ 
+ %	Plot the results.
+ plot(t,v)
+-xlabel('Time [seconds]'
+-ylabel('Speed, [meters/second]'
+-title('Speed of car on incline'
++xlabel('Time [seconds]')
++ylabel('Speed, [meters/second]')
++title('Speed of car on incline')
+ grid
+ 
+ %	Print out speed at final instant.
+diff --git a/Problems/16-Case-Studies/006-Pinewood-Derby-3/carsol.m b/Problems/16-Case-Studies/006-Pinewood-Derby-3/carsol.m
+index 97a6692..c3b780a 100755
+--- a/Problems/16-Case-Studies/006-Pinewood-Derby-3/carsol.m
++++ b/Problems/16-Case-Studies/006-Pinewood-Derby-3/carsol.m
+@@ -7,15 +7,15 @@
+ %	This equation is stored in a separate m-file 'car_visc_sol' called by this
+ %	program (a tedious MATLAB detail
+ %	Declare global parameters (a MATLAB detail
+-global g alpha b
++global g alpha b m
+ %	Input parameter value
+ g= 9.81
+ m = input('Enter the mass of the car in SI units: ')
+ alpha = input('Enter the angle of the incline in degrees: ')
+-b = input('Enter the value of the friction coefficient "b" in SI units: '
++b = input('Enter the value of the friction coefficient "b" in SI units: ')
+ 
+ %Input initial conditions.
+-v0 = input('Enter the initial velocity in SI units: '
++v0 = input('Enter the initial velocity in SI units: ')
+ 
+ %	Input integration time.
+ tspan = input('Enter time interval of integration in seconds: ');
+diff --git a/Problems/16-Case-Studies/011-Engine-Block-Vibration-3/EqEngStartsol.m b/Problems/16-Case-Studies/011-Engine-Block-Vibration-3/EqEngStartsol.m
+index c80d0c3..07321b1 100755
+--- a/Problems/16-Case-Studies/011-Engine-Block-Vibration-3/EqEngStartsol.m
++++ b/Problems/16-Case-Studies/011-Engine-Block-Vibration-3/EqEngStartsol.m
+@@ -7,4 +7,3 @@ global m k b fa Om
+ 
+ Xdot = [ 0  1 ; -k/m -b/m ]*X + [ 0 ; fa/m*sin(Om*t)];
+ 
+-\end{verbatim}
+\ No newline at end of file
+diff --git a/Problems/16-Case-Studies/011-Engine-Block-Vibration-3/engstartsol.m b/Problems/16-Case-Studies/011-Engine-Block-Vibration-3/engstartsol.m
+index b8ac76e..6cce265 100755
+--- a/Problems/16-Case-Studies/011-Engine-Block-Vibration-3/engstartsol.m
++++ b/Problems/16-Case-Studies/011-Engine-Block-Vibration-3/engstartsol.m
+@@ -20,10 +20,16 @@ Om= input('Enter the frequency OMEGA of the suddenly applied force in rad/sec ')
+ %	Input initial conditions.
+ y0= 0;
+ v0= 0;
+-tspan = input('Enter the duration "T" of the desired time history, in seconds ');
++T = input('Enter the duration "T" of the desired time history, in seconds ');
++if ~(isnumeric(T) && isreal(T) && isscalar(T) && ...
++        ~isnan(T) && ~isinf(T) && T > 0)
++    error('Problemarium:InvalidDuration', ...
++        'T must be a positive finite real numeric scalar.');
++end
++tspan = [0 double(T)];
+ X0 = [ y0 ; v0 ];
+ % Integrate equations of motion
+-[t,X] = ode45('EqEngStartsol', tspan, X0);
++[t,X] = ode45(@EqEngStartsol, tspan, X0);
+ % Construct power variables
+ Pin = fa * sin(Om*t) .* X(:,2);
+ Pdiss = b*X(:,2).^2;
+@@ -40,4 +46,3 @@ xlabel('Time [Seconds]'), ylabel('Power Dissipated [Watts]'), pause
+ 
+ subplot(224),plot(t, Pstored), title('History of Power Stored'),
+ xlabel('Time [Seconds]'), ylabel('Power Flow into Storage [Watts]')
+-\end{verbatim}
+\ No newline at end of file
+diff --git a/archive/Auxfiles/EqEngStartsol.m b/archive/Auxfiles/EqEngStartsol.m
+index c80d0c3..07321b1 100755
+--- a/archive/Auxfiles/EqEngStartsol.m
++++ b/archive/Auxfiles/EqEngStartsol.m
+@@ -7,4 +7,3 @@ global m k b fa Om
+ 
+ Xdot = [ 0  1 ; -k/m -b/m ]*X + [ 0 ; fa/m*sin(Om*t)];
+ 
+-\end{verbatim}
+\ No newline at end of file
+diff --git a/archive/Auxfiles/blockedspringssol.m b/archive/Auxfiles/blockedspringssol.m
+index 181a2b6..46f7b6f 100755
+--- a/archive/Auxfiles/blockedspringssol.m
++++ b/archive/Auxfiles/blockedspringssol.m
+@@ -15,10 +15,16 @@ fa= 4448;
+ %	Input initial conditions.
+ y0= 0;
+ v0= 0;
+-tspan = input('Enter the duration "T" of the desired time history, in seconds ');
++T = input('Enter the duration "T" of the desired time history, in seconds ');
++if ~(isnumeric(T) && isreal(T) && isscalar(T) && ...
++        ~isnan(T) && ~isinf(T) && T > 0)
++    error('Problemarium:InvalidDuration', ...
++        'T must be a positive finite real numeric scalar.');
++end
++tspan = [0 double(T)];
+ X0 = [ y0 ; v0 ];
+ % Integrate equations of motion
+-[t,X] = ode45('Eqblockedspringssol', tspan, X0);
++[t,X] = ode45(@Eqblockedspringssol, tspan, X0);
+ % Plot results
+ plot(t,X(:,1)), title('Time History of Displacement'),
+ xlabel('Time  [Seconds]'), ylabel('Displacement  [meters]'), pause
+\ No newline at end of file
+diff --git a/archive/Auxfiles/car.m b/archive/Auxfiles/car.m
+index f259a4d..4628e38 100755
+--- a/archive/Auxfiles/car.m
++++ b/archive/Auxfiles/car.m
+@@ -26,9 +26,9 @@ tspan = input('Enter time interval of integration in seconds: ');
+ 
+ %	Plot the results.
+ plot(t,v)
+-xlabel('Time [seconds]'
+-ylabel('Speed, [meters/second]'
+-title('Speed of car on incline'
++xlabel('Time [seconds]')
++ylabel('Speed, [meters/second]')
++title('Speed of car on incline')
+ grid
+ 
+ %	Print out speed at final instant.
+diff --git a/archive/Auxfiles/carsol.m b/archive/Auxfiles/carsol.m
+index 97a6692..c3b780a 100755
+--- a/archive/Auxfiles/carsol.m
++++ b/archive/Auxfiles/carsol.m
+@@ -7,15 +7,15 @@
+ %	This equation is stored in a separate m-file 'car_visc_sol' called by this
+ %	program (a tedious MATLAB detail
+ %	Declare global parameters (a MATLAB detail
+-global g alpha b
++global g alpha b m
+ %	Input parameter value
+ g= 9.81
+ m = input('Enter the mass of the car in SI units: ')
+ alpha = input('Enter the angle of the incline in degrees: ')
+-b = input('Enter the value of the friction coefficient "b" in SI units: '
++b = input('Enter the value of the friction coefficient "b" in SI units: ')
+ 
+ %Input initial conditions.
+-v0 = input('Enter the initial velocity in SI units: '
++v0 = input('Enter the initial velocity in SI units: ')
+ 
+ %	Input integration time.
+ tspan = input('Enter time interval of integration in seconds: ');
+diff --git a/archive/Auxfiles/crashworthinesssol.m b/archive/Auxfiles/crashworthinesssol.m
+index 1da7815..0126def 100755
+--- a/archive/Auxfiles/crashworthinesssol.m
++++ b/archive/Auxfiles/crashworthinesssol.m
+@@ -18,10 +18,16 @@ b = 2*zeta*29.33*907.2;
+ %	Input initial conditions.
+ x0= 0;
+ v0= 4.470;
+-tspan = input('Enter the duration "T" of the desired time history, in seconds ');
++T = input('Enter the duration "T" of the desired time history, in seconds ');
++if ~(isnumeric(T) && isreal(T) && isscalar(T) && ...
++        ~isnan(T) && ~isinf(T) && T > 0)
++    error('Problemarium:InvalidDuration', ...
++        'T must be a positive finite real numeric scalar.');
++end
++tspan = [0 double(T)];
+ X0 = [ x0 ; v0 ];
+ % Integrate equations of motion
+-[t,X] = ode45('Eqcrashworthinesssol.m', tspan, X0);
++[t,X] = ode45(@Eqcrashworthinesssol, tspan, X0);
+ % Obtain outputs
+ disp = X(:,1);
+ decel = (k/m)*X(:,1) + (b/m)*X(:,2);
+diff --git a/archive/Auxfiles/engstartsol.m b/archive/Auxfiles/engstartsol.m
+index b8ac76e..6cce265 100755
+--- a/archive/Auxfiles/engstartsol.m
++++ b/archive/Auxfiles/engstartsol.m
+@@ -20,10 +20,16 @@ Om= input('Enter the frequency OMEGA of the suddenly applied force in rad/sec ')
+ %	Input initial conditions.
+ y0= 0;
+ v0= 0;
+-tspan = input('Enter the duration "T" of the desired time history, in seconds ');
++T = input('Enter the duration "T" of the desired time history, in seconds ');
++if ~(isnumeric(T) && isreal(T) && isscalar(T) && ...
++        ~isnan(T) && ~isinf(T) && T > 0)
++    error('Problemarium:InvalidDuration', ...
++        'T must be a positive finite real numeric scalar.');
++end
++tspan = [0 double(T)];
+ X0 = [ y0 ; v0 ];
+ % Integrate equations of motion
+-[t,X] = ode45('EqEngStartsol', tspan, X0);
++[t,X] = ode45(@EqEngStartsol, tspan, X0);
+ % Construct power variables
+ Pin = fa * sin(Om*t) .* X(:,2);
+ Pdiss = b*X(:,2).^2;
+@@ -40,4 +46,3 @@ xlabel('Time [Seconds]'), ylabel('Power Dissipated [Watts]'), pause
+ 
+ subplot(224),plot(t, Pstored), title('History of Power Stored'),
+ xlabel('Time [Seconds]'), ylabel('Power Flow into Storage [Watts]')
+-\end{verbatim}
+\ No newline at end of file
+diff --git a/archive/Auxfiles/velfdbksol.m b/archive/Auxfiles/velfdbksol.m
+index 8505b48..eaa8780 100755
+--- a/archive/Auxfiles/velfdbksol.m
++++ b/archive/Auxfiles/velfdbksol.m
+@@ -46,4 +46,4 @@ plot(t,Tm)
+ xlabel('Time [seconds]')
+ ylabel('Motor Torque [Newton meters]')
+ title('Time History of Motor Torque')
+-grid\\
++grid

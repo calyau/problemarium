@@ -1,0 +1,31 @@
+commit 63230ff7facf42b03d7043b3fcbf0a674f67740c
+Author:     Duncan McGreggor <oubiwann@gmail.com>
+AuthorDate: Thu Nov 5 04:20:12 2026 -0600
+Commit:     Duncan McGreggor <oubiwann@gmail.com>
+CommitDate: Thu Nov 5 04:20:12 2026 -0600
+
+    Repair selected MATLAB teaching scripts
+    
+    Apply the approved parser, callback, interval and duration fixes to the selected examples and their exact flat Auxfiles copies. Preserve the named historical copies and original equations, comments, parameters, and line endings.
+    
+    Teaching content and mathematics remain credited to David Trumper <trumper@mit.edu>. Duncan McGreggor is the committer; this is AI-assisted maintenance.
+
+commit d8c633c404e0c8afeeea88787246f6d29c8d36ac
+Author:     Duncan McGreggor <oubiwann@gmail.com>
+AuthorDate: Thu Nov 5 04:20:23 2026 -0600
+Commit:     Duncan McGreggor <oubiwann@gmail.com>
+CommitDate: Thu Nov 5 04:20:23 2026 -0600
+
+    Add Octave runtime tests and MATLAB guide
+    
+    Add the standard-library private-copy harness for complete tracked-script parsing, selected fresh executions, analytical callbacks, controlled interactive drivers, compatibility plots, and source identity checks. Document the actual runtime commands, bounds, population semantics, credits, and limits.
+    
+    Harness and documentation are AI-assisted maintenance by Duncan McGreggor. The MATLAB teaching examples and mathematics remain credited to David Trumper <trumper@mit.edu>.
+
+commit 6ea89292546a5dc8bf4137fcce57c6aba9a8ec47
+Author:     Duncan McGreggor <oubiwann@gmail.com>
+AuthorDate: Thu Nov 5 04:51:39 2026 -0600
+Commit:     Duncan McGreggor <oubiwann@gmail.com>
+CommitDate: Thu Nov 5 04:51:39 2026 -0600
+
+    Fix MATLAB harness source boundary

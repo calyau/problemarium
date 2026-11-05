@@ -1,0 +1,49 @@
+{
+  "exact_cumulative_source_paths": [
+    "Old and Unused Files/Problem-Set-6/xoldprobs/022-spring-mass-system/springmasssol.m",
+    "Old and Unused Files/Problem-Set-6/xoldprobs/033-Transfer-Function/tfsol.m",
+    "Problems/04-Mechanical-Systems/005-Blocked-Springs/blockedspringssol.m",
+    "Problems/04-Mechanical-Systems/011-Crashworthiness/crashworthinesssol.m",
+    "Problems/12-Signals,-Transforms,-and-Transfer-Functions/010-spring-mass-system/springmasssol.m",
+    "Problems/12-Signals,-Transforms,-and-Transfer-Functions/011-Transfer-Function/tfsol.m",
+    "Problems/13-Controls/001-Rooftop-Antenna/xp4.m",
+    "Problems/16-Case-Studies/002-CD-Player-2/velfdbksol.m",
+    "Problems/16-Case-Studies/006-Pinewood-Derby-3/car.m",
+    "Problems/16-Case-Studies/006-Pinewood-Derby-3/carsol.m",
+    "Problems/16-Case-Studies/011-Engine-Block-Vibration-3/EqEngStartsol.m",
+    "Problems/16-Case-Studies/011-Engine-Block-Vibration-3/engstartsol.m",
+    "archive/Auxfiles/EqEngStartsol.m",
+    "archive/Auxfiles/blockedspringssol.m",
+    "archive/Auxfiles/car.m",
+    "archive/Auxfiles/carsol.m",
+    "archive/Auxfiles/crashworthinesssol.m",
+    "archive/Auxfiles/engstartsol.m",
+    "archive/Auxfiles/velfdbksol.m",
+    "docs/MATLAB.md",
+    "t/test_matlab_runtime.py"
+  ],
+  "ordinary_paths": 100,
+  "unique_contents": 54,
+  "full_parser_inputs": 114,
+  "parser_passes": 113,
+  "known_negative": "Old and Unused Files/Working Files/hw2_prob1.asv",
+  "eligible": 33,
+  "eligible_completed": 33,
+  "excluded_distinct_contents": 21,
+  "embedded_print_scripts": [
+    {
+      "path": "Old and Unused Files/Working Files/hw3_prob1.m",
+      "returncode": 0,
+      "completed": true,
+      "log": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice03-matlab-runtime/artifacts/fresh-review/actual final runtime/eligible-runs/012/console.txt"
+    },
+    {
+      "path": "Old and Unused Files/Working Files/prob5.m",
+      "returncode": 0,
+      "completed": true,
+      "log": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice03-matlab-runtime/artifacts/fresh-review/actual final runtime/eligible-runs/014/console.txt"
+    }
+  ],
+  "scratch_contained_and_cleaned": true,
+  "source_pin": "6ea89292546a5dc8bf4137fcce57c6aba9a8ec47"
+}

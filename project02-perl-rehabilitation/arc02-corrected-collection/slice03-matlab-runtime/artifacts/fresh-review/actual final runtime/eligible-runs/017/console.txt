@@ -1,0 +1,232 @@
+k = 50000
+b = 2000
+m = 500
+F = 500
+wn = 10
+zeta = 0.2000
+wd = 9.7980
+sigma = 2
+A = -0.010000
+B = -2.0412e-03
+cd =
+
+ Columns 1 through 6:
+
+            0   4.6788e-05   1.7523e-04   3.6936e-04   6.1552e-04   9.0204e-04
+
+ Columns 7 through 12:
+
+   1.2190e-03   1.5580e-03   1.9121e-03   2.2752e-03   2.6424e-03   3.0097e-03
+
+ Columns 13 through 18:
+
+   3.3737e-03   3.7318e-03   4.0817e-03   4.4217e-03   4.7507e-03   5.0675e-03
+
+ Columns 19 through 24:
+
+   5.3716e-03   5.6625e-03   5.9399e-03   6.2039e-03   6.4543e-03   6.6915e-03
+
+ Columns 25 through 30:
+
+   6.9156e-03   7.1270e-03   7.3262e-03   7.5134e-03   7.6892e-03   7.8541e-03
+
+ Columns 31 through 36:
+
+   8.0085e-03   8.1530e-03   8.2880e-03   8.4140e-03   8.5316e-03   8.6411e-03
+
+ Columns 37 through 42:
+
+   8.7431e-03   8.8380e-03   8.9262e-03   9.0081e-03   9.0842e-03   9.1548e-03
+
+ Columns 43 through 48:
+
+   9.2202e-03   9.2809e-03   9.3370e-03   9.3890e-03   9.4371e-03   9.4816e-03
+
+ Columns 49 through 54:
+
+   9.5227e-03   9.5607e-03   9.5957e-03   9.6281e-03   9.6580e-03   9.6855e-03
+
+ Columns 55 through 60:
+
+   9.7109e-03   9.7344e-03   9.7559e-03   9.7758e-03   9.7941e-03   9.8110e-03
+
+ Columns 61 through 66:
+
+   9.8265e-03   9.8408e-03   9.8539e-03   9.8659e-03   9.8770e-03   9.8872e-03
+
+ Columns 67 through 72:
+
+   9.8966e-03   9.9052e-03   9.9131e-03   9.9204e-03   9.9270e-03   9.9332e-03
+
+ Columns 73 through 78:
+
+   9.9388e-03   9.9439e-03   9.9487e-03   9.9530e-03   9.9570e-03   9.9606e-03
+
+ Columns 79 through 84:
+
+   9.9639e-03   9.9670e-03   9.9698e-03   9.9724e-03   9.9747e-03   9.9769e-03
+
+ Columns 85 through 90:
+
+   9.9789e-03   9.9807e-03   9.9823e-03   9.9838e-03   9.9852e-03   9.9865e-03
+
+ Columns 91 through 96:
+
+   9.9877e-03   9.9887e-03   9.9897e-03   9.9906e-03   9.9914e-03   9.9921e-03
+
+ Columns 97 through 102:
+
+   9.9928e-03   9.9934e-03   9.9940e-03   9.9945e-03   9.9950e-03   9.9954e-03
+
+ Columns 103 through 108:
+
+   9.9958e-03   9.9962e-03   9.9965e-03   9.9968e-03   9.9971e-03   9.9974e-03
+
+ Columns 109 through 114:
+
+   9.9976e-03   9.9978e-03   9.9980e-03   9.9982e-03   9.9983e-03   9.9985e-03
+
+ Columns 115 through 120:
+
+   9.9986e-03   9.9987e-03   9.9988e-03   9.9989e-03   9.9990e-03   9.9991e-03
+
+ Columns 121 through 126:
+
+   9.9992e-03   9.9993e-03   9.9993e-03   9.9994e-03   9.9994e-03   9.9995e-03
+
+ Columns 127 through 132:
+
+   9.9995e-03   9.9996e-03   9.9996e-03   9.9997e-03   9.9997e-03   9.9997e-03
+
+ Columns 133 through 138:
+
+   9.9997e-03   9.9998e-03   9.9998e-03   9.9998e-03   9.9998e-03   9.9998e-03
+
+ Columns 139 through 144:
+
+   9.9998e-03   9.9999e-03   9.9999e-03   9.9999e-03   9.9999e-03   9.9999e-03
+
+ Columns 145 through 150:
+
+   9.9999e-03   9.9999e-03   9.9999e-03   9.9999e-03   9.9999e-03   9.9999e-03
+
+ Columns 151 through 156:
+
+   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02
+
+ Columns 157 through 162:
+
+   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02
+
+ Columns 163 through 168:
+
+   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02
+
+ Columns 169 through 174:
+
+   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02
+
+ Columns 175 through 180:
+
+   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02
+
+ Columns 181 through 186:
+
+   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02
+
+ Columns 187 through 192:
+
+   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02
+
+ Columns 193 through 198:
+
+   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02
+
+ Columns 199 through 204:
+
+   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02
+
+ Columns 205 through 210:
+
+   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02
+
+ Columns 211 through 216:
+
+   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02
+
+ Columns 217 through 222:
+
+   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02
+
+ Columns 223 through 228:
+
+   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02
+
+ Columns 229 through 234:
+
+   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02
+
+ Columns 235 through 240:
+
+   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02
+
+ Columns 241 through 246:
+
+   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02
+
+ Columns 247 through 252:
+
+   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02
+
+ Columns 253 through 258:
+
+   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02
+
+ Columns 259 through 264:
+
+   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02
+
+ Columns 265 through 270:
+
+   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02
+
+ Columns 271 through 276:
+
+   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02
+
+ Columns 277 through 282:
+
+   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02
+
+ Columns 283 through 288:
+
+   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02
+
+ Columns 289 through 294:
+
+   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02
+
+ Columns 295 through 300:
+
+   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02   1.0000e-02
+
+ Column 301:
+
+   1.0000e-02
+
+PROBLEMARIUM_RUN_OK
+warning: using the gnuplot graphics toolkit is discouraged
+
+The gnuplot graphics toolkit is not actively maintained and has a number
+of limitations that are unlikely to be fixed.  Communication with gnuplot
+uses a one-directional pipe and limited information is passed back to the
+Octave interpreter so most changes made interactively in the plot window
+will not be reflected in the graphics properties managed by Octave.  For
+example, if the plot window is closed with a mouse click, Octave will not
+be notified and will not update its internal list of open figure windows.
+The qt toolkit is recommended instead.
+warning: using the fltk graphics toolkit is discouraged
+
+The FLTK graphics toolkit is not actively maintained and has a number
+of limitations that are unlikely to be fixed.
+The qt toolkit is recommended instead.

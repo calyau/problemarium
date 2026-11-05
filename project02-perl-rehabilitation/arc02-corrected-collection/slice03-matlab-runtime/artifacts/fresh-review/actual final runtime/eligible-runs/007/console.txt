@@ -1,0 +1,107 @@
+m1 = 25
+b1 = 1
+k1 = 100
+m2 = 1
+b2 = 1
+k2 = 10000
+
+Transfer function 'm_1' from input 'u1' to output ...
+
+ y1:  25 s^2 + 2 s + 1.01e+04
+
+Continuous-time model.
+
+Transfer function 'm_2' from input 'u1' to output ...
+
+ y1:  s^2 + s + 1e+04
+
+Continuous-time model.
+
+Transfer function 'b_2' from input 'u1' to output ...
+
+ y1:  s + 1e+04
+
+Continuous-time model.
+
+Transfer function 'H_1' from input 'u1' to output ...
+
+                        s^2 + s + 1e+04                   
+ y1:  ----------------------------------------------------
+      25 s^4 + 27 s^3 + 2.601e+05 s^2 + 1.01e+04 s + 1e+06
+
+Continuous-time model.
+
+Transfer function 'H_2' from input 'u1' to output ...
+
+                           s + 1e+04                      
+ y1:  ----------------------------------------------------
+      25 s^4 + 27 s^3 + 2.601e+05 s^2 + 1.01e+04 s + 1e+06
+
+Continuous-time model.
+
+Zero/pole/gain model 'ZPK_1':
+
+y1 <- u1:
+gain:  0.04
+zeros:
+  -0.5+99.9987i
+  -0.5-99.9987i
+poles:
+  -0.52077+101.98i
+  -0.52077-101.98i
+  -0.0192302+1.96105i
+  -0.0192302-1.96105i
+
+Continuous-time model.
+
+Zero/pole/gain model 'ZPK_2':
+
+y1 <- u1:
+gain:  0.04
+zeros:
+  -10000
+poles:
+  -0.52077+101.98i
+  -0.52077-101.98i
+  -0.0192302+1.96105i
+  -0.0192302-1.96105i
+
+Continuous-time model.
+Z1 =
+
+   -0.500 + 99.999i
+   -0.500 - 99.999i
+
+P1 =
+
+    -0.5208 + 101.9798i
+    -0.5208 - 101.9798i
+    -0.0192 +   1.9611i
+    -0.0192 -   1.9611i
+
+K1 = 0.040000
+Z2 = -10000
+P2 =
+
+    -0.5208 + 101.9798i
+    -0.5208 - 101.9798i
+    -0.0192 +   1.9611i
+    -0.0192 -   1.9611i
+
+K2 = 0.040000
+PROBLEMARIUM_RUN_OK
+warning: using the gnuplot graphics toolkit is discouraged
+
+The gnuplot graphics toolkit is not actively maintained and has a number
+of limitations that are unlikely to be fixed.  Communication with gnuplot
+uses a one-directional pipe and limited information is passed back to the
+Octave interpreter so most changes made interactively in the plot window
+will not be reflected in the graphics properties managed by Octave.  For
+example, if the plot window is closed with a mouse click, Octave will not
+be notified and will not update its internal list of open figure windows.
+The qt toolkit is recommended instead.
+warning: using the fltk graphics toolkit is discouraged
+
+The FLTK graphics toolkit is not actively maintained and has a number
+of limitations that are unlikely to be fixed.
+The qt toolkit is recommended instead.

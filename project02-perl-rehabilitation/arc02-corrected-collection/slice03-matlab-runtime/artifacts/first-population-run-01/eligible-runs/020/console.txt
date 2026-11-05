@@ -1,0 +1,37 @@
+cB = 38.500
+cW = 4200
+rbw = 0.1000
+rwa = 17
+twinit = 25
+twdiff = 0
+m = 274890
+c = 7.2058e+04
+k = 1
+tw =
+
+   2.7489e+05   7.2058e+04   1.0000e+00
+
+s =
+
+  -2.6212e-01
+  -1.3878e-05
+
+B = -68.004
+A = 3.6005e-03
+C = 93
+PROBLEMARIUM_RUN_OK
+warning: using the gnuplot graphics toolkit is discouraged
+
+The gnuplot graphics toolkit is not actively maintained and has a number
+of limitations that are unlikely to be fixed.  Communication with gnuplot
+uses a one-directional pipe and limited information is passed back to the
+Octave interpreter so most changes made interactively in the plot window
+will not be reflected in the graphics properties managed by Octave.  For
+example, if the plot window is closed with a mouse click, Octave will not
+be notified and will not update its internal list of open figure windows.
+The qt toolkit is recommended instead.
+warning: using the fltk graphics toolkit is discouraged
+
+The FLTK graphics toolkit is not actively maintained and has a number
+of limitations that are unlikely to be fixed.
+The qt toolkit is recommended instead.

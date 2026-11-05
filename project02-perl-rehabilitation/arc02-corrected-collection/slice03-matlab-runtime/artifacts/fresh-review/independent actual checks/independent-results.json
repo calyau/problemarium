@@ -1,0 +1,327 @@
+{
+  "source_pin": "6ea89292546a5dc8bf4137fcce57c6aba9a8ec47",
+  "actual_fresh_callback_processes": 10,
+  "callbacks": [
+    {
+      "name": "Eqblockedspringssol",
+      "source_path": "Problems/04-Mechanical-Systems/005-Blocked-Springs/Eqblockedspringssol.m",
+      "source_sha256": "e72314ed955ee18c28862d35c957718e20f4e45cca50af8a8d49658b573e16aa",
+      "copied_byte_identity": true,
+      "time_points": 201,
+      "endpoint": 2,
+      "relative_tolerance": 1e-10,
+      "absolute_tolerance": 1e-12,
+      "reference": "independent complex-modal/phasor implementation in reference_models.py",
+      "max_abs_error_per_state": [
+        1.7490009440734866e-11,
+        3.278433080566856e-11
+      ],
+      "initial_rhs": [
+        0,
+        3
+      ],
+      "command": [
+        "/opt/homebrew/bin/octave-cli",
+        "--no-init-file",
+        "--no-site-file",
+        "--no-history",
+        "--quiet",
+        "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice03-matlab-runtime/artifacts/fresh-review/independent actual checks/Eqblockedspringssol/runner.m"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "eqpos",
+      "source_path": "Problems/04-Mechanical-Systems/005-Blocked-Springs/eqpos.m",
+      "source_sha256": "1b1b40e82a58e288fe5f1c534bb633d140d9265fa2c3575ebcef91d99125f25d",
+      "copied_byte_identity": true,
+      "time_points": 201,
+      "endpoint": 2,
+      "relative_tolerance": 1e-10,
+      "absolute_tolerance": 1e-12,
+      "reference": "independent complex-modal/phasor implementation in reference_models.py",
+      "max_abs_error_per_state": [
+        1.7490009440734866e-11,
+        3.278433080566856e-11
+      ],
+      "initial_rhs": [
+        0,
+        3
+      ],
+      "command": [
+        "/opt/homebrew/bin/octave-cli",
+        "--no-init-file",
+        "--no-site-file",
+        "--no-history",
+        "--quiet",
+        "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice03-matlab-runtime/artifacts/fresh-review/independent actual checks/eqpos/runner.m"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "eqpos2",
+      "source_path": "Problems/04-Mechanical-Systems/011-Crashworthiness/eqpos2.m",
+      "source_sha256": "767cb851eee5c89f2a95ab6d7b3c02aa7e6942f522ce4fb24d9b1e1c7d6f89f4",
+      "copied_byte_identity": true,
+      "time_points": 201,
+      "endpoint": 2,
+      "relative_tolerance": 1e-10,
+      "absolute_tolerance": 1e-12,
+      "reference": "independent complex-modal/phasor implementation in reference_models.py",
+      "max_abs_error_per_state": [
+        1.7490009440734866e-11,
+        3.278433080566856e-11
+      ],
+      "initial_rhs": [
+        0,
+        3
+      ],
+      "command": [
+        "/opt/homebrew/bin/octave-cli",
+        "--no-init-file",
+        "--no-site-file",
+        "--no-history",
+        "--quiet",
+        "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice03-matlab-runtime/artifacts/fresh-review/independent actual checks/eqpos2/runner.m"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "eqpossol",
+      "source_path": "Problems/16-Case-Studies/027-Plate-On-Springs-Damped-6/eqpossol.m",
+      "source_sha256": "0022b541332408549bde8e76dcae72c99ff680ae60e03515ee3f62c31ce26ca1",
+      "copied_byte_identity": true,
+      "time_points": 201,
+      "endpoint": 2,
+      "relative_tolerance": 1e-10,
+      "absolute_tolerance": 1e-12,
+      "reference": "independent complex-modal/phasor implementation in reference_models.py",
+      "max_abs_error_per_state": [
+        1.7490009440734866e-11,
+        3.278433080566856e-11
+      ],
+      "initial_rhs": [
+        0,
+        3
+      ],
+      "command": [
+        "/opt/homebrew/bin/octave-cli",
+        "--no-init-file",
+        "--no-site-file",
+        "--no-history",
+        "--quiet",
+        "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice03-matlab-runtime/artifacts/fresh-review/independent actual checks/eqpossol/runner.m"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "Eqcrashworthinesssol",
+      "source_path": "Problems/04-Mechanical-Systems/011-Crashworthiness/Eqcrashworthinesssol.m",
+      "source_sha256": "9de1c11eda77cda3bd5ed7f4bbe1a0bcf6ee57fa00d60da203f2bbb4f6aa5d6c",
+      "copied_byte_identity": true,
+      "time_points": 201,
+      "endpoint": 2,
+      "relative_tolerance": 1e-10,
+      "absolute_tolerance": 1e-12,
+      "reference": "independent complex-modal/phasor implementation in reference_models.py",
+      "max_abs_error_per_state": [
+        8.457901046199368e-12,
+        1.4442225193533886e-11
+      ],
+      "initial_rhs": [
+        1,
+        -0.4
+      ],
+      "command": [
+        "/opt/homebrew/bin/octave-cli",
+        "--no-init-file",
+        "--no-site-file",
+        "--no-history",
+        "--quiet",
+        "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice03-matlab-runtime/artifacts/fresh-review/independent actual checks/Eqcrashworthinesssol/runner.m"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "EqVelFdbksol",
+      "source_path": "Problems/16-Case-Studies/002-CD-Player-2/EqVelFdbksol.m",
+      "source_sha256": "49a49eacc70b6dc9235eb5cfed412438450df7424a2966efc0131865ddd46e3a",
+      "copied_byte_identity": true,
+      "time_points": 201,
+      "endpoint": 2,
+      "relative_tolerance": 1e-10,
+      "absolute_tolerance": 1e-12,
+      "reference": "independent complex-modal/phasor implementation in reference_models.py",
+      "max_abs_error_per_state": [
+        5.518607792964758e-11
+      ],
+      "initial_rhs": 7.5,
+      "command": [
+        "/opt/homebrew/bin/octave-cli",
+        "--no-init-file",
+        "--no-site-file",
+        "--no-history",
+        "--quiet",
+        "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice03-matlab-runtime/artifacts/fresh-review/independent actual checks/EqVelFdbksol/runner.m"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "carvisc",
+      "source_path": "Problems/16-Case-Studies/006-Pinewood-Derby-3/carvisc.m",
+      "source_sha256": "14dc2bddb24b6f48b8b40c9493a5f98ae6be7962cab95f2cb550a1a63839f46e",
+      "copied_byte_identity": true,
+      "time_points": 201,
+      "endpoint": 2,
+      "relative_tolerance": 1e-10,
+      "absolute_tolerance": 1e-12,
+      "reference": "independent complex-modal/phasor implementation in reference_models.py",
+      "max_abs_error_per_state": [
+        3.0178526344570855e-11
+      ],
+      "initial_rhs": 1.7034886229125867,
+      "command": [
+        "/opt/homebrew/bin/octave-cli",
+        "--no-init-file",
+        "--no-site-file",
+        "--no-history",
+        "--quiet",
+        "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice03-matlab-runtime/artifacts/fresh-review/independent actual checks/carvisc/runner.m"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "carviscsol",
+      "source_path": "Problems/16-Case-Studies/006-Pinewood-Derby-3/carviscsol.m",
+      "source_sha256": "dd026c299478bcbe20785eb059629f13033b85229b886acc54b8930ca17cafb9",
+      "copied_byte_identity": true,
+      "time_points": 201,
+      "endpoint": 2,
+      "relative_tolerance": 1e-10,
+      "absolute_tolerance": 1e-12,
+      "reference": "independent complex-modal/phasor implementation in reference_models.py",
+      "max_abs_error_per_state": [
+        3.0178526344570855e-11
+      ],
+      "initial_rhs": 1.7034886229125867,
+      "command": [
+        "/opt/homebrew/bin/octave-cli",
+        "--no-init-file",
+        "--no-site-file",
+        "--no-history",
+        "--quiet",
+        "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice03-matlab-runtime/artifacts/fresh-review/independent actual checks/carviscsol/runner.m"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "cardragsol",
+      "source_path": "Problems/16-Case-Studies/008-Pinewood-Derby-5/cardragsol.m",
+      "source_sha256": "a29e8a9b384a750738e2cde626170f6dd6cb9201abe5583e2919911ae63167f3",
+      "copied_byte_identity": true,
+      "time_points": 201,
+      "endpoint": 2,
+      "relative_tolerance": 1e-10,
+      "absolute_tolerance": 1e-12,
+      "reference": "independent complex-modal/phasor implementation in reference_models.py",
+      "max_abs_error_per_state": [
+        4.761889771387473e-10
+      ],
+      "initial_rhs": 1.7034886229125867,
+      "command": [
+        "/opt/homebrew/bin/octave-cli",
+        "--no-init-file",
+        "--no-site-file",
+        "--no-history",
+        "--quiet",
+        "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice03-matlab-runtime/artifacts/fresh-review/independent actual checks/cardragsol/runner.m"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "EqEngStartsol",
+      "source_path": "Problems/16-Case-Studies/011-Engine-Block-Vibration-3/EqEngStartsol.m",
+      "source_sha256": "b2b200044e7aea083d4606bcc58203c2bc584125eef9dedf86f718fee4ffcd53",
+      "copied_byte_identity": true,
+      "time_points": 201,
+      "endpoint": 0.2,
+      "relative_tolerance": 1e-10,
+      "absolute_tolerance": 1e-12,
+      "reference": "independent complex-modal/phasor implementation in reference_models.py",
+      "max_abs_error_per_state": [
+        5.85190731177795e-14,
+        1.0256215988253478e-11
+      ],
+      "initial_rhs": [
+        0,
+        0
+      ],
+      "command": [
+        "/opt/homebrew/bin/octave-cli",
+        "--no-init-file",
+        "--no-site-file",
+        "--no-history",
+        "--quiet",
+        "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice03-matlab-runtime/artifacts/fresh-review/independent actual checks/EqEngStartsol/runner.m"
+      ],
+      "exit": 0
+    }
+  ],
+  "actual_plot_data_checks": [
+    {
+      "case": "tf",
+      "points": 677,
+      "max_abs_reference_error": 7.460698725481052e-14,
+      "last_step_value": 20.000000292228282,
+      "analytical_steady_limit": 20,
+      "command": [
+        "/opt/homebrew/bin/octave-cli",
+        "--no-init-file",
+        "--no-site-file",
+        "--no-history",
+        "--quiet",
+        "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice03-matlab-runtime/artifacts/fresh-review/independent actual checks/plot-data-tf/runner.m"
+      ],
+      "exit": 0
+    },
+    {
+      "case": "xp",
+      "actual_poles": [
+        -8.872983346207416,
+        -1.1270166537925832
+      ],
+      "independently_derived_poles": [
+        -8.872983346207416,
+        -1.127016653792583
+      ],
+      "max_abs_reference_error": 2.220446049250313e-16,
+      "marker": "x",
+      "approximate_xt_not_certified": true,
+      "command": [
+        "/opt/homebrew/bin/octave-cli",
+        "--no-init-file",
+        "--no-site-file",
+        "--no-history",
+        "--quiet",
+        "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice03-matlab-runtime/artifacts/fresh-review/independent actual checks/plot-data-xp/runner.m"
+      ],
+      "exit": 0
+    },
+    {
+      "case": "spring",
+      "points": 2001,
+      "max_abs_reference_error": 4.440892098500626e-16,
+      "pulse_on": 2,
+      "pulse_off": 10,
+      "command": [
+        "/opt/homebrew/bin/octave-cli",
+        "--no-init-file",
+        "--no-site-file",
+        "--no-history",
+        "--quiet",
+        "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice03-matlab-runtime/artifacts/fresh-review/independent actual checks/plot-data-spring/runner.m"
+      ],
+      "exit": 0
+    }
+  ]
+}

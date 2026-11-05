@@ -1,0 +1,152 @@
+{
+  "source_pin": "6ea89292546a5dc8bf4137fcce57c6aba9a8ec47",
+  "predecessor": "80234b7dbfdb6dcdbe3cd7c6253ac44da43090ab",
+  "exact_authorized_teaching_paths": [
+    {
+      "path": "Old and Unused Files/Problem-Set-6/xoldprobs/022-spring-mass-system/springmasssol.m",
+      "exact_authorized_bytes": true,
+      "git_mode": "100755",
+      "old_sha256": "c37312a97d4bda2c22c12c16064926d3cb8776a01b897de3158c8dbf935e97a8",
+      "new_sha256": "dea29f7a4c8844974f6b466cb93076b7557791c6a96e1b77e2123489cf01d300"
+    },
+    {
+      "path": "Old and Unused Files/Problem-Set-6/xoldprobs/033-Transfer-Function/tfsol.m",
+      "exact_authorized_bytes": true,
+      "git_mode": "100755",
+      "old_sha256": "f02847e8b4d1ec5143ab607c3f73f6569f0fe3b5cf383dd299e6073c42596211",
+      "new_sha256": "aceb07835fb478b127c77f4cdf58e90694641266bc8c443eb3f8fa37b01dfda1"
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/005-Blocked-Springs/blockedspringssol.m",
+      "exact_authorized_bytes": true,
+      "git_mode": "100755",
+      "old_sha256": "2f8fa6f0c8a2085512e59ccc7e4174aa8b000582d153b4d97cc1e1f262be2ba4",
+      "new_sha256": "d07aab765a3e22ed35b9e022c99a008feb4d56027523f538a2004a8995a2b03a"
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/011-Crashworthiness/crashworthinesssol.m",
+      "exact_authorized_bytes": true,
+      "git_mode": "100755",
+      "old_sha256": "62736361c4f5ae25faf52a2d4ea72643b287b402d04bd92897b574be110efbd7",
+      "new_sha256": "390629387507ea787e7d972e2e021240734a26134f08077fae3fb4204f3c6389"
+    },
+    {
+      "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/010-spring-mass-system/springmasssol.m",
+      "exact_authorized_bytes": true,
+      "git_mode": "100755",
+      "old_sha256": "c37312a97d4bda2c22c12c16064926d3cb8776a01b897de3158c8dbf935e97a8",
+      "new_sha256": "dea29f7a4c8844974f6b466cb93076b7557791c6a96e1b77e2123489cf01d300"
+    },
+    {
+      "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/011-Transfer-Function/tfsol.m",
+      "exact_authorized_bytes": true,
+      "git_mode": "100755",
+      "old_sha256": "f02847e8b4d1ec5143ab607c3f73f6569f0fe3b5cf383dd299e6073c42596211",
+      "new_sha256": "aceb07835fb478b127c77f4cdf58e90694641266bc8c443eb3f8fa37b01dfda1"
+    },
+    {
+      "path": "Problems/13-Controls/001-Rooftop-Antenna/xp4.m",
+      "exact_authorized_bytes": true,
+      "git_mode": "100755",
+      "old_sha256": "0eaca96859ae60d494f7c85ca47476de470573bed8e794abcfdb2177e22de2b5",
+      "new_sha256": "5d6d16740869c1b26dd569448637257c38e81970eb3f50615aa3c4706174c959"
+    },
+    {
+      "path": "Problems/16-Case-Studies/002-CD-Player-2/velfdbksol.m",
+      "exact_authorized_bytes": true,
+      "git_mode": "100755",
+      "old_sha256": "994ff9fd7f5ba8f0640f8225c5d0011f09a310c15d45fdb87ededa6ba15268a8",
+      "new_sha256": "bff878c342cbe4012336a6f9ba56311646c6293f836de55367e18439f11c7430"
+    },
+    {
+      "path": "Problems/16-Case-Studies/006-Pinewood-Derby-3/car.m",
+      "exact_authorized_bytes": true,
+      "git_mode": "100755",
+      "old_sha256": "409c60fb5841c15442758c9dd91da31b89e997a3c7ece9ea3e9e8e73e3a29fdd",
+      "new_sha256": "15233bd49eac6d3840c52d127ba4b341837430db8beca7638f3ddb04ed8fd660"
+    },
+    {
+      "path": "Problems/16-Case-Studies/006-Pinewood-Derby-3/carsol.m",
+      "exact_authorized_bytes": true,
+      "git_mode": "100755",
+      "old_sha256": "fbe87102ca2cbcf21e02df86a70c0eedcae9fb1498e6a50d0385506116b6d9df",
+      "new_sha256": "a47a574ed4210f42688bc3da057dbb82509b81c4ceb9bf2aa5382b772b180785"
+    },
+    {
+      "path": "Problems/16-Case-Studies/011-Engine-Block-Vibration-3/EqEngStartsol.m",
+      "exact_authorized_bytes": true,
+      "git_mode": "100755",
+      "old_sha256": "56dcf8d1a146b4646d52625831bdcedd9d944e78057b3379f7ca309687652d60",
+      "new_sha256": "b2b200044e7aea083d4606bcc58203c2bc584125eef9dedf86f718fee4ffcd53"
+    },
+    {
+      "path": "Problems/16-Case-Studies/011-Engine-Block-Vibration-3/engstartsol.m",
+      "exact_authorized_bytes": true,
+      "git_mode": "100755",
+      "old_sha256": "90789516cf7d0b5a491f9409084b713620d0fe5106d56fc1c036745532167665",
+      "new_sha256": "dbfd895becf79bbf550d290dc78e4c08a211f3d988cb22b1fb72bc5cf5ca8f7b"
+    },
+    {
+      "path": "archive/Auxfiles/EqEngStartsol.m",
+      "exact_authorized_bytes": true,
+      "git_mode": "100755",
+      "old_sha256": "56dcf8d1a146b4646d52625831bdcedd9d944e78057b3379f7ca309687652d60",
+      "new_sha256": "b2b200044e7aea083d4606bcc58203c2bc584125eef9dedf86f718fee4ffcd53"
+    },
+    {
+      "path": "archive/Auxfiles/blockedspringssol.m",
+      "exact_authorized_bytes": true,
+      "git_mode": "100755",
+      "old_sha256": "2f8fa6f0c8a2085512e59ccc7e4174aa8b000582d153b4d97cc1e1f262be2ba4",
+      "new_sha256": "d07aab765a3e22ed35b9e022c99a008feb4d56027523f538a2004a8995a2b03a"
+    },
+    {
+      "path": "archive/Auxfiles/car.m",
+      "exact_authorized_bytes": true,
+      "git_mode": "100755",
+      "old_sha256": "409c60fb5841c15442758c9dd91da31b89e997a3c7ece9ea3e9e8e73e3a29fdd",
+      "new_sha256": "15233bd49eac6d3840c52d127ba4b341837430db8beca7638f3ddb04ed8fd660"
+    },
+    {
+      "path": "archive/Auxfiles/carsol.m",
+      "exact_authorized_bytes": true,
+      "git_mode": "100755",
+      "old_sha256": "fbe87102ca2cbcf21e02df86a70c0eedcae9fb1498e6a50d0385506116b6d9df",
+      "new_sha256": "a47a574ed4210f42688bc3da057dbb82509b81c4ceb9bf2aa5382b772b180785"
+    },
+    {
+      "path": "archive/Auxfiles/crashworthinesssol.m",
+      "exact_authorized_bytes": true,
+      "git_mode": "100755",
+      "old_sha256": "62736361c4f5ae25faf52a2d4ea72643b287b402d04bd92897b574be110efbd7",
+      "new_sha256": "390629387507ea787e7d972e2e021240734a26134f08077fae3fb4204f3c6389"
+    },
+    {
+      "path": "archive/Auxfiles/engstartsol.m",
+      "exact_authorized_bytes": true,
+      "git_mode": "100755",
+      "old_sha256": "90789516cf7d0b5a491f9409084b713620d0fe5106d56fc1c036745532167665",
+      "new_sha256": "dbfd895becf79bbf550d290dc78e4c08a211f3d988cb22b1fb72bc5cf5ca8f7b"
+    },
+    {
+      "path": "archive/Auxfiles/velfdbksol.m",
+      "exact_authorized_bytes": true,
+      "git_mode": "100755",
+      "old_sha256": "994ff9fd7f5ba8f0640f8225c5d0011f09a310c15d45fdb87ededa6ba15268a8",
+      "new_sha256": "bff878c342cbe4012336a6f9ba56311646c6293f836de55367e18439f11c7430"
+    }
+  ],
+  "exported_working_bytes_and_modes_match_git": 1874,
+  "doer_precommit_manifest_matches_final_git_rows": 1874,
+  "doer_chronology": "actual full run preceded commit6ea; manifest equivalence checked, not relabeled as postcommit",
+  "protected_paths_unchanged": [
+    "docs/provenance/archive-manifest.json",
+    ".mailmap",
+    "LICENSE",
+    "docs/changes/2026-11-04-editorial-corrections.md",
+    "Problems/10-Differential-Equations/001-diff-eq-1/diff-eq-1-solution.tex"
+  ],
+  "all_tex_pdf_bytes_unchanged": true,
+  "tag_peeled_unchanged": true,
+  "isolated_source_git_clean": true
+}

@@ -1,0 +1,7 @@
+pkg load control; graphics_toolkit('gnuplot'); set(0,'defaultfigurevisible','off'); pause('off');
+cd('/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice03-matlab-runtime/artifacts/fresh-review/actual final runtime/plots/tfsol'); run('/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice03-matlab-runtime/artifacts/fresh-review/actual final runtime/problemarium-matlab-ulh_y1y4/snapshot/Problems/12-Signals,-Transforms,-and-Transfer-Functions/011-Transfer-Function/tfsol.m'); drawnow;
+figure(2); graphics_toolkit(gcf(),'gnuplot'); lines=findobj(gca,'type','line'); assert(~isempty(lines));
+h=lines(1); tt=get(h,'xdata')(:); yy=get(h,'ydata')(:);
+num=[1 110 1100 1000]; den=[1 2 52 51 50]; pp=roots(den); rr=polyval(num,pp)./(pp.*polyval(polyder(den),pp)); ref=20+real(sum(exp(tt*pp.').*rr.',2)); err=max(abs(yy-ref)); assert(err<1e-3);
+print(figure(2),'/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice03-matlab-runtime/artifacts/fresh-review/actual final runtime/plots/tfsol/step.png','-dpng');
+fid=fopen('/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice03-matlab-runtime/artifacts/fresh-review/actual final runtime/plots/tfsol/result.json','w');fputs(fid,jsonencode(struct('time_points',numel(tt),'max_abs_error',err,'steady_state',yy(end))));fclose(fid);

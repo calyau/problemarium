@@ -1,6 +1,6 @@
 # Slice3 — Distributed MATLAB runtime repairs
 
-status: active
+status: closed
 plan-version: 1.1
 source-baseline: 80234b7dbfdb6dcdbe3cd7c6253ac44da43090ab
 current-assignment: cc-prompt-iteration01.md
@@ -19,3 +19,5 @@ Approved roles/models/branch/worktree/localcommit authority unchanged; exclusive
 - 2026-11-05 — initial concrete prompt issued after all8maintenance rows independently done at80234b7; same approved LunaHigh CC and SolHigh CDC, serialized source ownership. All8runtime criteria open.
 
 - 2026-11-05 — iteration01: owningCDC full d8source review found omitted assigned handle changes in3canonical+3copies, maintainer-name typo, and actual harness source-output/TMPDIR writes reproduced independently. Consolidated8path repair preserves numerical/model scope; fresh reviewer held until corrected immutable source.
+
+- 2026-11-05 — all eight rows independently closed at6ea8929 after complete source/workspace proof, actual fresh114parser/33eligible/34driver/10callback/plot gate and retrospective. The19teaching byte transforms and21path scope preserve models/credits; final books and owner holds remain separate.

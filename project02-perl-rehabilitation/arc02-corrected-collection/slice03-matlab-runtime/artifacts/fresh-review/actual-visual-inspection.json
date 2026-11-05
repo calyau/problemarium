@@ -1,0 +1,43 @@
+{
+  "source_pin": "6ea89292546a5dc8bf4137fcce57c6aba9a8ec47",
+  "actual_run": "fresh reviewer full corrected harness",
+  "images": {
+    "drivers/driver-blocked/plot-01.png": {
+      "sha256": "7996bf33b4a919aed19d28969cc6d3092c51c637d7f8639d2c5ecbd961de1fbc",
+      "personally_visually_inspected": true
+    },
+    "drivers/driver-crash/plot-01.png": {
+      "sha256": "e3d16566b4bb2c0311b3f38401e615e63e492924e78cc86d1e6f665c7d0c9f32",
+      "personally_visually_inspected": true
+    },
+    "drivers/driver-engine/plot-01.png": {
+      "sha256": "4b44e7990610f63d7af84f3b3f21b12214f25db50c4174d7b35a133b4edd0514",
+      "personally_visually_inspected": true
+    },
+    "drivers/driver-car/plot-01.png": {
+      "sha256": "4805600d6f957727725e590715dba440ed77c9476bd85c1b32b7acf7c3d79fc1",
+      "personally_visually_inspected": true
+    },
+    "drivers/driver-carsol/plot-01.png": {
+      "sha256": "4805600d6f957727725e590715dba440ed77c9476bd85c1b32b7acf7c3d79fc1",
+      "personally_visually_inspected": true
+    },
+    "drivers/driver-velfdbk/plot-01.png": {
+      "sha256": "6c8d39c4b24ba2e8ab164b6147e1d92dcf2af2fd36fb2eaeb1a260b5389ddd29",
+      "personally_visually_inspected": true
+    },
+    "plots/tfsol/step.png": {
+      "sha256": "64ae19fabb6d41a8f4d4e4da86090c87c5f27baafc73399d04ecb7aa8b819ac2",
+      "personally_visually_inspected": true
+    },
+    "plots/xp4/xp4.png": {
+      "sha256": "c9630ccf655ab3442f8babe2b64f1f2eff9c212e65d159c475dfd4e69515df97",
+      "personally_visually_inspected": true
+    },
+    "plots/springmasssol/springmass.png": {
+      "sha256": "729cebc8ad1acb50b4c3eb3a648090b81b6d169f22407c714246fd3461e094cd",
+      "personally_visually_inspected": true
+    }
+  },
+  "limits": "Representative captured final figures; crash driver reuses one figure so captured force plot is its last output, not a claim every paused intermediate plot was separately viewed. xp4 approximate xt is preserved, not certified as exact step."
+}

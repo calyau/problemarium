@@ -1,0 +1,53 @@
+{
+  "pin": "6ea89292546a5dc8bf4137fcce57c6aba9a8ec47",
+  "copied_helper_sha256": "426ce9bb95387ab9035df8d3939905824469c66660fac49080cbb7eb494c5c9f",
+  "fixture": "/private/tmp/problemarium CDC final guard rg27_luq",
+  "output_boundary": {
+    "command": [
+      "/opt/homebrew/bin/python3",
+      "-B",
+      "/private/tmp/problemarium CDC final guard rg27_luq/tool copy/t/test_matlab_runtime.py",
+      "--source",
+      "/private/tmp/problemarium CDC final guard rg27_luq/source",
+      "--output",
+      "/private/tmp/problemarium CDC final guard rg27_luq/source/created-output",
+      "--octave",
+      "/private/tmp/problemarium CDC final guard rg27_luq/missing-octave"
+    ],
+    "exit_code": 1,
+    "stderr": "output must be outside selected source tree: /private/tmp/problemarium CDC final guard rg27_luq/source/created-output\n",
+    "checks": {
+      "rejected_outside_source": true,
+      "no_output_created": true,
+      "complete_source_snapshot_unchanged": true
+    }
+  },
+  "temp_boundary": {
+    "command": [
+      "/opt/homebrew/bin/python3",
+      "-B",
+      "/private/tmp/problemarium CDC final guard rg27_luq/tool copy/t/test_matlab_runtime.py",
+      "--source",
+      "/private/tmp/problemarium CDC final guard rg27_luq/source",
+      "--output",
+      "/private/tmp/problemarium CDC final guard rg27_luq/outside output",
+      "--octave",
+      "/opt/homebrew/bin/octave-cli"
+    ],
+    "TMPDIR": "/private/tmp/problemarium CDC final guard rg27_luq/source/temp-parent",
+    "exit_code": 1,
+    "stderr": "Traceback (most recent call last):\n  File \"/private/tmp/problemarium CDC final guard rg27_luq/tool copy/t/test_matlab_runtime.py\", line 741, in <module>\n    raise SystemExit(main())\n                     ~~~~^^\n  File \"/private/tmp/problemarium CDC final guard rg27_luq/tool copy/t/test_matlab_runtime.py\", line 618, in main\n    raise AssertionError(f\"alternate/zip source population was not discovered: {inv}\")\nAssertionError: alternate/zip source population was not discovered: {'ordinary_m_paths': 1, 'unique_m_contents': 1, 'alternate_paths': [], 'zip_m_members': [], 'asv_paths': []}\n",
+    "scratch": "/private/tmp/problemarium CDC final guard rg27_luq/outside output/problemarium-matlab-fknkt6a2",
+    "checks": {
+      "expected_later_minimal_population_failure": true,
+      "actual_scratch_under_external_output": true,
+      "actual_copied_fixture_under_scratch": true,
+      "scratch_cleaned": true,
+      "complete_source_snapshot_unchanged": true
+    }
+  },
+  "unit_exit_code": 0,
+  "unit_stdout": "",
+  "unit_stderr": "test_source_boundary_precedes_missing_octave_diagnostic (t.test_matlab_runtime.OutputBoundaryPrecedenceTests.test_source_boundary_precedes_missing_octave_diagnostic) ... ok\ntest_case_alias_rejects_when_host_filesystem_supports_it (t.test_matlab_runtime.OutputBoundaryTests.test_case_alias_rejects_when_host_filesystem_supports_it) ... ok\ntest_external_sibling_and_posix_literal_backslash_are_valid (t.test_matlab_runtime.OutputBoundaryTests.test_external_sibling_and_posix_literal_backslash_are_valid) ... ok\ntest_hostile_source_tmpdir_does_not_receive_private_copies (t.test_matlab_runtime.OutputBoundaryTests.test_hostile_source_tmpdir_does_not_receive_private_copies) ... ok\ntest_source_self_child_symlink_and_lexical_alias_reject_before_write (t.test_matlab_runtime.OutputBoundaryTests.test_source_self_child_symlink_and_lexical_alias_reject_before_write) ... ok\n\n----------------------------------------------------------------------\nRan 5 tests in 0.570s\n\nOK\n",
+  "limits": "Own copied-helper/synthetic-Git public source-boundary proof; deliberately later population failure is not a numerical runtime result."
+}

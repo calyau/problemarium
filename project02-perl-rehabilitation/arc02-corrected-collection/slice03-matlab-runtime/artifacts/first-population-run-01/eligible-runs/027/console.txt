@@ -1,0 +1,85 @@
+ans = Case (i)
+
+Transfer function 'casei' from input 'u1' to output ...
+
+      0.0081 s + 0.1
+ y1:  --------------
+       0.009 s + 1  
+
+Continuous-time model.
+z =
+{
+  [1,1] = -12.346
+}
+
+p =
+{
+  [1,1] = -111.11
+}
+
+k = 0.9000
+zero = -12.346
+pole = -111.11
+ans = Case (ii)
+
+Transfer function 'caseii' from input 'u1' to output ...
+
+      0.0009 s + 0.1
+ y1:  --------------
+       0.009 s + 1  
+
+Continuous-time model.
+z =
+{
+  [1,1] = -111.11
+}
+
+p =
+{
+  [1,1] = -111.11
+}
+
+k = 0.1000
+zero = -111.11
+pole = -111.11
+ans = Case (iii)
+
+Transfer function 'caseiii' from input 'u1' to output ...
+
+      0.0009 s + 0.9
+ y1:  --------------
+       0.009 s + 1  
+
+Continuous-time model.
+z =
+{
+  [1,1] = -1000.0
+}
+
+p =
+{
+  [1,1] = -111.11
+}
+
+k = 0.1000
+zero = -1000
+pole = -111.11
+PROBLEMARIUM_RUN_OK
+warning: using the gnuplot graphics toolkit is discouraged
+
+The gnuplot graphics toolkit is not actively maintained and has a number
+of limitations that are unlikely to be fixed.  Communication with gnuplot
+uses a one-directional pipe and limited information is passed back to the
+Octave interpreter so most changes made interactively in the plot window
+will not be reflected in the graphics properties managed by Octave.  For
+example, if the plot window is closed with a mouse click, Octave will not
+be notified and will not update its internal list of open figure windows.
+The qt toolkit is recommended instead.
+warning: Invalid UTF-8 byte sequences have been replaced.
+warning: Invalid UTF-8 byte sequences have been replaced.
+warning: Invalid UTF-8 byte sequences have been replaced.
+warning: using the fltk graphics toolkit is discouraged
+
+The FLTK graphics toolkit is not actively maintained and has a number
+of limitations that are unlikely to be fixed.
+The qt toolkit is recommended instead.

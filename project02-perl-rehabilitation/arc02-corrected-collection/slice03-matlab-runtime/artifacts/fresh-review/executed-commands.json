@@ -1,0 +1,35 @@
+[
+  {
+    "argv": [
+      "/opt/homebrew/bin/python3",
+      "-B",
+      "-m",
+      "unittest",
+      "-v",
+      "t.test_matlab_runtime"
+    ],
+    "cwd": "/private/tmp/problemarium fresh matlab readiness 5yumxsu6/final source with spaces",
+    "exit": 0,
+    "seconds": 0.6344530582427979,
+    "stdout": "actual-boundary-tests.stdout",
+    "stderr": "actual-boundary-tests.stderr"
+  },
+  {
+    "argv": [
+      "/opt/homebrew/bin/python3",
+      "-B",
+      "/private/tmp/problemarium fresh matlab readiness 5yumxsu6/final source with spaces/t/test_matlab_runtime.py",
+      "--source",
+      "/private/tmp/problemarium fresh matlab readiness 5yumxsu6/final source with spaces",
+      "--output",
+      "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice03-matlab-runtime/artifacts/fresh-review/actual final runtime",
+      "--octave",
+      "/opt/homebrew/bin/octave-cli"
+    ],
+    "cwd": "/private/tmp/problemarium fresh matlab readiness 5yumxsu6/final source with spaces",
+    "exit": 0,
+    "seconds": 56.864304065704346,
+    "stdout": "actual-full-runtime.stdout",
+    "stderr": "actual-full-runtime.stderr"
+  }
+]

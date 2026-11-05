@@ -1,0 +1,27 @@
+g = 9.8100
+Enter the mass of the car in SI units: m = 2
+Enter the angle of the incline in degrees: alpha = 10
+Enter the value of the friction coefficient "b" in SI units: b = 0.4000
+Enter the initial velocity in SI units: v0 = 0
+Enter time interval of integration in seconds: Finalspeed = 2.8080
+warning: using the gnuplot graphics toolkit is discouraged
+
+The gnuplot graphics toolkit is not actively maintained and has a number
+of limitations that are unlikely to be fixed.  Communication with gnuplot
+uses a one-directional pipe and limited information is passed back to the
+Octave interpreter so most changes made interactively in the plot window
+will not be reflected in the graphics properties managed by Octave.  For
+example, if the plot window is closed with a mouse click, Octave will not
+be notified and will not update its internal list of open figure windows.
+The qt toolkit is recommended instead.
+warning: using the fltk graphics toolkit is discouraged
+
+The FLTK graphics toolkit is not actively maintained and has a number
+of limitations that are unlikely to be fixed.
+The qt toolkit is recommended instead.
+error: print: rendering with fltk toolkit requires visible figure (DISPLAY='/private/tmp/com.apple.launchd.REaCwS6Kza/org.xquartz:0')
+error: called from
+    __check_rendering_capability__ at line 43 column 3
+    __opengl_print__ at line 203 column 5
+    print at line 790 column 11
+    runner at line 7 column 55

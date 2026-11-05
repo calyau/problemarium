@@ -1,0 +1,9 @@
+{
+  "reviewer": "/root/project02_arc01_review",
+  "phase": "readiness only; final execution and acceptance pending corrected-pin handoff",
+  "predecessor": "80234b7dbfdb6dcdbe3cd7c6253ac44da43090ab",
+  "old_candidate": "d8c633c404e0c8afeeea88787246f6d29c8d36ac",
+  "private_exports": "/private/tmp/problemarium fresh matlab readiness 5yumxsu6",
+  "old_harness_executed": false,
+  "live_source_read_for_payload": false
+}
