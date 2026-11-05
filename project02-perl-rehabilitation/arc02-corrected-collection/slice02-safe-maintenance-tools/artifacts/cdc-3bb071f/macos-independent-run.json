@@ -1,0 +1,88 @@
+{
+  "pin": "3bb071fc09a12cdabf3ed6c1c844c42e3fec06d4",
+  "work": "/private/tmp/problemarium CDC maintenance 36vgc9o3",
+  "input_sha256": {
+    "replace.pl": "6a6c38066320d90df2da1724656c8320c0ef52a1111c1d697d03be21eeff74ab",
+    "larryreplace.pl": "1d524c9b41fd5043faecab32ce5669adb2f1c68af2e56d23d86cfac7fe743661",
+    "lib/Problemarium/Replace.pm": "c91320c7a0c710221e10f0c92bacdf612cb000bdd333f4a17a2fdab53a5fb168",
+    "lib/Problemarium/Builder.pm": "058f25f00113edcef54ca64a1a6788397d27c5382b15e51d43be38d84f73d894",
+    "t/replace.t": "9ce8f63aaccbb606ae1adf6b26ab1a961fad3c621e09d01b185d9c8a507b8257",
+    "pattern.txt": "ea0a412c0872b1c84ff695d0f7ac189faefe4d01a1b5fe269d83ad1a7d2fb60a",
+    "Archive.pl": "7d2c5636eede7660e55fba8dce5482eb1e02203adda6de229968da5a02580768",
+    "ArchiveNew.pl": "3f57068a59f0a99040bdef1e1a88a1cfcf4b62704d2ea0c143938e21d6102daa",
+    "Old and Unused Files/Errors in Problems/ArchiveWithSolutions2.pl": "ac3f7a068e22b3a2d29d0cc5a49d85367a24c26250165c951d44ae928c9a1ab5",
+    "Old and Unused Files/Errors in Problems/Archivenosolutions.pl": "7281634384ea5787196648fe62e59662c56223b59b3c822f57c9c3f4e2253643",
+    "Old and Unused Files/Problem-Set-6/xeps2pdf.pl": "9dc1fd99158607e8f108a95014dadec5f9313993478255921ff23868ae60e5ca",
+    "Old and Unused Files/Working Files/xnew.pl": "12740038b3ac384541f6a7c5815b024514b25630165a804fcbdd0452490c844a"
+  },
+  "perl_returncode": 0,
+  "perl_assertion_tail": [
+    "ok 94 - symlink target outside selected tree remains unchanged",
+    "ok 95 - nonroot user cannot stage replacement in read-only source directory",
+    "ok 96 - staging failure leaves source unchanged",
+    "ok 97 - nonroot process rejects an unreadable pattern file",
+    "1..97"
+  ],
+  "syntax": [
+    {
+      "path": "replace.pl",
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "replace.pl syntax OK\n"
+    },
+    {
+      "path": "larryreplace.pl",
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "larryreplace.pl syntax OK\n"
+    },
+    {
+      "path": "lib/Problemarium/Replace.pm",
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "lib/Problemarium/Replace.pm syntax OK\n"
+    },
+    {
+      "path": "lib/Problemarium/Builder.pm",
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "lib/Problemarium/Builder.pm syntax OK\n"
+    },
+    {
+      "path": "Archive.pl",
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "Archive.pl syntax OK\n"
+    },
+    {
+      "path": "ArchiveNew.pl",
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "ArchiveNew.pl syntax OK\n"
+    },
+    {
+      "path": "Old and Unused Files/Errors in Problems/ArchiveWithSolutions2.pl",
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "Old and Unused Files/Errors in Problems/ArchiveWithSolutions2.pl syntax OK\n"
+    },
+    {
+      "path": "Old and Unused Files/Errors in Problems/Archivenosolutions.pl",
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "Old and Unused Files/Errors in Problems/Archivenosolutions.pl syntax OK\n"
+    },
+    {
+      "path": "Old and Unused Files/Problem-Set-6/xeps2pdf.pl",
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "Old and Unused Files/Problem-Set-6/xeps2pdf.pl syntax OK\n"
+    },
+    {
+      "path": "Old and Unused Files/Working Files/xnew.pl",
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "Old and Unused Files/Working Files/xnew.pl syntax OK\n"
+    }
+  ]
+}

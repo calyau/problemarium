@@ -1,0 +1,47 @@
+{
+  "source_pin": "3bb071fc09a12cdabf3ed6c1c844c42e3fec06d4",
+  "baseline": "0bce0b8e8f104b9e74456ae835530464b9e84959",
+  "checks": {
+    "replace.pl_exact_notice_history": true,
+    "larryreplace.pl_exact_notice_history": true,
+    "shared_module_notice_history": true,
+    ".mailmap_unchanged": true,
+    "docs/provenance/archive-manifest.json_unchanged": true,
+    "LICENSE_unchanged": true,
+    "docs/changes/2026-11-04-editorial-corrections.md_unchanged": true,
+    "readme_copyright_block_unchanged": true,
+    "all_exact_cell_values_documented": true,
+    "engine_vibration_no_solution_tex": true
+  },
+  "notices": {
+    "replace.pl": {
+      "preserved_prefix_bytes": 1900,
+      "sha256": "13a76ddd98f6c1f2d8b6566e36fbb64ceb67748587f44a4992d8183818cfab0e",
+      "baseline_starts_with_prefix": true
+    },
+    "larryreplace.pl": {
+      "preserved_prefix_bytes": 1900,
+      "sha256": "13a76ddd98f6c1f2d8b6566e36fbb64ceb67748587f44a4992d8183818cfab0e",
+      "baseline_starts_with_prefix": true
+    }
+  },
+  "exact_register_cells": {
+    "B3": "From Crandall",
+    "F3": "Marty 2.003",
+    "J3": "Marty 2.003_F03",
+    "N3": "Marty 2.003_spring04",
+    "O8": "Ogata Problems",
+    "B31": 6.3,
+    "C31": "2.4",
+    "D31": "Errors",
+    "B41": 8.4,
+    "C41": "12.2",
+    "D41": "No Solution",
+    "B46": 9.4,
+    "C46": "12.10",
+    "D46": "Errors"
+  },
+  "engine_vibration_paths": [
+    "Problems/04-Mechanical-Systems/006-Engine-Vibration/Engine-Vibration.tex"
+  ]
+}

@@ -1,0 +1,11 @@
+Archive.pl: exit 0: Archive.pl syntax OK
+ArchiveNew.pl: exit 0: ArchiveNew.pl syntax OK
+Old and Unused Files/Errors in Problems/ArchiveWithSolutions2.pl: exit 0: Old and Unused Files/Errors in Problems/ArchiveWithSolutions2.pl syntax OK
+Old and Unused Files/Errors in Problems/Archivenosolutions.pl: exit 0: Old and Unused Files/Errors in Problems/Archivenosolutions.pl syntax OK
+Old and Unused Files/Problem-Set-6/xeps2pdf.pl: exit 0: Old and Unused Files/Problem-Set-6/xeps2pdf.pl syntax OK
+Old and Unused Files/Working Files/xnew.pl: exit 0: Old and Unused Files/Working Files/xnew.pl syntax OK
+larryreplace.pl: exit 0: larryreplace.pl syntax OK
+replace.pl: exit 0: replace.pl syntax OK
+lib/Problemarium/Builder.pm: exit 0: lib/Problemarium/Builder.pm syntax OK
+lib/Problemarium/Replace.pm: exit 0: lib/Problemarium/Replace.pm syntax OK
+checked=10 failed=0

@@ -3,7 +3,7 @@
 project: project02-perl-rehabilitation
 status: active
 created: 2026-11-04
-plan-version: 1.9
+plan-version: 1.10
 owner: Duncan McGreggor
 content-owner: David Trumper
 source-baseline: 24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0
@@ -410,3 +410,5 @@ CDC read the complete statement, solution and actual script and confirmed the mi
 - 2026-11-05 — Plan 1.8: root surfaced two concrete DiffEq1 solution inconsistencies during attachment-source inspection; CDC independently read full immutable statement/solution/model and records exact held P2-12 proposal. Existing six-file assignment unchanged; content authorization not inferred.
 
 - 2026-11-05 — Plan 1.9: Arc2slice01 independently closed all7rows, including actual11path content/propagation and final5page editable/PDF report; update approved proposal to applied commits while retaining original witness. Source notices/tools selected next; P2-12 remains separately held.
+
+- 2026-11-05 — Plan1.10: Arc2slice02 all8rows independently accepted at80234b7 (prior3bb retained); safe literal tools/byte-exact optimization-safe streaming throwaway importer and source-facing owner records delivered. Exact11path scope/main/tag/manifest/credits preserved; P2-05/PUBremain deferred, P2-12held. MATLABruntime selected next; corrected books/Windows/finalcomposition remain open.

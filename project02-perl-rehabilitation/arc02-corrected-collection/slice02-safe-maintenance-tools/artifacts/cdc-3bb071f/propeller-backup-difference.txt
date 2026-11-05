@@ -1,0 +1,29 @@
+--- Problems/04-Mechanical-Systems/019-Propeller-Shaft-Vibration/Propeller-Shaft-Vibration-Solution.tex.bak
++++ Problems/04-Mechanical-Systems/019-Propeller-Shaft-Vibration/Propeller-Shaft-Vibration-Solution.tex
+@@ -93,7 +93,7 @@
+ $$
+ This result is very similar to the result obtained in Problem \probref{Engine Block Vibration 1}, with the exception
+ that here the firing frequency $\Omega/2$ plays the role of the driving frequency
+-$\Omega$ in Problem \probref{Engine Block Vibration}. The ratio of the complex amplitude at frequency $\Omega/2$ to
++$\Omega$ in Problem \probref{Engine Block Vibration 1}. The ratio of the complex amplitude at frequency $\Omega/2$ to
+ the response when $\Omega \rightarrow 0$ is
+ $$
+ Z = \frac{A(\Omega/2)}{A(0)} = \frac{1}{[1 - \frac{(\Omega/2)^2}{\omega_o^2}] +
+@@ -107,7 +107,7 @@
+ $$
+ \Omega_{peak} = \omega_o\sqrt{1-2\zeta^2}
+ $$
+-\item [(b)] To use the results of Problem \probref{Engine Block Vibration}, we need the ratio, $|Z|_{peak}$, of
++\item [(b)] To use the results of Problem \probref{Engine Block Vibration 1}, we need the ratio, $|Z|_{peak}$, of
+ the peak response to the zero-frequency response and the magnitude of the forcing
+ frequency which produces the peak response. Here we know that peak response occurs
+ when the engine speed is 2200 rpm. The corresponding forcing frequency is $\Omega/2 =
+@@ -116,7 +116,7 @@
+ 4. We also know from Fig.2 that the response magnitude for low frequencies, well
+ below the natural frequency, is not much greater than the zero-frequency response.
+ Therefor we can take the given ratio of 4 as an estimate of the ratio $|Z|_{peak}$.
+-With these estimates, we can use the results of Problem \probref{Engine Block Vibration} to obtain estimates of the
++With these estimates, we can use the results of Problem \probref{Engine Block Vibration 1} to obtain estimates of the
+ behavioral parameters $\omega_o$ and $\zeta$.
+ $$
+ \omega_o = \frac{\Omega_{peak}}{\sqrt{1 -2\zeta^2}} =\frac{115.2}{\sqrt{1 -2\zeta^2}}

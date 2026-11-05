@@ -1,0 +1,45 @@
+{
+  "pin": "3bb071fc09a12cdabf3ed6c1c844c42e3fec06d4",
+  "fixture": "/private/tmp/CDC literal \u03b4 g5a3z5bk",
+  "checks": {
+    "apply_exit_zero": true,
+    "new_bytes": true,
+    "source_mode": true,
+    "native_path_hex": true,
+    "human_path_roundtrip": true,
+    "recovery_bytes": true,
+    "manifest_sha": true,
+    "inside_backup_rejected_before_writes": true,
+    "inside_tmp_rejected_before_writes": true
+  },
+  "commands": [
+    [
+      "/opt/homebrew/bin/perl5.44.0",
+      "/private/tmp/problemarium CDC maintenance 36vgc9o3/larryreplace.pl",
+      "--apply",
+      "--backup-dir",
+      "/private/tmp/CDC literal \u03b4 g5a3z5bk/recovery",
+      "/private/tmp/CDC literal \u03b4 g5a3z5bk/source \u03b4",
+      "old",
+      "$literal\\new"
+    ]
+  ],
+  "apply_stdout": "caf\u00e9-\u03c0.tex:\n--- caf\u00e9-\u03c0.tex (before)\n+++ caf\u00e9-\u03c0.tex (after)\n@@ -1,2 +1,2 @@\n-  x.$\\ old\r\n+  x.$\\ $literal\\new\r\n \ufffd\r\n\\ No newline at end of file\nApplied 1 changed file(s); recovery: /private/tmp/CDC literal \u03b4 g5a3z5bk/recovery\n",
+  "rejection_stderr": [
+    "Problemarium::Replace: backup directory must be outside selected source: '/private/tmp/CDC literal \u03b4 g5a3z5bk/source \u03b4/..\\inside'\n",
+    "Problemarium::Replace: temporary diff workspace must be outside selected source: '/private/tmp/CDC literal \u03b4 g5a3z5bk/source \u03b4/..\\tmp'\n"
+  ],
+  "manifest": {
+    "files": [
+      {
+        "mode": 489,
+        "path": "caf\u00e9-\u03c0.tex",
+        "path_bytes_hex": "636166c3a92dcf802e746578",
+        "sha256": "63592eca0bfadb745b69702220a53a9f3cdc1382853feb3bfd6b197223794534"
+      }
+    ],
+    "format": 1,
+    "source": "/private/tmp/CDC literal \u03b4 g5a3z5bk/source \u03b4",
+    "source_bytes_hex": "2f707269766174652f746d702f434443206c69746572616c20ceb420673561337a35626b2f736f7572636520ceb4"
+  }
+}

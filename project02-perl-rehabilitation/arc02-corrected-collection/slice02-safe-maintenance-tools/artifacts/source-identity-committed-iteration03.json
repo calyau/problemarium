@@ -1,0 +1,48 @@
+{
+  "original_baseline": "0bce0b8e8f104b9e74456ae835530464b9e84959",
+  "previous_candidate": "3bb071fc09a12cdabf3ed6c1c844c42e3fec06d4",
+  "commit": "80234b7dbfdb6dcdbe3cd7c6253ac44da43090ab",
+  "author": "Duncan McGreggor <oubiwann@gmail.com>",
+  "committer": "Duncan McGreggor <oubiwann@gmail.com>",
+  "subject": "Stream archive verifier blob reads",
+  "source_branch": "release/1.1.x",
+  "iteration03_changed_paths": [
+    "docs/provenance/SOURCE-NOTICES.md",
+    "docs/provenance/import_archive.py",
+    "t/test_import_archive.py"
+  ],
+  "iteration03_paths_match_exact_allowlist": true,
+  "all_changes_from_original_are_in_original_allowlist": true,
+  "all_changes_from_original": [
+    "README.md",
+    "docs/MAINTENANCE.md",
+    "docs/provenance/HISTORICAL-ISSUES.md",
+    "docs/provenance/IMPORT.md",
+    "docs/provenance/SOURCE-NOTICES.md",
+    "docs/provenance/import_archive.py",
+    "larryreplace.pl",
+    "lib/Problemarium/Replace.pm",
+    "replace.pl",
+    "t/replace.t",
+    "t/test_import_archive.py"
+  ],
+  "source_worktree_status": [],
+  "source_worktree_clean": true,
+  "original_tracked_paths": 1866,
+  "unaffected_original_paths_checked": 1861,
+  "unaffected_mode_blob_mismatches": [],
+  "main_ref": "24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0",
+  "origin_main_ref": "24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0",
+  "peeled_1_0_0": "24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0",
+  "protected_refs_match_original": true,
+  "archive_manifest_sha256": "1d9fc05ea5733780b4a56577d0f6943b9b1ce08019f3d528a03325babdcfa675",
+  "archive_manifest_preserved": true,
+  "mailmap_sha256": "f2f00b3bab7cd48c0d103aba50c37315d7f8b003e184da5d4bfffe1fc2269ad0",
+  "mailmap_preserved": true,
+  "perl_inputs_unchanged_from_previous_candidate": {
+    "lib/Problemarium/Replace.pm": true,
+    "t/replace.t": true,
+    "replace.pl": true,
+    "larryreplace.pl": true
+  }
+}

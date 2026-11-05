@@ -19,3 +19,7 @@ SOURCE-NOTICES opening: replace “MIT License applies as its recorded software-
 ## Gates and return
 
 Correction source paths docs/provenance/import_archive.py,t/test_import_archive.py,docs/provenance/SOURCE-NOTICES.md only (all within original11). Append doer iteration03 history and closing report without discarding previous successful/small fixture or failed baseline evidence; new final log names must not overwrite preserved3bb evidence. Run complete affected Python suite on macOS and container-owned nonroot Linux; actual normal/-O large verify and negative controls, inert import, exact path protocol. Perl/module/wrapper bytes are unchanged: bind existing97case+10syntax evidence to exact unchanged identities rather than rerun unrelated gates/books/Octave. Scoped source commit on current branch, clean frozen candidate + complete path/identity/protected refs check and ownership returned. All8rows remain CDC-pending until separate review/reproduction; no self-acceptance. No routine permission needed.
+
+## Same-iteration framing clarification
+
+While CC self-review was active, CDC clarified the existing exact-response contract by message: returned header OID must match requested OID/path; malformed or negative blob sizes must fail before reading a body; every protocol exception terminates/waits for the child. This is a clarification of the issued framing requirement, not a new scope/correction count or model change. CC should retain its actual check/cleanup evidence in iteration03 results.

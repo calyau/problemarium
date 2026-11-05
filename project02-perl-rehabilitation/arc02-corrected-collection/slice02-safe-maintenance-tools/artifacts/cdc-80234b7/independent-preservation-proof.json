@@ -1,0 +1,38 @@
+{
+  "pin": "80234b7dbfdb6dcdbe3cd7c6253ac44da43090ab",
+  "baseline": "0bce0b8e8f104b9e74456ae835530464b9e84959",
+  "changed_paths": [
+    "README.md",
+    "docs/MAINTENANCE.md",
+    "docs/provenance/HISTORICAL-ISSUES.md",
+    "docs/provenance/IMPORT.md",
+    "docs/provenance/SOURCE-NOTICES.md",
+    "docs/provenance/import_archive.py",
+    "larryreplace.pl",
+    "lib/Problemarium/Replace.pm",
+    "replace.pl",
+    "t/replace.t",
+    "t/test_import_archive.py"
+  ],
+  "exact_11_path_scope": true,
+  "all_untouched_baseline_paths_match": true,
+  "untouched_baseline_count": 1861,
+  "tracked_files": 1872,
+  "working_tree_blob_mode_mismatches": [],
+  "status": "",
+  "refs": {
+    "HEAD": "80234b7dbfdb6dcdbe3cd7c6253ac44da43090ab",
+    "main": "24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0",
+    "origin/main": "24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0",
+    "1.0.0^{}": "24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0"
+  },
+  "main_tag_preserved": true,
+  "protected_paths_unchanged": {
+    ".mailmap": true,
+    "docs/provenance/archive-manifest.json": true,
+    "LICENSE": true,
+    "docs/changes/2026-11-04-editorial-corrections.md": true
+  },
+  "mac_export_bytes_unchanged": true,
+  "independent_3bb_perl_evidence_exactly_applies": true
+}

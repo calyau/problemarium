@@ -1,0 +1,122 @@
+ok 1 - pattern wrapper defaults to successful dry-run
+ok 2 - dry-run writes an actual unified diff with ordered replacements
+ok 3 - dry-run leaves bytes unchanged
+ok 4 - pattern parser preserves literal find bytes
+ok 5 - CR/LF/CRLF pattern separators are supported
+ok 6 - literal wrapper accepts explicit apply with recovery directory
+ok 7 - apply replaces every literal occurrence and preserves unrelated bytes/newlines
+ok 8 - apply preserves file mode
+ok 9 - recovery copy contains exact original bytes
+ok 10 - recovery manifest records path, mode and hash
+ok 11 - public pattern wrapper applies with Unicode source and relative paths
+ok 12 - Unicode source text encodes to the exact filesystem bytes
+ok 13 - Unicode source has authoritative filesystem-byte hex
+ok 14 - Unicode relative-path text encodes to the exact filesystem bytes
+ok 15 - Unicode relative path has authoritative filesystem-byte hex
+ok 16 - Unicode manifest path locates the exact recovery bytes
+ok 17 - Unicode source receives the requested replacement
+ok 18 - public literal wrapper applies to a non-UTF-8 pathname
+ok 19 - non-UTF-8 relative path uses null display text
+ok 20 - non-UTF-8 relative path retains authoritative filesystem-byte hex
+ok 21 - non-UTF-8 manifest path bytes locate the exact recovery copy
+ok 22 - non-UTF-8 named source receives the requested replacement
+ok 23 - non-UTF-8 fixture source also retains authoritative filesystem-byte hex
+ok 24 - metacharacter strings are accepted as literal arguments
+ok 25 - regex metacharacters are not active in find or replacement strings
+ok 26 - missing source directory is diagnosed before traversal
+ok 27 - no-match apply is a successful no-op
+ok 28 - no-match bytes unchanged
+ok 29 - no-match mode unchanged
+ok 30 - no-match modification time unchanged
+ok 31 - no-match apply creates no recovery directory
+ok 32 - no-match apply still validates that recovery location is outside the source
+ok 33 - invalid no-match recovery location is not created
+ok 34 - explicit empty replacement is accepted after option terminator
+ok 35 - empty replacement removes only the literal match
+ok 36 - missing pattern fails before any write
+ok 37 - empty pattern fails before any write
+ok 38 - malformed pattern fails before any write
+ok 39 - empty find pattern fails before any write
+ok 40 - all invalid patterns preserve source bytes, modes and timestamps
+ok 41 - empty literal find is rejected
+ok 42 - missing literal replacement argument is rejected
+ok 43 - each missing positional argument is rejected
+ok 44 - each missing positional argument is rejected
+ok 45 - each missing positional argument is rejected
+ok 46 - each missing positional argument is rejected
+ok 47 - each missing positional argument is rejected
+ok 48 - apply without recovery directory is rejected
+ok 49 - contradictory modes are rejected
+ok 50 - backup path inside selected tree is rejected
+ok 51 - invalid in-tree backup path is not created
+ok 52 - dot-dot backup alias inside selected tree is canonicalized and rejected
+ok 53 - dot-dot backup alias is not created
+ok 54 - symlinked backup alias into selected tree is resolved and rejected
+ok 55 - rejected backup alias does not create a directory
+ok 56 - both public wrappers reject a literal-backslash in-source recovery path
+ok 57 - literal-backslash recovery rejection names the outside-source rule
+ok 58 - rejected literal-backslash recovery path is not created
+ok 59 - rejected recovery path preserves source paths, bytes, modes and directory mtimes
+ok 60 - both public wrappers reject a literal-backslash in-source recovery path
+ok 61 - literal-backslash recovery rejection names the outside-source rule
+ok 62 - rejected literal-backslash recovery path is not created
+ok 63 - rejected recovery path preserves source paths, bytes, modes and directory mtimes
+ok 64 - literal-backslash basename is allowed for a genuinely outside recovery directory
+ok 65 - outside literal-backslash recovery path contains original bytes
+ok 66 - outside literal-backslash recovery path permits the requested apply
+ok 67 - public dry-run rejects an inside-source temporary parent before workspace creation
+ok 68 - inside-source temporary parent rejection names the outside-source rule
+ok 69 - rejected temporary parent preserves all paths, bytes, modes and fixed directory mtimes
+ok 70 - public dry-run rejects an inside-source temporary parent before workspace creation
+ok 71 - inside-source temporary parent rejection names the outside-source rule
+ok 72 - rejected temporary parent preserves all paths, bytes, modes and fixed directory mtimes
+ok 73 - actual diff workspace is allowed under an outside temporary parent
+ok 74 - outside temporary parent still produces an actual unified diff
+ok 75 - successful outside-parent dry-run leaves the selected source tree unchanged
+a.tex:
+--- a.tex (before)
++++ a.tex (after)
+@@ -1 +1 @@
+-old-a
++new-a
+b.tex:
+--- b.tex (before)
++++ b.tex (after)
+@@ -1 +1 @@
+-old-b
++new-b
+ok 76 - injected later publication rename failure is reported
+ok 77 - failure keeps the publish cause and reports rollback outcome
+ok 78 - first published file is restored after later failure
+ok 79 - failed publication leaves second original intact
+ok 80 - rollback restores original mode
+ok 81 - later original mode remains intact
+ok 82 - rollback failure path retains recovery evidence
+ok 83 - rollback restores the exact original path/byte/mode/mtime snapshot
+a.tex:
+--- a.tex (before)
++++ a.tex (after)
+@@ -1 +1 @@
+-old-a
++new-a
+b.tex:
+--- b.tex (before)
++++ b.tex (after)
+@@ -1 +1 @@
+-old-b
++new-b
+ok 84 - failed rollback is separately reported
+ok 85 - rollback diagnostic remains distinct from publication failure
+ok 86 - failed rollback preserves the original publication cause
+ok 87 - failed rollback retains exact recovery copy
+ok 88 - failed rollback cleans its sibling staging file
+ok 89 - actual pattern.txt backslashes remain literal
+ok 90 - actual pattern.txt replacement remains literal
+ok 91 - tree walk handles hidden directories and symbolic links
+ok 92 - visible TeX file appears in dry-run
+ok 93 - hidden directory and symlink are not traversed
+ok 94 - symlink target outside selected tree remains unchanged
+ok 95 - nonroot user cannot stage replacement in read-only source directory
+ok 96 - staging failure leaves source unchanged
+ok 97 - nonroot process rejects an unreadable pattern file
+1..97

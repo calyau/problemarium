@@ -1,0 +1,15 @@
+{
+  "pin": "3bb071fc09a12cdabf3ed6c1c844c42e3fec06d4",
+  "driver_lines": {
+    "121": " \\inputproblem{Crashworthiness}{004-Crashworthiness}{Crashworthiness} ",
+    "239": " \\inputproblem{Engine Vibration}{002-Engine-Vibration}{Engine-Vibration} ",
+    "255": " \\inputproblem{Propeller Shaft Vibration}{010-Propeller-Shaft-Vibration}{Propeller-Shaft-Vibration} "
+  },
+  "diff": "--- Problems/04-Mechanical-Systems/019-Propeller-Shaft-Vibration/Propeller-Shaft-Vibration-Solution.tex.bak\n+++ Problems/04-Mechanical-Systems/019-Propeller-Shaft-Vibration/Propeller-Shaft-Vibration-Solution.tex\n@@ -93,7 +93,7 @@\n $$\r\n This result is very similar to the result obtained in Problem \\probref{Engine Block Vibration 1}, with the exception\r\n that here the firing frequency $\\Omega/2$ plays the role of the driving frequency\r\n-$\\Omega$ in Problem \\probref{Engine Block Vibration}. The ratio of the complex amplitude at frequency $\\Omega/2$ to\r\n+$\\Omega$ in Problem \\probref{Engine Block Vibration 1}. The ratio of the complex amplitude at frequency $\\Omega/2$ to\r\n the response when $\\Omega \\rightarrow 0$ is\r\n $$\r\n Z = \\frac{A(\\Omega/2)}{A(0)} = \\frac{1}{[1 - \\frac{(\\Omega/2)^2}{\\omega_o^2}] +\r\n@@ -107,7 +107,7 @@\n $$\r\n \\Omega_{peak} = \\omega_o\\sqrt{1-2\\zeta^2}\r\n $$\r\n-\\item [(b)] To use the results of Problem \\probref{Engine Block Vibration}, we need the ratio, $|Z|_{peak}$, of\r\n+\\item [(b)] To use the results of Problem \\probref{Engine Block Vibration 1}, we need the ratio, $|Z|_{peak}$, of\r\n the peak response to the zero-frequency response and the magnitude of the forcing\r\n frequency which produces the peak response. Here we know that peak response occurs\r\n when the engine speed is 2200 rpm. The corresponding forcing frequency is $\\Omega/2 =\r\n@@ -116,7 +116,7 @@\n 4. We also know from Fig.2 that the response magnitude for low frequencies, well\r\n below the natural frequency, is not much greater than the zero-frequency response.\r\n Therefor we can take the given ratio of 4 as an estimate of the ratio $|Z|_{peak}$.\r\n-With these estimates, we can use the results of Problem \\probref{Engine Block Vibration} to obtain estimates of the\r\n+With these estimates, we can use the results of Problem \\probref{Engine Block Vibration 1} to obtain estimates of the\r\n behavioral parameters $\\omega_o$ and $\\zeta$.\r\n $$\r\n \\omega_o = \\frac{\\Omega_{peak}}{\\sqrt{1 -2\\zeta^2}} =\\frac{115.2}{\\sqrt{1 -2\\zeta^2}}\r\n",
+  "initial_wrong_title_candidate_probe": false,
+  "initial_probe_note": "CDC initially tried unrelated DriveTrain title names; false result is retained and does not describe actual diff. Actual diff was then read completely.",
+  "actual_before": "\\probref{Engine Block Vibration}",
+  "actual_after": "\\probref{Engine Block Vibration 1}",
+  "actual_replacement_count": 3,
+  "backup_reproduced_by_exact_three_actual_title_replacements": true
+}

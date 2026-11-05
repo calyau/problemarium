@@ -1,6 +1,6 @@
 # Slice2 — Safe maintenance tools and source clarification records
 
-status: active
+status: closed
 plan-version: 1.1
 source-baseline: 0bce0b8e8f104b9e74456ae835530464b9e84959
 current-assignment: cc-prompt-iteration03.md
@@ -21,3 +21,5 @@ Current book/teaching/runtime code remains unchanged; retain accepted b4/e00/0bc
 - 2026-11-05 — iteration02: root/CDC separately reproduced POSIX literal-backslash backup and temporary-diff source-boundary violations in copied module939a6248. Prescribe actual native ancestor identity and precreation temp-parent guard under existing source-safety contract; retain iteration01 metadata repair, no new scope/model reset.
 
 - 2026-11-05 — iteration03 at3bb071f: independent actual Linux1,800file import deadlocks on bidirectional cat-file pipes; preserve Macpositive/Linuxboundedfailure witnesses and require one outstanding OID/blob exchange plus real bounded large-corpus normal/-O checks. Same scope/roles; no acceptance reset.
+
+- 2026-11-05 — all8rows independently closed at80234b7 after complete source review, fresh Mac/nonrootLinux gates and same formerly hanging destination normal/-O proof; exact11path scope/credits/history/owner deferrals preserved.

@@ -1,0 +1,20 @@
+{
+  "command": [
+    "/opt/homebrew/bin/python3",
+    "-B",
+    "-m",
+    "unittest",
+    "-v",
+    "t.test_import_archive"
+  ],
+  "cwd": "/private/tmp/CDC final maintenance x3ie8yeu",
+  "elapsed": 7.102276957593858,
+  "exit_code": 0,
+  "tail": [
+    "",
+    "----------------------------------------------------------------------",
+    "Ran 13 tests in 7.037s",
+    "",
+    "OK (skipped=1)"
+  ]
+}

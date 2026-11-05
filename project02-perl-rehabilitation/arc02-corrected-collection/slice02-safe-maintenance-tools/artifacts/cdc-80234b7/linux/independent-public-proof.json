@@ -1,0 +1,47 @@
+{
+  "pin": "80234b7dbfdb6dcdbe3cd7c6253ac44da43090ab",
+  "previously_hanging_fixture": "/tmp/cdc-import-backpressure-uvl62__3",
+  "verify_results": [
+    {
+      "optimized": false,
+      "exit_code": 0,
+      "seconds": 0.2183622510638088,
+      "stdout": "{\n  \"destination\": \"/tmp/cdc-import-backpressure-uvl62__3/destination\",\n  \"verified\": {\n    \"files\": 1800,\n    \"bytes\": 7372800,\n    \"committed_blobs\": 1800,\n    \"git_status\": \"clean\",\n    \"git_fsck\": \"passed\"\n  }\n}\n",
+      "stderr": "",
+      "source_destination_unchanged": true
+    },
+    {
+      "optimized": true,
+      "exit_code": 0,
+      "seconds": 0.2959649588447064,
+      "stdout": "{\n  \"destination\": \"/tmp/cdc-import-backpressure-uvl62__3/destination\",\n  \"verified\": {\n    \"files\": 1800,\n    \"bytes\": 7372800,\n    \"committed_blobs\": 1800,\n    \"git_status\": \"clean\",\n    \"git_fsck\": \"passed\"\n  }\n}\n",
+      "stderr": "",
+      "source_destination_unchanged": true
+    }
+  ],
+  "raw_root_fixture_hex": "2f746d702f6364632d6e61746976652d627974652d346335746e357a33",
+  "raw_path_checks": {
+    "apply_exit_zero": true,
+    "raw_source_null": true,
+    "raw_source_hex": true,
+    "raw_relative_null": true,
+    "raw_relative_hex": true,
+    "recovery_bytes": true,
+    "recovery_hash": true,
+    "source_bytes": true,
+    "source_mode": true
+  },
+  "raw_manifest": {
+    "files": [
+      {
+        "mode": 489,
+        "path": null,
+        "path_bytes_hex": "66696c652dff2e746578",
+        "sha256": "ee0b4fd37c0c25cb7031dc732910db3ce3377be86f3915a95a3f6c76666d450f"
+      }
+    ],
+    "format": 1,
+    "source": null,
+    "source_bytes_hex": "2f746d702f6364632d6e61746976652d627974652d346335746e357a332f726f6f742dfe"
+  }
+}

@@ -1,0 +1,17 @@
+test_case_sensitive_filesystem_fixture (t.test_import_archive.ImportArchiveTests.test_case_sensitive_filesystem_fixture) ... ok
+test_committed_blob_mismatch_fails_normal_and_optimized_verification (t.test_import_archive.ImportArchiveTests.test_committed_blob_mismatch_fails_normal_and_optimized_verification) ... ok
+test_copy_mismatch_fails_normal_and_optimized_verification (t.test_import_archive.ImportArchiveTests.test_copy_mismatch_fails_normal_and_optimized_verification) ... ok
+test_empty_directory_population_mismatch_fails_verification (t.test_import_archive.ImportArchiveTests.test_empty_directory_population_mismatch_fails_verification) ... ok
+test_git_path_bytes_are_quoted_as_exact_filesystem_bytes (t.test_import_archive.ImportArchiveTests.test_git_path_bytes_are_quoted_as_exact_filesystem_bytes) ... ok
+test_import_module_is_side_effect_free (t.test_import_archive.ImportArchiveTests.test_import_module_is_side_effect_free) ... ok
+test_manifest_mismatch_fails_normal_and_optimized_verification (t.test_import_archive.ImportArchiveTests.test_manifest_mismatch_fails_normal_and_optimized_verification) ... ok
+test_missing_source_and_unavailable_identity_fail_before_destination_creation (t.test_import_archive.ImportArchiveTests.test_missing_source_and_unavailable_identity_fail_before_destination_creation) ... ok
+test_preflight_refuses_destinations_and_source_collisions_before_creation (t.test_import_archive.ImportArchiveTests.test_preflight_refuses_destinations_and_source_collisions_before_creation) ... ok
+test_real_throwaway_import_and_read_only_verification (t.test_import_archive.ImportArchiveTests.test_real_throwaway_import_and_read_only_verification) ... ok
+test_source_mismatch_fails_normal_and_optimized_verification (t.test_import_archive.ImportArchiveTests.test_source_mismatch_fails_normal_and_optimized_verification) ... ok
+test_symlink_and_special_source_files_fail_before_destination_creation (t.test_import_archive.ImportArchiveTests.test_symlink_and_special_source_files_fail_before_destination_creation) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 1.486s
+
+OK

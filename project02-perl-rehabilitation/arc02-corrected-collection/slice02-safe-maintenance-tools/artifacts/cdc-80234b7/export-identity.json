@@ -1,0 +1,37 @@
+{
+  "pin": "80234b7dbfdb6dcdbe3cd7c6253ac44da43090ab",
+  "host_work": "/private/tmp/CDC final maintenance x3ie8yeu",
+  "linux_work": "/workspace/cdc final maintenance 80234b7",
+  "input_sha256": {
+    "replace.pl": "6a6c38066320d90df2da1724656c8320c0ef52a1111c1d697d03be21eeff74ab",
+    "larryreplace.pl": "1d524c9b41fd5043faecab32ce5669adb2f1c68af2e56d23d86cfac7fe743661",
+    "lib/Problemarium/Replace.pm": "c91320c7a0c710221e10f0c92bacdf612cb000bdd333f4a17a2fdab53a5fb168",
+    "lib/Problemarium/Builder.pm": "058f25f00113edcef54ca64a1a6788397d27c5382b15e51d43be38d84f73d894",
+    "t/replace.t": "9ce8f63aaccbb606ae1adf6b26ab1a961fad3c621e09d01b185d9c8a507b8257",
+    "t/test_import_archive.py": "4e3b870a4d3b2ee63e60d017258931c9dcc81e090ecd46ca6047939ea51d14c5",
+    "docs/provenance/import_archive.py": "72194226dad61306c8da559a5c790a0cffeac0f56c45c5fe44fa1f23cd85024c",
+    "pattern.txt": "ea0a412c0872b1c84ff695d0f7ac189faefe4d01a1b5fe269d83ad1a7d2fb60a",
+    "Archive.pl": "7d2c5636eede7660e55fba8dce5482eb1e02203adda6de229968da5a02580768",
+    "ArchiveNew.pl": "3f57068a59f0a99040bdef1e1a88a1cfcf4b62704d2ea0c143938e21d6102daa",
+    "Old and Unused Files/Errors in Problems/ArchiveWithSolutions2.pl": "ac3f7a068e22b3a2d29d0cc5a49d85367a24c26250165c951d44ae928c9a1ab5",
+    "Old and Unused Files/Errors in Problems/Archivenosolutions.pl": "7281634384ea5787196648fe62e59662c56223b59b3c822f57c9c3f4e2253643",
+    "Old and Unused Files/Problem-Set-6/xeps2pdf.pl": "9dc1fd99158607e8f108a95014dadec5f9313993478255921ff23868ae60e5ca",
+    "Old and Unused Files/Working Files/xnew.pl": "12740038b3ac384541f6a7c5815b024514b25630165a804fcbdd0452490c844a"
+  },
+  "selected_paths": [
+    "replace.pl",
+    "larryreplace.pl",
+    "lib/Problemarium/Replace.pm",
+    "lib/Problemarium/Builder.pm",
+    "t/replace.t",
+    "t/test_import_archive.py",
+    "docs/provenance/import_archive.py",
+    "pattern.txt",
+    "Archive.pl",
+    "ArchiveNew.pl",
+    "Old and Unused Files/Errors in Problems/ArchiveWithSolutions2.pl",
+    "Old and Unused Files/Errors in Problems/Archivenosolutions.pl",
+    "Old and Unused Files/Problem-Set-6/xeps2pdf.pl",
+    "Old and Unused Files/Working Files/xnew.pl"
+  ]
+}
