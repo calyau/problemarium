@@ -1,0 +1,35 @@
+{
+  "pin": "6ea89292546a5dc8bf4137fcce57c6aba9a8ec47",
+  "cases": [
+    {
+      "case": "legacy-alias",
+      "command": [
+        "/opt/homebrew/bin/perl",
+        "/private/tmp/problemarium b290 contract 22t3ig5t/legacy-alias-baseline/source/Archive.pl",
+        "--output",
+        "/private/tmp/problemarium b290 contract 22t3ig5t/legacy-alias-baseline/output",
+        "--pdflatex",
+        "/Library/TeX/texbin/pdflatex"
+      ],
+      "exit": 0,
+      "output_published": true,
+      "stdout": "Built 1 problems in '/private/tmp/problemarium b290 contract 22t3ig5t/legacy-alias-baseline/output'\n",
+      "stderr": ""
+    },
+    {
+      "case": "no-figures",
+      "command": [
+        "/opt/homebrew/bin/perl",
+        "/private/tmp/problemarium b290 contract 22t3ig5t/no-figures-baseline/source/Archive.pl",
+        "--output",
+        "/private/tmp/problemarium b290 contract 22t3ig5t/no-figures-baseline/output",
+        "--pdflatex",
+        "/Library/TeX/texbin/pdflatex"
+      ],
+      "exit": 0,
+      "output_published": true,
+      "stdout": "Built 1 problems in '/private/tmp/problemarium b290 contract 22t3ig5t/no-figures-baseline/output'\n",
+      "stderr": ""
+    }
+  ]
+}

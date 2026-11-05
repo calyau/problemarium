@@ -1,0 +1,51 @@
+{
+  "pin": "b29046b07096139d5505795ba042322afa988242",
+  "temporary_root": "/private/tmp/problemarium b290 contract 22t3ig5t",
+  "cases": [
+    {
+      "case": "legacy-alias",
+      "command": [
+        "/opt/homebrew/bin/perl",
+        "/private/tmp/problemarium b290 contract 22t3ig5t/legacy-alias/source/Archive.pl",
+        "--output",
+        "/private/tmp/problemarium b290 contract 22t3ig5t/legacy-alias/output",
+        "--pdflatex",
+        "/Library/TeX/texbin/pdflatex"
+      ],
+      "exit": 1,
+      "output_published": false,
+      "stdout": "",
+      "stderr": "Problemarium build: final TeX pass has undefined reference; see retained log '/private/tmp/problemarium b290 contract 22t3ig5t/legacy-alias/.problemarium-build-xwDgB9/archive/pdflatex-pass-3.log'\n",
+      "logs": [
+        {
+          "original": "/private/tmp/problemarium b290 contract 22t3ig5t/legacy-alias/.problemarium-build-xwDgB9/archive/pdflatex-pass-3.log",
+          "retained": "project02-perl-rehabilitation/arc02-corrected-collection/slice04-corrected-books/artifacts/cdc-review/legacy-alias-b290-pass3.log",
+          "sha256": "9b0892a0ec6a04e2fe21dfef46f405be0878b55bd10001f6ff95abc0bf40256d"
+        }
+      ]
+    },
+    {
+      "case": "no-figures",
+      "command": [
+        "/opt/homebrew/bin/perl",
+        "/private/tmp/problemarium b290 contract 22t3ig5t/no-figures/source/Archive.pl",
+        "--output",
+        "/private/tmp/problemarium b290 contract 22t3ig5t/no-figures/output",
+        "--pdflatex",
+        "/Library/TeX/texbin/pdflatex"
+      ],
+      "exit": 1,
+      "output_published": false,
+      "stdout": "",
+      "stderr": "Problemarium build: figure geometry file '/private/tmp/problemarium b290 contract 22t3ig5t/no-figures/.problemarium-build-cOFkHf/archive/figure-geometry.raw' contains no figure records\n",
+      "logs": [
+        {
+          "original": "/private/tmp/problemarium b290 contract 22t3ig5t/no-figures/.problemarium-build-cOFkHf/archive/pdflatex-pass-3.log",
+          "retained": "project02-perl-rehabilitation/arc02-corrected-collection/slice04-corrected-books/artifacts/cdc-review/no-figures-b290-pass3.log",
+          "sha256": "4e634c196ba05cf58e86a088936059698ad9477693b08c8741fecafaaa5d1da4"
+        }
+      ]
+    }
+  ],
+  "limits": "Isolated public builds from immutable copied source; no current source/container changes or final book acceptance."
+}
