@@ -1,0 +1,91 @@
+{
+  "private_author_readiness_only": true,
+  "pin": "80234b7dbfdb6dcdbe3cd7c6253ac44da43090ab",
+  "figure_calls": 446,
+  "errors": [],
+  "max_caption_length": 256,
+  "ten_longest": [
+    {
+      "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/001-First-Order-Zeros/First-Order-Zeros-solution.tex",
+      "phase": "S",
+      "asset": "first1",
+      "options": "width=4.5in",
+      "caption": "Step response and pole-zero plots for\n$a=$0.05,\n0.09, 0.11.  (a) Step response for $a=0.05$. (b) Pole-zero plot for\n$a=0.05$. (c) Step response for $a=0.09$. (d) Pole-zero plot for\n$a=0.09$. (e) Step response for $a=0.11$. (f) Pole-zero plot for\n$a=0.11$. ",
+      "caption_length": 256
+    },
+    {
+      "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/001-First-Order-Zeros/First-Order-Zeros-solution.tex",
+      "phase": "S",
+      "asset": "first2",
+      "options": "width=4.5in",
+      "caption": "Step response and pole-zero plots for $a=$1,\n-1,\n-0.1.  (a) Step response for $a=1$. (b) Pole-zero plot for\n$a=1$. (c) Step response for $a=-1$. (d) Pole-zero plot for\n$a=-1$. (e) Step response for $a=-0.1$. (f) Pole-zero plot for\n$a=-0.1$. ",
+      "caption_length": 241
+    },
+    {
+      "path": "Problems/17-Quiz-Problems/025-Vaccine-cooler/Vaccine-Cooler.tex",
+      "phase": "P",
+      "asset": "controlplot",
+      "options": "width=4.5in",
+      "caption": "Prototype Cooler Tests.  The top\nplot shows the cooling system being run continuously.  The bottom\nplot shows the cooling system being run with the non-linear\ncontroller.",
+      "caption_length": 170
+    },
+    {
+      "path": "Problems/19-Recitation-Problems/002-R2/R2-Solution.tex",
+      "phase": "S",
+      "asset": "figR2s-4",
+      "options": "width=4in",
+      "caption": "Nominal case, $x_0=0$, $\\dot x_0=1$, $\\zeta = 0.707$,  $b=2\\times10^3$ [Ns/m]. Replotted to show the same scale as the other plots with varying damper $b$.",
+      "caption_length": 155
+    },
+    {
+      "path": "Problems/19-Recitation-Problems/002-R2/R2-Solution.tex",
+      "phase": "S",
+      "asset": "figR2s-3",
+      "options": "width=4in",
+      "caption": "Close up Nominal case, $x_0=1$, $\\dot x_0=0$, $\\zeta = 0.707$ showing non-zero initial position, zero initial velocity",
+      "caption_length": 118
+    },
+    {
+      "path": "Problems/07-Thermal-Systems/001-thermal-block/thermal-block.tex",
+      "phase": "P",
+      "asset": "thermalprob",
+      "options": "height=4in",
+      "caption": "The block temperature ($T_{block}$) is plotted against time ($t$).  The ambient temperature is given by $T_{amb}$.",
+      "caption_length": 114
+    },
+    {
+      "path": "Problems/07-Thermal-Systems/001-thermal-block/thermal-block-solution.tex",
+      "phase": "S",
+      "asset": "thermalprob",
+      "options": "height=4in",
+      "caption": "The block temperature ($T_{block}$) is plotted against time ($t$).  The ambient temperature is given by $T_{amb}$.",
+      "caption_length": 114
+    },
+    {
+      "path": "Problems/19-Recitation-Problems/002-R2/R2-Solution.tex",
+      "phase": "S",
+      "asset": "figR2s-2",
+      "options": "width=4in",
+      "caption": "Close up Nominal case, $x_0=0$, $\\dot x_0=1$, $\\zeta = 0.707$ show that the initial velocity is equal to the slope",
+      "caption_length": 114
+    },
+    {
+      "path": "Problems/19-Recitation-Problems/002-R2/R2-Solution.tex",
+      "phase": "S",
+      "asset": "figR2s-7",
+      "options": "width=4in",
+      "caption": "Critically damped case, $x_0=0$, $\\dot x_0=1$, $\\zeta = 1$, $b_{critical} = 2\\sqrt{km} =2.83 \\times 10^3$ [Ns/m].",
+      "caption_length": 113
+    },
+    {
+      "path": "Problems/19-Recitation-Problems/002-R2/R2-Solution.tex",
+      "phase": "S",
+      "asset": "figR2s-8",
+      "options": "width=4in",
+      "caption": "Overdamped case, $x_0=0$, $\\dot x_0=1$, $\\zeta = 1$, $b_{new} = 2 b_{critical} =5.66 \\times 10^3$ [Ns/m].",
+      "caption_length": 105
+    }
+  ],
+  "current_source_pin": "6ea89292546a5dc8bf4137fcce57c6aba9a8ec47",
+  "purpose": "CDC source-grounded author readiness, not release implementation or independent acceptance"
+}

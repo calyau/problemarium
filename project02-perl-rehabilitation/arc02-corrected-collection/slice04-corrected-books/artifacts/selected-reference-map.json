@@ -1,0 +1,2946 @@
+{
+  "pin": "0bce0b8e8f104b9e74456ae835530464b9e84959",
+  "rows": [
+    {
+      "path": "Problems/01-1st-Order-Systems/001-First-Order/First-Order.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "Amp-Time",
+      "line": 3
+    },
+    {
+      "path": "Problems/02-2nd-Order-Systems/002-Second-Order/Second-Order.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "Settling",
+      "line": 3
+    },
+    {
+      "path": "Problems/02-2nd-Order-Systems/004-Second-Order-Derivation-2/Second-Order-Derivation-2.tex",
+      "field": "source",
+      "macro": "probref",
+      "argument": "Second Order Derivation",
+      "line": 3
+    },
+    {
+      "path": "Problems/03-Higher-Order-Systems/002-structure-higher/structure-higher-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "pset_2_p1_case1_xi",
+      "line": 64
+    },
+    {
+      "path": "Problems/03-Higher-Order-Systems/002-structure-higher/structure-higher-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "pset_2_p1_case3_xi",
+      "line": 64
+    },
+    {
+      "path": "Problems/03-Higher-Order-Systems/002-structure-higher/structure-higher-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "pset_2_p1_case1_1",
+      "line": 74
+    },
+    {
+      "path": "Problems/03-Higher-Order-Systems/002-structure-higher/structure-higher-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "pset_2_p1_case3_1",
+      "line": 74
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/001-Balloon/Balloon.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "balloonfig",
+      "line": 3
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/001-Balloon/Balloon-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "2_003HW_6Sol_1",
+      "line": 11
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/002-Bungee-Jumper/Bungee-Jumper-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "2_003HW_4Sol_3",
+      "line": 71
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/003-Elevator-Model/Elevator-Model.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "Elevator-ModelFig",
+      "line": 7
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/004-Hoisting-for-Engineers/Hoisting-for-Engineers.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "hoist",
+      "line": 4
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/005-Blocked-Springs/Blocked-Springs.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "Blocked-SpringsFig",
+      "line": 3
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/005-Blocked-Springs/Blocked-Springs-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "2_003HW_6Sol_2_1",
+      "line": 106
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/005-Blocked-Springs/Blocked-Springs-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "2_003HW_6Sol_2_2",
+      "line": 107
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/005-Blocked-Springs/Blocked-Springs-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "2_003HW_6Sol_2_3",
+      "line": 108
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/007-Garage-Door/Garage-Door.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "Garage-DoorFig",
+      "line": 10
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/007-Garage-Door/Garage-Door.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "Garage-DoorFig2",
+      "line": 17
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/008-Rotating-Damped/Rotating-Damped.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "Rotating-DampedFig",
+      "line": 3
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/008-Rotating-Damped/Rotating-Damped-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "2_003HW_8Sol_2_M",
+      "line": 85
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/008-Rotating-Damped/Rotating-Damped-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "2_003HW_8Sol_2_p",
+      "line": 85
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/008-Rotating-Damped/Rotating-Damped-Solution.tex",
+      "field": "solution",
+      "macro": "probref",
+      "argument": "Sliding Damped",
+      "line": 86
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/009-Car-Suspension-1/Car-Suspension-1.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "Car-Suspension",
+      "line": 3
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/009-Car-Suspension-1/Car-Suspension-1-solution.tex",
+      "field": "solution",
+      "macro": "label",
+      "argument": "eqn_prob1_sys",
+      "line": 7
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/009-Car-Suspension-1/Car-Suspension-1-solution.tex",
+      "field": "solution",
+      "macro": "ref",
+      "argument": "eqn_prob1_sys",
+      "line": 21
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/009-Car-Suspension-1/Car-Suspension-1-solution.tex",
+      "field": "solution",
+      "macro": "label",
+      "argument": "underdamped\nsolution ",
+      "line": 46
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/009-Car-Suspension-1/Car-Suspension-1-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "car1",
+      "line": 49
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/009-Car-Suspension-1/Car-Suspension-1-solution.tex",
+      "field": "solution",
+      "macro": "label",
+      "argument": "critically damped solution",
+      "line": 60
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/009-Car-Suspension-1/Car-Suspension-1-solution.tex",
+      "field": "solution",
+      "macro": "ref",
+      "argument": "underdamped solution ",
+      "line": 64
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/009-Car-Suspension-1/Car-Suspension-1-solution.tex",
+      "field": "solution",
+      "macro": "ref",
+      "argument": "critically damped solution",
+      "line": 80
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/010-disk-drive/disk-drive.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "disk_drive",
+      "line": 7
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/010-disk-drive/disk-drive-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "disk_drive_f1",
+      "line": 8
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/010-disk-drive/disk-drive-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "disk_drive_d",
+      "line": 56
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/010-disk-drive/disk-drive-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "disk_drive_d",
+      "line": 68
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/011-Crashworthiness/Crashworthiness-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "CrashworthinessFig",
+      "line": 2
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/011-Crashworthiness/Crashworthiness-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "2_003HW_6Sol_3_2",
+      "line": 111
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/011-Crashworthiness/Crashworthiness-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "2_003HW_6Sol_3_4",
+      "line": 111
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/012-Nonlinear-Rotational-System/Nonlinear-Rotational-System.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "nonlinear_rot",
+      "line": 3
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/013-developing-diffeq/developing-diffeq.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "ddefig",
+      "line": 3
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/013-developing-diffeq/developing-diffeq-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "rotate",
+      "line": 1
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/013-developing-diffeq/developing-diffeq-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "trans",
+      "line": 2
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/013-developing-diffeq/developing-diffeq-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "rotatefbd",
+      "line": 4
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/013-developing-diffeq/developing-diffeq-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "transfbd",
+      "line": 5
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/014-MK-Freq-Response/MK-Freq-Response-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "bode",
+      "line": 20
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/015-Modeling/Modeling.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "spring-mass-damper",
+      "line": 3
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/016-Small-Motion/Small-Motion.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "springmasslink",
+      "line": 3
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/017-MKB-Freq-Response/MKB-Freq-Response-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "bode",
+      "line": 20
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/018-MKB2-Freq-Response/MKB2-Freq-Response.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "mkb2sys",
+      "line": 3
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/018-MKB2-Freq-Response/MKB2-Freq-Response-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "bode",
+      "line": 19
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/018-MKB2-Freq-Response/MKB2-Freq-Response-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "pz2",
+      "line": 19
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/019-Propeller-Shaft-Vibration/Propeller-Shaft-Vibration-Solution.tex",
+      "field": "solution",
+      "macro": "probref",
+      "argument": "Engine Block Vibration 1",
+      "line": 94
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/019-Propeller-Shaft-Vibration/Propeller-Shaft-Vibration-Solution.tex",
+      "field": "solution",
+      "macro": "probref",
+      "argument": "Engine Block Vibration 1",
+      "line": 96
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/019-Propeller-Shaft-Vibration/Propeller-Shaft-Vibration-Solution.tex",
+      "field": "solution",
+      "macro": "probref",
+      "argument": "Engine Block Vibration 1",
+      "line": 110
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/019-Propeller-Shaft-Vibration/Propeller-Shaft-Vibration-Solution.tex",
+      "field": "solution",
+      "macro": "probref",
+      "argument": "Engine Block Vibration 1",
+      "line": 119
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/020-safe-packaging/safe-packaging.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "packaging",
+      "line": 3
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/020-safe-packaging/safe-packaging.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "packaging",
+      "line": 7
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/020-safe-packaging/safe-packaging.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "packaging",
+      "line": 7
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/021-Sliding-Damped/Sliding-Damped.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "sliding-dampedfig",
+      "line": 3
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/021-Sliding-Damped/Sliding-Damped-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "2_003HW_8Sol_1_M",
+      "line": 79
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/021-Sliding-Damped/Sliding-Damped-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "2_003HW_8Sol_1_p",
+      "line": 79
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/022-Toy-Flywheel/Toy-Flywheel.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "figp2",
+      "line": 3
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/022-Toy-Flywheel/Toy-Flywheel-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "fbd2",
+      "line": 7
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/022-Toy-Flywheel/Toy-Flywheel-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "stepr",
+      "line": 42
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/022-Toy-Flywheel/Toy-Flywheel-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "stepr2",
+      "line": 60
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/024-Car-Suspension-2/Car-Suspension-2.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "Car-Suspension",
+      "line": 3
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/024-Car-Suspension-2/Car-Suspension-2-solution.tex",
+      "field": "solution",
+      "macro": "label",
+      "argument": "eqn_prob1_sys",
+      "line": 8
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/024-Car-Suspension-2/Car-Suspension-2-solution.tex",
+      "field": "solution",
+      "macro": "label",
+      "argument": "underdamped solution ",
+      "line": 37
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/024-Car-Suspension-2/Car-Suspension-2-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "car1",
+      "line": 39
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/024-Car-Suspension-2/Car-Suspension-2-solution.tex",
+      "field": "solution",
+      "macro": "label",
+      "argument": "critically damped solution",
+      "line": 57
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/024-Car-Suspension-2/Car-Suspension-2-solution.tex",
+      "field": "solution",
+      "macro": "ref",
+      "argument": "underdamped solution ",
+      "line": 61
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/024-Car-Suspension-2/Car-Suspension-2-solution.tex",
+      "field": "solution",
+      "macro": "ref",
+      "argument": "critically damped solution",
+      "line": 76
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/025-Kid-Skid/Kid-Skid.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "kidskid",
+      "line": 6
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/026-Rolling-Machine/Rolling-Machine.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "rollerstep",
+      "line": 13
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/028-massspringdampers-1/massspringdampers-1.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "msdfig1",
+      "line": 5
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/028-massspringdampers-1/massspringdampers-1-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "msdfbd1",
+      "line": 2
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/028-massspringdampers-1/massspringdampers-1-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "msdfbd2",
+      "line": 2
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/028-massspringdampers-1/massspringdampers-1-solution.tex",
+      "field": "solution",
+      "macro": "label",
+      "argument": "eq:1",
+      "line": 10
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/028-massspringdampers-1/massspringdampers-1-solution.tex",
+      "field": "solution",
+      "macro": "label",
+      "argument": "eq:2",
+      "line": 17
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/028-massspringdampers-1/massspringdampers-1-solution.tex",
+      "field": "solution",
+      "macro": "label",
+      "argument": "eq:3",
+      "line": 22
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/028-massspringdampers-1/massspringdampers-1-solution.tex",
+      "field": "solution",
+      "macro": "eqref",
+      "argument": "eq:1",
+      "line": 24
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/028-massspringdampers-1/massspringdampers-1-solution.tex",
+      "field": "solution",
+      "macro": "eqref",
+      "argument": "eq:2",
+      "line": 24
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/028-massspringdampers-1/massspringdampers-1-solution.tex",
+      "field": "solution",
+      "macro": "eqref",
+      "argument": "eq:3",
+      "line": 24
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/028-massspringdampers-1/massspringdampers-1-solution.tex",
+      "field": "solution",
+      "macro": "label",
+      "argument": "eq:4",
+      "line": 30
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/028-massspringdampers-1/massspringdampers-1-solution.tex",
+      "field": "solution",
+      "macro": "eqref",
+      "argument": "eq:4",
+      "line": 36
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/028-massspringdampers-1/massspringdampers-1-solution.tex",
+      "field": "solution",
+      "macro": "label",
+      "argument": "eq:5",
+      "line": 38
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/028-massspringdampers-1/massspringdampers-1-solution.tex",
+      "field": "solution",
+      "macro": "eqref",
+      "argument": "eq:5",
+      "line": 40
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/028-massspringdampers-1/massspringdampers-1-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "msdfbd3",
+      "line": 40
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/028-massspringdampers-1/massspringdampers-1-solution.tex",
+      "field": "solution",
+      "macro": "label",
+      "argument": "eq:6",
+      "line": 46
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/028-massspringdampers-1/massspringdampers-1-solution.tex",
+      "field": "solution",
+      "macro": "eqref",
+      "argument": "eq:4",
+      "line": 48
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/028-massspringdampers-1/massspringdampers-1-solution.tex",
+      "field": "solution",
+      "macro": "eqref",
+      "argument": "eq:6",
+      "line": 48
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/028-massspringdampers-1/massspringdampers-1-solution.tex",
+      "field": "solution",
+      "macro": "eqref",
+      "argument": "eq:6",
+      "line": 48
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/028-massspringdampers-1/massspringdampers-1-solution.tex",
+      "field": "solution",
+      "macro": "eqref",
+      "argument": "eq:6",
+      "line": 49
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/028-massspringdampers-1/massspringdampers-1-solution.tex",
+      "field": "solution",
+      "macro": "eqref",
+      "argument": "eq:6",
+      "line": 49
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/028-massspringdampers-1/massspringdampers-1-solution.tex",
+      "field": "solution",
+      "macro": "eqref",
+      "argument": "eq:7",
+      "line": 49
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/028-massspringdampers-1/massspringdampers-1-solution.tex",
+      "field": "solution",
+      "macro": "label",
+      "argument": "eq:7",
+      "line": 52
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/028-massspringdampers-1/massspringdampers-1-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "msdplot1",
+      "line": 60
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/028-massspringdampers-1/massspringdampers-1-solution.tex",
+      "field": "solution",
+      "macro": "eqref",
+      "argument": "eq:6",
+      "line": 62
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/028-massspringdampers-1/massspringdampers-1-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "msdplot2",
+      "line": 79
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/029-massspringdampers-2/massspringdampers-2.tex",
+      "field": "source",
+      "macro": "probref",
+      "argument": "Compound Mass Spring Damper System 1",
+      "line": 5
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/029-massspringdampers-2/massspringdampers-2.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "msdfig1",
+      "line": 5
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/029-massspringdampers-2/massspringdampers-2-solution.tex",
+      "field": "solution",
+      "macro": "probref",
+      "argument": "Compound Mass Spring Damper System 1",
+      "line": 1
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/029-massspringdampers-2/massspringdampers-2-solution.tex",
+      "field": "solution",
+      "macro": "probref",
+      "argument": "Compound Mass Spring Damper System 1",
+      "line": 20
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/029-massspringdampers-2/massspringdampers-2-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "msd2plot",
+      "line": 47
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/030-Wind-Induced-Building-Vibrations/Wind-Induced-Building-Vibrations.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "windinput",
+      "line": 7
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/030-Wind-Induced-Building-Vibrations/Wind-Induced-Building-Vibrations.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "buildingsway",
+      "line": 8
+    },
+    {
+      "path": "Problems/05-Electrical-Systems/002-battery/battery.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "AABatt2",
+      "line": 5
+    },
+    {
+      "path": "Problems/05-Electrical-Systems/002-battery/battery.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "Battschem2",
+      "line": 16
+    },
+    {
+      "path": "Problems/05-Electrical-Systems/002-battery/battery.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "Battcirc",
+      "line": 26
+    },
+    {
+      "path": "Problems/05-Electrical-Systems/002-battery/battery.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "Cap2",
+      "line": 50
+    },
+    {
+      "path": "Problems/05-Electrical-Systems/002-battery/battery.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "eleccapschem",
+      "line": 71
+    },
+    {
+      "path": "Problems/05-Electrical-Systems/002-battery/battery.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "eleccapcirc",
+      "line": 82
+    },
+    {
+      "path": "Problems/05-Electrical-Systems/002-battery/battery-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "pole1",
+      "line": 85
+    },
+    {
+      "path": "Problems/05-Electrical-Systems/002-battery/battery-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "pole2",
+      "line": 114
+    },
+    {
+      "path": "Problems/05-Electrical-Systems/003-Loaded-Motor/Loaded-Motor.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "motorload",
+      "line": 7
+    },
+    {
+      "path": "Problems/06-Fluid-Systems/001-Rotational-Fluid-System/Rotational-Fluid-System.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "figp1",
+      "line": 8
+    },
+    {
+      "path": "Problems/06-Fluid-Systems/001-Rotational-Fluid-System/Rotational-Fluid-System-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "FBD1",
+      "line": 10
+    },
+    {
+      "path": "Problems/06-Fluid-Systems/002-fluid-leak/fluid-leak.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "fluidfig1",
+      "line": 5
+    },
+    {
+      "path": "Problems/06-Fluid-Systems/003-shower/shower-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "showerplot1",
+      "line": 30
+    },
+    {
+      "path": "Problems/06-Fluid-Systems/003-shower/shower-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "showerplot2",
+      "line": 32
+    },
+    {
+      "path": "Problems/07-Thermal-Systems/001-thermal-block/thermal-block-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "thermal_diagram",
+      "line": 3
+    },
+    {
+      "path": "Problems/07-Thermal-Systems/001-thermal-block/thermal-block-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "thermalprob",
+      "line": 63
+    },
+    {
+      "path": "Problems/07-Thermal-Systems/002-thermalblock1/thermalblock1.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "thermalblockfig",
+      "line": 3
+    },
+    {
+      "path": "Problems/07-Thermal-Systems/002-thermalblock1/thermalblock1-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "thermalfig1",
+      "line": 4
+    },
+    {
+      "path": "Problems/07-Thermal-Systems/002-thermalblock1/thermalblock1-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "thermalfig1",
+      "line": 14
+    },
+    {
+      "path": "Problems/07-Thermal-Systems/002-thermalblock1/thermalblock1-solution.tex",
+      "field": "solution",
+      "macro": "label",
+      "argument": "eq:9",
+      "line": 39
+    },
+    {
+      "path": "Problems/07-Thermal-Systems/002-thermalblock1/thermalblock1-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "syspoles",
+      "line": 72
+    },
+    {
+      "path": "Problems/07-Thermal-Systems/002-thermalblock1/thermalblock1-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "time1",
+      "line": 76
+    },
+    {
+      "path": "Problems/07-Thermal-Systems/002-thermalblock1/thermalblock1-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "time2",
+      "line": 84
+    },
+    {
+      "path": "Problems/07-Thermal-Systems/003-thermalblock2/thermalblock2.tex",
+      "field": "source",
+      "macro": "probref",
+      "argument": "The Hot Copper Block 1",
+      "line": 3
+    },
+    {
+      "path": "Problems/07-Thermal-Systems/003-thermalblock2/thermalblock2.tex",
+      "field": "source",
+      "macro": "probref",
+      "argument": "The Hot Copper Block 1",
+      "line": 3
+    },
+    {
+      "path": "Problems/07-Thermal-Systems/003-thermalblock2/thermalblock2.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "tb2fig1",
+      "line": 3
+    },
+    {
+      "path": "Problems/07-Thermal-Systems/003-thermalblock2/thermalblock2.tex",
+      "field": "source",
+      "macro": "probref",
+      "argument": "The Hot Copper Block 1",
+      "line": 8
+    },
+    {
+      "path": "Problems/07-Thermal-Systems/003-thermalblock2/thermalblock2-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "tbdiagram",
+      "line": 4
+    },
+    {
+      "path": "Problems/07-Thermal-Systems/003-thermalblock2/thermalblock2-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "tbdiagram",
+      "line": 14
+    },
+    {
+      "path": "Problems/07-Thermal-Systems/003-thermalblock2/thermalblock2-solution.tex",
+      "field": "solution",
+      "macro": "label",
+      "argument": "eq:9",
+      "line": 40
+    },
+    {
+      "path": "Problems/07-Thermal-Systems/003-thermalblock2/thermalblock2-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "tb2plot",
+      "line": 76
+    },
+    {
+      "path": "Problems/07-Thermal-Systems/004-transistor/transistor.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "transfig",
+      "line": 3
+    },
+    {
+      "path": "Problems/07-Thermal-Systems/004-transistor/transistor-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "transcir1",
+      "line": 3
+    },
+    {
+      "path": "Problems/07-Thermal-Systems/004-transistor/transistor-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "transcir2",
+      "line": 18
+    },
+    {
+      "path": "Problems/08-Circuits/001-RC-Transfer-Function/RC-Transfer-Function.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "circuit1",
+      "line": 3
+    },
+    {
+      "path": "Problems/08-Circuits/002-RLC-Transfer-Function/RLC-Transfer-Function.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "circuit2",
+      "line": 3
+    },
+    {
+      "path": "Problems/08-Circuits/002-RLC-Transfer-Function/RLC-Transfer-Function-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "lrcstep",
+      "line": 21
+    },
+    {
+      "path": "Problems/08-Circuits/003-Bandpass-Filter/Bandpass-Filter.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "bandpassfilter",
+      "line": 3
+    },
+    {
+      "path": "Problems/08-Circuits/003-Bandpass-Filter/Bandpass-Filter-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "bode",
+      "line": 32
+    },
+    {
+      "path": "Problems/08-Circuits/003-Bandpass-Filter/Bandpass-Filter-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "attenuation",
+      "line": 47
+    },
+    {
+      "path": "Problems/08-Circuits/004-LC-Circuit-Differential-Equations/LC-Circuit-Differential-Equations.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "lccircuit",
+      "line": 3
+    },
+    {
+      "path": "Problems/08-Circuits/004-LC-Circuit-Differential-Equations/LC-Circuit-Differential-Equations-solution.tex",
+      "field": "solution",
+      "macro": "label",
+      "argument": "eq:first",
+      "line": 8
+    },
+    {
+      "path": "Problems/08-Circuits/004-LC-Circuit-Differential-Equations/LC-Circuit-Differential-Equations-solution.tex",
+      "field": "solution",
+      "macro": "eqref",
+      "argument": "eq:first",
+      "line": 17
+    },
+    {
+      "path": "Problems/08-Circuits/004-LC-Circuit-Differential-Equations/LC-Circuit-Differential-Equations-solution.tex",
+      "field": "solution",
+      "macro": "label",
+      "argument": "eq:second",
+      "line": 22
+    },
+    {
+      "path": "Problems/08-Circuits/004-LC-Circuit-Differential-Equations/LC-Circuit-Differential-Equations-solution.tex",
+      "field": "solution",
+      "macro": "eqref",
+      "argument": "eq:second",
+      "line": 25
+    },
+    {
+      "path": "Problems/08-Circuits/004-LC-Circuit-Differential-Equations/LC-Circuit-Differential-Equations-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "LCcircsolution",
+      "line": 39
+    },
+    {
+      "path": "Problems/08-Circuits/005-equivalent-impedance/equivalent-impedance.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "equivimp",
+      "line": 3
+    },
+    {
+      "path": "Problems/08-Circuits/005-equivalent-impedance/equivalent-impedance-solution.tex",
+      "field": "solution",
+      "macro": "label",
+      "argument": "eq:first",
+      "line": 6
+    },
+    {
+      "path": "Problems/08-Circuits/005-equivalent-impedance/equivalent-impedance-solution.tex",
+      "field": "solution",
+      "macro": "eqref",
+      "argument": "eq:first",
+      "line": 12
+    },
+    {
+      "path": "Problems/08-Circuits/008-LRC-Circuit-2/LRC-Circuit-2-Solution.tex",
+      "field": "solution",
+      "macro": "label",
+      "argument": "eq:1",
+      "line": 5
+    },
+    {
+      "path": "Problems/08-Circuits/008-LRC-Circuit-2/LRC-Circuit-2-Solution.tex",
+      "field": "solution",
+      "macro": "label",
+      "argument": "eq:2",
+      "line": 6
+    },
+    {
+      "path": "Problems/08-Circuits/008-LRC-Circuit-2/LRC-Circuit-2-Solution.tex",
+      "field": "solution",
+      "macro": "label",
+      "argument": "eq:3",
+      "line": 10
+    },
+    {
+      "path": "Problems/08-Circuits/008-LRC-Circuit-2/LRC-Circuit-2-Solution.tex",
+      "field": "solution",
+      "macro": "label",
+      "argument": "eq:4",
+      "line": 11
+    },
+    {
+      "path": "Problems/08-Circuits/008-LRC-Circuit-2/LRC-Circuit-2-Solution.tex",
+      "field": "solution",
+      "macro": "eqref",
+      "argument": "eq:2",
+      "line": 13
+    },
+    {
+      "path": "Problems/08-Circuits/008-LRC-Circuit-2/LRC-Circuit-2-Solution.tex",
+      "field": "solution",
+      "macro": "eqref",
+      "argument": "eq:4",
+      "line": 13
+    },
+    {
+      "path": "Problems/08-Circuits/008-LRC-Circuit-2/LRC-Circuit-2-Solution.tex",
+      "field": "solution",
+      "macro": "label",
+      "argument": "eq:5",
+      "line": 15
+    },
+    {
+      "path": "Problems/08-Circuits/008-LRC-Circuit-2/LRC-Circuit-2-Solution.tex",
+      "field": "solution",
+      "macro": "eqref",
+      "argument": "eq:3",
+      "line": 17
+    },
+    {
+      "path": "Problems/08-Circuits/008-LRC-Circuit-2/LRC-Circuit-2-Solution.tex",
+      "field": "solution",
+      "macro": "eqref",
+      "argument": "eq:1",
+      "line": 17
+    },
+    {
+      "path": "Problems/08-Circuits/008-LRC-Circuit-2/LRC-Circuit-2-Solution.tex",
+      "field": "solution",
+      "macro": "label",
+      "argument": "eq:6",
+      "line": 19
+    },
+    {
+      "path": "Problems/08-Circuits/008-LRC-Circuit-2/LRC-Circuit-2-Solution.tex",
+      "field": "solution",
+      "macro": "label",
+      "argument": "eq:7",
+      "line": 20
+    },
+    {
+      "path": "Problems/08-Circuits/008-LRC-Circuit-2/LRC-Circuit-2-Solution.tex",
+      "field": "solution",
+      "macro": "eqref",
+      "argument": "eq:5",
+      "line": 22
+    },
+    {
+      "path": "Problems/08-Circuits/008-LRC-Circuit-2/LRC-Circuit-2-Solution.tex",
+      "field": "solution",
+      "macro": "eqref",
+      "argument": "eq:7",
+      "line": 22
+    },
+    {
+      "path": "Problems/08-Circuits/008-LRC-Circuit-2/LRC-Circuit-2-Solution.tex",
+      "field": "solution",
+      "macro": "label",
+      "argument": "eq:8",
+      "line": 25
+    },
+    {
+      "path": "Problems/08-Circuits/008-LRC-Circuit-2/LRC-Circuit-2-Solution.tex",
+      "field": "solution",
+      "macro": "eqref",
+      "argument": "eq:8",
+      "line": 27
+    },
+    {
+      "path": "Problems/08-Circuits/008-LRC-Circuit-2/LRC-Circuit-2-Solution.tex",
+      "field": "solution",
+      "macro": "eqref",
+      "argument": "eq:6",
+      "line": 27
+    },
+    {
+      "path": "Problems/08-Circuits/008-LRC-Circuit-2/LRC-Circuit-2-Solution.tex",
+      "field": "solution",
+      "macro": "label",
+      "argument": "eq:9",
+      "line": 41
+    },
+    {
+      "path": "Problems/08-Circuits/008-LRC-Circuit-2/LRC-Circuit-2-Solution.tex",
+      "field": "solution",
+      "macro": "eqref",
+      "argument": "eq:9",
+      "line": 43
+    },
+    {
+      "path": "Problems/08-Circuits/008-LRC-Circuit-2/LRC-Circuit-2-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "lrc2plot",
+      "line": 53
+    },
+    {
+      "path": "Problems/08-Circuits/009-circuitstep/circuitstep-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "circuitfig2",
+      "line": 13
+    },
+    {
+      "path": "Problems/08-Circuits/009-circuitstep/circuitstep-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "bodeplot",
+      "line": 69
+    },
+    {
+      "path": "Problems/09-Op-Amps/002-Inverting-Op-Amp/Inverting-Op-Amp.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "opamp",
+      "line": 3
+    },
+    {
+      "path": "Problems/09-Op-Amps/004-Op-Amp-Diff-1/op-amp-diff-1.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "opamp1",
+      "line": 3
+    },
+    {
+      "path": "Problems/09-Op-Amps/004-Op-Amp-Diff-1/op-amp-diff-1-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "stepresponse",
+      "line": 20
+    },
+    {
+      "path": "Problems/09-Op-Amps/004-Op-Amp-Diff-1/op-amp-diff-1-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "bode",
+      "line": 25
+    },
+    {
+      "path": "Problems/09-Op-Amps/005-Op-Amp-PI/op-amp-pi.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "opamp2",
+      "line": 2
+    },
+    {
+      "path": "Problems/09-Op-Amps/005-Op-Amp-PI/op-amp-pi-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "stepresponse",
+      "line": 18
+    },
+    {
+      "path": "Problems/09-Op-Amps/005-Op-Amp-PI/op-amp-pi-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "bode",
+      "line": 30
+    },
+    {
+      "path": "Problems/09-Op-Amps/006-Op-Amp-Circuit-Design-1/op-amp-circuit-design-1-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "sumamp",
+      "line": 10
+    },
+    {
+      "path": "Problems/09-Op-Amps/007-Op-Amp-Block/Op-Amp-Block.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "opamp",
+      "line": 3
+    },
+    {
+      "path": "Problems/09-Op-Amps/008-Op-Amp-Circuit-Design-2/op-amp-circuit-design-2-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "firststage",
+      "line": 4
+    },
+    {
+      "path": "Problems/09-Op-Amps/008-Op-Amp-Circuit-Design-2/op-amp-circuit-design-2-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "negunity",
+      "line": 27
+    },
+    {
+      "path": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/op-amp-diff-2.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "opamp1",
+      "line": 3
+    },
+    {
+      "path": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/op-amp-diff-2.tex",
+      "field": "source",
+      "macro": "probref",
+      "argument": "Op-Amp Differentiator 1",
+      "line": 3
+    },
+    {
+      "path": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/op-amp-diff-2.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "opamp1",
+      "line": 8
+    },
+    {
+      "path": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/op-amp-diff-2.tex",
+      "field": "source",
+      "macro": "probref",
+      "argument": "Op-Amp Differentiator 1",
+      "line": 11
+    },
+    {
+      "path": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/op-amp-diff-2-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "circuitcascade",
+      "line": 6
+    },
+    {
+      "path": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/op-amp-diff-2-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "blockd",
+      "line": 17
+    },
+    {
+      "path": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/op-amp-diff-2-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "blockinv",
+      "line": 28
+    },
+    {
+      "path": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/op-amp-diff-2-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "blockcascade",
+      "line": 36
+    },
+    {
+      "path": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/op-amp-diff-2-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "polezero",
+      "line": 63
+    },
+    {
+      "path": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/op-amp-diff-2-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "stepwithoutdynamics",
+      "line": 73
+    },
+    {
+      "path": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/op-amp-diff-2-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "stepexact",
+      "line": 76
+    },
+    {
+      "path": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/op-amp-diff-2-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "bode",
+      "line": 80
+    },
+    {
+      "path": "Problems/09-Op-Amps/010-RC-OpAmp/RC-Opamp.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "bodemag",
+      "line": 8
+    },
+    {
+      "path": "Problems/09-Op-Amps/010-RC-OpAmp/RC-Opamp-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "p3",
+      "line": 3
+    },
+    {
+      "path": "Problems/09-Op-Amps/010-RC-OpAmp/RC-Opamp-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "p3_1",
+      "line": 59
+    },
+    {
+      "path": "Problems/10-Differential-Equations/001-diff-eq-1/diff-eq-1-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "diffplot1",
+      "line": 28
+    },
+    {
+      "path": "Problems/10-Differential-Equations/001-diff-eq-1/diff-eq-1-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "diffsystem",
+      "line": 34
+    },
+    {
+      "path": "Problems/10-Differential-Equations/001-diff-eq-1/diff-eq-1-solution.tex",
+      "field": "solution",
+      "macro": "href",
+      "argument": "../activlab/activlab.html",
+      "line": 34
+    },
+    {
+      "path": "Problems/10-Differential-Equations/002-diff-eq-2/diff-eq-2-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "diff2fig1",
+      "line": 32
+    },
+    {
+      "path": "Problems/10-Differential-Equations/002-diff-eq-2/diff-eq-2-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "diff2fig2",
+      "line": 32
+    },
+    {
+      "path": "Problems/10-Differential-Equations/002-diff-eq-2/diff-eq-2-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "diff2fig2",
+      "line": 34
+    },
+    {
+      "path": "Problems/10-Differential-Equations/002-diff-eq-2/diff-eq-2-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "diff2fig3",
+      "line": 42
+    },
+    {
+      "path": "Problems/10-Differential-Equations/002-diff-eq-2/diff-eq-2-solution.tex",
+      "field": "solution",
+      "macro": "href",
+      "argument": "../ActivLab/activlab.html",
+      "line": 43
+    },
+    {
+      "path": "Problems/10-Differential-Equations/003-diff-eq-3/diff-eq-3-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "diff3plots",
+      "line": 33
+    },
+    {
+      "path": "Problems/10-Differential-Equations/004-euler-theorem-1/euler-theorem-1-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "eulerfig",
+      "line": 36
+    },
+    {
+      "path": "Problems/10-Differential-Equations/005-euler-theorem-2/euler-theorem-2.tex",
+      "field": "source",
+      "macro": "probref",
+      "argument": "Euler's Theorem 1",
+      "line": 10
+    },
+    {
+      "path": "Problems/10-Differential-Equations/005-euler-theorem-2/euler-theorem-2.tex",
+      "field": "source",
+      "macro": "probref",
+      "argument": "Euler's Theorem 1",
+      "line": 10
+    },
+    {
+      "path": "Problems/10-Differential-Equations/005-euler-theorem-2/euler-theorem-2-solution.tex",
+      "field": "solution",
+      "macro": "probref",
+      "argument": "Euler's Theorem 1",
+      "line": 8
+    },
+    {
+      "path": "Problems/10-Differential-Equations/005-euler-theorem-2/euler-theorem-2-solution.tex",
+      "field": "solution",
+      "macro": "probref",
+      "argument": "Euler's Theorem 1",
+      "line": 29
+    },
+    {
+      "path": "Problems/10-Differential-Equations/007-Input-Output/Input-Output.tex",
+      "field": "source",
+      "macro": "label",
+      "argument": "fred",
+      "line": 6
+    },
+    {
+      "path": "Problems/10-Differential-Equations/007-Input-Output/Input-Output.tex",
+      "field": "source",
+      "macro": "ref",
+      "argument": "fred",
+      "line": 9
+    },
+    {
+      "path": "Problems/10-Differential-Equations/008-zir/zir.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "zirfig",
+      "line": 3
+    },
+    {
+      "path": "Problems/10-Differential-Equations/009-zsr1/zsr1.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "zsrfig",
+      "line": 3
+    },
+    {
+      "path": "Problems/10-Differential-Equations/010-zsr-2/zsr-2.tex",
+      "field": "source",
+      "macro": "probref",
+      "argument": "Zero Step Response 1",
+      "line": 2
+    },
+    {
+      "path": "Problems/10-Differential-Equations/010-zsr-2/zsr-2.tex",
+      "field": "source",
+      "macro": "probref",
+      "argument": "Zero Step Response 1",
+      "line": 10
+    },
+    {
+      "path": "Problems/10-Differential-Equations/010-zsr-2/zsr-2-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "rotary_step_sketch",
+      "line": 5
+    },
+    {
+      "path": "Problems/10-Differential-Equations/010-zsr-2/zsr-2-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "trans_step_sketch",
+      "line": 12
+    },
+    {
+      "path": "Problems/10-Differential-Equations/010-zsr-2/zsr-2-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "rotary_step",
+      "line": 25
+    },
+    {
+      "path": "Problems/10-Differential-Equations/010-zsr-2/zsr-2-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "trans_step",
+      "line": 26
+    },
+    {
+      "path": "Problems/10-Differential-Equations/011-Nonlinear-String-System/Nonlinear-String-System.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "nonlinear_string",
+      "line": 3
+    },
+    {
+      "path": "Problems/10-Differential-Equations/012-homogenous/homogenous.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "assembly",
+      "line": 3
+    },
+    {
+      "path": "Problems/10-Differential-Equations/012-homogenous/homogenous.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "lumped",
+      "line": 3
+    },
+    {
+      "path": "Problems/10-Differential-Equations/012-homogenous/homogenous-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "rotationalsys",
+      "line": 3
+    },
+    {
+      "path": "Problems/10-Differential-Equations/012-homogenous/homogenous-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "rotationalfbd",
+      "line": 7
+    },
+    {
+      "path": "Problems/10-Differential-Equations/012-homogenous/homogenous-solution.tex",
+      "field": "solution",
+      "macro": "label",
+      "argument": "eqn_inertia",
+      "line": 14
+    },
+    {
+      "path": "Problems/10-Differential-Equations/012-homogenous/homogenous-solution.tex",
+      "field": "solution",
+      "macro": "label",
+      "argument": "eqn_damper",
+      "line": 19
+    },
+    {
+      "path": "Problems/10-Differential-Equations/012-homogenous/homogenous-solution.tex",
+      "field": "solution",
+      "macro": "ref",
+      "argument": "eqn_inertia",
+      "line": 21
+    },
+    {
+      "path": "Problems/10-Differential-Equations/012-homogenous/homogenous-solution.tex",
+      "field": "solution",
+      "macro": "ref",
+      "argument": "eqn_damper",
+      "line": 21
+    },
+    {
+      "path": "Problems/10-Differential-Equations/012-homogenous/homogenous-solution.tex",
+      "field": "solution",
+      "macro": "label",
+      "argument": "eqn_sys",
+      "line": 24
+    },
+    {
+      "path": "Problems/10-Differential-Equations/012-homogenous/homogenous-solution.tex",
+      "field": "solution",
+      "macro": "label",
+      "argument": "cha_eqn",
+      "line": 31
+    },
+    {
+      "path": "Problems/10-Differential-Equations/012-homogenous/homogenous-solution.tex",
+      "field": "solution",
+      "macro": "ref",
+      "argument": "eqn_sys",
+      "line": 38
+    },
+    {
+      "path": "Problems/10-Differential-Equations/012-homogenous/homogenous-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "rotstepresponse",
+      "line": 66
+    },
+    {
+      "path": "Problems/10-Differential-Equations/012-homogenous/homogenous-solution.tex",
+      "field": "solution",
+      "macro": "ref",
+      "argument": "eqn_sys",
+      "line": 75
+    },
+    {
+      "path": "Problems/10-Differential-Equations/012-homogenous/homogenous-solution.tex",
+      "field": "solution",
+      "macro": "ref",
+      "argument": "eqn_sys",
+      "line": 95
+    },
+    {
+      "path": "Problems/10-Differential-Equations/012-homogenous/homogenous-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "sinresponse",
+      "line": 124
+    },
+    {
+      "path": "Problems/11-Frequency-Response/001-Circuit-Bode-Plots/Circuit-Bode-Plots.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "Circuits",
+      "line": 3
+    },
+    {
+      "path": "Problems/11-Frequency-Response/003-LC-Frequency-Response/LC-Frequency-Response-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "polezero",
+      "line": 22
+    },
+    {
+      "path": "Problems/11-Frequency-Response/003-LC-Frequency-Response/LC-Frequency-Response-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "stepresponse",
+      "line": 41
+    },
+    {
+      "path": "Problems/11-Frequency-Response/003-LC-Frequency-Response/LC-Frequency-Response-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "bode",
+      "line": 52
+    },
+    {
+      "path": "Problems/11-Frequency-Response/004-LRC-Frequency-Response/LRC-Frequency-Response-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "polezero",
+      "line": 27
+    },
+    {
+      "path": "Problems/11-Frequency-Response/004-LRC-Frequency-Response/LRC-Frequency-Response-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "stepresponse",
+      "line": 37
+    },
+    {
+      "path": "Problems/11-Frequency-Response/004-LRC-Frequency-Response/LRC-Frequency-Response-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "bode",
+      "line": 49
+    },
+    {
+      "path": "Problems/11-Frequency-Response/005-Pole-Zero-Plots/Pole-Zero-Plots.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "PZplots",
+      "line": 3
+    },
+    {
+      "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/001-First-Order-Zeros/First-Order-Zeros-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "first1",
+      "line": 37
+    },
+    {
+      "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/001-First-Order-Zeros/First-Order-Zeros-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "first2",
+      "line": 38
+    },
+    {
+      "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/001-First-Order-Zeros/First-Order-Zeros-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "first3",
+      "line": 55
+    },
+    {
+      "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/007-signal-in-time-and-frequency-domain/signal-in-time-and-frequency-domain-solution.tex",
+      "field": "solution",
+      "macro": "label",
+      "argument": "eq:first",
+      "line": 13
+    },
+    {
+      "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/007-signal-in-time-and-frequency-domain/signal-in-time-and-frequency-domain-solution.tex",
+      "field": "solution",
+      "macro": "eqref",
+      "argument": "eq:first",
+      "line": 25
+    },
+    {
+      "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/008-transfer-function-and-time-constants/transfer-function-and-time-constants.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "transfunccircuit",
+      "line": 3
+    },
+    {
+      "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/008-transfer-function-and-time-constants/transfer-function-and-time-constants-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "polezerosym",
+      "line": 53
+    },
+    {
+      "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/009-Fourier-Series-Inputs/Fourier-Series-Inputs.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "triwave",
+      "line": 30
+    },
+    {
+      "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/010-spring-mass-system/spring-mass-system.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "fig1",
+      "line": 3
+    },
+    {
+      "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/010-spring-mass-system/spring-mass-system.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "fig2",
+      "line": 3
+    },
+    {
+      "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/010-spring-mass-system/spring-mass-system-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "pset_2_p3",
+      "line": 43
+    },
+    {
+      "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/010-spring-mass-system/spring-mass-system-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "pset2_3_b",
+      "line": 54
+    },
+    {
+      "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/011-Transfer-Function/Transfer-Function-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "tfsfig1",
+      "line": 15
+    },
+    {
+      "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/011-Transfer-Function/Transfer-Function-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "tfsfig2",
+      "line": 40
+    },
+    {
+      "path": "Problems/13-Controls/001-Rooftop-Antenna/Rooftop-Antenna.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "antenna",
+      "line": 4
+    },
+    {
+      "path": "Problems/13-Controls/001-Rooftop-Antenna/Rooftop-Antenna.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "antenna",
+      "line": 4
+    },
+    {
+      "path": "Problems/13-Controls/001-Rooftop-Antenna/rooftop-antenna-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "blockdiagram",
+      "line": 5
+    },
+    {
+      "path": "Problems/13-Controls/001-Rooftop-Antenna/rooftop-antenna-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "blockdiagram",
+      "line": 14
+    },
+    {
+      "path": "Problems/13-Controls/001-Rooftop-Antenna/rooftop-antenna-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "blockdiagram",
+      "line": 22
+    },
+    {
+      "path": "Problems/13-Controls/001-Rooftop-Antenna/rooftop-antenna-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "blockdiagram",
+      "line": 23
+    },
+    {
+      "path": "Problems/13-Controls/001-Rooftop-Antenna/rooftop-antenna-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "blockdiagram",
+      "line": 27
+    },
+    {
+      "path": "Problems/13-Controls/001-Rooftop-Antenna/rooftop-antenna-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "blockdiagram",
+      "line": 27
+    },
+    {
+      "path": "Problems/13-Controls/001-Rooftop-Antenna/rooftop-antenna-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "blockdiagram",
+      "line": 29
+    },
+    {
+      "path": "Problems/13-Controls/001-Rooftop-Antenna/rooftop-antenna-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "blockdiagram",
+      "line": 46
+    },
+    {
+      "path": "Problems/13-Controls/001-Rooftop-Antenna/rooftop-antenna-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "polestep",
+      "line": 61
+    },
+    {
+      "path": "Problems/13-Controls/001-Rooftop-Antenna/rooftop-antenna-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "bode10",
+      "line": 68
+    },
+    {
+      "path": "Problems/13-Controls/001-Rooftop-Antenna/rooftop-antenna-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "polestep",
+      "line": 79
+    },
+    {
+      "path": "Problems/13-Controls/001-Rooftop-Antenna/rooftop-antenna-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "bode10",
+      "line": 81
+    },
+    {
+      "path": "Problems/13-Controls/001-Rooftop-Antenna/rooftop-antenna-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "bode2",
+      "line": 94
+    },
+    {
+      "path": "Problems/13-Controls/001-Rooftop-Antenna/rooftop-antenna-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "polestep100",
+      "line": 112
+    },
+    {
+      "path": "Problems/13-Controls/001-Rooftop-Antenna/rooftop-antenna-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "bode100",
+      "line": 114
+    },
+    {
+      "path": "Problems/13-Controls/001-Rooftop-Antenna/rooftop-antenna-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "bodeneg100",
+      "line": 115
+    },
+    {
+      "path": "Problems/13-Controls/001-Rooftop-Antenna/rooftop-antenna-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "polestep1000",
+      "line": 150
+    },
+    {
+      "path": "Problems/13-Controls/001-Rooftop-Antenna/rooftop-antenna-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "bode1000",
+      "line": 152
+    },
+    {
+      "path": "Problems/13-Controls/001-Rooftop-Antenna/rooftop-antenna-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "bodeneg1000",
+      "line": 155
+    },
+    {
+      "path": "Problems/13-Controls/002-Lead-Controller/Lead-Controller.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "poslooplab",
+      "line": 16
+    },
+    {
+      "path": "Problems/13-Controls/003-Third-Order/Third-Order.tex",
+      "field": "source",
+      "macro": "probref",
+      "argument": "Locked Load",
+      "line": 3
+    },
+    {
+      "path": "Problems/13-Controls/003-Third-Order/Third-Order-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "2_003HW_7Sol_4",
+      "line": 2
+    },
+    {
+      "path": "Problems/13-Controls/006-Unity-Feedback/Unity-Feedback.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "unityblock",
+      "line": 3
+    },
+    {
+      "path": "Problems/14-Motors-and-Transformers/001-Locked-Load/Locked-Load.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "Locked-LoadFig",
+      "line": 3
+    },
+    {
+      "path": "Problems/14-Motors-and-Transformers/001-Locked-Load/Locked-Load-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "2_003HW_7Sol_3",
+      "line": 8
+    },
+    {
+      "path": "Problems/14-Motors-and-Transformers/002-Motoring-with-a-Capacitor/Motoring-with-a-Capacitor.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "motor",
+      "line": 3
+    },
+    {
+      "path": "Problems/14-Motors-and-Transformers/002-Motoring-with-a-Capacitor/Motoring-with-a-Capacitor-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "fbd",
+      "line": 3
+    },
+    {
+      "path": "Problems/14-Motors-and-Transformers/003-Stage-Leadscrew/Stage-Leadscrew.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "Leadscrew",
+      "line": 3
+    },
+    {
+      "path": "Problems/14-Motors-and-Transformers/003-Stage-Leadscrew/Stage-Leadscrew-Solution.tex",
+      "field": "solution",
+      "macro": "label",
+      "argument": "eq:motion1",
+      "line": 6
+    },
+    {
+      "path": "Problems/14-Motors-and-Transformers/003-Stage-Leadscrew/Stage-Leadscrew-Solution.tex",
+      "field": "solution",
+      "macro": "label",
+      "argument": "eq:motion2",
+      "line": 7
+    },
+    {
+      "path": "Problems/14-Motors-and-Transformers/003-Stage-Leadscrew/Stage-Leadscrew-Solution.tex",
+      "field": "solution",
+      "macro": "label",
+      "argument": "eq:xtheta",
+      "line": 12
+    },
+    {
+      "path": "Problems/14-Motors-and-Transformers/003-Stage-Leadscrew/Stage-Leadscrew-Solution.tex",
+      "field": "solution",
+      "macro": "label",
+      "argument": "eq:forcetorque",
+      "line": 17
+    },
+    {
+      "path": "Problems/14-Motors-and-Transformers/003-Stage-Leadscrew/Stage-Leadscrew-Solution.tex",
+      "field": "solution",
+      "macro": "eqref",
+      "argument": "eq:motion1",
+      "line": 19
+    },
+    {
+      "path": "Problems/14-Motors-and-Transformers/003-Stage-Leadscrew/Stage-Leadscrew-Solution.tex",
+      "field": "solution",
+      "macro": "eqref",
+      "argument": "eq:motion2",
+      "line": 19
+    },
+    {
+      "path": "Problems/14-Motors-and-Transformers/003-Stage-Leadscrew/Stage-Leadscrew-Solution.tex",
+      "field": "solution",
+      "macro": "label",
+      "argument": "eq:lap1",
+      "line": 21
+    },
+    {
+      "path": "Problems/14-Motors-and-Transformers/003-Stage-Leadscrew/Stage-Leadscrew-Solution.tex",
+      "field": "solution",
+      "macro": "label",
+      "argument": "eq:lap2",
+      "line": 22
+    },
+    {
+      "path": "Problems/14-Motors-and-Transformers/003-Stage-Leadscrew/Stage-Leadscrew-Solution.tex",
+      "field": "solution",
+      "macro": "eqref",
+      "argument": "eq:xtheta",
+      "line": 24
+    },
+    {
+      "path": "Problems/14-Motors-and-Transformers/003-Stage-Leadscrew/Stage-Leadscrew-Solution.tex",
+      "field": "solution",
+      "macro": "eqref",
+      "argument": "eq:lap2",
+      "line": 24
+    },
+    {
+      "path": "Problems/14-Motors-and-Transformers/005-DC-Motors/DC-Motors.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "dcmotor2",
+      "line": 15
+    },
+    {
+      "path": "Problems/14-Motors-and-Transformers/006-Gear-Train/Gear-Train-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "geartrain2",
+      "line": 5
+    },
+    {
+      "path": "Problems/14-Motors-and-Transformers/006-Gear-Train/Gear-Train-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "geartrain3",
+      "line": 44
+    },
+    {
+      "path": "Problems/14-Motors-and-Transformers/007-Non-Ideal-Transformer/Non-Ideal-Transformer-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "nitfig1",
+      "line": 27
+    },
+    {
+      "path": "Problems/14-Motors-and-Transformers/007-Non-Ideal-Transformer/Non-Ideal-Transformer-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "nitfig2",
+      "line": 88
+    },
+    {
+      "path": "Problems/14-Motors-and-Transformers/008-equivalent-mass-and-inertia2/equivalent-mass-and-inertia2.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "cantileveredmass",
+      "line": 4
+    },
+    {
+      "path": "Problems/14-Motors-and-Transformers/008-equivalent-mass-and-inertia2/equivalent-mass-and-inertia2.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "cart",
+      "line": 6
+    },
+    {
+      "path": "Problems/14-Motors-and-Transformers/008-equivalent-mass-and-inertia2/equivalent-mass-and-inertia2.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "pulleysys",
+      "line": 8
+    },
+    {
+      "path": "Problems/14-Motors-and-Transformers/009-inertiagear/inertiagear.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "gearinertia",
+      "line": 3
+    },
+    {
+      "path": "Problems/14-Motors-and-Transformers/009-inertiagear/inertiagear.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "gearinertia",
+      "line": 7
+    },
+    {
+      "path": "Problems/14-Motors-and-Transformers/010-motordrivenload/motordrivenload.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "motorload",
+      "line": 2
+    },
+    {
+      "path": "Problems/15-MATLAB-and-Simulink/001-Spirograph/Spirograph-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "graph1",
+      "line": 6
+    },
+    {
+      "path": "Problems/15-MATLAB-and-Simulink/001-Spirograph/Spirograph-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "graph1",
+      "line": 40
+    },
+    {
+      "path": "Problems/15-MATLAB-and-Simulink/004-Wackygraph/Wackygraph-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "fig1_wacky_sol",
+      "line": 4
+    },
+    {
+      "path": "Problems/15-MATLAB-and-Simulink/004-Wackygraph/Wackygraph-solution.tex",
+      "field": "solution",
+      "macro": "label",
+      "argument": "wacky",
+      "line": 14
+    },
+    {
+      "path": "Problems/15-MATLAB-and-Simulink/004-Wackygraph/Wackygraph-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "fig2_wacky_sol",
+      "line": 25
+    },
+    {
+      "path": "Problems/15-MATLAB-and-Simulink/004-Wackygraph/Wackygraph-solution.tex",
+      "field": "solution",
+      "macro": "eqref",
+      "argument": "wacky",
+      "line": 28
+    },
+    {
+      "path": "Problems/15-MATLAB-and-Simulink/004-Wackygraph/Wackygraph-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "fig3_wacky_sol",
+      "line": 67
+    },
+    {
+      "path": "Problems/16-Case-Studies/002-CD-Player-2/CD-Player-2.tex",
+      "field": "source",
+      "macro": "probref",
+      "argument": "CD Player 1",
+      "line": 3
+    },
+    {
+      "path": "Problems/16-Case-Studies/002-CD-Player-2/CD-Player-2-Solution.tex",
+      "field": "solution",
+      "macro": "probref",
+      "argument": "CD Player 1",
+      "line": 7
+    },
+    {
+      "path": "Problems/16-Case-Studies/002-CD-Player-2/CD-Player-2-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "2_003HW_7Sol_2",
+      "line": 49
+    },
+    {
+      "path": "Problems/16-Case-Studies/003-CD-Player-3/CD-Player-3-Solution.tex",
+      "field": "solution",
+      "macro": "probref",
+      "argument": "CD Player 1",
+      "line": 11
+    },
+    {
+      "path": "Problems/16-Case-Studies/003-CD-Player-3/CD-Player-3-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "2_003HW_8Sol_3_M",
+      "line": 80
+    },
+    {
+      "path": "Problems/16-Case-Studies/003-CD-Player-3/CD-Player-3-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "2_003HW_8Sol_3_p",
+      "line": 81
+    },
+    {
+      "path": "Problems/16-Case-Studies/003-CD-Player-3/CD-Player-3-Solution.tex",
+      "field": "solution",
+      "macro": "probref",
+      "argument": "Sliding Damped",
+      "line": 82
+    },
+    {
+      "path": "Problems/16-Case-Studies/004-Pinewood-Derby-1/Pinewood-Derby-1.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "pinewood-derbyfig",
+      "line": 5
+    },
+    {
+      "path": "Problems/16-Case-Studies/005-Pinewood-Derby-2/Pinewood-Derby-2.tex",
+      "field": "source",
+      "macro": "probref",
+      "argument": "Pinewood Derby 1",
+      "line": 5
+    },
+    {
+      "path": "Problems/16-Case-Studies/006-Pinewood-Derby-3/Pinewood-Derby-3.tex",
+      "field": "source",
+      "macro": "probref",
+      "argument": "Pinewood Derby 2",
+      "line": 5
+    },
+    {
+      "path": "Problems/16-Case-Studies/006-Pinewood-Derby-3/Pinewood-Derby-3.tex",
+      "field": "source",
+      "macro": "probref",
+      "argument": "Pinewood Derby 2",
+      "line": 8
+    },
+    {
+      "path": "Problems/16-Case-Studies/006-Pinewood-Derby-3/Pinewood-Derby-3.tex",
+      "field": "source",
+      "macro": "probref",
+      "argument": "Pinewood Derby 2",
+      "line": 9
+    },
+    {
+      "path": "Problems/16-Case-Studies/006-Pinewood-Derby-3/Pinewood-Derby-3-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "2_003HW_1_4",
+      "line": 4
+    },
+    {
+      "path": "Problems/16-Case-Studies/006-Pinewood-Derby-3/Pinewood-Derby-3-Solution.tex",
+      "field": "solution",
+      "macro": "probref",
+      "argument": "Pinewood Derby 2",
+      "line": 26
+    },
+    {
+      "path": "Problems/16-Case-Studies/007-Pinewood-Derby-4/Pinewood-Derby-4.tex",
+      "field": "source",
+      "macro": "probref",
+      "argument": "Pinewood Derby 1",
+      "line": 4
+    },
+    {
+      "path": "Problems/16-Case-Studies/008-Pinewood-Derby-5/Pinewood-Derby-5.tex",
+      "field": "source",
+      "macro": "probref",
+      "argument": "Pinewood Derby 4",
+      "line": 5
+    },
+    {
+      "path": "Problems/16-Case-Studies/008-Pinewood-Derby-5/Pinewood-Derby-5-Solution.tex",
+      "field": "solution",
+      "macro": "probref",
+      "argument": "Pinewood Derby 4",
+      "line": 8
+    },
+    {
+      "path": "Problems/16-Case-Studies/008-Pinewood-Derby-5/Pinewood-Derby-5-Solution.tex",
+      "field": "solution",
+      "macro": "probref",
+      "argument": "Pinewood Derby 4",
+      "line": 48
+    },
+    {
+      "path": "Problems/16-Case-Studies/008-Pinewood-Derby-5/Pinewood-Derby-5-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "2_003HW_2_2d_2",
+      "line": 62
+    },
+    {
+      "path": "Problems/16-Case-Studies/008-Pinewood-Derby-5/Pinewood-Derby-5-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "2_003HW-2-2d_1",
+      "line": 65
+    },
+    {
+      "path": "Problems/16-Case-Studies/010-Engine-Block-Vibration-2/Engine-Block-Vibration-2.tex",
+      "field": "source",
+      "macro": "probref",
+      "argument": "Engine Block Vibration 1",
+      "line": 3
+    },
+    {
+      "path": "Problems/16-Case-Studies/010-Engine-Block-Vibration-2/Engine-Block-Vibration-2-Solution.tex",
+      "field": "solution",
+      "macro": "probref",
+      "argument": "Engine Block Vibration 1",
+      "line": 2
+    },
+    {
+      "path": "Problems/16-Case-Studies/010-Engine-Block-Vibration-2/Engine-Block-Vibration-2-Solution.tex",
+      "field": "solution",
+      "macro": "probref",
+      "argument": "Engine Block Vibration 1",
+      "line": 66
+    },
+    {
+      "path": "Problems/16-Case-Studies/010-Engine-Block-Vibration-2/Engine-Block-Vibration-2-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "2_003HW_9Sol_2_1",
+      "line": 89
+    },
+    {
+      "path": "Problems/16-Case-Studies/010-Engine-Block-Vibration-2/Engine-Block-Vibration-2-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "2_003HW_9Sol_2_2",
+      "line": 89
+    },
+    {
+      "path": "Problems/16-Case-Studies/010-Engine-Block-Vibration-2/Engine-Block-Vibration-2-Solution.tex",
+      "field": "solution",
+      "macro": "probref",
+      "argument": "Engine Block Vibration 1",
+      "line": 90
+    },
+    {
+      "path": "Problems/16-Case-Studies/011-Engine-Block-Vibration-3/Engine-Block-Vibration-3.tex",
+      "field": "source",
+      "macro": "probref",
+      "argument": "Engine Block Vibration 1",
+      "line": 3
+    },
+    {
+      "path": "Problems/16-Case-Studies/011-Engine-Block-Vibration-3/Engine-Block-Vibration-3-Solution.tex",
+      "field": "solution",
+      "macro": "probref",
+      "argument": "Engine Block Vibration 1",
+      "line": 6
+    },
+    {
+      "path": "Problems/16-Case-Studies/012-Plate-On-Springs-1/Plate-On-Springs-1.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "Plate-On-SpringsFig",
+      "line": 6
+    },
+    {
+      "path": "Problems/16-Case-Studies/013-Plate-On-Springs-2/Plate-On-Springs-2-Solution.tex",
+      "field": "solution",
+      "macro": "probref",
+      "argument": "Plate On Springs 1",
+      "line": 2
+    },
+    {
+      "path": "Problems/16-Case-Studies/013-Plate-On-Springs-2/Plate-On-Springs-2-Solution.tex",
+      "field": "solution",
+      "macro": "probref",
+      "argument": "Plate On Springs 1",
+      "line": 28
+    },
+    {
+      "path": "Problems/16-Case-Studies/018-Hydraulic-Elevator/Hydraulic-Elevator-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "elevatorplot1",
+      "line": 95
+    },
+    {
+      "path": "Problems/16-Case-Studies/018-Hydraulic-Elevator/Hydraulic-Elevator-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "elevatorplot2",
+      "line": 119
+    },
+    {
+      "path": "Problems/16-Case-Studies/018-Hydraulic-Elevator/Hydraulic-Elevator-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "elevatorplot3",
+      "line": 150
+    },
+    {
+      "path": "Problems/16-Case-Studies/020-Servo-Frequency-Compensation/Servo-Frequency-Compensation.tex",
+      "field": "source",
+      "macro": "probref",
+      "argument": "Servo Position Control",
+      "line": 3
+    },
+    {
+      "path": "Problems/16-Case-Studies/021-Servo-Torque-Disturbance/Servo-Torque-Disturbance.tex",
+      "field": "source",
+      "macro": "probref",
+      "argument": "Servo Position Control",
+      "line": 3
+    },
+    {
+      "path": "Problems/16-Case-Studies/021-Servo-Torque-Disturbance/Servo-Torque-Disturbance.tex",
+      "field": "source",
+      "macro": "probref",
+      "argument": "Servo Frequency Compensation",
+      "line": 3
+    },
+    {
+      "path": "Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/Plate-On-Springs-Damped-1.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "Plate-On-Springs-DampedFig",
+      "line": 5
+    },
+    {
+      "path": "Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/Plate-On-Springs-Damped-1-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "2_003HW_3_1a1",
+      "line": 111
+    },
+    {
+      "path": "Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/Plate-On-Springs-Damped-1-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "2_003HW_3_1a1",
+      "line": 111
+    },
+    {
+      "path": "Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/Plate-On-Springs-Damped-1-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "2_003HW_3_1a2",
+      "line": 112
+    },
+    {
+      "path": "Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/Plate-On-Springs-Damped-1-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "2_003HW_3_1b1",
+      "line": 140
+    },
+    {
+      "path": "Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/Plate-On-Springs-Damped-1-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "2_003HW_3_1b2",
+      "line": 151
+    },
+    {
+      "path": "Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/Plate-On-Springs-Damped-1-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "2_003HW_3_1c",
+      "line": 177
+    },
+    {
+      "path": "Problems/16-Case-Studies/023-Plate-On-Springs-Damped-2/Plate-On-Springs-Damped-2.tex",
+      "field": "source",
+      "macro": "probref",
+      "argument": "Plate On Springs Damped 1",
+      "line": 3
+    },
+    {
+      "path": "Problems/16-Case-Studies/023-Plate-On-Springs-Damped-2/Plate-On-Springs-Damped-2-Solution.tex",
+      "field": "solution",
+      "macro": "probref",
+      "argument": "Plate On Springs Damped 1",
+      "line": 11
+    },
+    {
+      "path": "Problems/16-Case-Studies/023-Plate-On-Springs-Damped-2/Plate-On-Springs-Damped-2-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "2_003HW_3_2a",
+      "line": 11
+    },
+    {
+      "path": "Problems/16-Case-Studies/023-Plate-On-Springs-Damped-2/Plate-On-Springs-Damped-2-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "2_003HW_3_2b",
+      "line": 16
+    },
+    {
+      "path": "Problems/16-Case-Studies/023-Plate-On-Springs-Damped-2/Plate-On-Springs-Damped-2-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "2_003HW_3_2c",
+      "line": 16
+    },
+    {
+      "path": "Problems/16-Case-Studies/023-Plate-On-Springs-Damped-2/Plate-On-Springs-Damped-2-Solution.tex",
+      "field": "solution",
+      "macro": "probref",
+      "argument": "Plate On Springs Damped 1",
+      "line": 24
+    },
+    {
+      "path": "Problems/16-Case-Studies/024-Plate-On-Springs-Damped-3/Plate-On-Springs-Damped-3.tex",
+      "field": "source",
+      "macro": "probref",
+      "argument": "Plate On Springs Damped 1",
+      "line": 3
+    },
+    {
+      "path": "Problems/16-Case-Studies/024-Plate-On-Springs-Damped-3/Plate-On-Springs-Damped-3.tex",
+      "field": "source",
+      "macro": "probref",
+      "argument": "Plate On Springs Damped 2",
+      "line": 8
+    },
+    {
+      "path": "Problems/16-Case-Studies/024-Plate-On-Springs-Damped-3/Plate-On-Springs-Damped-3.tex",
+      "field": "source",
+      "macro": "probref",
+      "argument": "Plate On Springs Damped 1",
+      "line": 8
+    },
+    {
+      "path": "Problems/16-Case-Studies/024-Plate-On-Springs-Damped-3/Plate-On-Springs-Damped-3-Solution.tex",
+      "field": "solution",
+      "macro": "probref",
+      "argument": "Plate On Springs Damped 1",
+      "line": 2
+    },
+    {
+      "path": "Problems/16-Case-Studies/024-Plate-On-Springs-Damped-3/Plate-On-Springs-Damped-3-Solution.tex",
+      "field": "solution",
+      "macro": "probref",
+      "argument": "Plate On Springs Damped 1",
+      "line": 17
+    },
+    {
+      "path": "Problems/16-Case-Studies/024-Plate-On-Springs-Damped-3/Plate-On-Springs-Damped-3-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "2_003HW_3_3",
+      "line": 20
+    },
+    {
+      "path": "Problems/16-Case-Studies/024-Plate-On-Springs-Damped-3/Plate-On-Springs-Damped-3-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "2_003HW_3_3",
+      "line": 32
+    },
+    {
+      "path": "Problems/16-Case-Studies/024-Plate-On-Springs-Damped-3/Plate-On-Springs-Damped-3-Solution.tex",
+      "field": "solution",
+      "macro": "probref",
+      "argument": "Plate On Springs Damped 1",
+      "line": 33
+    },
+    {
+      "path": "Problems/16-Case-Studies/025-Plate-On-Springs-Damped-4/Plate-On-Springs-Damped-4.tex",
+      "field": "source",
+      "macro": "probref",
+      "argument": "Plate On Springs Damped 1",
+      "line": 3
+    },
+    {
+      "path": "Problems/16-Case-Studies/025-Plate-On-Springs-Damped-4/Plate-On-Springs-Damped-4.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "Plate-On-Springs-Damped-4Fig",
+      "line": 3
+    },
+    {
+      "path": "Problems/16-Case-Studies/026-Plate-On-Springs-Damped-5/Plate-On-Springs-Damped-5.tex",
+      "field": "source",
+      "macro": "probref",
+      "argument": "Plate On Springs Damped 1",
+      "line": 3
+    },
+    {
+      "path": "Problems/16-Case-Studies/027-Plate-On-Springs-Damped-6/Plate-On-Springs-Damped-6.tex",
+      "field": "source",
+      "macro": "probref",
+      "argument": "Plate On Springs Damped 1",
+      "line": 3
+    },
+    {
+      "path": "Problems/16-Case-Studies/028-Shipping-Crate-1/Shipping-Crate-1.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "shipping-cratefig",
+      "line": 3
+    },
+    {
+      "path": "Problems/16-Case-Studies/029-Shipping-Crate-2/Shipping-Crate-2.tex",
+      "field": "source",
+      "macro": "probref",
+      "argument": "Shipping Crate 1",
+      "line": 3
+    },
+    {
+      "path": "Problems/16-Case-Studies/029-Shipping-Crate-2/Shipping-Crate-2-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "2_003HW_5Sol_1",
+      "line": 2
+    },
+    {
+      "path": "Problems/17-Quiz-Problems/001-Block-Diagrams/Block-Diagrams.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "block1",
+      "line": 3
+    },
+    {
+      "path": "Problems/17-Quiz-Problems/001-Block-Diagrams/Block-Diagrams.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "block2",
+      "line": 10
+    },
+    {
+      "path": "Problems/17-Quiz-Problems/002-Complex-Translation/Complex-Translation.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "cart",
+      "line": 6
+    },
+    {
+      "path": "Problems/17-Quiz-Problems/003-Cylinder-Step/Cylinder-Step.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "model",
+      "line": 8
+    },
+    {
+      "path": "Problems/17-Quiz-Problems/004-JKC-Frequency-Response/JKC-Frequency-Response.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "model",
+      "line": 8
+    },
+    {
+      "path": "Problems/17-Quiz-Problems/004-JKC-Frequency-Response/JKC-Frequency-Response.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "bode",
+      "line": 9
+    },
+    {
+      "path": "Problems/17-Quiz-Problems/006-Op-Amp-Analysis/Op-Amp-Analysis-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "bode",
+      "line": 12
+    },
+    {
+      "path": "Problems/17-Quiz-Problems/006-Op-Amp-Analysis/Op-Amp-Analysis-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "pole",
+      "line": 14
+    },
+    {
+      "path": "Problems/17-Quiz-Problems/007-RLC-Circuit-Analysis/RLC-Circuit-Analysis-solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "bode",
+      "line": 24
+    },
+    {
+      "path": "Problems/17-Quiz-Problems/010-Spring-Damper-Dynamics/Spring-Damper-Dynamics.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "sys",
+      "line": 6
+    },
+    {
+      "path": "Problems/17-Quiz-Problems/023-Submersible-Hoist-System/Submersible-Hoist-System.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "caphoist",
+      "line": 4
+    },
+    {
+      "path": "Problems/17-Quiz-Problems/023-Submersible-Hoist-System/Submersible-Hoist-System.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "bodeplothoist2",
+      "line": 23
+    },
+    {
+      "path": "Problems/17-Quiz-Problems/025-Vaccine-cooler/Vaccine-Cooler.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "vaccinecooler",
+      "line": 6
+    },
+    {
+      "path": "Problems/17-Quiz-Problems/027-Linear-Mech-Pos-Source/Linear-Mech-Pos-Source.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "mechsys",
+      "line": 3
+    },
+    {
+      "path": "Problems/17-Quiz-Problems/028-Nonlinear-Fluid-Response/Nonlinear-Fluid-Response.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "fluid",
+      "line": 3
+    },
+    {
+      "path": "Problems/17-Quiz-Problems/029-Thermal-Power-Chip-Analysis/Thermal-Power-Chip-Analysis.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "chip",
+      "line": 4
+    },
+    {
+      "path": "Problems/19-Recitation-Problems/001-R1/R1.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "figR1",
+      "line": 5
+    },
+    {
+      "path": "Problems/19-Recitation-Problems/003-R3/R3.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "figR3",
+      "line": 3
+    },
+    {
+      "path": "Problems/19-Recitation-Problems/004-R4/R4.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "figR4",
+      "line": 5
+    },
+    {
+      "path": "Problems/19-Recitation-Problems/005-R5/R5-Solution.tex",
+      "field": "solution",
+      "macro": "figref",
+      "argument": "figR5s",
+      "line": 56
+    },
+    {
+      "path": "Problems/19-Recitation-Problems/007-R7/R7.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "figR7",
+      "line": 4
+    },
+    {
+      "path": "Problems/19-Recitation-Problems/008-R8/R8.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "figR8",
+      "line": 4
+    },
+    {
+      "path": "Problems/19-Recitation-Problems/009-R9/R9.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "figR9",
+      "line": 4
+    },
+    {
+      "path": "Problems/20-Recitation-Quizzes/001-R1Q/R1Q.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "figR1Q",
+      "line": 6
+    },
+    {
+      "path": "Problems/20-Recitation-Quizzes/004-R4Q/R4Q.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "figR4Q",
+      "line": 5
+    },
+    {
+      "path": "Problems/20-Recitation-Quizzes/005-R5Q/R5Q.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "figR5Q",
+      "line": 7
+    },
+    {
+      "path": "Problems/20-Recitation-Quizzes/007-R7Q/R7Q.tex",
+      "field": "source",
+      "macro": "figref",
+      "argument": "figR7Q",
+      "line": 4
+    }
+  ],
+  "title_duplicates": {
+    "Structure of Higher Order System Solutions": [
+      [
+        "main",
+        "03-Higher-Order-Systems",
+        "001-structure-higher"
+      ],
+      [
+        "main",
+        "03-Higher-Order-Systems",
+        "002-structure-higher"
+      ]
+    ],
+    "Recitation 13 Problem": [
+      [
+        "main",
+        "19-Recitation-Problems",
+        "014-R13"
+      ],
+      [
+        "staged",
+        "New",
+        "014-R13"
+      ]
+    ],
+    "Recitation 12": [
+      [
+        "main",
+        "20-Recitation-Quizzes",
+        "013-R12Q"
+      ],
+      [
+        "main",
+        "20-Recitation-Quizzes",
+        "014-R13Q"
+      ]
+    ]
+  },
+  "within_file_label_duplicates": [],
+  "probref_resolution_issues": [],
+  "counts": {
+    "figref": 272,
+    "probref": 58,
+    "label": 40,
+    "ref": 11,
+    "eqref": 30,
+    "href": 2
+  },
+  "current_source_pin": "6ea89292546a5dc8bf4137fcce57c6aba9a8ec47",
+  "purpose": "CDC source-grounded author readiness, not release implementation or independent acceptance"
+}

@@ -1,0 +1,17 @@
+# Slice4 — Corrected books and self-contained downloads
+
+status: active
+plan-version: 1.0
+source-baseline: 6ea89292546a5dc8bf4137fcce57c6aba9a8ec47
+current-assignment: cc-prompt.md
+workflow: two-contributor Autonomous Mode; root final viewer/layout QA; fresh actual book/Arc2 composition gate
+
+Deliver the requested second main/staged PDFs after approved repairs, with stable global problem IDs and scoped local equation/figure references, distinct written-solution states, physically correct local download bundles and rendering-only figure fit. Preserve all problem IDs, selected filenames, historical variants, teaching assets and credits. Exact59source paths are in source-readiness-and-allowlist.json; functional changes precede checked derived-product publication.
+
+CDC read the complete current builder, both headers, all existing builder tests, two citation callers and selected reference/overflow source. Full immutable365TeX/asset bindings,58cross-problem requests,446figure calls and40export sources are provided. Private actual TeX readiness established the AMSMath saved-label integration, starred/global reference behavior and post-options fit; it is not a release payload or independent acceptance. CC must author from immutable originals. Actual fresh output/composition must verify the final implementation.
+
+Root owns the final actual configured PDF.js click/download probe, complete contact-sheet/layout scan and local deliverable bundle; owning/fresh CDC independently review actual source/actions/bytes/output identities. No universal viewer, native MATLAB or mathematical completeness claim. P2-12 remains held: only citation URL spans in its file may change, never its proposed operator/prose correction without explicit relayed authorization. Earlier P2-05/PUB deferrals and the six-file editorial report remain separate.
+
+## Assignment history
+
+- 2026-11-05 — opened after all8MATLAB rows independently accepted at6ea8929. Same approved LunaHigh CC/SolHigh CDC; root QA and existing fresh SolHigh composition role remain authorized, no new model or permission step.

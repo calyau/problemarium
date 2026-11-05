@@ -1,7 +1,7 @@
 # Arc2 — Corrected collection
 
 status: active
-plan-version: 1.1
+plan-version: 1.2
 source-baseline: b4cb930cf5adc44502db263fc4a874da07f08ec9
 
 Deliver the approved teaching corrections, safe maintenance/provenance tools, repaired distributed MATLAB examples and Octave compatibility, unambiguous references, explicit solution states and self-contained attachments, ending with the second main/staged PDF and source-facing owner-disposition records. Preserve stable IDs, legitimate variants, original1.0.0 and all first-PDF evidence. The first book is a comparison baseline, not a requirement to preserve its known defects or page count.
@@ -32,3 +32,5 @@ Arc exit walks every non-Windows original finding and new P2-08..11 row, explici
 - 2026-11-05 — 1.0: open after actual fresh Arc1 PASS; sequence approved correction arc after independent Arc1 gate, prioritizing Duncan's shareable editorial report without losing remaining findings.
 
 - 2026-11-05 — 1.1: maintenance child all8rows independently accepted at80234b7. Open exact MATLAB19M+test/doc scope, including2named historical duplicates required by100path parsing/current Octave representative checks; preserve unsupported classification. Separate private pilot from fresh actual numerical-output acceptance. No parent scope/role/user gate change.
+
+- 2026-11-05 — 1.2: MATLAB child all8rows independently closed at6ea8929. Open59path corrected-book scope with explicit stableID/AMSmath/global-local reference policy, written states, PDF-parent bundle layout, source-relative metadata, rendering-only fit and staged actual rootQA/derivedproduct publication. P2-12 remains held; no implicit content disposition or Windows cleanup.

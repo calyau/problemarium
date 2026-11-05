@@ -1,0 +1,764 @@
+{
+  "private_author_readiness_only": true,
+  "pin": "80234b7dbfdb6dcdbe3cd7c6253ac44da43090ab",
+  "initial_probe_failure": "Tried Gitshow on retained Linux absolute inventory source path; failed before source reads. Actual Builder._scan_collection currently writes absolute input.source as well as attachment.source. Corrected probe binds collection/topic/problem/actual selected leaf to Git; future portable metadata decision applies to both source fields.",
+  "legacy_alias_counts": {
+    "main": 426,
+    "staged": 2
+  },
+  "ambiguous_aliases": {
+    "main": {
+      "Structure of Higher Order System Solutions": [
+        {
+          "topic": "03-Higher-Order-Systems",
+          "problem": "001-structure-higher",
+          "phase": "P"
+        },
+        {
+          "topic": "03-Higher-Order-Systems",
+          "problem": "002-structure-higher",
+          "phase": "P"
+        }
+      ],
+      "Structure of Higher Order System Solutions Solution": [
+        {
+          "topic": "03-Higher-Order-Systems",
+          "problem": "001-structure-higher",
+          "phase": "S"
+        },
+        {
+          "topic": "03-Higher-Order-Systems",
+          "problem": "002-structure-higher",
+          "phase": "S"
+        }
+      ],
+      "Recitation 12": [
+        {
+          "topic": "20-Recitation-Quizzes",
+          "problem": "013-R12Q",
+          "phase": "P"
+        },
+        {
+          "topic": "20-Recitation-Quizzes",
+          "problem": "014-R13Q",
+          "phase": "P"
+        }
+      ],
+      "Recitation 12 Solution": [
+        {
+          "topic": "20-Recitation-Quizzes",
+          "problem": "013-R12Q",
+          "phase": "S"
+        },
+        {
+          "topic": "20-Recitation-Quizzes",
+          "problem": "014-R13Q",
+          "phase": "S"
+        }
+      ]
+    },
+    "staged": {}
+  },
+  "actual_probref_requests": 58,
+  "request_resolution_failures": [],
+  "requests": [
+    {
+      "path": "Problems/02-2nd-Order-Systems/004-Second-Order-Derivation-2/Second-Order-Derivation-2.tex",
+      "line": 3,
+      "argument": "Second Order Derivation",
+      "candidates": [
+        {
+          "topic": "02-2nd-Order-Systems",
+          "problem": "003-Second-Order-Derivation",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/008-Rotating-Damped/Rotating-Damped-Solution.tex",
+      "line": 86,
+      "argument": "Sliding Damped",
+      "candidates": [
+        {
+          "topic": "04-Mechanical-Systems",
+          "problem": "021-Sliding-Damped",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/019-Propeller-Shaft-Vibration/Propeller-Shaft-Vibration-Solution.tex",
+      "line": 94,
+      "argument": "Engine Block Vibration 1",
+      "candidates": [
+        {
+          "topic": "16-Case-Studies",
+          "problem": "009-Engine-Block-Vibration-1",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/019-Propeller-Shaft-Vibration/Propeller-Shaft-Vibration-Solution.tex",
+      "line": 96,
+      "argument": "Engine Block Vibration 1",
+      "candidates": [
+        {
+          "topic": "16-Case-Studies",
+          "problem": "009-Engine-Block-Vibration-1",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/019-Propeller-Shaft-Vibration/Propeller-Shaft-Vibration-Solution.tex",
+      "line": 110,
+      "argument": "Engine Block Vibration 1",
+      "candidates": [
+        {
+          "topic": "16-Case-Studies",
+          "problem": "009-Engine-Block-Vibration-1",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/019-Propeller-Shaft-Vibration/Propeller-Shaft-Vibration-Solution.tex",
+      "line": 119,
+      "argument": "Engine Block Vibration 1",
+      "candidates": [
+        {
+          "topic": "16-Case-Studies",
+          "problem": "009-Engine-Block-Vibration-1",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/029-massspringdampers-2/massspringdampers-2.tex",
+      "line": 5,
+      "argument": "Compound Mass Spring Damper System 1",
+      "candidates": [
+        {
+          "topic": "04-Mechanical-Systems",
+          "problem": "028-massspringdampers-1",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/029-massspringdampers-2/massspringdampers-2-solution.tex",
+      "line": 1,
+      "argument": "Compound Mass Spring Damper System 1",
+      "candidates": [
+        {
+          "topic": "04-Mechanical-Systems",
+          "problem": "028-massspringdampers-1",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/029-massspringdampers-2/massspringdampers-2-solution.tex",
+      "line": 20,
+      "argument": "Compound Mass Spring Damper System 1",
+      "candidates": [
+        {
+          "topic": "04-Mechanical-Systems",
+          "problem": "028-massspringdampers-1",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/07-Thermal-Systems/003-thermalblock2/thermalblock2.tex",
+      "line": 3,
+      "argument": "The Hot Copper Block 1",
+      "candidates": [
+        {
+          "topic": "07-Thermal-Systems",
+          "problem": "002-thermalblock1",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/07-Thermal-Systems/003-thermalblock2/thermalblock2.tex",
+      "line": 3,
+      "argument": "The Hot Copper Block 1",
+      "candidates": [
+        {
+          "topic": "07-Thermal-Systems",
+          "problem": "002-thermalblock1",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/07-Thermal-Systems/003-thermalblock2/thermalblock2.tex",
+      "line": 8,
+      "argument": "The Hot Copper Block 1",
+      "candidates": [
+        {
+          "topic": "07-Thermal-Systems",
+          "problem": "002-thermalblock1",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/op-amp-diff-2.tex",
+      "line": 3,
+      "argument": "Op-Amp Differentiator 1",
+      "candidates": [
+        {
+          "topic": "09-Op-Amps",
+          "problem": "004-Op-Amp-Diff-1",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/op-amp-diff-2.tex",
+      "line": 11,
+      "argument": "Op-Amp Differentiator 1",
+      "candidates": [
+        {
+          "topic": "09-Op-Amps",
+          "problem": "004-Op-Amp-Diff-1",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/10-Differential-Equations/005-euler-theorem-2/euler-theorem-2.tex",
+      "line": 10,
+      "argument": "Euler's Theorem 1",
+      "candidates": [
+        {
+          "topic": "10-Differential-Equations",
+          "problem": "004-euler-theorem-1",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/10-Differential-Equations/005-euler-theorem-2/euler-theorem-2.tex",
+      "line": 10,
+      "argument": "Euler's Theorem 1",
+      "candidates": [
+        {
+          "topic": "10-Differential-Equations",
+          "problem": "004-euler-theorem-1",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/10-Differential-Equations/005-euler-theorem-2/euler-theorem-2-solution.tex",
+      "line": 8,
+      "argument": "Euler's Theorem 1",
+      "candidates": [
+        {
+          "topic": "10-Differential-Equations",
+          "problem": "004-euler-theorem-1",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/10-Differential-Equations/005-euler-theorem-2/euler-theorem-2-solution.tex",
+      "line": 29,
+      "argument": "Euler's Theorem 1",
+      "candidates": [
+        {
+          "topic": "10-Differential-Equations",
+          "problem": "004-euler-theorem-1",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/10-Differential-Equations/010-zsr-2/zsr-2.tex",
+      "line": 2,
+      "argument": "Zero Step Response 1",
+      "candidates": [
+        {
+          "topic": "10-Differential-Equations",
+          "problem": "009-zsr1",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/10-Differential-Equations/010-zsr-2/zsr-2.tex",
+      "line": 10,
+      "argument": "Zero Step Response 1",
+      "candidates": [
+        {
+          "topic": "10-Differential-Equations",
+          "problem": "009-zsr1",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/13-Controls/003-Third-Order/Third-Order.tex",
+      "line": 3,
+      "argument": "Locked Load",
+      "candidates": [
+        {
+          "topic": "14-Motors-and-Transformers",
+          "problem": "001-Locked-Load",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/16-Case-Studies/002-CD-Player-2/CD-Player-2.tex",
+      "line": 3,
+      "argument": "CD Player 1",
+      "candidates": [
+        {
+          "topic": "16-Case-Studies",
+          "problem": "001-CD-Player-1",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/16-Case-Studies/002-CD-Player-2/CD-Player-2-Solution.tex",
+      "line": 7,
+      "argument": "CD Player 1",
+      "candidates": [
+        {
+          "topic": "16-Case-Studies",
+          "problem": "001-CD-Player-1",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/16-Case-Studies/003-CD-Player-3/CD-Player-3-Solution.tex",
+      "line": 11,
+      "argument": "CD Player 1",
+      "candidates": [
+        {
+          "topic": "16-Case-Studies",
+          "problem": "001-CD-Player-1",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/16-Case-Studies/003-CD-Player-3/CD-Player-3-Solution.tex",
+      "line": 82,
+      "argument": "Sliding Damped",
+      "candidates": [
+        {
+          "topic": "04-Mechanical-Systems",
+          "problem": "021-Sliding-Damped",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/16-Case-Studies/005-Pinewood-Derby-2/Pinewood-Derby-2.tex",
+      "line": 5,
+      "argument": "Pinewood Derby 1",
+      "candidates": [
+        {
+          "topic": "16-Case-Studies",
+          "problem": "004-Pinewood-Derby-1",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/16-Case-Studies/006-Pinewood-Derby-3/Pinewood-Derby-3.tex",
+      "line": 5,
+      "argument": "Pinewood Derby 2",
+      "candidates": [
+        {
+          "topic": "16-Case-Studies",
+          "problem": "005-Pinewood-Derby-2",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/16-Case-Studies/006-Pinewood-Derby-3/Pinewood-Derby-3.tex",
+      "line": 8,
+      "argument": "Pinewood Derby 2",
+      "candidates": [
+        {
+          "topic": "16-Case-Studies",
+          "problem": "005-Pinewood-Derby-2",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/16-Case-Studies/006-Pinewood-Derby-3/Pinewood-Derby-3.tex",
+      "line": 9,
+      "argument": "Pinewood Derby 2",
+      "candidates": [
+        {
+          "topic": "16-Case-Studies",
+          "problem": "005-Pinewood-Derby-2",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/16-Case-Studies/006-Pinewood-Derby-3/Pinewood-Derby-3-Solution.tex",
+      "line": 26,
+      "argument": "Pinewood Derby 2",
+      "candidates": [
+        {
+          "topic": "16-Case-Studies",
+          "problem": "005-Pinewood-Derby-2",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/16-Case-Studies/007-Pinewood-Derby-4/Pinewood-Derby-4.tex",
+      "line": 4,
+      "argument": "Pinewood Derby 1",
+      "candidates": [
+        {
+          "topic": "16-Case-Studies",
+          "problem": "004-Pinewood-Derby-1",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/16-Case-Studies/008-Pinewood-Derby-5/Pinewood-Derby-5.tex",
+      "line": 5,
+      "argument": "Pinewood Derby 4",
+      "candidates": [
+        {
+          "topic": "16-Case-Studies",
+          "problem": "007-Pinewood-Derby-4",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/16-Case-Studies/008-Pinewood-Derby-5/Pinewood-Derby-5-Solution.tex",
+      "line": 8,
+      "argument": "Pinewood Derby 4",
+      "candidates": [
+        {
+          "topic": "16-Case-Studies",
+          "problem": "007-Pinewood-Derby-4",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/16-Case-Studies/008-Pinewood-Derby-5/Pinewood-Derby-5-Solution.tex",
+      "line": 48,
+      "argument": "Pinewood Derby 4",
+      "candidates": [
+        {
+          "topic": "16-Case-Studies",
+          "problem": "007-Pinewood-Derby-4",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/16-Case-Studies/010-Engine-Block-Vibration-2/Engine-Block-Vibration-2.tex",
+      "line": 3,
+      "argument": "Engine Block Vibration 1",
+      "candidates": [
+        {
+          "topic": "16-Case-Studies",
+          "problem": "009-Engine-Block-Vibration-1",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/16-Case-Studies/010-Engine-Block-Vibration-2/Engine-Block-Vibration-2-Solution.tex",
+      "line": 2,
+      "argument": "Engine Block Vibration 1",
+      "candidates": [
+        {
+          "topic": "16-Case-Studies",
+          "problem": "009-Engine-Block-Vibration-1",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/16-Case-Studies/010-Engine-Block-Vibration-2/Engine-Block-Vibration-2-Solution.tex",
+      "line": 66,
+      "argument": "Engine Block Vibration 1",
+      "candidates": [
+        {
+          "topic": "16-Case-Studies",
+          "problem": "009-Engine-Block-Vibration-1",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/16-Case-Studies/010-Engine-Block-Vibration-2/Engine-Block-Vibration-2-Solution.tex",
+      "line": 90,
+      "argument": "Engine Block Vibration 1",
+      "candidates": [
+        {
+          "topic": "16-Case-Studies",
+          "problem": "009-Engine-Block-Vibration-1",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/16-Case-Studies/011-Engine-Block-Vibration-3/Engine-Block-Vibration-3.tex",
+      "line": 3,
+      "argument": "Engine Block Vibration 1",
+      "candidates": [
+        {
+          "topic": "16-Case-Studies",
+          "problem": "009-Engine-Block-Vibration-1",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/16-Case-Studies/011-Engine-Block-Vibration-3/Engine-Block-Vibration-3-Solution.tex",
+      "line": 6,
+      "argument": "Engine Block Vibration 1",
+      "candidates": [
+        {
+          "topic": "16-Case-Studies",
+          "problem": "009-Engine-Block-Vibration-1",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/16-Case-Studies/013-Plate-On-Springs-2/Plate-On-Springs-2-Solution.tex",
+      "line": 2,
+      "argument": "Plate On Springs 1",
+      "candidates": [
+        {
+          "topic": "16-Case-Studies",
+          "problem": "012-Plate-On-Springs-1",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/16-Case-Studies/013-Plate-On-Springs-2/Plate-On-Springs-2-Solution.tex",
+      "line": 28,
+      "argument": "Plate On Springs 1",
+      "candidates": [
+        {
+          "topic": "16-Case-Studies",
+          "problem": "012-Plate-On-Springs-1",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/16-Case-Studies/020-Servo-Frequency-Compensation/Servo-Frequency-Compensation.tex",
+      "line": 3,
+      "argument": "Servo Position Control",
+      "candidates": [
+        {
+          "topic": "16-Case-Studies",
+          "problem": "019-Servo-Position-Control",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/16-Case-Studies/021-Servo-Torque-Disturbance/Servo-Torque-Disturbance.tex",
+      "line": 3,
+      "argument": "Servo Position Control",
+      "candidates": [
+        {
+          "topic": "16-Case-Studies",
+          "problem": "019-Servo-Position-Control",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/16-Case-Studies/021-Servo-Torque-Disturbance/Servo-Torque-Disturbance.tex",
+      "line": 3,
+      "argument": "Servo Frequency Compensation",
+      "candidates": [
+        {
+          "topic": "16-Case-Studies",
+          "problem": "020-Servo-Frequency-Compensation",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/16-Case-Studies/023-Plate-On-Springs-Damped-2/Plate-On-Springs-Damped-2.tex",
+      "line": 3,
+      "argument": "Plate On Springs Damped 1",
+      "candidates": [
+        {
+          "topic": "16-Case-Studies",
+          "problem": "022-Plate-On-Springs-Damped-1",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/16-Case-Studies/023-Plate-On-Springs-Damped-2/Plate-On-Springs-Damped-2-Solution.tex",
+      "line": 11,
+      "argument": "Plate On Springs Damped 1",
+      "candidates": [
+        {
+          "topic": "16-Case-Studies",
+          "problem": "022-Plate-On-Springs-Damped-1",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/16-Case-Studies/023-Plate-On-Springs-Damped-2/Plate-On-Springs-Damped-2-Solution.tex",
+      "line": 24,
+      "argument": "Plate On Springs Damped 1",
+      "candidates": [
+        {
+          "topic": "16-Case-Studies",
+          "problem": "022-Plate-On-Springs-Damped-1",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/16-Case-Studies/024-Plate-On-Springs-Damped-3/Plate-On-Springs-Damped-3.tex",
+      "line": 3,
+      "argument": "Plate On Springs Damped 1",
+      "candidates": [
+        {
+          "topic": "16-Case-Studies",
+          "problem": "022-Plate-On-Springs-Damped-1",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/16-Case-Studies/024-Plate-On-Springs-Damped-3/Plate-On-Springs-Damped-3.tex",
+      "line": 8,
+      "argument": "Plate On Springs Damped 2",
+      "candidates": [
+        {
+          "topic": "16-Case-Studies",
+          "problem": "023-Plate-On-Springs-Damped-2",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/16-Case-Studies/024-Plate-On-Springs-Damped-3/Plate-On-Springs-Damped-3.tex",
+      "line": 8,
+      "argument": "Plate On Springs Damped 1",
+      "candidates": [
+        {
+          "topic": "16-Case-Studies",
+          "problem": "022-Plate-On-Springs-Damped-1",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/16-Case-Studies/024-Plate-On-Springs-Damped-3/Plate-On-Springs-Damped-3-Solution.tex",
+      "line": 2,
+      "argument": "Plate On Springs Damped 1",
+      "candidates": [
+        {
+          "topic": "16-Case-Studies",
+          "problem": "022-Plate-On-Springs-Damped-1",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/16-Case-Studies/024-Plate-On-Springs-Damped-3/Plate-On-Springs-Damped-3-Solution.tex",
+      "line": 17,
+      "argument": "Plate On Springs Damped 1",
+      "candidates": [
+        {
+          "topic": "16-Case-Studies",
+          "problem": "022-Plate-On-Springs-Damped-1",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/16-Case-Studies/024-Plate-On-Springs-Damped-3/Plate-On-Springs-Damped-3-Solution.tex",
+      "line": 33,
+      "argument": "Plate On Springs Damped 1",
+      "candidates": [
+        {
+          "topic": "16-Case-Studies",
+          "problem": "022-Plate-On-Springs-Damped-1",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/16-Case-Studies/025-Plate-On-Springs-Damped-4/Plate-On-Springs-Damped-4.tex",
+      "line": 3,
+      "argument": "Plate On Springs Damped 1",
+      "candidates": [
+        {
+          "topic": "16-Case-Studies",
+          "problem": "022-Plate-On-Springs-Damped-1",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/16-Case-Studies/026-Plate-On-Springs-Damped-5/Plate-On-Springs-Damped-5.tex",
+      "line": 3,
+      "argument": "Plate On Springs Damped 1",
+      "candidates": [
+        {
+          "topic": "16-Case-Studies",
+          "problem": "022-Plate-On-Springs-Damped-1",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/16-Case-Studies/027-Plate-On-Springs-Damped-6/Plate-On-Springs-Damped-6.tex",
+      "line": 3,
+      "argument": "Plate On Springs Damped 1",
+      "candidates": [
+        {
+          "topic": "16-Case-Studies",
+          "problem": "022-Plate-On-Springs-Damped-1",
+          "phase": "P"
+        }
+      ]
+    },
+    {
+      "path": "Problems/16-Case-Studies/029-Shipping-Crate-2/Shipping-Crate-2.tex",
+      "line": 3,
+      "argument": "Shipping Crate 1",
+      "candidates": [
+        {
+          "topic": "16-Case-Studies",
+          "problem": "028-Shipping-Crate-1",
+          "phase": "P"
+        }
+      ]
+    }
+  ],
+  "current_source_pin": "6ea89292546a5dc8bf4137fcce57c6aba9a8ec47",
+  "purpose": "CDC source-grounded author readiness, not release implementation or independent acceptance"
+}
