@@ -3,7 +3,7 @@
 status: active
 plan-version: 1.0
 source-baseline: 24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0
-current-assignment: cc-prompt-iteration01.md
+current-assignment: cc-prompt-iteration02.md
 workflow: two-contributor Autonomous Mode, Expedited
 
 ## Delivery
@@ -27,3 +27,5 @@ CDC inspected both root generators completely, both headers, README and complete
 - 2026-11-04 — `cc-prompt.md`, initial assignment, active; CDC to separate Luna High CC, source mutation ownership begins on acknowledged intake. Five corrective iterations maximum. CDC owns planning/index; CC stages only explicitly listed source files and its allowed evidence log/output paths, never Project 1.
 
 - 2026-11-04 — `cc-prompt-iteration01.md`, active, predecessor initial prompt: CDC corrects its erroneous prohibition on CC doer closing-report authorship. Initial implementation continues; no source/acceptance scope change, no budget reset. Initial prompt superseded as active assignment but binding recipe preserved. Late required-report recovery is recorded, not backdated.
+
+- 2026-11-04 — `cc-prompt-iteration02.md`, active, predecessor iteration01; substantive correction after independent review of215da573. Four findings: actual primary filename consumption, source output containment, TeX comment parsing, retained root credits; README consistency. Prior36tests passed but did not discriminate these defects. Rerun strict-case Linux real TeX with casefold0 and affected safety/integration checks. No source/acceptance scope change or iteration-budget reset.
