@@ -1,0 +1,37 @@
+--- own-prior-main
++++ actual-new-main
+@@ -16967,11 +16967,11 @@
+          10.1     Differential Equations 1
+            (a) 500ẏ + 1000y = 0
+ 
+-                                                                 dyh
+-                                            yh (t) = c1 es1 t and       = c1 s1 es1 t
+-                                                                  dt
+-                                            500c1 s1 es1 t 1000c1 es1 t = 0
+-                                             (500s1 + 1000)c1 es1 t = 0
++                                                                  dyh
++                                                yh (t) = c1 es1 t and    = c1 s1 es1 t
++                                                                   dt
++                                           500c1 s1 es1 t + 1000c1 es1 t = 0
++                                                 (500s1 + 1000)c1 es1 t = 0
+                                                                                                          2.003
+                 therefore s1 = −2                                                                    Fall 2003
+                                                                                                           PS 1
+@@ -16980,7 +16980,7 @@
+ 
+ 
+ 
+-                                             x                                          Re
++                                             x                                       Re
+                                            -2
+ 
+ 
+@@ -17020,7 +17020,7 @@
+                                                          5.06
+ 
+           (d) Using units of meters for y, we have the following plot shown in Figure 10.1.2, made with the
+-              script ‘diff2sol.m’ found at the end of the solution.
++              script ‘diffplot1sol.m’ found at the end of the solution.
+ 
+ 
+ 

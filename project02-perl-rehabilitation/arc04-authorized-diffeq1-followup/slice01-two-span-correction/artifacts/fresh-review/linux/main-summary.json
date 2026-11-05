@@ -1,0 +1,41 @@
+{
+  "status": "PASS main-only actual consumers; Arc4 final rootQA/report/saved-copy/closure pending",
+  "built_from": "f213c60b304c3ef799f6cd1a566a82df3fa8996a",
+  "pdf": "/private/tmp/problemarium fresh Arc4 f213c60 y9dpz16_/main/archive/Archive.pdf",
+  "sha256": "21da541e218d53777b2f0874693a1eb3e4fbdf282ff59d5ecd0c02a61826c047",
+  "pages": 683,
+  "stable": 426,
+  "unique_aliases": 418,
+  "ambiguous_strings": [
+    "Structure of Higher Order System Solutions",
+    "Structure of Higher Order System Solutions Solution",
+    "Recitation 12",
+    "Recitation 12 Solution"
+  ],
+  "expected_reference_calls": 371,
+  "expected_reference_classes": {
+    "problem": 58,
+    "ordinary": 41,
+    "figure": 272
+  },
+  "actual_body_goto_rectangles": 372,
+  "missing": [],
+  "extra_rectangles": [
+    {
+      "scope": "Problems/04-Mechanical-Systems/027-Sunday-Bike-Ride/P",
+      "destination": "Hfootnote.92",
+      "count": 1
+    }
+  ],
+  "local_uri_actions": 40,
+  "external_uri_actions": 2,
+  "other_link_actions": [],
+  "figures": 445,
+  "scaled": 52,
+  "maximum_aspect_ratio_delta": 7.619783159995563e-08,
+  "solution_states": {
+    "absent": 63,
+    "nonempty": 134,
+    "placeholder": 16
+  }
+}

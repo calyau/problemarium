@@ -1,0 +1,29 @@
+{
+  "status": "PASS root-attributed actual visual/40UI gate independently identity-bound; final report/saved-copy/Arc4 still pending",
+  "production_pin": "f213c60b304c3ef799f6cd1a566a82df3fa8996a",
+  "root_actual_image_UI_executor": "root",
+  "binding_reviewer": "/root/project02_arc01_review",
+  "frozen_regular_files_rehashed": 53,
+  "all_new683_and_old683PNG_hashes_checked": true,
+  "unchanged_PNG_pages": 682,
+  "changed_PNG_pages": [
+    427
+  ],
+  "root_human144dpi_pages": [
+    426,
+    427,
+    428,
+    429,
+    430
+  ],
+  "UI_rows_bound_to_own_original_source_map": 40,
+  "ZIP_and_relocated_payloads": 42,
+  "all_original10editorial_companion_files_and_priorbookZIP_unchanged": true,
+  "root_json_sha256": "b7a50d510cfa2ccd1bce69528b9309322c148598748b63beac88a989990ca9d5",
+  "root_md_sha256": "3d00c527a432cbfa4dbe29d6e2cf02164ba063913de1ffe7b9f703581ff9839b",
+  "limits": [
+    "Configured PDF.js 6.5.438 over loopback HTTP with explicit docBaseUrl and attachment responses; no universal local-reader claim.",
+    "No staged production, numerical model, 234-test or 154-input parser rerun; unchanged inputs retain prior evidence.",
+    "Legacy fonts/scans/sparse continuation and prior unavailable supplemental bbox diagnostics remain; no native MATLAB/whole-mathematics certification."
+  ]
+}

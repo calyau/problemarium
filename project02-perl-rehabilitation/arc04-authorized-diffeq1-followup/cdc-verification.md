@@ -1,0 +1,9 @@
+# Supplemental Arc4 independent review — technical partial result
+
+**Technical source/main-output PASS at productionf213c60b304c3ef799f6cd1a566a82df3fa8996a; FINAL ARC ACCEPTANCE PENDING.** Same user-approved fresh OpenAI gpt-6.1-sol/high reviewer`/root/project02_arc01_review`.
+
+Exact teaching9bf/0ea6two-span/CRLF/mode/inverse proof and truthful applied-source canonical addendum pass. One actual strictnonrootLinux main-only3pass build and complete independent Mac/Linux consumers pass683pages; all2,259Linuxsourceentries unchanged. Both platforms have682raw-identical pages and exactly intended two raw text operations on427; all refs/states/actions/geometry/40targets and actual auxiliary/driver bytes unchanged. Root actual683pixel/144dpi426–430/40configuredUI QA is separately attributed and independently identity-bound.
+
+[Complete phased fresh record](slice01-two-span-correction/fresh-cdc-verification.md) links actual source/commands/snapshots/full raw text/difference/consumer/page images and rootbindings. Only currenttargetTeX SHA changed in source expectations; staged/scripts/plots/downloads/tests/code and prior reports remain exact. No unrelated staged/test/parser/model rerun.
+
+A4-01/02have actual positive technical evidence, but exact savedmain copy/final canonical metadata/report/patch/newbundle and complete closing/retrospective/currentpin gates still govern all final rows. A4-03andfinalP2-12acceptance are explicitly pending; no ledger row self-closed. Technical PASS permits only exact accepted Mac1d7046… copy after root/owner handoff, not final source/report/Operator acceptance. P2-DODOperator/PUB/P2-05remain separate; original three arc verdicts and fivepage report/ZIP/originalbookZIP stay historical/frozen. Container ownership returned; no source/ledger/rootreport mutation or publication.

@@ -1,0 +1,131 @@
+{
+  "linux": {
+    "built_from": "f213c60b304c3ef799f6cd1a566a82df3fa8996a",
+    "new_root": "/private/tmp/problemarium fresh Arc4 f213c60 y9dpz16_/main",
+    "old_actual_output_root": "/private/tmp/problemarium fresh Arc3 4b51208 md6u8ep5/main",
+    "new_pdf_sha256": "21da541e218d53777b2f0874693a1eb3e4fbdf282ff59d5ecd0c02a61826c047",
+    "old_pdf_sha256": "cfe8bd126555c8f4d4ef7a1f589b1e62e95398be7c2747fe04f6c5e89224b0d1",
+    "pages": 683,
+    "raw_identical_pages": 682,
+    "raw_changed_pages": [
+      427
+    ],
+    "layout_changed_pages": [
+      427
+    ],
+    "full_raw_differences_stored_without_normalization": true,
+    "only_targeted_filename_queries_use_NFKC": true,
+    "all_aux_out_toc_geometry_driver_bytes_exact_prior": true,
+    "all_heading_alias_reference_action_rect_and_figure_page_bindings_exact_prior": true,
+    "all40canonical_attachment_bytes_roles_leaves_unchanged": true,
+    "all_unavailable_state_text_exact_prior": true,
+    "complete_consumer": {
+      "status": "PASS bounded actual source/reference/action/geometry checks; whole-slice/Arc2 gates pending",
+      "built_from": "f213c60b304c3ef799f6cd1a566a82df3fa8996a",
+      "pdf": "/private/tmp/problemarium fresh Arc4 f213c60 y9dpz16_/main/archive/Archive.pdf",
+      "sha256": "21da541e218d53777b2f0874693a1eb3e4fbdf282ff59d5ecd0c02a61826c047",
+      "pages": 683,
+      "stable": 426,
+      "unique_aliases": 418,
+      "ambiguous_strings": [
+        "Structure of Higher Order System Solutions",
+        "Structure of Higher Order System Solutions Solution",
+        "Recitation 12",
+        "Recitation 12 Solution"
+      ],
+      "expected_reference_calls": 371,
+      "expected_reference_classes": {
+        "problem": 58,
+        "ordinary": 41,
+        "figure": 272
+      },
+      "actual_body_goto_rectangles": 372,
+      "missing": [],
+      "extra_rectangles": [
+        {
+          "scope": "Problems/04-Mechanical-Systems/027-Sunday-Bike-Ride/P",
+          "destination": "Hfootnote.92",
+          "count": 1
+        }
+      ],
+      "local_uri_actions": 40,
+      "external_uri_actions": 2,
+      "other_link_actions": [],
+      "figures": 445,
+      "scaled": 52,
+      "maximum_aspect_ratio_delta": 7.619783159995563e-08,
+      "solution_states": {
+        "absent": 63,
+        "nonempty": 134,
+        "placeholder": 16
+      }
+    }
+  },
+  "mac": {
+    "built_from": "f213c60b304c3ef799f6cd1a566a82df3fa8996a",
+    "new_root": "/private/tmp/problemarium arc4 diffeq1 9bf7f13 main run01",
+    "old_actual_output_root": "/private/tmp/problemarium-arc3-mac-4b51208-run01/main-output",
+    "new_pdf_sha256": "1d7046fd7c9c3a7f241cb2588c72bd8acf157285440b8db1321e7fa9f38fc7af",
+    "old_pdf_sha256": "59864cf1db52f6354715e894ae24eda3d948dafc280f6e615b44e0c0d28e31f4",
+    "pages": 683,
+    "raw_identical_pages": 682,
+    "raw_changed_pages": [
+      427
+    ],
+    "layout_changed_pages": [
+      427
+    ],
+    "full_raw_differences_stored_without_normalization": true,
+    "only_targeted_filename_queries_use_NFKC": true,
+    "all_aux_out_toc_geometry_driver_bytes_exact_prior": true,
+    "all_heading_alias_reference_action_rect_and_figure_page_bindings_exact_prior": true,
+    "all40canonical_attachment_bytes_roles_leaves_unchanged": true,
+    "all_unavailable_state_text_exact_prior": true,
+    "complete_consumer": {
+      "status": "PASS bounded actual source/reference/action/geometry checks; whole-slice/Arc2 gates pending",
+      "built_from": "f213c60b304c3ef799f6cd1a566a82df3fa8996a",
+      "pdf": "/private/tmp/problemarium arc4 diffeq1 9bf7f13 main run01/archive/Archive.pdf",
+      "sha256": "1d7046fd7c9c3a7f241cb2588c72bd8acf157285440b8db1321e7fa9f38fc7af",
+      "pages": 683,
+      "stable": 426,
+      "unique_aliases": 418,
+      "ambiguous_strings": [
+        "Structure of Higher Order System Solutions",
+        "Structure of Higher Order System Solutions Solution",
+        "Recitation 12",
+        "Recitation 12 Solution"
+      ],
+      "expected_reference_calls": 371,
+      "expected_reference_classes": {
+        "problem": 58,
+        "ordinary": 41,
+        "figure": 272
+      },
+      "actual_body_goto_rectangles": 372,
+      "missing": [],
+      "extra_rectangles": [
+        {
+          "scope": "Problems/04-Mechanical-Systems/027-Sunday-Bike-Ride/P",
+          "destination": "Hfootnote.92",
+          "count": 1
+        }
+      ],
+      "local_uri_actions": 40,
+      "external_uri_actions": 2,
+      "other_link_actions": [],
+      "figures": 445,
+      "scaled": 52,
+      "maximum_aspect_ratio_delta": 7.619783159995563e-08,
+      "solution_states": {
+        "absent": 63,
+        "nonempty": 134,
+        "placeholder": 16
+      }
+    }
+  },
+  "status": "PARTIAL PASS source/doc and actual ownLinux/Mac main output gates; not final Arc4 or product/report acceptance",
+  "Mac_packet_sha256": "fb60bd007fceb5179eb72da1f30b455f05d8978edcde48c3f5c85cc9a54147e5",
+  "Mac_regular_files_verified": 53,
+  "selected_input_proof": "364unchanged teaching files plus exact authorized target; all439selected assets and all M/download/code/test/staged bodies unchanged",
+  "reruns": "one Linux main only; no staged/tests/parser/numerical"
+}

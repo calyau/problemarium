@@ -1,0 +1,1622 @@
+[
+  {
+    "scope": "Problems/01-1st-Order-Systems/001-First-Order/P",
+    "destination": "figure.5",
+    "count": 1
+  },
+  {
+    "scope": "Problems/02-2nd-Order-Systems/002-Second-Order/P",
+    "destination": "figure.13",
+    "count": 1
+  },
+  {
+    "scope": "Problems/02-2nd-Order-Systems/004-Second-Order-Derivation-2/P",
+    "destination": "subsection.15",
+    "count": 1
+  },
+  {
+    "scope": "Problems/03-Higher-Order-Systems/002-structure-higher/S",
+    "destination": "figure.501",
+    "count": 1
+  },
+  {
+    "scope": "Problems/03-Higher-Order-Systems/002-structure-higher/S",
+    "destination": "figure.503",
+    "count": 1
+  },
+  {
+    "scope": "Problems/03-Higher-Order-Systems/002-structure-higher/S",
+    "destination": "figure.504",
+    "count": 1
+  },
+  {
+    "scope": "Problems/03-Higher-Order-Systems/002-structure-higher/S",
+    "destination": "figure.506",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/001-Balloon/P",
+    "destination": "figure.22",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/001-Balloon/S",
+    "destination": "figure.510",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/002-Bungee-Jumper/S",
+    "destination": "figure.514",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/003-Elevator-Model/P",
+    "destination": "figure.25",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/004-Hoisting-for-Engineers/P",
+    "destination": "figure.27",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/005-Blocked-Springs/P",
+    "destination": "figure.30",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/005-Blocked-Springs/S",
+    "destination": "figure.519",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/005-Blocked-Springs/S",
+    "destination": "figure.520",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/005-Blocked-Springs/S",
+    "destination": "figure.521",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/007-Garage-Door/P",
+    "destination": "figure.39",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/007-Garage-Door/P",
+    "destination": "figure.40",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/008-Rotating-Damped/P",
+    "destination": "figure.42",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/008-Rotating-Damped/S",
+    "destination": "figure.529",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/008-Rotating-Damped/S",
+    "destination": "figure.530",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/008-Rotating-Damped/S",
+    "destination": "subsection.75",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/009-Car-Suspension-1/P",
+    "destination": "figure.44",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/009-Car-Suspension-1/S",
+    "destination": "equation.532",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/009-Car-Suspension-1/S",
+    "destination": "equation.537",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/009-Car-Suspension-1/S",
+    "destination": "equation.538",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/009-Car-Suspension-1/S",
+    "destination": "figure.542",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/010-disk-drive/P",
+    "destination": "figure.46",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/010-disk-drive/S",
+    "destination": "figure.544",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/010-disk-drive/S",
+    "destination": "figure.548",
+    "count": 2
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/011-Crashworthiness/S",
+    "destination": "figure.553",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/011-Crashworthiness/S",
+    "destination": "figure.554",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/011-Crashworthiness/S",
+    "destination": "figure.556",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/012-Nonlinear-Rotational-System/P",
+    "destination": "figure.57",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/013-developing-diffeq/P",
+    "destination": "figure.59",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/013-developing-diffeq/S",
+    "destination": "figure.561",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/013-developing-diffeq/S",
+    "destination": "figure.562",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/013-developing-diffeq/S",
+    "destination": "figure.563",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/013-developing-diffeq/S",
+    "destination": "figure.564",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/014-MK-Freq-Response/S",
+    "destination": "figure.566",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/015-Modeling/P",
+    "destination": "figure.63",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/016-Small-Motion/P",
+    "destination": "figure.67",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/017-MKB-Freq-Response/S",
+    "destination": "figure.570",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/018-MKB2-Freq-Response/P",
+    "destination": "figure.71",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/018-MKB2-Freq-Response/S",
+    "destination": "figure.572",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/018-MKB2-Freq-Response/S",
+    "destination": "figure.575",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/019-Propeller-Shaft-Vibration/S",
+    "destination": "subsection.289",
+    "count": 4
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/020-safe-packaging/P",
+    "destination": "figure.74",
+    "count": 3
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/021-Sliding-Damped/P",
+    "destination": "figure.76",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/021-Sliding-Damped/S",
+    "destination": "figure.582",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/021-Sliding-Damped/S",
+    "destination": "figure.583",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/022-Toy-Flywheel/P",
+    "destination": "figure.78",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/022-Toy-Flywheel/S",
+    "destination": "figure.586",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/022-Toy-Flywheel/S",
+    "destination": "figure.587",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/022-Toy-Flywheel/S",
+    "destination": "figure.588",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/024-Car-Suspension-2/P",
+    "destination": "figure.85",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/024-Car-Suspension-2/S",
+    "destination": "equation.607",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/024-Car-Suspension-2/S",
+    "destination": "equation.616",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/024-Car-Suspension-2/S",
+    "destination": "figure.625",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/025-Kid-Skid/P",
+    "destination": "figure.87",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/026-Rolling-Machine/P",
+    "destination": "figure.90",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/027-Sunday-Bike-Ride/P",
+    "destination": "Hfootnote.92",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/028-massspringdampers-1/P",
+    "destination": "figure.94",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/028-massspringdampers-1/S",
+    "destination": "AMS.642",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/028-massspringdampers-1/S",
+    "destination": "AMS.644",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/028-massspringdampers-1/S",
+    "destination": "AMS.646",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/028-massspringdampers-1/S",
+    "destination": "AMS.648",
+    "count": 2
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/028-massspringdampers-1/S",
+    "destination": "AMS.649",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/028-massspringdampers-1/S",
+    "destination": "AMS.652",
+    "count": 5
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/028-massspringdampers-1/S",
+    "destination": "AMS.654",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/028-massspringdampers-1/S",
+    "destination": "figure.639",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/028-massspringdampers-1/S",
+    "destination": "figure.640",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/028-massspringdampers-1/S",
+    "destination": "figure.650",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/028-massspringdampers-1/S",
+    "destination": "figure.655",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/028-massspringdampers-1/S",
+    "destination": "figure.656",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/029-massspringdampers-2/P",
+    "destination": "figure.96",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/029-massspringdampers-2/P",
+    "destination": "subsection.93",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/029-massspringdampers-2/S",
+    "destination": "figure.659",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/029-massspringdampers-2/S",
+    "destination": "subsection.93",
+    "count": 2
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/030-Wind-Induced-Building-Vibrations/P",
+    "destination": "figure.98",
+    "count": 1
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/030-Wind-Induced-Building-Vibrations/P",
+    "destination": "figure.99",
+    "count": 1
+  },
+  {
+    "scope": "Problems/05-Electrical-Systems/002-battery/P",
+    "destination": "figure.103",
+    "count": 1
+  },
+  {
+    "scope": "Problems/05-Electrical-Systems/002-battery/P",
+    "destination": "figure.104",
+    "count": 1
+  },
+  {
+    "scope": "Problems/05-Electrical-Systems/002-battery/P",
+    "destination": "figure.105",
+    "count": 1
+  },
+  {
+    "scope": "Problems/05-Electrical-Systems/002-battery/P",
+    "destination": "figure.108",
+    "count": 1
+  },
+  {
+    "scope": "Problems/05-Electrical-Systems/002-battery/P",
+    "destination": "figure.109",
+    "count": 1
+  },
+  {
+    "scope": "Problems/05-Electrical-Systems/002-battery/P",
+    "destination": "figure.110",
+    "count": 1
+  },
+  {
+    "scope": "Problems/05-Electrical-Systems/002-battery/S",
+    "destination": "figure.675",
+    "count": 1
+  },
+  {
+    "scope": "Problems/05-Electrical-Systems/002-battery/S",
+    "destination": "figure.678",
+    "count": 1
+  },
+  {
+    "scope": "Problems/05-Electrical-Systems/003-Loaded-Motor/P",
+    "destination": "figure.117",
+    "count": 1
+  },
+  {
+    "scope": "Problems/06-Fluid-Systems/001-Rotational-Fluid-System/P",
+    "destination": "figure.120",
+    "count": 1
+  },
+  {
+    "scope": "Problems/06-Fluid-Systems/001-Rotational-Fluid-System/S",
+    "destination": "figure.682",
+    "count": 1
+  },
+  {
+    "scope": "Problems/06-Fluid-Systems/002-fluid-leak/P",
+    "destination": "figure.122",
+    "count": 1
+  },
+  {
+    "scope": "Problems/06-Fluid-Systems/003-shower/S",
+    "destination": "figure.686",
+    "count": 1
+  },
+  {
+    "scope": "Problems/06-Fluid-Systems/003-shower/S",
+    "destination": "figure.687",
+    "count": 1
+  },
+  {
+    "scope": "Problems/07-Thermal-Systems/001-thermal-block/S",
+    "destination": "figure.691",
+    "count": 1
+  },
+  {
+    "scope": "Problems/07-Thermal-Systems/001-thermal-block/S",
+    "destination": "figure.698",
+    "count": 1
+  },
+  {
+    "scope": "Problems/07-Thermal-Systems/002-thermalblock1/P",
+    "destination": "figure.130",
+    "count": 1
+  },
+  {
+    "scope": "Problems/07-Thermal-Systems/002-thermalblock1/S",
+    "destination": "figure.700",
+    "count": 2
+  },
+  {
+    "scope": "Problems/07-Thermal-Systems/002-thermalblock1/S",
+    "destination": "figure.711",
+    "count": 1
+  },
+  {
+    "scope": "Problems/07-Thermal-Systems/002-thermalblock1/S",
+    "destination": "figure.712",
+    "count": 1
+  },
+  {
+    "scope": "Problems/07-Thermal-Systems/002-thermalblock1/S",
+    "destination": "figure.713",
+    "count": 1
+  },
+  {
+    "scope": "Problems/07-Thermal-Systems/003-thermalblock2/P",
+    "destination": "figure.132",
+    "count": 1
+  },
+  {
+    "scope": "Problems/07-Thermal-Systems/003-thermalblock2/P",
+    "destination": "subsection.129",
+    "count": 3
+  },
+  {
+    "scope": "Problems/07-Thermal-Systems/003-thermalblock2/S",
+    "destination": "figure.716",
+    "count": 2
+  },
+  {
+    "scope": "Problems/07-Thermal-Systems/003-thermalblock2/S",
+    "destination": "figure.727",
+    "count": 1
+  },
+  {
+    "scope": "Problems/07-Thermal-Systems/004-transistor/P",
+    "destination": "figure.134",
+    "count": 1
+  },
+  {
+    "scope": "Problems/07-Thermal-Systems/004-transistor/S",
+    "destination": "figure.730",
+    "count": 1
+  },
+  {
+    "scope": "Problems/07-Thermal-Systems/004-transistor/S",
+    "destination": "figure.731",
+    "count": 1
+  },
+  {
+    "scope": "Problems/08-Circuits/001-RC-Transfer-Function/P",
+    "destination": "figure.137",
+    "count": 1
+  },
+  {
+    "scope": "Problems/08-Circuits/002-RLC-Transfer-Function/P",
+    "destination": "figure.139",
+    "count": 1
+  },
+  {
+    "scope": "Problems/08-Circuits/002-RLC-Transfer-Function/S",
+    "destination": "figure.739",
+    "count": 1
+  },
+  {
+    "scope": "Problems/08-Circuits/003-Bandpass-Filter/P",
+    "destination": "figure.141",
+    "count": 1
+  },
+  {
+    "scope": "Problems/08-Circuits/003-Bandpass-Filter/S",
+    "destination": "figure.741",
+    "count": 1
+  },
+  {
+    "scope": "Problems/08-Circuits/003-Bandpass-Filter/S",
+    "destination": "figure.742",
+    "count": 1
+  },
+  {
+    "scope": "Problems/08-Circuits/004-LC-Circuit-Differential-Equations/P",
+    "destination": "figure.143",
+    "count": 1
+  },
+  {
+    "scope": "Problems/08-Circuits/004-LC-Circuit-Differential-Equations/S",
+    "destination": "equation.744",
+    "count": 1
+  },
+  {
+    "scope": "Problems/08-Circuits/004-LC-Circuit-Differential-Equations/S",
+    "destination": "equation.745",
+    "count": 1
+  },
+  {
+    "scope": "Problems/08-Circuits/004-LC-Circuit-Differential-Equations/S",
+    "destination": "figure.746",
+    "count": 1
+  },
+  {
+    "scope": "Problems/08-Circuits/005-equivalent-impedance/P",
+    "destination": "figure.145",
+    "count": 1
+  },
+  {
+    "scope": "Problems/08-Circuits/005-equivalent-impedance/S",
+    "destination": "equation.748",
+    "count": 1
+  },
+  {
+    "scope": "Problems/08-Circuits/008-LRC-Circuit-2/S",
+    "destination": "equation.757",
+    "count": 1
+  },
+  {
+    "scope": "Problems/08-Circuits/008-LRC-Circuit-2/S",
+    "destination": "equation.758",
+    "count": 1
+  },
+  {
+    "scope": "Problems/08-Circuits/008-LRC-Circuit-2/S",
+    "destination": "equation.759",
+    "count": 1
+  },
+  {
+    "scope": "Problems/08-Circuits/008-LRC-Circuit-2/S",
+    "destination": "equation.760",
+    "count": 1
+  },
+  {
+    "scope": "Problems/08-Circuits/008-LRC-Circuit-2/S",
+    "destination": "equation.761",
+    "count": 1
+  },
+  {
+    "scope": "Problems/08-Circuits/008-LRC-Circuit-2/S",
+    "destination": "equation.762",
+    "count": 1
+  },
+  {
+    "scope": "Problems/08-Circuits/008-LRC-Circuit-2/S",
+    "destination": "equation.763",
+    "count": 1
+  },
+  {
+    "scope": "Problems/08-Circuits/008-LRC-Circuit-2/S",
+    "destination": "equation.764",
+    "count": 1
+  },
+  {
+    "scope": "Problems/08-Circuits/008-LRC-Circuit-2/S",
+    "destination": "equation.765",
+    "count": 1
+  },
+  {
+    "scope": "Problems/08-Circuits/008-LRC-Circuit-2/S",
+    "destination": "figure.766",
+    "count": 1
+  },
+  {
+    "scope": "Problems/08-Circuits/009-circuitstep/S",
+    "destination": "figure.768",
+    "count": 1
+  },
+  {
+    "scope": "Problems/08-Circuits/009-circuitstep/S",
+    "destination": "figure.777",
+    "count": 1
+  },
+  {
+    "scope": "Problems/09-Op-Amps/002-Inverting-Op-Amp/P",
+    "destination": "figure.161",
+    "count": 1
+  },
+  {
+    "scope": "Problems/09-Op-Amps/004-Op-Amp-Diff-1/P",
+    "destination": "figure.164",
+    "count": 1
+  },
+  {
+    "scope": "Problems/09-Op-Amps/004-Op-Amp-Diff-1/S",
+    "destination": "figure.783",
+    "count": 1
+  },
+  {
+    "scope": "Problems/09-Op-Amps/004-Op-Amp-Diff-1/S",
+    "destination": "figure.784",
+    "count": 1
+  },
+  {
+    "scope": "Problems/09-Op-Amps/005-Op-Amp-PI/P",
+    "destination": "figure.166",
+    "count": 1
+  },
+  {
+    "scope": "Problems/09-Op-Amps/005-Op-Amp-PI/S",
+    "destination": "figure.786",
+    "count": 1
+  },
+  {
+    "scope": "Problems/09-Op-Amps/005-Op-Amp-PI/S",
+    "destination": "figure.787",
+    "count": 1
+  },
+  {
+    "scope": "Problems/09-Op-Amps/006-Op-Amp-Circuit-Design-1/S",
+    "destination": "figure.789",
+    "count": 1
+  },
+  {
+    "scope": "Problems/09-Op-Amps/007-Op-Amp-Block/P",
+    "destination": "figure.169",
+    "count": 1
+  },
+  {
+    "scope": "Problems/09-Op-Amps/008-Op-Amp-Circuit-Design-2/S",
+    "destination": "figure.792",
+    "count": 1
+  },
+  {
+    "scope": "Problems/09-Op-Amps/008-Op-Amp-Circuit-Design-2/S",
+    "destination": "figure.793",
+    "count": 1
+  },
+  {
+    "scope": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/P",
+    "destination": "figure.173",
+    "count": 2
+  },
+  {
+    "scope": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/P",
+    "destination": "subsection.163",
+    "count": 2
+  },
+  {
+    "scope": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/S",
+    "destination": "figure.795",
+    "count": 1
+  },
+  {
+    "scope": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/S",
+    "destination": "figure.796",
+    "count": 1
+  },
+  {
+    "scope": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/S",
+    "destination": "figure.797",
+    "count": 1
+  },
+  {
+    "scope": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/S",
+    "destination": "figure.798",
+    "count": 1
+  },
+  {
+    "scope": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/S",
+    "destination": "figure.799",
+    "count": 1
+  },
+  {
+    "scope": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/S",
+    "destination": "figure.800",
+    "count": 1
+  },
+  {
+    "scope": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/S",
+    "destination": "figure.801",
+    "count": 1
+  },
+  {
+    "scope": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/S",
+    "destination": "figure.802",
+    "count": 1
+  },
+  {
+    "scope": "Problems/09-Op-Amps/010-RC-OpAmp/P",
+    "destination": "figure.176",
+    "count": 1
+  },
+  {
+    "scope": "Problems/09-Op-Amps/010-RC-OpAmp/S",
+    "destination": "figure.804",
+    "count": 1
+  },
+  {
+    "scope": "Problems/09-Op-Amps/010-RC-OpAmp/S",
+    "destination": "figure.805",
+    "count": 1
+  },
+  {
+    "scope": "Problems/10-Differential-Equations/001-diff-eq-1/S",
+    "destination": "figure.813",
+    "count": 1
+  },
+  {
+    "scope": "Problems/10-Differential-Equations/001-diff-eq-1/S",
+    "destination": "figure.815",
+    "count": 1
+  },
+  {
+    "scope": "Problems/10-Differential-Equations/002-diff-eq-2/S",
+    "destination": "figure.821",
+    "count": 1
+  },
+  {
+    "scope": "Problems/10-Differential-Equations/002-diff-eq-2/S",
+    "destination": "figure.822",
+    "count": 2
+  },
+  {
+    "scope": "Problems/10-Differential-Equations/002-diff-eq-2/S",
+    "destination": "figure.825",
+    "count": 1
+  },
+  {
+    "scope": "Problems/10-Differential-Equations/003-diff-eq-3/S",
+    "destination": "figure.831",
+    "count": 1
+  },
+  {
+    "scope": "Problems/10-Differential-Equations/004-euler-theorem-1/S",
+    "destination": "figure.834",
+    "count": 1
+  },
+  {
+    "scope": "Problems/10-Differential-Equations/005-euler-theorem-2/P",
+    "destination": "subsection.181",
+    "count": 2
+  },
+  {
+    "scope": "Problems/10-Differential-Equations/005-euler-theorem-2/S",
+    "destination": "subsection.181",
+    "count": 2
+  },
+  {
+    "scope": "Problems/10-Differential-Equations/007-Input-Output/P",
+    "destination": "equation.185",
+    "count": 1
+  },
+  {
+    "scope": "Problems/10-Differential-Equations/008-zir/P",
+    "destination": "figure.187",
+    "count": 1
+  },
+  {
+    "scope": "Problems/10-Differential-Equations/009-zsr1/P",
+    "destination": "figure.189",
+    "count": 1
+  },
+  {
+    "scope": "Problems/10-Differential-Equations/010-zsr-2/P",
+    "destination": "subsection.188",
+    "count": 2
+  },
+  {
+    "scope": "Problems/10-Differential-Equations/010-zsr-2/S",
+    "destination": "figure.849",
+    "count": 1
+  },
+  {
+    "scope": "Problems/10-Differential-Equations/010-zsr-2/S",
+    "destination": "figure.850",
+    "count": 1
+  },
+  {
+    "scope": "Problems/10-Differential-Equations/010-zsr-2/S",
+    "destination": "figure.852",
+    "count": 1
+  },
+  {
+    "scope": "Problems/10-Differential-Equations/010-zsr-2/S",
+    "destination": "figure.853",
+    "count": 1
+  },
+  {
+    "scope": "Problems/10-Differential-Equations/011-Nonlinear-String-System/P",
+    "destination": "figure.192",
+    "count": 1
+  },
+  {
+    "scope": "Problems/10-Differential-Equations/012-homogenous/P",
+    "destination": "figure.194",
+    "count": 1
+  },
+  {
+    "scope": "Problems/10-Differential-Equations/012-homogenous/P",
+    "destination": "figure.195",
+    "count": 1
+  },
+  {
+    "scope": "Problems/10-Differential-Equations/012-homogenous/S",
+    "destination": "equation.857",
+    "count": 1
+  },
+  {
+    "scope": "Problems/10-Differential-Equations/012-homogenous/S",
+    "destination": "equation.858",
+    "count": 1
+  },
+  {
+    "scope": "Problems/10-Differential-Equations/012-homogenous/S",
+    "destination": "equation.859",
+    "count": 3
+  },
+  {
+    "scope": "Problems/10-Differential-Equations/012-homogenous/S",
+    "destination": "figure.860",
+    "count": 1
+  },
+  {
+    "scope": "Problems/10-Differential-Equations/012-homogenous/S",
+    "destination": "figure.861",
+    "count": 1
+  },
+  {
+    "scope": "Problems/10-Differential-Equations/012-homogenous/S",
+    "destination": "figure.867",
+    "count": 1
+  },
+  {
+    "scope": "Problems/10-Differential-Equations/012-homogenous/S",
+    "destination": "figure.875",
+    "count": 1
+  },
+  {
+    "scope": "Problems/11-Frequency-Response/001-Circuit-Bode-Plots/P",
+    "destination": "figure.198",
+    "count": 1
+  },
+  {
+    "scope": "Problems/11-Frequency-Response/003-LC-Frequency-Response/S",
+    "destination": "figure.882",
+    "count": 1
+  },
+  {
+    "scope": "Problems/11-Frequency-Response/003-LC-Frequency-Response/S",
+    "destination": "figure.883",
+    "count": 1
+  },
+  {
+    "scope": "Problems/11-Frequency-Response/003-LC-Frequency-Response/S",
+    "destination": "figure.884",
+    "count": 1
+  },
+  {
+    "scope": "Problems/11-Frequency-Response/004-LRC-Frequency-Response/S",
+    "destination": "figure.886",
+    "count": 1
+  },
+  {
+    "scope": "Problems/11-Frequency-Response/004-LRC-Frequency-Response/S",
+    "destination": "figure.887",
+    "count": 1
+  },
+  {
+    "scope": "Problems/11-Frequency-Response/004-LRC-Frequency-Response/S",
+    "destination": "figure.888",
+    "count": 1
+  },
+  {
+    "scope": "Problems/11-Frequency-Response/005-Pole-Zero-Plots/P",
+    "destination": "figure.205",
+    "count": 1
+  },
+  {
+    "scope": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/001-First-Order-Zeros/S",
+    "destination": "figure.897",
+    "count": 1
+  },
+  {
+    "scope": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/001-First-Order-Zeros/S",
+    "destination": "figure.898",
+    "count": 1
+  },
+  {
+    "scope": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/001-First-Order-Zeros/S",
+    "destination": "figure.899",
+    "count": 1
+  },
+  {
+    "scope": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/007-signal-in-time-and-frequency-domain/S",
+    "destination": "equation.916",
+    "count": 1
+  },
+  {
+    "scope": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/008-transfer-function-and-time-constants/P",
+    "destination": "figure.215",
+    "count": 1
+  },
+  {
+    "scope": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/008-transfer-function-and-time-constants/S",
+    "destination": "figure.918",
+    "count": 1
+  },
+  {
+    "scope": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/009-Fourier-Series-Inputs/P",
+    "destination": "figure.217",
+    "count": 1
+  },
+  {
+    "scope": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/010-spring-mass-system/P",
+    "destination": "figure.219",
+    "count": 1
+  },
+  {
+    "scope": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/010-spring-mass-system/P",
+    "destination": "figure.220",
+    "count": 1
+  },
+  {
+    "scope": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/010-spring-mass-system/S",
+    "destination": "figure.932",
+    "count": 1
+  },
+  {
+    "scope": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/010-spring-mass-system/S",
+    "destination": "figure.933",
+    "count": 1
+  },
+  {
+    "scope": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/011-Transfer-Function/S",
+    "destination": "figure.936",
+    "count": 1
+  },
+  {
+    "scope": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/011-Transfer-Function/S",
+    "destination": "figure.937",
+    "count": 1
+  },
+  {
+    "scope": "Problems/13-Controls/001-Rooftop-Antenna/P",
+    "destination": "figure.230",
+    "count": 2
+  },
+  {
+    "scope": "Problems/13-Controls/001-Rooftop-Antenna/S",
+    "destination": "figure.941",
+    "count": 8
+  },
+  {
+    "scope": "Problems/13-Controls/001-Rooftop-Antenna/S",
+    "destination": "figure.942",
+    "count": 2
+  },
+  {
+    "scope": "Problems/13-Controls/001-Rooftop-Antenna/S",
+    "destination": "figure.943",
+    "count": 2
+  },
+  {
+    "scope": "Problems/13-Controls/001-Rooftop-Antenna/S",
+    "destination": "figure.944",
+    "count": 1
+  },
+  {
+    "scope": "Problems/13-Controls/001-Rooftop-Antenna/S",
+    "destination": "figure.945",
+    "count": 1
+  },
+  {
+    "scope": "Problems/13-Controls/001-Rooftop-Antenna/S",
+    "destination": "figure.946",
+    "count": 1
+  },
+  {
+    "scope": "Problems/13-Controls/001-Rooftop-Antenna/S",
+    "destination": "figure.947",
+    "count": 1
+  },
+  {
+    "scope": "Problems/13-Controls/001-Rooftop-Antenna/S",
+    "destination": "figure.948",
+    "count": 1
+  },
+  {
+    "scope": "Problems/13-Controls/001-Rooftop-Antenna/S",
+    "destination": "figure.949",
+    "count": 1
+  },
+  {
+    "scope": "Problems/13-Controls/001-Rooftop-Antenna/S",
+    "destination": "figure.950",
+    "count": 1
+  },
+  {
+    "scope": "Problems/13-Controls/002-Lead-Controller/P",
+    "destination": "figure.232",
+    "count": 1
+  },
+  {
+    "scope": "Problems/13-Controls/003-Third-Order/P",
+    "destination": "subsection.242",
+    "count": 1
+  },
+  {
+    "scope": "Problems/13-Controls/003-Third-Order/S",
+    "destination": "figure.953",
+    "count": 1
+  },
+  {
+    "scope": "Problems/13-Controls/006-Unity-Feedback/P",
+    "destination": "figure.239",
+    "count": 1
+  },
+  {
+    "scope": "Problems/14-Motors-and-Transformers/001-Locked-Load/P",
+    "destination": "figure.243",
+    "count": 1
+  },
+  {
+    "scope": "Problems/14-Motors-and-Transformers/001-Locked-Load/S",
+    "destination": "figure.972",
+    "count": 1
+  },
+  {
+    "scope": "Problems/14-Motors-and-Transformers/002-Motoring-with-a-Capacitor/P",
+    "destination": "figure.247",
+    "count": 1
+  },
+  {
+    "scope": "Problems/14-Motors-and-Transformers/002-Motoring-with-a-Capacitor/S",
+    "destination": "figure.975",
+    "count": 1
+  },
+  {
+    "scope": "Problems/14-Motors-and-Transformers/003-Stage-Leadscrew/P",
+    "destination": "figure.249",
+    "count": 1
+  },
+  {
+    "scope": "Problems/14-Motors-and-Transformers/003-Stage-Leadscrew/S",
+    "destination": "equation.977",
+    "count": 1
+  },
+  {
+    "scope": "Problems/14-Motors-and-Transformers/003-Stage-Leadscrew/S",
+    "destination": "equation.978",
+    "count": 1
+  },
+  {
+    "scope": "Problems/14-Motors-and-Transformers/003-Stage-Leadscrew/S",
+    "destination": "equation.979",
+    "count": 1
+  },
+  {
+    "scope": "Problems/14-Motors-and-Transformers/003-Stage-Leadscrew/S",
+    "destination": "equation.982",
+    "count": 1
+  },
+  {
+    "scope": "Problems/14-Motors-and-Transformers/005-DC-Motors/P",
+    "destination": "figure.254",
+    "count": 1
+  },
+  {
+    "scope": "Problems/14-Motors-and-Transformers/006-Gear-Train/S",
+    "destination": "figure.987",
+    "count": 1
+  },
+  {
+    "scope": "Problems/14-Motors-and-Transformers/006-Gear-Train/S",
+    "destination": "figure.988",
+    "count": 1
+  },
+  {
+    "scope": "Problems/14-Motors-and-Transformers/007-Non-Ideal-Transformer/S",
+    "destination": "figure.990",
+    "count": 1
+  },
+  {
+    "scope": "Problems/14-Motors-and-Transformers/007-Non-Ideal-Transformer/S",
+    "destination": "figure.991",
+    "count": 1
+  },
+  {
+    "scope": "Problems/14-Motors-and-Transformers/008-equivalent-mass-and-inertia2/P",
+    "destination": "figure.260",
+    "count": 1
+  },
+  {
+    "scope": "Problems/14-Motors-and-Transformers/008-equivalent-mass-and-inertia2/P",
+    "destination": "figure.261",
+    "count": 1
+  },
+  {
+    "scope": "Problems/14-Motors-and-Transformers/008-equivalent-mass-and-inertia2/P",
+    "destination": "figure.262",
+    "count": 1
+  },
+  {
+    "scope": "Problems/14-Motors-and-Transformers/009-inertiagear/P",
+    "destination": "figure.264",
+    "count": 2
+  },
+  {
+    "scope": "Problems/14-Motors-and-Transformers/010-motordrivenload/P",
+    "destination": "figure.266",
+    "count": 1
+  },
+  {
+    "scope": "Problems/15-MATLAB-and-Simulink/001-Spirograph/S",
+    "destination": "figure.1000",
+    "count": 2
+  },
+  {
+    "scope": "Problems/15-MATLAB-and-Simulink/004-Wackygraph/S",
+    "destination": "equation.1010",
+    "count": 1
+  },
+  {
+    "scope": "Problems/15-MATLAB-and-Simulink/004-Wackygraph/S",
+    "destination": "figure.1011",
+    "count": 1
+  },
+  {
+    "scope": "Problems/15-MATLAB-and-Simulink/004-Wackygraph/S",
+    "destination": "figure.1012",
+    "count": 1
+  },
+  {
+    "scope": "Problems/15-MATLAB-and-Simulink/004-Wackygraph/S",
+    "destination": "figure.1013",
+    "count": 1
+  },
+  {
+    "scope": "Problems/16-Case-Studies/002-CD-Player-2/P",
+    "destination": "subsection.276",
+    "count": 1
+  },
+  {
+    "scope": "Problems/16-Case-Studies/002-CD-Player-2/S",
+    "destination": "figure.1017",
+    "count": 1
+  },
+  {
+    "scope": "Problems/16-Case-Studies/002-CD-Player-2/S",
+    "destination": "subsection.276",
+    "count": 1
+  },
+  {
+    "scope": "Problems/16-Case-Studies/003-CD-Player-3/S",
+    "destination": "figure.1021",
+    "count": 1
+  },
+  {
+    "scope": "Problems/16-Case-Studies/003-CD-Player-3/S",
+    "destination": "figure.1022",
+    "count": 1
+  },
+  {
+    "scope": "Problems/16-Case-Studies/003-CD-Player-3/S",
+    "destination": "subsection.276",
+    "count": 1
+  },
+  {
+    "scope": "Problems/16-Case-Studies/003-CD-Player-3/S",
+    "destination": "subsection.75",
+    "count": 1
+  },
+  {
+    "scope": "Problems/16-Case-Studies/004-Pinewood-Derby-1/P",
+    "destination": "figure.280",
+    "count": 1
+  },
+  {
+    "scope": "Problems/16-Case-Studies/005-Pinewood-Derby-2/P",
+    "destination": "subsection.279",
+    "count": 1
+  },
+  {
+    "scope": "Problems/16-Case-Studies/006-Pinewood-Derby-3/P",
+    "destination": "subsection.281",
+    "count": 3
+  },
+  {
+    "scope": "Problems/16-Case-Studies/006-Pinewood-Derby-3/S",
+    "destination": "figure.1027",
+    "count": 1
+  },
+  {
+    "scope": "Problems/16-Case-Studies/006-Pinewood-Derby-3/S",
+    "destination": "subsection.281",
+    "count": 1
+  },
+  {
+    "scope": "Problems/16-Case-Studies/007-Pinewood-Derby-4/P",
+    "destination": "subsection.279",
+    "count": 1
+  },
+  {
+    "scope": "Problems/16-Case-Studies/008-Pinewood-Derby-5/P",
+    "destination": "subsection.287",
+    "count": 1
+  },
+  {
+    "scope": "Problems/16-Case-Studies/008-Pinewood-Derby-5/S",
+    "destination": "figure.1037",
+    "count": 1
+  },
+  {
+    "scope": "Problems/16-Case-Studies/008-Pinewood-Derby-5/S",
+    "destination": "figure.1038",
+    "count": 1
+  },
+  {
+    "scope": "Problems/16-Case-Studies/008-Pinewood-Derby-5/S",
+    "destination": "subsection.287",
+    "count": 2
+  },
+  {
+    "scope": "Problems/16-Case-Studies/010-Engine-Block-Vibration-2/P",
+    "destination": "subsection.289",
+    "count": 1
+  },
+  {
+    "scope": "Problems/16-Case-Studies/010-Engine-Block-Vibration-2/S",
+    "destination": "figure.1047",
+    "count": 1
+  },
+  {
+    "scope": "Problems/16-Case-Studies/010-Engine-Block-Vibration-2/S",
+    "destination": "figure.1048",
+    "count": 1
+  },
+  {
+    "scope": "Problems/16-Case-Studies/010-Engine-Block-Vibration-2/S",
+    "destination": "subsection.289",
+    "count": 3
+  },
+  {
+    "scope": "Problems/16-Case-Studies/011-Engine-Block-Vibration-3/P",
+    "destination": "subsection.289",
+    "count": 1
+  },
+  {
+    "scope": "Problems/16-Case-Studies/011-Engine-Block-Vibration-3/S",
+    "destination": "subsection.289",
+    "count": 1
+  },
+  {
+    "scope": "Problems/16-Case-Studies/012-Plate-On-Springs-1/P",
+    "destination": "figure.293",
+    "count": 1
+  },
+  {
+    "scope": "Problems/16-Case-Studies/013-Plate-On-Springs-2/S",
+    "destination": "subsection.292",
+    "count": 2
+  },
+  {
+    "scope": "Problems/16-Case-Studies/018-Hydraulic-Elevator/S",
+    "destination": "figure.1064",
+    "count": 1
+  },
+  {
+    "scope": "Problems/16-Case-Studies/018-Hydraulic-Elevator/S",
+    "destination": "figure.1065",
+    "count": 1
+  },
+  {
+    "scope": "Problems/16-Case-Studies/018-Hydraulic-Elevator/S",
+    "destination": "figure.1066",
+    "count": 1
+  },
+  {
+    "scope": "Problems/16-Case-Studies/020-Servo-Frequency-Compensation/P",
+    "destination": "subsection.305",
+    "count": 1
+  },
+  {
+    "scope": "Problems/16-Case-Studies/021-Servo-Torque-Disturbance/P",
+    "destination": "subsection.305",
+    "count": 1
+  },
+  {
+    "scope": "Problems/16-Case-Studies/021-Servo-Torque-Disturbance/P",
+    "destination": "subsection.307",
+    "count": 1
+  },
+  {
+    "scope": "Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/P",
+    "destination": "figure.312",
+    "count": 1
+  },
+  {
+    "scope": "Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/S",
+    "destination": "figure.1072",
+    "count": 2
+  },
+  {
+    "scope": "Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/S",
+    "destination": "figure.1073",
+    "count": 1
+  },
+  {
+    "scope": "Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/S",
+    "destination": "figure.1074",
+    "count": 1
+  },
+  {
+    "scope": "Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/S",
+    "destination": "figure.1075",
+    "count": 1
+  },
+  {
+    "scope": "Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/S",
+    "destination": "figure.1076",
+    "count": 1
+  },
+  {
+    "scope": "Problems/16-Case-Studies/023-Plate-On-Springs-Damped-2/P",
+    "destination": "subsection.311",
+    "count": 1
+  },
+  {
+    "scope": "Problems/16-Case-Studies/023-Plate-On-Springs-Damped-2/S",
+    "destination": "figure.1078",
+    "count": 1
+  },
+  {
+    "scope": "Problems/16-Case-Studies/023-Plate-On-Springs-Damped-2/S",
+    "destination": "figure.1079",
+    "count": 1
+  },
+  {
+    "scope": "Problems/16-Case-Studies/023-Plate-On-Springs-Damped-2/S",
+    "destination": "figure.1080",
+    "count": 1
+  },
+  {
+    "scope": "Problems/16-Case-Studies/023-Plate-On-Springs-Damped-2/S",
+    "destination": "subsection.311",
+    "count": 2
+  },
+  {
+    "scope": "Problems/16-Case-Studies/024-Plate-On-Springs-Damped-3/P",
+    "destination": "subsection.311",
+    "count": 2
+  },
+  {
+    "scope": "Problems/16-Case-Studies/024-Plate-On-Springs-Damped-3/P",
+    "destination": "subsection.321",
+    "count": 1
+  },
+  {
+    "scope": "Problems/16-Case-Studies/024-Plate-On-Springs-Damped-3/S",
+    "destination": "figure.1082",
+    "count": 2
+  },
+  {
+    "scope": "Problems/16-Case-Studies/024-Plate-On-Springs-Damped-3/S",
+    "destination": "subsection.311",
+    "count": 3
+  },
+  {
+    "scope": "Problems/16-Case-Studies/025-Plate-On-Springs-Damped-4/P",
+    "destination": "figure.324",
+    "count": 1
+  },
+  {
+    "scope": "Problems/16-Case-Studies/025-Plate-On-Springs-Damped-4/P",
+    "destination": "subsection.311",
+    "count": 1
+  },
+  {
+    "scope": "Problems/16-Case-Studies/026-Plate-On-Springs-Damped-5/P",
+    "destination": "subsection.311",
+    "count": 1
+  },
+  {
+    "scope": "Problems/16-Case-Studies/027-Plate-On-Springs-Damped-6/P",
+    "destination": "subsection.311",
+    "count": 1
+  },
+  {
+    "scope": "Problems/16-Case-Studies/028-Shipping-Crate-1/P",
+    "destination": "figure.328",
+    "count": 1
+  },
+  {
+    "scope": "Problems/16-Case-Studies/029-Shipping-Crate-2/P",
+    "destination": "subsection.327",
+    "count": 1
+  },
+  {
+    "scope": "Problems/16-Case-Studies/029-Shipping-Crate-2/S",
+    "destination": "figure.1093",
+    "count": 1
+  },
+  {
+    "scope": "Problems/17-Quiz-Problems/001-Block-Diagrams/P",
+    "destination": "figure.332",
+    "count": 1
+  },
+  {
+    "scope": "Problems/17-Quiz-Problems/001-Block-Diagrams/P",
+    "destination": "figure.333",
+    "count": 1
+  },
+  {
+    "scope": "Problems/17-Quiz-Problems/002-Complex-Translation/P",
+    "destination": "figure.335",
+    "count": 1
+  },
+  {
+    "scope": "Problems/17-Quiz-Problems/003-Cylinder-Step/P",
+    "destination": "figure.337",
+    "count": 1
+  },
+  {
+    "scope": "Problems/17-Quiz-Problems/004-JKC-Frequency-Response/P",
+    "destination": "figure.340",
+    "count": 1
+  },
+  {
+    "scope": "Problems/17-Quiz-Problems/004-JKC-Frequency-Response/P",
+    "destination": "figure.341",
+    "count": 1
+  },
+  {
+    "scope": "Problems/17-Quiz-Problems/006-Op-Amp-Analysis/S",
+    "destination": "figure.1101",
+    "count": 1
+  },
+  {
+    "scope": "Problems/17-Quiz-Problems/006-Op-Amp-Analysis/S",
+    "destination": "figure.1102",
+    "count": 1
+  },
+  {
+    "scope": "Problems/17-Quiz-Problems/007-RLC-Circuit-Analysis/S",
+    "destination": "figure.1105",
+    "count": 1
+  },
+  {
+    "scope": "Problems/17-Quiz-Problems/010-Spring-Damper-Dynamics/P",
+    "destination": "figure.354",
+    "count": 1
+  },
+  {
+    "scope": "Problems/17-Quiz-Problems/023-Submersible-Hoist-System/P",
+    "destination": "figure.383",
+    "count": 1
+  },
+  {
+    "scope": "Problems/17-Quiz-Problems/023-Submersible-Hoist-System/P",
+    "destination": "figure.384",
+    "count": 1
+  },
+  {
+    "scope": "Problems/17-Quiz-Problems/025-Vaccine-cooler/P",
+    "destination": "figure.388",
+    "count": 1
+  },
+  {
+    "scope": "Problems/17-Quiz-Problems/027-Linear-Mech-Pos-Source/P",
+    "destination": "figure.394",
+    "count": 1
+  },
+  {
+    "scope": "Problems/17-Quiz-Problems/028-Nonlinear-Fluid-Response/P",
+    "destination": "figure.396",
+    "count": 1
+  },
+  {
+    "scope": "Problems/17-Quiz-Problems/029-Thermal-Power-Chip-Analysis/P",
+    "destination": "figure.399",
+    "count": 1
+  },
+  {
+    "scope": "Problems/19-Recitation-Problems/001-R1/P",
+    "destination": "figure.422",
+    "count": 1
+  },
+  {
+    "scope": "Problems/19-Recitation-Problems/003-R3/P",
+    "destination": "figure.426",
+    "count": 1
+  },
+  {
+    "scope": "Problems/19-Recitation-Problems/004-R4/P",
+    "destination": "figure.428",
+    "count": 1
+  },
+  {
+    "scope": "Problems/19-Recitation-Problems/005-R5/S",
+    "destination": "figure.1159",
+    "count": 1
+  },
+  {
+    "scope": "Problems/19-Recitation-Problems/007-R7/P",
+    "destination": "figure.434",
+    "count": 1
+  },
+  {
+    "scope": "Problems/19-Recitation-Problems/008-R8/P",
+    "destination": "figure.436",
+    "count": 1
+  },
+  {
+    "scope": "Problems/19-Recitation-Problems/009-R9/P",
+    "destination": "figure.438",
+    "count": 1
+  },
+  {
+    "scope": "Problems/20-Recitation-Quizzes/001-R1Q/P",
+    "destination": "figure.449",
+    "count": 1
+  },
+  {
+    "scope": "Problems/20-Recitation-Quizzes/004-R4Q/P",
+    "destination": "figure.455",
+    "count": 1
+  },
+  {
+    "scope": "Problems/20-Recitation-Quizzes/005-R5Q/P",
+    "destination": "figure.457",
+    "count": 1
+  },
+  {
+    "scope": "Problems/20-Recitation-Quizzes/007-R7Q/P",
+    "destination": "figure.461",
+    "count": 1
+  }
+]

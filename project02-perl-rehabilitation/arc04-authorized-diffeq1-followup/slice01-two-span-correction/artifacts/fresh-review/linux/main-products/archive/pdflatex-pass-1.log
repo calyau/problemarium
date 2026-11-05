@@ -1,0 +1,3973 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian) (preloaded format=pdflatex)
+entering extended mode
+(./Archive.tex
+LaTeX2e <2024-11-01> patch level 2
+L3 programming layer <2025-01-18>
+(/usr/share/texlive/texmf-dist/tex/latex/base/report.cls
+Document Class: report 2024/06/29 v1.4n Standard LaTeX document class
+(/usr/share/texlive/texmf-dist/tex/latex/base/size11.clo))
+(/usr/share/texlive/texmf-dist/tex/latex/base/inputenc.sty
+(/usr/share/texlive/texmf-dist/tex/latex/base/cp1252.def))
+(/usr/share/texlive/texmf-dist/tex/latex/geometry/geometry.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/ifvtex.sty
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/iftex.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphics.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/trig.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-def/pdftex.def)))
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amssymb.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/tools/verbatim.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/float/float.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amstext.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsgen.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsopn.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hyperref.sty
+(/usr/share/texlive/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+(/usr/share/texlive/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+(/usr/share/texlive/texmf-dist/tex/generic/infwarerr/infwarerr.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/hycolor/hycolor.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/nameref.sty
+(/usr/share/texlive/texmf-dist/tex/latex/refcount/refcount.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
+(/usr/share/texlive/texmf-dist/tex/latex/kvoptions/kvoptions.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/stringenc/stringenc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/pd1enc.def)
+(/usr/share/texlive/texmf-dist/tex/generic/intcalc/intcalc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/puenc.def)
+(/usr/share/texlive/texmf-dist/tex/latex/url/url.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/bitset/bitset.sty
+(/usr/share/texlive/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/base/atbegshi-ltx.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hpdftex.def
+(/usr/share/texlive/texmf-dist/tex/latex/base/atveryend-ltx.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+(/usr/share/texlive/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def)
+No file Archive.aux.
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+(/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+) (/usr/share/texlive/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+
+Package epstopdf Warning: Shell escape feature is not enabled.
+
+(/usr/share/texlive/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg))
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/color.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+[1{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}]
+No file Archive.toc.
+
+[2]
+Chapter .
+
+[3] (../Problems/01-1st-Order-Systems/001-First-Order/First-Order.tex
+
+LaTeX Warning: Reference `pm:Problems/01-1st-Order-Systems/001-First-Order/P:fi
+g:Amp-Time ../Problems/01-1st-Order-Systems/001-First-Order/Prob' on page 4 und
+efined on input line 3.
+
+)
+[4 <../Problems/01-1st-Order-Systems/001-First-Order/Amp-Time.pdf>]
+(../Problems/01-1st-Order-Systems/002-Rise-Settle/Rise-Settle.tex)
+[5]
+(../Problems/01-1st-Order-Systems/003-First-order-system-response/First-order-s
+ystem-response.tex)
+[6]
+(../Problems/02-2nd-Order-Systems/001-Second-order-system-response/Second-order
+-system-response.tex)
+[7] (../Problems/02-2nd-Order-Systems/002-Second-Order/Second-Order.tex
+
+LaTeX Warning: Reference `pm:Problems/02-2nd-Order-Systems/002-Second-Order/P:f
+ig:Settling ../Problems/02-2nd-Order-Systems/002-Second-Order/Prob' on page 8 u
+ndefined on input line 3.
+
+
+[8 <../Problems/02-2nd-Order-Systems/002-Second-Order/Settling.pdf> <../Problem
+s/02-2nd-Order-Systems/002-Second-Order/Zoomed.pdf>])
+[9]
+(../Problems/02-2nd-Order-Systems/003-Second-Order-Derivation/Second-Order-Deri
+vation.tex)
+[10]
+(../Problems/02-2nd-Order-Systems/004-Second-Order-Derivation-2/Second-Order-De
+rivation-2.tex
+
+LaTeX Warning: Reference `prob:id:Problems/02-2nd-Order-Systems/003-Second-Orde
+r-Derivation/P' on page 11 undefined on input line 3.
+
+)
+[11]
+(../Problems/03-Higher-Order-Systems/001-structure-higher/structure-higher.tex
+
+Package amsmath Warning: Foreign command \over;
+(amsmath)                \frac or \genfrac should be used instead
+(amsmath)                 on input line 6.
+
+)
+[12]
+(../Problems/03-Higher-Order-Systems/002-structure-higher/structure-higher.tex
+Underfull \hbox (badness 10000) in paragraph at lines 9--11
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 16--17
+
+)
+[13] (../Problems/04-Mechanical-Systems/001-Balloon/Balloon.tex
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/001-Balloon/P:fig:b
+alloonfig ../Problems/04-Mechanical-Systems/001-Balloon/Prob' on page 14 undefi
+ned on input line 3.
+
+)
+[14 <../Problems/04-Mechanical-Systems/001-Balloon/BalloonFig.pdf>]
+(../Problems/04-Mechanical-Systems/002-Bungee-Jumper/Bungee-Jumper.tex
+Underfull \hbox (badness 10000) in paragraph at lines 8--9
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 16--17
+
+)
+[15] (../Problems/04-Mechanical-Systems/003-Elevator-Model/Elevator-Model.tex
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/003-Elevator-Model/
+P:fig:Elevator-ModelFig ../Problems/04-Mechanical-Systems/003-Elevator-Model/Pr
+ob' on page 16 undefined on input line 7.
+
+)
+Underfull \hbox (badness 10000) in paragraph at lines 7--1099
+
+
+[16 <../Problems/04-Mechanical-Systems/003-Elevator-Model/Elevator-ModelFig.pdf
+>]
+(../Problems/04-Mechanical-Systems/004-Hoisting-for-Engineers/Hoisting-for-Engi
+neers.tex
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/004-Hoisting-for-En
+gineers/P:fig:hoist ../Problems/04-Mechanical-Systems/004-Hoisting-for-Engineer
+s/Prob' on page 17 undefined on input line 4.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 4--10
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 11--16
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 17--24
+
+
+[17 <../Problems/04-Mechanical-Systems/004-Hoisting-for-Engineers/hoist.pdf>])
+[18] (../Problems/04-Mechanical-Systems/005-Blocked-Springs/Blocked-Springs.tex
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/005-Blocked-Springs
+/P:fig:Blocked-SpringsFig ../Problems/04-Mechanical-Systems/005-Blocked-Springs
+/Prob' on page 19 undefined on input line 3.
+
+)
+[19 <../Problems/04-Mechanical-Systems/005-Blocked-Springs/Blocked-SpringsFig.p
+df>]
+[20]
+(../Problems/04-Mechanical-Systems/006-Engine-Vibration/Engine-Vibration.tex
+Underfull \hbox (badness 10000) in paragraph at lines 7--8
+
+)
+[21] (../Problems/04-Mechanical-Systems/007-Garage-Door/Garage-Door.tex
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/007-Garage-Door/P:f
+ig:Garage-DoorFig ../Problems/04-Mechanical-Systems/007-Garage-Door/Prob' on pa
+ge 22 undefined on input line 10.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 10--11
+
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/007-Garage-Door/P:f
+ig:Garage-DoorFig2 ../Problems/04-Mechanical-Systems/007-Garage-Door/Prob' on p
+age 22 undefined on input line 17.
+
+
+[22 <../Problems/04-Mechanical-Systems/007-Garage-Door/Garage-DoorFig.pdf> <../
+Problems/04-Mechanical-Systems/007-Garage-Door/Garage-DoorFig2.pdf>])
+[23] (../Problems/04-Mechanical-Systems/008-Rotating-Damped/Rotating-Damped.tex
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/008-Rotating-Damped
+/P:fig:Rotating-DampedFig ../Problems/04-Mechanical-Systems/008-Rotating-Damped
+/Prob' on page 24 undefined on input line 3.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 16--17
+
+)
+[24 <../Problems/04-Mechanical-Systems/008-Rotating-Damped/Rotating-DampedFig.p
+df>]
+(../Problems/04-Mechanical-Systems/009-Car-Suspension-1/Car-Suspension-1.tex
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/009-Car-Suspension-
+1/P:fig:Car-Suspension ../Problems/04-Mechanical-Systems/009-Car-Suspension-1/P
+rob' on page 25 undefined on input line 3.
+
+)
+[25 <../Problems/04-Mechanical-Systems/009-Car-Suspension-1/Car-Suspension.pdf>
+] (../Problems/04-Mechanical-Systems/010-disk-drive/disk-drive.tex
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/010-disk-drive/P:fi
+g:disk_drive ../Problems/04-Mechanical-Systems/010-disk-drive/Prob' on page 26 
+undefined on input line 7.
+
+)
+[26 <../Problems/04-Mechanical-Systems/010-disk-drive/disk_drive.pdf>]
+[27] (../Problems/04-Mechanical-Systems/011-Crashworthiness/Crashworthiness.tex
+)
+[28 <../Problems/04-Mechanical-Systems/011-Crashworthiness/CrashworthinessFig.p
+df>]
+[29]
+(../Problems/04-Mechanical-Systems/012-Nonlinear-Rotational-System/Nonlinear-Ro
+tational-System.tex
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/012-Nonlinear-Rotat
+ional-System/P:fig:nonlinear_rot ../Problems/04-Mechanical-Systems/012-Nonlinea
+r-Rotational-System/Prob' on page 30 undefined on input line 3.
+
+)
+[30 <../Problems/04-Mechanical-Systems/012-Nonlinear-Rotational-System/nonlinea
+r_rot.pdf>]
+(../Problems/04-Mechanical-Systems/013-developing-diffeq/developing-diffeq.tex
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/013-developing-diff
+eq/P:fig:ddefig ../Problems/04-Mechanical-Systems/013-developing-diffeq/Prob' o
+n page 31 undefined on input line 3.
+
+)
+[31 <../Problems/04-Mechanical-Systems/013-developing-diffeq/ddefig.pdf>]
+(../Problems/04-Mechanical-Systems/014-MK-Freq-Response/MK-Freq-Response.tex)
+[32 <../Problems/04-Mechanical-Systems/014-MK-Freq-Response/mksys.pdf>]
+(../Problems/04-Mechanical-Systems/015-Modeling/Modeling.tex
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/015-Modeling/P:fig:
+spring-mass-damper ../Problems/04-Mechanical-Systems/015-Modeling/Prob' on page
+ 33 undefined on input line 3.
+
+)
+[33 <../Problems/04-Mechanical-Systems/015-Modeling/spring-mass-damper.pdf>]
+(../Problems/04-Mechanical-Systems/016-Small-Motion/Small-Motion.tex
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/016-Small-Motion/P:
+fig:springmasslink ../Problems/04-Mechanical-Systems/016-Small-Motion/Prob' on 
+page 34 undefined on input line 3.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3--4
+
+)
+[34 <../Problems/04-Mechanical-Systems/016-Small-Motion/springmasslink.pdf>]
+(../Problems/04-Mechanical-Systems/017-MKB-Freq-Response/MKB-Freq-Response.tex)
+
+[35 <../Problems/04-Mechanical-Systems/017-MKB-Freq-Response/mkbsys.pdf>]
+(../Problems/04-Mechanical-Systems/018-MKB2-Freq-Response/MKB2-Freq-Response.te
+x
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/018-MKB2-Freq-Respo
+nse/P:fig:mkb2sys ../Problems/04-Mechanical-Systems/018-MKB2-Freq-Response/Prob
+' on page 36 undefined on input line 3.
+
+)
+[36 <../Problems/04-Mechanical-Systems/018-MKB2-Freq-Response/mkb2sys.pdf>]
+(../Problems/04-Mechanical-Systems/019-Propeller-Shaft-Vibration/Propeller-Shaf
+t-Vibration.tex)
+[37] (../Problems/04-Mechanical-Systems/020-safe-packaging/safe-packaging.tex
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/020-safe-packaging/
+P:fig:packaging ../Problems/04-Mechanical-Systems/020-safe-packaging/Prob' on p
+age 38 undefined on input line 3.
+
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/020-safe-packaging/
+P:fig:packaging ../Problems/04-Mechanical-Systems/020-safe-packaging/Prob' on p
+age 38 undefined on input line 7.
+
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/020-safe-packaging/
+P:fig:packaging ../Problems/04-Mechanical-Systems/020-safe-packaging/Prob' on p
+age 38 undefined on input line 7.
+
+)
+[38 <../Problems/04-Mechanical-Systems/020-safe-packaging/packaging.pdf>]
+(../Problems/04-Mechanical-Systems/021-Sliding-Damped/Sliding-Damped.tex
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/021-Sliding-Damped/
+P:fig:sliding-dampedfig ../Problems/04-Mechanical-Systems/021-Sliding-Damped/Pr
+ob' on page 39 undefined on input line 3.
+
+)
+[39 <../Problems/04-Mechanical-Systems/021-Sliding-Damped/Sliding-DampedFig.pdf
+>] (../Problems/04-Mechanical-Systems/022-Toy-Flywheel/Toy-Flywheel.tex
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/022-Toy-Flywheel/P:
+fig:figp2 ../Problems/04-Mechanical-Systems/022-Toy-Flywheel/Prob' on page 40 u
+ndefined on input line 3.
+
+)
+[40 <../Problems/04-Mechanical-Systems/022-Toy-Flywheel/figp2.pdf>]
+(../Problems/04-Mechanical-Systems/023-Truck-Shocks/Truck-Shocks.tex)
+[41]
+(../Problems/04-Mechanical-Systems/024-Car-Suspension-2/Car-Suspension-2.tex
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/024-Car-Suspension-
+2/P:fig:Car-Suspension ../Problems/04-Mechanical-Systems/024-Car-Suspension-2/P
+rob' on page 42 undefined on input line 3.
+
+)
+[42 <../Problems/04-Mechanical-Systems/024-Car-Suspension-2/Car-Suspension.pdf>
+] (../Problems/04-Mechanical-Systems/025-Kid-Skid/Kid-Skid.tex
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/025-Kid-Skid/P:fig:
+kidskid ../Problems/04-Mechanical-Systems/025-Kid-Skid/Prob' on page 43 undefin
+ed on input line 6.
+
+)
+[43 <../Problems/04-Mechanical-Systems/025-Kid-Skid/kidskid.pdf>]
+(../Problems/04-Mechanical-Systems/026-Rolling-Machine/Rolling-Machine.tex
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/026-Rolling-Machine
+/P:fig:rollerstep ../Problems/04-Mechanical-Systems/026-Rolling-Machine/Prob' o
+n page 44 undefined on input line 13.
+
+)
+[44 <../Problems/04-Mechanical-Systems/026-Rolling-Machine/rollingmachine.pdf> 
+<../Problems/04-Mechanical-Systems/026-Rolling-Machine/rollerstep.pdf>]
+(../Problems/04-Mechanical-Systems/027-Sunday-Bike-Ride/Sunday-Bike-Ride.tex
+Underfull \hbox (badness 10000) in paragraph at lines 3--10
+
+)
+[45]
+(../Problems/04-Mechanical-Systems/028-massspringdampers-1/massspringdampers-1.
+tex
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/028-massspringdampe
+rs-1/P:fig:msdfig1 ../Problems/04-Mechanical-Systems/028-massspringdampers-1/Pr
+ob' on page 46 undefined on input line 5.
+
+
+[46 <../Problems/04-Mechanical-Systems/028-massspringdampers-1/msdfig1.pdf>])
+[47]
+(../Problems/04-Mechanical-Systems/029-massspringdampers-2/massspringdampers-2.
+tex
+
+LaTeX Warning: Reference `prob:id:Problems/04-Mechanical-Systems/028-massspring
+dampers-1/P' on page 48 undefined on input line 5.
+
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/029-massspringdampe
+rs-2/P:fig:msdfig1 ../Problems/04-Mechanical-Systems/029-massspringdampers-2/Pr
+ob' on page 48 undefined on input line 5.
+
+)
+[48 <../Problems/04-Mechanical-Systems/029-massspringdampers-2/msdfig1.pdf>]
+(../Problems/04-Mechanical-Systems/030-Wind-Induced-Building-Vibrations/Wind-In
+duced-Building-Vibrations.tex
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/030-Wind-Induced-Bu
+ilding-Vibrations/P:fig:windinput ../Problems/04-Mechanical-Systems/030-Wind-In
+duced-Building-Vibrations/Prob' on page 49 undefined on input line 7.
+
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/030-Wind-Induced-Bu
+ilding-Vibrations/P:fig:buildingsway ../Problems/04-Mechanical-Systems/030-Wind
+-Induced-Building-Vibrations/Prob' on page 49 undefined on input line 8.
+
+)
+[49 <../Problems/04-Mechanical-Systems/030-Wind-Induced-Building-Vibrations/win
+dinput.pdf>]
+[50 <../Problems/04-Mechanical-Systems/030-Wind-Induced-Building-Vibrations/bui
+ldingsway.pdf>]
+(../Problems/05-Electrical-Systems/001-Camera-Flash/Camera-Flash.tex)
+[51] (../Problems/05-Electrical-Systems/002-battery/battery.tex
+
+LaTeX Warning: Reference `pm:Problems/05-Electrical-Systems/002-battery/P:fig:A
+ABatt2 ../Problems/05-Electrical-Systems/002-battery/Prob' on page 52 undefined
+ on input line 5.
+
+
+LaTeX Warning: Reference `pm:Problems/05-Electrical-Systems/002-battery/P:fig:B
+attschem2 ../Problems/05-Electrical-Systems/002-battery/Prob' on page 52 undefi
+ned on input line 16.
+
+
+[52 <../Problems/05-Electrical-Systems/002-battery/AABatt2.pdf>]
+
+LaTeX Warning: Reference `pm:Problems/05-Electrical-Systems/002-battery/P:fig:B
+attcirc ../Problems/05-Electrical-Systems/002-battery/Prob' on page 53 undefine
+d on input line 26.
+
+
+LaTeX Warning: Reference `pm:Problems/05-Electrical-Systems/002-battery/P:fig:C
+ap2 ../Problems/05-Electrical-Systems/002-battery/Prob' on page 53 undefined on
+ input line 50.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 49--55
+
+
+[53 <../Problems/05-Electrical-Systems/002-battery/Battschem2.pdf> <../Problems
+/05-Electrical-Systems/002-battery/Battcirc.pdf>]
+
+LaTeX Warning: Reference `pm:Problems/05-Electrical-Systems/002-battery/P:fig:e
+leccapschem ../Problems/05-Electrical-Systems/002-battery/Prob' on page 54 unde
+fined on input line 71.
+
+
+LaTeX Warning: Reference `pm:Problems/05-Electrical-Systems/002-battery/P:fig:e
+leccapcirc ../Problems/05-Electrical-Systems/002-battery/Prob' on page 54 undef
+ined on input line 82.
+
+
+[54 <../Problems/05-Electrical-Systems/002-battery/Cap2.pdf> <../Problems/05-El
+ectrical-Systems/002-battery/eleccapschem.pdf>])
+[55 <../Problems/05-Electrical-Systems/002-battery/eleccapcirc.pdf>]
+(../Problems/05-Electrical-Systems/003-Loaded-Motor/Loaded-Motor.tex
+Underfull \hbox (badness 10000) in paragraph at lines 3--4
+
+
+LaTeX Warning: Reference `pm:Problems/05-Electrical-Systems/003-Loaded-Motor/P:
+fig:motorload ../Problems/05-Electrical-Systems/003-Loaded-Motor/Prob' on page 
+56 undefined on input line 7.
+
+)
+[56 <../Problems/05-Electrical-Systems/003-Loaded-Motor/motorload.pdf>]
+(../Problems/06-Fluid-Systems/001-Rotational-Fluid-System/Rotational-Fluid-Syst
+em.tex
+
+LaTeX Warning: Reference `pm:Problems/06-Fluid-Systems/001-Rotational-Fluid-Sys
+tem/P:fig:figp1 ../Problems/06-Fluid-Systems/001-Rotational-Fluid-System/Prob' 
+on page 57 undefined on input line 8.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 7--9
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 10--16
+
+)
+[57 <../Problems/06-Fluid-Systems/001-Rotational-Fluid-System/figp1.pdf>]
+(../Problems/06-Fluid-Systems/002-fluid-leak/fluid-leak.tex
+
+LaTeX Warning: Reference `pm:Problems/06-Fluid-Systems/002-fluid-leak/P:fig:flu
+idfig1 ../Problems/06-Fluid-Systems/002-fluid-leak/Prob' on page 58 undefined o
+n input line 5.
+
+)
+[58 <../Problems/06-Fluid-Systems/002-fluid-leak/fluidfig1.pdf>]
+(../Problems/06-Fluid-Systems/003-shower/shower.tex
+Underfull \hbox (badness 10000) in paragraph at lines 7--8
+
+
+[59 <../Problems/06-Fluid-Systems/003-shower/showerfig.pdf> <../Problems/06-Flu
+id-Systems/003-shower/showerstep.pdf>])
+[60] (../Problems/07-Thermal-Systems/001-thermal-block/thermal-block.tex)
+[61 <../Problems/07-Thermal-Systems/001-thermal-block/thermalprob.pdf>]
+(../Problems/07-Thermal-Systems/002-thermalblock1/thermalblock1.tex
+
+LaTeX Warning: Reference `pm:Problems/07-Thermal-Systems/002-thermalblock1/P:fi
+g:thermalblockfig ../Problems/07-Thermal-Systems/002-thermalblock1/Prob' on pag
+e 62 undefined on input line 3.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 6--7
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 8--9
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 10--11
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 12--13
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 14--15
+
+
+[62 <../Problems/07-Thermal-Systems/002-thermalblock1/thermalblockfig.pdf>])
+[63] (../Problems/07-Thermal-Systems/003-thermalblock2/thermalblock2.tex
+
+LaTeX Warning: Reference `prob:id:Problems/07-Thermal-Systems/002-thermalblock1
+/P' on page 64 undefined on input line 3.
+
+
+LaTeX Warning: Reference `prob:id:Problems/07-Thermal-Systems/002-thermalblock1
+/P' on page 64 undefined on input line 3.
+
+
+LaTeX Warning: Reference `pm:Problems/07-Thermal-Systems/003-thermalblock2/P:fi
+g:tb2fig1 ../Problems/07-Thermal-Systems/003-thermalblock2/Prob' on page 64 und
+efined on input line 3.
+
+
+LaTeX Warning: Reference `prob:id:Problems/07-Thermal-Systems/002-thermalblock1
+/P' on page 64 undefined on input line 8.
+
+)
+[64 <../Problems/07-Thermal-Systems/003-thermalblock2/tb2fig1.pdf>]
+(../Problems/07-Thermal-Systems/004-transistor/transistor.tex
+
+LaTeX Warning: Reference `pm:Problems/07-Thermal-Systems/004-transistor/P:fig:t
+ransfig ../Problems/07-Thermal-Systems/004-transistor/Prob' on page 65 undefine
+d on input line 3.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3--4
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 7--8
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 9--10
+
+
+[65 <../Problems/07-Thermal-Systems/004-transistor/transfig.pdf>])
+[66] (../Problems/08-Circuits/001-RC-Transfer-Function/RC-Transfer-Function.tex
+
+LaTeX Warning: Reference `pm:Problems/08-Circuits/001-RC-Transfer-Function/P:fi
+g:circuit1 ../Problems/08-Circuits/001-RC-Transfer-Function/Prob' on page 67 un
+defined on input line 3.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3--4
+
+)
+[67 <../Problems/08-Circuits/001-RC-Transfer-Function/Circuit1.pdf>]
+(../Problems/08-Circuits/002-RLC-Transfer-Function/RLC-Transfer-Function.tex
+
+LaTeX Warning: Reference `pm:Problems/08-Circuits/002-RLC-Transfer-Function/P:f
+ig:circuit2 ../Problems/08-Circuits/002-RLC-Transfer-Function/Prob' on page 68 
+undefined on input line 3.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3--4
+
+)
+[68 <../Problems/08-Circuits/002-RLC-Transfer-Function/Circuit2.pdf>]
+(../Problems/08-Circuits/003-Bandpass-Filter/Bandpass-Filter.tex
+
+LaTeX Warning: Reference `pm:Problems/08-Circuits/003-Bandpass-Filter/P:fig:ban
+dpassfilter ../Problems/08-Circuits/003-Bandpass-Filter/Prob' on page 69 undefi
+ned on input line 3.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3--4
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 7--8
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 9--10
+
+
+[69 <../Problems/08-Circuits/003-Bandpass-Filter/bandpassfilter.pdf>])
+[70]
+(../Problems/08-Circuits/004-LC-Circuit-Differential-Equations/LC-Circuit-Diffe
+rential-Equations.tex
+
+LaTeX Warning: Reference `pm:Problems/08-Circuits/004-LC-Circuit-Differential-E
+quations/P:fig:lccircuit ../Problems/08-Circuits/004-LC-Circuit-Differential-Eq
+uations/Prob' on page 71 undefined on input line 3.
+
+)
+[71 <../Problems/08-Circuits/004-LC-Circuit-Differential-Equations/lccircuit.pd
+f, page is rotated 270 degrees>]
+(../Problems/08-Circuits/005-equivalent-impedance/equivalent-impedance.tex
+
+LaTeX Warning: Reference `pm:Problems/08-Circuits/005-equivalent-impedance/P:fi
+g:equivimp ../Problems/08-Circuits/005-equivalent-impedance/Prob' on page 72 un
+defined on input line 3.
+
+)
+[72 <../Problems/08-Circuits/005-equivalent-impedance/equivimp.pdf>]
+(../Problems/08-Circuits/006-Circuit-Response/Circuit-Response.tex
+[73 <../Problems/08-Circuits/006-Circuit-Response/circuit1.pdf> <../Problems/08
+-Circuits/006-Circuit-Response/circuit2.pdf> <../Problems/08-Circuits/006-Circu
+it-Response/circuit3.pdf> <../Problems/08-Circuits/006-Circuit-Response/circuit
+4.pdf>])
+[74] (../Problems/08-Circuits/007-LRC-Circuit-1/LRC-Circuit-1.tex
+Underfull \hbox (badness 10000) in paragraph at lines 2--3
+
+)
+[75 <../Problems/08-Circuits/007-LRC-Circuit-1/circuit5.pdf>]
+(../Problems/08-Circuits/008-LRC-Circuit-2/LRC-Circuit-2.tex
+Underfull \hbox (badness 10000) in paragraph at lines 2--3
+
+)
+[76 <../Problems/08-Circuits/008-LRC-Circuit-2/circuit5.pdf>]
+(../Problems/08-Circuits/009-circuitstep/circuitstep.tex
+[77 <../Problems/08-Circuits/009-circuitstep/circuitfig1.pdf> <../Problems/08-C
+ircuits/009-circuitstep/indstep.pdf>])
+[78] (../Problems/09-Op-Amps/001-Opamp-Arithmetic/Opamp-Arithmetic.tex)
+[79] (../Problems/09-Op-Amps/002-Inverting-Op-Amp/Inverting-Op-Amp.tex
+
+LaTeX Warning: Reference `pm:Problems/09-Op-Amps/002-Inverting-Op-Amp/P:fig:opa
+mp ../Problems/09-Op-Amps/002-Inverting-Op-Amp/Prob' on page 80 undefined on in
+put line 3.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3--4
+
+)
+[80 <../Problems/09-Op-Amps/002-Inverting-Op-Amp/opamp.pdf>]
+(../Problems/09-Op-Amps/003-Opamp-Transfer-Function/Opamp-Transfer-Function.tex
+)
+[81] (../Problems/09-Op-Amps/004-Op-Amp-Diff-1/op-amp-diff-1.tex
+
+LaTeX Warning: Reference `pm:Problems/09-Op-Amps/004-Op-Amp-Diff-1/P:fig:opamp1
+ ../Problems/09-Op-Amps/004-Op-Amp-Diff-1/Prob' on page 82 undefined on input l
+ine 3.
+
+)
+[82 <../Problems/09-Op-Amps/004-Op-Amp-Diff-1/opamp1.pdf>]
+(../Problems/09-Op-Amps/005-Op-Amp-PI/op-amp-pi.tex
+
+LaTeX Warning: Reference `pm:Problems/09-Op-Amps/005-Op-Amp-PI/P:fig:opamp2 ../
+Problems/09-Op-Amps/005-Op-Amp-PI/Prob' on page 83 undefined on input line 2.
+
+)
+[83 <../Problems/09-Op-Amps/005-Op-Amp-PI/opamp2.pdf>]
+(../Problems/09-Op-Amps/006-Op-Amp-Circuit-Design-1/op-amp-circuit-design-1.tex
+)
+[84] (../Problems/09-Op-Amps/007-Op-Amp-Block/Op-Amp-Block.tex
+
+LaTeX Warning: Reference `pm:Problems/09-Op-Amps/007-Op-Amp-Block/P:fig:opamp .
+./Problems/09-Op-Amps/007-Op-Amp-Block/Prob' on page 85 undefined on input line
+ 3.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3--5
+
+)
+[85 <../Problems/09-Op-Amps/007-Op-Amp-Block/opamp.pdf>]
+(../Problems/09-Op-Amps/008-Op-Amp-Circuit-Design-2/op-amp-circuit-design-2.tex
+)
+[86] (../Problems/09-Op-Amps/009-Op-Amp-Diff-2/op-amp-diff-2.tex
+
+LaTeX Warning: Reference `pm:Problems/09-Op-Amps/009-Op-Amp-Diff-2/P:fig:opamp1
+ ../Problems/09-Op-Amps/009-Op-Amp-Diff-2/Prob' on page 87 undefined on input l
+ine 3.
+
+
+LaTeX Warning: Reference `prob:id:Problems/09-Op-Amps/004-Op-Amp-Diff-1/P' on p
+age 87 undefined on input line 3.
+
+
+LaTeX Warning: Reference `pm:Problems/09-Op-Amps/009-Op-Amp-Diff-2/P:fig:opamp1
+ ../Problems/09-Op-Amps/009-Op-Amp-Diff-2/Prob' on page 87 undefined on input l
+ine 8.
+
+
+LaTeX Warning: Reference `prob:id:Problems/09-Op-Amps/004-Op-Amp-Diff-1/P' on p
+age 87 undefined on input line 11.
+
+)
+[87 <../Problems/09-Op-Amps/009-Op-Amp-Diff-2/opamp1.pdf>]
+(../Problems/09-Op-Amps/010-RC-OpAmp/RC-Opamp.tex
+
+LaTeX Warning: Reference `pm:Problems/09-Op-Amps/010-RC-OpAmp/P:fig:bodemag ../
+Problems/09-Op-Amps/010-RC-OpAmp/Prob' on page 88 undefined on input line 8.
+
+)
+[88 <../Problems/09-Op-Amps/010-RC-OpAmp/RCopamp.pdf> <../Problems/09-Op-Amps/0
+10-RC-OpAmp/bodemag.pdf>]
+(../Problems/10-Differential-Equations/001-diff-eq-1/diff-eq-1.tex)
+[89] (../Problems/10-Differential-Equations/002-diff-eq-2/diff-eq-2.tex)
+[90] (../Problems/10-Differential-Equations/003-diff-eq-3/diff-eq-3.tex)
+[91]
+(../Problems/10-Differential-Equations/004-euler-theorem-1/euler-theorem-1.tex)
+
+[92]
+(../Problems/10-Differential-Equations/005-euler-theorem-2/euler-theorem-2.tex
+
+LaTeX Warning: Reference `prob:id:Problems/10-Differential-Equations/004-euler-
+theorem-1/P' on page 93 undefined on input line 10.
+
+
+LaTeX Warning: Reference `prob:id:Problems/10-Differential-Equations/004-euler-
+theorem-1/P' on page 93 undefined on input line 10.
+
+)
+[93] (../Problems/10-Differential-Equations/006-Force-Step/Force-Step.tex
+Underfull \hbox (badness 10000) in paragraph at lines 3--4
+
+)
+[94] (../Problems/10-Differential-Equations/007-Input-Output/Input-Output.tex
+
+LaTeX Warning: Reference `pm:Problems/10-Differential-Equations/007-Input-Outpu
+t/P:fred' on page 95 undefined on input line 9.
+
+)
+[95] (../Problems/10-Differential-Equations/008-zir/zir.tex
+
+LaTeX Warning: Reference `pm:Problems/10-Differential-Equations/008-zir/P:fig:z
+irfig ../Problems/10-Differential-Equations/008-zir/Prob' on page 96 undefined 
+on input line 3.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 9--10
+
+)
+[96 <../Problems/10-Differential-Equations/008-zir/zirfig.pdf>]
+(../Problems/10-Differential-Equations/009-zsr1/zsr1.tex
+
+LaTeX Warning: Reference `pm:Problems/10-Differential-Equations/009-zsr1/P:fig:
+zsrfig ../Problems/10-Differential-Equations/009-zsr1/Prob' on page 97 undefine
+d on input line 3.
+
+)
+Underfull \hbox (badness 10000) in paragraph at lines 9--1475
+
+
+[97 <../Problems/10-Differential-Equations/009-zsr1/zsrfig.pdf>]
+(../Problems/10-Differential-Equations/010-zsr-2/zsr-2.tex
+
+LaTeX Warning: Reference `prob:id:Problems/10-Differential-Equations/009-zsr1/P
+' on page 98 undefined on input line 2.
+
+
+LaTeX Warning: Reference `prob:id:Problems/10-Differential-Equations/009-zsr1/P
+' on page 98 undefined on input line 10.
+
+)
+[98]
+(../Problems/10-Differential-Equations/011-Nonlinear-String-System/Nonlinear-St
+ring-System.tex
+
+LaTeX Warning: Reference `pm:Problems/10-Differential-Equations/011-Nonlinear-S
+tring-System/P:fig:nonlinear_string ../Problems/10-Differential-Equations/011-N
+onlinear-String-System/Prob' on page 99 undefined on input line 3.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 11--12
+
+)
+[99 <../Problems/10-Differential-Equations/011-Nonlinear-String-System/nonlinea
+r_string.pdf>]
+(../Problems/10-Differential-Equations/012-homogenous/homogenous.tex
+
+LaTeX Warning: Reference `pm:Problems/10-Differential-Equations/012-homogenous/
+P:fig:assembly ../Problems/10-Differential-Equations/012-homogenous/Prob' on pa
+ge 100 undefined on input line 3.
+
+
+LaTeX Warning: Reference `pm:Problems/10-Differential-Equations/012-homogenous/
+P:fig:lumped ../Problems/10-Differential-Equations/012-homogenous/Prob' on page
+ 100 undefined on input line 3.
+
+
+[100 <../Problems/10-Differential-Equations/012-homogenous/assembly.pdf> <../Pr
+oblems/10-Differential-Equations/012-homogenous/lumped.pdf>])
+[101]
+(../Problems/11-Frequency-Response/001-Circuit-Bode-Plots/Circuit-Bode-Plots.te
+x
+
+LaTeX Warning: Reference `pm:Problems/11-Frequency-Response/001-Circuit-Bode-Pl
+ots/P:fig:Circuits ../Problems/11-Frequency-Response/001-Circuit-Bode-Plots/Pro
+b' on page 102 undefined on input line 3.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 8--10
+
+)
+[102 <../Problems/11-Frequency-Response/001-Circuit-Bode-Plots/Circuits.pdf>]
+(../Problems/11-Frequency-Response/002-Sketch-Bode-Plots/Sketch-Bode-Plots.tex)
+
+[103]
+(../Problems/11-Frequency-Response/003-LC-Frequency-Response/LC-Frequency-Respo
+nse.tex)
+[104 <../Problems/11-Frequency-Response/003-LC-Frequency-Response/LC.pdf>]
+(../Problems/11-Frequency-Response/004-LRC-Frequency-Response/LRC-Frequency-Res
+ponse.tex)
+[105 <../Problems/11-Frequency-Response/004-LRC-Frequency-Response/LRC.pdf>]
+(../Problems/11-Frequency-Response/005-Pole-Zero-Plots/Pole-Zero-Plots.tex
+
+LaTeX Warning: Reference `pm:Problems/11-Frequency-Response/005-Pole-Zero-Plots
+/P:fig:PZplots ../Problems/11-Frequency-Response/005-Pole-Zero-Plots/Prob' on p
+age 106 undefined on input line 3.
+
+)
+[106 <../Problems/11-Frequency-Response/005-Pole-Zero-Plots/PZplots.pdf>]
+(../Problems/12-Signals,-Transforms,-and-Transfer-Functions/001-First-Order-Zer
+os/First-Order-Zeros.tex
+Overfull \hbox (6.39667pt too wide) in paragraph at lines 7--8
+\OT1/cmr/m/n/10.95 0\OML/cmm/m/it/10.95 :\OT1/cmr/m/n/10.95 1$ sec,and sketch t
+he step re-sponse for each the fol-low-ing val-ues: $\OML/cmm/m/it/10.95 a \OT1
+/cmr/m/n/10.95 = 0\OML/cmm/m/it/10.95 :\OT1/cmr/m/n/10.95 05\OML/cmm/m/it/10.95
+ ; \OT1/cmr/m/n/10.95 0\OML/cmm/m/it/10.95 :\OT1/cmr/m/n/10.95 09\OML/cmm/m/it/
+10.95 ; \OT1/cmr/m/n/10.95 0\OML/cmm/m/it/10.95 :\OT1/cmr/m/n/10.95 11\OML/cmm/
+m/it/10.95 ; \OT1/cmr/m/n/10.95 1\OML/cmm/m/it/10.95 ; \OMS/cmsy/m/n/10.95 ^^@\
+OT1/cmr/m/n/10.95 1\OML/cmm/m/it/10.95 ; \OMS/cmsy/m/n/10.95 ^^@\OML/cmm/m/it/1
+0.95 :\OT1/cmr/m/n/10.95 1$.
+)
+[107]
+(../Problems/12-Signals,-Transforms,-and-Transfer-Functions/002-Laplace/Laplace
+.tex)
+[108]
+(../Problems/12-Signals,-Transforms,-and-Transfer-Functions/003-Step-Zero/Step-
+Zero.tex)
+[109]
+(../Problems/12-Signals,-Transforms,-and-Transfer-Functions/004-laplace-to-time
+/laplace-to-time.tex)
+[110]
+(../Problems/12-Signals,-Transforms,-and-Transfer-Functions/005-time-to-laplace
+/time-to-laplace.tex)
+[111]
+(../Problems/12-Signals,-Transforms,-and-Transfer-Functions/006-laplace-transfo
+rm/laplace-transform.tex)
+[112]
+(../Problems/12-Signals,-Transforms,-and-Transfer-Functions/007-signal-in-time-
+and-frequency-domain/signal-in-time-and-frequency-domain.tex)
+[113]
+(../Problems/12-Signals,-Transforms,-and-Transfer-Functions/008-transfer-functi
+on-and-time-constants/transfer-function-and-time-constants.tex
+
+LaTeX Warning: Reference `pm:Problems/12-Signals,-Transforms,-and-Transfer-Func
+tions/008-transfer-function-and-time-constants/P:fig:transfunccircuit ../Proble
+ms/12-Signals,-Transforms,-and-Transfer-Functions/008-transfer-function-and-tim
+e-constants/Prob' on page 114 undefined on input line 3.
+
+)
+[114 <../Problems/12-Signals,-Transforms,-and-Transfer-Functions/008-transfer-f
+unction-and-time-constants/transfunccircuit.pdf, page is rotated 270 degrees>]
+(../Problems/12-Signals,-Transforms,-and-Transfer-Functions/009-Fourier-Series-
+Inputs/Fourier-Series-Inputs.tex
+Underfull \hbox (badness 10000) in paragraph at lines 25--30
+
+
+LaTeX Warning: Reference `pm:Problems/12-Signals,-Transforms,-and-Transfer-Func
+tions/009-Fourier-Series-Inputs/P:fig:triwave ../Problems/12-Signals,-Transform
+s,-and-Transfer-Functions/009-Fourier-Series-Inputs/Prob' on page 115 undefined
+ on input line 30.
+
+)
+[115]
+[116 <../Problems/12-Signals,-Transforms,-and-Transfer-Functions/009-Fourier-Se
+ries-Inputs/triwave.pdf>]
+(../Problems/12-Signals,-Transforms,-and-Transfer-Functions/010-spring-mass-sys
+tem/spring-mass-system.tex
+
+LaTeX Warning: Reference `pm:Problems/12-Signals,-Transforms,-and-Transfer-Func
+tions/010-spring-mass-system/P:fig:fig1 ../Problems/12-Signals,-Transforms,-and
+-Transfer-Functions/010-spring-mass-system/Prob' on page 117 undefined on input
+ line 3.
+
+
+LaTeX Warning: Reference `pm:Problems/12-Signals,-Transforms,-and-Transfer-Func
+tions/010-spring-mass-system/P:fig:fig2 ../Problems/12-Signals,-Transforms,-and
+-Transfer-Functions/010-spring-mass-system/Prob' on page 117 undefined on input
+ line 3.
+
+)
+[117 <../Problems/12-Signals,-Transforms,-and-Transfer-Functions/010-spring-mas
+s-system/fig1.pdf> <../Problems/12-Signals,-Transforms,-and-Transfer-Functions/
+010-spring-mass-system/fig2.pdf>]
+(../Problems/12-Signals,-Transforms,-and-Transfer-Functions/011-Transfer-Functi
+on/Transfer-Function.tex)
+[118] (../Problems/13-Controls/001-Rooftop-Antenna/Rooftop-Antenna.tex
+
+LaTeX Warning: Reference `pm:Problems/13-Controls/001-Rooftop-Antenna/P:fig:ant
+enna ../Problems/13-Controls/001-Rooftop-Antenna/Prob' on page 119 undefined on
+ input line 4.
+
+
+LaTeX Warning: Reference `pm:Problems/13-Controls/001-Rooftop-Antenna/P:fig:ant
+enna ../Problems/13-Controls/001-Rooftop-Antenna/Prob' on page 119 undefined on
+ input line 4.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3--5
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 8--9
+
+
+[119 <../Problems/13-Controls/001-Rooftop-Antenna/antenna.pdf>])
+[120] (../Problems/13-Controls/002-Lead-Controller/Lead-Controller.tex
+
+LaTeX Warning: Reference `pm:Problems/13-Controls/002-Lead-Controller/P:fig:pos
+looplab ../Problems/13-Controls/002-Lead-Controller/Prob' on page 121 undefined
+ on input line 16.
+
+)
+[121 <../Problems/13-Controls/002-Lead-Controller/poslooplab.pdf>]
+(../Problems/13-Controls/003-Third-Order/Third-Order.tex
+
+LaTeX Warning: Reference `prob:id:Problems/14-Motors-and-Transformers/001-Locke
+d-Load/P' on page 122 undefined on input line 3.
+
+)
+[122] (../Problems/13-Controls/004-Error-Constants/Error-Constants.tex)
+[123 <../Problems/13-Controls/004-Error-Constants/error.pdf>]
+(../Problems/13-Controls/005-System-Type/System-Type.tex)
+[124 <../Problems/13-Controls/005-System-Type/systype.pdf>]
+(../Problems/13-Controls/006-Unity-Feedback/Unity-Feedback.tex
+
+LaTeX Warning: Reference `pm:Problems/13-Controls/006-Unity-Feedback/P:fig:unit
+yblock ../Problems/13-Controls/006-Unity-Feedback/Prob' on page 125 undefined o
+n input line 3.
+
+)
+[125 <../Problems/13-Controls/006-Unity-Feedback/unityblock.pdf>]
+(../Problems/13-Controls/007-P-and-PI/P-and-PI.tex
+Underfull \hbox (badness 10000) in paragraph at lines 16--18
+
+)
+[126] (../Problems/14-Motors-and-Transformers/001-Locked-Load/Locked-Load.tex
+
+LaTeX Warning: Reference `pm:Problems/14-Motors-and-Transformers/001-Locked-Loa
+d/P:fig:Locked-LoadFig ../Problems/14-Motors-and-Transformers/001-Locked-Load/P
+rob' on page 127 undefined on input line 3.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 8--8
+
+
+[127 <../Problems/14-Motors-and-Transformers/001-Locked-Load/Locked-LoadFig.pdf
+>])
+[128]
+(../Problems/14-Motors-and-Transformers/002-Motoring-with-a-Capacitor/Motoring-
+with-a-Capacitor.tex
+
+LaTeX Warning: Reference `pm:Problems/14-Motors-and-Transformers/002-Motoring-w
+ith-a-Capacitor/P:fig:motor ../Problems/14-Motors-and-Transformers/002-Motoring
+-with-a-Capacitor/Prob' on page 129 undefined on input line 3.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3--7
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 8--12
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 13--16
+
+)
+[129 <../Problems/14-Motors-and-Transformers/002-Motoring-with-a-Capacitor/moto
+r.pdf>]
+(../Problems/14-Motors-and-Transformers/003-Stage-Leadscrew/Stage-Leadscrew.tex
+
+LaTeX Warning: Reference `pm:Problems/14-Motors-and-Transformers/003-Stage-Lead
+screw/P:fig:Leadscrew ../Problems/14-Motors-and-Transformers/003-Stage-Leadscre
+w/Prob' on page 130 undefined on input line 3.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3--4
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 5--10
+
+)
+[130 <../Problems/14-Motors-and-Transformers/003-Stage-Leadscrew/Leadscrew.pdf>
+]
+(../Problems/14-Motors-and-Transformers/004-mass-and-pulley/mass-and-pulley.tex
+)
+[131 <../Problems/14-Motors-and-Transformers/004-mass-and-pulley/fig1.pdf>]
+(../Problems/14-Motors-and-Transformers/005-DC-Motors/DC-Motors.tex
+
+LaTeX Warning: Reference `pm:Problems/14-Motors-and-Transformers/005-DC-Motors/
+P:fig:dcmotor2 ../Problems/14-Motors-and-Transformers/005-DC-Motors/Prob' on pa
+ge 132 undefined on input line 15.
+
+)
+[132 <../Problems/14-Motors-and-Transformers/005-DC-Motors/dcmotor1.pdf> <../Pr
+oblems/14-Motors-and-Transformers/005-DC-Motors/dcmotor2.pdf>]
+(../Problems/14-Motors-and-Transformers/006-Gear-Train/Gear-Train.tex)
+[133 <../Problems/14-Motors-and-Transformers/006-Gear-Train/geartrain1.pdf>]
+(../Problems/14-Motors-and-Transformers/007-Non-Ideal-Transformer/Non-Ideal-Tra
+nsformer.tex)
+[134 <../Problems/14-Motors-and-Transformers/007-Non-Ideal-Transformer/transfig
+1.pdf>]
+(../Problems/14-Motors-and-Transformers/008-equivalent-mass-and-inertia2/equiva
+lent-mass-and-inertia2.tex
+
+LaTeX Warning: Reference `pm:Problems/14-Motors-and-Transformers/008-equivalent
+-mass-and-inertia2/P:fig:cantileveredmass ../Problems/14-Motors-and-Transformer
+s/008-equivalent-mass-and-inertia2/Prob' on page 135 undefined on input line 4.
+
+
+
+LaTeX Warning: Reference `pm:Problems/14-Motors-and-Transformers/008-equivalent
+-mass-and-inertia2/P:fig:cart ../Problems/14-Motors-and-Transformers/008-equiva
+lent-mass-and-inertia2/Prob' on page 135 undefined on input line 6.
+
+
+LaTeX Warning: Reference `pm:Problems/14-Motors-and-Transformers/008-equivalent
+-mass-and-inertia2/P:fig:pulleysys ../Problems/14-Motors-and-Transformers/008-e
+quivalent-mass-and-inertia2/Prob' on page 135 undefined on input line 8.
+
+)
+[135 <../Problems/14-Motors-and-Transformers/008-equivalent-mass-and-inertia2/c
+antileveredmass.pdf> <../Problems/14-Motors-and-Transformers/008-equivalent-mas
+s-and-inertia2/cart.pdf> <../Problems/14-Motors-and-Transformers/008-equivalent
+-mass-and-inertia2/pulleysys.pdf>]
+(../Problems/14-Motors-and-Transformers/009-inertiagear/inertiagear.tex
+
+LaTeX Warning: Reference `pm:Problems/14-Motors-and-Transformers/009-inertiagea
+r/P:fig:gearinertia ../Problems/14-Motors-and-Transformers/009-inertiagear/Prob
+' on page 136 undefined on input line 3.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3--4
+
+
+LaTeX Warning: Reference `pm:Problems/14-Motors-and-Transformers/009-inertiagea
+r/P:fig:gearinertia ../Problems/14-Motors-and-Transformers/009-inertiagear/Prob
+' on page 136 undefined on input line 7.
+
+)
+[136 <../Problems/14-Motors-and-Transformers/009-inertiagear/gearinertia.pdf>]
+(../Problems/14-Motors-and-Transformers/010-motordrivenload/motordrivenload.tex
+
+LaTeX Warning: Reference `pm:Problems/14-Motors-and-Transformers/010-motordrive
+nload/P:fig:motorload ../Problems/14-Motors-and-Transformers/010-motordrivenloa
+d/Prob' on page 137 undefined on input line 2.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 2--3
+
+)
+[137 <../Problems/14-Motors-and-Transformers/010-motordrivenload/motorload.pdf>
+] (../Problems/15-MATLAB-and-Simulink/001-Spirograph/Spirograph.tex
+Underfull \hbox (badness 10000) in paragraph at lines 3--4
+
+)
+[138]
+(../Problems/15-MATLAB-and-Simulink/002-Matlab-Plotting/Matlab-Plotting.tex)
+[139]
+(../Problems/15-MATLAB-and-Simulink/003-Simulink-Introduction/Simulink-Introduc
+tion.tex)
+[140 <../Problems/15-MATLAB-and-Simulink/003-Simulink-Introduction/sim_intro.pd
+f>]
+[141 <../Problems/15-MATLAB-and-Simulink/003-Simulink-Introduction/sim_intro2.p
+df>] (../Problems/15-MATLAB-and-Simulink/004-Wackygraph/Wackygraph.tex)
+[142] (../Problems/16-Case-Studies/001-CD-Player-1/CD-Player-1.tex)
+[143] (../Problems/16-Case-Studies/002-CD-Player-2/CD-Player-2.tex
+
+LaTeX Warning: Reference `prob:id:Problems/16-Case-Studies/001-CD-Player-1/P' o
+n page 144 undefined on input line 3.
+
+(/usr/share/texlive/texmf-dist/tex/latex/base/omscmr.fd)
+Underfull \hbox (badness 10000) in paragraph at lines 3--3
+
+)
+[144] (../Problems/16-Case-Studies/003-CD-Player-3/CD-Player-3.tex
+Underfull \hbox (badness 10000) in paragraph at lines 3--3
+
+)
+[145] (../Problems/16-Case-Studies/004-Pinewood-Derby-1/Pinewood-Derby-1.tex
+
+LaTeX Warning: Reference `pm:Problems/16-Case-Studies/004-Pinewood-Derby-1/P:fi
+g:pinewood-derbyfig ../Problems/16-Case-Studies/004-Pinewood-Derby-1/Prob' on p
+age 146 undefined on input line 5.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 5--5
+
+)
+[146 <../Problems/16-Case-Studies/004-Pinewood-Derby-1/Pinewood-DerbyFig.pdf>]
+(../Problems/16-Case-Studies/005-Pinewood-Derby-2/Pinewood-Derby-2.tex
+
+LaTeX Warning: Reference `prob:id:Problems/16-Case-Studies/004-Pinewood-Derby-1
+/P' on page 147 undefined on input line 5.
+
+)
+Underfull \hbox (badness 10000) in paragraph at lines 5--1726
+
+
+[147] (../Problems/16-Case-Studies/006-Pinewood-Derby-3/Pinewood-Derby-3.tex
+
+LaTeX Warning: Reference `prob:id:Problems/16-Case-Studies/005-Pinewood-Derby-2
+/P' on page 148 undefined on input line 5.
+
+
+LaTeX Warning: Reference `prob:id:Problems/16-Case-Studies/005-Pinewood-Derby-2
+/P' on page 148 undefined on input line 8.
+
+
+LaTeX Warning: Reference `prob:id:Problems/16-Case-Studies/005-Pinewood-Derby-2
+/P' on page 148 undefined on input line 9.
+
+)
+[148]
+[149] (../Problems/16-Case-Studies/007-Pinewood-Derby-4/Pinewood-Derby-4.tex
+
+LaTeX Warning: Reference `prob:id:Problems/16-Case-Studies/004-Pinewood-Derby-1
+/P' on page 150 undefined on input line 4.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 4--4
+
+)
+[150] (../Problems/16-Case-Studies/008-Pinewood-Derby-5/Pinewood-Derby-5.tex
+
+LaTeX Warning: Reference `prob:id:Problems/16-Case-Studies/007-Pinewood-Derby-4
+/P' on page 151 undefined on input line 5.
+
+)
+[151]
+(../Problems/16-Case-Studies/009-Engine-Block-Vibration-1/Engine-Block-Vibratio
+n-1.tex
+Underfull \hbox (badness 10000) in paragraph at lines 3--3
+
+)
+Underfull \hbox (badness 10000) in paragraph at lines 3--1748
+
+
+[152]
+(../Problems/16-Case-Studies/010-Engine-Block-Vibration-2/Engine-Block-Vibratio
+n-2.tex
+
+LaTeX Warning: Reference `prob:id:Problems/16-Case-Studies/009-Engine-Block-Vib
+ration-1/P' on page 153 undefined on input line 3.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3--3
+
+)
+Underfull \hbox (badness 10000) in paragraph at lines 3--1753
+
+
+[153]
+(../Problems/16-Case-Studies/011-Engine-Block-Vibration-3/Engine-Block-Vibratio
+n-3.tex
+
+LaTeX Warning: Reference `prob:id:Problems/16-Case-Studies/009-Engine-Block-Vib
+ration-1/P' on page 154 undefined on input line 3.
+
+)
+Underfull \hbox (badness 10000) in paragraph at lines 3--1759
+
+
+[154]
+(../Problems/16-Case-Studies/012-Plate-On-Springs-1/Plate-On-Springs-1.tex
+
+LaTeX Warning: Reference `pm:Problems/16-Case-Studies/012-Plate-On-Springs-1/P:
+fig:Plate-On-SpringsFig ../Problems/16-Case-Studies/012-Plate-On-Springs-1/Prob
+' on page 155 undefined on input line 6.
+
+)
+Underfull \hbox (badness 10000) in paragraph at lines 6--1763
+
+
+[155 <../Problems/16-Case-Studies/012-Plate-On-Springs-1/Plate-On-SpringsFig.pd
+f>] (../Problems/16-Case-Studies/013-Plate-On-Springs-2/Plate-On-Springs-2.tex)
+
+[156] (../Problems/16-Case-Studies/014-Mousetrap-1/Mousetrap-1.tex
+Underfull \hbox (badness 10000) in paragraph at lines 3--4
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 5--6
+
+
+[157])
+[158] (../Problems/16-Case-Studies/015-Mousetrap-2/Mousetrap-2.tex)
+[159] (../Problems/16-Case-Studies/016-Mousetrap-3/Mousetrap-3.tex)
+[160] (../Problems/16-Case-Studies/017-Mousetrap-4/Mousetrap-4.tex)
+[161]
+(../Problems/16-Case-Studies/018-Hydraulic-Elevator/Hydraulic-Elevator.tex)
+[162]
+(../Problems/16-Case-Studies/019-Servo-Position-Control/Servo-Position-Control.
+tex)
+[163 <../Problems/16-Case-Studies/019-Servo-Position-Control/servo.pdf>]
+(../Problems/16-Case-Studies/020-Servo-Frequency-Compensation/Servo-Frequency-C
+ompensation.tex
+
+LaTeX Warning: Reference `prob:id:Problems/16-Case-Studies/019-Servo-Position-C
+ontrol/P' on page 164 undefined on input line 3.
+
+)
+[164 <../Problems/16-Case-Studies/020-Servo-Frequency-Compensation/servo_freq.p
+df>]
+(../Problems/16-Case-Studies/021-Servo-Torque-Disturbance/Servo-Torque-Disturba
+nce.tex
+
+LaTeX Warning: Reference `prob:id:Problems/16-Case-Studies/019-Servo-Position-C
+ontrol/P' on page 165 undefined on input line 3.
+
+
+LaTeX Warning: Reference `prob:id:Problems/16-Case-Studies/020-Servo-Frequency-
+Compensation/P' on page 165 undefined on input line 3.
+
+)
+[165 <../Problems/16-Case-Studies/021-Servo-Torque-Disturbance/servo_4.pdf>]
+(../Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/Plate-On-Springs-Dam
+ped-1.tex
+
+LaTeX Warning: Reference `pm:Problems/16-Case-Studies/022-Plate-On-Springs-Damp
+ed-1/P:fig:Plate-On-Springs-DampedFig ../Problems/16-Case-Studies/022-Plate-On-
+Springs-Damped-1/Prob' on page 166 undefined on input line 5.
+
+
+[166 <../Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/Plate-On-Spring
+s-DampedFig.pdf>]
+[167 <../Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/Plate-On-Spring
+s-DampedFiga1.pdf> <../Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/P
+late-On-Springs-DampedFiga2.pdf>]
+[168 <../Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/Plate-On-Spring
+s-DampedFigb1.pdf>]
+Underfull \hbox (badness 10000) in paragraph at lines 20--21
+
+
+[169 <../Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/Plate-On-Spring
+s-DampedFigb2.pdf>])
+[170 <../Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/Plate-On-Spring
+s-DampedFigc.pdf>]
+(../Problems/16-Case-Studies/023-Plate-On-Springs-Damped-2/Plate-On-Springs-Dam
+ped-2.tex
+
+LaTeX Warning: Reference `prob:id:Problems/16-Case-Studies/022-Plate-On-Springs
+-Damped-1/P' on page 171 undefined on input line 3.
+
+)
+Underfull \hbox (badness 10000) in paragraph at lines 3--1816
+
+
+[171]
+(../Problems/16-Case-Studies/024-Plate-On-Springs-Damped-3/Plate-On-Springs-Dam
+ped-3.tex
+
+LaTeX Warning: Reference `prob:id:Problems/16-Case-Studies/022-Plate-On-Springs
+-Damped-1/P' on page 172 undefined on input line 3.
+
+
+LaTeX Warning: Reference `prob:id:Problems/16-Case-Studies/023-Plate-On-Springs
+-Damped-2/P' on page 172 undefined on input line 8.
+
+
+LaTeX Warning: Reference `prob:id:Problems/16-Case-Studies/022-Plate-On-Springs
+-Damped-1/P' on page 172 undefined on input line 8.
+
+)
+[172]
+(../Problems/16-Case-Studies/025-Plate-On-Springs-Damped-4/Plate-On-Springs-Dam
+ped-4.tex
+
+LaTeX Warning: Reference `prob:id:Problems/16-Case-Studies/022-Plate-On-Springs
+-Damped-1/P' on page 173 undefined on input line 3.
+
+
+LaTeX Warning: Reference `pm:Problems/16-Case-Studies/025-Plate-On-Springs-Damp
+ed-4/P:fig:Plate-On-Springs-Damped-4Fig ../Problems/16-Case-Studies/025-Plate-O
+n-Springs-Damped-4/Prob' on page 173 undefined on input line 3.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3--4
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 12--13
+
+)
+[173 <../Problems/16-Case-Studies/025-Plate-On-Springs-Damped-4/Plate-On-Spring
+s-Damped-4Fig.pdf>]
+(../Problems/16-Case-Studies/026-Plate-On-Springs-Damped-5/Plate-On-Springs-Dam
+ped-5.tex
+
+LaTeX Warning: Reference `prob:id:Problems/16-Case-Studies/022-Plate-On-Springs
+-Damped-1/P' on page 174 undefined on input line 3.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 7--8
+
+)
+[174]
+(../Problems/16-Case-Studies/027-Plate-On-Springs-Damped-6/Plate-On-Springs-Dam
+ped-6.tex
+
+LaTeX Warning: Reference `prob:id:Problems/16-Case-Studies/022-Plate-On-Springs
+-Damped-1/P' on page 175 undefined on input line 3.
+
+)
+[175] (../Problems/16-Case-Studies/028-Shipping-Crate-1/Shipping-Crate-1.tex
+
+LaTeX Warning: Reference `pm:Problems/16-Case-Studies/028-Shipping-Crate-1/P:fi
+g:shipping-cratefig ../Problems/16-Case-Studies/028-Shipping-Crate-1/Prob' on p
+age 176 undefined on input line 3.
+
+)
+[176 <../Problems/16-Case-Studies/028-Shipping-Crate-1/Shipping-CrateFig.pdf>]
+(../Problems/16-Case-Studies/029-Shipping-Crate-2/Shipping-Crate-2.tex
+
+LaTeX Warning: Reference `prob:id:Problems/16-Case-Studies/028-Shipping-Crate-1
+/P' on page 177 undefined on input line 3.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3--3
+
+)
+[177] (../Problems/17-Quiz-Problems/001-Block-Diagrams/Block-Diagrams.tex
+
+LaTeX Warning: Reference `pm:Problems/17-Quiz-Problems/001-Block-Diagrams/P:fig
+:block1 ../Problems/17-Quiz-Problems/001-Block-Diagrams/Prob' on page 178 undef
+ined on input line 3.
+
+
+LaTeX Warning: Reference `pm:Problems/17-Quiz-Problems/001-Block-Diagrams/P:fig
+:block2 ../Problems/17-Quiz-Problems/001-Block-Diagrams/Prob' on page 178 undef
+ined on input line 10.
+
+)
+[178 <../Problems/17-Quiz-Problems/001-Block-Diagrams/block1.pdf> <../Problems/
+17-Quiz-Problems/001-Block-Diagrams/block2.pdf>]
+(../Problems/17-Quiz-Problems/002-Complex-Translation/Complex-Translation.tex
+
+LaTeX Warning: Reference `pm:Problems/17-Quiz-Problems/002-Complex-Translation/
+P:fig:cart ../Problems/17-Quiz-Problems/002-Complex-Translation/Prob' on page 1
+79 undefined on input line 6.
+
+)
+[179 <../Problems/17-Quiz-Problems/002-Complex-Translation/cart.pdf>]
+(../Problems/17-Quiz-Problems/003-Cylinder-Step/Cylinder-Step.tex
+
+LaTeX Warning: Reference `pm:Problems/17-Quiz-Problems/003-Cylinder-Step/P:fig:
+model ../Problems/17-Quiz-Problems/003-Cylinder-Step/Prob' on page 180 undefine
+d on input line 8.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 8--14
+
+)
+[180 <../Problems/17-Quiz-Problems/003-Cylinder-Step/model.pdf> <../Problems/17
+-Quiz-Problems/003-Cylinder-Step/step.pdf>]
+(../Problems/17-Quiz-Problems/004-JKC-Frequency-Response/JKC-Frequency-Response
+.tex
+
+LaTeX Warning: Reference `pm:Problems/17-Quiz-Problems/004-JKC-Frequency-Respon
+se/P:fig:model ../Problems/17-Quiz-Problems/004-JKC-Frequency-Response/Prob' on
+ page 181 undefined on input line 8.
+
+
+LaTeX Warning: Reference `pm:Problems/17-Quiz-Problems/004-JKC-Frequency-Respon
+se/P:fig:bode ../Problems/17-Quiz-Problems/004-JKC-Frequency-Response/Prob' on 
+page 181 undefined on input line 9.
+
+)
+[181 <../Problems/17-Quiz-Problems/004-JKC-Frequency-Response/model.pdf> <../Pr
+oblems/17-Quiz-Problems/004-JKC-Frequency-Response/bode.pdf>]
+(../Problems/17-Quiz-Problems/005-Mass-Spring-Damper-Dynamics/Mass-Spring-Dampe
+r-Dynamics.tex
+Underfull \hbox (badness 10000) in paragraph at lines 6--7
+
+)
+[182 <../Problems/17-Quiz-Problems/005-Mass-Spring-Damper-Dynamics/sys.pdf>]
+(../Problems/17-Quiz-Problems/006-Op-Amp-Analysis/Op-Amp-Analysis.tex)
+[183 <../Problems/17-Quiz-Problems/006-Op-Amp-Analysis/opamp.pdf>]
+(../Problems/17-Quiz-Problems/007-RLC-Circuit-Analysis/RLC-Circuit-Analysis.tex
+)
+[184 <../Problems/17-Quiz-Problems/007-RLC-Circuit-Analysis/RLCfig1.pdf> <../Pr
+oblems/17-Quiz-Problems/007-RLC-Circuit-Analysis/RLCfig2.pdf>]
+(../Problems/17-Quiz-Problems/008-Sailing-For-Engineers/Sailing-for-engineers.t
+ex)
+[185 <../Problems/17-Quiz-Problems/008-Sailing-For-Engineers/boat.pdf>]
+(../Problems/17-Quiz-Problems/009-Second-Order-Step/second-order-step.tex)
+[186 <../Problems/17-Quiz-Problems/009-Second-Order-Step/stepfig.pdf>]
+(../Problems/17-Quiz-Problems/010-Spring-Damper-Dynamics/Spring-Damper-Dynamics
+.tex
+
+LaTeX Warning: Reference `pm:Problems/17-Quiz-Problems/010-Spring-Damper-Dynami
+cs/P:fig:sys ../Problems/17-Quiz-Problems/010-Spring-Damper-Dynamics/Prob' on p
+age 187 undefined on input line 6.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 6--7
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 19--21
+
+)
+[187 <../Problems/17-Quiz-Problems/010-Spring-Damper-Dynamics/sys.pdf>]
+(../Problems/17-Quiz-Problems/011-Blocks-for-op-amp-circuit/Blocks-for-op-amp-c
+ircuit.tex
+[188 <../Problems/17-Quiz-Problems/011-Blocks-for-op-amp-circuit/circuit.pdf>])
+
+[189 <../Problems/17-Quiz-Problems/011-Blocks-for-op-amp-circuit/block.pdf, pag
+e is rotated 270 degrees>]
+(../Problems/17-Quiz-Problems/012-Car-Fender-Protection/Car-Fender-Protection.t
+ex
+Underfull \hbox (badness 10000) in paragraph at lines 2--3
+
+)
+[190 <../Problems/17-Quiz-Problems/012-Car-Fender-Protection/barrier.pdf>]
+(../Problems/17-Quiz-Problems/013-Cu-Flywheel-with-Eddy-Current-Damper/Cu-Flywh
+eel-with-Eddy-Current-Damper.tex
+Underfull \hbox (badness 10000) in paragraph at lines 3--6
+
+)
+[191 <../Problems/17-Quiz-Problems/013-Cu-Flywheel-with-Eddy-Current-Damper/rot
+aryflywheel.pdf>]
+(../Problems/17-Quiz-Problems/014-Current-Driven-RC-Circuit/Current-Driven-RC-C
+ircuit.tex
+Underfull \hbox (badness 10000) in paragraph at lines 3--4
+
+)
+[192 <../Problems/17-Quiz-Problems/014-Current-Driven-RC-Circuit/parallelRC.pdf
+>]
+(../Problems/17-Quiz-Problems/015-Driven-Mass-Spring-System/Driven-Mass-Spring-
+System.tex
+Underfull \hbox (badness 10000) in paragraph at lines 2--4
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 8--11
+
+)
+[193 <../Problems/17-Quiz-Problems/015-Driven-Mass-Spring-System/Massandspring.
+pdf>]
+(../Problems/17-Quiz-Problems/016-Flywheel-Driven-by-Hanging-Mass/Flywheel-Driv
+en-by-Hanging-Mass.tex
+Underfull \hbox (badness 10000) in paragraph at lines 3--5
+
+)
+[194 <../Problems/17-Quiz-Problems/016-Flywheel-Driven-by-Hanging-Mass/pulleywe
+ight.pdf>]
+(../Problems/17-Quiz-Problems/017-Homogeneous-2nd-Order-DE/Homogeneous-2nd-Orde
+r-DE.tex)
+[195]
+(../Problems/17-Quiz-Problems/018-Match-Pole-Zero-with-Step/Match-Pole-Zero-wit
+h-Step.tex
+[196 <../Problems/17-Quiz-Problems/018-Match-Pole-Zero-with-Step/PZMAPFinal.pdf
+>])
+[197 <../Problems/17-Quiz-Problems/018-Match-Pole-Zero-with-Step/STEPFinal.pdf>
+]
+(../Problems/17-Quiz-Problems/019-Opamp-Block-Transfer-Functions/Opamp-Block-Tr
+ansfer-Functions.tex
+Underfull \hbox (badness 10000) in paragraph at lines 3--5
+
+)
+[198 <../Problems/17-Quiz-Problems/019-Opamp-Block-Transfer-Functions/opamploop
+.pdf>]
+[199 <../Problems/17-Quiz-Problems/019-Opamp-Block-Transfer-Functions/opampbloc
+k.pdf>]
+(../Problems/17-Quiz-Problems/020-Piston-with-2nd-Order-Translation/Piston-with
+-2nd-Order-Translation.tex)
+[200 <../Problems/17-Quiz-Problems/020-Piston-with-2nd-Order-Translation/Final_
+mr2.pdf>]
+(../Problems/17-Quiz-Problems/021-Pole-Zero-Bode-Matching/Pole-Zero-Bode-Matchi
+ng.tex)
+[201 <../Problems/17-Quiz-Problems/021-Pole-Zero-Bode-Matching/Pole-Zero-Bode-M
+atching.pdf>]
+[202 <../Problems/17-Quiz-Problems/021-Pole-Zero-Bode-Matching/Polezerobode2.pd
+f>]
+(../Problems/17-Quiz-Problems/022-Power-Semiconductor-Thermal-Problem/Power-Sem
+iconductor-Thermal-Problem.tex
+Underfull \hbox (badness 10000) in paragraph at lines 3--13
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3--13
+
+)
+[203 <../Problems/17-Quiz-Problems/022-Power-Semiconductor-Thermal-Problem/Powe
+rdevice.pdf>]
+(../Problems/17-Quiz-Problems/023-Submersible-Hoist-System/Submersible-Hoist-Sy
+stem.tex
+
+LaTeX Warning: Reference `pm:Problems/17-Quiz-Problems/023-Submersible-Hoist-Sy
+stem/P:fig:caphoist ../Problems/17-Quiz-Problems/023-Submersible-Hoist-System/P
+rob' on page 204 undefined on input line 4.
+
+
+LaTeX Warning: Reference `pm:Problems/17-Quiz-Problems/023-Submersible-Hoist-Sy
+stem/P:fig:bodeplothoist2 ../Problems/17-Quiz-Problems/023-Submersible-Hoist-Sy
+stem/Prob' on page 204 undefined on input line 23.
+
+)
+[204 <../Problems/17-Quiz-Problems/023-Submersible-Hoist-System/caphoist.pdf>]
+[205 <../Problems/17-Quiz-Problems/023-Submersible-Hoist-System/bodeplothoist2.
+pdf>]
+(../Problems/17-Quiz-Problems/024-Transfer-Function-from-Pole-Zero-Plot/Transfe
+r-Function-from-Pole-Zero-Plot.tex)
+[206 <../Problems/17-Quiz-Problems/024-Transfer-Function-from-Pole-Zero-Plot/qu
+iz3bode.pdf>]
+(../Problems/17-Quiz-Problems/025-Vaccine-cooler/Vaccine-Cooler.tex
+
+LaTeX Warning: Reference `pm:Problems/17-Quiz-Problems/025-Vaccine-cooler/P:fig
+:vaccinecooler ../Problems/17-Quiz-Problems/025-Vaccine-cooler/Prob' on page 20
+7 undefined on input line 6.
+
+)
+[207 <../Problems/17-Quiz-Problems/025-Vaccine-cooler/vaccinecooler.pdf>]
+[208 <../Problems/17-Quiz-Problems/025-Vaccine-cooler/controlplot.pdf>]
+(../Problems/17-Quiz-Problems/026-Voltage-Driven-RRC-Circuit/Voltage-Driven-RRC
+-Circuit.tex
+Underfull \hbox (badness 10000) in paragraph at lines 3--5
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 18--21
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 23--25
+
+)
+[209 <../Problems/17-Quiz-Problems/026-Voltage-Driven-RRC-Circuit/RandparallelR
+C.pdf> <../Problems/17-Quiz-Problems/026-Voltage-Driven-RRC-Circuit/waveform.pd
+f>]
+(../Problems/17-Quiz-Problems/027-Linear-Mech-Pos-Source/Linear-Mech-Pos-Source
+.tex
+
+LaTeX Warning: Reference `pm:Problems/17-Quiz-Problems/027-Linear-Mech-Pos-Sour
+ce/P:fig:mechsys ../Problems/17-Quiz-Problems/027-Linear-Mech-Pos-Source/Prob' 
+on page 210 undefined on input line 3.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3--4
+
+)
+[210 <../Problems/17-Quiz-Problems/027-Linear-Mech-Pos-Source/mechsys.pdf>]
+(../Problems/17-Quiz-Problems/028-Nonlinear-Fluid-Response/Nonlinear-Fluid-Resp
+onse.tex
+
+LaTeX Warning: Reference `pm:Problems/17-Quiz-Problems/028-Nonlinear-Fluid-Resp
+onse/P:fig:fluid ../Problems/17-Quiz-Problems/028-Nonlinear-Fluid-Response/Prob
+' on page 211 undefined on input line 3.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3--4
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 7--10
+
+
+[211 <../Problems/17-Quiz-Problems/028-Nonlinear-Fluid-Response/fluid.pdf, page
+ is rotated 180 degrees>])
+[212 <../Problems/17-Quiz-Problems/028-Nonlinear-Fluid-Response/height2.pdf>]
+(../Problems/17-Quiz-Problems/029-Thermal-Power-Chip-Analysis/Thermal-Power-Chi
+p-Analysis.tex
+
+LaTeX Warning: Reference `pm:Problems/17-Quiz-Problems/029-Thermal-Power-Chip-A
+nalysis/P:fig:chip ../Problems/17-Quiz-Problems/029-Thermal-Power-Chip-Analysis
+/Prob' on page 213 undefined on input line 4.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3--9
+
+)
+[213 <../Problems/17-Quiz-Problems/029-Thermal-Power-Chip-Analysis/chip.pdf>]
+(../Problems/17-Quiz-Problems/030-current-divider/current-divider.tex)
+[214 <../Problems/17-Quiz-Problems/030-current-divider/circuit2.pdf>]
+(../Problems/17-Quiz-Problems/031-current-voltage-network/current-voltage-netwo
+rk.tex)
+[215 <../Problems/17-Quiz-Problems/031-current-voltage-network/circuit1.pdf>]
+(../Problems/17-Quiz-Problems/032-motorwithdamper/motorwithdamper.tex
+Underfull \hbox (badness 10000) in paragraph at lines 3--10
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 14--15
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 16--19
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 20--23
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 24--25
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 26--30
+
+)
+[216 <../Problems/17-Quiz-Problems/032-motorwithdamper/torque_speed.pdf>]
+(../Problems/17-Quiz-Problems/033-patient-therapy/patient-therapy.tex
+Underfull \hbox (badness 10000) in paragraph at lines 3--7
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 10--16
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 17--21
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 22--24
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 25--27
+
+)
+[217 <../Problems/17-Quiz-Problems/033-patient-therapy/robot_arm.pdf>]
+(../Problems/17-Quiz-Problems/034-delay-transfer-function/delay-transfer-functi
+on.tex
+Underfull \hbox (badness 10000) in paragraph at lines 3--5
+
+)
+[218 <../Problems/17-Quiz-Problems/034-delay-transfer-function/delay.pdf>]
+(../Problems/17-Quiz-Problems/035-laplace-and-complex/laplace-and-complex.tex)
+[219]
+(../Problems/17-Quiz-Problems/036-mechanical-stiffness/mechanical-stiffness.tex
+
+Overfull \hbox (2.01228pt too wide) in paragraph at lines 20--26
+[]\OT1/cmr/m/n/10.95 Assume the sys-tem has a damp-ing ra-tio of $\OML/cmm/m/it
+/10.95 ^^P \OT1/cmr/m/n/10.95 = 0\OML/cmm/m/it/10.95 :\OT1/cmr/m/n/10.95 05$ an
+d a nat-u-ral fre-quency $\OML/cmm/m/it/10.95 ![] \OT1/cmr/m/n/10.95 = 100 [[]]
+$.
+)
+[220 <../Problems/17-Quiz-Problems/036-mechanical-stiffness/mech_sys.pdf> <../P
+roblems/17-Quiz-Problems/036-mechanical-stiffness/spec_sys.pdf>]
+(../Problems/18-Math-Techniques/001-complex-expression-reduction/complex-expres
+sion-reduction.tex)
+[221]
+(../Problems/18-Math-Techniques/002-Complex-Expressions/complex-expressions.tex
+
+Underfull \hbox (badness 10000) in paragraph at lines 4--5
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 6--7
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 7--8
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 8--9
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 9--10
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 11--12
+
+)
+[222]
+(../Problems/18-Math-Techniques/003-Matrix-Operation-Practice/Matrix-Operation-
+Practice.tex)
+[223] (../Problems/19-Recitation-Problems/001-R1/R1.tex
+
+LaTeX Warning: Reference `pm:Problems/19-Recitation-Problems/001-R1/P:fig:figR1
+ ../Problems/19-Recitation-Problems/001-R1/Prob' on page 224 undefined on input
+ line 5.
+
+)
+[224 <../Problems/19-Recitation-Problems/001-R1/figR1.pdf>]
+(../Problems/19-Recitation-Problems/002-R2/R2.tex)
+[225 <../Problems/19-Recitation-Problems/002-R2/figR2.pdf>]
+(../Problems/19-Recitation-Problems/003-R3/R3.tex
+
+LaTeX Warning: Reference `pm:Problems/19-Recitation-Problems/003-R3/P:fig:figR3
+ ../Problems/19-Recitation-Problems/003-R3/Prob' on page 226 undefined on input
+ line 3.
+
+)
+[226 <../Problems/19-Recitation-Problems/003-R3/figR3.pdf>]
+(../Problems/19-Recitation-Problems/004-R4/R4.tex
+Underfull \hbox (badness 10000) in paragraph at lines 3--4
+
+
+LaTeX Warning: Reference `pm:Problems/19-Recitation-Problems/004-R4/P:fig:figR4
+ ../Problems/19-Recitation-Problems/004-R4/Prob' on page 227 undefined on input
+ line 5.
+
+)
+[227 <../Problems/19-Recitation-Problems/004-R4/figR4.pdf>]
+(../Problems/19-Recitation-Problems/005-R5/R5.tex
+Underfull \hbox (badness 10000) in paragraph at lines 5--6
+
+
+[228 <../Problems/19-Recitation-Problems/005-R5/figR5.pdf>])
+[229] (../Problems/19-Recitation-Problems/006-R6/R6.tex)
+[230 <../Problems/19-Recitation-Problems/006-R6/figR6.pdf>]
+(../Problems/19-Recitation-Problems/007-R7/R7.tex
+
+LaTeX Warning: Reference `pm:Problems/19-Recitation-Problems/007-R7/P:fig:figR7
+ ../Problems/19-Recitation-Problems/007-R7/Prob' on page 231 undefined on input
+ line 4.
+
+)
+[231 <../Problems/19-Recitation-Problems/007-R7/figR7.pdf>]
+(../Problems/19-Recitation-Problems/008-R8/R8.tex
+
+LaTeX Warning: Reference `pm:Problems/19-Recitation-Problems/008-R8/P:fig:figR8
+ ../Problems/19-Recitation-Problems/008-R8/Prob' on page 232 undefined on input
+ line 4.
+
+)
+[232 <../Problems/19-Recitation-Problems/008-R8/figR8.pdf>]
+(../Problems/19-Recitation-Problems/009-R9/R9.tex
+
+LaTeX Warning: Reference `pm:Problems/19-Recitation-Problems/009-R9/P:fig:figR9
+ ../Problems/19-Recitation-Problems/009-R9/Prob' on page 233 undefined on input
+ line 4.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 4--5
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 6--7
+
+
+[233 <../Problems/19-Recitation-Problems/009-R9/figR9.pdf>])
+[234] (../Problems/19-Recitation-Problems/010-R10/R10.tex)
+[235] (../Problems/19-Recitation-Problems/011-R10A/R10A.tex)
+[236 <../Problems/19-Recitation-Problems/011-R10A/figR10A.pdf>]
+(../Problems/19-Recitation-Problems/012-R11/R11.tex)
+[237] (../Problems/19-Recitation-Problems/013-R12/R12.tex)
+[238 <../Problems/19-Recitation-Problems/013-R12/fig-R12.pdf>]
+(../Problems/19-Recitation-Problems/014-R13/R13.tex)
+[239 <../Problems/19-Recitation-Problems/014-R13/fig-R13.pdf>]
+(../Problems/20-Recitation-Quizzes/001-R1Q/R1Q.tex
+
+LaTeX Warning: Reference `pm:Problems/20-Recitation-Quizzes/001-R1Q/P:fig:figR1
+Q ../Problems/20-Recitation-Quizzes/001-R1Q/Prob' on page 240 undefined on inpu
+t line 6.
+
+)
+[240 <../Problems/20-Recitation-Quizzes/001-R1Q/figR1Q.pdf>]
+(../Problems/20-Recitation-Quizzes/002-R2Q/R2Q.tex)
+[241 <../Problems/20-Recitation-Quizzes/002-R2Q/figR2Q.pdf>]
+(../Problems/20-Recitation-Quizzes/003-R3Q/R3Q.tex)
+[242 <../Problems/20-Recitation-Quizzes/003-R3Q/figR3Q.pdf>]
+(../Problems/20-Recitation-Quizzes/004-R4Q/R4Q.tex
+
+LaTeX Warning: Reference `pm:Problems/20-Recitation-Quizzes/004-R4Q/P:fig:figR4
+Q ../Problems/20-Recitation-Quizzes/004-R4Q/Prob' on page 243 undefined on inpu
+t line 5.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 5--6
+
+)
+[243 <../Problems/20-Recitation-Quizzes/004-R4Q/figR4Q.pdf>]
+(../Problems/20-Recitation-Quizzes/005-R5Q/R5Q.tex
+
+LaTeX Warning: Reference `pm:Problems/20-Recitation-Quizzes/005-R5Q/P:fig:figR5
+Q ../Problems/20-Recitation-Quizzes/005-R5Q/Prob' on page 244 undefined on inpu
+t line 7.
+
+)
+[244 <../Problems/20-Recitation-Quizzes/005-R5Q/figR5Q.pdf>]
+(../Problems/20-Recitation-Quizzes/006-R6Q/R6Q.tex)
+[245 <../Problems/20-Recitation-Quizzes/006-R6Q/figR6Q.pdf>]
+(../Problems/20-Recitation-Quizzes/007-R7Q/R7Q.tex
+
+LaTeX Warning: Reference `pm:Problems/20-Recitation-Quizzes/007-R7Q/P:fig:figR7
+Q ../Problems/20-Recitation-Quizzes/007-R7Q/Prob' on page 246 undefined on inpu
+t line 4.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 4--5
+
+)
+[246 <../Problems/20-Recitation-Quizzes/007-R7Q/figR7Q.pdf>]
+(../Problems/20-Recitation-Quizzes/008-R8Q/R8Q.tex
+Underfull \hbox (badness 10000) in paragraph at lines 4--5
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 11--15
+
+)
+[247 <../Problems/20-Recitation-Quizzes/008-R8Q/figR8Q.pdf>]
+(../Problems/20-Recitation-Quizzes/009-R9Q/R9Q.tex)
+[248] (../Problems/20-Recitation-Quizzes/010-R10Q/R10Q.tex
+Underfull \hbox (badness 10000) in paragraph at lines 3--5
+
+)
+[249 <../Problems/20-Recitation-Quizzes/010-R10Q/figR10Q.pdf>]
+(../Problems/20-Recitation-Quizzes/011-R10AQ/R10AQ.tex)
+[250 <../Problems/20-Recitation-Quizzes/011-R10AQ/figR10AQ.pdf>]
+(../Problems/20-Recitation-Quizzes/012-R11Q/R11Q.tex)
+[251] (../Problems/20-Recitation-Quizzes/013-R12Q/R12Q.tex)
+[252 <../Problems/20-Recitation-Quizzes/013-R12Q/fig-R12Q-1.pdf> <../Problems/2
+0-Recitation-Quizzes/013-R12Q/fig-R12Q-2.pdf>]
+(../Problems/20-Recitation-Quizzes/014-R13Q/R13Q.tex)
+[253 <../Problems/20-Recitation-Quizzes/014-R13Q/fig-R13Q.pdf>]
+Chapter .
+
+[254] (./nosolution.tex)
+[255]
+(../Problems/01-1st-Order-Systems/002-Rise-Settle/Rise-Settle-Solution.tex)
+[256]
+(../Problems/01-1st-Order-Systems/003-First-order-system-response/First-order-s
+ystem-response-solution.tex)
+[257 <../Problems/01-1st-Order-Systems/003-First-order-system-response/pset1_so
+l_1.pdf>]
+[258 <../Problems/01-1st-Order-Systems/003-First-order-system-response/pset1_so
+l_2.pdf>]
+(../Problems/02-2nd-Order-Systems/001-Second-order-system-response/Second-order
+-system-response-solution.tex
+[259 <../Problems/02-2nd-Order-Systems/001-Second-order-system-response/2sys_so
+l1.pdf>]
+[260 <../Problems/02-2nd-Order-Systems/001-Second-order-system-response/2sys_so
+l2.pdf>]
+[261 <../Problems/02-2nd-Order-Systems/001-Second-order-system-response/2sys_so
+l3.pdf>]
+[262 <../Problems/02-2nd-Order-Systems/001-Second-order-system-response/2sys_so
+l4.pdf>])
+[263 <../Problems/02-2nd-Order-Systems/001-Second-order-system-response/2sys_so
+l5.pdf>]
+[264 <../Problems/02-2nd-Order-Systems/001-Second-order-system-response/2sys_so
+l6.pdf>]
+(../Problems/02-2nd-Order-Systems/002-Second-Order/second-order-solution.tex)
+[265] (./nosolution.tex)
+[266] (./nosolution.tex)
+[267] (./nosolution.tex)
+[268]
+(../Problems/03-Higher-Order-Systems/002-structure-higher/structure-higher-solu
+tion.tex
+[269 <../Problems/03-Higher-Order-Systems/002-structure-higher/pset_2_p1_case1_
+xi.pdf> <../Problems/03-Higher-Order-Systems/002-structure-higher/pset_2_p1_cas
+e2_xi.pdf>]
+
+LaTeX Warning: Reference `pm:Problems/03-Higher-Order-Systems/002-structure-hig
+her/S:fig:pset_2_p1_case1_xi ../Problems/03-Higher-Order-Systems/002-structure-
+higher/Sol' on page 270 undefined on input line 64.
+
+
+LaTeX Warning: Reference `pm:Problems/03-Higher-Order-Systems/002-structure-hig
+her/S:fig:pset_2_p1_case3_xi ../Problems/03-Higher-Order-Systems/002-structure-
+higher/Sol' on page 270 undefined on input line 64.
+
+
+LaTeX Warning: Reference `pm:Problems/03-Higher-Order-Systems/002-structure-hig
+her/S:fig:pset_2_p1_case1_1 ../Problems/03-Higher-Order-Systems/002-structure-h
+igher/Sol' on page 270 undefined on input line 74.
+
+
+LaTeX Warning: Reference `pm:Problems/03-Higher-Order-Systems/002-structure-hig
+her/S:fig:pset_2_p1_case3_1 ../Problems/03-Higher-Order-Systems/002-structure-h
+igher/Sol' on page 270 undefined on input line 74.
+
+
+[270 <../Problems/03-Higher-Order-Systems/002-structure-higher/pset_2_p1_case3_
+xi.pdf>])
+[271 <../Problems/03-Higher-Order-Systems/002-structure-higher/pset_2_p1_case1_
+1.pdf> <../Problems/03-Higher-Order-Systems/002-structure-higher/pset_2_p1_case
+2_1.pdf>]
+[272 <../Problems/03-Higher-Order-Systems/002-structure-higher/pset_2_p1_case3_
+1.pdf>] (../Problems/04-Mechanical-Systems/001-Balloon/Balloon-Solution.tex
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/001-Balloon/S:fig:2
+_003HW_6Sol_1 ../Problems/04-Mechanical-Systems/001-Balloon/Sol' on page 273 un
+defined on input line 11.
+
+
+[273 <../Problems/04-Mechanical-Systems/001-Balloon/2_003HW_6Sol_1.pdf>]
+[274])
+[275]
+(../Problems/04-Mechanical-Systems/002-Bungee-Jumper/Bungee-Jumper-Solution.tex
+
+Underfull \hbox (badness 10000) in paragraph at lines 15--20
+
+
+[276]
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/002-Bungee-Jumper/S
+:fig:2_003HW_4Sol_3 ../Problems/04-Mechanical-Systems/002-Bungee-Jumper/Sol' on
+ page 277 undefined on input line 71.
+
+)
+[277 <../Problems/04-Mechanical-Systems/002-Bungee-Jumper/2_003HW_4Sol_3.pdf>]
+(../Problems/04-Mechanical-Systems/003-Elevator-Model/Elevator-Model-Solution.t
+ex
+[278]
+Underfull \hbox (badness 10000) in paragraph at lines 34--36
+
+)
+Underfull \hbox (badness 10000) in paragraph at lines 37--2205
+
+
+[279] (./nosolution.tex)
+[280]
+(../Problems/04-Mechanical-Systems/005-Blocked-Springs/Blocked-Springs-Solution
+.tex
+[281]
+[282 <../Problems/04-Mechanical-Systems/005-Blocked-Springs/2_003HW_6Sol_2_1.pd
+f>]
+[283 <../Problems/04-Mechanical-Systems/005-Blocked-Springs/2_003HW_6Sol_2_2.pd
+f>]
+Underfull \hbox (badness 10000) in paragraph at lines 102--103
+
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/005-Blocked-Springs
+/S:fig:2_003HW_6Sol_2_1 ../Problems/04-Mechanical-Systems/005-Blocked-Springs/S
+ol' on page 284 undefined on input line 106.
+
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/005-Blocked-Springs
+/S:fig:2_003HW_6Sol_2_2 ../Problems/04-Mechanical-Systems/005-Blocked-Springs/S
+ol' on page 284 undefined on input line 107.
+
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/005-Blocked-Springs
+/S:fig:2_003HW_6Sol_2_3 ../Problems/04-Mechanical-Systems/005-Blocked-Springs/S
+ol' on page 284 undefined on input line 108.
+
+)
+[284 <../Problems/04-Mechanical-Systems/005-Blocked-Springs/2_003HW_6Sol_2_3.pd
+f>]
+[285] (./nosolution.tex)
+[286]
+(../Problems/04-Mechanical-Systems/007-Garage-Door/Garage-Door-Solution.tex
+Underfull \hbox (badness 10000) in paragraph at lines 9--19
+
+
+[287 <../Problems/04-Mechanical-Systems/007-Garage-Door/2_003HW_5Sol_2.pdf>])
+[288]
+(../Problems/04-Mechanical-Systems/008-Rotating-Damped/Rotating-Damped-Solution
+.tex
+[289]
+[290 <../Problems/04-Mechanical-Systems/008-Rotating-Damped/2_003HW_8Sol_2_M.pd
+f>]
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/008-Rotating-Damped
+/S:fig:2_003HW_8Sol_2_M ../Problems/04-Mechanical-Systems/008-Rotating-Damped/S
+ol' on page 291 undefined on input line 85.
+
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/008-Rotating-Damped
+/S:fig:2_003HW_8Sol_2_p ../Problems/04-Mechanical-Systems/008-Rotating-Damped/S
+ol' on page 291 undefined on input line 85.
+
+
+LaTeX Warning: Reference `prob:id:Problems/04-Mechanical-Systems/021-Sliding-Da
+mped/P' on page 291 undefined on input line 86.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 85--87
+
+)
+[291 <../Problems/04-Mechanical-Systems/008-Rotating-Damped/2_003HW_8Sol_2_p.pd
+f>]
+(../Problems/04-Mechanical-Systems/009-Car-Suspension-1/Car-Suspension-1-soluti
+on.tex
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/009-Car-Suspension-
+1/S:eqn_prob1_sys' on page 292 undefined on input line 21.
+
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/009-Car-Suspension-
+1/S:fig:car1 ../Problems/04-Mechanical-Systems/009-Car-Suspension-1/Sol' on pag
+e 292 undefined on input line 49.
+
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/009-Car-Suspension-
+1/S:underdamped solution ' on page 292 undefined on input line 64.
+
+
+[292]
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/009-Car-Suspension-
+1/S:critically damped solution' on page 293 undefined on input line 80.
+
+)
+[293 <../Problems/04-Mechanical-Systems/009-Car-Suspension-1/car1.pdf>]
+(../Problems/04-Mechanical-Systems/010-disk-drive/disk-drive-solution.tex
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/010-disk-drive/S:fi
+g:disk_drive_f1 ../Problems/04-Mechanical-Systems/010-disk-drive/Sol' on page 2
+94 undefined on input line 8.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 8--11
+
+
+[294 <../Problems/04-Mechanical-Systems/010-disk-drive/disk_drive_f1.pdf>]
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/010-disk-drive/S:fi
+g:disk_drive_d ../Problems/04-Mechanical-Systems/010-disk-drive/Sol' on page 29
+5 undefined on input line 56.
+
+
+[295 <../Problems/04-Mechanical-Systems/010-disk-drive/disk_drive_d.pdf> <../Pr
+oblems/04-Mechanical-Systems/010-disk-drive/disk_drive_e.pdf>]
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/010-disk-drive/S:fi
+g:disk_drive_d ../Problems/04-Mechanical-Systems/010-disk-drive/Sol' on page 29
+6 undefined on input line 68.
+
+)
+[296]
+(../Problems/04-Mechanical-Systems/011-Crashworthiness/Crashworthiness-Solution
+.tex
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/011-Crashworthiness
+/S:fig:CrashworthinessFig ../Problems/04-Mechanical-Systems/011-Crashworthiness
+/Sol' on page 297 undefined on input line 2.
+
+
+[297]
+[298]
+Underfull \hbox (badness 10000) in paragraph at lines 98--99
+
+
+[299 <../Problems/04-Mechanical-Systems/011-Crashworthiness/2_003HW_6Sol_3_2.pd
+f>]
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/011-Crashworthiness
+/S:fig:2_003HW_6Sol_3_2 ../Problems/04-Mechanical-Systems/011-Crashworthiness/S
+ol' on page 300 undefined on input line 111.
+
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/011-Crashworthiness
+/S:fig:2_003HW_6Sol_3_4 ../Problems/04-Mechanical-Systems/011-Crashworthiness/S
+ol' on page 300 undefined on input line 111.
+
+
+[300 <../Problems/04-Mechanical-Systems/011-Crashworthiness/2_003HW_6Sol_3_3.pd
+f>])
+[301 <../Problems/04-Mechanical-Systems/011-Crashworthiness/2_003HW_6Sol_3_4.pd
+f>]
+[302] (./nosolution.tex)
+[303]
+(../Problems/04-Mechanical-Systems/013-developing-diffeq/developing-diffeq-solu
+tion.tex
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/013-developing-diff
+eq/S:fig:rotate ../Problems/04-Mechanical-Systems/013-developing-diffeq/Sol' on
+ page 304 undefined on input line 1.
+
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/013-developing-diff
+eq/S:fig:trans ../Problems/04-Mechanical-Systems/013-developing-diffeq/Sol' on 
+page 304 undefined on input line 2.
+
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/013-developing-diff
+eq/S:fig:rotatefbd ../Problems/04-Mechanical-Systems/013-developing-diffeq/Sol'
+ on page 304 undefined on input line 4.
+
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/013-developing-diff
+eq/S:fig:transfbd ../Problems/04-Mechanical-Systems/013-developing-diffeq/Sol' 
+on page 304 undefined on input line 5.
+
+
+[304 <../Problems/04-Mechanical-Systems/013-developing-diffeq/rotate.pdf> <../P
+roblems/04-Mechanical-Systems/013-developing-diffeq/trans.pdf>]
+[305 <../Problems/04-Mechanical-Systems/013-developing-diffeq/rotatefbd.pdf> <.
+./Problems/04-Mechanical-Systems/013-developing-diffeq/transfbd.pdf>])
+[306]
+(../Problems/04-Mechanical-Systems/014-MK-Freq-Response/MK-Freq-Response-Soluti
+on.tex
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/014-MK-Freq-Respons
+e/S:fig:bode ../Problems/04-Mechanical-Systems/014-MK-Freq-Response/Sol' on pag
+e 307 undefined on input line 20.
+
+)
+[307 <../Problems/04-Mechanical-Systems/014-MK-Freq-Response/bode.pdf>]
+(./nosolution.tex)
+[308] (./nosolution.tex)
+[309]
+(../Problems/04-Mechanical-Systems/017-MKB-Freq-Response/MKB-Freq-Response-Solu
+tion.tex
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/017-MKB-Freq-Respon
+se/S:fig:bode ../Problems/04-Mechanical-Systems/017-MKB-Freq-Response/Sol' on p
+age 310 undefined on input line 20.
+
+)
+[310 <../Problems/04-Mechanical-Systems/017-MKB-Freq-Response/bode.pdf>]
+(../Problems/04-Mechanical-Systems/018-MKB2-Freq-Response/MKB2-Freq-Response-So
+lution.tex
+Overfull \hbox (41.17534pt too wide) detected at line 18
+[]
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/018-MKB2-Freq-Respo
+nse/S:fig:bode ../Problems/04-Mechanical-Systems/018-MKB2-Freq-Response/Sol' on
+ page 311 undefined on input line 19.
+
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/018-MKB2-Freq-Respo
+nse/S:fig:pz2 ../Problems/04-Mechanical-Systems/018-MKB2-Freq-Response/Sol' on 
+page 311 undefined on input line 19.
+
+
+[311 <../Problems/04-Mechanical-Systems/018-MKB2-Freq-Response/bode.pdf>]
+[312 <../Problems/04-Mechanical-Systems/018-MKB2-Freq-Response/pz1.pdf> <../Pro
+blems/04-Mechanical-Systems/018-MKB2-Freq-Response/bode2.pdf>])
+[313 <../Problems/04-Mechanical-Systems/018-MKB2-Freq-Response/pz2.pdf>]
+(../Problems/04-Mechanical-Systems/019-Propeller-Shaft-Vibration/Propeller-Shaf
+t-Vibration-Solution.tex
+[314 <../Problems/04-Mechanical-Systems/019-Propeller-Shaft-Vibration/2_003HW_9
+Sol_4_1.pdf>]
+
+LaTeX Warning: Reference `prob:id:Problems/16-Case-Studies/009-Engine-Block-Vib
+ration-1/P' on page 315 undefined on input line 94.
+
+
+LaTeX Warning: Reference `prob:id:Problems/16-Case-Studies/009-Engine-Block-Vib
+ration-1/P' on page 315 undefined on input line 96.
+
+
+LaTeX Warning: Reference `prob:id:Problems/16-Case-Studies/009-Engine-Block-Vib
+ration-1/P' on page 315 undefined on input line 110.
+
+
+LaTeX Warning: Reference `prob:id:Problems/16-Case-Studies/009-Engine-Block-Vib
+ration-1/P' on page 315 undefined on input line 119.
+
+
+[315])
+[316]
+(../Problems/04-Mechanical-Systems/020-safe-packaging/safe-packaging-solution.t
+ex
+[317 <../Problems/04-Mechanical-Systems/020-safe-packaging/p2.pdf>])
+[318]
+(../Problems/04-Mechanical-Systems/021-Sliding-Damped/Sliding-Damped-Solution.t
+ex
+[319]
+[320 <../Problems/04-Mechanical-Systems/021-Sliding-Damped/2_003HW_8Sol_1_M.pdf
+>]
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/021-Sliding-Damped/
+S:fig:2_003HW_8Sol_1_M ../Problems/04-Mechanical-Systems/021-Sliding-Damped/Sol
+' on page 321 undefined on input line 79.
+
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/021-Sliding-Damped/
+S:fig:2_003HW_8Sol_1_p ../Problems/04-Mechanical-Systems/021-Sliding-Damped/Sol
+' on page 321 undefined on input line 79.
+
+)
+[321 <../Problems/04-Mechanical-Systems/021-Sliding-Damped/2_003HW_8Sol_1_p.pdf
+>]
+(../Problems/04-Mechanical-Systems/022-Toy-Flywheel/Toy-Flywheel-Solution.tex
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/022-Toy-Flywheel/S:
+fig:fbd2 ../Problems/04-Mechanical-Systems/022-Toy-Flywheel/Sol' on page 322 un
+defined on input line 7.
+
+
+[322 <../Problems/04-Mechanical-Systems/022-Toy-Flywheel/fbd2.pdf>]
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/022-Toy-Flywheel/S:
+fig:stepr ../Problems/04-Mechanical-Systems/022-Toy-Flywheel/Sol' on page 323 u
+ndefined on input line 42.
+
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/022-Toy-Flywheel/S:
+fig:stepr2 ../Problems/04-Mechanical-Systems/022-Toy-Flywheel/Sol' on page 323 
+undefined on input line 60.
+
+
+[323 <../Problems/04-Mechanical-Systems/022-Toy-Flywheel/stepr.pdf>])
+[324 <../Problems/04-Mechanical-Systems/022-Toy-Flywheel/stepr2.pdf>]
+(../Problems/04-Mechanical-Systems/023-Truck-Shocks/Truck-Shocks-Solution.tex
+Underfull \hbox (badness 10000) in paragraph at lines 2--7
+
+)
+[325]
+(../Problems/04-Mechanical-Systems/024-Car-Suspension-2/Car-Suspension-2-soluti
+on.tex
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/024-Car-Suspension-
+2/S:fig:car1 ../Problems/04-Mechanical-Systems/024-Car-Suspension-2/Sol' on pag
+e 326 undefined on input line 39.
+
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/024-Car-Suspension-
+2/S:underdamped solution ' on page 326 undefined on input line 61.
+
+
+[326]
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/024-Car-Suspension-
+2/S:critically damped solution' on page 327 undefined on input line 76.
+
+)
+[327 <../Problems/04-Mechanical-Systems/024-Car-Suspension-2/car1.pdf>]
+[328] (../Problems/04-Mechanical-Systems/025-Kid-Skid/Kid-Skid-solution.tex
+[329 <../Problems/04-Mechanical-Systems/025-Kid-Skid/kid_skid_sol1.pdf>])
+[330 <../Problems/04-Mechanical-Systems/025-Kid-Skid/kid_skid_sol2.pdf>]
+[331 <../Problems/04-Mechanical-Systems/025-Kid-Skid/kid_skid_sol3.pdf, page is
+ rotated 90 degrees>]
+(../Problems/04-Mechanical-Systems/026-Rolling-Machine/Rolling-Machine-solution
+.tex)
+[332 <../Problems/04-Mechanical-Systems/026-Rolling-Machine/rollingmachine_sol1
+.pdf>]
+[333 <../Problems/04-Mechanical-Systems/026-Rolling-Machine/rollingmachine_sol2
+.pdf>]
+(../Problems/04-Mechanical-Systems/027-Sunday-Bike-Ride/Sunday-Bike-Ride-soluti
+on.tex
+[334 <../Problems/04-Mechanical-Systems/027-Sunday-Bike-Ride/pset1_sol_1.pdf>]
+[335 <../Problems/04-Mechanical-Systems/027-Sunday-Bike-Ride/pset1_sol_2.pdf>])
+
+[336 <../Problems/04-Mechanical-Systems/027-Sunday-Bike-Ride/pset1_sol_3.pdf>]
+(../Problems/04-Mechanical-Systems/028-massspringdampers-1/massspringdampers-1-
+solution.tex
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/028-massspringdampe
+rs-1/S:fig:msdfbd1 ../Problems/04-Mechanical-Systems/028-massspringdampers-1/So
+l' on page 337 undefined on input line 2.
+
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/028-massspringdampe
+rs-1/S:fig:msdfbd2 ../Problems/04-Mechanical-Systems/028-massspringdampers-1/So
+l' on page 337 undefined on input line 2.
+
+
+[337 <../Problems/04-Mechanical-Systems/028-massspringdampers-1/msdfbd1.pdf> <.
+./Problems/04-Mechanical-Systems/028-massspringdampers-1/msdfbd2.pdf>]
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/028-massspringdampe
+rs-1/S:eq:1' on page 338 undefined on input line 24.
+
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/028-massspringdampe
+rs-1/S:eq:2' on page 338 undefined on input line 24.
+
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/028-massspringdampe
+rs-1/S:eq:3' on page 338 undefined on input line 24.
+
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/028-massspringdampe
+rs-1/S:eq:4' on page 338 undefined on input line 36.
+
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/028-massspringdampe
+rs-1/S:eq:5' on page 338 undefined on input line 40.
+
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/028-massspringdampe
+rs-1/S:fig:msdfbd3 ../Problems/04-Mechanical-Systems/028-massspringdampers-1/So
+l' on page 338 undefined on input line 40.
+
+
+[338]
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/028-massspringdampe
+rs-1/S:eq:4' on page 339 undefined on input line 48.
+
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/028-massspringdampe
+rs-1/S:eq:6' on page 339 undefined on input line 48.
+
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/028-massspringdampe
+rs-1/S:eq:6' on page 339 undefined on input line 48.
+
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/028-massspringdampe
+rs-1/S:eq:6' on page 339 undefined on input line 49.
+
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/028-massspringdampe
+rs-1/S:eq:6' on page 339 undefined on input line 49.
+
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/028-massspringdampe
+rs-1/S:eq:7' on page 339 undefined on input line 49.
+
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/028-massspringdampe
+rs-1/S:fig:msdplot1 ../Problems/04-Mechanical-Systems/028-massspringdampers-1/S
+ol' on page 339 undefined on input line 60.
+
+
+[339 <../Problems/04-Mechanical-Systems/028-massspringdampers-1/msdfbd3.pdf>]
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/028-massspringdampe
+rs-1/S:eq:6' on page 340 undefined on input line 62.
+
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/028-massspringdampe
+rs-1/S:fig:msdplot2 ../Problems/04-Mechanical-Systems/028-massspringdampers-1/S
+ol' on page 340 undefined on input line 79.
+
+
+[340 <../Problems/04-Mechanical-Systems/028-massspringdampers-1/msdplot1.pdf>])
+
+[341 <../Problems/04-Mechanical-Systems/028-massspringdampers-1/msdplot2.pdf>]
+(../Problems/04-Mechanical-Systems/029-massspringdampers-2/massspringdampers-2-
+solution.tex
+
+LaTeX Warning: Reference `prob:id:Problems/04-Mechanical-Systems/028-massspring
+dampers-1/P' on page 342 undefined on input line 1.
+
+
+LaTeX Warning: Reference `prob:id:Problems/04-Mechanical-Systems/028-massspring
+dampers-1/P' on page 342 undefined on input line 20.
+
+
+LaTeX Warning: Reference `pm:Problems/04-Mechanical-Systems/029-massspringdampe
+rs-2/S:fig:msd2plot ../Problems/04-Mechanical-Systems/029-massspringdampers-2/S
+ol' on page 342 undefined on input line 47.
+
+)
+[342]
+[343 <../Problems/04-Mechanical-Systems/029-massspringdampers-2/msd2plot.pdf>]
+(../Problems/04-Mechanical-Systems/030-Wind-Induced-Building-Vibrations/Wind-In
+duced-Building-Vibrations-solution.tex
+[344 <../Problems/04-Mechanical-Systems/030-Wind-Induced-Building-Vibrations/sw
+ay_sol_1.pdf>])
+[345 <../Problems/04-Mechanical-Systems/030-Wind-Induced-Building-Vibrations/sw
+ay_sol_2.pdf>]
+[346 <../Problems/04-Mechanical-Systems/030-Wind-Induced-Building-Vibrations/sw
+ay_sol_3.pdf>] (./nosolution.tex)
+[347] (../Problems/05-Electrical-Systems/002-battery/battery-solution.tex
+[348 <../Problems/05-Electrical-Systems/002-battery/BattCap.pdf>]
+[349]
+
+LaTeX Warning: Reference `pm:Problems/05-Electrical-Systems/002-battery/S:fig:p
+ole1 ../Problems/05-Electrical-Systems/002-battery/Sol' on page 350 undefined o
+n input line 85.
+
+
+[350 <../Problems/05-Electrical-Systems/002-battery/Battcapch.pdf> <../Problems
+/05-Electrical-Systems/002-battery/pole1.pdf>]
+
+LaTeX Warning: Reference `pm:Problems/05-Electrical-Systems/002-battery/S:fig:p
+ole2 ../Problems/05-Electrical-Systems/002-battery/Sol' on page 351 undefined o
+n input line 114.
+
+
+[351 <../Problems/05-Electrical-Systems/002-battery/capdisch.pdf>])
+[352 <../Problems/05-Electrical-Systems/002-battery/pole2.pdf>]
+(./nosolution.tex)
+[353]
+(../Problems/06-Fluid-Systems/001-Rotational-Fluid-System/Rotational-Fluid-Syst
+em-Solution.tex
+
+LaTeX Warning: Reference `pm:Problems/06-Fluid-Systems/001-Rotational-Fluid-Sys
+tem/S:fig:FBD1 ../Problems/06-Fluid-Systems/001-Rotational-Fluid-System/Sol' on
+ page 354 undefined on input line 10.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 9--16
+
+
+[354 <../Problems/06-Fluid-Systems/001-Rotational-Fluid-System/FBD1.pdf>])
+[355] (./nosolution.tex)
+[356] (../Problems/06-Fluid-Systems/003-shower/shower-solution.tex
+
+LaTeX Warning: Reference `pm:Problems/06-Fluid-Systems/003-shower/S:fig:showerp
+lot1 ../Problems/06-Fluid-Systems/003-shower/Sol' on page 357 undefined on inpu
+t line 30.
+
+
+[357 <../Problems/06-Fluid-Systems/003-shower/showercir.pdf>]
+
+LaTeX Warning: Reference `pm:Problems/06-Fluid-Systems/003-shower/S:fig:showerp
+lot2 ../Problems/06-Fluid-Systems/003-shower/Sol' on page 358 undefined on inpu
+t line 32.
+
+)
+[358 <../Problems/06-Fluid-Systems/003-shower/showerplot1.pdf> <../Problems/06-
+Fluid-Systems/003-shower/showerplot2.pdf>]
+[359]
+(../Problems/07-Thermal-Systems/001-thermal-block/thermal-block-solution.tex
+
+LaTeX Warning: Reference `pm:Problems/07-Thermal-Systems/001-thermal-block/S:fi
+g:thermal_diagram ../Problems/07-Thermal-Systems/001-thermal-block/Sol' on page
+ 360 undefined on input line 3.
+
+
+[360 <../Problems/07-Thermal-Systems/001-thermal-block/thermal_diagram.pdf>]
+
+LaTeX Warning: Reference `pm:Problems/07-Thermal-Systems/001-thermal-block/S:fi
+g:thermalprob ../Problems/07-Thermal-Systems/001-thermal-block/Sol' on page 361
+ undefined on input line 63.
+
+)
+[361]
+(../Problems/07-Thermal-Systems/002-thermalblock1/thermalblock1-solution.tex
+
+LaTeX Warning: Reference `pm:Problems/07-Thermal-Systems/002-thermalblock1/S:fi
+g:thermalfig1 ../Problems/07-Thermal-Systems/002-thermalblock1/Sol' on page 362
+ undefined on input line 4.
+
+
+LaTeX Warning: Reference `pm:Problems/07-Thermal-Systems/002-thermalblock1/S:fi
+g:thermalfig1 ../Problems/07-Thermal-Systems/002-thermalblock1/Sol' on page 362
+ undefined on input line 14.
+
+
+[362 <../Problems/07-Thermal-Systems/002-thermalblock1/thermalfig1.pdf>]
+
+LaTeX Warning: Reference `pm:Problems/07-Thermal-Systems/002-thermalblock1/S:fi
+g:syspoles ../Problems/07-Thermal-Systems/002-thermalblock1/Sol' on page 363 un
+defined on input line 72.
+
+
+[363]
+
+LaTeX Warning: Reference `pm:Problems/07-Thermal-Systems/002-thermalblock1/S:fi
+g:time1 ../Problems/07-Thermal-Systems/002-thermalblock1/Sol' on page 364 undef
+ined on input line 76.
+
+
+[364 <../Problems/07-Thermal-Systems/002-thermalblock1/syspoles.pdf>]
+
+LaTeX Warning: Reference `pm:Problems/07-Thermal-Systems/002-thermalblock1/S:fi
+g:time2 ../Problems/07-Thermal-Systems/002-thermalblock1/Sol' on page 365 undef
+ined on input line 84.
+
+
+[365 <../Problems/07-Thermal-Systems/002-thermalblock1/time1.pdf>])
+[366 <../Problems/07-Thermal-Systems/002-thermalblock1/time2.pdf>]
+[367]
+(../Problems/07-Thermal-Systems/003-thermalblock2/thermalblock2-solution.tex
+
+LaTeX Warning: Reference `pm:Problems/07-Thermal-Systems/003-thermalblock2/S:fi
+g:tbdiagram ../Problems/07-Thermal-Systems/003-thermalblock2/Sol' on page 368 u
+ndefined on input line 4.
+
+
+LaTeX Warning: Reference `pm:Problems/07-Thermal-Systems/003-thermalblock2/S:fi
+g:tbdiagram ../Problems/07-Thermal-Systems/003-thermalblock2/Sol' on page 368 u
+ndefined on input line 14.
+
+
+[368 <../Problems/07-Thermal-Systems/003-thermalblock2/tbdiagram.pdf>]
+Overfull \hbox (8.04044pt too wide) detected at line 41
+[]
+
+[369]
+
+LaTeX Warning: Reference `pm:Problems/07-Thermal-Systems/003-thermalblock2/S:fi
+g:tb2plot ../Problems/07-Thermal-Systems/003-thermalblock2/Sol' on page 370 und
+efined on input line 76.
+
+)
+[370 <../Problems/07-Thermal-Systems/003-thermalblock2/tb2plot.pdf>]
+[371] (../Problems/07-Thermal-Systems/004-transistor/transistor-solution.tex
+
+LaTeX Warning: Reference `pm:Problems/07-Thermal-Systems/004-transistor/S:fig:t
+ranscir1 ../Problems/07-Thermal-Systems/004-transistor/Sol' on page 372 undefin
+ed on input line 3.
+
+
+LaTeX Warning: Reference `pm:Problems/07-Thermal-Systems/004-transistor/S:fig:t
+ranscir2 ../Problems/07-Thermal-Systems/004-transistor/Sol' on page 372 undefin
+ed on input line 18.
+
+
+[372 <../Problems/07-Thermal-Systems/004-transistor/transcir1.pdf> <../Problems
+/07-Thermal-Systems/004-transistor/transcir2.pdf>]
+Underfull \hbox (badness 10000) in paragraph at lines 46--48
+
+
+[373]
+Underfull \hbox (badness 10000) in paragraph at lines 66--68
+
+
+[374])
+[375 <../Problems/07-Thermal-Systems/004-transistor/transplots.pdf>]
+[376]
+(../Problems/08-Circuits/001-RC-Transfer-Function/RC-Transfer-Function-Solution
+.tex
+[377])
+[378 <../Problems/08-Circuits/001-RC-Transfer-Function/rcpoles.pdf>]
+(../Problems/08-Circuits/002-RLC-Transfer-Function/RLC-Transfer-Function-soluti
+on.tex
+
+LaTeX Warning: Reference `pm:Problems/08-Circuits/002-RLC-Transfer-Function/S:f
+ig:lrcstep ../Problems/08-Circuits/002-RLC-Transfer-Function/Sol' on page 379 u
+ndefined on input line 21.
+
+
+[379 <../Problems/08-Circuits/002-RLC-Transfer-Function/lrcpoles.pdf>])
+[380 <../Problems/08-Circuits/002-RLC-Transfer-Function/lrcstep.pdf>]
+(../Problems/08-Circuits/003-Bandpass-Filter/Bandpass-Filter-Solution.tex
+
+LaTeX Warning: Reference `pm:Problems/08-Circuits/003-Bandpass-Filter/S:fig:bod
+e ../Problems/08-Circuits/003-Bandpass-Filter/Sol' on page 381 undefined on inp
+ut line 32.
+
+
+[381]
+
+LaTeX Warning: Reference `pm:Problems/08-Circuits/003-Bandpass-Filter/S:fig:att
+enuation ../Problems/08-Circuits/003-Bandpass-Filter/Sol' on page 382 undefined
+ on input line 47.
+
+
+[382 <../Problems/08-Circuits/003-Bandpass-Filter/bode.pdf>])
+[383 <../Problems/08-Circuits/003-Bandpass-Filter/attenuation.pdf>]
+(../Problems/08-Circuits/004-LC-Circuit-Differential-Equations/LC-Circuit-Diffe
+rential-Equations-solution.tex
+
+LaTeX Warning: Reference `pm:Problems/08-Circuits/004-LC-Circuit-Differential-E
+quations/S:eq:first' on page 384 undefined on input line 17.
+
+
+LaTeX Warning: Reference `pm:Problems/08-Circuits/004-LC-Circuit-Differential-E
+quations/S:eq:second' on page 384 undefined on input line 25.
+
+
+LaTeX Warning: Reference `pm:Problems/08-Circuits/004-LC-Circuit-Differential-E
+quations/S:fig:LCcircsolution ../Problems/08-Circuits/004-LC-Circuit-Differenti
+al-Equations/Sol' on page 384 undefined on input line 39.
+
+)
+[384 <../Problems/08-Circuits/004-LC-Circuit-Differential-Equations/LCcircsolut
+ion.pdf>]
+(../Problems/08-Circuits/005-equivalent-impedance/equivalent-impedance-solution
+.tex
+
+LaTeX Warning: Reference `pm:Problems/08-Circuits/005-equivalent-impedance/S:eq
+:first' on page 385 undefined on input line 12.
+
+)
+[385]
+(../Problems/08-Circuits/006-Circuit-Response/Circuit-Response-Solution.tex
+[386 <../Problems/08-Circuits/006-Circuit-Response/p11.pdf>]
+[387 <../Problems/08-Circuits/006-Circuit-Response/p12.pdf>]
+[388 <../Problems/08-Circuits/006-Circuit-Response/p13.pdf> <../Problems/08-Cir
+cuits/006-Circuit-Response/p14.pdf>])
+[389] (../Problems/08-Circuits/007-LRC-Circuit-1/LRC-Circuit-1-Solution.tex)
+[390] (../Problems/08-Circuits/008-LRC-Circuit-2/LRC-Circuit-2-Solution.tex
+
+LaTeX Warning: Reference `pm:Problems/08-Circuits/008-LRC-Circuit-2/S:eq:2' on 
+page 391 undefined on input line 13.
+
+
+LaTeX Warning: Reference `pm:Problems/08-Circuits/008-LRC-Circuit-2/S:eq:4' on 
+page 391 undefined on input line 13.
+
+
+LaTeX Warning: Reference `pm:Problems/08-Circuits/008-LRC-Circuit-2/S:eq:3' on 
+page 391 undefined on input line 17.
+
+
+LaTeX Warning: Reference `pm:Problems/08-Circuits/008-LRC-Circuit-2/S:eq:1' on 
+page 391 undefined on input line 17.
+
+
+LaTeX Warning: Reference `pm:Problems/08-Circuits/008-LRC-Circuit-2/S:eq:5' on 
+page 391 undefined on input line 22.
+
+
+LaTeX Warning: Reference `pm:Problems/08-Circuits/008-LRC-Circuit-2/S:eq:7' on 
+page 391 undefined on input line 22.
+
+
+LaTeX Warning: Reference `pm:Problems/08-Circuits/008-LRC-Circuit-2/S:eq:8' on 
+page 391 undefined on input line 27.
+
+
+LaTeX Warning: Reference `pm:Problems/08-Circuits/008-LRC-Circuit-2/S:eq:6' on 
+page 391 undefined on input line 27.
+
+
+[391]
+
+LaTeX Warning: Reference `pm:Problems/08-Circuits/008-LRC-Circuit-2/S:eq:9' on 
+page 392 undefined on input line 43.
+
+
+LaTeX Warning: Reference `pm:Problems/08-Circuits/008-LRC-Circuit-2/S:fig:lrc2p
+lot ../Problems/08-Circuits/008-LRC-Circuit-2/Sol' on page 392 undefined on inp
+ut line 53.
+
+
+[392 <../Problems/08-Circuits/008-LRC-Circuit-2/lrc2plot.pdf>])
+[393] (../Problems/08-Circuits/009-circuitstep/circuitstep-solution.tex
+
+LaTeX Warning: Reference `pm:Problems/08-Circuits/009-circuitstep/S:fig:circuit
+fig2 ../Problems/08-Circuits/009-circuitstep/Sol' on page 394 undefined on inpu
+t line 13.
+
+
+[394 <../Problems/08-Circuits/009-circuitstep/circuitfig2.pdf>]
+[395 <../Problems/08-Circuits/009-circuitstep/cspole.pdf>]
+
+LaTeX Warning: Reference `pm:Problems/08-Circuits/009-circuitstep/S:fig:bodeplo
+t ../Problems/08-Circuits/009-circuitstep/Sol' on page 396 undefined on input l
+ine 69.
+
+
+[396])
+[397 <../Problems/08-Circuits/009-circuitstep/bodeplot.pdf>] (./nosolution.tex)
+
+[398] (./nosolution.tex)
+[399] (./nosolution.tex)
+[400] (../Problems/09-Op-Amps/004-Op-Amp-Diff-1/op-amp-diff-1-solution.tex
+
+LaTeX Warning: Reference `pm:Problems/09-Op-Amps/004-Op-Amp-Diff-1/S:fig:stepre
+sponse ../Problems/09-Op-Amps/004-Op-Amp-Diff-1/Sol' on page 401 undefined on i
+nput line 20.
+
+
+LaTeX Warning: Reference `pm:Problems/09-Op-Amps/004-Op-Amp-Diff-1/S:fig:bode .
+./Problems/09-Op-Amps/004-Op-Amp-Diff-1/Sol' on page 401 undefined on input lin
+e 25.
+
+
+[401 <../Problems/09-Op-Amps/004-Op-Amp-Diff-1/stepresponse.pdf>])
+[402 <../Problems/09-Op-Amps/004-Op-Amp-Diff-1/bode.pdf>]
+(../Problems/09-Op-Amps/005-Op-Amp-PI/op-amp-pi-solution.tex
+
+LaTeX Warning: Reference `pm:Problems/09-Op-Amps/005-Op-Amp-PI/S:fig:steprespon
+se ../Problems/09-Op-Amps/005-Op-Amp-PI/Sol' on page 403 undefined on input lin
+e 18.
+
+
+LaTeX Warning: Reference `pm:Problems/09-Op-Amps/005-Op-Amp-PI/S:fig:bode ../Pr
+oblems/09-Op-Amps/005-Op-Amp-PI/Sol' on page 403 undefined on input line 30.
+
+
+[403 <../Problems/09-Op-Amps/005-Op-Amp-PI/stepresponse.pdf>])
+[404 <../Problems/09-Op-Amps/005-Op-Amp-PI/bode.pdf>]
+(../Problems/09-Op-Amps/006-Op-Amp-Circuit-Design-1/op-amp-circuit-design-1-sol
+ution.tex
+
+LaTeX Warning: Reference `pm:Problems/09-Op-Amps/006-Op-Amp-Circuit-Design-1/S:
+fig:sumamp ../Problems/09-Op-Amps/006-Op-Amp-Circuit-Design-1/Sol' on page 405 
+undefined on input line 10.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 6--12
+
+
+[405 <../Problems/09-Op-Amps/006-Op-Amp-Circuit-Design-1/sumamp.pdf>])
+[406] (./nosolution.tex)
+[407]
+(../Problems/09-Op-Amps/008-Op-Amp-Circuit-Design-2/op-amp-circuit-design-2-sol
+ution.tex
+
+LaTeX Warning: Reference `pm:Problems/09-Op-Amps/008-Op-Amp-Circuit-Design-2/S:
+fig:firststage ../Problems/09-Op-Amps/008-Op-Amp-Circuit-Design-2/Sol' on page 
+408 undefined on input line 4.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 4--7
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 8--13
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 21--24
+
+
+LaTeX Warning: Reference `pm:Problems/09-Op-Amps/008-Op-Amp-Circuit-Design-2/S:
+fig:negunity ../Problems/09-Op-Amps/008-Op-Amp-Circuit-Design-2/Sol' on page 40
+8 undefined on input line 27.
+
+)
+[408 <../Problems/09-Op-Amps/008-Op-Amp-Circuit-Design-2/firststage.pdf>]
+[409 <../Problems/09-Op-Amps/008-Op-Amp-Circuit-Design-2/negunity.pdf>]
+(../Problems/09-Op-Amps/009-Op-Amp-Diff-2/op-amp-diff-2-solution.tex
+
+LaTeX Warning: Reference `pm:Problems/09-Op-Amps/009-Op-Amp-Diff-2/S:fig:circui
+tcascade ../Problems/09-Op-Amps/009-Op-Amp-Diff-2/Sol' on page 410 undefined on
+ input line 6.
+
+
+LaTeX Warning: Reference `pm:Problems/09-Op-Amps/009-Op-Amp-Diff-2/S:fig:blockd
+ ../Problems/09-Op-Amps/009-Op-Amp-Diff-2/Sol' on page 410 undefined on input l
+ine 17.
+
+
+LaTeX Warning: Reference `pm:Problems/09-Op-Amps/009-Op-Amp-Diff-2/S:fig:blocki
+nv ../Problems/09-Op-Amps/009-Op-Amp-Diff-2/Sol' on page 410 undefined on input
+ line 28.
+
+
+[410 <../Problems/09-Op-Amps/009-Op-Amp-Diff-2/circuitcascade.pdf> <../Problems
+/09-Op-Amps/009-Op-Amp-Diff-2/blockd.pdf>]
+
+LaTeX Warning: Reference `pm:Problems/09-Op-Amps/009-Op-Amp-Diff-2/S:fig:blockc
+ascade ../Problems/09-Op-Amps/009-Op-Amp-Diff-2/Sol' on page 411 undefined on i
+nput line 36.
+
+
+LaTeX Warning: Reference `pm:Problems/09-Op-Amps/009-Op-Amp-Diff-2/S:fig:poleze
+ro ../Problems/09-Op-Amps/009-Op-Amp-Diff-2/Sol' on page 411 undefined on input
+ line 63.
+
+
+[411 <../Problems/09-Op-Amps/009-Op-Amp-Diff-2/blockinv.pdf> <../Problems/09-Op
+-Amps/009-Op-Amp-Diff-2/blockcascade.pdf, page is rotated 270 degrees>]
+
+LaTeX Warning: Reference `pm:Problems/09-Op-Amps/009-Op-Amp-Diff-2/S:fig:stepwi
+thoutdynamics ../Problems/09-Op-Amps/009-Op-Amp-Diff-2/Sol' on page 412 undefin
+ed on input line 73.
+
+
+LaTeX Warning: Reference `pm:Problems/09-Op-Amps/009-Op-Amp-Diff-2/S:fig:stepex
+act ../Problems/09-Op-Amps/009-Op-Amp-Diff-2/Sol' on page 412 undefined on inpu
+t line 76.
+
+
+LaTeX Warning: Reference `pm:Problems/09-Op-Amps/009-Op-Amp-Diff-2/S:fig:bode .
+./Problems/09-Op-Amps/009-Op-Amp-Diff-2/Sol' on page 412 undefined on input lin
+e 80.
+
+
+[412 <../Problems/09-Op-Amps/009-Op-Amp-Diff-2/polezero.pdf> <../Problems/09-Op
+-Amps/009-Op-Amp-Diff-2/stepwithoutdynamics.pdf>]
+[413 <../Problems/09-Op-Amps/009-Op-Amp-Diff-2/stepexact.pdf>])
+[414 <../Problems/09-Op-Amps/009-Op-Amp-Diff-2/bode.pdf>]
+(../Problems/09-Op-Amps/010-RC-OpAmp/RC-Opamp-Solution.tex
+
+LaTeX Warning: Reference `pm:Problems/09-Op-Amps/010-RC-OpAmp/S:fig:p3 ../Probl
+ems/09-Op-Amps/010-RC-OpAmp/Sol' on page 415 undefined on input line 3.
+
+
+[415 <../Problems/09-Op-Amps/010-RC-OpAmp/p3.pdf>]
+
+LaTeX Warning: Reference `pm:Problems/09-Op-Amps/010-RC-OpAmp/S:fig:p3_1 ../Pro
+blems/09-Op-Amps/010-RC-OpAmp/Sol' on page 416 undefined on input line 59.
+
+
+[416])
+[417 <../Problems/09-Op-Amps/010-RC-OpAmp/p3_1.pdf>]
+(../Problems/10-Differential-Equations/001-diff-eq-1/diff-eq-1-solution.tex
+
+LaTeX Warning: Reference `pm:Problems/10-Differential-Equations/001-diff-eq-1/S
+:fig:diffplot1 ../Problems/10-Differential-Equations/001-diff-eq-1/Sol' on page
+ 418 undefined on input line 28.
+
+
+[418 <../Problems/10-Differential-Equations/001-diff-eq-1/splane1.pdf>]
+
+LaTeX Warning: Reference `pm:Problems/10-Differential-Equations/001-diff-eq-1/S
+:fig:diffsystem ../Problems/10-Differential-Equations/001-diff-eq-1/Sol' on pag
+e 419 undefined on input line 34.
+
+)
+[419 <../Problems/10-Differential-Equations/001-diff-eq-1/diffplot1.pdf> <../Pr
+oblems/10-Differential-Equations/001-diff-eq-1/diffsystem.pdf>]
+[420]
+(../Problems/10-Differential-Equations/002-diff-eq-2/diff-eq-2-solution.tex
+
+LaTeX Warning: Reference `pm:Problems/10-Differential-Equations/002-diff-eq-2/S
+:fig:diff2fig1 ../Problems/10-Differential-Equations/002-diff-eq-2/Sol' on page
+ 421 undefined on input line 32.
+
+
+LaTeX Warning: Reference `pm:Problems/10-Differential-Equations/002-diff-eq-2/S
+:fig:diff2fig2 ../Problems/10-Differential-Equations/002-diff-eq-2/Sol' on page
+ 421 undefined on input line 32.
+
+
+[421 <../Problems/10-Differential-Equations/002-diff-eq-2/diff2fig1.pdf>]
+
+LaTeX Warning: Reference `pm:Problems/10-Differential-Equations/002-diff-eq-2/S
+:fig:diff2fig2 ../Problems/10-Differential-Equations/002-diff-eq-2/Sol' on page
+ 422 undefined on input line 34.
+
+
+LaTeX Warning: Reference `pm:Problems/10-Differential-Equations/002-diff-eq-2/S
+:fig:diff2fig3 ../Problems/10-Differential-Equations/002-diff-eq-2/Sol' on page
+ 422 undefined on input line 42.
+
+)
+[422 <../Problems/10-Differential-Equations/002-diff-eq-2/diff2fig2.pdf> <../Pr
+oblems/10-Differential-Equations/002-diff-eq-2/diff2fig3.pdf>]
+Overfull \hbox (57.25255pt too wide) in paragraph at lines 2562--2562
+[]\OT1/cmtt/m/n/8 -sigma*exp(-t1*sigma)*cos(wd*t1)-wd*sin(wd*t1)*exp(-sigma*t1)
+ -sigma*exp(-t1*sigma)*sin(wd*t1)+wd*cos(wd*t1)*exp(-sigma*t1)][] 
+
+[423]
+(../Problems/10-Differential-Equations/003-diff-eq-3/diff-eq-3-solution.tex
+Underfull \hbox (badness 10000) in paragraph at lines 16--17
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 24--25
+
+
+LaTeX Warning: Reference `pm:Problems/10-Differential-Equations/003-diff-eq-3/S
+:fig:diff3plots ../Problems/10-Differential-Equations/003-diff-eq-3/Sol' on pag
+e 424 undefined on input line 33.
+
+
+[424 <../Problems/10-Differential-Equations/003-diff-eq-3/diff3poles.pdf>])
+[425 <../Problems/10-Differential-Equations/003-diff-eq-3/diff3plots.pdf>]
+[426]
+(../Problems/10-Differential-Equations/004-euler-theorem-1/euler-theorem-1-solu
+tion.tex
+Overfull \hbox (57.05379pt too wide) in alignment at lines 9--16
+ [][][] []
+
+LaTeX Warning: Reference `pm:Problems/10-Differential-Equations/004-euler-theor
+em-1/S:fig:eulerfig ../Problems/10-Differential-Equations/004-euler-theorem-1/S
+ol' on page 427 undefined on input line 36.
+
+
+[427])
+[428 <../Problems/10-Differential-Equations/004-euler-theorem-1/eulerfig.pdf>]
+(../Problems/10-Differential-Equations/005-euler-theorem-2/euler-theorem-2-solu
+tion.tex
+
+LaTeX Warning: Reference `prob:id:Problems/10-Differential-Equations/004-euler-
+theorem-1/P' on page 429 undefined on input line 8.
+
+
+LaTeX Warning: Reference `prob:id:Problems/10-Differential-Equations/004-euler-
+theorem-1/P' on page 429 undefined on input line 29.
+
+)
+[429]
+(../Problems/10-Differential-Equations/006-Force-Step/Force-Step-solution.tex)
+[430 <../Problems/10-Differential-Equations/006-Force-Step/force1.pdf>]
+(./nosolution.tex)
+[431] (../Problems/10-Differential-Equations/008-zir/zir-solution.tex
+[432])
+[433] (../Problems/10-Differential-Equations/009-zsr1/zsr1-solution.tex
+Underfull \hbox (badness 10000) in paragraph at lines 1--3
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 23--25
+
+)
+[434] (../Problems/10-Differential-Equations/010-zsr-2/zsr-2-solution.tex
+
+LaTeX Warning: Reference `pm:Problems/10-Differential-Equations/010-zsr-2/S:fig
+:rotary_step_sketch ../Problems/10-Differential-Equations/010-zsr-2/Sol' on pag
+e 435 undefined on input line 5.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3--10
+
+
+LaTeX Warning: Reference `pm:Problems/10-Differential-Equations/010-zsr-2/S:fig
+:trans_step_sketch ../Problems/10-Differential-Equations/010-zsr-2/Sol' on page
+ 435 undefined on input line 12.
+
+
+LaTeX Warning: Reference `pm:Problems/10-Differential-Equations/010-zsr-2/S:fig
+:rotary_step ../Problems/10-Differential-Equations/010-zsr-2/Sol' on page 435 u
+ndefined on input line 25.
+
+
+LaTeX Warning: Reference `pm:Problems/10-Differential-Equations/010-zsr-2/S:fig
+:trans_step ../Problems/10-Differential-Equations/010-zsr-2/Sol' on page 435 un
+defined on input line 26.
+
+
+[435 <../Problems/10-Differential-Equations/010-zsr-2/rotary_step_sketch.pdf> <
+../Problems/10-Differential-Equations/010-zsr-2/trans_step_sketch.pdf>])
+[436 <../Problems/10-Differential-Equations/010-zsr-2/rotary_step.pdf> <../Prob
+lems/10-Differential-Equations/010-zsr-2/trans_step.pdf>]
+[437] (./nosolution.tex)
+[438]
+(../Problems/10-Differential-Equations/012-homogenous/homogenous-solution.tex
+
+LaTeX Warning: Reference `pm:Problems/10-Differential-Equations/012-homogenous/
+S:fig:rotationalsys ../Problems/10-Differential-Equations/012-homogenous/Sol' o
+n page 439 undefined on input line 3.
+
+
+LaTeX Warning: Reference `pm:Problems/10-Differential-Equations/012-homogenous/
+S:fig:rotationalfbd ../Problems/10-Differential-Equations/012-homogenous/Sol' o
+n page 439 undefined on input line 7.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3--10
+
+
+LaTeX Warning: Reference `pm:Problems/10-Differential-Equations/012-homogenous/
+S:eqn_inertia' on page 439 undefined on input line 21.
+
+
+LaTeX Warning: Reference `pm:Problems/10-Differential-Equations/012-homogenous/
+S:eqn_damper' on page 439 undefined on input line 21.
+
+
+[439 <../Problems/10-Differential-Equations/012-homogenous/rotationalsys.pdf>]
+
+LaTeX Warning: Reference `pm:Problems/10-Differential-Equations/012-homogenous/
+S:eqn_sys' on page 440 undefined on input line 38.
+
+
+LaTeX Warning: Reference `pm:Problems/10-Differential-Equations/012-homogenous/
+S:fig:rotstepresponse ../Problems/10-Differential-Equations/012-homogenous/Sol'
+ on page 440 undefined on input line 66.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 58--67
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 58--67
+
+
+[440 <../Problems/10-Differential-Equations/012-homogenous/rotationalfbd.pdf>]
+
+LaTeX Warning: Reference `pm:Problems/10-Differential-Equations/012-homogenous/
+S:eqn_sys' on page 441 undefined on input line 75.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 89--90
+
+
+LaTeX Warning: Reference `pm:Problems/10-Differential-Equations/012-homogenous/
+S:eqn_sys' on page 441 undefined on input line 95.
+
+
+[441 <../Problems/10-Differential-Equations/012-homogenous/rotstepresponse.pdf>
+]
+Underfull \hbox (badness 10000) in paragraph at lines 107--108
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 107--108
+
+
+LaTeX Warning: Reference `pm:Problems/10-Differential-Equations/012-homogenous/
+S:fig:sinresponse ../Problems/10-Differential-Equations/012-homogenous/Sol' on 
+page 442 undefined on input line 124.
+
+)
+[442 <../Problems/10-Differential-Equations/012-homogenous/sinresponse.pdf>]
+(./nosolution.tex)
+[443]
+(../Problems/11-Frequency-Response/002-Sketch-Bode-Plots/Sketch-Bode-Plots-solu
+tion.tex)
+[444 <../Problems/11-Frequency-Response/002-Sketch-Bode-Plots/sketch_sol_1.pdf>
+]
+[445 <../Problems/11-Frequency-Response/002-Sketch-Bode-Plots/sketch_sol_2.pdf>
+]
+(../Problems/11-Frequency-Response/003-LC-Frequency-Response/LC-Frequency-Respo
+nse-Solution.tex
+
+LaTeX Warning: Reference `pm:Problems/11-Frequency-Response/003-LC-Frequency-Re
+sponse/S:fig:polezero ../Problems/11-Frequency-Response/003-LC-Frequency-Respon
+se/Sol' on page 446 undefined on input line 22.
+
+
+[446 <../Problems/11-Frequency-Response/003-LC-Frequency-Response/polezero.pdf>
+]
+
+LaTeX Warning: Reference `pm:Problems/11-Frequency-Response/003-LC-Frequency-Re
+sponse/S:fig:stepresponse ../Problems/11-Frequency-Response/003-LC-Frequency-Re
+sponse/Sol' on page 447 undefined on input line 41.
+
+
+[447 <../Problems/11-Frequency-Response/003-LC-Frequency-Response/stepresponse.
+pdf>]
+
+LaTeX Warning: Reference `pm:Problems/11-Frequency-Response/003-LC-Frequency-Re
+sponse/S:fig:bode ../Problems/11-Frequency-Response/003-LC-Frequency-Response/S
+ol' on page 448 undefined on input line 52.
+
+)
+[448 <../Problems/11-Frequency-Response/003-LC-Frequency-Response/bode.pdf>]
+(../Problems/11-Frequency-Response/004-LRC-Frequency-Response/LRC-Frequency-Res
+ponse-Solution.tex
+
+LaTeX Warning: Reference `pm:Problems/11-Frequency-Response/004-LRC-Frequency-R
+esponse/S:fig:polezero ../Problems/11-Frequency-Response/004-LRC-Frequency-Resp
+onse/Sol' on page 449 undefined on input line 27.
+
+
+[449]
+
+LaTeX Warning: Reference `pm:Problems/11-Frequency-Response/004-LRC-Frequency-R
+esponse/S:fig:stepresponse ../Problems/11-Frequency-Response/004-LRC-Frequency-
+Response/Sol' on page 450 undefined on input line 37.
+
+
+[450 <../Problems/11-Frequency-Response/004-LRC-Frequency-Response/polezero.pdf
+>]
+
+LaTeX Warning: Reference `pm:Problems/11-Frequency-Response/004-LRC-Frequency-R
+esponse/S:fig:bode ../Problems/11-Frequency-Response/004-LRC-Frequency-Response
+/Sol' on page 451 undefined on input line 49.
+
+
+[451 <../Problems/11-Frequency-Response/004-LRC-Frequency-Response/stepresponse
+.pdf>])
+[452 <../Problems/11-Frequency-Response/004-LRC-Frequency-Response/bode.pdf>]
+(./nosolution.tex)
+[453]
+(../Problems/12-Signals,-Transforms,-and-Transfer-Functions/001-First-Order-Zer
+os/First-Order-Zeros-solution.tex
+
+LaTeX Warning: Reference `pm:Problems/12-Signals,-Transforms,-and-Transfer-Func
+tions/001-First-Order-Zeros/S:fig:first1 ../Problems/12-Signals,-Transforms,-an
+d-Transfer-Functions/001-First-Order-Zeros/Sol' on page 454 undefined on input 
+line 37.
+
+
+LaTeX Warning: Reference `pm:Problems/12-Signals,-Transforms,-and-Transfer-Func
+tions/001-First-Order-Zeros/S:fig:first2 ../Problems/12-Signals,-Transforms,-an
+d-Transfer-Functions/001-First-Order-Zeros/Sol' on page 454 undefined on input 
+line 38.
+
+
+[454]
+
+LaTeX Warning: Reference `pm:Problems/12-Signals,-Transforms,-and-Transfer-Func
+tions/001-First-Order-Zeros/S:fig:first3 ../Problems/12-Signals,-Transforms,-an
+d-Transfer-Functions/001-First-Order-Zeros/Sol' on page 455 undefined on input 
+line 55.
+
+
+[455 <../Problems/12-Signals,-Transforms,-and-Transfer-Functions/001-First-Orde
+r-Zeros/first1.pdf> <../Problems/12-Signals,-Transforms,-and-Transfer-Functions
+/001-First-Order-Zeros/first2.pdf>])
+[456 <../Problems/12-Signals,-Transforms,-and-Transfer-Functions/001-First-Orde
+r-Zeros/first3.pdf>]
+(../Problems/12-Signals,-Transforms,-and-Transfer-Functions/002-Laplace/Laplace
+-solution.tex)
+[457]
+(../Problems/12-Signals,-Transforms,-and-Transfer-Functions/003-Step-Zero/Step-
+Zero-Solution.tex)
+[458]
+[459 <../Problems/12-Signals,-Transforms,-and-Transfer-Functions/003-Step-Zero/
+steppoles.pdf>]
+(../Problems/12-Signals,-Transforms,-and-Transfer-Functions/004-laplace-to-time
+/laplace-to-time-solution.tex)
+[460]
+(../Problems/12-Signals,-Transforms,-and-Transfer-Functions/005-time-to-laplace
+/time-to-laplace-solution.tex)
+[461]
+(../Problems/12-Signals,-Transforms,-and-Transfer-Functions/006-laplace-transfo
+rm/laplace-transform-solution.tex)
+[462]
+(../Problems/12-Signals,-Transforms,-and-Transfer-Functions/007-signal-in-time-
+and-frequency-domain/signal-in-time-and-frequency-domain-solution.tex
+
+LaTeX Warning: Reference `pm:Problems/12-Signals,-Transforms,-and-Transfer-Func
+tions/007-signal-in-time-and-frequency-domain/S:eq:first' on page 463 undefined
+ on input line 25.
+
+)
+[463 <../Problems/12-Signals,-Transforms,-and-Transfer-Functions/007-signal-in-
+time-and-frequency-domain/sketchsignal.pdf>]
+(../Problems/12-Signals,-Transforms,-and-Transfer-Functions/008-transfer-functi
+on-and-time-constants/transfer-function-and-time-constants-solution.tex
+
+LaTeX Warning: Reference `pm:Problems/12-Signals,-Transforms,-and-Transfer-Func
+tions/008-transfer-function-and-time-constants/S:fig:polezerosym ../Problems/12
+-Signals,-Transforms,-and-Transfer-Functions/008-transfer-function-and-time-con
+stants/Sol' on page 464 undefined on input line 53.
+
+
+[464]
+[465 <../Problems/12-Signals,-Transforms,-and-Transfer-Functions/008-transfer-f
+unction-and-time-constants/polezerosym.pdf>]
+[466 <../Problems/12-Signals,-Transforms,-and-Transfer-Functions/008-transfer-f
+unction-and-time-constants/casei.pdf> <../Problems/12-Signals,-Transforms,-and-
+Transfer-Functions/008-transfer-function-and-time-constants/caseii.pdf>])
+[467 <../Problems/12-Signals,-Transforms,-and-Transfer-Functions/008-transfer-f
+unction-and-time-constants/caseiii.pdf>]
+(../Problems/12-Signals,-Transforms,-and-Transfer-Functions/009-Fourier-Series-
+Inputs/Fourier-Series-Inputs-solution.tex
+[468 <../Problems/12-Signals,-Transforms,-and-Transfer-Functions/009-Fourier-Se
+ries-Inputs/pset9_sol_1.pdf>]
+[469 <../Problems/12-Signals,-Transforms,-and-Transfer-Functions/009-Fourier-Se
+ries-Inputs/pset9_sol_2.pdf>]
+[470 <../Problems/12-Signals,-Transforms,-and-Transfer-Functions/009-Fourier-Se
+ries-Inputs/pset9_sol_3.pdf>]
+[471 <../Problems/12-Signals,-Transforms,-and-Transfer-Functions/009-Fourier-Se
+ries-Inputs/pset9_sol_4.pdf>]
+[472 <../Problems/12-Signals,-Transforms,-and-Transfer-Functions/009-Fourier-Se
+ries-Inputs/pset9_sol_5.pdf>]
+[473 <../Problems/12-Signals,-Transforms,-and-Transfer-Functions/009-Fourier-Se
+ries-Inputs/pset9_sol_6.pdf>])
+[474 <../Problems/12-Signals,-Transforms,-and-Transfer-Functions/009-Fourier-Se
+ries-Inputs/pset9_sol_7.pdf>]
+[475 <../Problems/12-Signals,-Transforms,-and-Transfer-Functions/009-Fourier-Se
+ries-Inputs/pset9_sol_8.pdf>]
+(../Problems/12-Signals,-Transforms,-and-Transfer-Functions/010-spring-mass-sys
+tem/spring-mass-system-solution.tex
+[476 <../Problems/12-Signals,-Transforms,-and-Transfer-Functions/010-spring-mas
+s-system/pset_2_p3.pdf>]
+
+LaTeX Warning: Reference `pm:Problems/12-Signals,-Transforms,-and-Transfer-Func
+tions/010-spring-mass-system/S:fig:pset_2_p3 ../Problems/12-Signals,-Transforms
+,-and-Transfer-Functions/010-spring-mass-system/Sol' on page 477 undefined on i
+nput line 43.
+
+
+LaTeX Warning: Reference `pm:Problems/12-Signals,-Transforms,-and-Transfer-Func
+tions/010-spring-mass-system/S:fig:pset2_3_b ../Problems/12-Signals,-Transforms
+,-and-Transfer-Functions/010-spring-mass-system/Sol' on page 477 undefined on i
+nput line 54.
+
+)
+[477 <../Problems/12-Signals,-Transforms,-and-Transfer-Functions/010-spring-mas
+s-system/pset2_3_b.pdf>]
+[478]
+(../Problems/12-Signals,-Transforms,-and-Transfer-Functions/011-Transfer-Functi
+on/Transfer-Function-Solution.tex
+
+LaTeX Warning: Reference `pm:Problems/12-Signals,-Transforms,-and-Transfer-Func
+tions/011-Transfer-Function/S:fig:tfsfig1 ../Problems/12-Signals,-Transforms,-a
+nd-Transfer-Functions/011-Transfer-Function/Sol' on page 479 undefined on input
+ line 15.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 15--16
+
+
+LaTeX Warning: Reference `pm:Problems/12-Signals,-Transforms,-and-Transfer-Func
+tions/011-Transfer-Function/S:fig:tfsfig2 ../Problems/12-Signals,-Transforms,-a
+nd-Transfer-Functions/011-Transfer-Function/Sol' on page 479 undefined on input
+ line 40.
+
+
+[479 <../Problems/12-Signals,-Transforms,-and-Transfer-Functions/011-Transfer-F
+unction/tfsfig1.pdf>])
+[480 <../Problems/12-Signals,-Transforms,-and-Transfer-Functions/011-Transfer-F
+unction/tfsfig2.pdf>]
+(../Problems/13-Controls/001-Rooftop-Antenna/rooftop-antenna-solution.tex
+
+LaTeX Warning: Reference `pm:Problems/13-Controls/001-Rooftop-Antenna/S:fig:blo
+ckdiagram ../Problems/13-Controls/001-Rooftop-Antenna/Sol' on page 481 undefine
+d on input line 5.
+
+
+LaTeX Warning: Reference `pm:Problems/13-Controls/001-Rooftop-Antenna/S:fig:blo
+ckdiagram ../Problems/13-Controls/001-Rooftop-Antenna/Sol' on page 481 undefine
+d on input line 14.
+
+
+LaTeX Warning: Reference `pm:Problems/13-Controls/001-Rooftop-Antenna/S:fig:blo
+ckdiagram ../Problems/13-Controls/001-Rooftop-Antenna/Sol' on page 481 undefine
+d on input line 22.
+
+
+LaTeX Warning: Reference `pm:Problems/13-Controls/001-Rooftop-Antenna/S:fig:blo
+ckdiagram ../Problems/13-Controls/001-Rooftop-Antenna/Sol' on page 481 undefine
+d on input line 23.
+
+
+LaTeX Warning: Reference `pm:Problems/13-Controls/001-Rooftop-Antenna/S:fig:blo
+ckdiagram ../Problems/13-Controls/001-Rooftop-Antenna/Sol' on page 481 undefine
+d on input line 27.
+
+
+LaTeX Warning: Reference `pm:Problems/13-Controls/001-Rooftop-Antenna/S:fig:blo
+ckdiagram ../Problems/13-Controls/001-Rooftop-Antenna/Sol' on page 481 undefine
+d on input line 27.
+
+
+LaTeX Warning: Reference `pm:Problems/13-Controls/001-Rooftop-Antenna/S:fig:blo
+ckdiagram ../Problems/13-Controls/001-Rooftop-Antenna/Sol' on page 481 undefine
+d on input line 29.
+
+
+LaTeX Warning: Reference `pm:Problems/13-Controls/001-Rooftop-Antenna/S:fig:blo
+ckdiagram ../Problems/13-Controls/001-Rooftop-Antenna/Sol' on page 481 undefine
+d on input line 46.
+
+
+[481]
+
+LaTeX Warning: Reference `pm:Problems/13-Controls/001-Rooftop-Antenna/S:fig:pol
+estep ../Problems/13-Controls/001-Rooftop-Antenna/Sol' on page 482 undefined on
+ input line 61.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 60--63
+
+
+[482 <../Problems/13-Controls/001-Rooftop-Antenna/blockdiagram.pdf>]
+
+LaTeX Warning: Reference `pm:Problems/13-Controls/001-Rooftop-Antenna/S:fig:bod
+e10 ../Problems/13-Controls/001-Rooftop-Antenna/Sol' on page 483 undefined on i
+nput line 68.
+
+
+LaTeX Warning: Reference `pm:Problems/13-Controls/001-Rooftop-Antenna/S:fig:pol
+estep ../Problems/13-Controls/001-Rooftop-Antenna/Sol' on page 483 undefined on
+ input line 79.
+
+
+LaTeX Warning: Reference `pm:Problems/13-Controls/001-Rooftop-Antenna/S:fig:bod
+e10 ../Problems/13-Controls/001-Rooftop-Antenna/Sol' on page 483 undefined on i
+nput line 81.
+
+
+[483 <../Problems/13-Controls/001-Rooftop-Antenna/polestep.pdf> <../Problems/13
+-Controls/001-Rooftop-Antenna/bode10.pdf>]
+
+LaTeX Warning: Reference `pm:Problems/13-Controls/001-Rooftop-Antenna/S:fig:bod
+e2 ../Problems/13-Controls/001-Rooftop-Antenna/Sol' on page 484 undefined on in
+put line 94.
+
+
+LaTeX Warning: Reference `pm:Problems/13-Controls/001-Rooftop-Antenna/S:fig:pol
+estep100 ../Problems/13-Controls/001-Rooftop-Antenna/Sol' on page 484 undefined
+ on input line 112.
+
+
+LaTeX Warning: Reference `pm:Problems/13-Controls/001-Rooftop-Antenna/S:fig:bod
+e100 ../Problems/13-Controls/001-Rooftop-Antenna/Sol' on page 484 undefined on 
+input line 114.
+
+
+LaTeX Warning: Reference `pm:Problems/13-Controls/001-Rooftop-Antenna/S:fig:bod
+eneg100 ../Problems/13-Controls/001-Rooftop-Antenna/Sol' on page 484 undefined 
+on input line 115.
+
+
+[484 <../Problems/13-Controls/001-Rooftop-Antenna/bode2.pdf>]
+[485 <../Problems/13-Controls/001-Rooftop-Antenna/polestep100.pdf>]
+[486 <../Problems/13-Controls/001-Rooftop-Antenna/bode100.pdf> <../Problems/13-
+Controls/001-Rooftop-Antenna/bodeneg100.pdf>]
+
+LaTeX Warning: Reference `pm:Problems/13-Controls/001-Rooftop-Antenna/S:fig:pol
+estep1000 ../Problems/13-Controls/001-Rooftop-Antenna/Sol' on page 487 undefine
+d on input line 150.
+
+
+LaTeX Warning: Reference `pm:Problems/13-Controls/001-Rooftop-Antenna/S:fig:bod
+e1000 ../Problems/13-Controls/001-Rooftop-Antenna/Sol' on page 487 undefined on
+ input line 152.
+
+
+LaTeX Warning: Reference `pm:Problems/13-Controls/001-Rooftop-Antenna/S:fig:bod
+eneg1000 ../Problems/13-Controls/001-Rooftop-Antenna/Sol' on page 487 undefined
+ on input line 155.
+
+
+[487 <../Problems/13-Controls/001-Rooftop-Antenna/polestep1000.pdf>])
+[488 <../Problems/13-Controls/001-Rooftop-Antenna/bode1000.pdf> <../Problems/13
+-Controls/001-Rooftop-Antenna/bodeneg1000.pdf>] (./nosolution.tex)
+[489] (../Problems/13-Controls/003-Third-Order/Third-Order-Solution.tex
+
+LaTeX Warning: Reference `pm:Problems/13-Controls/003-Third-Order/S:fig:2_003HW
+_7Sol_4 ../Problems/13-Controls/003-Third-Order/Sol' on page 490 undefined on i
+nput line 2.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 17--20
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 21--25
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 26--30
+
+
+[490 <../Problems/13-Controls/003-Third-Order/2_003HW_7Sol_4.pdf>]
+Overfull \hbox (8.93163pt too wide) in alignment at lines 78--87
+ [][][] []
+
+[491])
+[492] (../Problems/13-Controls/004-Error-Constants/Error-Constants-solution.tex
+)
+[493 <../Problems/13-Controls/004-Error-Constants/error_solution.pdf>]
+(../Problems/13-Controls/005-System-Type/System-Type-solution.tex
+[494 <../Problems/13-Controls/005-System-Type/systype_sol1.pdf>]
+[495 <../Problems/13-Controls/005-System-Type/systype_sol2.pdf>]
+[496 <../Problems/13-Controls/005-System-Type/systype_sol3.pdf>])
+[497 <../Problems/13-Controls/005-System-Type/systype_sol4.pdf>]
+[498 <../Problems/13-Controls/005-System-Type/systype_sol5.pdf>]
+(../Problems/13-Controls/006-Unity-Feedback/Unity-Feedback-solution.tex)
+[499 <../Problems/13-Controls/006-Unity-Feedback/sol_unity.pdf>]
+[500 <../Problems/13-Controls/006-Unity-Feedback/sol_unity2.pdf, page is rotate
+d 90 degrees>] (./nosolution.tex)
+[501]
+(../Problems/14-Motors-and-Transformers/001-Locked-Load/Locked-Load-Solution.te
+x
+
+LaTeX Warning: Reference `pm:Problems/14-Motors-and-Transformers/001-Locked-Loa
+d/S:fig:2_003HW_7Sol_3 ../Problems/14-Motors-and-Transformers/001-Locked-Load/S
+ol' on page 502 undefined on input line 8.
+
+
+[502 <../Problems/14-Motors-and-Transformers/001-Locked-Load/2_003HW_7Sol_3.pdf
+>]
+Overfull \hbox (3.18513pt too wide) detected at line 74
+\OML/cmm/m/it/10.95 ![] \OT1/cmr/m/n/10.95 = [] = [] = 15\OML/cmm/m/it/10.95 :\
+OT1/cmr/m/n/10.95 75[] [] \OML/cmm/m/it/10.95 ^^P \OT1/cmr/m/n/10.95 = [] = [] 
+= 0\OML/cmm/m/it/10.95 :\OT1/cmr/m/n/10.95 0762
+
+[503]
+Underfull \hbox (badness 10000) in paragraph at lines 170--175
+
+)
+[504]
+(../Problems/14-Motors-and-Transformers/002-Motoring-with-a-Capacitor/Motoring-
+with-a-Capacitor-solution.tex
+
+LaTeX Warning: Reference `pm:Problems/14-Motors-and-Transformers/002-Motoring-w
+ith-a-Capacitor/S:fig:fbd ../Problems/14-Motors-and-Transformers/002-Motoring-w
+ith-a-Capacitor/Sol' on page 505 undefined on input line 3.
+
+)
+[505 <../Problems/14-Motors-and-Transformers/002-Motoring-with-a-Capacitor/fbd.
+pdf>]
+(../Problems/14-Motors-and-Transformers/003-Stage-Leadscrew/Stage-Leadscrew-Sol
+ution.tex
+
+LaTeX Warning: Reference `pm:Problems/14-Motors-and-Transformers/003-Stage-Lead
+screw/S:eq:motion1' on page 506 undefined on input line 19.
+
+
+LaTeX Warning: Reference `pm:Problems/14-Motors-and-Transformers/003-Stage-Lead
+screw/S:eq:motion2' on page 506 undefined on input line 19.
+
+
+LaTeX Warning: Reference `pm:Problems/14-Motors-and-Transformers/003-Stage-Lead
+screw/S:eq:xtheta' on page 506 undefined on input line 24.
+
+
+LaTeX Warning: Reference `pm:Problems/14-Motors-and-Transformers/003-Stage-Lead
+screw/S:eq:lap2' on page 506 undefined on input line 24.
+
+)
+[506]
+(../Problems/14-Motors-and-Transformers/004-mass-and-pulley/mass-and-pulley-sol
+ution.tex
+[507 <../Problems/14-Motors-and-Transformers/004-mass-and-pulley/pulleyfbd.pdf>
+])
+[508]
+(../Problems/14-Motors-and-Transformers/005-DC-Motors/DC-Motors-Solution.tex)
+[509]
+(../Problems/14-Motors-and-Transformers/006-Gear-Train/Gear-Train-Solution.tex
+
+LaTeX Warning: Reference `pm:Problems/14-Motors-and-Transformers/006-Gear-Train
+/S:fig:geartrain2 ../Problems/14-Motors-and-Transformers/006-Gear-Train/Sol' on
+ page 510 undefined on input line 5.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 38--42
+
+
+LaTeX Warning: Reference `pm:Problems/14-Motors-and-Transformers/006-Gear-Train
+/S:fig:geartrain3 ../Problems/14-Motors-and-Transformers/006-Gear-Train/Sol' on
+ page 510 undefined on input line 44.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 44--48
+
+
+[510 <../Problems/14-Motors-and-Transformers/006-Gear-Train/geartrain2.pdf>])
+[511 <../Problems/14-Motors-and-Transformers/006-Gear-Train/geartrain3.pdf>]
+(../Problems/14-Motors-and-Transformers/007-Non-Ideal-Transformer/Non-Ideal-Tra
+nsformer-Solution.tex
+
+LaTeX Warning: Reference `pm:Problems/14-Motors-and-Transformers/007-Non-Ideal-
+Transformer/S:fig:nitfig1 ../Problems/14-Motors-and-Transformers/007-Non-Ideal-
+Transformer/Sol' on page 512 undefined on input line 27.
+
+
+[512 <../Problems/14-Motors-and-Transformers/007-Non-Ideal-Transformer/nitfig1.
+pdf>]
+
+LaTeX Warning: Reference `pm:Problems/14-Motors-and-Transformers/007-Non-Ideal-
+Transformer/S:fig:nitfig2 ../Problems/14-Motors-and-Transformers/007-Non-Ideal-
+Transformer/Sol' on page 513 undefined on input line 88.
+
+
+[513])
+[514 <../Problems/14-Motors-and-Transformers/007-Non-Ideal-Transformer/nitfig2.
+pdf>]
+(../Problems/14-Motors-and-Transformers/008-equivalent-mass-and-inertia2/equiva
+lent-mass-and-inertia2-solution.tex
+[515 <../Problems/14-Motors-and-Transformers/008-equivalent-mass-and-inertia2/p
+1a.pdf> <../Problems/14-Motors-and-Transformers/008-equivalent-mass-and-inertia
+2/p1b.pdf>])
+[516 <../Problems/14-Motors-and-Transformers/008-equivalent-mass-and-inertia2/p
+1c.pdf>] (./nosolution.tex)
+[517] (./nosolution.tex)
+[518]
+(../Problems/15-MATLAB-and-Simulink/001-Spirograph/Spirograph-solution.tex
+
+LaTeX Warning: Reference `pm:Problems/15-MATLAB-and-Simulink/001-Spirograph/S:f
+ig:graph1 ../Problems/15-MATLAB-and-Simulink/001-Spirograph/Sol' on page 519 un
+defined on input line 6.
+
+
+[519 <../Problems/15-MATLAB-and-Simulink/001-Spirograph/graph1.pdf>]
+Underfull \hbox (badness 10000) in paragraph at lines 36--37
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 38--39
+
+
+LaTeX Warning: Reference `pm:Problems/15-MATLAB-and-Simulink/001-Spirograph/S:f
+ig:graph1 ../Problems/15-MATLAB-and-Simulink/001-Spirograph/Sol' on page 520 un
+defined on input line 40.
+
+
+[520 <../Problems/15-MATLAB-and-Simulink/001-Spirograph/graph2.pdf>])
+[521 <../Problems/15-MATLAB-and-Simulink/001-Spirograph/graph3.pdf>]
+[522]
+(../Problems/15-MATLAB-and-Simulink/002-Matlab-Plotting/Matlab-Plotting-solutio
+n.tex)
+[523 <../Problems/15-MATLAB-and-Simulink/002-Matlab-Plotting/matlabplot_soln1.p
+df>]
+[524 <../Problems/15-MATLAB-and-Simulink/002-Matlab-Plotting/matlabplot_soln2.p
+df>] (./nosolution.tex)
+[525]
+(../Problems/15-MATLAB-and-Simulink/004-Wackygraph/Wackygraph-solution.tex
+
+LaTeX Warning: Reference `pm:Problems/15-MATLAB-and-Simulink/004-Wackygraph/S:f
+ig:fig1_wacky_sol ../Problems/15-MATLAB-and-Simulink/004-Wackygraph/Sol' on pag
+e 526 undefined on input line 4.
+
+
+LaTeX Warning: Reference `pm:Problems/15-MATLAB-and-Simulink/004-Wackygraph/S:f
+ig:fig2_wacky_sol ../Problems/15-MATLAB-and-Simulink/004-Wackygraph/Sol' on pag
+e 526 undefined on input line 25.
+
+
+LaTeX Warning: Reference `pm:Problems/15-MATLAB-and-Simulink/004-Wackygraph/S:w
+acky' on page 526 undefined on input line 28.
+
+
+[526 <../Problems/15-MATLAB-and-Simulink/004-Wackygraph/fig1_wacky_sol.pdf>]
+
+LaTeX Warning: Reference `pm:Problems/15-MATLAB-and-Simulink/004-Wackygraph/S:f
+ig:fig3_wacky_sol ../Problems/15-MATLAB-and-Simulink/004-Wackygraph/Sol' on pag
+e 527 undefined on input line 67.
+
+
+[527 <../Problems/15-MATLAB-and-Simulink/004-Wackygraph/fig2_wacky_sol.pdf>]
+[528])
+[529 <../Problems/15-MATLAB-and-Simulink/004-Wackygraph/fig3_wacky_sol.pdf>]
+(../Problems/16-Case-Studies/001-CD-Player-1/CD-Player-1-Solution.tex
+Underfull \hbox (badness 10000) in paragraph at lines 63--72
+
+
+[530])
+[531] (../Problems/16-Case-Studies/002-CD-Player-2/CD-Player-2-Solution.tex
+
+LaTeX Warning: Reference `prob:id:Problems/16-Case-Studies/001-CD-Player-1/P' o
+n page 532 undefined on input line 7.
+
+
+LaTeX Warning: Reference `pm:Problems/16-Case-Studies/002-CD-Player-2/S:fig:2_0
+03HW_7Sol_2 ../Problems/16-Case-Studies/002-CD-Player-2/Sol' on page 532 undefi
+ned on input line 49.
+
+
+[532])
+[533 <../Problems/16-Case-Studies/002-CD-Player-2/2_003HW_7Sol_2.pdf>]
+[534] (../Problems/16-Case-Studies/003-CD-Player-3/CD-Player-3-Solution.tex
+
+LaTeX Warning: Reference `prob:id:Problems/16-Case-Studies/001-CD-Player-1/P' o
+n page 535 undefined on input line 11.
+
+
+[535]
+[536 <../Problems/16-Case-Studies/003-CD-Player-3/2_003HW_8Sol_3_M.pdf>]
+
+LaTeX Warning: Reference `pm:Problems/16-Case-Studies/003-CD-Player-3/S:fig:2_0
+03HW_8Sol_3_M ../Problems/16-Case-Studies/003-CD-Player-3/Sol' on page 537 unde
+fined on input line 80.
+
+
+LaTeX Warning: Reference `pm:Problems/16-Case-Studies/003-CD-Player-3/S:fig:2_0
+03HW_8Sol_3_p ../Problems/16-Case-Studies/003-CD-Player-3/Sol' on page 537 unde
+fined on input line 81.
+
+
+LaTeX Warning: Reference `prob:id:Problems/04-Mechanical-Systems/021-Sliding-Da
+mped/P' on page 537 undefined on input line 82.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 91--93
+
+)
+[537 <../Problems/16-Case-Studies/003-CD-Player-3/2_003HW_8Sol_3_p.pdf>]
+(../Problems/16-Case-Studies/004-Pinewood-Derby-1/Pinewood-Derby-1-Solution.tex
+
+Underfull \hbox (badness 10000) in paragraph at lines 33--35
+
+
+[538])
+[539]
+(../Problems/16-Case-Studies/005-Pinewood-Derby-2/Pinewood-Derby-2-Solution.tex
+)
+[540]
+(../Problems/16-Case-Studies/006-Pinewood-Derby-3/Pinewood-Derby-3-Solution.tex
+
+LaTeX Warning: Reference `pm:Problems/16-Case-Studies/006-Pinewood-Derby-3/S:fi
+g:2_003HW_1_4 ../Problems/16-Case-Studies/006-Pinewood-Derby-3/Sol' on page 541
+ undefined on input line 4.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 24--25
+
+
+[541 <../Problems/16-Case-Studies/006-Pinewood-Derby-3/2_003HW_1_4.pdf> <../Pro
+blems/16-Case-Studies/006-Pinewood-Derby-3/2_003HW_1_4a.pdf>]
+
+LaTeX Warning: Reference `prob:id:Problems/16-Case-Studies/005-Pinewood-Derby-2
+/P' on page 542 undefined on input line 26.
+
+)
+[542 <../Problems/16-Case-Studies/006-Pinewood-Derby-3/2_003HW_1_4b.pdf>]
+[543]
+[544]
+(../Problems/16-Case-Studies/007-Pinewood-Derby-4/Pinewood-Derby-4-Solution.tex
+
+Underfull \hbox (badness 10000) in paragraph at lines 21--23
+
+
+[545 <../Problems/16-Case-Studies/007-Pinewood-Derby-4/2_003HW_2_1a.pdf>]
+Underfull \hbox (badness 10000) in paragraph at lines 50--53
+
+)
+[546]
+(../Problems/16-Case-Studies/008-Pinewood-Derby-5/Pinewood-Derby-5-Solution.tex
+
+LaTeX Warning: Reference `prob:id:Problems/16-Case-Studies/007-Pinewood-Derby-4
+/P' on page 547 undefined on input line 8.
+
+
+LaTeX Warning: Reference `prob:id:Problems/16-Case-Studies/007-Pinewood-Derby-4
+/P' on page 547 undefined on input line 48.
+
+
+[547]
+
+LaTeX Warning: Reference `pm:Problems/16-Case-Studies/008-Pinewood-Derby-5/S:fi
+g:2_003HW_2_2d_2 ../Problems/16-Case-Studies/008-Pinewood-Derby-5/Sol' on page 
+548 undefined on input line 62.
+
+
+LaTeX Warning: Reference `pm:Problems/16-Case-Studies/008-Pinewood-Derby-5/S:fi
+g:2_003HW-2-2d_1 ../Problems/16-Case-Studies/008-Pinewood-Derby-5/Sol' on page 
+548 undefined on input line 65.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 59--69
+
+
+[548 <../Problems/16-Case-Studies/008-Pinewood-Derby-5/2_003HW-2-2d_1.pdf>])
+Underfull \hbox (badness 10000) in paragraph at lines 72--2865
+
+
+[549 <../Problems/16-Case-Studies/008-Pinewood-Derby-5/2_003HW_2_2d_2.pdf>]
+[550]
+(../Problems/16-Case-Studies/009-Engine-Block-Vibration-1/Engine-Block-Vibratio
+n-1-Solution.tex
+[551 <../Problems/16-Case-Studies/009-Engine-Block-Vibration-1/2_003HW_9Sol_1.p
+df>]
+[552 <../Problems/16-Case-Studies/009-Engine-Block-Vibration-1/2_003HW_9Sol_1_2
+.pdf>])
+[553 <../Problems/16-Case-Studies/009-Engine-Block-Vibration-1/2_003HW_9Sol_1_3
+.pdf>]
+(../Problems/16-Case-Studies/010-Engine-Block-Vibration-2/Engine-Block-Vibratio
+n-2-Solution.tex
+
+LaTeX Warning: Reference `prob:id:Problems/16-Case-Studies/009-Engine-Block-Vib
+ration-1/P' on page 554 undefined on input line 2.
+
+
+LaTeX Warning: Reference `prob:id:Problems/16-Case-Studies/009-Engine-Block-Vib
+ration-1/P' on page 554 undefined on input line 66.
+
+
+[554]
+[555 <../Problems/16-Case-Studies/010-Engine-Block-Vibration-2/2_003HW_9Sol_2_1
+.pdf>]
+
+LaTeX Warning: Reference `pm:Problems/16-Case-Studies/010-Engine-Block-Vibratio
+n-2/S:fig:2_003HW_9Sol_2_1 ../Problems/16-Case-Studies/010-Engine-Block-Vibrati
+on-2/Sol' on page 556 undefined on input line 89.
+
+
+LaTeX Warning: Reference `pm:Problems/16-Case-Studies/010-Engine-Block-Vibratio
+n-2/S:fig:2_003HW_9Sol_2_2 ../Problems/16-Case-Studies/010-Engine-Block-Vibrati
+on-2/Sol' on page 556 undefined on input line 89.
+
+
+LaTeX Warning: Reference `prob:id:Problems/16-Case-Studies/009-Engine-Block-Vib
+ration-1/P' on page 556 undefined on input line 90.
+
+)
+[556 <../Problems/16-Case-Studies/010-Engine-Block-Vibration-2/2_003HW_9Sol_2_2
+.pdf>]
+(../Problems/16-Case-Studies/011-Engine-Block-Vibration-3/Engine-Block-Vibratio
+n-3-Solution.tex
+
+LaTeX Warning: Reference `prob:id:Problems/16-Case-Studies/009-Engine-Block-Vib
+ration-1/P' on page 557 undefined on input line 6.
+
+
+[557 <../Problems/16-Case-Studies/011-Engine-Block-Vibration-3/2_003HW_9Sol_3_1
+.pdf>]
+[558 <../Problems/16-Case-Studies/011-Engine-Block-Vibration-3/2_003HW_9Sol_3_2
+.pdf>])
+[559 <../Problems/16-Case-Studies/011-Engine-Block-Vibration-3/2_003HW_9Sol_3_3
+.pdf>]
+[560]
+(../Problems/16-Case-Studies/012-Plate-On-Springs-1/Plate-On-Springs-1-Solution
+.tex
+Overfull \hbox (9.9711pt too wide) in paragraph at lines 28--31
+\OT1/cmr/m/n/10.95 An al-ter-na-tive form of the gen-eral so-lu-tion can be ob-
+tained by in-tro-duc-ing \OT1/cmr/m/it/10.95 Eu-ler's for-mula $[]\OT1/cmr/m/n/
+10.95 (\OML/cmm/m/it/10.95 i![]t\OT1/cmr/m/n/10.95 ) =
+
+[561])
+[562]
+(../Problems/16-Case-Studies/013-Plate-On-Springs-2/Plate-On-Springs-2-Solution
+.tex
+
+LaTeX Warning: Reference `prob:id:Problems/16-Case-Studies/012-Plate-On-Springs
+-1/P' on page 563 undefined on input line 2.
+
+
+LaTeX Warning: Reference `prob:id:Problems/16-Case-Studies/012-Plate-On-Springs
+-1/P' on page 563 undefined on input line 28.
+
+)
+[563] (./nosolution.tex)
+[564] (./nosolution.tex)
+[565] (./nosolution.tex)
+[566] (./nosolution.tex)
+[567]
+(../Problems/16-Case-Studies/018-Hydraulic-Elevator/Hydraulic-Elevator-solution
+.tex
+Underfull \hbox (badness 10000) in paragraph at lines 14--18
+
+
+[568]
+
+LaTeX Warning: Reference `pm:Problems/16-Case-Studies/018-Hydraulic-Elevator/S:
+fig:elevatorplot1 ../Problems/16-Case-Studies/018-Hydraulic-Elevator/Sol' on pa
+ge 569 undefined on input line 95.
+
+
+[569]
+Underfull \hbox (badness 10000) in paragraph at lines 105--109
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 110--114
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 115--117
+
+
+[570 <../Problems/16-Case-Studies/018-Hydraulic-Elevator/elevatorplot1.pdf>]
+
+LaTeX Warning: Reference `pm:Problems/16-Case-Studies/018-Hydraulic-Elevator/S:
+fig:elevatorplot2 ../Problems/16-Case-Studies/018-Hydraulic-Elevator/Sol' on pa
+ge 571 undefined on input line 119.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 129--137
+
+
+[571 <../Problems/16-Case-Studies/018-Hydraulic-Elevator/elevatorplot2.pdf>]
+Underfull \hbox (badness 10000) in paragraph at lines 139--141
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 143--147
+
+
+LaTeX Warning: Reference `pm:Problems/16-Case-Studies/018-Hydraulic-Elevator/S:
+fig:elevatorplot3 ../Problems/16-Case-Studies/018-Hydraulic-Elevator/Sol' on pa
+ge 572 undefined on input line 150.
+
+
+[572])
+[573 <../Problems/16-Case-Studies/018-Hydraulic-Elevator/elevatorplot3.pdf>]
+(./nosolution.tex)
+[574] (./nosolution.tex)
+[575] (./nosolution.tex)
+[576]
+(../Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/Plate-On-Springs-Dam
+ped-1-Solution.tex
+[577]
+Underfull \hbox (badness 10000) in paragraph at lines 94--97
+
+
+[578]
+[579 <../Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/2_003HW_3_1a1.p
+df>]
+
+LaTeX Warning: Reference `pm:Problems/16-Case-Studies/022-Plate-On-Springs-Damp
+ed-1/S:fig:2_003HW_3_1a1 ../Problems/16-Case-Studies/022-Plate-On-Springs-Dampe
+d-1/Sol' on page 580 undefined on input line 111.
+
+
+LaTeX Warning: Reference `pm:Problems/16-Case-Studies/022-Plate-On-Springs-Damp
+ed-1/S:fig:2_003HW_3_1a1 ../Problems/16-Case-Studies/022-Plate-On-Springs-Dampe
+d-1/Sol' on page 580 undefined on input line 111.
+
+
+LaTeX Warning: Reference `pm:Problems/16-Case-Studies/022-Plate-On-Springs-Damp
+ed-1/S:fig:2_003HW_3_1a2 ../Problems/16-Case-Studies/022-Plate-On-Springs-Dampe
+d-1/Sol' on page 580 undefined on input line 112.
+
+
+LaTeX Warning: Reference `pm:Problems/16-Case-Studies/022-Plate-On-Springs-Damp
+ed-1/S:fig:2_003HW_3_1b1 ../Problems/16-Case-Studies/022-Plate-On-Springs-Dampe
+d-1/Sol' on page 580 undefined on input line 140.
+
+
+[580 <../Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/2_003HW_3_1a2.p
+df>]
+[581 <../Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/2_003HW_3_1b1.p
+df>]
+
+LaTeX Warning: Reference `pm:Problems/16-Case-Studies/022-Plate-On-Springs-Damp
+ed-1/S:fig:2_003HW_3_1b2 ../Problems/16-Case-Studies/022-Plate-On-Springs-Dampe
+d-1/Sol' on page 582 undefined on input line 151.
+
+
+LaTeX Warning: Reference `pm:Problems/16-Case-Studies/022-Plate-On-Springs-Damp
+ed-1/S:fig:2_003HW_3_1c ../Problems/16-Case-Studies/022-Plate-On-Springs-Damped
+-1/Sol' on page 582 undefined on input line 177.
+
+
+[582 <../Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/2_003HW_3_1b2.p
+df>])
+[583 <../Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/2_003HW_3_1c.pd
+f>]
+(../Problems/16-Case-Studies/023-Plate-On-Springs-Damped-2/Plate-On-Springs-Dam
+ped-2-Solution.tex
+
+LaTeX Warning: Reference `prob:id:Problems/16-Case-Studies/022-Plate-On-Springs
+-Damped-1/P' on page 584 undefined on input line 11.
+
+
+LaTeX Warning: Reference `pm:Problems/16-Case-Studies/023-Plate-On-Springs-Damp
+ed-2/S:fig:2_003HW_3_2a ../Problems/16-Case-Studies/023-Plate-On-Springs-Damped
+-2/Sol' on page 584 undefined on input line 11.
+
+
+LaTeX Warning: Reference `pm:Problems/16-Case-Studies/023-Plate-On-Springs-Damp
+ed-2/S:fig:2_003HW_3_2b ../Problems/16-Case-Studies/023-Plate-On-Springs-Damped
+-2/Sol' on page 584 undefined on input line 16.
+
+
+LaTeX Warning: Reference `pm:Problems/16-Case-Studies/023-Plate-On-Springs-Damp
+ed-2/S:fig:2_003HW_3_2c ../Problems/16-Case-Studies/023-Plate-On-Springs-Damped
+-2/Sol' on page 584 undefined on input line 16.
+
+
+[584 <../Problems/16-Case-Studies/023-Plate-On-Springs-Damped-2/2_003HW_3_2a.pd
+f>]
+
+LaTeX Warning: Reference `prob:id:Problems/16-Case-Studies/022-Plate-On-Springs
+-Damped-1/P' on page 585 undefined on input line 24.
+
+)
+[585 <../Problems/16-Case-Studies/023-Plate-On-Springs-Damped-2/2_003HW_3_2b.pd
+f> <../Problems/16-Case-Studies/023-Plate-On-Springs-Damped-2/2_003HW_3_2c.pdf>
+]
+(../Problems/16-Case-Studies/024-Plate-On-Springs-Damped-3/Plate-On-Springs-Dam
+ped-3-Solution.tex
+
+LaTeX Warning: Reference `prob:id:Problems/16-Case-Studies/022-Plate-On-Springs
+-Damped-1/P' on page 586 undefined on input line 2.
+
+
+LaTeX Warning: Reference `prob:id:Problems/16-Case-Studies/022-Plate-On-Springs
+-Damped-1/P' on page 586 undefined on input line 17.
+
+
+LaTeX Warning: Reference `pm:Problems/16-Case-Studies/024-Plate-On-Springs-Damp
+ed-3/S:fig:2_003HW_3_3 ../Problems/16-Case-Studies/024-Plate-On-Springs-Damped-
+3/Sol' on page 586 undefined on input line 20.
+
+
+LaTeX Warning: Reference `pm:Problems/16-Case-Studies/024-Plate-On-Springs-Damp
+ed-3/S:fig:2_003HW_3_3 ../Problems/16-Case-Studies/024-Plate-On-Springs-Damped-
+3/Sol' on page 586 undefined on input line 32.
+
+
+LaTeX Warning: Reference `prob:id:Problems/16-Case-Studies/022-Plate-On-Springs
+-Damped-1/P' on page 586 undefined on input line 33.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 32--42
+
+
+[586 <../Problems/16-Case-Studies/024-Plate-On-Springs-Damped-3/2_003HW_3_3.pdf
+>])
+[587]
+(../Problems/16-Case-Studies/025-Plate-On-Springs-Damped-4/Plate-On-Springs-Dam
+ped-4-Solution.tex)
+[588]
+(../Problems/16-Case-Studies/026-Plate-On-Springs-Damped-5/Plate-On-Springs-Dam
+ped-5-Solution.tex)
+[589]
+(../Problems/16-Case-Studies/027-Plate-On-Springs-Damped-6/Plate-On-Springs-Dam
+ped-6-Solution.tex
+[590]
+[591 <../Problems/16-Case-Studies/027-Plate-On-Springs-Damped-6/2_003HW_5Sol_3_
+1.pdf> <../Problems/16-Case-Studies/027-Plate-On-Springs-Damped-6/2_003HW_5Sol_
+3_2.pdf>])
+[592 <../Problems/16-Case-Studies/027-Plate-On-Springs-Damped-6/2_003HW_5Sol_3_
+3.pdf>]
+[593]
+(../Problems/16-Case-Studies/028-Shipping-Crate-1/Shipping-Crate-1-Solution.tex
+)
+[594]
+(../Problems/16-Case-Studies/029-Shipping-Crate-2/Shipping-Crate-2-Solution.tex
+
+LaTeX Warning: Reference `pm:Problems/16-Case-Studies/029-Shipping-Crate-2/S:fi
+g:2_003HW_5Sol_1 ../Problems/16-Case-Studies/029-Shipping-Crate-2/Sol' on page 
+595 undefined on input line 2.
+
+
+[595 <../Problems/16-Case-Studies/029-Shipping-Crate-2/2_003HW_5Sol_1.pdf>])
+[596]
+(../Problems/17-Quiz-Problems/001-Block-Diagrams/Block-Diagrams-solution.tex)
+[597] (./nosolution.tex)
+[598]
+(../Problems/17-Quiz-Problems/003-Cylinder-Step/Cylinder-Step-solution.tex)
+[599]
+(../Problems/17-Quiz-Problems/004-JKC-Frequency-Response/JKC-Frequency-Response
+-solution.tex)
+[600] (./nosolution.tex)
+[601]
+(../Problems/17-Quiz-Problems/006-Op-Amp-Analysis/Op-Amp-Analysis-solution.tex
+
+LaTeX Warning: Reference `pm:Problems/17-Quiz-Problems/006-Op-Amp-Analysis/S:fi
+g:bode ../Problems/17-Quiz-Problems/006-Op-Amp-Analysis/Sol' on page 602 undefi
+ned on input line 12.
+
+
+LaTeX Warning: Reference `pm:Problems/17-Quiz-Problems/006-Op-Amp-Analysis/S:fi
+g:pole ../Problems/17-Quiz-Problems/006-Op-Amp-Analysis/Sol' on page 602 undefi
+ned on input line 14.
+
+
+[602 <../Problems/17-Quiz-Problems/006-Op-Amp-Analysis/bode.pdf>])
+[603 <../Problems/17-Quiz-Problems/006-Op-Amp-Analysis/pole.pdf>]
+(../Problems/17-Quiz-Problems/007-RLC-Circuit-Analysis/RLC-Circuit-Analysis-sol
+ution.tex
+
+LaTeX Warning: Reference `pm:Problems/17-Quiz-Problems/007-RLC-Circuit-Analysis
+/S:fig:bode ../Problems/17-Quiz-Problems/007-RLC-Circuit-Analysis/Sol' on page 
+604 undefined on input line 24.
+
+
+[604 <../Problems/17-Quiz-Problems/007-RLC-Circuit-Analysis/step.pdf>])
+[605 <../Problems/17-Quiz-Problems/007-RLC-Circuit-Analysis/bode.pdf>]
+(./nosolution.tex)
+[606] (./nosolution.tex)
+[607] (./nosolution.tex)
+[608] (./nosolution.tex)
+[609] (./nosolution.tex)
+[610] (./nosolution.tex)
+[611] (./nosolution.tex)
+[612] (./nosolution.tex)
+[613] (./nosolution.tex)
+[614] (./nosolution.tex)
+[615] (./nosolution.tex)
+[616] (./nosolution.tex)
+[617] (./nosolution.tex)
+[618] (./nosolution.tex)
+[619] (./nosolution.tex)
+[620] (./nosolution.tex)
+[621] (./nosolution.tex)
+[622] (./nosolution.tex)
+[623] (./nosolution.tex)
+[624] (./nosolution.tex)
+[625] (./nosolution.tex)
+[626] (./nosolution.tex)
+[627] (./nosolution.tex)
+[628] (./nosolution.tex)
+[629] (./nosolution.tex)
+[630] (./nosolution.tex)
+[631] (./nosolution.tex)
+[632] (./nosolution.tex)
+[633] (./nosolution.tex)
+[634]
+(../Problems/18-Math-Techniques/001-complex-expression-reduction/complex-expres
+sion-reduction-solution.tex)
+[635]
+(../Problems/18-Math-Techniques/002-Complex-Expressions/complex-expressions-sol
+ution.tex)
+[636 <../Problems/18-Math-Techniques/002-Complex-Expressions/hw1_soln1.pdf>]
+(../Problems/18-Math-Techniques/003-Matrix-Operation-Practice/Matrix-Operation-
+Practice-solution.tex)
+[637 <../Problems/18-Math-Techniques/003-Matrix-Operation-Practice/matrix_soln3
+.pdf>] (./nosolution.tex)
+[638] (../Problems/19-Recitation-Problems/002-R2/R2-Solution.tex
+[639]
+[640 <../Problems/19-Recitation-Problems/002-R2/figR2s-1.pdf> <../Problems/19-R
+ecitation-Problems/002-R2/figR2s-2.pdf>]
+[641 <../Problems/19-Recitation-Problems/002-R2/figR2s-3.pdf>]
+[642 <../Problems/19-Recitation-Problems/002-R2/figR2s-4.pdf> <../Problems/19-R
+ecitation-Problems/002-R2/figR2s-5.pdf>]
+[643 <../Problems/19-Recitation-Problems/002-R2/figR2s-6.pdf> <../Problems/19-R
+ecitation-Problems/002-R2/figR2s-7.pdf>]
+Underfull \hbox (badness 10000) in paragraph at lines 66--69
+
+)
+[644 <../Problems/19-Recitation-Problems/002-R2/figR2s-8.pdf>]
+(../Problems/19-Recitation-Problems/003-R3/R3-Solution.tex
+[645 <../Problems/19-Recitation-Problems/003-R3/figR3s.pdf>])
+[646] (../Problems/19-Recitation-Problems/004-R4/R4-Solution.tex)
+[647] (../Problems/19-Recitation-Problems/005-R5/R5-Solution.tex
+Underfull \hbox (badness 10000) in paragraph at lines 6--7
+
+
+LaTeX Warning: Reference `pm:Problems/19-Recitation-Problems/005-R5/S:fig:figR5
+s ../Problems/19-Recitation-Problems/005-R5/Sol' on page 648 undefined on input
+ line 56.
+
+
+[648])
+[649 <../Problems/19-Recitation-Problems/005-R5/figR5s.pdf>]
+(../Problems/19-Recitation-Problems/006-R6/R6-Solution.tex
+[650 <../Problems/19-Recitation-Problems/006-R6/figR6s.pdf>])
+[651] (./nosolution.tex)
+[652] (./nosolution.tex)
+[653] (./nosolution.tex)
+[654] (./nosolution.tex)
+[655] (../Problems/19-Recitation-Problems/011-R10A/R10A-Solution.tex
+[656 <../Problems/19-Recitation-Problems/011-R10A/figR10A-1.pdf>])
+[657 <../Problems/19-Recitation-Problems/011-R10A/figR10A-2.pdf> <../Problems/1
+9-Recitation-Problems/011-R10A/figR10A-3.pdf>] (./nosolution.tex)
+[658] (./nosolution.tex)
+[659] (./nosolution.tex)
+[660] (../Problems/20-Recitation-Quizzes/001-R1Q/R1Q-Solution.tex)
+[661] (../Problems/20-Recitation-Quizzes/002-R2Q/R2Q-Solution.tex
+Underfull \hbox (badness 10000) in paragraph at lines 5--6
+
+)
+[662 <../Problems/20-Recitation-Quizzes/002-R2Q/figR2Qs.pdf>]
+(../Problems/20-Recitation-Quizzes/003-R3Q/R3Q-Solution.tex)
+[663 <../Problems/20-Recitation-Quizzes/003-R3Q/figR3Qs.pdf>]
+(../Problems/20-Recitation-Quizzes/004-R4Q/R4Q-Solution.tex)
+[664 <../Problems/20-Recitation-Quizzes/004-R4Q/figR4Qs.pdf>]
+(../Problems/20-Recitation-Quizzes/005-R5Q/R5Q-Solution.tex)
+[665 <../Problems/20-Recitation-Quizzes/005-R5Q/figR5Qs.pdf>]
+(../Problems/20-Recitation-Quizzes/006-R6Q/R6Q-Solution.tex)
+[666] (./nosolution.tex)
+[667] (./nosolution.tex)
+[668] (./nosolution.tex)
+[669] (./nosolution.tex)
+[670] (./nosolution.tex)
+[671] (./nosolution.tex)
+[672] (./nosolution.tex)
+[673] (./nosolution.tex)
+[674] (./Archive.aux)
+
+LaTeX Warning: There were undefined references.
+
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+
+Package rerunfilecheck Warning: File `Archive.out' has changed.
+(rerunfilecheck)                Rerun to get outlines right
+(rerunfilecheck)                or use package `bookmark'.
+
+ )
+(see the transcript file for additional information) </tmp/texfonts/pk/ljfour/j
+knappen/ec/tcrm1095.600pk></usr/share/texlive/texmf-dist/fonts/type1/public/ams
+fonts/cm/cmbx10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/
+cm/cmbx12.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cme
+x10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cmextra/cmex
+8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb>
+</usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb></usr/
+share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb></usr/share/t
+exlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb></usr/share/texlive/
+texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb></usr/share/texlive/texmf-d
+ist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/share/texlive/texmf-dist/fon
+ts/type1/public/amsfonts/cm/cmr12.pfb></usr/share/texlive/texmf-dist/fonts/type
+1/public/amsfonts/cm/cmr17.pfb></usr/share/texlive/texmf-dist/fonts/type1/publi
+c/amsfonts/cm/cmr6.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfon
+ts/cm/cmr7.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cm
+r8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb><
+/usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/s
+hare/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb></usr/share/te
+xlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></usr/share/texlive/t
+exmf-dist/fonts/type1/public/amsfonts/cm/cmti10.pfb></usr/share/texlive/texmf-d
+ist/fonts/type1/public/amsfonts/cm/cmti8.pfb></usr/share/texlive/texmf-dist/fon
+ts/type1/public/amsfonts/cm/cmtt10.pfb></usr/share/texlive/texmf-dist/fonts/typ
+e1/public/amsfonts/cm/cmtt8.pfb></usr/share/texlive/texmf-dist/fonts/type1/publ
+ic/amsfonts/symbols/msam10.pfb>
+Output written on Archive.pdf (674 pages, 13099171 bytes).
+Transcript written on Archive.log.

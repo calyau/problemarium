@@ -1,0 +1,4 @@
+{
+  "source": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice04-corrected-books/artifacts/fresh-review/run_linux_review.py",
+  "code": "import os,sys,json,hashlib,stat\nfrom pathlib import Path\nroot=Path(sys.argv[1]);rows=[]\nfor p in sorted(root.rglob('*'),key=lambda p:os.fsencode(str(p.relative_to(root)))):\n s=p.lstat();r={'path':str(p.relative_to(root)),'mode':oct(stat.S_IMODE(s.st_mode)),'type':'symlink' if p.is_symlink() else 'dir' if p.is_dir() else 'file','mtime_ns':s.st_mtime_ns}\n if p.is_symlink():r['target']=os.readlink(p)\n elif p.is_file():r['bytes']=s.st_size;r['sha256']=hashlib.sha256(p.read_bytes()).hexdigest()\n rows.append(r)\nprint(json.dumps(rows,sort_keys=True))\n"
+}

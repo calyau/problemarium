@@ -1,0 +1,23 @@
+[
+  {
+    "page": 427,
+    "old_raw": "10 Differential Equations\n10.1 Differential Equations 1\n(a) 500 \u02d9y + 1000y = 0\nyh(t) = c1es1tand dyh\ndt = c1s1es1t\n500c1s1es1t1000c1es1t = 0\n(500s1 + 1000)c1es1t = 0\ntherefore s1 = \u22122\n2.003 \nFall 2003 \nPS 1 \n \nb) 10)3( =\u2212y  \n( ) ts\nh ecty 1\n1=  \n( ) t\nh eety\nec\nec\n2\n6\n6\n6\n1\n10\n101\n10\n\u2212=\n=\n=\n \nc) ( ) 610\u2212<tyh  \n06.5\n)10ln(2\n10\n1010\n67\n672\n62\n6\n>\n<\u2212\n<\n<\n\u2212\n\u2212\u2212\n\u2212\u2212\nt\net\nee\nee\nt\nt\n \nd) Using units of meters for y, we have the following plot: \n \nRe \nIm \n-2 \nx \nFigure 10.1.1: Plot of poles for part (a)\n(b) y(\u22123) = 10\nyh(t) = c1es1t\nc1e6 = 10\nc1 = 10\ne6\nyh(t) = 10\ne6 e\u22122t\n(c) yh(t) < 10\u22126\n10\ne6 e\u22122t < 10\u22126\ne\u22122t < 10\u22127e6\n\u22122t < ln(10\u22127e6)\nt > 5.06\n(d) Using units of meters for y, we have the following plot shown in Figure 10.1.2, made with the\nscript \u2018diff2sol.m\u2019 found at the end of the solution.\n427",
+    "new_raw": "10 Differential Equations\n10.1 Differential Equations 1\n(a) 500 \u02d9y + 1000y = 0\nyh(t) = c1es1tand dyh\ndt = c1s1es1t\n500c1s1es1t + 1000c1es1t = 0\n(500s1 + 1000)c1es1t = 0\ntherefore s1 = \u22122\n2.003 \nFall 2003 \nPS 1 \n \nb) 10)3( =\u2212y  \n( ) ts\nh ecty 1\n1=  \n( ) t\nh eety\nec\nec\n2\n6\n6\n6\n1\n10\n101\n10\n\u2212=\n=\n=\n \nc) ( ) 610\u2212<tyh  \n06.5\n)10ln(2\n10\n1010\n67\n672\n62\n6\n>\n<\u2212\n<\n<\n\u2212\n\u2212\u2212\n\u2212\u2212\nt\net\nee\nee\nt\nt\n \nd) Using units of meters for y, we have the following plot: \n \nRe \nIm \n-2 \nx \nFigure 10.1.1: Plot of poles for part (a)\n(b) y(\u22123) = 10\nyh(t) = c1es1t\nc1e6 = 10\nc1 = 10\ne6\nyh(t) = 10\ne6 e\u22122t\n(c) yh(t) < 10\u22126\n10\ne6 e\u22122t < 10\u22126\ne\u22122t < 10\u22127e6\n\u22122t < ln(10\u22127e6)\nt > 5.06\n(d) Using units of meters for y, we have the following plot shown in Figure 10.1.2, made with the\nscript \u2018diffplot1sol.m\u2019 found at the end of the solution.\n427",
+    "all_raw_operations": [
+      {
+        "operation": "insert",
+        "old": "",
+        "new": " + ",
+        "old_context": "(t) = c1es1tand dyh\ndt = c1s1es1t\n500c1s1es1t1000c1es1t = 0\n(500s1 + 1000)c1es1t = 0\nthere",
+        "new_context": "(t) = c1es1tand dyh\ndt = c1s1es1t\n500c1s1es1t + 1000c1es1t = 0\n(500s1 + 1000)c1es1t = 0\nthere"
+      },
+      {
+        "operation": "replace",
+        "old": "2",
+        "new": "plot1",
+        "old_context": " in Figure 10.1.2, made with the\nscript \u2018diff2sol.m\u2019 found at the end of the solution.\n427",
+        "new_context": " in Figure 10.1.2, made with the\nscript \u2018diffplot1sol.m\u2019 found at the end of the solution.\n427"
+      }
+    ]
+  }
+]
