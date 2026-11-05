@@ -63,3 +63,7 @@ Permanent stdlib Python harness writes any .m wrappers only in private tmp, call
 ## Return/review
 
 Allowed planning writes only owning slice artifacts/ and closing-report.md; never plans/ledgers/CDC records, other slices or historical evidence. Detailed actual per-row doer report, commands/streams/runtime/inputhashes/copy/byte-spanproof, original/current classification and excludedsource list, failed+successful evidence. Clean pinned scopedsource commits, fullpath/modepreservation and protectedrefs/manifest/.mailmap/report checks; source/container ownership returned. CDC independent source/tests plus approved freshSolHigh context must review actual frozen MATLAB code/numerical outputs because owningCDC private pilot informed recipe; privatepilot is not independent acceptance. Later Arc2 finalcomposition still separatelyrequired. No selfacceptance or routine approvalpause.
+
+## Same-assignment forward applicability note
+
+CDC/root clarified during intake:100ordinary paths and expected33eligible are this slice pin's actual accounting, not permanent product limits. Final corrected-book publication later adds40nested current attachment.M copies while retaining historical flats. Permanent harness derives actual ordinary paths/duplicate identities; recorded slice evidence verifies current100/54unique/33eligible without silently excluding a current historical path. Final expanded population will require canonical-byte/leaf identity and parse accounting. This does not authorize additional source paths in this slice or alter its current100path gate.
