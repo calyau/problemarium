@@ -1,0 +1,266 @@
+# Project 2 — Perl rehabilitation and corrected problem books
+
+project: project02-perl-rehabilitation
+status: active
+created: 2026-11-04
+plan-version: 1.1
+owner: Duncan McGreggor
+content-owner: David Trumper
+source-baseline: 24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0
+source-tag: 1.0.0
+development-version: 1.1.0-dev
+depends-on: [published 1.0.0 archive, Project 1 finding records]
+blocks: [acceptance of the rehabilitated Perl/PDF workflow]
+related: [project01-legacy-assessment, future standalone binary CLI]
+
+## Outcome and authority
+
+David and Duncan can rebuild the current problem book using current stable Perl,
+with the known software and editorial defects corrected, usable attachments, and
+a documented macOS/Linux workflow. Windows support is removed. The maintained
+book remains David's teaching collection, with the confirmed contributor credits.
+
+Duncan requested this plan in this order: conditional version update; current
+Perl compatibility; first PDF regeneration; outstanding bug fixes; second PDF
+regeneration; Windows support removal. This document plans those changes.
+On 2026-11-04 Duncan approved execution of Project 2 in Autonomous Mode,
+explicitly selecting `release/1.1.x` and worktree `.worktrees/release-1.1.x`,
+CDC on OpenAI `gpt-6.1-sol` with high reasoning and CC on OpenAI `gpt-6-luna`
+with high reasoning. This authorizes the named project's local implementation,
+review, remediation and commits through the planned arcs, with the existing
+David-owned decisions and final operator acceptance still explicit. Local runtime
+installation needed for the approved current-Perl work is within this execution.
+Merges to main, new release tags, pushes and publication are not authorized.
+The prior authorization to publish 1.0.0 was fulfilled and is not a standing
+instruction to publish later development versions.
+
+Planning uses the existing orphan `planning` worktree and `projectNN-<slug>`
+convention. Project 1 evidence remains historical and unchanged. Its audit
+acceptance is still doer-attested; this project consumes its concrete findings,
+not an invented independent acceptance. Each finding must be reproduced against
+the published baseline before its fix is accepted.
+
+## Inputs and current observations
+
+- Published baseline: `1.0.0`, commit
+  `24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0`; `main` tracks `origin/main` and is clean.
+  Contributor corrections and the GitHub MIT-license commit are already present.
+- [Audit index](../project01-legacy-assessment/slice01-full-audit/artifacts/2026.11.02-audit-index.md),
+  [22 finding records](../project01-legacy-assessment/slice01-full-audit/artifacts/2026.11.02-findings.json),
+  [Octave follow-up](../project01-legacy-assessment/slice01-full-audit/artifacts/2026.11.02-octave-followup.md),
+  and the surface reports linked by the index are the defect inputs. The audit's
+  statements about pending contributors, no license and no publication describe
+  its earlier baseline; contributor confirmation and publication have since occurred.
+- There are 213 main problem directories in 20 topics and one staged entry.
+  Missing or comment-only solutions are collection states; this project must
+  represent them honestly, not invent the missing mathematical solutions.
+- No `VERSION`, package manifest, `$VERSION` assignment or comparable project
+  version mechanism was found. The README's `1.0.0` sentence describes the
+  preserved release. The `0.82` and earlier versions in `replace.pl` and
+  `larryreplace.pl` are third-party utility history, not Problemarium versions.
+- The installed default Perl is `/usr/bin/perl` 5.34.1. Perl.org identifies
+  **5.44.0** as the current stable release on 2026-11-04:
+  [download page](https://www.perl.org/get.html),
+  [stable release page](https://dev.perl.org/perl5/). Recheck at execution start,
+  then record and use the exact stable interpreter rather than the system Perl
+  or a development interpreter. Do not replace macOS's `/usr/bin/perl`.
+- `latexmk`, `pdflatex` and Ghostscript are installed. The audit used explicit
+  cp1252 input handling to rebuild the saved main driver to 673 pages, with
+  remaining label warnings. That scratch compilation did not repair or validate
+  the generator. Octave evidence is useful, not native MATLAB/Simulink certification.
+
+## Sequence and dependencies
+
+There are three capability arcs. Each arc includes its code, documentation,
+regression checks and review; tests are not postponed to a final testing arc.
+Only the project roadmap is opened now. Detail each arc and its next slice when
+execution is selected; do not pre-create implementation assignments or verdicts.
+
+| Arc | Capability and delivery home | Actual prerequisites | Planned scope / exit |
+| --- | --- | --- | --- |
+| `arc01-modern-perl-rebuild` | A safe modern-Perl build of the main book, plus the active staged-book workflow; maintained root generators and documented build commands | Published baseline; selected stable Perl; existing TeX dependencies | Check conditional version markers; fix Perl compatibility and minimum filesystem/build prerequisites; regenerate the first main PDF from the generator and retain a comparison baseline. |
+| `arc02-corrected-collection` | Corrected generators, teaching sources, attachments and provenance tooling, ending with the second regenerated PDF | Arc 1's working build and first-PDF record; finding reproductions; David's review of intended mathematics | Address every non-Windows finding and both Octave observations, reconcile the old issue notes, regenerate main/staged books and attachments, and compare against the first build. |
+| `arc03-unix-only-workflow` | Supported macOS/Linux workflow without Windows launchers, compatibility code or current Windows instructions | Arc 2's corrected build and second PDF | Remove `Archive.bat` and `Autorunperl.bat`, finish removal of Windows support, and rerun the corrected workflow after cleanup. |
+
+**First usable increment:** Arc 1 produces an actual book from the repaired
+Perl generator, with a documented command and no source mutation. It is an
+intermediate compatibility result, not a declaration that the collection is bug-free.
+
+### 1. Conditional development-version update
+
+At the first implementation slice, recheck all tracked source/configuration
+version markers. Update any authoritative current Problemarium version to the
+exact string `1.1.0-dev`. If there are none, record this step as an evidenced
+no-op; do not add a version file solely to satisfy a conditional instruction.
+Keep historical `1.0.0` release references, original manifests and third-party
+version histories accurate. Use `1.1.0-dev` as this effort's development target.
+
+### 2. Modern Perl and the first regeneration
+
+`Archive.pl` and `ArchiveNew.pl` currently call Windows `del`, `copy`, `mkdir`
+and `rmdir`, use mixed-case output paths, and invoke unsupported TeX options.
+The main generator also renames problem directories while discovering them.
+A syntax-only repair is therefore insufficient for a responsible first build.
+
+Move these **prerequisite** portions of PERL-002/003/004 and TEX-001/002/003
+into Arc 1: read-only deterministic discovery preserving existing IDs; portable
+file/process operations; exact-case path handling; explicit encoding; isolated
+outputs; checked failures; and drivers generated against the current source tree.
+Use core Perl filesystem modules and argument-list subprocess calls where suitable.
+Full defect closure still requires the regression criteria in the ledger.
+Windows-only launcher removal remains the last arc, as Duncan requested.
+
+All eight tracked Perl sources must pass syntax checks with the selected stable
+interpreter. The two root archive generators are the maintained book entrypoints.
+Historical variants and EPS utilities must have an explicit historical/supported
+classification; obsolete layouts are not silently advertised as working commands.
+A successful `perl -c` alone does not establish a working generator.
+
+Build in a fresh disposable output workspace. Rendering must not rename, rewrite
+or delete problems, figures, MATLAB sources or prior successful outputs. Missing
+inputs, ambiguous path matches and failed TeX processes must stop with nonzero
+status and an actionable diagnosis. Do not run the original mutating generators
+on the repository or Dropbox while preparing the repair.
+
+Generate a fresh main book from `Problems/` through the repaired generator,
+then the TeX toolchain. Preserve enough of its PDF, generated driver, attachment
+mapping, tool versions and diagnostics to compare the later corrected build.
+These records belong to the owning slice's `artifacts/` and serve that comparison;
+do not create another copy of the whole archive. Known editorial warnings may
+remain in this first build only if individually recorded for Arc 2. Missing
+content, unstable IDs, destructive behavior and solution leakage are not acceptable
+intermediate shortcuts. Do not demand byte identity or exactly 673 pages.
+
+### 3. Outstanding bugs and editorial corrections
+
+The sibling [ledger](ledger.md) maps **all 22 audit IDs** to an owner, fix outcome
+and verification route. It also covers the two Octave compatibility observations
+and historical issue-register notes. No finding is silently dropped because its
+source is old or because another surface is the immediate priority.
+
+- Preserve existing problem IDs and topic/problem paths. Fix references or use
+  explicit exact-path mappings; do not repair case errors by renumbering the corpus.
+- Resolve duplicate labels using stable problem-scoped identities and update the
+  reference sites. Preserve legitimate variant problems with duplicate titles.
+- Classify solutions as absent, placeholder or nonempty; do not label every existing
+  file as an available solution. Nonempty does not mean mathematically verified.
+- Correct TEX-006's fourth-order equation and MATLAB-004's displayed coefficients
+  with David's review of mathematical intent. Record reasoning and changed sources;
+  do not convert a likely typo into an unreviewed change of the mathematical model.
+- Repair distributed MATLAB syntax, callback parameter sharing and `ode45` time
+  intervals. Update generated/current downloadable copies from their corrected
+  sources; identify historical snapshots rather than applying replacements blindly.
+- Address `tfsol.m`'s `step(num,den)` and `xp4.m`'s uppercase plot marker as Octave
+  compatibility observations, with numerical/plot checks, not newly proven native
+  MATLAB bugs. Reuse the analytical callback fixtures and exercise repaired drivers.
+- Fix PY-001/002 in the tracked import helper with correctly quoted Git paths and
+  explicit integrity checks. Test only throwaway source/destination repositories,
+  including normal and optimized Python. Preserve the initial helper via `1.0.0`
+  and update provenance documentation to distinguish the original run from the
+  repaired helper. Never rerun the importer on the live archive or rewrite history.
+- PUB-001 must be reassessed against the current license and confirmed credits.
+  David/Duncan own remaining content/source acknowledgements and third-party-term
+  decisions. Preserve notices; do not claim the README credit or a software license
+  alone resolves every source's terms. This row stays open until addressed or an
+  explicit operator disposition is recorded.
+- Reconcile `Problem List.xls` entries D31 and D46 (`Errors`) and D41 (`No Solution`)
+  with actual current problems and David. Old numbering is not a current ID. Any
+  resulting concrete defects join this project's ledger; authoring an absent
+  solution is a separate content task unless Duncan/David adds it to scope.
+
+The root batch-launcher defect BAT-001 is resolved by removal in Arc 3, not by
+investing in a repaired Windows workflow. This is a scheduled resolution, not an
+unrecorded exception to the promise to address all findings.
+
+### 4. Second PDF regeneration and comparison
+
+After Arc 2 repairs, regenerate the complete main book and active staged output
+from clean build workspaces. Deliver the main book at `archive/Archive.pdf` and
+its required attachment bundle, and the staged book at `archivenew/ArchiveNew.pdf`;
+keep generated TeX reproducible and intermediate logs outside the teaching source.
+The historical `archive/ArchiveWithSolutions.pdf`/driver represent an earlier
+collection: document them as superseded by the current main book unless an
+explicitly selected maintained variant is implemented. Do not present their old
+393-page population as the current source oracle.
+
+Compare first/second builds by problem IDs, included sources, solution states,
+resolved reference targets, text and rendered pages. Explain content/page-count
+changes; dates and PDF metadata may vary. Require no unresolved internal references,
+no duplicate-label warnings and no missing required files in the final supported
+books. Review all changed pages and representative contents, diagrams, equations,
+solution boundaries and attachment links. Inspect file links from the delivered
+PDF-plus-attachments bundle, including a path containing spaces; do not depend on
+the old MIT website or bare success from a TeX process. PDF viewers may impose
+local-link policies, so document the supported opening workflow.
+
+### 5. Remove Windows support and verify the delivered workflow
+
+Delete the two root `.bat` launchers from the maintained tree. Remove any remaining
+Windows execution branches, drive-letter assumptions, shell commands and current
+Windows installation/use guidance from supported tools and documentation. Document
+macOS and Linux as the proposed supported build targets and verify on both, with
+at least one case-sensitive filesystem. If a runner is unavailable, record the
+gap; do not label an unexecuted platform as verified.
+
+Retain the published `1.0.0` tag, contributor credits and original manifest.
+Historical manuals, snapshots and notices may still describe Windows; label them
+as historical rather than erasing provenance. No Windows CI or packaging support
+is required. Re-run the complete corrected generator/PDF/attachment checks after
+removal. Replace a PDF again only if cleanup changes a generated input or behavior;
+otherwise retain the already validated second PDF and record the confirming run.
+
+## Acceptance and boundaries
+
+Project completion requires the ledger's arc-close rows, all finding dispositions,
+and a demonstrated fresh-checkout build of the assembled result. Add newly exposed
+bugs to the ledger with evidence and an owner. No unresolved issue is called fixed
+because a build succeeds. If a David-owned decision or unavailable runtime prevents
+a promised check, leave the affected criterion open or obtain an explicit deferral
+with rationale and re-entry condition; do not silently narrow “all outstanding bugs.”
+
+This project does not implement the future compiled binary CLI, select its language,
+create a database/website, translate every MATLAB model, invent missing solutions,
+re-derive the whole collection or remove unrelated historical assets. Native MATLAB
+and Simulink are not prerequisites for the Perl/PDF build. Octave checks must retain
+their runtime and coverage limits; they cannot be reported as MATLAB certification.
+
+## Workflow, integration and current status
+
+- Operator: Duncan. Planner/CDC: Sofie in this context. Content decisions: David,
+  relayed through Duncan. No messages to David are authorized or sent by this plan.
+- Autonomous Mode uses the two-contributor arrangement and Expedited Mode.
+  CDC coordination/planning/review is assigned to a separate configured
+  `gpt-6.1-sol`, high-reasoning context; CC implementation is assigned to
+  `gpt-6-luna`, high reasoning. Requested model settings are explicit tool
+  configuration, not a claim about an unreported backend. No substitutions are
+  authorized. A fresh CDC-role review context may independently check higher-scale
+  composition using the same approved CDC model/settings.
+- Source worktree: `/Users/oubiwann/lab/calyau/problemarium/.worktrees/release-1.1.x`,
+  branch `release/1.1.x`, initially at `1.0.0`. Each implementation assignment
+  gives CC exclusive mutation ownership there; CDC reviews after the handoff
+  and does not repair its own candidate under a claim of independent review.
+  Planning remains in the separate canonical orphan worktree. Preserve main,
+  Dropbox and the published `1.0.0` tag.
+- At execution, open the next arc's `arc-plan.md` and `ledger.md`, then the first
+  slice's `slice-plan.md`, `ledger.md` and `cc-prompt.md`. Use slice-local
+  `artifacts/` only for needed comparison and verification evidence. Preserve issued
+  prompts, failed/successful checks, and independent review records.
+- Slice acceptance uses `cdc-verification.md` in the default workflow. Arc and
+  project closure require actual composition checks and attributed independent/
+  operator gates; do not fabricate review or pre-fill a closing report.
+- Current status: operator-approved execution; Arc 1 is being opened. All
+  acceptance rows remain open until supported by the required evidence and review.
+  Finish useful independent work while David-owned decisions are pending; surface
+  only the affected gates. No acceptance or model substitution may be inferred.
+- A later merge, `1.1.0` release tag or push requires its own instruction.
+
+## Version history
+
+- 2026-11-04 — Plan 1.0: translate Duncan's six requested steps into three
+  capability arcs, with the portable and non-mutating build prerequisites moved
+  before the first PDF, full finding coverage, and final Windows retirement.
+
+- 2026-11-04 — Plan 1.1: Duncan selected project-level Autonomous execution,
+  CDC 6.1 Sol High / CC 6 Luna High, branch `release/1.1.x`, and worktree
+  `release-1.1.x`. Record direct routine handoffs, separate review and local commits;
+  preserve David's editorial gates and separate merge/publication authority.
