@@ -23,7 +23,7 @@ open my $ordinary,'>',File::Spec->catfile($root,'Problems','ordinary.txt') or di
 open my $f, '>', File::Spec->catfile($root,'Problems','01-Topic','001-Zebra','zebra.tex') or die $!;
 print {$f} encode('cp1252', "% Zebra\x{00AE} title\n% \\fig{CommentOnlyMissing}\n\\% \\fig{Diagram}{width=1in}{fixture}\n\\\\% \\fig{EvenSlashCommentMissing}\n"); close $f;
 open $f, '>', File::Spec->catfile($root,'Problems','01-Topic','001-Zebra','zEBra-sOLUTION.tex') or die $!;
-print {$f} "% Solution\n"; close $f;
+print {$f} "A solution body.\n"; close $f;
 open $f, '>', File::Spec->catfile($root,'Problems','01-Topic','001-Zebra','diagram.pdf') or die $!; print {$f} 'pdf'; close $f;
 for my $name ('car.m','sol.m','carsol.m','xdebug.m','shared.mov') {
   open $f, '>', File::Spec->catfile($root,'Problems','01-Topic','001-Zebra',$name) or die $!;
@@ -66,6 +66,15 @@ like($driver,qr/\\inputscript\{carsol\.m\}/,'solution script appears in solution
 unlike(substr($driver,0,index($driver,'\\chapter{Solutions}')),qr/carsol\.m|sol\.m/,'solution scripts do not leak into problem portion');
 my $inv = decode_json(do { local $/; open my $fh,'<',File::Spec->catfile($output,'inventory.json') or die $!; <$fh> });
 is($inv->{problems},2,'initial inventory includes the two preexisting problems');
+is($inv->{inputs}[0]{source},'Problems/01-Topic/001-Zebra/zebra.tex','inventory primary source is workspace-relative and preserves the selected filename');
+is($inv->{inputs}[0]{solution_state},'nonempty','selected written solution is classified as nonempty without a completeness claim');
+is_deeply($inv->{inputs}[0]{references}{problem},'id:Problems/01-Topic/001-Zebra/P','inventory exposes the stable problem reference');
+is_deeply($inv->{inputs}[0]{references}{solution},'id:Problems/01-Topic/001-Zebra/S','inventory exposes the stable solution reference');
+is_deeply($inv->{inputs}[0]{references}{problem_aliases},[encode('cp1252',"Zebra\x{00AE} title")],'inventory exposes the unique legacy alias');
+is($inv->{attachments}[0]{source},'Problems/01-Topic/001-Zebra/car.m','attachment source is workspace-relative');
+like($inv->{attachments}[0]{destination},qr{^archive/Auxfiles/},'attachment destination names its published book directory');
+is($inv->{attachments}[0]{filename},'car.m','attachment inventory preserves its exact filename');
+is($inv->{attachments}[0]{sha256},sha256_hex("car.m from zebra\n"),'attachment inventory records the canonical source bytes');
 is_deeply([map { $_->{problem} } @{$inv->{inputs}}],[qw(001-Zebra 002-Alpha)],'ordering preserves IDs despite reverse creation order');
 for my $row (@{$inv->{inputs}}) {
   my ($filename) = $row->{source} =~ m{([^/]+)\z};
@@ -115,9 +124,9 @@ my $after_add=File::Spec->catdir($tmp,'after append');
 is(invoke('Archive.pl','--source-root',$root,'--output',$after_add,'--generate-only'),0,'adding a new numbered problem builds into another fresh workspace');
 my $added=decode_json(do { local $/; open my $fh,'<',File::Spec->catfile($after_add,'inventory.json') or die $!; <$fh> });
 is_deeply([map { $_->{problem} } @{$added->{inputs}}],[qw(001-Zebra 002-Alpha 003-Beta)],'adding 003 preserves existing IDs and appends in numeric order');
-ok(-f File::Spec->catfile($output,'Auxfiles','01-Topic','001-Zebra','car.m'),'ordinary script copied into nested attachment path');
-ok(-f File::Spec->catfile($output,'Auxfiles','01-Topic','001-Zebra','carsol.m'),'solution script copied into nested attachment path');
-ok(-f File::Spec->catfile($output,'Auxfiles','01-Topic','001-Zebra','shared.mov'),'movie copied into nested attachment path');
+ok(-f File::Spec->catfile($output,'archive','Auxfiles','01-Topic','001-Zebra','car.m'),'ordinary script copied beside the PDF in nested attachment path');
+ok(-f File::Spec->catfile($output,'archive','Auxfiles','01-Topic','001-Zebra','carsol.m'),'solution script copied beside the PDF in nested attachment path');
+ok(-f File::Spec->catfile($output,'archive','Auxfiles','01-Topic','001-Zebra','shared.mov'),'movie copied beside the PDF in nested attachment path');
 open $f,'>',File::Spec->catfile($output,'keep.bin'); print {$f} 'prior bytes'; close $f;
 is(invoke('Archive.pl','--source-root',$root,'--output',$output,'--generate-only'),1,'existing successful workspace is refused');
 open my $keep,'<',File::Spec->catfile($output,'keep.bin') or die $!; is(<$keep>,'prior bytes','refusal preserves prior successful output bytes'); close $keep;
@@ -140,8 +149,8 @@ is(invoke('ArchiveNew.pl','--source-root',$root,'--output',$staged_output,'--gen
 my $staged_driver=do { local $/; open my $fh,'<',File::Spec->catfile($staged_output,'archivenew','ArchiveNew.tex') or die $!; <$fh> };
 unlike(substr($staged_driver,0,index($staged_driver,'\\chapter{Solutions}')),qr/carsol\.m|sol\.m/,'staged solution scripts are absent from problem portion');
 like(substr($staged_driver,index($staged_driver,'\\chapter{Solutions}')),qr/carsol\.m/,'staged solution scripts appear in solutions portion');
-my $car_one=File::Spec->catfile($staged_output,'Auxfiles','New','Car','car.m');
-my $car_two=File::Spec->catfile($staged_output,'Auxfiles','New','Other','car.m');
+my $car_one=File::Spec->catfile($staged_output,'archivenew','Auxfiles','New','Car','car.m');
+my $car_two=File::Spec->catfile($staged_output,'archivenew','Auxfiles','New','Other','car.m');
 open my $c1,'<',$car_one or die $!; my $b1=<$c1>; close $c1;
 open my $c2,'<',$car_two or die $!; my $b2=<$c2>; close $c2;
 isnt($b1,$b2,'same attachment basename in separate problems retains distinct bytes');

@@ -39,14 +39,15 @@ particular file.
 
 ## Historical ActivLab citations and bundled figures
 
-The current DiffEq1 solution cites `../activlab/activlab.html` for
-`diffsystem.pdf`, which is bundled beside its source. The DiffEq2 solution cites
-`../ActivLab/activlab.html` for `diff2fig3.pdf`, also bundled beside its
-source. The two references preserve different capitalization. They are
-historical website citations; they do not describe script downloads or a
-locally preserved HTML page. This record makes no claim about present live-site
-availability. Any repair of these links is a separate future documentation or
-book-output task.
+The DiffEq1 solution's historical `../activlab/activlab.html` citation is now
+written as `http://web.mit.edu/2.003/www/activlab/activlab.html` for
+`diffsystem.pdf`, which is bundled beside its source. The DiffEq2 solution's
+historical `../ActivLab/activlab.html` citation is now
+`http://web.mit.edu/2.003/www/ActivLab/activlab.html` for `diff2fig3.pdf`, also
+bundled beside its source. The two references preserve their different
+capitalization. They remain historical website citations; they do not describe
+script downloads or a locally preserved HTML page. This record makes no claim
+about present live-site availability.
 
 ## Owner disposition
 

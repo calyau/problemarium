@@ -8,6 +8,7 @@ use File::Basename qw(dirname);
 use File::Path qw(make_path);
 use File::Spec;
 use File::Temp qw(tempdir);
+use Digest::SHA qw(sha256_hex);
 use Getopt::Long qw(GetOptionsFromArray Configure);
 use JSON::PP qw(encode_json);
 
@@ -24,6 +25,7 @@ sub _display { my ($s,$main)=@_; $s =~ s/^\d{2}-// if $main; $s =~ s/-/ /g; retu
 sub _idcheck { my ($names,$kind,$main)=@_; return unless $main; my %seen; for (@$names) { my $re=$kind eq 'topic' ? qr/^(\d{2})-/ : qr/^(\d{3})-/; _fail("malformed $kind identifier '$_' (expected numeric prefix and hyphen)") unless /$re/; my $id=$1; _fail("duplicate $kind identifier $id") if $seen{$id}++ } }
 sub _stem { my ($dir,$main)=@_; return $main ? substr($dir,4) : ($dir =~ /^\d/ ? substr($dir,4) : $dir) }
 sub _title { my ($path)=@_; open my $fh, '<:encoding(cp1252)', $path or _fail("cannot read title '$path': $!"); local $/; my $s=<$fh>; close $fh or _fail("cannot close title '$path': $!"); $s='' unless defined $s; ($s)=split /\r\n|\r|\n/,$s,2; $s =~ s/%//g; $s =~ s/^\s+|\s+$//g; return $s }
+sub _solution_state { my ($path)=@_; return 'absent' unless defined $path; my $s=_tex_uncomment(_slurp($path)); $s =~ s/\s+/ /g; $s =~ s/^ | $//g; return 'placeholder' if $s eq '' || $s eq 'The solution for this problem is not available.'; return 'nonempty' }
 sub _tex_uncomment {
  my ($s)=@_; $s =~ s/\r\n?/\n/g; my $out=''; my $slashes=0; my $comment=0;
  for my $ch (split //,$s) {
@@ -49,14 +51,26 @@ sub _scan_collection {
  for my $topic (@topics) { my $tp=File::Spec->catdir($collection,$topic); my @problems=_dirs($tp); _fail("no problems in topic '$tp'") unless @problems; _idcheck(\@problems,'problem',$main);
   for my $problem (@problems) { my $pp=File::Spec->catdir($tp,$problem); my $stem=_stem($problem,$main); my $primary=_select($pp,"$stem.tex",0); my $solution=_select($pp,"$stem-Solution.tex",1); my $title=_title(File::Spec->catfile($pp,$primary)); my $files=[_files($pp)]; my @scripts=grep { /\.m\z/i && !/^x/i } @$files; my @movies=grep { /\.mov\z/i && !/^x/i } @$files; my @problem_scripts=grep { $_ !~ /sol\.m\z/i } @scripts; my @solution_scripts=grep { /sol\.m\z/i } @scripts; my %fig= %{_figmaps($pp,File::Spec->catfile($pp,$primary))};
    my %solfig; %solfig=%{_figmaps($pp,File::Spec->catfile($pp,$solution))} if defined $solution;
-   my $r={topic=>$topic,topic_title=>_display($topic,$main),problem=>$problem,stem=>$stem,title=>$title,primary=>$primary,solution=>$solution,problem_scripts=>\@problem_scripts,solution_scripts=>\@solution_scripts,movies=>\@movies,figures=>{%fig,%solfig}};
-   push @records,$r; push @mapping,{topic=>$topic,problem=>$problem,source=>File::Spec->catfile($collection,$topic,$problem,$primary),solution=>defined($solution)?File::Spec->catfile($collection,$topic,$problem,$solution):undef,figures=>$r->{figures}};
+   my $r={topic=>$topic,topic_title=>_display($topic,$main),problem=>$problem,stem=>$stem,title=>$title,primary=>$primary,solution=>$solution,solution_state=>_solution_state(defined($solution)?File::Spec->catfile($pp,$solution):undef),problem_scripts=>\@problem_scripts,solution_scripts=>\@solution_scripts,movies=>\@movies,figures=>{%fig,%solfig}};
+   push @records,$r; my $source=join '/', $base,$topic,$problem,$primary; my $solution_source=defined($solution)?join('/',$base,$topic,$problem,$solution):undef; push @mapping,{topic=>$topic,problem=>$problem,title=>$title,primary_filename=>$primary,solution_filename=>$solution,source=>$source,solution=>$solution_source,solution_state=>$r->{solution_state},figures=>$r->{figures}};
   }
  }
+ my ($stable,$aliases)=_reference_model($base,\@records);
+ for my $entry (@mapping) { my ($r)=grep { $_->{topic} eq $entry->{topic} && $_->{problem} eq $entry->{problem} } @records; my $p='id:'._scope_id($base,$r,'P'); my $s='id:'._scope_id($base,$r,'S'); my @p_alias=grep { keys(%{$aliases->{$_}})==1 && exists $aliases->{$_}{$p} } keys %$aliases; my @s_alias=grep { keys(%{$aliases->{$_}})==1 && exists $aliases->{$_}{$s} } keys %$aliases; $entry->{references}={problem=>$p,solution=>$s,problem_aliases=>[sort @p_alias],solution_aliases=>[sort @s_alias]} }
  return (\@topics,\@records,\@mapping);
 }
+sub _tex_escape_arg { my ($v)=@_; $v =~ s/([#\$%&_{}])/\\$1/g; return $v }
+sub _scope_id { my ($collection,$r,$role)=@_; return join '/', $collection,$r->{topic},$r->{problem},$role }
+sub _reference_model {
+ my ($collection,$records)=@_; my (%stable,%aliases);
+ for my $r (@$records) { my $p='id:'._scope_id($collection,$r,'P'); my $s='id:'._scope_id($collection,$r,'S'); $stable{$p}=1; $stable{$s}=1; $aliases{$r->{title}}{$p}=1; $aliases{$r->{title}.' Solution'}{$s}=1 }
+ return (\%stable,\%aliases);
+}
 sub _driver {
- my ($records)=@_; my $s="\\chapter{Problems}\n"; my %topic_seen;
+ my ($collection,$records)=@_; my ($stable,$aliases)=_reference_model($collection,$records); my $s='';
+ for my $id (sort keys %$stable) { $s.="\\pmDeclareStable{"._tex_escape_arg($id)."}\n" }
+ for my $alias (sort keys %$aliases) { my @targets=sort keys %{$aliases->{$alias}}; $s.=@targets==1 ? "\\pmDeclareAlias{"._tex_escape_arg($alias)."}{"._tex_escape_arg($targets[0])."}\n" : "\\pmDeclareAmbiguous{"._tex_escape_arg($alias)."}\n" }
+ $s.="\\chapter{Problems}\n"; my %topic_seen;
  for my $r (@$records) { if (!$topic_seen{$r->{topic}}++) { $s.="\\topic{$r->{topic_title}}{$r->{topic}}\n" }
   $s.="\\begingroup\n"._figtex($r->{figures}); $s.="\\inputproblem{$r->{title}}{$r->{problem}}{$r->{primary}}\n";
   my @files=(@{$r->{problem_scripts}},@{$r->{movies}}); for my $f (@files) { my $rel=join '/', $r->{topic},$r->{problem},$f; $s.="\\inputfile{$rel}\n" if $f =~ /\.mov\z/i; $s.="\\inputscript{$f}{$r->{problem}}{$rel}\n" if $f =~ /\.m\z/i }
@@ -64,16 +78,40 @@ sub _driver {
  }
  $s.="\\chapter{Solutions}\n"; %topic_seen=();
  for my $r (@$records) { if (!$topic_seen{$r->{topic}}++) { $s.="\\topic{$r->{topic_title}}{$r->{topic}}\n" }
-  $s.="\\begingroup\n"._figtex($r->{figures}); $s.=defined($r->{solution}) ? "\\inputsolution{$r->{title}}{$r->{problem}}{$r->{solution}}\n" : "\\inputnosolution{$r->{title}}{$r->{problem}}\n";
+  $s.="\\begingroup\n"._figtex($r->{figures}); $s.=$r->{solution_state} eq 'nonempty' ? "\\inputsolution{$r->{title}}{$r->{problem}}{$r->{solution}}\n" : "\\inputnosolution{$r->{title}}{$r->{problem}}{$r->{solution_state}}\n";
   for my $f (@{$r->{solution_scripts}}) { my $rel=join '/', $r->{topic},$r->{problem},$f; $s.="\\inputscript{$f}{$r->{problem}}{$rel}\n" }
   $s.="\\endgroup\\newpage\n";
  }
  return $s."\\end{document}\n";
 }
 sub _attachments {
- my ($root,$stage,$base,$records)=@_; my @map;
- for my $r (@$records) { for my $f (@{$r->{problem_scripts}},@{$r->{solution_scripts}},@{$r->{movies}}) { my $from=File::Spec->catfile($root,$base,$r->{topic},$r->{problem},$f); my $dest=File::Spec->catfile($stage,'Auxfiles',$r->{topic},$r->{problem},$f); _copy($from,$dest); (my $relative=File::Spec->abs2rel($dest,$stage)) =~ s{\\}{/}g; push @map,{source=>$from,destination=>$relative,role=>($f =~ /\.mov\z/i||$f !~ /sol\.m\z/i?'problem':'solution')} } }
+ my ($root,$stage,$base,$archive,$records)=@_; my @map;
+ for my $r (@$records) { for my $f (@{$r->{problem_scripts}},@{$r->{solution_scripts}},@{$r->{movies}}) { my $from=File::Spec->catfile($root,$base,$r->{topic},$r->{problem},$f); my $dest=File::Spec->catfile($stage,$archive,'Auxfiles',$r->{topic},$r->{problem},$f); _copy($from,$dest); (my $source=File::Spec->abs2rel($from,$root)) =~ s{\\}{/}g; (my $destination=File::Spec->abs2rel($dest,$stage)) =~ s{\\}{/}g; push @map,{source=>$source,destination=>$destination,filename=>$f,role=>($f =~ /\.mov\z/i||$f !~ /sol\.m\z/i?'problem':'solution'),sha256=>sha256_hex(_slurp($from))} } }
  return \@map;
+}
+sub _tex_key { my ($s)=@_; $s =~ s/\r\n?/\n/g; $s =~ s/[ \t\n]+/ /g; return $s }
+sub _preflight_probrefs {
+ my ($root,$base,$main)=@_; my ($topics,$records)=_scan_collection($root,$base,$main); my ($stable,$aliases)=_reference_model($base,$records);
+ for my $r (@$records) { for my $f (grep { defined } ($r->{primary},$r->{solution})) { my $path=File::Spec->catfile($root,$base,$r->{topic},$r->{problem},$f); my $body=_tex_uncomment(_slurp($path)); while ($body =~ /\\probref\s*\{([^{}]*)\}/g) { my $key=decode('cp1252',_tex_key($1),FB_CROAK); next if $stable->{$key}; my $targets=$aliases->{$key}; _fail("ambiguous legacy \\probref '$key' in '$path'; use an id:Problems/.../P or /S reference") if $targets && keys(%$targets)>1; _fail("unresolved \\probref '$key' in '$path'") unless $targets && keys(%$targets)==1 } } }
+ return 1;
+}
+sub _publish_geometry {
+ my ($book)=@_; my $raw=File::Spec->catfile($book,'figure-geometry.raw'); return unless -e $raw;
+ my $text=_slurp($raw); my @rows;
+ for my $line (split /\n/,$text) { next unless $line =~ /^PMFIG\|/; $line =~ s/\r\z//; my @f=split /\|/,$line,-1; _fail("malformed figure geometry record in '$raw'") unless @f==17 && $f[0] eq 'PMFIG' && $f[16] eq 'END'; push @rows,\@f }
+ _fail("figure geometry file '$raw' contains no figure records") unless @rows;
+ my $tsv=join("\t",qw(scope token actual_filename original_width original_totalheight render_width render_totalheight linewidth heightlimit scaled original_image_totalheight render_image_totalheight caption_totalheight original_depth render_depth))."\n";
+ for my $r (@rows) { $tsv.=join("\t",@$r[1..15])."\n" }
+ _write(File::Spec->catfile($book,'figure-geometry.tsv'),$tsv);
+ unlink $raw or _fail("cannot remove intermediate geometry file '$raw': $!");
+}
+sub _check_final_references {
+ my ($book,$passes)=@_; my $log=File::Spec->catfile($book,"pdflatex-pass-$passes.log"); my $text=_slurp($log); $text =~ s/\r\n?/\n/g;
+ my @findings;
+ push @findings,'undefined reference' if $text =~ /LaTeX Warning:\s+Reference\b.*?\bundefined\b/s || $text =~ /LaTeX Warning:\s+There were undefined references\b/s;
+ push @findings,'multiply defined label' if $text =~ /LaTeX Warning:\s+Label\b.*?multiply defined/s || $text =~ /LaTeX Warning:\s+There were multiply-defined labels\b/s;
+ push @findings,'duplicate PDF destination' if $text =~ /destination with the same identifier/i;
+ _fail("final TeX pass has ".join(', ',@findings)."; see retained log '$log'") if @findings;
 }
 sub _run_latex {
  my ($exe,$dir,$passes,$driver)=@_; for my $i (1..$passes) { my $log=File::Spec->catfile($dir,"pdflatex-pass-$i.log"); my $pid=fork(); _fail("cannot start pdflatex: $!") unless defined $pid; if (!$pid) { open STDOUT,'>',$log or die "log $log: $!"; open STDERR,'>&STDOUT' or die "redirect: $!"; chdir $dir or die "chdir $dir: $!"; exec {$exe} $exe,'-no-shell-escape','-halt-on-error','-interaction=nonstopmode',$driver; die "exec $exe: $!" }
@@ -90,17 +128,18 @@ sub run {
  eval {
   $root=abs_path($root) or _fail("source root does not exist");
   my $out=_canonical_output($output,$root);
+  _preflight_probrefs($root,$coll,$main);
   my ($topics,$records,$inventory)=_scan_collection($root,$coll,$main);
   my $parent=dirname($out); _mkdir($parent);
   my $stage=tempdir('.problemarium-build-XXXXXX',DIR=>$parent,CLEANUP=>0);
   my $book=File::Spec->catdir($stage,$archive); _mkdir($book);
   my $source_dir=File::Spec->catdir($root,$coll); my $link=File::Spec->catfile($stage,$coll); symlink($source_dir,$link) or _fail("cannot link read-only source '$source_dir' to '$link': $!");
   _copy(File::Spec->catfile($root,$archive,$header),File::Spec->catfile($book,$header)); _copy(File::Spec->catfile($root,$archive,'nosolution.tex'),File::Spec->catfile($book,'nosolution.tex'));
-  my $attachments=_attachments($root,$stage,$coll,$records);
+  my $attachments=_attachments($root,$stage,$coll,$archive,$records);
   my $header_text=decode('cp1252',_slurp(File::Spec->catfile($book,$header)),FB_CROAK);
-  _write(File::Spec->catfile($book,$driver),encode('cp1252',$header_text._driver($records),FB_CROAK));
-  _write(File::Spec->catfile($stage,'inventory.json'),encode_json({collection=>$coll,topics=>scalar(@$topics),problems=>scalar(@$records),inputs=>$inventory,attachments=>$attachments}));
-  if (!$generate) { my $path=$pdflatex =~ m{/} ? _resolve_exec($pdflatex) : _find_exec($pdflatex); _run_latex($path,$book,3,$driver); my $p=File::Spec->catfile($book,$pdf); _fail("pdflatex reported success but PDF is missing or empty: '$p'") unless -s $p }
+  _write(File::Spec->catfile($book,$driver),encode('cp1252',$header_text._driver($coll,$records),FB_CROAK));
+  _write(File::Spec->catfile($stage,'inventory.json'),encode_json({collection=>$coll,topics=>scalar(@$topics),problems=>scalar(@$records),inputs=>$inventory,attachments=>$attachments,reference_namespace=>'prob:id:<collection>/<topic>/<problem>/<P-or-S>',alias_policy=>'legacy display-title alias emitted only when unique in this book P+S candidate pool'}));
+  if (!$generate) { my $path=$pdflatex =~ m{/} ? _resolve_exec($pdflatex) : _find_exec($pdflatex); _run_latex($path,$book,3,$driver); _check_final_references($book,3); _publish_geometry($book); my $p=File::Spec->catfile($book,$pdf); _fail("pdflatex reported success but PDF is missing or empty: '$p'") unless -s $p }
   rename($stage,$out) or _fail("cannot publish completed output '$out' from retained staging '$stage': $!");
   print "Built ".scalar(@$records)." problems in '$out'".($generate?" (generate-only)":"")."\n";
   1;

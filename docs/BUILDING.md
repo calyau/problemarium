@@ -27,11 +27,35 @@ and pass logs are retained for diagnosis. Existing output is never replaced.
 
 The workspace contains `archive/Archive.tex` or `archivenew/ArchiveNew.tex`,
 the PDF after a rendered build, `inventory.json`, per-pass TeX logs, and
-`Auxfiles/<topic>/<problem>/<filename>` attachment copies. A `Problems` or
-`ProblemsNew` symlink points back to the read-only source so the TeX driver can
-use the established relative paths. Inventory paths identify the exact selected
-source and solution files; figure mapping values are complete selected PDF
-filenames, including their actual extension spelling.
+`archive/Auxfiles/<topic>/<problem>/<filename>` (or the staged equivalent)
+attachment copies. A `Problems` or `ProblemsNew` symlink points back to the
+read-only source for the driver and script listings. Download actions use
+`Auxfiles/...` relative to the PDF's directory, so the PDF and its attachment
+tree remain together when the workspace is moved.
+
+Inventory source paths are relative to the source checkout. Attachment
+destinations are relative to the output workspace and include the book
+directory, such as `archive/Auxfiles/...`; they are not staging paths or
+absolute paths. Each attachment record includes its exact filename, role, and
+SHA-256. Input records retain exact selected primary and solution filenames,
+stable `prob:id:<collection>/<topic>/<problem>/<P-or-S>` references, and any
+unique legacy title aliases. Ambiguous title aliases are omitted; a source
+reference to one fails preflight and must use a stable ID.
+
+Solution state is recorded as `absent`, `placeholder`, or `nonempty`. Absent
+solutions receive a message that no written solution is included. Placeholder
+files receive a separate message identifying the placeholder. Nonempty means
+only that a file contains material; it does not certify completeness or
+correctness. Solution headings and associated solution-script listings remain
+present in all three states.
+
+Rendered builds also write `figure-geometry.tsv` beside the PDF. It records
+each figure after caller options and intrinsic PDF rotation, including the
+graphic and caption total height, the line/page limits, and whether the graphic
+was reduced. The renderer preserves aspect ratio and limits the combined figure
+and caption height to 0.8 of the text height. This is a fit check for the
+current caption and page layout, not a guarantee for arbitrarily long future
+captions.
 
 ## Maintained and historical books
 
@@ -55,11 +79,13 @@ building.
 
 ## First-build status and limits
 
-This initial regenerated PDF preserves the published 1.0.0 teaching content for
-comparison. Existing duplicate-label/undefined-reference diagnostics and
-placeholder or absent solutions remain recorded work for the next correction
-arc. A successful TeX run does not verify mathematics, close old links, or
-certify MATLAB/Simulink execution. The builder resolves case-only figure names
+This regenerated PDF preserves the published teaching content for comparison.
+The maintained build scopes ordinary equation, figure, and section labels to
+their problem and P/S role, while stable problem IDs remain global. Three TeX
+passes must leave no unresolved references or duplicate labels/destinations.
+A successful TeX run does not verify mathematics or certify MATLAB/Simulink
+execution. The two ActivLab citations are retained as historical absolute URLs;
+they are not local attachment links. The builder resolves case-only figure names
 in generated input scope and records the actual filename; it does not rename
 teaching files. For strict exact-case verification, use a case-sensitive Linux filesystem and
 set `texmf_casefold_search=0` for the build; TeX may otherwise perform its own

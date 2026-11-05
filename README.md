@@ -62,11 +62,16 @@ perl Archive.pl --output /path/to/new-main-build
 perl ArchiveNew.pl --output /path/to/new-staged-build
 ```
 
-Each output path must be new. The builder discovers sources without changing
-them and keeps the PDF, generated driver, input inventory, diagnostics and
-nested `Auxfiles/` in that workspace. `--source-root ROOT` selects another
+Each output path must be new. The builder reads sources without changing them.
+The PDF lives at `archive/Archive.pdf` (or `archivenew/ArchiveNew.pdf`) beside
+that book's nested `Auxfiles/<topic>/<problem>/<filename>` tree. `inventory.json`
+uses source paths relative to the source checkout and attachment destinations
+relative to the output workspace; PDF download actions are relative to the PDF
+itself. A rendered build also records per-figure fit geometry beside the PDF.
+Inventory distinguishes absent, placeholder, and nonempty solution files;
+nonempty does not certify an answer. `--source-root ROOT` selects another
 checkout; `--pdflatex EXECUTABLE` selects the TeX executable. `--generate-only`
-creates the driver and attachments without claiming a PDF build. See
+creates the driver, inventory, and attachments without claiming a PDF build. See
 [`docs/BUILDING.md`](docs/BUILDING.md) for details and known first-build
 limitations. The scripts in `Old and Unused Files/` and EPS conversion helpers
 are historical and are not supported build commands.
