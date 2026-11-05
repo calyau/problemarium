@@ -3,7 +3,7 @@
 project: project02-perl-rehabilitation
 status: active
 created: 2026-11-04
-plan-version: 1.4
+plan-version: 1.5
 owner: Duncan McGreggor
 content-owner: David Trumper
 source-baseline: 24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0
@@ -209,6 +209,10 @@ is required. Re-run the complete corrected generator/PDF/attachment checks after
 removal. Replace a PDF again only if cleanup changes a generated input or behavior;
 otherwise retain the already validated second PDF and record the confirming run.
 
+## Rendering correction exposed by first rebuild
+
+CDC inspected the first main PDF and found a tall Opamp Block Transfer Functions diagram on page210 whose caption falls below the page number (TeX reports66.6pt overfull vertical box). Arc2 will constrain figure presentation to the available page area and inspect the affected diagram/scan pages, preserving their content and mathematical meaning. This is separately tracked as P2-10; it is a rendering correction, distinct from the six approved mathematical/editorial source deltas and their report. Preserve first-build evidence before sizing changes.
+
 ## Acceptance and boundaries
 
 Project completion requires the ledger's arc-close rows, all finding dispositions,
@@ -357,3 +361,5 @@ Other held decisions remain separate: PUB-001's source acknowledgements/terms, a
 - 2026-11-04 — Plan 1.3: Duncan explicitly authorized the exact pending mathematical/editorial patch via content-review reply. Supersede the David-review hold only for these listed edits; application waits until after the first-PDF baseline.
 
 - 2026-11-04 — Plan 1.4: Duncan requested a clear shareable report of the exact approved corrections. Add canonical Markdown change record with applied provenance in Arc 2, plus root-produced editable LaTeX/PDF companion; no change to first-PDF ordering or content gates.
+
+- 2026-11-04 — Plan 1.5: first-build visual review exposed tall-figure/caption overflow (P2-10). Add rendering-only fit correction and affected-page checks in Arc2; keep it separate from the six approved content edits/report.
