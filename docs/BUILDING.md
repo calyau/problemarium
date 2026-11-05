@@ -26,18 +26,31 @@ steps succeed, it renames that directory to the requested output. Failed staging
 and pass logs are retained for diagnosis. Existing output is never replaced.
 
 The workspace contains `archive/Archive.tex` or `archivenew/ArchiveNew.tex`,
-the PDF after a rendered build, `inventory.json`, per-pass TeX logs, and
+the PDF after a rendered build, a workspace-root `inventory.json`, per-pass TeX
+logs, and
 `archive/Auxfiles/<topic>/<problem>/<filename>` (or the staged equivalent)
 attachment copies. A `Problems` or `ProblemsNew` symlink points back to the
 read-only source for the driver and script listings. Download actions use
 `Auxfiles/...` relative to the PDF's directory, so the PDF and its attachment
 tree remain together when the workspace is moved.
 
-Inventory source paths are relative to the source checkout. Attachment
-destinations are relative to the output workspace and include the book
-directory, such as `archive/Auxfiles/...`; they are not staging paths or
-absolute paths. Each attachment record includes its exact filename, role, and
-SHA-256. Input records retain exact selected primary and solution filenames,
+The generator discovers canonical source files under the selected checkout's
+`Problems/` or `ProblemsNew/` collection. It does not use the older flat
+`archive/Auxfiles/` or `archivenew/Auxfiles/` copies as inputs. Current generated
+downloads live in the nested `Auxfiles/<topic>/<problem>/` tree beside each
+book PDF. The historical flat copies are retained for provenance; they are not
+the active downloadable export tree.
+
+The fresh workspace-root `inventory.json` describes that generated workspace.
+When a checked product is saved as `archive/inventory.json` or
+`archivenew/inventory.json`, it is copied verbatim from the workspace root; it
+is not rewritten relative to its new JSON location. In either copy, source
+paths resolve against the selected source checkout, and attachment destinations
+resolve against the workspace/bundle root one level above the `archive/` or
+`archivenew/` book directory. Thus `archive/Auxfiles/...` identifies the file
+next to the PDF, not a path beneath the inventory file's own parent. Each
+attachment record includes its exact filename, role, and SHA-256. Input records
+retain exact selected primary and solution filenames,
 stable `prob:id:<collection>/<topic>/<problem>/<P-or-S>` references, and any
 unique legacy title aliases. Ambiguous title aliases are omitted; a source
 reference to one fails preflight and must use a stable ID.
@@ -67,7 +80,12 @@ not supported build entrypoints or current-population oracles.
 
 The staged workflow regenerates from `ProblemsNew/` through `ArchiveNew.pl`;
 the saved staged driver is not an input to generation. Use the maintained
-commands above to create current drivers in a fresh output workspace.
+commands above to create current drivers in a fresh output workspace. Corrected
+generated books incorporate the approved editorial corrections and the
+runtime, reference, solution-state, relative-link, and figure-fit repairs. The
+retained first-run PDFs and inventories remain comparison evidence; the final
+reader and layout review applies to frozen corrected outputs before saved
+products are replaced.
 
 ## Supported and historical tools
 
@@ -77,16 +95,24 @@ their syntax compatibility does not make them supported or safe build commands.
 The root replacement utilities are separate historical tools, not part of book
 building.
 
-## First-build status and limits
+## Reader configuration and verification limits
 
-This regenerated PDF preserves the published teaching content for comparison.
-The maintained build scopes ordinary equation, figure, and section labels to
-their problem and P/S role, while stable problem IDs remain global. Three TeX
-passes must leave no unresolved references or duplicate labels/destinations.
-A successful TeX run does not verify mathematics or certify MATLAB/Simulink
-execution. The two ActivLab citations are retained as historical absolute URLs;
-they are not local attachment links. The builder resolves case-only figure names
-in generated input scope and records the actual filename; it does not rename
-teaching files. For strict exact-case verification, use a case-sensitive Linux filesystem and
-set `texmf_casefold_search=0` for the build; TeX may otherwise perform its own
-case-folded fallback lookup. macOS alone cannot expose every filename collision.
+For the tested PDF.js 6.5.438 loopback-HTTP configuration, set its supported
+`docBaseUrl` to the loaded PDF URL from the `webviewerloaded` event. Move the PDF
+and its matching nested `Auxfiles/` tree together. Generic PDF.js without that
+configuration leaves these relative actions unbound. This describes the tested
+configuration, not a universal Preview, `file://`, or arbitrary-reader promise;
+actual click and download checks remain a separate review of the frozen final
+books.
+
+The retained first-run build and its audit remain comparison baselines; corrected
+generated outputs contain the approved editorial changes plus runtime,
+reference, solution-state, relative-link, and figure-fit repairs. Neither a
+successful TeX run nor the editorial correction certifies all mathematics or
+MATLAB/Simulink execution. The two ActivLab citations are retained as historical
+absolute URLs; they are not local attachment links. The builder resolves
+case-only figure names in generated input scope and records the actual filename;
+it does not rename teaching files. For strict exact-case verification, use a
+case-sensitive Linux filesystem and set `texmf_casefold_search=0` for the build;
+TeX may otherwise perform its own case-folded fallback lookup. macOS alone
+cannot expose every filename collision.

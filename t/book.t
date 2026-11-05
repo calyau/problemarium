@@ -30,7 +30,7 @@ my $first=File::Spec->catfile($root,'Problems','01-Topic','001-First','First.tex
 write_file($first,<<'TEX');
 % Repeated title
 \begin{equation} a=b \label{shared} \end{equation}
-The scoped equation is \eqref{shared}, \ref*{shared}, page \pageref*{shared}, and name \nameref{shared}.
+FIRST-P-REFERENCE-BEGIN \eqref{shared} FIRST-P-REFERENCE-END; the starred forms are \ref*{shared} and page \pageref*{shared}, and the name is \nameref{shared}.
 \label{under
 damped }
 The spaced key is \ref{under damped }.
@@ -44,10 +44,10 @@ Direct unique solution alias: \ref{prob:Third title Solution}.
 \fig{rotated}{angle=90,origin=c,width=6.5in}{A rotated caller image.}
 TEX
 my $second=File::Spec->catfile($root,'Problems','01-Topic','002-Second','Second.tex');
-write_file($second,"% Repeated title\n\\begin{equation} c=d \\label{shared} \\end{equation}\nProblem role key: \\eqref{shared}.\n");
+write_file($second,"% Repeated title\n\\setcounter{equation}{1}\\begin{equation} c=d \\label{shared} \\end{equation}\nSECOND-P-REFERENCE-BEGIN \\eqref{shared} SECOND-P-REFERENCE-END.\n");
 my $absent=File::Spec->catfile($root,'Problems','01-Topic','003-Absent','Absent.tex');
 write_file($absent,"% Third title\nNo written solution file exists.\n");
-write_file(File::Spec->catfile($root,'Problems','01-Topic','001-First','First-Solution.tex'),"% Repeated title solution\n\\begin{equation} e=f \\label{shared} \\end{equation}\n");
+write_file(File::Spec->catfile($root,'Problems','01-Topic','001-First','First-Solution.tex'),"% Repeated title solution\n\\setcounter{equation}{2}\\begin{equation} e=f \\label{shared} \\end{equation}\nFIRST-S-REFERENCE-BEGIN \\eqref{shared} FIRST-S-REFERENCE-END.\n");
 write_file(File::Spec->catfile($root,'Problems','01-Topic','002-Second','Second-Solution.tex'),"The solution for this problem is not available.\n");
 write_file(File::Spec->catfile($root,'Problems','01-Topic','002-Second','SecondSol.m'),"disp('placeholder-associated script')\n");
 write_file(File::Spec->catfile($root,'Problems','01-Topic','003-Absent','AbsentSol.m'),"disp('absent-associated script')\n");
@@ -93,6 +93,14 @@ sub label_location {
 }
 is_deeply(label_location($aux,'prob:Third title'),label_location($aux,'prob:id:Problems/01-Topic/003-Absent/P'),'direct legacy problem alias shares its stable heading destination');
 is_deeply(label_location($aux,'prob:Third title Solution'),label_location($aux,'prob:id:Problems/01-Topic/003-Absent/S'),'direct unavailable-solution alias shares its stable heading destination');
+my $first_eq=label_location($aux,'pm:Problems/01-Topic/001-First/P:shared');
+my $second_eq=label_location($aux,'pm:Problems/01-Topic/002-Second/P:shared');
+my $solution_eq=label_location($aux,'pm:Problems/01-Topic/001-First/S:shared');
+is($first_eq->[0],'1','first P equation aux value is 1');
+is($second_eq->[0],'2','second P equation aux value is 2');
+is($solution_eq->[0],'3','first S equation aux value is 3');
+isnt($first_eq->[2],$second_eq->[2],'different P equations have distinct PDF anchors');
+isnt($first_eq->[2],$solution_eq->[2],'P and S equations have distinct PDF anchors');
 for my $id (qw(001-First 002-Second 003-Absent)) {
   like($aux,qr/\\newlabel\{prob:id:Problems\/01-Topic\/\Q$id\E\/P\}/,"stable P anchor exists for $id");
   like($aux,qr/\\newlabel\{prob:id:Problems\/01-Topic\/\Q$id\E\/S\}/,"stable S anchor exists for $id");
@@ -101,6 +109,17 @@ like($aux,qr/\\newlabel\{pm:Problems\/01-Topic\/001-First\/P:shared\}/,'ordinary
 like($aux,qr/\\newlabel\{pm:Problems\/01-Topic\/002-Second\/P:shared\}/,'reused equation label is scoped to second P role');
 like($aux,qr/\\newlabel\{pm:Problems\/01-Topic\/001-First\/S:shared\}/,'reused equation label is scoped separately to S role');
 like($aux,qr/\\newlabel\{pm:Problems\/01-Topic\/001-First\/P:under damped \}/,'ordinary label retains TeX-normalized significant space');
+my $pdf_text_path=File::Spec->catfile($tmp,'rendered book text.txt');
+my $pdftotext_status=system('pdftotext','-layout',File::Spec->catfile($output,'archive','Archive.pdf'),$pdf_text_path);
+is($pdftotext_status,0,'Poppler pdftotext successfully reads the rendered reference fixture');
+my $pdf_text=do { local $/; open my $fh,'<:raw',$pdf_text_path or die $!; <$fh> };
+$pdf_text =~ s/\s+/ /g;
+like($pdf_text,qr/FIRST-P-REFERENCE-BEGIN \(1\) FIRST-P-REFERENCE-END/,'rendered first P reference prints 1');
+like($pdf_text,qr/SECOND-P-REFERENCE-BEGIN \(2\) SECOND-P-REFERENCE-END/,'rendered second P reference prints 2');
+like($pdf_text,qr/FIRST-S-REFERENCE-BEGIN \(3\) FIRST-S-REFERENCE-END/,'rendered first S reference prints 3');
+for my $pattern (qr/FIRST-P-REFERENCE-BEGIN \(1\) FIRST-P-REFERENCE-END/,qr/SECOND-P-REFERENCE-BEGIN \(2\) SECOND-P-REFERENCE-END/,qr/FIRST-S-REFERENCE-BEGIN \(3\) FIRST-S-REFERENCE-END/) {
+  my ($excerpt)=$pdf_text =~ /($pattern)/; diag("Poppler extracted reference proof: $excerpt");
+}
 is(scalar(()=$aux=~/\\contentsline \{figure\}/g),2,'caption is typeset once per actual figure call');
 my $log=do { local $/; open my $fh,'<:raw',File::Spec->catfile($output,'archive','pdflatex-pass-3.log') or die $!; <$fh> };
 unlike($log,qr/LaTeX Warning: Reference|multiply defined|destination with the same identifier/,'third TeX pass has no unresolved refs or duplicate labels/destinations');
@@ -117,8 +136,8 @@ sub points { my ($s)=@_; $s =~ /^([0-9.]+)pt$/ or die "unexpected dimension '$s'
 cmp_ok(points($row{rotated}[13]),'>',0,'center-origin rotation produces measured nonzero original depth');
 cmp_ok(points($row{rotated}[14]),'>',0,'rendered rotation retains measured nonzero depth');
 for my $r (@rows) {
-  cmp_ok(points($r->[5]),'<=' ,points($r->[7])+0.6,'rendered image width stays inside line width');
-  cmp_ok(points($r->[6]),'<=' ,points($r->[8])+0.6,'complete image-plus-caption height stays inside page reserve');
+  cmp_ok(points($r->[5]),'<=' ,points($r->[7])+0.0001,'rendered image width stays inside line width');
+  cmp_ok(points($r->[6]),'<=' ,points($r->[8])+0.0001,'complete image-plus-caption height stays inside page reserve');
   my $aspect_before=points($r->[3])/points($r->[10]);
   my $aspect_after=points($r->[5])/points($r->[11]);
   cmp_ok(abs($aspect_before-$aspect_after),'<',0.002,'fit preserves the rotated graphic aspect ratio');

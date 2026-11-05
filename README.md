@@ -72,9 +72,14 @@ Inventory distinguishes absent, placeholder, and nonempty solution files;
 nonempty does not certify an answer. `--source-root ROOT` selects another
 checkout; `--pdflatex EXECUTABLE` selects the TeX executable. `--generate-only`
 creates the driver, inventory, and attachments without claiming a PDF build. See
-[`docs/BUILDING.md`](docs/BUILDING.md) for details and known first-build
-limitations. The scripts in `Old and Unused Files/` and EPS conversion helpers
-are historical and are not supported build commands.
+[`docs/BUILDING.md`](docs/BUILDING.md) for saved-inventory path bases, active
+nested downloads, and the tested PDF.js relative-action configuration. Corrected
+generated books incorporate the approved editorial corrections and runtime,
+reference, solution-state, relative-link, and figure-fit repairs; the retained
+first-run books and audits remain comparison evidence. This describes generated
+outputs, not byte-for-byte preservation of every published page or certification
+of all mathematics. The scripts in `Old and Unused Files/` and EPS conversion
+helpers are historical and are not supported build commands.
 
 ## Maintenance and source records
 
