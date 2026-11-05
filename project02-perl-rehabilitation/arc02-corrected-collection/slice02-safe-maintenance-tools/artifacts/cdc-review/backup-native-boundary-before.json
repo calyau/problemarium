@@ -1,0 +1,13 @@
+{
+  "reviewer": "/root/project02_cdc",
+  "fixture": "/private/tmp/problemarium-cdc-backup-boundary-ykkj2qia",
+  "module_sha256": "939a6248eefd13b3a5543631f968a4100e56fda063c1daae95d528e9c823d003",
+  "backup_is_real_source_child": true,
+  "backup": "/private/tmp/problemarium-cdc-backup-boundary-ykkj2qia/source/..\\inside",
+  "exit": 0,
+  "backup_created": true,
+  "source_changed": true,
+  "source_after": "new value\n",
+  "stdout": "one.tex:\n--- one.tex (before)\n+++ one.tex (after)\n@@ -1 +1 @@\n-old value\n+new value\nApplied 1 changed file(s); recovery: /private/tmp/problemarium-cdc-backup-boundary-ykkj2qia/source/..\\inside\n",
+  "stderr": ""
+}

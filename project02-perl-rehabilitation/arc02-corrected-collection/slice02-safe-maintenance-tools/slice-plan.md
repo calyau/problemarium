@@ -3,7 +3,7 @@
 status: active
 plan-version: 1.0
 source-baseline: 0bce0b8e8f104b9e74456ae835530464b9e84959
-current-assignment: cc-prompt-iteration01.md
+current-assignment: cc-prompt-iteration02.md
 workflow: two-contributor Autonomous Mode, Expedited
 
 Deliver safe literal replacement/dry-run/recoverable explicit apply, correctly quoted and optimization-safe throwaway importer/verification, and source-facing historical issue/notices records that keep David's clarification questions easy to find. Preserve original notices/history/manifest, stable teaching sources and the accepted editorial report/content. Original helper remains recoverable at1.0.0; no live import or corpus replacement.
@@ -17,3 +17,5 @@ Current book/teaching/runtime code remains unchanged; retain accepted b4/e00/0bc
 - 2026-11-05 — cc-prompt.md issued after all7editorial rows closed; same approved LunaHigh CC, exclusive source mutation ownership after complete intake/readback. No approval/model reset.
 
 - 2026-11-05 — iteration01 in-flight narrow path-identity correction after root and independent CDC copied-tool reproduction: lossless UTF8/byte recovery manifest source/path fields. Existing11paths/criteria retained; no Python/math scope or model change.
+
+- 2026-11-05 — iteration02: root/CDC separately reproduced POSIX literal-backslash backup and temporary-diff source-boundary violations in copied module939a6248. Prescribe actual native ancestor identity and precreation temp-parent guard under existing source-safety contract; retain iteration01 metadata repair, no new scope/model reset.

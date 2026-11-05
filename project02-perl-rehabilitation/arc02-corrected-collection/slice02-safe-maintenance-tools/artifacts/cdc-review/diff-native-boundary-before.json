@@ -1,0 +1,15 @@
+{
+  "reviewer": "/root/project02_cdc",
+  "fixture": "/private/tmp/problemarium-cdc-diff-boundary-p0rps678",
+  "module_sha256": "939a6248eefd13b3a5543631f968a4100e56fda063c1daae95d528e9c823d003",
+  "temporary_parent": "/private/tmp/problemarium-cdc-diff-boundary-p0rps678/source/..\\tmp",
+  "parent_inside_selected_source": true,
+  "exit": 0,
+  "temporary_parent_mtime_before": 1000000000000000000,
+  "temporary_parent_mtime_after": 1793867590603421168,
+  "inside_source_directory_was_written": true,
+  "final_temporary_children": [],
+  "source_bytes_unchanged": true,
+  "stdout": "one.tex:\n--- one.tex (before)\n+++ one.tex (after)\n@@ -1 +1 @@\n-old value\n+new value\nDry run: 1 file(s) would change.\n",
+  "stderr": ""
+}
