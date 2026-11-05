@@ -1,0 +1,3209 @@
+{
+  "runtime": "/opt/homebrew/bin/octave-cli",
+  "version": "parsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Old and Unused Files/Problem-Set-6/xoldprobs/004-shower/showersol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Old and Unused Files/Problem-Set-6/xoldprobs/022-spring-mass-system/springmasssol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Old and Unused Files/Problem-Set-6/xoldprobs/033-Transfer-Function/tfsol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Old and Unused Files/Problem-Set-6/xoldprobs/transistor/transistorsol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Old and Unused Files/Problem-Set-8/007-LRC-Frequency-Response/xLCR.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Old and Unused Files/Problem-Set-8/008-MK-Freq-Response/xMKsol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Old and Unused Files/Problem-Set-8/009-MKB-Freq-Response/xMKB.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Old and Unused Files/Problem-Set-8/010-MKB2-Freq-Response/xmkb2.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Old and Unused Files/Working Files/2003Q1_1.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Old and Unused Files/Working Files/P2003Q1_1.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Old and Unused Files/Working Files/P2003Q1_2.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Old and Unused Files/Working Files/hw2_prob1.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Old and Unused Files/Working Files/hw3_prob1.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Old and Unused Files/Working Files/hw3_prob2.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Old and Unused Files/Working Files/prob5.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Problems/03-Higher-Order-Systems/002-structure-higher/structurehighersol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Problems/04-Mechanical-Systems/005-Blocked-Springs/Eqblockedspringssol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Problems/04-Mechanical-Systems/005-Blocked-Springs/blockedspringssol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Problems/04-Mechanical-Systems/005-Blocked-Springs/eqpos.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Problems/04-Mechanical-Systems/005-Blocked-Springs/pos.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Problems/04-Mechanical-Systems/011-Crashworthiness/Eqcrashworthinesssol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Problems/04-Mechanical-Systems/011-Crashworthiness/crashworthinesssol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Problems/04-Mechanical-Systems/011-Crashworthiness/eqpos2.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Problems/04-Mechanical-Systems/011-Crashworthiness/pos2.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Problems/04-Mechanical-Systems/014-MK-Freq-Response/xMKsol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Problems/04-Mechanical-Systems/017-MKB-Freq-Response/xMKB.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Problems/04-Mechanical-Systems/018-MKB2-Freq-Response/xmkb2.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Problems/04-Mechanical-Systems/021-Sliding-Damped/slidingsol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Problems/04-Mechanical-Systems/024-Car-Suspension-2/carsuspension2sol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Problems/04-Mechanical-Systems/028-massspringdampers-1/msdsol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Problems/06-Fluid-Systems/003-shower/showersol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Problems/07-Thermal-Systems/002-thermalblock1/thermalblocksol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Problems/07-Thermal-Systems/003-thermalblock2/thermalblock2sol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Problems/07-Thermal-Systems/004-transistor/transistorsol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Problems/10-Differential-Equations/001-diff-eq-1/diffplot1sol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Problems/10-Differential-Equations/002-diff-eq-2/diff2sol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Problems/10-Differential-Equations/003-diff-eq-3/diff3sol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Problems/10-Differential-Equations/004-euler-theorem-1/euler1sol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Problems/10-Differential-Equations/010-zsr-2/zsrsol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Problems/11-Frequency-Response/004-LRC-Frequency-Response/xLCR.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Problems/12-Signals,-Transforms,-and-Transfer-Functions/007-signal-in-time-and-frequency-domain/xsketchsignal.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Problems/12-Signals,-Transforms,-and-Transfer-Functions/008-transfer-function-and-time-constants/xsketches.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Problems/12-Signals,-Transforms,-and-Transfer-Functions/010-spring-mass-system/springmasssol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Problems/12-Signals,-Transforms,-and-Transfer-Functions/011-Transfer-Function/tfsol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Problems/13-Controls/001-Rooftop-Antenna/xp4.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Problems/15-MATLAB-and-Simulink/001-Spirograph/spirograph.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Problems/15-MATLAB-and-Simulink/001-Spirograph/spirographsol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Problems/15-MATLAB-and-Simulink/001-Spirograph/spisol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Problems/16-Case-Studies/002-CD-Player-2/EqVelFdbksol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Problems/16-Case-Studies/002-CD-Player-2/velfdbksol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Problems/16-Case-Studies/006-Pinewood-Derby-3/car.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Problems/16-Case-Studies/006-Pinewood-Derby-3/carsol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Problems/16-Case-Studies/006-Pinewood-Derby-3/carvisc.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Problems/16-Case-Studies/006-Pinewood-Derby-3/carviscsol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Problems/16-Case-Studies/008-Pinewood-Derby-5/car2sol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Problems/16-Case-Studies/008-Pinewood-Derby-5/cardragsol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Problems/16-Case-Studies/009-Engine-Block-Vibration-1/enginebodesol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Problems/16-Case-Studies/010-Engine-Block-Vibration-2/enginevibration2sol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Problems/16-Case-Studies/011-Engine-Block-Vibration-3/EqEngStartsol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Problems/16-Case-Studies/011-Engine-Block-Vibration-3/engstartsol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Problems/16-Case-Studies/027-Plate-On-Springs-Damped-6/eqpossol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Problems/16-Case-Studies/027-Plate-On-Springs-Damped-6/possol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/archive/Auxfiles/EqEngStartsol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/archive/Auxfiles/EqVelFdbksol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/archive/Auxfiles/Eqblockedspringssol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/archive/Auxfiles/Eqcrashworthinesssol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/archive/Auxfiles/blockedspringssol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/archive/Auxfiles/car.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/archive/Auxfiles/car2sol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/archive/Auxfiles/cardragsol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/archive/Auxfiles/carsol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/archive/Auxfiles/carsuspension2sol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/archive/Auxfiles/carvisc.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/archive/Auxfiles/carviscsol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/archive/Auxfiles/crashworthinesssol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/archive/Auxfiles/diff2sol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/archive/Auxfiles/diff3sol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/archive/Auxfiles/diffplot1sol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/archive/Auxfiles/enginebodesol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/archive/Auxfiles/enginevibration2sol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/archive/Auxfiles/engstartsol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/archive/Auxfiles/eqpos.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/archive/Auxfiles/eqpos2.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/archive/Auxfiles/eqpossol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/archive/Auxfiles/euler1sol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/archive/Auxfiles/msdsol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/archive/Auxfiles/pos.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/archive/Auxfiles/pos2.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/archive/Auxfiles/possol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/archive/Auxfiles/showersol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/archive/Auxfiles/slidingsol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/archive/Auxfiles/spirograph.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/archive/Auxfiles/spirographsol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/archive/Auxfiles/spisol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/archive/Auxfiles/structurehighersol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/archive/Auxfiles/thermalblock2sol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/archive/Auxfiles/thermalblocksol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/archive/Auxfiles/transistorsol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/archive/Auxfiles/velfdbksol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/archive/Auxfiles/zsrsol.m\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Old and Unused Files/Problem-Set-6/xoldprobs/029-circuitstep/cspolesol.mnot\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Old and Unused Files/Problem-Set-7/029-circuitstep/cspolesol.mnot\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Old and Unused Files/Problem-Set-8/006-LC-Frequency-Response/LC.mnot\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Old and Unused Files/Problem-Set-8/008-RC-OpAmp/p3.mnot\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Old and Unused Files/Pset-7/029-circuitstep/cspolesol.mnot\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Old and Unused Files/Working Files/hw2_prob1.asv\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Old and Unused Files/Working Files/hw3_prob1.asv\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Old and Unused Files/Working Files/prob5.asv\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Problems/04-Mechanical-Systems/029-massspringdampers-2/msdsol.mfile\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Problems/08-Circuits/009-circuitstep/cspolesol.mnot\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Problems/09-Op-Amps/010-RC-OpAmp/p3.mnot\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Problems/11-Frequency-Response/003-LC-Frequency-Response/LC.mnot\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Problems/12-Signals,-Transforms,-and-Transfer-Functions/008-transfer-function-and-time-constants/sketches.asv\nparsing /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/zip-members/zeroplus.m\nOCTAVE_VERSION=11.3.0\nwarning: Invalid UTF-8 byte sequences have been replaced.\nwarning: called from\n    parse_all at line 6 column 3\n\nwarning: Invalid UTF-8 byte sequences have been replaced.\nwarning: called from\n    parse_all at line 6 column 3\n\nwarning: Invalid UTF-8 byte sequences have been replaced.\nwarning: called from\n    parse_all at line 6 column 3\n\nwarning: Invalid UTF-8 byte sequences have been replaced.\nwarning: called from\n    parse_all at line 6 column 3\n\nwarning: Invalid UTF-8 byte sequences have been replaced.\nwarning: called from\n    parse_all at line 6 column 3\n\nwarning: Invalid UTF-8 byte sequences have been replaced.\nwarning: called from\n    parse_all at line 6 column 3",
+  "source_population": {
+    "ordinary_m_paths": 100,
+    "unique_m_contents": 54,
+    "alternate_paths": [
+      "Old and Unused Files/Problem-Set-6/xoldprobs/029-circuitstep/cspolesol.mnot",
+      "Old and Unused Files/Problem-Set-7/029-circuitstep/cspolesol.mnot",
+      "Old and Unused Files/Problem-Set-8/006-LC-Frequency-Response/LC.mnot",
+      "Old and Unused Files/Problem-Set-8/008-RC-OpAmp/p3.mnot",
+      "Old and Unused Files/Pset-7/029-circuitstep/cspolesol.mnot",
+      "Old and Unused Files/Working Files/hw2_prob1.asv",
+      "Old and Unused Files/Working Files/hw3_prob1.asv",
+      "Old and Unused Files/Working Files/prob5.asv",
+      "Problems/04-Mechanical-Systems/029-massspringdampers-2/msdsol.mfile",
+      "Problems/08-Circuits/009-circuitstep/cspolesol.mnot",
+      "Problems/09-Op-Amps/010-RC-OpAmp/p3.mnot",
+      "Problems/11-Frequency-Response/003-LC-Frequency-Response/LC.mnot",
+      "Problems/12-Signals,-Transforms,-and-Transfer-Functions/008-transfer-function-and-time-constants/sketches.asv"
+    ],
+    "zip_m_members": [
+      "Old and Unused Files/Problem-Set-6/xoldprobs/xlaplace.zip::zeroplus.m"
+    ],
+    "asv_paths": [
+      "Old and Unused Files/Working Files/hw2_prob1.asv",
+      "Old and Unused Files/Working Files/hw3_prob1.asv",
+      "Old and Unused Files/Working Files/prob5.asv",
+      "Problems/12-Signals,-Transforms,-and-Transfer-Functions/008-transfer-function-and-time-constants/sketches.asv"
+    ]
+  },
+  "ordinary_parser_paths": 100,
+  "all_parser_inputs": 114,
+  "parser_failures": [
+    {
+      "path": "Old and Unused Files/Working Files/hw2_prob1.asv",
+      "ok": false,
+      "identifier": "Octave:parse-error",
+      "message": "syntax error near line 11, column 17 in file /private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb/snapshot/Old and Unused Files/Working Files/hw2_prob1.asv"
+    }
+  ],
+  "expected_damaged_autosave_exclusion": "Old and Unused Files/Working Files/hw2_prob1.asv",
+  "distinct_contents": 54,
+  "eligible_scripts": 33,
+  "eligible_exclusions": [
+    {
+      "path": "Problems/04-Mechanical-Systems/005-Blocked-Springs/Eqblockedspringssol.m",
+      "reason": "function requiring explicit fixture"
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/005-Blocked-Springs/blockedspringssol.m",
+      "reason": "interactive input"
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/005-Blocked-Springs/eqpos.m",
+      "reason": "function requiring explicit fixture"
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/005-Blocked-Springs/pos.m",
+      "reason": "interactive input"
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/011-Crashworthiness/Eqcrashworthinesssol.m",
+      "reason": "function requiring explicit fixture"
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/011-Crashworthiness/crashworthinesssol.m",
+      "reason": "interactive input"
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/011-Crashworthiness/eqpos2.m",
+      "reason": "function requiring explicit fixture"
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/011-Crashworthiness/pos2.m",
+      "reason": "interactive input"
+    },
+    {
+      "path": "Problems/15-MATLAB-and-Simulink/001-Spirograph/spisol.m",
+      "reason": "function requiring explicit fixture"
+    },
+    {
+      "path": "Problems/16-Case-Studies/002-CD-Player-2/EqVelFdbksol.m",
+      "reason": "function requiring explicit fixture"
+    },
+    {
+      "path": "Problems/16-Case-Studies/002-CD-Player-2/velfdbksol.m",
+      "reason": "interactive input"
+    },
+    {
+      "path": "Problems/16-Case-Studies/006-Pinewood-Derby-3/car.m",
+      "reason": "interactive input"
+    },
+    {
+      "path": "Problems/16-Case-Studies/006-Pinewood-Derby-3/carsol.m",
+      "reason": "interactive input"
+    },
+    {
+      "path": "Problems/16-Case-Studies/006-Pinewood-Derby-3/carvisc.m",
+      "reason": "function requiring explicit fixture"
+    },
+    {
+      "path": "Problems/16-Case-Studies/006-Pinewood-Derby-3/carviscsol.m",
+      "reason": "function requiring explicit fixture"
+    },
+    {
+      "path": "Problems/16-Case-Studies/008-Pinewood-Derby-5/car2sol.m",
+      "reason": "interactive input"
+    },
+    {
+      "path": "Problems/16-Case-Studies/008-Pinewood-Derby-5/cardragsol.m",
+      "reason": "function requiring explicit fixture"
+    },
+    {
+      "path": "Problems/16-Case-Studies/011-Engine-Block-Vibration-3/EqEngStartsol.m",
+      "reason": "function requiring explicit fixture"
+    },
+    {
+      "path": "Problems/16-Case-Studies/011-Engine-Block-Vibration-3/engstartsol.m",
+      "reason": "interactive input"
+    },
+    {
+      "path": "Problems/16-Case-Studies/027-Plate-On-Springs-Damped-6/eqpossol.m",
+      "reason": "function requiring explicit fixture"
+    },
+    {
+      "path": "Problems/16-Case-Studies/027-Plate-On-Springs-Damped-6/possol.m",
+      "reason": "interactive input"
+    }
+  ],
+  "population_runs_requested": true,
+  "population_runs_completed": 33,
+  "population_runs": [
+    {
+      "path": "Old and Unused Files/Problem-Set-6/xoldprobs/004-shower/showersol.m",
+      "returncode": 0,
+      "completed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/eligible-runs/000/console.txt"
+    },
+    {
+      "path": "Old and Unused Files/Problem-Set-6/xoldprobs/022-spring-mass-system/springmasssol.m",
+      "returncode": 0,
+      "completed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/eligible-runs/001/console.txt"
+    },
+    {
+      "path": "Old and Unused Files/Problem-Set-6/xoldprobs/033-Transfer-Function/tfsol.m",
+      "returncode": 0,
+      "completed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/eligible-runs/002/console.txt"
+    },
+    {
+      "path": "Old and Unused Files/Problem-Set-6/xoldprobs/transistor/transistorsol.m",
+      "returncode": 0,
+      "completed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/eligible-runs/003/console.txt"
+    },
+    {
+      "path": "Old and Unused Files/Problem-Set-8/007-LRC-Frequency-Response/xLCR.m",
+      "returncode": 0,
+      "completed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/eligible-runs/004/console.txt"
+    },
+    {
+      "path": "Old and Unused Files/Problem-Set-8/008-MK-Freq-Response/xMKsol.m",
+      "returncode": 0,
+      "completed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/eligible-runs/005/console.txt"
+    },
+    {
+      "path": "Old and Unused Files/Problem-Set-8/009-MKB-Freq-Response/xMKB.m",
+      "returncode": 0,
+      "completed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/eligible-runs/006/console.txt"
+    },
+    {
+      "path": "Old and Unused Files/Problem-Set-8/010-MKB2-Freq-Response/xmkb2.m",
+      "returncode": 0,
+      "completed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/eligible-runs/007/console.txt"
+    },
+    {
+      "path": "Old and Unused Files/Working Files/2003Q1_1.m",
+      "returncode": 0,
+      "completed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/eligible-runs/008/console.txt"
+    },
+    {
+      "path": "Old and Unused Files/Working Files/P2003Q1_1.m",
+      "returncode": 0,
+      "completed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/eligible-runs/009/console.txt"
+    },
+    {
+      "path": "Old and Unused Files/Working Files/P2003Q1_2.m",
+      "returncode": 0,
+      "completed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/eligible-runs/010/console.txt"
+    },
+    {
+      "path": "Old and Unused Files/Working Files/hw2_prob1.m",
+      "returncode": 0,
+      "completed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/eligible-runs/011/console.txt"
+    },
+    {
+      "path": "Old and Unused Files/Working Files/hw3_prob1.m",
+      "returncode": 0,
+      "completed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/eligible-runs/012/console.txt"
+    },
+    {
+      "path": "Old and Unused Files/Working Files/hw3_prob2.m",
+      "returncode": 0,
+      "completed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/eligible-runs/013/console.txt"
+    },
+    {
+      "path": "Old and Unused Files/Working Files/prob5.m",
+      "returncode": 0,
+      "completed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/eligible-runs/014/console.txt"
+    },
+    {
+      "path": "Problems/03-Higher-Order-Systems/002-structure-higher/structurehighersol.m",
+      "returncode": 0,
+      "completed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/eligible-runs/015/console.txt"
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/021-Sliding-Damped/slidingsol.m",
+      "returncode": 0,
+      "completed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/eligible-runs/016/console.txt"
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/024-Car-Suspension-2/carsuspension2sol.m",
+      "returncode": 0,
+      "completed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/eligible-runs/017/console.txt"
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/028-massspringdampers-1/msdsol.m",
+      "returncode": 0,
+      "completed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/eligible-runs/018/console.txt"
+    },
+    {
+      "path": "Problems/07-Thermal-Systems/002-thermalblock1/thermalblocksol.m",
+      "returncode": 0,
+      "completed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/eligible-runs/019/console.txt"
+    },
+    {
+      "path": "Problems/07-Thermal-Systems/003-thermalblock2/thermalblock2sol.m",
+      "returncode": 0,
+      "completed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/eligible-runs/020/console.txt"
+    },
+    {
+      "path": "Problems/10-Differential-Equations/001-diff-eq-1/diffplot1sol.m",
+      "returncode": 0,
+      "completed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/eligible-runs/021/console.txt"
+    },
+    {
+      "path": "Problems/10-Differential-Equations/002-diff-eq-2/diff2sol.m",
+      "returncode": 0,
+      "completed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/eligible-runs/022/console.txt"
+    },
+    {
+      "path": "Problems/10-Differential-Equations/003-diff-eq-3/diff3sol.m",
+      "returncode": 0,
+      "completed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/eligible-runs/023/console.txt"
+    },
+    {
+      "path": "Problems/10-Differential-Equations/004-euler-theorem-1/euler1sol.m",
+      "returncode": 0,
+      "completed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/eligible-runs/024/console.txt"
+    },
+    {
+      "path": "Problems/10-Differential-Equations/010-zsr-2/zsrsol.m",
+      "returncode": 0,
+      "completed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/eligible-runs/025/console.txt"
+    },
+    {
+      "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/007-signal-in-time-and-frequency-domain/xsketchsignal.m",
+      "returncode": 0,
+      "completed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/eligible-runs/026/console.txt"
+    },
+    {
+      "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/008-transfer-function-and-time-constants/xsketches.m",
+      "returncode": 0,
+      "completed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/eligible-runs/027/console.txt"
+    },
+    {
+      "path": "Problems/13-Controls/001-Rooftop-Antenna/xp4.m",
+      "returncode": 0,
+      "completed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/eligible-runs/028/console.txt"
+    },
+    {
+      "path": "Problems/15-MATLAB-and-Simulink/001-Spirograph/spirograph.m",
+      "returncode": 0,
+      "completed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/eligible-runs/029/console.txt"
+    },
+    {
+      "path": "Problems/15-MATLAB-and-Simulink/001-Spirograph/spirographsol.m",
+      "returncode": 0,
+      "completed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/eligible-runs/030/console.txt"
+    },
+    {
+      "path": "Problems/16-Case-Studies/009-Engine-Block-Vibration-1/enginebodesol.m",
+      "returncode": 0,
+      "completed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/eligible-runs/031/console.txt"
+    },
+    {
+      "path": "Problems/16-Case-Studies/010-Engine-Block-Vibration-2/enginevibration2sol.m",
+      "returncode": 0,
+      "completed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/eligible-runs/032/console.txt"
+    }
+  ],
+  "tight_callback_results": {
+    "errors": [
+      3.278433080566856e-11,
+      3.278433080566856e-11,
+      3.278433080566856e-11,
+      3.278433080566856e-11,
+      1.4442225193533886e-11,
+      5.518607792964758e-11,
+      3.0178082255361005e-11,
+      3.0178082255361005e-11,
+      4.761889771387473e-10,
+      1.0256215961148424e-11
+    ],
+    "missing_global_control": true,
+    "scalar_tspan_control": true
+  },
+  "interactive_driver_results": [
+    {
+      "t": [
+        0,
+        2.4999999999999998e-05,
+        4.9999999999999996e-05,
+        7.5e-05,
+        9.999999999999999e-05,
+        0.00013749999999999998,
+        0.000175,
+        0.00021250000000000002,
+        0.00025,
+        0.00030625,
+        0.0003625,
+        0.00041874999999999996,
+        0.00047499999999999994,
+        0.000559375,
+        0.00064375,
+        0.0007281249999999999,
+        0.0008125,
+        0.0009390625,
+        0.001065625,
+        0.0011921875,
+        0.00131875,
+        0.00150859375,
+        0.0016984375,
+        0.0018882812500000002,
+        0.002078125,
+        0.002362890625,
+        0.00264765625,
+        0.0029324218749999997,
+        0.0032171874999999996,
+        0.0036443359375,
+        0.004071484375,
+        0.004498632812499999,
+        0.00492578125,
+        0.005566503906249999,
+        0.006207226562499999,
+        0.00684794921875,
+        0.007488671874999999,
+        0.008449755859375,
+        0.00941083984375,
+        0.010371923828124999,
+        0.011333007812499999,
+        0.012774633789062498,
+        0.014216259765625,
+        0.0156578857421875,
+        0.01709951171875,
+        0.019261950683593747,
+        0.0214243896484375,
+        0.02358682861328125,
+        0.025749267578125,
+        0.028992926025390622,
+        0.032236584472656246,
+        0.03548024291992188,
+        0.0387239013671875,
+        0.043589389038085936,
+        0.04845487670898438,
+        0.053320364379882815,
+        0.05818585205078125,
+        0.06318585205078125,
+        0.06818585205078126,
+        0.07318585205078125,
+        0.07818585205078125,
+        0.08318585205078126,
+        0.08818585205078125,
+        0.09318585205078125,
+        0.09818585205078126,
+        0.10318585205078126,
+        0.10818585205078127,
+        0.11318585205078126,
+        0.11818585205078126,
+        0.12318585205078127,
+        0.12818585205078126,
+        0.13318585205078126,
+        0.13818585205078127,
+        0.14318585205078127,
+        0.14818585205078127,
+        0.15318585205078128,
+        0.15818585205078128,
+        0.1631858520507813,
+        0.1681858520507813,
+        0.17318585205078127,
+        0.17818585205078127,
+        0.18318585205078128,
+        0.18818585205078125,
+        0.19318585205078126,
+        0.19818585205078126,
+        0.19863938903808595,
+        0.19909292602539064,
+        0.19954646301269532,
+        0.2
+      ],
+      "state": [
+        [
+          0,
+          0
+        ],
+        [
+          1.2255700019590614e-09,
+          9.80384163813128e-05
+        ],
+        [
+          4.901561485330167e-09,
+          0.00019603371268159118
+        ],
+        [
+          1.1026896009737094e-08,
+          0.00029398585384462426
+        ],
+        [
+          1.9600494259314153e-08,
+          0.000391894804853381
+        ],
+        [
+          3.704902296290018e-08,
+          0.0005386771733239176
+        ],
+        [
+          6.000006508039417e-08,
+          0.0006853621673714082
+        ],
+        [
+          8.844996686318727e-08,
+          0.0008319496693092914
+        ],
+        [
+          1.223950701563796e-07,
+          0.0009784395616494075
+        ],
+        [
+          1.8360821488976589e-07,
+          0.0011979911256467155
+        ],
+        [
+          2.571649415486453e-07,
+          0.0014173224091777775
+        ],
+        [
+          3.4305284826671035e-07,
+          0.001636433018231412
+        ],
+        [
+          4.412595110673525e-07,
+          0.0018553225598012348
+        ],
+        [
+          6.116399412069644e-07,
+          0.0021832415133953512
+        ],
+        [
+          8.096674652557261e-07,
+          0.0025106608646170456
+        ],
+        [
+          1.0352998737780268e-06,
+          0.0028375792997888303
+        ],
+        [
+          1.2884948468980078e-06,
+          0.003163995510322615
+        ],
+        [
+          1.7198742697832465e-06,
+          0.003652675304916788
+        ],
+        [
+          2.213030303889308e-06,
+          0.004140217784561862
+        ],
+        [
+          2.767818731898053e-06,
+          0.0046266185971976055
+        ],
+        [
+          3.3840947887322876e-06,
+          0.005111873416545111
+        ],
+        [
+          4.4234801647808286e-06,
+          0.0058375975078696265
+        ],
+        [
+          5.600392906130183e-06,
+          0.0065607190388085445
+        ],
+        [
+          6.91433757423125e-06,
+          0.007281223734512163
+        ],
+        [
+          8.364816043706396e-06,
+          0.007999097450732594
+        ],
+        [
+          1.0795438427620435e-05,
+          0.00907094431940495
+        ],
+        [
+          1.3530433016501911e-05,
+          0.0101367932389023
+        ],
+        [
+          1.6568085210668943e-05,
+          0.011196598125176042
+        ],
+        [
+          1.9906667463276647e-05,
+          0.01225031355553887
+        ],
+        [
+          2.5474974313275327e-05,
+          0.013819371236269723
+        ],
+        [
+          3.171052726720043e-05,
+          0.015374478800394187
+        ],
+        [
+          3.8607336383522536e-05,
+          0.016915491310072535
+        ],
+        [
+          4.615935114761433e-05,
+          0.01844226717203659
+        ],
+        [
+          5.8702502974066586e-05,
+          0.02070543573711558
+        ],
+        [
+          7.26852335362736e-05,
+          0.022935809038717402
+        ],
+        [
+          8.808638894426034e-05,
+          0.02513295141752635
+        ],
+        [
+          0.00010488454631676022,
+          0.027296444063447056
+        ],
+        [
+          0.00013265366414386872,
+          0.03047771497032476
+        ],
+        [
+          0.0001634429014047105,
+          0.03358108732415711
+        ],
+        [
+          0.00019717680077303864,
+          0.03660535937177204
+        ],
+        [
+          0.000233778826716176,
+          0.03954941342553675
+        ],
+        [
+          0.00029388973394655184,
+          0.043812846035010275
+        ],
+        [
+          0.00036001312943239455,
+          0.047890340566331416
+        ],
+        [
+          0.00043187889358297884,
+          0.05177917022616522
+        ],
+        [
+          0.0005092135527555931,
+          0.05547701802684753
+        ],
+        [
+          0.0006348647326045685,
+          0.06066161911101433
+        ],
+        [
+          0.000771252840558351,
+          0.06540752024811619
+        ],
+        [
+          0.0009174253118742677,
+          0.06971187789471618
+        ],
+        [
+          0.001072427696933992,
+          0.07357373938710726
+        ],
+        [
+          0.0013194049094226211,
+          0.07853920357667962
+        ],
+        [
+          0.0015808850694975,
+          0.08252183288616796
+        ],
+        [
+          0.0018537030304972767,
+          0.08554015033115223
+        ],
+        [
+          0.0021347840799545038,
+          0.08762029131587552
+        ],
+        [
+          0.0025654511616950383,
+          0.08905514309091551
+        ],
+        [
+          0.002998395814209715,
+          0.08859435061790674
+        ],
+        [
+          0.0034247288600267245,
+          0.08640243017840331
+        ],
+        [
+          0.0038365602819873342,
+          0.08266394277325106
+        ],
+        [
+          0.004237365390015452,
+          0.07742178285238004
+        ],
+        [
+          0.00460887579679452,
+          0.07099048883566185
+        ],
+        [
+          0.004945673197495861,
+          0.06360642530555984
+        ],
+        [
+          0.005243645859998116,
+          0.05550327184115068
+        ],
+        [
+          0.005499850987173401,
+          0.04691045815024914
+        ],
+        [
+          0.005712345828754041,
+          0.038052973123886974
+        ],
+        [
+          0.005880296711286239,
+          0.029140946441164644
+        ],
+        [
+          0.006003934039778565,
+          0.020364674551500532
+        ],
+        [
+          0.0060844108438657075,
+          0.01189566085521195
+        ],
+        [
+          0.006123656685330733,
+          0.003888873881275838
+        ],
+        [
+          0.006124304459409717,
+          -0.0035246959284866617
+        ],
+        [
+          0.006089573238882978,
+          -0.01024022983668774
+        ],
+        [
+          0.006023164983284341,
+          -0.016176508049420633
+        ],
+        [
+          0.005929176673492627,
+          -0.02127258039521717
+        ],
+        [
+          0.005811920031663967,
+          -0.0254909667490026
+        ],
+        [
+          0.005675787425554714,
+          -0.028817260852808946
+        ],
+        [
+          0.00552520525756314,
+          -0.031257222150282725
+        ],
+        [
+          0.005364612442103527,
+          -0.03283365421079534
+        ],
+        [
+          0.005198256841362214,
+          -0.033585695653803156
+        ],
+        [
+          0.005030087973799965,
+          -0.03356671615010513
+        ],
+        [
+          0.004863763744117178,
+          -0.032842012061376415
+        ],
+        [
+          0.004702681815721744,
+          -0.03148673246609807
+        ],
+        [
+          0.0045498184473185006,
+          -0.02958262405483237
+        ],
+        [
+          0.0044076710442483135,
+          -0.02721533305953813
+        ],
+        [
+          0.004278300476611743,
+          -0.024473191179240194
+        ],
+        [
+          0.004163390610097325,
+          -0.021446477625669653
+        ],
+        [
+          0.0040641635162696225,
+          -0.01822331257686069
+        ],
+        [
+          0.003981373683846109,
+          -0.014887320238805327
+        ],
+        [
+          0.003974690982726741,
+          -0.01458190649002803
+        ],
+        [
+          0.003968146847717309,
+          -0.014276283033560943
+        ],
+        [
+          0.003961741361006927,
+          -0.013970506750757249
+        ],
+        [
+          0.003955474579153422,
+          -0.013664634095459472
+        ]
+      ],
+      "max_error": [
+        1.136224051963286e-07,
+        3.5230301260284758e-06
+      ],
+      "figure_count": 1,
+      "label": "driver-blocked",
+      "returncode": 0,
+      "passed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/drivers/driver-blocked/console.txt",
+      "plots": [
+        "/private/tmp/problemarium matlab iteration01 final sealed run/drivers/driver-blocked/plot-01.png"
+      ]
+    },
+    {
+      "t": [
+        0,
+        0.008000000000000002,
+        0.016000000000000004,
+        0.024000000000000007,
+        0.03200000000000001,
+        0.038996131047291556,
+        0.04599226209458311,
+        0.05298839314187466,
+        0.05998452418916621,
+        0.0665022894501676,
+        0.07302005471116899,
+        0.07953781997217038,
+        0.08605558523317178,
+        0.0930629355605617,
+        0.1000702858879516,
+        0.1070776362153415,
+        0.11408498654273141,
+        0.12080525775915385,
+        0.12752552897557629,
+        0.1342458001919987,
+        0.14096607140842113,
+        0.14789991537415875,
+        0.1548337593398964,
+        0.16176760330563406,
+        0.16870144727137168,
+        0.17512092050138844,
+        0.18154039373140524,
+        0.187959866961422,
+        0.19437934019143877,
+        0.20140763312782806,
+        0.20843592606421735,
+        0.2154642190006066,
+        0.2224925119369959,
+        0.22917441831848773,
+        0.23585632469997952,
+        0.24253823108147135,
+        0.24922013746296318,
+        0.25617374633088746,
+        0.26312735519881175,
+        0.27008096406673604,
+        0.27703457293466033,
+        0.28341496677315564,
+        0.2897953606116509,
+        0.2961757544501462,
+        0.3025561482886415,
+        0.30960342585674927,
+        0.316650703424857,
+        0.3236979809929648,
+        0.33074525856107256,
+        0.3373969904105791,
+        0.34404872226008565,
+        0.35070045410959216,
+        0.3573521859590987,
+        0.36432188787728603,
+        0.3712915897954734,
+        0.3782612917136607,
+        0.38523099363184804,
+        0.3915793392283793,
+        0.3979276848249105,
+        0.40427603042144167,
+        0.4106243760179729,
+        0.41768706935055416,
+        0.42474976268313536,
+        0.4318124560157166,
+        0.43887514934829785,
+        0.4455025068151288,
+        0.4521298642819597,
+        0.45875722174879063,
+        0.4653845792156216,
+        0.4723672500382359,
+        0.47934992086085015,
+        0.48633259168346443,
+        0.4933152625060787,
+        0.49498644687955906,
+        0.49665763125303936,
+        0.49832881562651965,
+        0.5
+      ],
+      "state": [
+        [
+          0,
+          4.47
+        ],
+        [
+          0.034645581425918635,
+          4.146566933388691
+        ],
+        [
+          0.06583643712324953,
+          3.6160019509345838
+        ],
+        [
+          0.09203415057299427,
+          2.9152757426992264
+        ],
+        [
+          0.11210086039167332,
+          2.0902574573999178
+        ],
+        [
+          0.12401932451619574,
+          1.3067743400063514
+        ],
+        [
+          0.13035698876546983,
+          0.5012387075201563
+        ],
+        [
+          0.13105976816727288,
+          -0.29225984759020773
+        ],
+        [
+          0.1263420603234784,
+          -1.0419137243862684
+        ],
+        [
+          0.11744715685348057,
+          -1.6754609866290733
+        ],
+        [
+          0.10468887916414492,
+          -2.225236008383721
+        ],
+        [
+          0.08866150059457671,
+          -2.67445896153244
+        ],
+        [
+          0.0700625898057684,
+          -3.011205435456869
+        ],
+        [
+          0.048072115133670205,
+          -3.2394425658116313
+        ],
+        [
+          0.02498937204194858,
+          -3.324828828926024
+        ],
+        [
+          0.001811406834001903,
+          -3.2691482322247456
+        ],
+        [
+          -0.02051041538877131,
+          -3.0807720923896547
+        ],
+        [
+          -0.04029741735574605,
+          -2.788026292039919
+        ],
+        [
+          -0.05778541915359105,
+          -2.400775903181712
+        ],
+        [
+          -0.07239047223031082,
+          -1.9372037014008197
+        ],
+        [
+          -0.08368154210336641,
+          -1.4178934630578603
+        ],
+        [
+          -0.09155538196860498,
+          -0.8468949798394978
+        ],
+        [
+          -0.09541532836779486,
+          -0.26456675979242994
+        ],
+        [
+          -0.0952531489481343,
+          0.30504374745158247
+        ],
+        [
+          -0.09124697314794077,
+          0.8396795618722503
+        ],
+        [
+          -0.08439517339808517,
+          1.2860189762994543
+        ],
+        [
+          -0.07486993456143994,
+          1.6711747214306774
+        ],
+        [
+          -0.06309623652373765,
+          1.9838638770649666
+        ],
+        [
+          -0.049566580069435213,
+          2.2161613577959987
+        ],
+        [
+          -0.03337385325373862,
+          2.372729818707568
+        ],
+        [
+          -0.01645412896560142,
+          2.4244997782487188
+        ],
+        [
+          0.00046028872740393797,
+          2.373226150093859
+        ],
+        [
+          0.016674277784594092,
+          2.2254853405620802
+        ],
+        [
+          0.030855433995739767,
+          2.005012495733692
+        ],
+        [
+          0.04333021962360623,
+          1.717770341535239
+        ],
+        [
+          0.053689579207125665,
+          1.3769917085633812
+        ],
+        [
+          0.06163447721887375,
+          0.9975437127635827
+        ],
+        [
+          0.0671295184190767,
+          0.5785746883924049
+        ],
+        [
+          0.06967677174635435,
+          0.1529384817685937
+        ],
+        [
+          0.0692814991365828,
+          -0.2617497103589869
+        ],
+        [
+          0.0660856037579423,
+          -0.6492665153722641
+        ],
+        [
+          0.06090337737727404,
+          -0.9684699572087434
+        ],
+        [
+          0.05382487638119629,
+          -1.24270019230865
+        ],
+        [
+          0.04515947935449234,
+          -1.4640803030788987
+        ],
+        [
+          0.03526301766669296,
+          -1.6271362910253027
+        ],
+        [
+          0.023364639795397043,
+          -1.735635108098222
+        ],
+        [
+          0.010976244979979871,
+          -1.7673233521561875
+        ],
+        [
+          -0.0013647640054103298,
+          -1.7237464851607953
+        ],
+        [
+          -0.013150400615381697,
+          -1.6099799562788826
+        ],
+        [
+          -0.02334521652860366,
+          -1.4452502099863054
+        ],
+        [
+          -0.03227920785793183,
+          -1.2330706789084949
+        ],
+        [
+          -0.03966366840783173,
+          -0.9830715939911662
+        ],
+        [
+          -0.04528924340040953,
+          -0.7060093895262204
+        ],
+        [
+          -0.04915078652479232,
+          -0.39905272028445943
+        ],
+        [
+          -0.05085103950407073,
+          -0.088174529357173
+        ],
+        [
+          -0.05040050674597495,
+          0.2137360325868941
+        ],
+        [
+          -0.04790975133719188,
+          0.4948558407007996
+        ],
+        [
+          -0.04402555385328644,
+          0.7238883859271084
+        ],
+        [
+          -0.038789908614170206,
+          0.9199458912199201
+        ],
+        [
+          -0.03242789814808138,
+          1.0774877967532681
+        ],
+        [
+          -0.025196884184631597,
+          1.1926979326267364
+        ],
+        [
+          -0.016469381629215525,
+          1.2684917472804826
+        ],
+        [
+          -0.007408141682604647,
+          1.2880557708213431
+        ],
+        [
+          0.0015930221538595205,
+          1.2526733643907686
+        ],
+        [
+          0.010163108203468788,
+          1.1662099002337232
+        ],
+        [
+          0.017510429524540808,
+          1.0438458996457767
+        ],
+        [
+          0.023929299659470035,
+          0.8876045781959259
+        ],
+        [
+          0.029214743248997546,
+          0.7044934836711955
+        ],
+        [
+          0.03321911255060137,
+          0.502303997379521
+        ],
+        [
+          0.03594966738449135,
+          0.2776695130706382
+        ],
+        [
+          0.03709760492265622,
+          0.05072633384594133
+        ],
+        [
+          0.03667450270282844,
+          -0.16910253511004997
+        ],
+        [
+          0.03476513504038915,
+          -0.37320147983578567
+        ],
+        [
+          0.03410311836604395,
+          -0.41883619700817454
+        ],
+        [
+          0.033366034553267955,
+          -0.46302443289668654
+        ],
+        [
+          0.032556377890777206,
+          -0.5056746291551625
+        ],
+        [
+          0.031676789890101816,
+          -0.546699918165241
+        ]
+      ],
+      "max_error": [
+        7.488162135887294e-05,
+        0.002219564266582319
+      ],
+      "figure_count": 1,
+      "label": "driver-crash",
+      "returncode": 0,
+      "passed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/drivers/driver-crash/console.txt",
+      "plots": [
+        "/private/tmp/problemarium matlab iteration01 final sealed run/drivers/driver-crash/plot-01.png"
+      ]
+    },
+    {
+      "t": [
+        0,
+        2.4999999999999998e-05,
+        4.9999999999999996e-05,
+        7.5e-05,
+        9.999999999999999e-05,
+        0.00013749999999999998,
+        0.000175,
+        0.00021250000000000002,
+        0.00025,
+        0.00030625,
+        0.0003625,
+        0.00041874999999999996,
+        0.00047499999999999994,
+        0.000559375,
+        0.00064375,
+        0.0007281249999999999,
+        0.0008125,
+        0.0009390625,
+        0.001065625,
+        0.0011921875,
+        0.00131875,
+        0.00150859375,
+        0.0016984375,
+        0.0018882812500000002,
+        0.002078125,
+        0.002362890625,
+        0.00264765625,
+        0.0029324218749999997,
+        0.0032171874999999996,
+        0.0036443359375,
+        0.004071484375,
+        0.004498632812499999,
+        0.00492578125,
+        0.005566503906249999,
+        0.006207226562499999,
+        0.00684794921875,
+        0.007488671874999999,
+        0.008449755859375,
+        0.00941083984375,
+        0.010371923828124999,
+        0.011333007812499999,
+        0.012774633789062498,
+        0.014216259765625,
+        0.0156578857421875,
+        0.01709951171875,
+        0.01890656309350039,
+        0.020713614468250784,
+        0.022520665843001178,
+        0.02432771721775157,
+        0.02650547135894924,
+        0.02868322550014691,
+        0.030860979641344582,
+        0.033038733782542254,
+        0.035035496567068766,
+        0.03703225935159527,
+        0.03902902213612178,
+        0.04102578492064829,
+        0.04303112543986324,
+        0.04503646595907819,
+        0.04704180647829314,
+        0.04904714699750809,
+        0.05109901878494545,
+        0.05315089057238282,
+        0.05520276235982019,
+        0.05725463414725755,
+        0.059319445036616306,
+        0.06138425592597505,
+        0.0634490668153338,
+        0.06551387770469255,
+        0.06751705639549242,
+        0.06952023508629229,
+        0.07152341377709215,
+        0.07352659246789202,
+        0.07547487957976408,
+        0.07742316669163612,
+        0.07937145380350819,
+        0.08131974091538025,
+        0.08347205464599976,
+        0.08562436837661927,
+        0.08777668210723877,
+        0.08992899583785828,
+        0.09193727958454052,
+        0.09394556333122275,
+        0.095953847077905,
+        0.09796213082458724,
+        0.10006607957731202,
+        0.1021700283300368,
+        0.10427397708276157,
+        0.10637792583548634,
+        0.10833696872626677,
+        0.1102960116170472,
+        0.11225505450782763,
+        0.11421409739860806,
+        0.11640121487944377,
+        0.11858833236027946,
+        0.12077544984111517,
+        0.12296256732195088,
+        0.12493109077426862,
+        0.12689961422658635,
+        0.12886813767890407,
+        0.1308366611312218,
+        0.13311198027035984,
+        0.1353872994094979,
+        0.13766261854863593,
+        0.13993793768777396,
+        0.14195303228205536,
+        0.14396812687633673,
+        0.1459832214706181,
+        0.1479983160648995,
+        0.15014116230524885,
+        0.1522840085455982,
+        0.1544268547859476,
+        0.15656970102629694,
+        0.1585199929956992,
+        0.16047028496510146,
+        0.16242057693450374,
+        0.16437086890390598,
+        0.16674805449562685,
+        0.1691252400873477,
+        0.17150242567906857,
+        0.17387961127078944,
+        0.17593866908028605,
+        0.1779977268897827,
+        0.18005678469927933,
+        0.18211584250877594,
+        0.18424031853037687,
+        0.1863647945519778,
+        0.18848927057357875,
+        0.19061374659517968,
+        0.19259315531074572,
+        0.1945725640263118,
+        0.19655197274187786,
+        0.1985313814574439,
+        0.19889853609308292,
+        0.19926569072872197,
+        0.199632845364361,
+        0.2
+      ],
+      "state": [
+        [
+          0,
+          0
+        ],
+        [
+          7.665636524505377e-15,
+          9.198970464029754e-10
+        ],
+        [
+          6.132503504064202e-14,
+          3.6794493648116035e-09
+        ],
+        [
+          2.0696673913645992e-13,
+          8.278418003070402e-09
+        ],
+        [
+          4.905723726321682e-13,
+          1.4716523047750513e-08
+        ],
+        [
+          1.2752283430989588e-12,
+          2.7821348293491175e-08
+        ],
+        [
+          2.628872254961905e-12,
+          4.5062243258660236e-08
+        ],
+        [
+          4.706580426025261e-12,
+          6.643774515099816e-08
+        ],
+        [
+          7.663367139744525e-12,
+          9.19461841140948e-08
+        ],
+        [
+          1.4085740697452581e-11,
+          1.3795393752345204e-07
+        ],
+        [
+          2.3357312126781646e-11,
+          1.932493210531425e-07
+        ],
+        [
+          3.6000287127152436e-11,
+          2.5782408199860065e-07
+        ],
+        [
+          5.253635272579877e-11,
+          3.3166892276412484e-07
+        ],
+        [
+          8.57797597153851e-11,
+          4.5979467748866584e-07
+        ],
+        [
+          1.3071143801030455e-10,
+          6.087152988922304e-07
+        ],
+        [
+          1.890841403738508e-10,
+          7.783862249927019e-07
+        ],
+        [
+          2.62646447168497e-10,
+          9.687576418466928e-07
+        ],
+        [
+          4.052840364756131e-10,
+          1.2930063375128217e-06
+        ],
+        [
+          5.918886269133581e-10,
+          1.6634981914363579e-06
+        ],
+        [
+          8.282985602335768e-10,
+          2.0799990822398012e-06
+        ],
+        [
+          1.1203194326395526e-09,
+          2.5422487253028694e-06
+        ],
+        [
+          1.675231993176345e-09,
+          3.3207688256090217e-06
+        ],
+        [
+          2.3875713138113225e-09,
+          4.2004979514346775e-06
+        ],
+        [
+          3.276440961283434e-09,
+          5.180231801848364e-06
+        ],
+        [
+          4.360692520824156e-09,
+          6.258638390476334e-06
+        ],
+        [
+          6.393967644787531e-09,
+          8.058037138572001e-06
+        ],
+        [
+          8.97018353967739e-09,
+          1.007069386652481e-05
+        ],
+        [
+          1.2149239277881328e-08,
+          1.2290555944468981e-05
+        ],
+        [
+          1.5989138023985653e-08,
+          1.4710977356552897e-05
+        ],
+        [
+          2.310986764425017e-08,
+          1.8701719897945163e-05
+        ],
+        [
+          3.202362735079601e-08,
+          2.3100614949557604e-05
+        ],
+        [
+          4.2898780089850795e-08,
+          2.7878361675236906e-05
+        ],
+        [
+          5.588994707664353e-08,
+          3.300323223817999e-05
+        ],
+        [
+          7.964627700009658e-08,
+          4.126666429292019e-05
+        ],
+        [
+          1.0889127070837375e-07,
+          5.011088863637471e-05
+        ],
+        [
+          1.439576355778331e-07,
+          5.940467480043453e-05
+        ],
+        [
+          1.850860064462115e-07,
+          6.901046328617566e-05
+        ],
+        [
+          2.584391209946996e-07,
+          8.369413527685917e-05
+        ],
+        [
+          3.458935416251056e-07,
+          9.826709039156763e-05
+        ],
+        [
+          4.4713531884971315e-07,
+          0.00011224340942465885
+        ],
+        [
+          5.61342345819397e-07,
+          0.0001251592772755652
+        ],
+        [
+          7.540499148909043e-07,
+          0.00014163839607098517
+        ],
+        [
+          9.672776079191811e-07,
+          0.0001534990065148243
+        ],
+        [
+          1.193901536700672e-06,
+          0.00015978479048348227
+        ],
+        [
+          1.4253578624865958e-06,
+          0.0001599984513913726
+        ],
+        [
+          1.708670188101366e-06,
+          0.00015170916236413302
+        ],
+        [
+          1.9684664424448968e-06,
+          0.0001344673669047815
+        ],
+        [
+          2.1899215649229867e-06,
+          0.00010977849872012225
+        ],
+        [
+          2.3622235063052134e-06,
+          8.031016123442691e-05
+        ],
+        [
+          2.4985241372157e-06,
+          4.298260112924269e-05
+        ],
+        [
+          2.5553328335335066e-06,
+          8.538835437973187e-06
+        ],
+        [
+          2.54095249346632e-06,
+          -1.8289570354220823e-05
+        ],
+        [
+          2.479359794158619e-06,
+          -3.3653114046489576e-05
+        ],
+        [
+          2.407957497212302e-06,
+          -3.6136678141667584e-05
+        ],
+        [
+          2.3427378126213927e-06,
+          -2.7923728660317187e-05
+        ],
+        [
+          2.3028661250501116e-06,
+          -1.0478314362014146e-05
+        ],
+        [
+          2.3038763957313847e-06,
+          1.2881540675081516e-05
+        ],
+        [
+          2.353968737706508e-06,
+          3.803964155365978e-05
+        ],
+        [
+          2.4531152225788045e-06,
+          6.0992461318506705e-05
+        ],
+        [
+          2.594697575035085e-06,
+          7.801044585970459e-05
+        ],
+        [
+          2.7622067329214235e-06,
+          8.60187292484056e-05
+        ],
+        [
+          2.9377663924175103e-06,
+          8.316192759762787e-05
+        ],
+        [
+          3.0951557457517497e-06,
+          6.878672555144723e-05
+        ],
+        [
+          3.2124826815976668e-06,
+          4.392438213794559e-05
+        ],
+        [
+          3.271247242224125e-06,
+          1.1776934107904312e-05
+        ],
+        [
+          3.2608207618684553e-06,
+          -2.3537249339760334e-05
+        ],
+        [
+          3.1775351380138073e-06,
+          -5.77386020460698e-05
+        ],
+        [
+          3.0257066756202147e-06,
+          -8.673556111185407e-05
+        ],
+        [
+          2.822150551345986e-06,
+          -0.00010688154520165864
+        ],
+        [
+          2.5975918674359875e-06,
+          -0.00011589000219896164
+        ],
+        [
+          2.3661434595845072e-06,
+          -0.00011401830832990407
+        ],
+        [
+          2.147867600693275e-06,
+          -0.00010189964636592905
+        ],
+        [
+          1.9615323082601934e-06,
+          -8.208582088933295e-05
+        ],
+        [
+          1.8229871223429122e-06,
+          -5.8948879335165005e-05
+        ],
+        [
+          1.7307194088488118e-06,
+          -3.535431461772182e-05
+        ],
+        [
+          1.6834163864253075e-06,
+          -1.4723416019057539e-05
+        ],
+        [
+          1.6709861976920526e-06,
+          -2.835790227326984e-07
+        ],
+        [
+          1.6784516374936132e-06,
+          5.853709668971289e-06
+        ],
+        [
+          1.6862391377718563e-06,
+          2.3780441297409402e-07
+        ],
+        [
+          1.6707427030142983e-06,
+          -1.7050385169379235e-05
+        ],
+        [
+          1.6085407193753992e-06,
+          -4.335607116679735e-05
+        ],
+        [
+          1.4939781096004175e-06,
+          -7.226184422616926e-05
+        ],
+        [
+          1.3197692560588844e-06,
+          -0.00010183160899407668
+        ],
+        [
+          1.086762263372044e-06,
+          -0.0001283834979339268
+        ],
+        [
+          8.062632629330985e-07,
+          -0.00014831658506906213
+        ],
+        [
+          4.813479736846643e-07,
+          -0.00015935254708223891
+        ],
+        [
+          1.454384015598246e-07,
+          -0.00015887588450328398
+        ],
+        [
+          -1.7878064468678212e-07,
+          -0.00014677290446941422
+        ],
+        [
+          -4.6784855921078644e-07,
+          -0.00012523033039703177
+        ],
+        [
+          -6.898680702889721e-07,
+          -9.994623931693713e-05
+        ],
+        [
+          -8.596949865437954e-07,
+          -7.276627377834379e-05
+        ],
+        [
+          -9.757276268964667e-07,
+          -4.70245303998183e-05
+        ],
+        [
+          -1.0453656155583883e-06,
+          -2.6113532676415888e-05
+        ],
+        [
+          -1.085705929428644e-06,
+          -1.154044440962637e-05
+        ],
+        [
+          -1.1064042414068438e-06,
+          -8.173027323564995e-06
+        ],
+        [
+          -1.1302186686364817e-06,
+          -1.6514928242036947e-05
+        ],
+        [
+          -1.1824432885056556e-06,
+          -3.451806592054358e-05
+        ],
+        [
+          -1.2700258054310024e-06,
+          -5.57920836402119e-05
+        ],
+        [
+          -1.4019071898761863e-06,
+          -7.874297782078335e-05
+        ],
+        [
+          -1.5791484611345122e-06,
+          -0.00010008347263586687
+        ],
+        [
+          -1.7941591743791271e-06,
+          -0.0001164336750279664
+        ],
+        [
+          -2.0709073273074784e-06,
+          -0.00012586004152524583
+        ],
+        [
+          -2.3549074112482594e-06,
+          -0.0001228389981463081
+        ],
+        [
+          -2.6196509280151585e-06,
+          -0.00010674266446302355
+        ],
+        [
+          -2.836078387936784e-06,
+          -7.996468888294579e-05
+        ],
+        [
+          -2.9696270487824613e-06,
+          -5.090145262730687e-05
+        ],
+        [
+          -3.0419594331392518e-06,
+          -2.0119179460112435e-05
+        ],
+        [
+          -3.0516277803592514e-06,
+          8.91939692214931e-06
+        ],
+        [
+          -3.00733552941882e-06,
+          3.2670229961389744e-05
+        ],
+        [
+          -2.9188236321915354e-06,
+          4.922919021340633e-05
+        ],
+        [
+          -2.8061281006418163e-06,
+          5.5206991774666556e-05
+        ],
+        [
+          -2.690197825597912e-06,
+          5.024301364132787e-05
+        ],
+        [
+          -2.5942623498379176e-06,
+          3.622505933598437e-05
+        ],
+        [
+          -2.53970443352116e-06,
+          1.8534700356585093e-05
+        ],
+        [
+          -2.5220903063486766e-06,
+          -9.632763004306321e-07
+        ],
+        [
+          -2.542783889852578e-06,
+          -1.9226833356026536e-05
+        ],
+        [
+          -2.595446193308566e-06,
+          -3.3127316049828056e-05
+        ],
+        [
+          -2.6844012883744797e-06,
+          -4.0892479639417357e-05
+        ],
+        [
+          -2.7768126469494665e-06,
+          -3.6078988293113385e-05
+        ],
+        [
+          -2.8450764109603374e-06,
+          -1.806137315310976e-05
+        ],
+        [
+          -2.858692317857678e-06,
+          1.0347899233147432e-05
+        ],
+        [
+          -2.8091096436632127e-06,
+          3.9420575900818453e-05
+        ],
+        [
+          -2.698015400709754e-06,
+          6.916346203622744e-05
+        ],
+        [
+          -2.525980037258898e-06,
+          9.605648740308342e-05
+        ],
+        [
+          -2.3042547309060847e-06,
+          0.00011663086962926819
+        ],
+        [
+          -2.0426017968294815e-06,
+          0.0001287199245906434
+        ],
+        [
+          -1.766443982803091e-06,
+          0.00013037051552805128
+        ],
+        [
+          -1.4962283308340261e-06,
+          0.00012161123901586885
+        ],
+        [
+          -1.2531805728221026e-06,
+          0.0001045876217638555
+        ],
+        [
+          -1.0649463542710698e-06,
+          8.439466319512449e-05
+        ],
+        [
+          -9.186139292412797e-07,
+          6.29650326075244e-05
+        ],
+        [
+          -8.146178924657251e-07,
+          4.334520411250826e-05
+        ],
+        [
+          -7.453184373135592e-07,
+          2.8552146126906426e-05
+        ],
+        [
+          -7.35207864693248e-07,
+          2.656530525764327e-05
+        ],
+        [
+          -7.257801298923236e-07,
+          2.4833707797641086e-05
+        ],
+        [
+          -7.169398208916937e-07,
+          2.3366441224503802e-05
+        ],
+        [
+          -7.085885547585309e-07,
+          2.2171262320128193e-05
+        ]
+      ],
+      "max_error": [
+        4.4511958705142145e-08,
+        8.560387981803266e-06
+      ],
+      "figure_count": 1,
+      "label": "driver-engine",
+      "returncode": 0,
+      "passed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/drivers/driver-engine/console.txt",
+      "plots": [
+        "/private/tmp/problemarium matlab iteration01 final sealed run/drivers/driver-engine/plot-01.png"
+      ]
+    },
+    {
+      "t": [
+        0,
+        0.5,
+        1,
+        1.5,
+        2
+      ],
+      "state": [
+        0,
+        0.8105418787296557,
+        1.5439504991061095,
+        2.207566061813102,
+        2.8080302538516846
+      ],
+      "max_error": 2.1600821131784187e-10,
+      "figure_count": 1,
+      "label": "driver-car",
+      "returncode": 0,
+      "passed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/drivers/driver-car/console.txt",
+      "plots": [
+        "/private/tmp/problemarium matlab iteration01 final sealed run/drivers/driver-car/plot-01.png"
+      ]
+    },
+    {
+      "t": [
+        0,
+        0.5,
+        1,
+        1.5,
+        2
+      ],
+      "state": [
+        0,
+        0.8105418787296557,
+        1.5439504991061095,
+        2.207566061813102,
+        2.8080302538516846
+      ],
+      "max_error": 2.1600821131784187e-10,
+      "figure_count": 1,
+      "label": "driver-carsol",
+      "returncode": 0,
+      "passed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/drivers/driver-carsol/console.txt",
+      "plots": [
+        "/private/tmp/problemarium matlab iteration01 final sealed run/drivers/driver-carsol/plot-01.png"
+      ]
+    },
+    {
+      "t": [
+        0,
+        0.5,
+        1,
+        1.5,
+        2
+      ],
+      "state": [
+        0,
+        3.93469403086509,
+        6.321205479236863,
+        7.768698353529488,
+        8.646646920543578
+      ],
+      "max_error": 6.27991424195784e-07,
+      "figure_count": 1,
+      "label": "driver-velfdbk",
+      "returncode": 0,
+      "passed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/drivers/driver-velfdbk/console.txt",
+      "plots": [
+        "/private/tmp/problemarium matlab iteration01 final sealed run/drivers/driver-velfdbk/plot-01.png"
+      ]
+    },
+    {
+      "t": [
+        1,
+        1.5,
+        2
+      ],
+      "state": [
+        1.2,
+        1.8963467801625051,
+        2.5264274027705262
+      ],
+      "max_error": 5.7061022573634546e-12,
+      "figure_count": 1,
+      "label": "nonzero-car",
+      "returncode": 0,
+      "passed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/drivers/nonzero-car/console.txt",
+      "plots": [
+        "/private/tmp/problemarium matlab iteration01 final sealed run/drivers/nonzero-car/plot-01.png"
+      ]
+    },
+    {
+      "t": [
+        1,
+        1.5,
+        2
+      ],
+      "state": [
+        1.2,
+        1.8963467801625051,
+        2.5264274027705262
+      ],
+      "max_error": 5.7061022573634546e-12,
+      "figure_count": 1,
+      "label": "nonzero-carsol",
+      "returncode": 0,
+      "passed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/drivers/nonzero-carsol/console.txt",
+      "plots": [
+        "/private/tmp/problemarium matlab iteration01 final sealed run/drivers/nonzero-carsol/plot-01.png"
+      ]
+    },
+    {
+      "t": [
+        1,
+        1.5,
+        2
+      ],
+      "state": [
+        0.4,
+        4.177305677914009,
+        6.468357354196951
+      ],
+      "max_error": 1.1155290025044451e-08,
+      "figure_count": 1,
+      "label": "nonzero-velfdbk",
+      "returncode": 0,
+      "passed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/drivers/nonzero-velfdbk/console.txt",
+      "plots": [
+        "/private/tmp/problemarium matlab iteration01 final sealed run/drivers/nonzero-velfdbk/plot-01.png"
+      ]
+    },
+    {
+      "rejected": true,
+      "identifier": "Problemarium:InvalidDuration",
+      "message": "T must be a positive finite real numeric scalar.",
+      "label": "invalid-blocked-09",
+      "returncode": 0,
+      "passed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/drivers/invalid-blocked-09/console.txt",
+      "plots": []
+    },
+    {
+      "rejected": true,
+      "identifier": "Problemarium:InvalidDuration",
+      "message": "T must be a positive finite real numeric scalar.",
+      "label": "invalid-blocked-10",
+      "returncode": 0,
+      "passed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/drivers/invalid-blocked-10/console.txt",
+      "plots": []
+    },
+    {
+      "rejected": true,
+      "identifier": "Problemarium:InvalidDuration",
+      "message": "T must be a positive finite real numeric scalar.",
+      "label": "invalid-blocked-11",
+      "returncode": 0,
+      "passed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/drivers/invalid-blocked-11/console.txt",
+      "plots": []
+    },
+    {
+      "rejected": true,
+      "identifier": "Problemarium:InvalidDuration",
+      "message": "T must be a positive finite real numeric scalar.",
+      "label": "invalid-blocked-12",
+      "returncode": 0,
+      "passed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/drivers/invalid-blocked-12/console.txt",
+      "plots": []
+    },
+    {
+      "rejected": true,
+      "identifier": "Problemarium:InvalidDuration",
+      "message": "T must be a positive finite real numeric scalar.",
+      "label": "invalid-blocked-13",
+      "returncode": 0,
+      "passed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/drivers/invalid-blocked-13/console.txt",
+      "plots": []
+    },
+    {
+      "rejected": true,
+      "identifier": "Problemarium:InvalidDuration",
+      "message": "T must be a positive finite real numeric scalar.",
+      "label": "invalid-blocked-14",
+      "returncode": 0,
+      "passed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/drivers/invalid-blocked-14/console.txt",
+      "plots": []
+    },
+    {
+      "rejected": true,
+      "identifier": "Problemarium:InvalidDuration",
+      "message": "T must be a positive finite real numeric scalar.",
+      "label": "invalid-blocked-15",
+      "returncode": 0,
+      "passed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/drivers/invalid-blocked-15/console.txt",
+      "plots": []
+    },
+    {
+      "rejected": true,
+      "identifier": "Problemarium:InvalidDuration",
+      "message": "T must be a positive finite real numeric scalar.",
+      "label": "invalid-blocked-16",
+      "returncode": 0,
+      "passed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/drivers/invalid-blocked-16/console.txt",
+      "plots": []
+    },
+    {
+      "rejected": true,
+      "identifier": "Problemarium:InvalidDuration",
+      "message": "T must be a positive finite real numeric scalar.",
+      "label": "invalid-crash-17",
+      "returncode": 0,
+      "passed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/drivers/invalid-crash-17/console.txt",
+      "plots": []
+    },
+    {
+      "rejected": true,
+      "identifier": "Problemarium:InvalidDuration",
+      "message": "T must be a positive finite real numeric scalar.",
+      "label": "invalid-crash-18",
+      "returncode": 0,
+      "passed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/drivers/invalid-crash-18/console.txt",
+      "plots": []
+    },
+    {
+      "rejected": true,
+      "identifier": "Problemarium:InvalidDuration",
+      "message": "T must be a positive finite real numeric scalar.",
+      "label": "invalid-crash-19",
+      "returncode": 0,
+      "passed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/drivers/invalid-crash-19/console.txt",
+      "plots": []
+    },
+    {
+      "rejected": true,
+      "identifier": "Problemarium:InvalidDuration",
+      "message": "T must be a positive finite real numeric scalar.",
+      "label": "invalid-crash-20",
+      "returncode": 0,
+      "passed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/drivers/invalid-crash-20/console.txt",
+      "plots": []
+    },
+    {
+      "rejected": true,
+      "identifier": "Problemarium:InvalidDuration",
+      "message": "T must be a positive finite real numeric scalar.",
+      "label": "invalid-crash-21",
+      "returncode": 0,
+      "passed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/drivers/invalid-crash-21/console.txt",
+      "plots": []
+    },
+    {
+      "rejected": true,
+      "identifier": "Problemarium:InvalidDuration",
+      "message": "T must be a positive finite real numeric scalar.",
+      "label": "invalid-crash-22",
+      "returncode": 0,
+      "passed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/drivers/invalid-crash-22/console.txt",
+      "plots": []
+    },
+    {
+      "rejected": true,
+      "identifier": "Problemarium:InvalidDuration",
+      "message": "T must be a positive finite real numeric scalar.",
+      "label": "invalid-crash-23",
+      "returncode": 0,
+      "passed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/drivers/invalid-crash-23/console.txt",
+      "plots": []
+    },
+    {
+      "rejected": true,
+      "identifier": "Problemarium:InvalidDuration",
+      "message": "T must be a positive finite real numeric scalar.",
+      "label": "invalid-crash-24",
+      "returncode": 0,
+      "passed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/drivers/invalid-crash-24/console.txt",
+      "plots": []
+    },
+    {
+      "rejected": true,
+      "identifier": "Problemarium:InvalidDuration",
+      "message": "T must be a positive finite real numeric scalar.",
+      "label": "invalid-engine-25",
+      "returncode": 0,
+      "passed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/drivers/invalid-engine-25/console.txt",
+      "plots": []
+    },
+    {
+      "rejected": true,
+      "identifier": "Problemarium:InvalidDuration",
+      "message": "T must be a positive finite real numeric scalar.",
+      "label": "invalid-engine-26",
+      "returncode": 0,
+      "passed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/drivers/invalid-engine-26/console.txt",
+      "plots": []
+    },
+    {
+      "rejected": true,
+      "identifier": "Problemarium:InvalidDuration",
+      "message": "T must be a positive finite real numeric scalar.",
+      "label": "invalid-engine-27",
+      "returncode": 0,
+      "passed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/drivers/invalid-engine-27/console.txt",
+      "plots": []
+    },
+    {
+      "rejected": true,
+      "identifier": "Problemarium:InvalidDuration",
+      "message": "T must be a positive finite real numeric scalar.",
+      "label": "invalid-engine-28",
+      "returncode": 0,
+      "passed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/drivers/invalid-engine-28/console.txt",
+      "plots": []
+    },
+    {
+      "rejected": true,
+      "identifier": "Problemarium:InvalidDuration",
+      "message": "T must be a positive finite real numeric scalar.",
+      "label": "invalid-engine-29",
+      "returncode": 0,
+      "passed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/drivers/invalid-engine-29/console.txt",
+      "plots": []
+    },
+    {
+      "rejected": true,
+      "identifier": "Problemarium:InvalidDuration",
+      "message": "T must be a positive finite real numeric scalar.",
+      "label": "invalid-engine-30",
+      "returncode": 0,
+      "passed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/drivers/invalid-engine-30/console.txt",
+      "plots": []
+    },
+    {
+      "rejected": true,
+      "identifier": "Problemarium:InvalidDuration",
+      "message": "T must be a positive finite real numeric scalar.",
+      "label": "invalid-engine-31",
+      "returncode": 0,
+      "passed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/drivers/invalid-engine-31/console.txt",
+      "plots": []
+    },
+    {
+      "rejected": true,
+      "identifier": "Problemarium:InvalidDuration",
+      "message": "T must be a positive finite real numeric scalar.",
+      "label": "invalid-engine-32",
+      "returncode": 0,
+      "passed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/drivers/invalid-engine-32/console.txt",
+      "plots": []
+    },
+    {
+      "t": [
+        0,
+        2.4999999999999998e-05,
+        4.9999999999999996e-05,
+        7.5e-05,
+        9.999999999999999e-05,
+        0.00013749999999999998,
+        0.000175,
+        0.00021250000000000002,
+        0.00025,
+        0.00030625,
+        0.0003625,
+        0.00041874999999999996,
+        0.00047499999999999994,
+        0.000559375,
+        0.00064375,
+        0.0007281249999999999,
+        0.0008125,
+        0.0009390625,
+        0.001065625,
+        0.0011921875,
+        0.00131875,
+        0.00150859375,
+        0.0016984375,
+        0.0018882812500000002,
+        0.002078125,
+        0.002362890625,
+        0.00264765625,
+        0.0029324218749999997,
+        0.0032171874999999996,
+        0.0036443359375,
+        0.004071484375,
+        0.004498632812499999,
+        0.00492578125,
+        0.005566503906249999,
+        0.006207226562499999,
+        0.00684794921875,
+        0.007488671874999999,
+        0.008449755859375,
+        0.00941083984375,
+        0.010371923828124999,
+        0.011333007812499999,
+        0.012774633789062498,
+        0.014216259765625,
+        0.0156578857421875,
+        0.01709951171875,
+        0.019261950683593747,
+        0.0214243896484375,
+        0.02358682861328125,
+        0.025749267578125,
+        0.028992926025390622,
+        0.032236584472656246,
+        0.03548024291992188,
+        0.0387239013671875,
+        0.043589389038085936,
+        0.04845487670898438,
+        0.053320364379882815,
+        0.05818585205078125,
+        0.06510561024203144,
+        0.07202536843328164,
+        0.07894512662453182,
+        0.08586488481578201,
+        0.09296248008916287,
+        0.10006007536254374,
+        0.1071576706359246,
+        0.11425526590930546,
+        0.12097461010169588,
+        0.1276939542940863,
+        0.13441329848647676,
+        0.1411326426788672,
+        0.14919018918146928,
+        0.1572477356840714,
+        0.1653052821866735,
+        0.1733628286892756,
+        0.18129244848155696,
+        0.1892220682738383,
+        0.19715168806611968,
+        0.20508130785840104,
+        0.2122715639452477,
+        0.21946182003209436,
+        0.22665207611894103,
+        0.2338423322057877,
+        0.2403499804362214,
+        0.24685762866665514,
+        0.2533652768970889,
+        0.2598729251275226,
+        0.267843224763563,
+        0.2758135243996034,
+        0.28378382403564373,
+        0.29175412367168413,
+        0.2993850286277387,
+        0.3070159335837932,
+        0.31464683853984776,
+        0.3222777434959023,
+        0.3293197770756088,
+        0.33636181065531523,
+        0.3434038442350217,
+        0.35044587781472814,
+        0.35698156204440407,
+        0.36351724627408,
+        0.37005293050375593,
+        0.37658861473343186,
+        0.38427387400825375,
+        0.3919591332830756,
+        0.3996443925578974,
+        0.4073296518327193,
+        0.41477184844459375,
+        0.4222140450564682,
+        0.42965624166834265,
+        0.4370984382802171,
+        0.44404598513191684,
+        0.45099353198361664,
+        0.45794107883531643,
+        0.46488862568701617,
+        0.4717932063823078,
+        0.47869778707759947,
+        0.4856023677728911,
+        0.49250694846818277,
+        0.5010460981148029,
+        0.5095852477614231,
+        0.5181243974080432,
+        0.5266635470546633,
+        0.5341531297630883,
+        0.5416427124715133,
+        0.5491322951799382,
+        0.5566218778883631,
+        0.5635026274041006,
+        0.5703833769198381,
+        0.5772641264355756,
+        0.584144875951313,
+        0.5927642354797606,
+        0.6013835950082081,
+        0.6100029545366557,
+        0.6186223140651033,
+        0.6273781334942387,
+        0.636133952923374,
+        0.6448897723525094,
+        0.6536455917816448,
+        0.6616047921186524,
+        0.66956399245566,
+        0.6775231927926675,
+        0.6854823931296751,
+        0.6943084371616908,
+        0.7031344811937065,
+        0.7119605252257222,
+        0.7207865692577379,
+        0.7306860131250624,
+        0.740585456992387,
+        0.7504849008597115,
+        0.7603843447270361,
+        0.7699432961215726,
+        0.7795022475161093,
+        0.789061198910646,
+        0.7986201503051825,
+        0.8089122073629442,
+        0.819204264420706,
+        0.8294963214784679,
+        0.8397883785362296,
+        0.8516785723065081,
+        0.8635687660767868,
+        0.8754589598470655,
+        0.887349153617344,
+        0.8988839244103377,
+        0.9104186952033314,
+        0.9219534659963251,
+        0.9334882367893188,
+        0.9471985819194872,
+        0.9609089270496557,
+        0.9746192721798241,
+        0.9883296173099926,
+        0.9912472129824944,
+        0.9941648086549963,
+        0.9970824043274982,
+        1
+      ],
+      "state": [
+        [
+          0,
+          0
+        ],
+        [
+          1.2255700019590614e-09,
+          9.80384163813128e-05
+        ],
+        [
+          4.901561485330167e-09,
+          0.00019603371268159118
+        ],
+        [
+          1.1026896009737094e-08,
+          0.00029398585384462426
+        ],
+        [
+          1.9600494259314153e-08,
+          0.000391894804853381
+        ],
+        [
+          3.704902296290018e-08,
+          0.0005386771733239176
+        ],
+        [
+          6.000006508039417e-08,
+          0.0006853621673714082
+        ],
+        [
+          8.844996686318727e-08,
+          0.0008319496693092914
+        ],
+        [
+          1.223950701563796e-07,
+          0.0009784395616494075
+        ],
+        [
+          1.8360821488976589e-07,
+          0.0011979911256467155
+        ],
+        [
+          2.571649415486453e-07,
+          0.0014173224091777775
+        ],
+        [
+          3.4305284826671035e-07,
+          0.001636433018231412
+        ],
+        [
+          4.412595110673525e-07,
+          0.0018553225598012348
+        ],
+        [
+          6.116399412069644e-07,
+          0.0021832415133953512
+        ],
+        [
+          8.096674652557261e-07,
+          0.0025106608646170456
+        ],
+        [
+          1.0352998737780268e-06,
+          0.0028375792997888303
+        ],
+        [
+          1.2884948468980078e-06,
+          0.003163995510322615
+        ],
+        [
+          1.7198742697832465e-06,
+          0.003652675304916788
+        ],
+        [
+          2.213030303889308e-06,
+          0.004140217784561862
+        ],
+        [
+          2.767818731898053e-06,
+          0.0046266185971976055
+        ],
+        [
+          3.3840947887322876e-06,
+          0.005111873416545111
+        ],
+        [
+          4.4234801647808286e-06,
+          0.0058375975078696265
+        ],
+        [
+          5.600392906130183e-06,
+          0.0065607190388085445
+        ],
+        [
+          6.91433757423125e-06,
+          0.007281223734512163
+        ],
+        [
+          8.364816043706396e-06,
+          0.007999097450732594
+        ],
+        [
+          1.0795438427620435e-05,
+          0.00907094431940495
+        ],
+        [
+          1.3530433016501911e-05,
+          0.0101367932389023
+        ],
+        [
+          1.6568085210668943e-05,
+          0.011196598125176042
+        ],
+        [
+          1.9906667463276647e-05,
+          0.01225031355553887
+        ],
+        [
+          2.5474974313275327e-05,
+          0.013819371236269723
+        ],
+        [
+          3.171052726720043e-05,
+          0.015374478800394187
+        ],
+        [
+          3.8607336383522536e-05,
+          0.016915491310072535
+        ],
+        [
+          4.615935114761433e-05,
+          0.01844226717203659
+        ],
+        [
+          5.8702502974066586e-05,
+          0.02070543573711558
+        ],
+        [
+          7.26852335362736e-05,
+          0.022935809038717402
+        ],
+        [
+          8.808638894426034e-05,
+          0.02513295141752635
+        ],
+        [
+          0.00010488454631676022,
+          0.027296444063447056
+        ],
+        [
+          0.00013265366414386872,
+          0.03047771497032476
+        ],
+        [
+          0.0001634429014047105,
+          0.03358108732415711
+        ],
+        [
+          0.00019717680077303864,
+          0.03660535937177204
+        ],
+        [
+          0.000233778826716176,
+          0.03954941342553675
+        ],
+        [
+          0.00029388973394655184,
+          0.043812846035010275
+        ],
+        [
+          0.00036001312943239455,
+          0.047890340566331416
+        ],
+        [
+          0.00043187889358297884,
+          0.05177917022616522
+        ],
+        [
+          0.0005092135527555931,
+          0.05547701802684753
+        ],
+        [
+          0.0006348647326045685,
+          0.06066161911101433
+        ],
+        [
+          0.000771252840558351,
+          0.06540752024811619
+        ],
+        [
+          0.0009174253118742677,
+          0.06971187789471618
+        ],
+        [
+          0.001072427696933992,
+          0.07357373938710726
+        ],
+        [
+          0.0013194049094226211,
+          0.07853920357667962
+        ],
+        [
+          0.0015808850694975,
+          0.08252183288616796
+        ],
+        [
+          0.0018537030304972767,
+          0.08554015033115223
+        ],
+        [
+          0.0021347840799545038,
+          0.08762029131587552
+        ],
+        [
+          0.0025654511616950383,
+          0.08905514309091551
+        ],
+        [
+          0.002998395814209715,
+          0.08859435061790674
+        ],
+        [
+          0.0034247288600267245,
+          0.08640243017840331
+        ],
+        [
+          0.0038365602819873342,
+          0.08266394277325106
+        ],
+        [
+          0.004384012055518402,
+          0.07507429191073962
+        ],
+        [
+          0.004871235208895769,
+          0.06538277792469169
+        ],
+        [
+          0.005285431831407044,
+          0.05421884748377713
+        ],
+        [
+          0.005618946485316679,
+          0.04218463524399026
+        ],
+        [
+          0.005873543065590802,
+          0.02952989865016557
+        ],
+        [
+          0.006038976794244723,
+          0.017133383998960115
+        ],
+        [
+          0.006118596654339879,
+          0.005490576955094448
+        ],
+        [
+          0.006119291093155025,
+          -0.005013987879962184
+        ],
+        [
+          0.00605572396240931,
+          -0.013645301444095618
+        ],
+        [
+          0.0059391153226100194,
+          -0.02080385740048615
+        ],
+        [
+          0.005779767940655519,
+          -0.02638035093167948
+        ],
+        [
+          0.005588298942467388,
+          -0.030347035177362695
+        ],
+        [
+          0.005331103347367905,
+          -0.03303539695628393
+        ],
+        [
+          0.005061056323899568,
+          -0.033614551844188885
+        ],
+        [
+          0.0047945583457056585,
+          -0.032326632210636766
+        ],
+        [
+          0.004544888249591089,
+          -0.02948916090931504
+        ],
+        [
+          0.00432586767900227,
+          -0.025531377156210556
+        ],
+        [
+          0.004141676934355324,
+          -0.020775193577754137
+        ],
+        [
+          0.003997589963629424,
+          -0.015574153457090147
+        ],
+        [
+          0.0038955220472206924,
+          -0.0102476072593411
+        ],
+        [
+          0.0038388688746131315,
+          -0.005548129907015735
+        ],
+        [
+          0.0038149167941182085,
+          -0.0011707494199637155
+        ],
+        [
+          0.003820863262929018,
+          0.0027320030740714454
+        ],
+        [
+          0.0038528858217289443,
+          0.006054231036521092
+        ],
+        [
+          0.0039005924111133634,
+          0.008503054404966626
+        ],
+        [
+          0.003962381581682857,
+          0.010388062938559317
+        ],
+        [
+          0.0040345344482123815,
+          0.011702559938788503
+        ],
+        [
+          0.004113439583445224,
+          0.012462923950271574
+        ],
+        [
+          0.00421429674492376,
+          0.01269006506066365
+        ],
+        [
+          0.004314095189751702,
+          0.012227804476971192
+        ],
+        [
+          0.00440764340576479,
+          0.01118946621087898
+        ],
+        [
+          0.004491040990895706,
+          0.009704141214701634
+        ],
+        [
+          0.004558742982164643,
+          0.007988446447485907
+        ],
+        [
+          0.004612639815485056,
+          0.0061065198237962625
+        ],
+        [
+          0.004651803073861438,
+          0.004171076208067391
+        ],
+        [
+          0.004676279214785645,
+          0.002279125051450375
+        ],
+        [
+          0.004686482654991323,
+          0.0006434630528798356
+        ],
+        [
+          0.004685731120803429,
+          -0.0008279045159828662
+        ],
+        [
+          0.0046753201808805754,
+          -0.0020925299992463095
+        ],
+        [
+          0.004656797837790721,
+          -0.0031239463843830773
+        ],
+        [
+          0.004633839426027024,
+          -0.0038604371040775113
+        ],
+        [
+          0.004606787179822704,
+          -0.004380090362795444
+        ],
+        [
+          0.0045770566296941565,
+          -0.004687591906487875
+        ],
+        [
+          0.004545973210481156,
+          -0.004795299919604518
+        ],
+        [
+          0.0045093333741832164,
+          -0.00469099624224637
+        ],
+        [
+          0.0044743577603786186,
+          -0.004372540380209818
+        ],
+        [
+          0.004442575451258492,
+          -0.0038824326251783625
+        ],
+        [
+          0.004415079007821162,
+          -0.0032657914322978786
+        ],
+        [
+          0.0043932370674360675,
+          -0.0025910176444880638
+        ],
+        [
+          0.00437657179471478,
+          -0.0018810574478194029
+        ],
+        [
+          0.004365232023498065,
+          -0.0011732411457704218
+        ],
+        [
+          0.004359062583609849,
+          -0.000498777284958452
+        ],
+        [
+          0.004357639637275932,
+          7.789562453760356e-05
+        ],
+        [
+          0.0043599853442970364,
+          0.0005850985344653425
+        ],
+        [
+          0.004365574719276009,
+          0.0010101433602967356
+        ],
+        [
+          0.004373814818463695,
+          0.0013459173413666624
+        ],
+        [
+          0.004384006411460578,
+          0.0015885219470854355
+        ],
+        [
+          0.004395554614395514,
+          0.0017407525936197692
+        ],
+        [
+          0.004407842125618726,
+          0.0018067460451718722
+        ],
+        [
+          0.004420309747154854,
+          0.0017938530712685054
+        ],
+        [
+          0.004435247256731247,
+          0.001683131592714587
+        ],
+        [
+          0.004448855140696872,
+          0.0014880026178541313
+        ],
+        [
+          0.0044604807879476864,
+          0.0012319171131579387
+        ],
+        [
+          0.00446973880948961,
+          0.0009383312798729032
+        ],
+        [
+          0.004475759109596974,
+          0.0006677526906380459
+        ],
+        [
+          0.004479755610137818,
+          0.0003998009633753935
+        ],
+        [
+          0.0044817864378692875,
+          0.0001467941803350651
+        ],
+        [
+          0.004482005182539819,
+          -8.174481184373777e-05
+        ],
+        [
+          0.0044807969718536796,
+          -0.00026393370302233815
+        ],
+        [
+          0.0044784423100589785,
+          -0.0004150122482103299
+        ],
+        [
+          0.004475164637568859,
+          -0.0005324746210923233
+        ],
+        [
+          0.004471195237117925,
+          -0.0006156610695416608
+        ],
+        [
+          0.0044655952267057646,
+          -0.0006727993171539018
+        ],
+        [
+          0.00445972130206259,
+          -0.000681243334630083
+        ],
+        [
+          0.00445397772880331,
+          -0.0006471487329621314
+        ],
+        [
+          0.004448681996600291,
+          -0.0005786596734097919
+        ],
+        [
+          0.004444009898864067,
+          -0.0004831744809170146
+        ],
+        [
+          0.004440254191810718,
+          -0.00037126091334127684
+        ],
+        [
+          0.004437529452522797,
+          -0.000252411833360684
+        ],
+        [
+          0.0044358484136608105,
+          -0.00013481382798243767
+        ],
+        [
+          0.00443517953498048,
+          -3.484340273455171e-05
+        ],
+        [
+          0.004435262784439649,
+          5.38594879444779e-05
+        ],
+        [
+          0.004435997132464711,
+          0.00012801977841113985
+        ],
+        [
+          0.004437259113444053,
+          0.00018582686456929923
+        ],
+        [
+          0.004439113837094449,
+          0.00022999707898546448
+        ],
+        [
+          0.0044412631425870645,
+          0.00025326569381501837
+        ],
+        [
+          0.004443525128946705,
+          0.00025703319340624283
+        ],
+        [
+          0.0044457446271256515,
+          0.00024396139955251938
+        ],
+        [
+          0.004448027604195459,
+          0.0002133649169047978
+        ],
+        [
+          0.004449942631610827,
+          0.000170875913116989
+        ],
+        [
+          0.004451387837017204,
+          0.00012181318507801488
+        ],
+        [
+          0.004452332997119423,
+          7.101159344774822e-05
+        ],
+        [
+          0.004452785772064985,
+          2.419628298759887e-05
+        ],
+        [
+          0.004452815941549864,
+          -1.7138688895019816e-05
+        ],
+        [
+          0.004452484032298458,
+          -5.063129004160112e-05
+        ],
+        [
+          0.004451872398557113,
+          -7.51743220281032e-05
+        ],
+        [
+          0.004451002896326997,
+          -9.133996060863433e-05
+        ],
+        [
+          0.00445002323719979,
+          -9.707831715403236e-05
+        ],
+        [
+          0.0044490381250673625,
+          -9.350986108983068e-05
+        ],
+        [
+          0.004448128967530836,
+          -8.257517806704027e-05
+        ],
+        [
+          0.004447247425540468,
+          -6.362286848059872e-05
+        ],
+        [
+          0.004446616782563452,
+          -4.116403405019871e-05
+        ],
+        [
+          0.004446270200750807,
+          -1.84872795240524e-05
+        ],
+        [
+          0.004446184431938061,
+          1.9163455718155885e-06
+        ],
+        [
+          0.00444630364546972,
+          1.7957080713636246e-05
+        ],
+        [
+          0.004446579493837297,
+          2.915119152632789e-05
+        ],
+        [
+          0.004446954705725575,
+          3.5047156728589354e-05
+        ],
+        [
+          0.004447370814092788,
+          3.613150782113559e-05
+        ],
+        [
+          0.00444785337998033,
+          3.242187263664702e-05
+        ],
+        [
+          0.004448253748719209,
+          2.476902692521193e-05
+        ],
+        [
+          0.004448521627073475,
+          1.509380226851374e-05
+        ],
+        [
+          0.004448652820237541,
+          5.322762289120858e-06
+        ],
+        [
+          0.004448665531583206,
+          3.402179735721553e-06
+        ],
+        [
+          0.004448672741195823,
+          1.5527243011846332e-06
+        ],
+        [
+          0.004448674671397497,
+          -2.1561586743114502e-07
+        ],
+        [
+          0.004448671571115686,
+          -1.8939897827001036e-06
+        ]
+      ],
+      "max_error": [],
+      "figure_count": 1,
+      "label": "duration-uint8",
+      "returncode": 0,
+      "passed": true,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/drivers/duration-uint8/console.txt",
+      "plots": [
+        "/private/tmp/problemarium matlab iteration01 final sealed run/drivers/duration-uint8/plot-01.png"
+      ]
+    }
+  ],
+  "plot_compatibility_results": {
+    "tfsol": {
+      "time_points": 677,
+      "max_abs_error": 6.750155989720952e-14,
+      "steady_state": 20.000000292228282,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/plots/tfsol/console.txt",
+      "plot": "/private/tmp/problemarium matlab iteration01 final sealed run/plots/tfsol/step.png"
+    },
+    "xp4": {
+      "poles_real": [
+        -8.872983346207416,
+        -1.1270166537925832
+      ],
+      "poles_imag": [
+        0,
+        0
+      ],
+      "marker": "x",
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/plots/xp4/console.txt",
+      "plot": "/private/tmp/problemarium matlab iteration01 final sealed run/plots/xp4/xp4.png"
+    },
+    "springmasssol": {
+      "figures": 1,
+      "log": "/private/tmp/problemarium matlab iteration01 final sealed run/plots/springmasssol/console.txt",
+      "plot": "/private/tmp/problemarium matlab iteration01 final sealed run/plots/springmasssol/springmass.png"
+    }
+  },
+  "source_unchanged_during_tests": true,
+  "evidence_directory": "/private/tmp/problemarium matlab iteration01 final sealed run",
+  "scratch_root": "/private/tmp/problemarium matlab iteration01 final sealed run/problemarium-matlab-szw0zcnb",
+  "scratch_root_within_output": true
+}
