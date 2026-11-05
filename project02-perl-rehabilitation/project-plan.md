@@ -71,7 +71,7 @@ the published baseline before its fix is accepted.
 
 ## Sequence and dependencies
 
-There are three capability arcs. Each arc includes its code, documentation,
+The original six-step roadmap has three capability arcs; the later explicitly authorized P2-12 content followup is supplemental Arc4. Each arc includes its code, documentation,
 regression checks and review; tests are not postponed to a final testing arc.
 Only the project roadmap is opened now. Detail each arc and its next slice when
 execution is selected; do not pre-create implementation assignments or verdicts.
