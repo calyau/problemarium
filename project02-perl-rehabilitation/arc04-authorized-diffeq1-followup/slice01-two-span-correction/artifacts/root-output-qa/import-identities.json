@@ -1,0 +1,76 @@
+{
+  "attribution": "Root actual output QA; copied and hash-bound by owning CDC, not relabeled independent execution",
+  "original_directory": "/private/tmp/problemarium-book-qa/p2-12-followup",
+  "files": [
+    {
+      "path": "root-output-qa.json",
+      "sha256": "b7a50d510cfa2ccd1bce69528b9309322c148598748b63beac88a989990ca9d5",
+      "bytes": 30091
+    },
+    {
+      "path": "root-output-qa.md",
+      "sha256": "3d00c527a432cbfa4dbe29d6e2cf02164ba063913de1ffe7b9f703581ff9839b",
+      "bytes": 2510
+    },
+    {
+      "path": "root-patch-proof.json",
+      "sha256": "34ac919bc045a265202444e45548e8e1e04cf478faba00f02bbd5b457acc5ebe",
+      "bytes": 3845
+    },
+    {
+      "path": "baseline.json",
+      "sha256": "ec9be5859b018c178ddb30b469aa0a4da64bfcd37fbc182341cebed15c7c251f",
+      "bytes": 484
+    },
+    {
+      "path": "input-and-relocation-proof.json",
+      "sha256": "6d295b694745827a1ea5002be6dd83a1f1eb0c13f4a86c2e75f66c4e53003668",
+      "bytes": 27970
+    },
+    {
+      "path": "new-main-60dpi/comparison.json",
+      "sha256": "e410424fa02226c5cd483aa80fd066c8793680a1ad01e871bab0f687a97f5b98",
+      "bytes": 215554
+    },
+    {
+      "path": "actual-viewer-01/viewer-results.json",
+      "sha256": "faa99c72ffcd7188f8d749fd24ca5fba6530b6e6e55f6a1562bf2f83f0da4fe4",
+      "bytes": 53727
+    },
+    {
+      "path": "viewer-config.json",
+      "sha256": "44ae9dfa801329e075cbe1571199f1c80a70f361d3afa2458673be554f1c6f10",
+      "bytes": 21434
+    },
+    {
+      "path": "old-144/page-427.png",
+      "sha256": "792eeac499e1c50a6ce4302a98b69cc716f1232d73c6fa49f2b9db0cbcffb4d6",
+      "bytes": 89421
+    },
+    {
+      "path": "new-main-60dpi/full-144/page-426.png",
+      "sha256": "d1554350660aab384ed7cc836b91bc40fc7e136376c1cf5abf229bf31adf1620",
+      "bytes": 24369
+    },
+    {
+      "path": "new-main-60dpi/full-144/page-427.png",
+      "sha256": "909102dbf44874beaa20aeb9f8ba4556164d8ec0c176a54ef598612a70db2e63",
+      "bytes": 89541
+    },
+    {
+      "path": "new-main-60dpi/full-144/page-428.png",
+      "sha256": "096940c7244f16ff7bb562d546888b6c66e1903b48d425fd117818c27883f104",
+      "bytes": 146999
+    },
+    {
+      "path": "new-main-60dpi/full-144/page-429.png",
+      "sha256": "f653b717aa92206e1a6de7691fea12426c9bc8f871711fba6d395b9c910c7cfe",
+      "bytes": 11722
+    },
+    {
+      "path": "new-main-60dpi/full-144/page-430.png",
+      "sha256": "3f7a8a3046ea264d4e83328787fa5a6610ccc04c8ca152950c2b350338bbd5cf",
+      "bytes": 120088
+    }
+  ]
+}

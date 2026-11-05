@@ -1,0 +1,13 @@
+{
+  "source_pin": "4b51208eea7a47f1772775b5aab9b857270cac08",
+  "pdf": "/Users/oubiwann/Documents/ChatGPT/David Trumper/Problemarium Corrected Books/archive/Archive.pdf",
+  "sha256": "3a5d5f0c26dc338baeee4cd8933169a358c907abe0f0c482bd9a1667f5b64fba",
+  "pages": 683,
+  "affected_source_page": 427,
+  "adjacent_review_pages": [
+    428,
+    429
+  ],
+  "old_filename_normalized": "diff2sol.m",
+  "normalization": "NFKC for targeted literal filename assertion only; raw text retained"
+}

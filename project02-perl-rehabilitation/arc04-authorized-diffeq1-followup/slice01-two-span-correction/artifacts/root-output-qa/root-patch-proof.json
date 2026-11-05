@@ -1,0 +1,115 @@
+{
+  "status": "PASS - exact approved two-span change and strict private-index patch application",
+  "base": "4b51208eea7a47f1772775b5aab9b857270cac08",
+  "content_pin": "9bf7e13baa241b4285986c451e9d4c82296bf2eb",
+  "file": "Problems/10-Differential-Equations/001-diff-eq-1/diff-eq-1-solution.tex",
+  "mode": "100755",
+  "before_bytes": 1420,
+  "after_bytes": 1425,
+  "CRLF_lines": 36,
+  "before_sha256": "678d8a6230b0fc923d2f5d24f3bdd2003ac245deefe4784ec1a445b739d4d391",
+  "after_sha256": "0ea60028d1592ca9e4f9d17cc1f14520e852bba627b0849e137606edf6ad9e7e",
+  "patch_sha256": "a31e367b97b99e2a9e1c05e9d32da6d18920ee913fe9e35386c54166b7c270a8",
+  "patch_bytes": 1364,
+  "inverse_recovers_original": true,
+  "patch_application_dir": "/private/tmp/problemarium-book-qa/p2-12-followup/patch-application",
+  "commands": [
+    {
+      "argv": [
+        "git",
+        "-c",
+        "core.autocrlf=false",
+        "-c",
+        "core.safecrlf=false",
+        "-c",
+        "core.whitespace=cr-at-eol",
+        "-C",
+        "/private/tmp/problemarium-book-qa/p2-12-followup/patch-application",
+        "init",
+        "--quiet"
+      ],
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "git",
+        "-c",
+        "core.autocrlf=false",
+        "-c",
+        "core.safecrlf=false",
+        "-c",
+        "core.whitespace=cr-at-eol",
+        "-C",
+        "/private/tmp/problemarium-book-qa/p2-12-followup/patch-application",
+        "add",
+        "--",
+        "Problems/10-Differential-Equations/001-diff-eq-1/diff-eq-1-solution.tex"
+      ],
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "git",
+        "-c",
+        "core.autocrlf=false",
+        "-c",
+        "core.safecrlf=false",
+        "-c",
+        "core.whitespace=cr-at-eol",
+        "-C",
+        "/private/tmp/problemarium-book-qa/p2-12-followup/patch-application",
+        "apply",
+        "--check",
+        "--index",
+        "/Users/oubiwann/Documents/ChatGPT/David Trumper/Problemarium Editorial Addendum/applied-diffeq1.patch"
+      ],
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "git",
+        "-c",
+        "core.autocrlf=false",
+        "-c",
+        "core.safecrlf=false",
+        "-c",
+        "core.whitespace=cr-at-eol",
+        "-C",
+        "/private/tmp/problemarium-book-qa/p2-12-followup/patch-application",
+        "apply",
+        "--index",
+        "/Users/oubiwann/Documents/ChatGPT/David Trumper/Problemarium Editorial Addendum/applied-diffeq1.patch"
+      ],
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "git",
+        "-c",
+        "core.autocrlf=false",
+        "-c",
+        "core.safecrlf=false",
+        "-c",
+        "core.whitespace=cr-at-eol",
+        "-C",
+        "/private/tmp/problemarium-book-qa/p2-12-followup/patch-application",
+        "ls-files",
+        "--stage",
+        "--",
+        "Problems/10-Differential-Equations/001-diff-eq-1/diff-eq-1-solution.tex"
+      ],
+      "exit": 0,
+      "stdout": "100755 0bf98f157e106272ff1c1d920b60f8488c5e3de5 0\tProblems/10-Differential-Equations/001-diff-eq-1/diff-eq-1-solution.tex\n",
+      "stderr": ""
+    }
+  ],
+  "commit_metadata": "commit 9bf7e13baa241b4285986c451e9d4c82296bf2eb\nAuthor:     David Trumper <trumper@mit.edu>\nAuthorDate: Thu Nov 5 10:23:42 2026 -0600\nCommit:     Duncan McGreggor <oubiwann@gmail.com>\nCommitDate: Thu Nov 5 10:23:42 2026 -0600\n\n    Correct DiffEq1 derivation and script reference\n    \n    Duncan authorized these exact two content corrections on 2026-11-05. David Trumper remains the teaching content author. This commit was executed as AI-assisted maintenance under Duncan\u2019s direction; it does not imply David personally reviewed or executed these edits.\n"
+}
