@@ -43,3 +43,13 @@ Source was clean/frozen on release/1.1.x after CC handoff; CDC reviewed all10cha
 Documentation consistency: README still says legacy Perl tools remain archived while advertising maintained rewritten generators. Clarify maintained root generators versus preserved historical variants without changing historical1.0.0/utility versions or contributor claims.
 
 No source repair was made by CDC. Issue one consolidated corrective assignment; retain applicable independently reproduced syntax/role/byte evidence with the appropriate prior pin and rerun affected integration/safety/exact-path checks at the corrected pin. New real checks and errors are preserved, not replaced by the passing36tests.
+
+## Correction review — candidate e7f52fb7a0b9eab356242b046e99622672859a21
+
+Clean/frozen source handoff; CDC read all five corrective file deltas and their context. Exact-primary consumption now uses actual selected stem, output canonicalization walks symlink/lexical aliases and compares ancestor inode/device against source root before staging, original root credits are restored, and README distinguishes maintained/historical generators. Those causal repairs fit the original contract; strict-case full integration reproduction is retained for final candidate.
+
+**Remaining narrow R3 defect:** comment lexer resets only on LF, while valid TeX sources also use bare CR. Current selected corpus includes4mixed-line-ending files (Input-Output, Laplace, Spirograph statement/solution). CDC's preserved disposable fixture `/private/tmp/problemarium-cdc-cr-invoxcdg` uses CRLF title, a comment terminated by bare CR, then an active missing figure. Public generate-only at this pin exits0 and publishes `output-mixed` instead of rejecting missing ActiveMissing.pdf. A full-CR source also exposes title's LF-only first-line read. This is incomplete universal-newline handling of the same preserved-source contract, not a request for a general parser.
+
+CC transparently disclosed that its positive-build snapshot starts only after positive generation. Tests also use an outside normalization path rooted at tmp while checking absence beneath source, so that last absence assertion is vacuous for the claimed topology. Finish those existing oracles while repairing newlines. Documentation should state the implemented outside-source output restriction and retain the separate future binary-CLI goal while clarifying maintained Perl tools. No new product behavior or source/math scope is authorized.
+
+**Current verdict remains changes required**, limited to iteration03. Earlier source-boundary/exact-input/role/byte findings and successful evidence remain identified at original pins; no CDC source repair has occurred.
