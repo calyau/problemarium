@@ -1,0 +1,252 @@
+t/build.t .. 
+Built 2 problems in '/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium fixture with spaces ;JPmNN8/first output' (generate-only)
+ok 1 - generate-only public CLI accepts metacharacter source path
+ok 2 - positive generation preserves complete source paths and bytes
+ok 3 - workspace links read-only source collection
+ok 4 - primary input carries exact selected filename and unique global alias
+ok 5 - case-folded solution carries exact selected filename and unique global alias
+ok 6 - case-folded figure maps to actual complete PDF filename
+ok 7 - comment-only and even-backslash commented figures are not required inputs
+ok 8 - escaped percent preserves active figure call after it
+ok 9 - x-prefixed attachment omitted
+ok 10 - solution script appears in solutions portion
+ok 11 - solution scripts do not leak into problem portion
+ok 12 - initial inventory includes the two preexisting problems
+ok 13 - inventory primary source is workspace-relative and preserves the selected filename
+ok 14 - selected written solution is classified as nonempty without a completeness claim
+ok 15 - inventory exposes the stable problem reference
+ok 16 - inventory exposes the stable solution reference
+ok 17 - inventory exposes the unique legacy alias
+ok 18 - attachment source is workspace-relative
+ok 19 - attachment destination names its published book directory
+ok 20 - attachment inventory preserves its exact filename
+ok 21 - attachment inventory records the canonical source bytes
+ok 22 - ordering preserves IDs despite reverse creation order
+ok 23 - driver consumes exact inventory primary filename for 001-Zebra
+ok 24 - driver consumes exact inventory solution filename for 001-Zebra
+ok 25 - driver consumes exact inventory primary filename for 002-Alpha
+ok 26 - direct output beneath source is rejected
+ok 27 - direct source output rejection creates no corpus path
+ok 28 - symlink alias output into source is rejected
+ok 29 - symlink source output rejection creates no corpus path
+ok 30 - lexical dot-dot output resolving inside source is rejected
+ok 31 - lexical source output rejection creates no corpus path
+Built 2 problems in '/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium fixture with spaces ;JPmNN8/line-ending-LF' (generate-only)
+ok 32 - LF comments ignored and escaped-percent active figure accepted
+ok 33 - LF title is exactly the first logical line
+ok 34 - LF active figure maps to exact available alias
+ok 35 - LF active missing figure after comment fails
+Built 2 problems in '/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium fixture with spaces ;JPmNN8/line-ending-CRLF' (generate-only)
+ok 36 - CRLF comments ignored and escaped-percent active figure accepted
+ok 37 - CRLF title is exactly the first logical line
+ok 38 - CRLF active figure maps to exact available alias
+ok 39 - CRLF active missing figure after comment fails
+Built 2 problems in '/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium fixture with spaces ;JPmNN8/line-ending-CR' (generate-only)
+ok 40 - CR comments ignored and escaped-percent active figure accepted
+ok 41 - CR title is exactly the first logical line
+ok 42 - CR active figure maps to exact available alias
+ok 43 - CR active missing figure after comment fails
+Built 2 problems in '/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium fixture with spaces ;JPmNN8/line-ending-Mixed' (generate-only)
+ok 44 - Mixed comments ignored and escaped-percent active figure accepted
+ok 45 - Mixed title is exactly the first logical line
+ok 46 - Mixed active figure maps to exact available alias
+ok 47 - Mixed active missing figure after comment fails
+ok 48 - source paths and bytes remain stable after the preserved-input cases and containment rejections
+Built 2 problems in '/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium fixture with spaces ;JPmNN8/normalized-outside-iteration03' (generate-only)
+ok 49 - normalized lexical path starting under source and resolving outside builds
+ok 50 - normalized outside output is published at its resolved destination
+ok 51 - normalized outside request creates no transient source path
+ok 52 - complete source path and content snapshot remains unchanged after normalized outside generation
+Built 3 problems in '/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium fixture with spaces ;JPmNN8/after append' (generate-only)
+ok 53 - adding a new numbered problem builds into another fresh workspace
+ok 54 - adding 003 preserves existing IDs and appends in numeric order
+ok 55 - ordinary script copied beside the PDF in nested attachment path
+ok 56 - solution script copied beside the PDF in nested attachment path
+ok 57 - movie copied beside the PDF in nested attachment path
+ok 58 - existing successful workspace is refused
+ok 59 - refusal preserves prior successful output bytes
+ok 60 - shell metacharacters in source path do not execute a command
+Built 2 problems in '/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium fixture with spaces ;JPmNN8/staged output' (generate-only)
+ok 61 - staged public CLI builds unnumbered fixture
+ok 62 - staged solution scripts are absent from problem portion
+ok 63 - staged solution scripts appear in solutions portion
+ok 64 - same attachment basename in separate problems retains distinct bytes
+ok 65 - staged inventory counts both fixture problems
+ok 66 - published attachment inventory destinations remain valid workspace-relative paths
+ok 67 - missing required primary fails before publication
+ok 68 - unreadable primary input fails before publication
+ok 69 - unreadable attachment copy fails before publication
+ok 70 - blocked output parent fails safely
+ok 71 - duplicate numeric IDs fail before publication
+ok 72 - missing TeX executable fails safely
+ok 73 - missing TeX executable does not publish output
+ok 74 - nonzero TeX child status propagates
+ok 75 - failed render is not published
+ok 76 - relative executable path with spaces resolves before child chdir
+ok 77 - relative pdflatex executable actually ran from the staged book directory
+ok 78 - failed staging is retained for diagnosis
+ok 79 - real PDF fixture asset is available
+ok 80 - copied maintained main ArchiveHeader.tex
+ok 81 - copied maintained main nosolution.tex
+ok 82 - copied valid matrix PDF somefigure.pdf
+ok 83 - copied valid matrix PDF somefigure.pdF
+ok 84 - copied valid matrix PDF somefigure.pDf
+ok 85 - copied valid matrix PDF somefigure.pDF
+ok 86 - copied valid matrix PDF somefigure.Pdf
+ok 87 - copied valid matrix PDF somefigure.PdF
+ok 88 - copied valid matrix PDF somefigure.PDf
+ok 89 - copied valid matrix PDF somefigure.PDF
+Built 8 problems in '/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium fixture with spaces ;JPmNN8/reader matrix main output'
+ok 90 - real main builder and TeX render all extension-case variants
+ok 91 - real main extension matrix PDF exists
+ok 92 - main inventory covers all eight extension variants
+ok 93 - main driver carries exact primary filename case01.tex
+ok 94 - main driver carries exact solution filename CASE01-sOLUTION.teX
+ok 95 - main full figure filename is inventoried for 001-Case01
+ok 96 - main driver carries exact primary filename case02.teX
+ok 97 - main driver carries exact solution filename CASE02-sOLUTION.tEx
+ok 98 - main full figure filename is inventoried for 002-Case02
+ok 99 - main driver carries exact primary filename case03.tEx
+ok 100 - main driver carries exact solution filename CASE03-sOLUTION.tEX
+ok 101 - main full figure filename is inventoried for 003-Case03
+ok 102 - main driver carries exact primary filename case04.tEX
+ok 103 - main driver carries exact solution filename CASE04-sOLUTION.Tex
+ok 104 - main full figure filename is inventoried for 004-Case04
+ok 105 - main driver carries exact primary filename case05.Tex
+ok 106 - main driver carries exact solution filename CASE05-sOLUTION.TeX
+ok 107 - main full figure filename is inventoried for 005-Case05
+ok 108 - main driver carries exact primary filename case06.TeX
+ok 109 - main driver carries exact solution filename CASE06-sOLUTION.TEx
+ok 110 - main full figure filename is inventoried for 006-Case06
+ok 111 - main driver carries exact primary filename case07.TEx
+ok 112 - main driver carries exact solution filename CASE07-sOLUTION.TEX
+ok 113 - main full figure filename is inventoried for 007-Case07
+ok 114 - main driver carries exact primary filename case08.TEX
+ok 115 - main driver carries exact solution filename CASE08-sOLUTION.tex
+ok 116 - main full figure filename is inventoried for 008-Case08
+ok 117 - copied maintained staged ArchiveNewHeader.tex
+ok 118 - copied maintained staged nosolution.tex
+ok 119 - copied valid matrix PDF somefigure.pdf
+ok 120 - copied valid matrix PDF somefigure.pdF
+ok 121 - copied valid matrix PDF somefigure.pDf
+ok 122 - copied valid matrix PDF somefigure.pDF
+ok 123 - copied valid matrix PDF somefigure.Pdf
+ok 124 - copied valid matrix PDF somefigure.PdF
+ok 125 - copied valid matrix PDF somefigure.PDf
+ok 126 - copied valid matrix PDF somefigure.PDF
+Built 8 problems in '/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium fixture with spaces ;JPmNN8/reader matrix staged output'
+ok 127 - real staged builder and TeX render all extension-case variants
+ok 128 - real staged extension matrix PDF exists
+ok 129 - staged inventory covers all eight extension variants
+ok 130 - staged driver carries exact primary filename case01.tex
+ok 131 - staged driver carries exact solution filename CASE01-sOLUTION.teX
+ok 132 - staged full figure filename is inventoried for Case01
+ok 133 - staged driver carries exact primary filename case02.teX
+ok 134 - staged driver carries exact solution filename CASE02-sOLUTION.tEx
+ok 135 - staged full figure filename is inventoried for Case02
+ok 136 - staged driver carries exact primary filename case03.tEx
+ok 137 - staged driver carries exact solution filename CASE03-sOLUTION.tEX
+ok 138 - staged full figure filename is inventoried for Case03
+ok 139 - staged driver carries exact primary filename case04.tEX
+ok 140 - staged driver carries exact solution filename CASE04-sOLUTION.Tex
+ok 141 - staged full figure filename is inventoried for Case04
+ok 142 - staged driver carries exact primary filename case05.Tex
+ok 143 - staged driver carries exact solution filename CASE05-sOLUTION.TeX
+ok 144 - staged full figure filename is inventoried for Case05
+ok 145 - staged driver carries exact primary filename case06.TeX
+ok 146 - staged driver carries exact solution filename CASE06-sOLUTION.TEx
+ok 147 - staged full figure filename is inventoried for Case06
+ok 148 - staged driver carries exact primary filename case07.TEx
+ok 149 - staged driver carries exact solution filename CASE07-sOLUTION.TEX
+ok 150 - staged full figure filename is inventoried for Case07
+ok 151 - staged driver carries exact primary filename case08.TEX
+ok 152 - staged driver carries exact solution filename CASE08-sOLUTION.tex
+ok 153 - staged full figure filename is inventoried for Case08
+1..153
+ok
+t/book.t ... 
+ok 1 - copy maintained ArchiveHeader.tex
+ok 2 - copy maintained nosolution.tex
+ok 3 - actual PDF fixture asset is available
+ok 4 - copy wide.pdf fixture
+ok 5 - copy rotated.pdf fixture
+Built 3 problems in '/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium book fixture ;6vUsyA/rendered book'
+ok 6 - real maintained main builder renders the focused reference and fit fixture
+ok 7 - fixture inventory includes all three problems
+ok 8 - inventory preserves nonempty, placeholder, and absent as separate states
+ok 9 - first stable problem id is inventoried
+ok 10 - first stable solution id is inventoried
+ok 11 - duplicate display title has no unqualified problem alias
+ok 12 - duplicate solution display title has no unqualified solution alias
+ok 13 - unique legacy alias remains available
+ok 14 - driver marks ambiguous problem alias for hard failure
+ok 15 - driver marks ambiguous solution alias for hard failure
+ok 16 - ambiguous placeholder alias is suppressed
+ok 17 - absent solution keeps its unique global alias
+ok 18 - unique problem alias is passed to its heading
+ok 19 - placeholder solution retains its solution script listing
+ok 20 - absent solution retains its solution script listing
+ok 21 - PDF action is relative to the PDF parent
+ok 22 - download exists beside the PDF under archive/Auxfiles
+ok 23 - inventory destination is rooted at the exported workspace
+ok 24 - exported attachment bytes match the inventory digest
+ok 25 - unique problem alias is a real global TeX label
+ok 26 - unique solution alias is a real global TeX label
+ok 27 - direct legacy problem alias shares its stable heading destination
+ok 28 - direct unavailable-solution alias shares its stable heading destination
+ok 29 - first P equation aux value is 1
+ok 30 - second P equation aux value is 2
+ok 31 - first S equation aux value is 3
+ok 32 - different P equations have distinct PDF anchors
+ok 33 - P and S equations have distinct PDF anchors
+ok 34 - stable P anchor exists for 001-First
+ok 35 - stable S anchor exists for 001-First
+ok 36 - stable P anchor exists for 002-Second
+ok 37 - stable S anchor exists for 002-Second
+ok 38 - stable P anchor exists for 003-Absent
+ok 39 - stable S anchor exists for 003-Absent
+ok 40 - ordinary AMS equation label is scoped to first P role
+ok 41 - reused equation label is scoped to second P role
+ok 42 - reused equation label is scoped separately to S role
+ok 43 - ordinary label retains TeX-normalized significant space
+ok 44 - Poppler pdftotext successfully reads the rendered reference fixture
+ok 45 - rendered first P reference prints 1
+ok 46 - rendered second P reference prints 2
+ok 47 - rendered first S reference prints 3
+ok 48 - caption is typeset once per actual figure call
+ok 49 - third TeX pass has no unresolved refs or duplicate labels/destinations
+ok 50 - geometry TSV has documented complete-box and image dimensions
+ok 51 - geometry TSV accounts for both actual figure calls
+ok 52 - oversized wide image is reduced
+ok 53 - nonzero caller rotation is measured and reduced
+ok 54 - center-origin rotation produces measured nonzero original depth
+ok 55 - rendered rotation retains measured nonzero depth
+ok 56 - rendered image width stays inside line width
+ok 57 - complete image-plus-caption height stays inside page reserve
+ok 58 - fit preserves the rotated graphic aspect ratio
+ok 59 - rendered image width stays inside line width
+ok 60 - complete image-plus-caption height stays inside page reserve
+ok 61 - fit preserves the rotated graphic aspect ratio
+ok 62 - bundle moves to a Unicode and space-containing parent
+ok 63 - PDF remains present after bundle relocation
+ok 64 - PDF-relative Auxfiles target remains beside relocated PDF
+ok 65 - active ambiguous legacy problem reference fails preflight
+ok 66 - ambiguous reference failure publishes no output
+ok 67 - active ambiguous legacy solution reference fails preflight
+ok 68 - ambiguous solution reference failure publishes no output
+ok 69 - active missing legacy problem reference fails preflight
+ok 70 - missing reference failure publishes no output
+ok 71 - ordinary undefined ref after three TeX passes fails publication
+ok 72 - final-pass reference diagnostic publishes no PDF workspace
+ok 73 - copy ArchiveHeader.tex for figureless build
+ok 74 - copy nosolution.tex for figureless build
+Built 1 problems in '/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium book fixture ;6vUsyA/figureless output'
+ok 75 - public builder publishes a valid figureless book
+ok 76 - figureless build produces its PDF
+ok 77 - figureless geometry TSV contains the exact header and zero data rows
+ok 78 - figureless public build leaves its selected source bytes unchanged
+1..78
+ok
+All tests successful.
+Files=2, Tests=231,  7 wallclock secs ( 0.01 usr  0.01 sys +  6.46 cusr  0.62 csys =  7.10 CPU)
+Result: PASS

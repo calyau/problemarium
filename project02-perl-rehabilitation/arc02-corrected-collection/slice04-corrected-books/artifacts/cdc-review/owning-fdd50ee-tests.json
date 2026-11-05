@@ -1,0 +1,24 @@
+{
+  "pin": "fdd50ee69d8bb1cd8f669ad0cc6c56666ab3522e",
+  "command": [
+    "/opt/homebrew/bin/perl",
+    "/opt/homebrew/bin/prove",
+    "--exec",
+    "/opt/homebrew/bin/perl",
+    "-v",
+    "t/build.t",
+    "t/book.t"
+  ],
+  "environment": {
+    "texmf_casefold_search": "0",
+    "PATH_prefix": "/Library/TeX/texbin:/opt/homebrew/bin"
+  },
+  "exit": 0,
+  "seconds": 7.6029495829716325,
+  "complete_source_snapshot_unchanged": true,
+  "source_files": 1875,
+  "source_directories": 310,
+  "source_symlinks": 0,
+  "pass": true,
+  "limits": "Independent owning Mac test/fixture execution; no final full-book, root viewer/layout, PhaseB or Arc2 acceptance claim."
+}
