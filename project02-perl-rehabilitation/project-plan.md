@@ -3,7 +3,7 @@
 project: project02-perl-rehabilitation
 status: active
 created: 2026-11-04
-plan-version: 1.7
+plan-version: 1.8
 owner: Duncan McGreggor
 content-owner: David Trumper
 source-baseline: 24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0
@@ -360,6 +360,30 @@ These are source-grounded candidate identities, not David's confirmation or proo
 PUB-001's remaining source evidence is similarly concrete. Both replacement tools retain Rainer Hillebrand's original notice at lines8–17, which combines a public-domain statement with separately stated commercial-use, resale and derivative-source conditions. Preserve that notice; the repository MIT file is not evidence that the separate conditions vanished. Historical Sheet1 labels include From Crandall, Marty2.003/F03/spring04 and Ogata Problems. Those labels establish source-register provenance, not a complete ownership/permission determination. The proposed technical treatment is a source-notice record retaining exact witness paths, these historical labels and the scope limits, with third-party notices kept separate from the repository's software-license statement. On2026-11-04 Duncan explicitly selected “Document notices; defer clarification”. PUB-001 is deferred for remaining applicability/acknowledgement decisions, owner David via Duncan, re-entry on owner-supplied clarification. The source-notice documentation itself remains a required open deliverable (P2-11), with original Rainer notices retained and Crandall/Marty/Ogata labels separately documented; deferral does not omit that work. No legal conclusion or external message is being made.
  Software syntax and interface corrections may continue without changing these mathematical statements. This proposal does not certify the rest of the mathematics.
 
+## Newly held content proposal — Differential Equations 1 (P2-12)
+
+Prepared 2026-11-05 from immutable accepted Arc1 source `b4cb930cf5adc44502db263fc4a874da07f08ec9`, following root's concrete link-witness inspection. **Proposed only; not authorized or applied.** This is separate from the already-approved six-canonical-file editorial slice and does not amend its issued source allowlist. Duncan coordinates the content disposition; hold these two exact spans pending his explicit answer, while unaffected software work continues.
+
+Only candidate source: `Problems/10-Differential-Equations/001-diff-eq-1/diff-eq-1-solution.tex` (legacy CRLF; preserve all bytes outside these spans).
+
+1. Line6 substitution currently omits the addition operator:
+
+```tex
+500c_1s_1e^{s_1t}1000c_1e^{s_1t}&=0\\
+```
+
+Proposed exact replacement:
+
+```tex
+500c_1s_1e^{s_1t}+1000c_1e^{s_1t}&=0\\
+```
+
+The preceding supplied equation is `500\dot y+1000y=0`; the next line already factors `(500s_1+1000)c_1e^{s_1t}=0`, giving the preserved pole `s_1=-2`. The proposed plus restores that shown substitution without changing the model, solution or plot.
+
+2. Line28 names the wrong plot script: replace only the prose token `diff2sol.m` with `diffplot1sol.m`. The same directory contains only the latter `.m` file; its actual code is `y=10*exp(-6)*exp(-2*t)` with title `500dy/dt+1000y=0 with y(-3 s)=10 m`, matching this statement, solution and generated attachment. It is not the second-order DiffEq2 script. Preserve the existing TeX quotation punctuation and sentence.
+
+CDC read the complete statement, solution and actual script and confirmed the missing-operator span occurs only in this canonical TeX source. Verification after authorization would check the two exact byte spans, unchanged model/script/plot bytes, the pole/initial condition, and actual rendered solution/attached filename. No absent answer or new teaching derivation is proposed. If authorized, schedule a separate scoped editorial follow-up and report addendum; do not silently expand the six-file assignment or claim David personally approved.
+
 ## Version history
 
 - 2026-11-04 — Plan 1.0: translate Duncan's six requested steps into three
@@ -382,3 +406,5 @@ PUB-001's remaining source evidence is similarly concrete. Both replacement tool
 - 2026-11-04 — Plan 1.6: prepare concrete remaining owner-decision witnesses during Arc1 review: candidate old-register mappings and retained source-notice treatment, preserving uncertainty and P2-05/PUB-001 gates. No content/terms disposition inferred.
 
 - 2026-11-04 — Plan 1.7: Duncan explicitly deferred historical-register clarification to David and selected document-notices/defer-clarification for PUB-001. Preserve exact notes, mappings, absent-solution state and original terms; source-facing documentation remains required via P2-11. Owner David via Duncan, re-entry on clarification/concrete error reproduction or applicability/acknowledgement decisions. These are deferred, not fixed.
+
+- 2026-11-05 — Plan 1.8: root surfaced two concrete DiffEq1 solution inconsistencies during attachment-source inspection; CDC independently read full immutable statement/solution/model and records exact held P2-12 proposal. Existing six-file assignment unchanged; content authorization not inferred.
