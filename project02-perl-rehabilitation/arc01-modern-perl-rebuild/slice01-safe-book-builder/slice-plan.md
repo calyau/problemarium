@@ -3,7 +3,7 @@
 status: active
 plan-version: 1.0
 source-baseline: 24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0
-current-assignment: cc-prompt-iteration03.md
+current-assignment: cc-prompt-iteration04.md
 workflow: two-contributor Autonomous Mode, Expedited
 
 ## Delivery
@@ -31,3 +31,5 @@ CDC inspected both root generators completely, both headers, README and complete
 - 2026-11-04 — `cc-prompt-iteration02.md`, active, predecessor iteration01; substantive correction after independent review of215da573. Four findings: actual primary filename consumption, source output containment, TeX comment parsing, retained root credits; README consistency. Prior36tests passed but did not discriminate these defects. Rerun strict-case Linux real TeX with casefold0 and affected safety/integration checks. No source/acceptance scope change or iteration-budget reset.
 
 - 2026-11-04 — `cc-prompt-iteration03.md`, active, predecessor iteration02; finish same R3 across preserved CR/CRLF/LF line endings and fix disclosed positive-snapshot/normalized-outside oracles; document implemented output restriction and retain future binary goal. Source e7f52fb; earlier causal source-boundary/exact-primary repairs retained, no scope/gate/budget reset.
+
+- 2026-11-04 — `cc-prompt-iteration04.md`, active, predecessor iteration03; complete selected filename/extensions through input/graphicx and finite PDFcase reader rules, real8variant builder integration. Source775672c; CDC acknowledges original stem-only design contribution. Existing exact-path acceptance/source scope unchanged; no budget reset. All prior other causal fixes retained.
