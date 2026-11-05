@@ -1,0 +1,14 @@
+[
+  {
+    "book": "main",
+    "path": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc01-modern-perl-rebuild/artifacts/fresh-composition/main/archive/Archive.pdf",
+    "bytes": 13144166,
+    "sha256": "61626296412fa2c364dae90eb0cad790cc259c77b24145f1abd297840c3a7416"
+  },
+  {
+    "book": "staged",
+    "path": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc01-modern-perl-rebuild/artifacts/fresh-composition/staged/archivenew/ArchiveNew.pdf",
+    "bytes": 140324,
+    "sha256": "e85fef18b1a4ace5b2e9cf2882fa42c6149358a61245c538f7a334960f22a3c9"
+  }
+]

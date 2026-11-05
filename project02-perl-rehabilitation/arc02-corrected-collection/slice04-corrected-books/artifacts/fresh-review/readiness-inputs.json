@@ -1,0 +1,10 @@
+{
+  "reviewer": "/root/project02_arc01_review",
+  "phase": "bounded book/Arc2 readiness only; final acceptance pending explicit frozen handoff",
+  "immutable_source_pin": "6ea89292546a5dc8bf4137fcce57c6aba9a8ec47",
+  "immutable_local_git_copy": "/private/tmp/problemarium fresh matlab readiness 5yumxsu6/final source with spaces",
+  "source_is_prior_verified_detached_clone": true,
+  "no_old_full_rebuild": true,
+  "no_mutable_source_payload_read": true,
+  "no_private_prototype_payload_consumed": true
+}

@@ -1,0 +1,1108 @@
+[
+  {
+    "platform": "mac",
+    "scope": "Problems/01-1st-Order-Systems/001-First-Order/S",
+    "state": "absent",
+    "page": 264,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/02-2nd-Order-Systems/003-Second-Order-Derivation/S",
+    "state": "absent",
+    "page": 275,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/02-2nd-Order-Systems/004-Second-Order-Derivation-2/S",
+    "state": "absent",
+    "page": 276,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/03-Higher-Order-Systems/001-structure-higher/S",
+    "state": "absent",
+    "page": 277,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/04-Mechanical-Systems/004-Hoisting-for-Engineers/S",
+    "state": "absent",
+    "page": 289,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/04-Mechanical-Systems/006-Engine-Vibration/S",
+    "state": "absent",
+    "page": 295,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/04-Mechanical-Systems/012-Nonlinear-Rotational-System/S",
+    "state": "absent",
+    "page": 312,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/04-Mechanical-Systems/015-Modeling/S",
+    "state": "absent",
+    "page": 317,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/04-Mechanical-Systems/016-Small-Motion/S",
+    "state": "absent",
+    "page": 318,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/05-Electrical-Systems/001-Camera-Flash/S",
+    "state": "absent",
+    "page": 356,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/05-Electrical-Systems/003-Loaded-Motor/S",
+    "state": "absent",
+    "page": 362,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/06-Fluid-Systems/002-fluid-leak/S",
+    "state": "absent",
+    "page": 365,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/09-Op-Amps/001-Opamp-Arithmetic/S",
+    "state": "absent",
+    "page": 407,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/09-Op-Amps/002-Inverting-Op-Amp/S",
+    "state": "absent",
+    "page": 408,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/09-Op-Amps/003-Opamp-Transfer-Function/S",
+    "state": "absent",
+    "page": 409,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/09-Op-Amps/007-Op-Amp-Block/S",
+    "state": "absent",
+    "page": 416,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/10-Differential-Equations/007-Input-Output/S",
+    "state": "absent",
+    "page": 440,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/10-Differential-Equations/011-Nonlinear-String-System/S",
+    "state": "absent",
+    "page": 447,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/11-Frequency-Response/001-Circuit-Bode-Plots/S",
+    "state": "absent",
+    "page": 452,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/11-Frequency-Response/005-Pole-Zero-Plots/S",
+    "state": "absent",
+    "page": 462,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/13-Controls/002-Lead-Controller/S",
+    "state": "absent",
+    "page": 498,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/13-Controls/007-P-and-PI/S",
+    "state": "absent",
+    "page": 510,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/14-Motors-and-Transformers/009-inertiagear/S",
+    "state": "absent",
+    "page": 526,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/14-Motors-and-Transformers/010-motordrivenload/S",
+    "state": "absent",
+    "page": 527,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/15-MATLAB-and-Simulink/003-Simulink-Introduction/S",
+    "state": "absent",
+    "page": 534,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/16-Case-Studies/014-Mousetrap-1/S",
+    "state": "absent",
+    "page": 573,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/16-Case-Studies/015-Mousetrap-2/S",
+    "state": "absent",
+    "page": 574,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/16-Case-Studies/016-Mousetrap-3/S",
+    "state": "absent",
+    "page": 575,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/16-Case-Studies/017-Mousetrap-4/S",
+    "state": "absent",
+    "page": 576,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/16-Case-Studies/019-Servo-Position-Control/S",
+    "state": "absent",
+    "page": 583,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/16-Case-Studies/020-Servo-Frequency-Compensation/S",
+    "state": "absent",
+    "page": 584,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/16-Case-Studies/021-Servo-Torque-Disturbance/S",
+    "state": "absent",
+    "page": 585,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/17-Quiz-Problems/002-Complex-Translation/S",
+    "state": "absent",
+    "page": 607,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/17-Quiz-Problems/005-Mass-Spring-Damper-Dynamics/S",
+    "state": "absent",
+    "page": 610,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/17-Quiz-Problems/008-Sailing-For-Engineers/S",
+    "state": "absent",
+    "page": 615,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/17-Quiz-Problems/009-Second-Order-Step/S",
+    "state": "absent",
+    "page": 616,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/17-Quiz-Problems/010-Spring-Damper-Dynamics/S",
+    "state": "absent",
+    "page": 617,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/17-Quiz-Problems/011-Blocks-for-op-amp-circuit/S",
+    "state": "absent",
+    "page": 618,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/17-Quiz-Problems/012-Car-Fender-Protection/S",
+    "state": "absent",
+    "page": 619,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/17-Quiz-Problems/013-Cu-Flywheel-with-Eddy-Current-Damper/S",
+    "state": "absent",
+    "page": 620,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/17-Quiz-Problems/014-Current-Driven-RC-Circuit/S",
+    "state": "absent",
+    "page": 621,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/17-Quiz-Problems/015-Driven-Mass-Spring-System/S",
+    "state": "absent",
+    "page": 622,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/17-Quiz-Problems/016-Flywheel-Driven-by-Hanging-Mass/S",
+    "state": "absent",
+    "page": 623,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/17-Quiz-Problems/017-Homogeneous-2nd-Order-DE/S",
+    "state": "absent",
+    "page": 624,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/17-Quiz-Problems/018-Match-Pole-Zero-with-Step/S",
+    "state": "absent",
+    "page": 625,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/17-Quiz-Problems/019-Opamp-Block-Transfer-Functions/S",
+    "state": "absent",
+    "page": 626,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/17-Quiz-Problems/020-Piston-with-2nd-Order-Translation/S",
+    "state": "absent",
+    "page": 627,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/17-Quiz-Problems/021-Pole-Zero-Bode-Matching/S",
+    "state": "absent",
+    "page": 628,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/17-Quiz-Problems/022-Power-Semiconductor-Thermal-Problem/S",
+    "state": "absent",
+    "page": 629,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/17-Quiz-Problems/023-Submersible-Hoist-System/S",
+    "state": "absent",
+    "page": 630,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/17-Quiz-Problems/024-Transfer-Function-from-Pole-Zero-Plot/S",
+    "state": "absent",
+    "page": 631,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/17-Quiz-Problems/025-Vaccine-cooler/S",
+    "state": "absent",
+    "page": 632,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/17-Quiz-Problems/026-Voltage-Driven-RRC-Circuit/S",
+    "state": "absent",
+    "page": 633,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/17-Quiz-Problems/027-Linear-Mech-Pos-Source/S",
+    "state": "absent",
+    "page": 634,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/17-Quiz-Problems/028-Nonlinear-Fluid-Response/S",
+    "state": "absent",
+    "page": 635,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/17-Quiz-Problems/029-Thermal-Power-Chip-Analysis/S",
+    "state": "absent",
+    "page": 636,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/17-Quiz-Problems/030-current-divider/S",
+    "state": "absent",
+    "page": 637,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/17-Quiz-Problems/031-current-voltage-network/S",
+    "state": "absent",
+    "page": 638,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/17-Quiz-Problems/032-motorwithdamper/S",
+    "state": "absent",
+    "page": 639,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/17-Quiz-Problems/033-patient-therapy/S",
+    "state": "absent",
+    "page": 640,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/17-Quiz-Problems/034-delay-transfer-function/S",
+    "state": "absent",
+    "page": 641,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/17-Quiz-Problems/035-laplace-and-complex/S",
+    "state": "absent",
+    "page": 642,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/17-Quiz-Problems/036-mechanical-stiffness/S",
+    "state": "absent",
+    "page": 643,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/19-Recitation-Problems/001-R1/S",
+    "state": "placeholder",
+    "page": 647,
+    "actual_message": "No written solution is available in the selected archive file; it is an unfilled placeholder."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/19-Recitation-Problems/007-R7/S",
+    "state": "placeholder",
+    "page": 661,
+    "actual_message": "No written solution is available in the selected archive file; it is an unfilled placeholder."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/19-Recitation-Problems/008-R8/S",
+    "state": "placeholder",
+    "page": 662,
+    "actual_message": "No written solution is available in the selected archive file; it is an unfilled placeholder."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/19-Recitation-Problems/009-R9/S",
+    "state": "placeholder",
+    "page": 663,
+    "actual_message": "No written solution is available in the selected archive file; it is an unfilled placeholder."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/19-Recitation-Problems/010-R10/S",
+    "state": "placeholder",
+    "page": 664,
+    "actual_message": "No written solution is available in the selected archive file; it is an unfilled placeholder."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/19-Recitation-Problems/012-R11/S",
+    "state": "placeholder",
+    "page": 667,
+    "actual_message": "No written solution is available in the selected archive file; it is an unfilled placeholder."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/19-Recitation-Problems/013-R12/S",
+    "state": "placeholder",
+    "page": 668,
+    "actual_message": "No written solution is available in the selected archive file; it is an unfilled placeholder."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/19-Recitation-Problems/014-R13/S",
+    "state": "placeholder",
+    "page": 669,
+    "actual_message": "No written solution is available in the selected archive file; it is an unfilled placeholder."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/20-Recitation-Quizzes/007-R7Q/S",
+    "state": "placeholder",
+    "page": 676,
+    "actual_message": "No written solution is available in the selected archive file; it is an unfilled placeholder."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/20-Recitation-Quizzes/008-R8Q/S",
+    "state": "placeholder",
+    "page": 677,
+    "actual_message": "No written solution is available in the selected archive file; it is an unfilled placeholder."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/20-Recitation-Quizzes/009-R9Q/S",
+    "state": "placeholder",
+    "page": 678,
+    "actual_message": "No written solution is available in the selected archive file; it is an unfilled placeholder."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/20-Recitation-Quizzes/010-R10Q/S",
+    "state": "placeholder",
+    "page": 679,
+    "actual_message": "No written solution is available in the selected archive file; it is an unfilled placeholder."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/20-Recitation-Quizzes/011-R10AQ/S",
+    "state": "placeholder",
+    "page": 680,
+    "actual_message": "No written solution is available in the selected archive file; it is an unfilled placeholder."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/20-Recitation-Quizzes/012-R11Q/S",
+    "state": "placeholder",
+    "page": 681,
+    "actual_message": "No written solution is available in the selected archive file; it is an unfilled placeholder."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/20-Recitation-Quizzes/013-R12Q/S",
+    "state": "placeholder",
+    "page": 682,
+    "actual_message": "No written solution is available in the selected archive file; it is an unfilled placeholder."
+  },
+  {
+    "platform": "mac",
+    "scope": "Problems/20-Recitation-Quizzes/014-R13Q/S",
+    "state": "placeholder",
+    "page": 683,
+    "actual_message": "No written solution is available in the selected archive file; it is an unfilled placeholder."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/01-1st-Order-Systems/001-First-Order/S",
+    "state": "absent",
+    "page": 264,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/02-2nd-Order-Systems/003-Second-Order-Derivation/S",
+    "state": "absent",
+    "page": 275,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/02-2nd-Order-Systems/004-Second-Order-Derivation-2/S",
+    "state": "absent",
+    "page": 276,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/03-Higher-Order-Systems/001-structure-higher/S",
+    "state": "absent",
+    "page": 277,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/04-Mechanical-Systems/004-Hoisting-for-Engineers/S",
+    "state": "absent",
+    "page": 289,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/04-Mechanical-Systems/006-Engine-Vibration/S",
+    "state": "absent",
+    "page": 295,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/04-Mechanical-Systems/012-Nonlinear-Rotational-System/S",
+    "state": "absent",
+    "page": 312,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/04-Mechanical-Systems/015-Modeling/S",
+    "state": "absent",
+    "page": 317,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/04-Mechanical-Systems/016-Small-Motion/S",
+    "state": "absent",
+    "page": 318,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/05-Electrical-Systems/001-Camera-Flash/S",
+    "state": "absent",
+    "page": 356,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/05-Electrical-Systems/003-Loaded-Motor/S",
+    "state": "absent",
+    "page": 362,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/06-Fluid-Systems/002-fluid-leak/S",
+    "state": "absent",
+    "page": 365,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/09-Op-Amps/001-Opamp-Arithmetic/S",
+    "state": "absent",
+    "page": 407,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/09-Op-Amps/002-Inverting-Op-Amp/S",
+    "state": "absent",
+    "page": 408,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/09-Op-Amps/003-Opamp-Transfer-Function/S",
+    "state": "absent",
+    "page": 409,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/09-Op-Amps/007-Op-Amp-Block/S",
+    "state": "absent",
+    "page": 416,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/10-Differential-Equations/007-Input-Output/S",
+    "state": "absent",
+    "page": 440,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/10-Differential-Equations/011-Nonlinear-String-System/S",
+    "state": "absent",
+    "page": 447,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/11-Frequency-Response/001-Circuit-Bode-Plots/S",
+    "state": "absent",
+    "page": 452,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/11-Frequency-Response/005-Pole-Zero-Plots/S",
+    "state": "absent",
+    "page": 462,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/13-Controls/002-Lead-Controller/S",
+    "state": "absent",
+    "page": 498,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/13-Controls/007-P-and-PI/S",
+    "state": "absent",
+    "page": 510,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/14-Motors-and-Transformers/009-inertiagear/S",
+    "state": "absent",
+    "page": 526,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/14-Motors-and-Transformers/010-motordrivenload/S",
+    "state": "absent",
+    "page": 527,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/15-MATLAB-and-Simulink/003-Simulink-Introduction/S",
+    "state": "absent",
+    "page": 534,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/16-Case-Studies/014-Mousetrap-1/S",
+    "state": "absent",
+    "page": 573,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/16-Case-Studies/015-Mousetrap-2/S",
+    "state": "absent",
+    "page": 574,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/16-Case-Studies/016-Mousetrap-3/S",
+    "state": "absent",
+    "page": 575,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/16-Case-Studies/017-Mousetrap-4/S",
+    "state": "absent",
+    "page": 576,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/16-Case-Studies/019-Servo-Position-Control/S",
+    "state": "absent",
+    "page": 583,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/16-Case-Studies/020-Servo-Frequency-Compensation/S",
+    "state": "absent",
+    "page": 584,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/16-Case-Studies/021-Servo-Torque-Disturbance/S",
+    "state": "absent",
+    "page": 585,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/17-Quiz-Problems/002-Complex-Translation/S",
+    "state": "absent",
+    "page": 607,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/17-Quiz-Problems/005-Mass-Spring-Damper-Dynamics/S",
+    "state": "absent",
+    "page": 610,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/17-Quiz-Problems/008-Sailing-For-Engineers/S",
+    "state": "absent",
+    "page": 615,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/17-Quiz-Problems/009-Second-Order-Step/S",
+    "state": "absent",
+    "page": 616,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/17-Quiz-Problems/010-Spring-Damper-Dynamics/S",
+    "state": "absent",
+    "page": 617,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/17-Quiz-Problems/011-Blocks-for-op-amp-circuit/S",
+    "state": "absent",
+    "page": 618,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/17-Quiz-Problems/012-Car-Fender-Protection/S",
+    "state": "absent",
+    "page": 619,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/17-Quiz-Problems/013-Cu-Flywheel-with-Eddy-Current-Damper/S",
+    "state": "absent",
+    "page": 620,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/17-Quiz-Problems/014-Current-Driven-RC-Circuit/S",
+    "state": "absent",
+    "page": 621,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/17-Quiz-Problems/015-Driven-Mass-Spring-System/S",
+    "state": "absent",
+    "page": 622,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/17-Quiz-Problems/016-Flywheel-Driven-by-Hanging-Mass/S",
+    "state": "absent",
+    "page": 623,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/17-Quiz-Problems/017-Homogeneous-2nd-Order-DE/S",
+    "state": "absent",
+    "page": 624,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/17-Quiz-Problems/018-Match-Pole-Zero-with-Step/S",
+    "state": "absent",
+    "page": 625,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/17-Quiz-Problems/019-Opamp-Block-Transfer-Functions/S",
+    "state": "absent",
+    "page": 626,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/17-Quiz-Problems/020-Piston-with-2nd-Order-Translation/S",
+    "state": "absent",
+    "page": 627,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/17-Quiz-Problems/021-Pole-Zero-Bode-Matching/S",
+    "state": "absent",
+    "page": 628,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/17-Quiz-Problems/022-Power-Semiconductor-Thermal-Problem/S",
+    "state": "absent",
+    "page": 629,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/17-Quiz-Problems/023-Submersible-Hoist-System/S",
+    "state": "absent",
+    "page": 630,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/17-Quiz-Problems/024-Transfer-Function-from-Pole-Zero-Plot/S",
+    "state": "absent",
+    "page": 631,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/17-Quiz-Problems/025-Vaccine-cooler/S",
+    "state": "absent",
+    "page": 632,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/17-Quiz-Problems/026-Voltage-Driven-RRC-Circuit/S",
+    "state": "absent",
+    "page": 633,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/17-Quiz-Problems/027-Linear-Mech-Pos-Source/S",
+    "state": "absent",
+    "page": 634,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/17-Quiz-Problems/028-Nonlinear-Fluid-Response/S",
+    "state": "absent",
+    "page": 635,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/17-Quiz-Problems/029-Thermal-Power-Chip-Analysis/S",
+    "state": "absent",
+    "page": 636,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/17-Quiz-Problems/030-current-divider/S",
+    "state": "absent",
+    "page": 637,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/17-Quiz-Problems/031-current-voltage-network/S",
+    "state": "absent",
+    "page": 638,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/17-Quiz-Problems/032-motorwithdamper/S",
+    "state": "absent",
+    "page": 639,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/17-Quiz-Problems/033-patient-therapy/S",
+    "state": "absent",
+    "page": 640,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/17-Quiz-Problems/034-delay-transfer-function/S",
+    "state": "absent",
+    "page": 641,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/17-Quiz-Problems/035-laplace-and-complex/S",
+    "state": "absent",
+    "page": 642,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/17-Quiz-Problems/036-mechanical-stiffness/S",
+    "state": "absent",
+    "page": 643,
+    "actual_message": "No written solution is included in this archive."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/19-Recitation-Problems/001-R1/S",
+    "state": "placeholder",
+    "page": 647,
+    "actual_message": "No written solution is available in the selected archive file; it is an unfilled placeholder."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/19-Recitation-Problems/007-R7/S",
+    "state": "placeholder",
+    "page": 661,
+    "actual_message": "No written solution is available in the selected archive file; it is an unfilled placeholder."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/19-Recitation-Problems/008-R8/S",
+    "state": "placeholder",
+    "page": 662,
+    "actual_message": "No written solution is available in the selected archive file; it is an unfilled placeholder."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/19-Recitation-Problems/009-R9/S",
+    "state": "placeholder",
+    "page": 663,
+    "actual_message": "No written solution is available in the selected archive file; it is an unfilled placeholder."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/19-Recitation-Problems/010-R10/S",
+    "state": "placeholder",
+    "page": 664,
+    "actual_message": "No written solution is available in the selected archive file; it is an unfilled placeholder."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/19-Recitation-Problems/012-R11/S",
+    "state": "placeholder",
+    "page": 667,
+    "actual_message": "No written solution is available in the selected archive file; it is an unfilled placeholder."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/19-Recitation-Problems/013-R12/S",
+    "state": "placeholder",
+    "page": 668,
+    "actual_message": "No written solution is available in the selected archive file; it is an unfilled placeholder."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/19-Recitation-Problems/014-R13/S",
+    "state": "placeholder",
+    "page": 669,
+    "actual_message": "No written solution is available in the selected archive file; it is an unfilled placeholder."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/20-Recitation-Quizzes/007-R7Q/S",
+    "state": "placeholder",
+    "page": 676,
+    "actual_message": "No written solution is available in the selected archive file; it is an unfilled placeholder."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/20-Recitation-Quizzes/008-R8Q/S",
+    "state": "placeholder",
+    "page": 677,
+    "actual_message": "No written solution is available in the selected archive file; it is an unfilled placeholder."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/20-Recitation-Quizzes/009-R9Q/S",
+    "state": "placeholder",
+    "page": 678,
+    "actual_message": "No written solution is available in the selected archive file; it is an unfilled placeholder."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/20-Recitation-Quizzes/010-R10Q/S",
+    "state": "placeholder",
+    "page": 679,
+    "actual_message": "No written solution is available in the selected archive file; it is an unfilled placeholder."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/20-Recitation-Quizzes/011-R10AQ/S",
+    "state": "placeholder",
+    "page": 680,
+    "actual_message": "No written solution is available in the selected archive file; it is an unfilled placeholder."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/20-Recitation-Quizzes/012-R11Q/S",
+    "state": "placeholder",
+    "page": 681,
+    "actual_message": "No written solution is available in the selected archive file; it is an unfilled placeholder."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/20-Recitation-Quizzes/013-R12Q/S",
+    "state": "placeholder",
+    "page": 682,
+    "actual_message": "No written solution is available in the selected archive file; it is an unfilled placeholder."
+  },
+  {
+    "platform": "linux",
+    "scope": "Problems/20-Recitation-Quizzes/014-R13Q/S",
+    "state": "placeholder",
+    "page": 683,
+    "actual_message": "No written solution is available in the selected archive file; it is an unfilled placeholder."
+  }
+]

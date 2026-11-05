@@ -1,0 +1,2930 @@
+[
+  {
+    "path": "Problems/01-1st-Order-Systems/001-First-Order/First-Order.tex",
+    "sha256": "64a11ca54ce10eaa6cfc6d487a70609772ecd11dfab355551c15a87e86486402",
+    "scope": "Problems/01-1st-Order-Systems/001-First-Order/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "64a11ca54ce10eaa6cfc6d487a70609772ecd11dfab355551c15a87e86486402",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/01-1st-Order-Systems/002-Rise-Settle/Rise-Settle.tex",
+    "sha256": "e47576ffe35b552568ff728b75aab209ba6ec6bf6510294815ad7b54d0aea3ae",
+    "scope": "Problems/01-1st-Order-Systems/002-Rise-Settle/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "e47576ffe35b552568ff728b75aab209ba6ec6bf6510294815ad7b54d0aea3ae",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/01-1st-Order-Systems/002-Rise-Settle/Rise-Settle-Solution.tex",
+    "sha256": "2657f3afd4010963dcfb6a21034a4b6d94a8493014ec57c678312e293dd1d5bc",
+    "scope": "Problems/01-1st-Order-Systems/002-Rise-Settle/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "2657f3afd4010963dcfb6a21034a4b6d94a8493014ec57c678312e293dd1d5bc",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/01-1st-Order-Systems/003-First-order-system-response/First-order-system-response.tex",
+    "sha256": "6df16ceee98ad3ec54e1899e5667a7dc3612198ea448388021b7f0ea6d630f94",
+    "scope": "Problems/01-1st-Order-Systems/003-First-order-system-response/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "6df16ceee98ad3ec54e1899e5667a7dc3612198ea448388021b7f0ea6d630f94",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/01-1st-Order-Systems/003-First-order-system-response/First-order-system-response-solution.tex",
+    "sha256": "0abbfd7e5881ac8f5c76feb3d2616eb555e9ae07efc42a58ba2a8a2eefb9c9a4",
+    "scope": "Problems/01-1st-Order-Systems/003-First-order-system-response/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "0abbfd7e5881ac8f5c76feb3d2616eb555e9ae07efc42a58ba2a8a2eefb9c9a4",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/02-2nd-Order-Systems/001-Second-order-system-response/Second-order-system-response.tex",
+    "sha256": "93b0eb0f77025f6f8c66387c8e615dc48ef3e42c83425519fcb0e7c17e8f259f",
+    "scope": "Problems/02-2nd-Order-Systems/001-Second-order-system-response/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "93b0eb0f77025f6f8c66387c8e615dc48ef3e42c83425519fcb0e7c17e8f259f",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/02-2nd-Order-Systems/001-Second-order-system-response/Second-order-system-response-solution.tex",
+    "sha256": "3d27feeb76aa8975ebc8ecdd3567c007238bd84c301ace9e812c2b165e9cf74a",
+    "scope": "Problems/02-2nd-Order-Systems/001-Second-order-system-response/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "3d27feeb76aa8975ebc8ecdd3567c007238bd84c301ace9e812c2b165e9cf74a",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/02-2nd-Order-Systems/002-Second-Order/Second-Order.tex",
+    "sha256": "e24a5ff078326453aea999aa434112c42c588c1568876b057d5139f2323b0545",
+    "scope": "Problems/02-2nd-Order-Systems/002-Second-Order/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "e24a5ff078326453aea999aa434112c42c588c1568876b057d5139f2323b0545",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/02-2nd-Order-Systems/002-Second-Order/second-order-solution.tex",
+    "sha256": "c925f1b3724d23037fe3d2a754cf440790a4da0e12ae4d0e5d6f693fe3afbc9e",
+    "scope": "Problems/02-2nd-Order-Systems/002-Second-Order/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "c925f1b3724d23037fe3d2a754cf440790a4da0e12ae4d0e5d6f693fe3afbc9e",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/02-2nd-Order-Systems/003-Second-Order-Derivation/Second-Order-Derivation.tex",
+    "sha256": "e182ac50ebb82653d356c33b6ac7492a22e4ae64e1f24644315ab19d3ddc2a47",
+    "scope": "Problems/02-2nd-Order-Systems/003-Second-Order-Derivation/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "e182ac50ebb82653d356c33b6ac7492a22e4ae64e1f24644315ab19d3ddc2a47",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/02-2nd-Order-Systems/004-Second-Order-Derivation-2/Second-Order-Derivation-2.tex",
+    "sha256": "67da78991d41b03b9135beb213a7ac91a8d91c2c6fabe76b1f4930e874f74140",
+    "scope": "Problems/02-2nd-Order-Systems/004-Second-Order-Derivation-2/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "67da78991d41b03b9135beb213a7ac91a8d91c2c6fabe76b1f4930e874f74140",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/03-Higher-Order-Systems/001-structure-higher/structure-higher.tex",
+    "sha256": "4e388cfb2286ac7871fb0bb278033d85d6fa42f4fd0aa78b228529120a054fbb",
+    "scope": "Problems/03-Higher-Order-Systems/001-structure-higher/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "4e388cfb2286ac7871fb0bb278033d85d6fa42f4fd0aa78b228529120a054fbb",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/03-Higher-Order-Systems/002-structure-higher/structure-higher.tex",
+    "sha256": "c164d9b19e3707e6d1e95762676badb23c8b5f928bfae604a2b9daf6925a2e53",
+    "scope": "Problems/03-Higher-Order-Systems/002-structure-higher/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "c164d9b19e3707e6d1e95762676badb23c8b5f928bfae604a2b9daf6925a2e53",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/03-Higher-Order-Systems/002-structure-higher/structure-higher-solution.tex",
+    "sha256": "6c8d329fe35edeb61b8cd29e7f4849e63edaa1404f8c0a3d1db878234666422e",
+    "scope": "Problems/03-Higher-Order-Systems/002-structure-higher/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "6c8d329fe35edeb61b8cd29e7f4849e63edaa1404f8c0a3d1db878234666422e",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/001-Balloon/Balloon.tex",
+    "sha256": "1a668f3daa79346437b04a85bdd814020503734ed5e0f98a67fe7ef3875028b3",
+    "scope": "Problems/04-Mechanical-Systems/001-Balloon/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "1a668f3daa79346437b04a85bdd814020503734ed5e0f98a67fe7ef3875028b3",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/001-Balloon/Balloon-Solution.tex",
+    "sha256": "29733fa0b1930ebc90c26bbc4ed667192ccd1675596d0cead812600aa58eeea5",
+    "scope": "Problems/04-Mechanical-Systems/001-Balloon/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "29733fa0b1930ebc90c26bbc4ed667192ccd1675596d0cead812600aa58eeea5",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/002-Bungee-Jumper/Bungee-Jumper.tex",
+    "sha256": "c70b008e0d5b466a3ba7bdd41585459fc4aa6ae153409229001a7196ed13337d",
+    "scope": "Problems/04-Mechanical-Systems/002-Bungee-Jumper/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "c70b008e0d5b466a3ba7bdd41585459fc4aa6ae153409229001a7196ed13337d",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/002-Bungee-Jumper/Bungee-Jumper-Solution.tex",
+    "sha256": "bdf58ceb504730cca7b9d9169b6c2e34029d13ea73e2185e454499ba5ddd7b84",
+    "scope": "Problems/04-Mechanical-Systems/002-Bungee-Jumper/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "bdf58ceb504730cca7b9d9169b6c2e34029d13ea73e2185e454499ba5ddd7b84",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/003-Elevator-Model/Elevator-Model.tex",
+    "sha256": "36fd8f73b08100979e17d11771db6c71a8c3905e2060ef3527586ddf009fb58d",
+    "scope": "Problems/04-Mechanical-Systems/003-Elevator-Model/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "36fd8f73b08100979e17d11771db6c71a8c3905e2060ef3527586ddf009fb58d",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/003-Elevator-Model/Elevator-Model-Solution.tex",
+    "sha256": "c9b7c00d639468e66f4c9ec765533c1b5c06f4bbc15a99891641b3652131ef38",
+    "scope": "Problems/04-Mechanical-Systems/003-Elevator-Model/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "c9b7c00d639468e66f4c9ec765533c1b5c06f4bbc15a99891641b3652131ef38",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/004-Hoisting-for-Engineers/Hoisting-for-Engineers.tex",
+    "sha256": "e4569f082de6353d1b4d1a6f23c87a0b6648e164c1b3ef6e47eb097307b2a978",
+    "scope": "Problems/04-Mechanical-Systems/004-Hoisting-for-Engineers/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "e4569f082de6353d1b4d1a6f23c87a0b6648e164c1b3ef6e47eb097307b2a978",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/005-Blocked-Springs/Blocked-Springs.tex",
+    "sha256": "8b80c7595a2c35ac840e0d2597252e1e00919728c5a7876cf2d1b452cd08f348",
+    "scope": "Problems/04-Mechanical-Systems/005-Blocked-Springs/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "8b80c7595a2c35ac840e0d2597252e1e00919728c5a7876cf2d1b452cd08f348",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/005-Blocked-Springs/Blocked-Springs-Solution.tex",
+    "sha256": "9291625b85e1b8aa259d8a0d3be58c9b87135b70e983f7c12c75cede553e1fdd",
+    "scope": "Problems/04-Mechanical-Systems/005-Blocked-Springs/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "9291625b85e1b8aa259d8a0d3be58c9b87135b70e983f7c12c75cede553e1fdd",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/006-Engine-Vibration/Engine-Vibration.tex",
+    "sha256": "27468db24e815bc5e9beded457314f35acc0d83f1dc6a44fac5b57ac48f1d6e8",
+    "scope": "Problems/04-Mechanical-Systems/006-Engine-Vibration/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "27468db24e815bc5e9beded457314f35acc0d83f1dc6a44fac5b57ac48f1d6e8",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/007-Garage-Door/Garage-Door.tex",
+    "sha256": "53067a55f5507d9382634ba52d6ad5bd0d0c48cfac6ddc88b72781a785427d35",
+    "scope": "Problems/04-Mechanical-Systems/007-Garage-Door/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "53067a55f5507d9382634ba52d6ad5bd0d0c48cfac6ddc88b72781a785427d35",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/007-Garage-Door/Garage-Door-Solution.tex",
+    "sha256": "e4a4b9b766b87a88cbf9a15c8a52269d76393ea7efaf2114ae6296c52b522c3c",
+    "scope": "Problems/04-Mechanical-Systems/007-Garage-Door/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "e4a4b9b766b87a88cbf9a15c8a52269d76393ea7efaf2114ae6296c52b522c3c",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/008-Rotating-Damped/Rotating-Damped.tex",
+    "sha256": "1c1bd3434478aeda629d62defff3ef3aa05e5d9867c409a87ee3fbfa7c0d8356",
+    "scope": "Problems/04-Mechanical-Systems/008-Rotating-Damped/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "1c1bd3434478aeda629d62defff3ef3aa05e5d9867c409a87ee3fbfa7c0d8356",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/008-Rotating-Damped/Rotating-Damped-Solution.tex",
+    "sha256": "bf2191b04e2ae06c7f61ad7ae3ef130819df0d2c9a7cf2349aa85c3f7826eea1",
+    "scope": "Problems/04-Mechanical-Systems/008-Rotating-Damped/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "bf2191b04e2ae06c7f61ad7ae3ef130819df0d2c9a7cf2349aa85c3f7826eea1",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/009-Car-Suspension-1/Car-Suspension-1.tex",
+    "sha256": "5abdf841f7cfc0f5a27f5ae64d5590da6b8032d78b2a40df31da33b0992a76ab",
+    "scope": "Problems/04-Mechanical-Systems/009-Car-Suspension-1/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "5abdf841f7cfc0f5a27f5ae64d5590da6b8032d78b2a40df31da33b0992a76ab",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/009-Car-Suspension-1/Car-Suspension-1-solution.tex",
+    "sha256": "4add04097f9a966392ac6a6e79b7575885604d6add84f15df10387ed9c7b3193",
+    "scope": "Problems/04-Mechanical-Systems/009-Car-Suspension-1/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "4add04097f9a966392ac6a6e79b7575885604d6add84f15df10387ed9c7b3193",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/010-disk-drive/disk-drive.tex",
+    "sha256": "b831cc369eebf9cbbb8e671e160c6def34a5eb2631040b71b7be657328b3cd3e",
+    "scope": "Problems/04-Mechanical-Systems/010-disk-drive/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "b831cc369eebf9cbbb8e671e160c6def34a5eb2631040b71b7be657328b3cd3e",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/010-disk-drive/disk-drive-solution.tex",
+    "sha256": "1f178d238c0dd009f62bfa045b01b51361735e93bb42ce003bad62782eef19e2",
+    "scope": "Problems/04-Mechanical-Systems/010-disk-drive/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "1f178d238c0dd009f62bfa045b01b51361735e93bb42ce003bad62782eef19e2",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/011-Crashworthiness/Crashworthiness.tex",
+    "sha256": "da33bd90263924daa7b9009f59f73ef526c69b3a9c647811086678b4ecd08101",
+    "scope": "Problems/04-Mechanical-Systems/011-Crashworthiness/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "da33bd90263924daa7b9009f59f73ef526c69b3a9c647811086678b4ecd08101",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/011-Crashworthiness/Crashworthiness-Solution.tex",
+    "sha256": "ca63ca3707dc60e788c8b4c10991190f0af9a153bdf15cab29c3e0fa61548928",
+    "scope": "Problems/04-Mechanical-Systems/011-Crashworthiness/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "ca63ca3707dc60e788c8b4c10991190f0af9a153bdf15cab29c3e0fa61548928",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/012-Nonlinear-Rotational-System/Nonlinear-Rotational-System.tex",
+    "sha256": "83e41086411cae16f0dfad1e861922d3c035a6ea4bf1be68c0608ff3b09bdfca",
+    "scope": "Problems/04-Mechanical-Systems/012-Nonlinear-Rotational-System/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "83e41086411cae16f0dfad1e861922d3c035a6ea4bf1be68c0608ff3b09bdfca",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/013-developing-diffeq/developing-diffeq.tex",
+    "sha256": "0a55429d66f466b39e0c37f873f6a14f19e665cd15e9c09b37520b4f6c6865f8",
+    "scope": "Problems/04-Mechanical-Systems/013-developing-diffeq/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "0a55429d66f466b39e0c37f873f6a14f19e665cd15e9c09b37520b4f6c6865f8",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/013-developing-diffeq/developing-diffeq-solution.tex",
+    "sha256": "74951a1b2d685c924ec380253c216fb8ffe5f80f0d11266eb308c2ef979333b0",
+    "scope": "Problems/04-Mechanical-Systems/013-developing-diffeq/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "74951a1b2d685c924ec380253c216fb8ffe5f80f0d11266eb308c2ef979333b0",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/014-MK-Freq-Response/MK-Freq-Response.tex",
+    "sha256": "cfb6f673bd884e3e07ce17d47a2c91e49fb99e718e1f2f455ebac72279e96f72",
+    "scope": "Problems/04-Mechanical-Systems/014-MK-Freq-Response/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "cfb6f673bd884e3e07ce17d47a2c91e49fb99e718e1f2f455ebac72279e96f72",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/014-MK-Freq-Response/MK-Freq-Response-Solution.tex",
+    "sha256": "f6dc0151dc3d81cbbcc334c4c7fd2dd28ba60ab26efe56f2ae9dd357368aae41",
+    "scope": "Problems/04-Mechanical-Systems/014-MK-Freq-Response/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "f6dc0151dc3d81cbbcc334c4c7fd2dd28ba60ab26efe56f2ae9dd357368aae41",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/015-Modeling/Modeling.tex",
+    "sha256": "26a4b8e2ba2115183407cfac6daea922f8ce42f842e407d378377ae928408df0",
+    "scope": "Problems/04-Mechanical-Systems/015-Modeling/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "26a4b8e2ba2115183407cfac6daea922f8ce42f842e407d378377ae928408df0",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/016-Small-Motion/Small-Motion.tex",
+    "sha256": "02f29d66aa679a79575ba5106ff3638b77f7db8171054f27384215863a622d01",
+    "scope": "Problems/04-Mechanical-Systems/016-Small-Motion/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "02f29d66aa679a79575ba5106ff3638b77f7db8171054f27384215863a622d01",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/017-MKB-Freq-Response/MKB-Freq-Response.tex",
+    "sha256": "9aaa7e3bbb2af76f1c19355f19bfe880e926389f9793d145d891f0b5414fdc18",
+    "scope": "Problems/04-Mechanical-Systems/017-MKB-Freq-Response/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "9aaa7e3bbb2af76f1c19355f19bfe880e926389f9793d145d891f0b5414fdc18",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/017-MKB-Freq-Response/MKB-Freq-Response-Solution.tex",
+    "sha256": "973779e00bd0dad96891e7b08bdf02300dfeba56fe36804fd345052284cdf2a1",
+    "scope": "Problems/04-Mechanical-Systems/017-MKB-Freq-Response/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "973779e00bd0dad96891e7b08bdf02300dfeba56fe36804fd345052284cdf2a1",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/018-MKB2-Freq-Response/MKB2-Freq-Response.tex",
+    "sha256": "b7e521b90065fb64937577c4ade76ddeb2f3a6f36e57bbbee05c9866883b0129",
+    "scope": "Problems/04-Mechanical-Systems/018-MKB2-Freq-Response/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "b7e521b90065fb64937577c4ade76ddeb2f3a6f36e57bbbee05c9866883b0129",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/018-MKB2-Freq-Response/MKB2-Freq-Response-Solution.tex",
+    "sha256": "3d6be4f26142a92cdef42aaf970e283a31bb68ccc0c78f46bb35bc7430fc26ba",
+    "scope": "Problems/04-Mechanical-Systems/018-MKB2-Freq-Response/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "3d6be4f26142a92cdef42aaf970e283a31bb68ccc0c78f46bb35bc7430fc26ba",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/019-Propeller-Shaft-Vibration/Propeller-Shaft-Vibration.tex",
+    "sha256": "0924041d63e280e76a00d714338a04db9b3b65858478fd94049c9282678bed34",
+    "scope": "Problems/04-Mechanical-Systems/019-Propeller-Shaft-Vibration/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "0924041d63e280e76a00d714338a04db9b3b65858478fd94049c9282678bed34",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/019-Propeller-Shaft-Vibration/Propeller-Shaft-Vibration-Solution.tex",
+    "sha256": "8fc55763950285a14853dbee820d8c15ab1681ade8f9718ecf7305ce3081eb97",
+    "scope": "Problems/04-Mechanical-Systems/019-Propeller-Shaft-Vibration/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "8fc55763950285a14853dbee820d8c15ab1681ade8f9718ecf7305ce3081eb97",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/020-safe-packaging/safe-packaging.tex",
+    "sha256": "0e98a048207373f7a9343299ad8770ecc99df78dc7f848110f62f265b553d9aa",
+    "scope": "Problems/04-Mechanical-Systems/020-safe-packaging/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "0e98a048207373f7a9343299ad8770ecc99df78dc7f848110f62f265b553d9aa",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/020-safe-packaging/safe-packaging-solution.tex",
+    "sha256": "0507e623ca37a5adff6219dcb4173d48c16bbb0c61c5d86b0d627f269069604f",
+    "scope": "Problems/04-Mechanical-Systems/020-safe-packaging/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "0507e623ca37a5adff6219dcb4173d48c16bbb0c61c5d86b0d627f269069604f",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/021-Sliding-Damped/Sliding-Damped.tex",
+    "sha256": "3b3c58f4ece845011b59b1c95713b05639408e0283ba81bac1495651253ed3b5",
+    "scope": "Problems/04-Mechanical-Systems/021-Sliding-Damped/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "3b3c58f4ece845011b59b1c95713b05639408e0283ba81bac1495651253ed3b5",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/021-Sliding-Damped/Sliding-Damped-Solution.tex",
+    "sha256": "6a25c1a456eb28506ac9abb1f38a2bdd40c4caa7103aa61d40dd210eb8573cd1",
+    "scope": "Problems/04-Mechanical-Systems/021-Sliding-Damped/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "6a25c1a456eb28506ac9abb1f38a2bdd40c4caa7103aa61d40dd210eb8573cd1",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/022-Toy-Flywheel/Toy-Flywheel.tex",
+    "sha256": "1f082c33308af0d34d2d50f1a10a0b2252fdcbba7968408bdd14b03d17e63ede",
+    "scope": "Problems/04-Mechanical-Systems/022-Toy-Flywheel/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "1f082c33308af0d34d2d50f1a10a0b2252fdcbba7968408bdd14b03d17e63ede",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/022-Toy-Flywheel/Toy-Flywheel-Solution.tex",
+    "sha256": "f0e00dddecca74cc85c9db317153935ce62e2574597cd3b7e4a492a60a4fb55f",
+    "scope": "Problems/04-Mechanical-Systems/022-Toy-Flywheel/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "f0e00dddecca74cc85c9db317153935ce62e2574597cd3b7e4a492a60a4fb55f",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/023-Truck-Shocks/Truck-Shocks.tex",
+    "sha256": "2dc7d487f82089b02ba6b894f427d26435cd38dfe63dcd1838bb808ae333aba8",
+    "scope": "Problems/04-Mechanical-Systems/023-Truck-Shocks/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "2dc7d487f82089b02ba6b894f427d26435cd38dfe63dcd1838bb808ae333aba8",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/023-Truck-Shocks/Truck-Shocks-Solution.tex",
+    "sha256": "d6f512b04ce5925690b31539b44dc949f507dff9f3446a0f9a02b222b3730b9e",
+    "scope": "Problems/04-Mechanical-Systems/023-Truck-Shocks/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "d6f512b04ce5925690b31539b44dc949f507dff9f3446a0f9a02b222b3730b9e",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/024-Car-Suspension-2/Car-Suspension-2.tex",
+    "sha256": "f7f6976abf46067ce8c3729f7a247cd23976f4ae2d2ce21f53c744ba9e60bfdf",
+    "scope": "Problems/04-Mechanical-Systems/024-Car-Suspension-2/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "f7f6976abf46067ce8c3729f7a247cd23976f4ae2d2ce21f53c744ba9e60bfdf",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/024-Car-Suspension-2/Car-Suspension-2-solution.tex",
+    "sha256": "7e0417a7bf24fdc92c9020607d3366b896b85609b9312fa806bc226b6728d157",
+    "scope": "Problems/04-Mechanical-Systems/024-Car-Suspension-2/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "7e0417a7bf24fdc92c9020607d3366b896b85609b9312fa806bc226b6728d157",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/025-Kid-Skid/Kid-Skid.tex",
+    "sha256": "9f234730f73b073074a531389917c7a0f025fe70f5044df8d329821d056ddd3c",
+    "scope": "Problems/04-Mechanical-Systems/025-Kid-Skid/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "9f234730f73b073074a531389917c7a0f025fe70f5044df8d329821d056ddd3c",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/025-Kid-Skid/Kid-Skid-solution.tex",
+    "sha256": "319a1e34ee2f4ad6a09925abbaed90fd0f509d51e35d2b658a87eea4064e0056",
+    "scope": "Problems/04-Mechanical-Systems/025-Kid-Skid/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "319a1e34ee2f4ad6a09925abbaed90fd0f509d51e35d2b658a87eea4064e0056",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/026-Rolling-Machine/Rolling-Machine.tex",
+    "sha256": "b1cf4de8736aa188d33e0ff49e8a4e74dbe572866ac22ee89a108e0d0b2dabe1",
+    "scope": "Problems/04-Mechanical-Systems/026-Rolling-Machine/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "b1cf4de8736aa188d33e0ff49e8a4e74dbe572866ac22ee89a108e0d0b2dabe1",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/026-Rolling-Machine/Rolling-Machine-solution.tex",
+    "sha256": "0119753968783dad73f456ae3842a817c9d9fee0cc33f3a8295d7ba8f712b2fd",
+    "scope": "Problems/04-Mechanical-Systems/026-Rolling-Machine/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "0119753968783dad73f456ae3842a817c9d9fee0cc33f3a8295d7ba8f712b2fd",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/027-Sunday-Bike-Ride/Sunday-Bike-Ride.tex",
+    "sha256": "59b52974e15c1a8657cbe1f5f8198f9f00a13699a393c7ac72a78a2fcd7257ee",
+    "scope": "Problems/04-Mechanical-Systems/027-Sunday-Bike-Ride/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "59b52974e15c1a8657cbe1f5f8198f9f00a13699a393c7ac72a78a2fcd7257ee",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/027-Sunday-Bike-Ride/Sunday-Bike-Ride-solution.tex",
+    "sha256": "8134f07cdef50eb43b06891745643b0c08683296ca5d8ac80d030ec2c1645de2",
+    "scope": "Problems/04-Mechanical-Systems/027-Sunday-Bike-Ride/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "8134f07cdef50eb43b06891745643b0c08683296ca5d8ac80d030ec2c1645de2",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/028-massspringdampers-1/massspringdampers-1.tex",
+    "sha256": "b947d021f6be87df2128f27e6161aff4df5f378355d5c3fc1e6a9fd0d82818e6",
+    "scope": "Problems/04-Mechanical-Systems/028-massspringdampers-1/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "b947d021f6be87df2128f27e6161aff4df5f378355d5c3fc1e6a9fd0d82818e6",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/028-massspringdampers-1/massspringdampers-1-solution.tex",
+    "sha256": "b2667101c297fb87f2567c24754f658a52028ea23787cd2de2f93269310d6bc8",
+    "scope": "Problems/04-Mechanical-Systems/028-massspringdampers-1/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "b2667101c297fb87f2567c24754f658a52028ea23787cd2de2f93269310d6bc8",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/029-massspringdampers-2/massspringdampers-2.tex",
+    "sha256": "49450e21151f38ad23128c935a3e2d222bfce5bd742421f6b3181e896affe78a",
+    "scope": "Problems/04-Mechanical-Systems/029-massspringdampers-2/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "49450e21151f38ad23128c935a3e2d222bfce5bd742421f6b3181e896affe78a",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/029-massspringdampers-2/massspringdampers-2-solution.tex",
+    "sha256": "9cf27d3113ff36c5c83601fb0844be9b1f3a8c3e9bf0a6e3f8a878cfca7b6f0c",
+    "scope": "Problems/04-Mechanical-Systems/029-massspringdampers-2/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "9cf27d3113ff36c5c83601fb0844be9b1f3a8c3e9bf0a6e3f8a878cfca7b6f0c",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/030-Wind-Induced-Building-Vibrations/Wind-Induced-Building-Vibrations.tex",
+    "sha256": "b05a2bdd401bc783160e4402321fc1e80800379008b5b722393ea52687769c69",
+    "scope": "Problems/04-Mechanical-Systems/030-Wind-Induced-Building-Vibrations/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "b05a2bdd401bc783160e4402321fc1e80800379008b5b722393ea52687769c69",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/030-Wind-Induced-Building-Vibrations/Wind-Induced-Building-Vibrations-solution.tex",
+    "sha256": "d61ad0fbaaf51e2714b1ee1dd0c579f3b89fc504abc6a54481f91e143953e5bf",
+    "scope": "Problems/04-Mechanical-Systems/030-Wind-Induced-Building-Vibrations/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "d61ad0fbaaf51e2714b1ee1dd0c579f3b89fc504abc6a54481f91e143953e5bf",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/05-Electrical-Systems/001-Camera-Flash/Camera-Flash.tex",
+    "sha256": "ebd14731f3b399b64924a44d27e74e3a0bf21757d625c5872410d18dabc8810d",
+    "scope": "Problems/05-Electrical-Systems/001-Camera-Flash/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "ebd14731f3b399b64924a44d27e74e3a0bf21757d625c5872410d18dabc8810d",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/05-Electrical-Systems/002-battery/battery.tex",
+    "sha256": "72680961439284307f6783508c61bc85be1ac70d89a0e637e48206ff6ce6c116",
+    "scope": "Problems/05-Electrical-Systems/002-battery/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "72680961439284307f6783508c61bc85be1ac70d89a0e637e48206ff6ce6c116",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/05-Electrical-Systems/002-battery/battery-solution.tex",
+    "sha256": "29ac62cc9c92a906ffceed903bf3a4f30ab7bbce880d96a363ac7dca86d5854a",
+    "scope": "Problems/05-Electrical-Systems/002-battery/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "29ac62cc9c92a906ffceed903bf3a4f30ab7bbce880d96a363ac7dca86d5854a",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/05-Electrical-Systems/003-Loaded-Motor/Loaded-Motor.tex",
+    "sha256": "3fa2db36871fe880a2d528da83817e39785529e7f657f99cba601a171ccca0ef",
+    "scope": "Problems/05-Electrical-Systems/003-Loaded-Motor/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "3fa2db36871fe880a2d528da83817e39785529e7f657f99cba601a171ccca0ef",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/06-Fluid-Systems/001-Rotational-Fluid-System/Rotational-Fluid-System.tex",
+    "sha256": "99e6da09ba94636852465294ff6d46c8ccd7d989c2047b247c29d80036213b8f",
+    "scope": "Problems/06-Fluid-Systems/001-Rotational-Fluid-System/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "99e6da09ba94636852465294ff6d46c8ccd7d989c2047b247c29d80036213b8f",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/06-Fluid-Systems/001-Rotational-Fluid-System/Rotational-Fluid-System-Solution.tex",
+    "sha256": "bb332716163a7feaf881084b65768acbcf7d2d347166afebc741c3cdfb1ebbdf",
+    "scope": "Problems/06-Fluid-Systems/001-Rotational-Fluid-System/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "bb332716163a7feaf881084b65768acbcf7d2d347166afebc741c3cdfb1ebbdf",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/06-Fluid-Systems/002-fluid-leak/fluid-leak.tex",
+    "sha256": "9caa351f3525b4c14eff128504bffc6f3bc18f19e51df5c68835cd855b8cc3c8",
+    "scope": "Problems/06-Fluid-Systems/002-fluid-leak/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "9caa351f3525b4c14eff128504bffc6f3bc18f19e51df5c68835cd855b8cc3c8",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/06-Fluid-Systems/003-shower/shower.tex",
+    "sha256": "c122ee675601907ab2e363be2dc5bd09010688d085ffeba4e2f651384323c568",
+    "scope": "Problems/06-Fluid-Systems/003-shower/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "c122ee675601907ab2e363be2dc5bd09010688d085ffeba4e2f651384323c568",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/06-Fluid-Systems/003-shower/shower-solution.tex",
+    "sha256": "87eef75e40dc7a8de4c174b63d2bb614a8efa186ac9d3c5536d0b0167e99eba1",
+    "scope": "Problems/06-Fluid-Systems/003-shower/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "87eef75e40dc7a8de4c174b63d2bb614a8efa186ac9d3c5536d0b0167e99eba1",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/07-Thermal-Systems/001-thermal-block/thermal-block.tex",
+    "sha256": "18c53e7325fd3cafeceb728d8c8dd5692e753508de259b46ca85795f6ace5a3b",
+    "scope": "Problems/07-Thermal-Systems/001-thermal-block/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "18c53e7325fd3cafeceb728d8c8dd5692e753508de259b46ca85795f6ace5a3b",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/07-Thermal-Systems/001-thermal-block/thermal-block-solution.tex",
+    "sha256": "092f714200aa4d4829cd353de2e719a2c2865597b0cb8ce59034e0ee01f99e13",
+    "scope": "Problems/07-Thermal-Systems/001-thermal-block/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "092f714200aa4d4829cd353de2e719a2c2865597b0cb8ce59034e0ee01f99e13",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/07-Thermal-Systems/002-thermalblock1/thermalblock1.tex",
+    "sha256": "bfff15f2e3d6d22ef94a71c056c11aef2009e9f3160146725be09061b3e84fc2",
+    "scope": "Problems/07-Thermal-Systems/002-thermalblock1/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "bfff15f2e3d6d22ef94a71c056c11aef2009e9f3160146725be09061b3e84fc2",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/07-Thermal-Systems/002-thermalblock1/thermalblock1-solution.tex",
+    "sha256": "c5f7991ba0c2bbfe1379f4273a90e935fb78644545e1cb03b4931f9c55a97380",
+    "scope": "Problems/07-Thermal-Systems/002-thermalblock1/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "c5f7991ba0c2bbfe1379f4273a90e935fb78644545e1cb03b4931f9c55a97380",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/07-Thermal-Systems/003-thermalblock2/thermalblock2.tex",
+    "sha256": "74635690032d49b7657c3dd729733ff8a9b7cf06dfa746d2782cac32f115e792",
+    "scope": "Problems/07-Thermal-Systems/003-thermalblock2/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "74635690032d49b7657c3dd729733ff8a9b7cf06dfa746d2782cac32f115e792",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/07-Thermal-Systems/003-thermalblock2/thermalblock2-solution.tex",
+    "sha256": "957c33f474311dd35305b5219c35dab8708132c465805650b2bbfe38dc8dff7e",
+    "scope": "Problems/07-Thermal-Systems/003-thermalblock2/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "957c33f474311dd35305b5219c35dab8708132c465805650b2bbfe38dc8dff7e",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/07-Thermal-Systems/004-transistor/transistor.tex",
+    "sha256": "1f142a5eda507026e04f0eb13b44a324bb65104019f03b710d609ce3b04ca07d",
+    "scope": "Problems/07-Thermal-Systems/004-transistor/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "1f142a5eda507026e04f0eb13b44a324bb65104019f03b710d609ce3b04ca07d",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/07-Thermal-Systems/004-transistor/transistor-solution.tex",
+    "sha256": "d5a6239b32641c1b2d5af816b005a638914b8b3f7e0851616b074e096efda074",
+    "scope": "Problems/07-Thermal-Systems/004-transistor/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "d5a6239b32641c1b2d5af816b005a638914b8b3f7e0851616b074e096efda074",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/08-Circuits/001-RC-Transfer-Function/RC-Transfer-Function.tex",
+    "sha256": "0606f969590cc507b54bca1d8c1f3f7ff9769f795b3a92e2ad12b8a05d771dd8",
+    "scope": "Problems/08-Circuits/001-RC-Transfer-Function/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "0606f969590cc507b54bca1d8c1f3f7ff9769f795b3a92e2ad12b8a05d771dd8",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/08-Circuits/001-RC-Transfer-Function/RC-Transfer-Function-Solution.tex",
+    "sha256": "862d47d678f7cd6524baeac60cef7ea369528dae6ba20167a3f623ee82016fab",
+    "scope": "Problems/08-Circuits/001-RC-Transfer-Function/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "862d47d678f7cd6524baeac60cef7ea369528dae6ba20167a3f623ee82016fab",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/08-Circuits/002-RLC-Transfer-Function/RLC-Transfer-Function.tex",
+    "sha256": "47662e795d250f91f9da3a3b9477740c69ec7e7dabb03dd2022c0df8b1214417",
+    "scope": "Problems/08-Circuits/002-RLC-Transfer-Function/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "47662e795d250f91f9da3a3b9477740c69ec7e7dabb03dd2022c0df8b1214417",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/08-Circuits/002-RLC-Transfer-Function/RLC-Transfer-Function-solution.tex",
+    "sha256": "987898b22cedfb486de8d29471763d8bc2ac50e609055cc59c654629e1b118b7",
+    "scope": "Problems/08-Circuits/002-RLC-Transfer-Function/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "987898b22cedfb486de8d29471763d8bc2ac50e609055cc59c654629e1b118b7",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/08-Circuits/003-Bandpass-Filter/Bandpass-Filter.tex",
+    "sha256": "89662674262a03e015c409c36fc129d887d4672fd4e3ba86463b2a37e8a8afea",
+    "scope": "Problems/08-Circuits/003-Bandpass-Filter/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "89662674262a03e015c409c36fc129d887d4672fd4e3ba86463b2a37e8a8afea",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/08-Circuits/003-Bandpass-Filter/Bandpass-Filter-Solution.tex",
+    "sha256": "e78acf42cf4156477f792321b97e65bdc7099563bd6ab19bc814799a410bdd5c",
+    "scope": "Problems/08-Circuits/003-Bandpass-Filter/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "e78acf42cf4156477f792321b97e65bdc7099563bd6ab19bc814799a410bdd5c",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/08-Circuits/004-LC-Circuit-Differential-Equations/LC-Circuit-Differential-Equations.tex",
+    "sha256": "dd2dd06223461a70415710a3400a008a26262d1a8e900c565735837e21c0bee5",
+    "scope": "Problems/08-Circuits/004-LC-Circuit-Differential-Equations/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "dd2dd06223461a70415710a3400a008a26262d1a8e900c565735837e21c0bee5",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/08-Circuits/004-LC-Circuit-Differential-Equations/LC-Circuit-Differential-Equations-solution.tex",
+    "sha256": "2389a7c5a28ee19ff9bfc3e34ee7311542d5aa5bca2bb1ce3dcefb9748ecec22",
+    "scope": "Problems/08-Circuits/004-LC-Circuit-Differential-Equations/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "2389a7c5a28ee19ff9bfc3e34ee7311542d5aa5bca2bb1ce3dcefb9748ecec22",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/08-Circuits/005-equivalent-impedance/equivalent-impedance.tex",
+    "sha256": "d69bf42328930bb6575a3a445b1354bad491f81ed17ca8f76cb9638e215131a9",
+    "scope": "Problems/08-Circuits/005-equivalent-impedance/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "d69bf42328930bb6575a3a445b1354bad491f81ed17ca8f76cb9638e215131a9",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/08-Circuits/005-equivalent-impedance/equivalent-impedance-solution.tex",
+    "sha256": "41786a185418a491253eab1292d86c0d4f04f72aa6c84715713c26710f3c7b32",
+    "scope": "Problems/08-Circuits/005-equivalent-impedance/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "41786a185418a491253eab1292d86c0d4f04f72aa6c84715713c26710f3c7b32",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/08-Circuits/006-Circuit-Response/Circuit-Response.tex",
+    "sha256": "d64dc64d0ea1564d5586f8d45880e9d5ee2ee468de866aeb02b1b3093ec8710c",
+    "scope": "Problems/08-Circuits/006-Circuit-Response/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "d64dc64d0ea1564d5586f8d45880e9d5ee2ee468de866aeb02b1b3093ec8710c",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/08-Circuits/006-Circuit-Response/Circuit-Response-Solution.tex",
+    "sha256": "edf3d415e813310c17490fc4216d3110fd42e31b4cd0e81c66cbb663007a4867",
+    "scope": "Problems/08-Circuits/006-Circuit-Response/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "edf3d415e813310c17490fc4216d3110fd42e31b4cd0e81c66cbb663007a4867",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/08-Circuits/007-LRC-Circuit-1/LRC-Circuit-1.tex",
+    "sha256": "e1407c06be61f10da6194b825d83fc9bd8e43d6269f21dd5b00b132496052fc1",
+    "scope": "Problems/08-Circuits/007-LRC-Circuit-1/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "e1407c06be61f10da6194b825d83fc9bd8e43d6269f21dd5b00b132496052fc1",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/08-Circuits/007-LRC-Circuit-1/LRC-Circuit-1-Solution.tex",
+    "sha256": "4847d336a6877a58589ec302cd7641e8b5b8abe53002988a239233c5a155c3f0",
+    "scope": "Problems/08-Circuits/007-LRC-Circuit-1/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "4847d336a6877a58589ec302cd7641e8b5b8abe53002988a239233c5a155c3f0",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/08-Circuits/008-LRC-Circuit-2/LRC-Circuit-2.tex",
+    "sha256": "9c59a64d5f4c5ecc27ecf4156641b0d1c5fc85aa32354018aea477f0265d8daa",
+    "scope": "Problems/08-Circuits/008-LRC-Circuit-2/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "9c59a64d5f4c5ecc27ecf4156641b0d1c5fc85aa32354018aea477f0265d8daa",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/08-Circuits/008-LRC-Circuit-2/LRC-Circuit-2-Solution.tex",
+    "sha256": "c9229ed4ccb0f8c8d017fd59b19cc1d3d3f9531faee58af2c802891f8d16d2df",
+    "scope": "Problems/08-Circuits/008-LRC-Circuit-2/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "c9229ed4ccb0f8c8d017fd59b19cc1d3d3f9531faee58af2c802891f8d16d2df",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/08-Circuits/009-circuitstep/circuitstep.tex",
+    "sha256": "2a50c90d7c7a279d81e0e2140babe609401103bc35b6440b3bf95e6b394b60fc",
+    "scope": "Problems/08-Circuits/009-circuitstep/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "2a50c90d7c7a279d81e0e2140babe609401103bc35b6440b3bf95e6b394b60fc",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/08-Circuits/009-circuitstep/circuitstep-solution.tex",
+    "sha256": "4fdb2ee462a67b198f87988dd76c256e2a7139185b6ba79c7de142a8e6e4a5f2",
+    "scope": "Problems/08-Circuits/009-circuitstep/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "4fdb2ee462a67b198f87988dd76c256e2a7139185b6ba79c7de142a8e6e4a5f2",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/09-Op-Amps/001-Opamp-Arithmetic/Opamp-Arithmetic.tex",
+    "sha256": "2dcc2293ca1850a3db003335bc8f4ac807ceae344b14e4a827a66e700313a9bb",
+    "scope": "Problems/09-Op-Amps/001-Opamp-Arithmetic/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "2dcc2293ca1850a3db003335bc8f4ac807ceae344b14e4a827a66e700313a9bb",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/09-Op-Amps/002-Inverting-Op-Amp/Inverting-Op-Amp.tex",
+    "sha256": "e865581eaa85616a672de66acd79c46e191ce67aec982affc3e33cfc0c0d4ac7",
+    "scope": "Problems/09-Op-Amps/002-Inverting-Op-Amp/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "e865581eaa85616a672de66acd79c46e191ce67aec982affc3e33cfc0c0d4ac7",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/09-Op-Amps/003-Opamp-Transfer-Function/Opamp-Transfer-Function.tex",
+    "sha256": "fb3773631aab06cf69c40c1353a13c26960f6df3c04769b228b7c2b967b6f431",
+    "scope": "Problems/09-Op-Amps/003-Opamp-Transfer-Function/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "fb3773631aab06cf69c40c1353a13c26960f6df3c04769b228b7c2b967b6f431",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/09-Op-Amps/004-Op-Amp-Diff-1/op-amp-diff-1.tex",
+    "sha256": "58a90cab1579f1e79c156efa3fe91a3e02a624ec5cf19d3e922f172513e82956",
+    "scope": "Problems/09-Op-Amps/004-Op-Amp-Diff-1/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "58a90cab1579f1e79c156efa3fe91a3e02a624ec5cf19d3e922f172513e82956",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/09-Op-Amps/004-Op-Amp-Diff-1/op-amp-diff-1-solution.tex",
+    "sha256": "742bd9f06e9cfb95dd8c8b41a7cf63ef91f9011ac4bbf7b1b8aaa56fcb5d9044",
+    "scope": "Problems/09-Op-Amps/004-Op-Amp-Diff-1/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "742bd9f06e9cfb95dd8c8b41a7cf63ef91f9011ac4bbf7b1b8aaa56fcb5d9044",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/09-Op-Amps/005-Op-Amp-PI/op-amp-pi.tex",
+    "sha256": "80a1186d01d75aab5134af6f301111334edee7e0a338f2fe5a250be32c1774e9",
+    "scope": "Problems/09-Op-Amps/005-Op-Amp-PI/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "80a1186d01d75aab5134af6f301111334edee7e0a338f2fe5a250be32c1774e9",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/09-Op-Amps/005-Op-Amp-PI/op-amp-pi-solution.tex",
+    "sha256": "e1e6a039fae86d36d39b79eeb8d965951de17c0ee07950aac3d0d3eba74c7e00",
+    "scope": "Problems/09-Op-Amps/005-Op-Amp-PI/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "e1e6a039fae86d36d39b79eeb8d965951de17c0ee07950aac3d0d3eba74c7e00",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/09-Op-Amps/006-Op-Amp-Circuit-Design-1/op-amp-circuit-design-1.tex",
+    "sha256": "732b63ab5bc91af4fa02264dcd6c2f76dd25b6e070dc50087548cd2b74e55742",
+    "scope": "Problems/09-Op-Amps/006-Op-Amp-Circuit-Design-1/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "732b63ab5bc91af4fa02264dcd6c2f76dd25b6e070dc50087548cd2b74e55742",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/09-Op-Amps/006-Op-Amp-Circuit-Design-1/op-amp-circuit-design-1-solution.tex",
+    "sha256": "128d41c8303cd654d5a9a9ff4cb6723ce585b8fc11b724f7ef63813f26c725d0",
+    "scope": "Problems/09-Op-Amps/006-Op-Amp-Circuit-Design-1/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "128d41c8303cd654d5a9a9ff4cb6723ce585b8fc11b724f7ef63813f26c725d0",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/09-Op-Amps/007-Op-Amp-Block/Op-Amp-Block.tex",
+    "sha256": "5fa90543262721ca72ca3e0167f21c40f9988fe25d8eca1a54b96895cf7cb209",
+    "scope": "Problems/09-Op-Amps/007-Op-Amp-Block/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "5fa90543262721ca72ca3e0167f21c40f9988fe25d8eca1a54b96895cf7cb209",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/09-Op-Amps/008-Op-Amp-Circuit-Design-2/op-amp-circuit-design-2.tex",
+    "sha256": "702c1d9298454298a05ae96e0838b6dd0d6c06084acb72fa1941b4a87a7e6fa3",
+    "scope": "Problems/09-Op-Amps/008-Op-Amp-Circuit-Design-2/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "702c1d9298454298a05ae96e0838b6dd0d6c06084acb72fa1941b4a87a7e6fa3",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/09-Op-Amps/008-Op-Amp-Circuit-Design-2/op-amp-circuit-design-2-solution.tex",
+    "sha256": "df17092fca47f791bb78f06438256ad1fb2e189f87bcecd4bc0a1d9fbd4b592c",
+    "scope": "Problems/09-Op-Amps/008-Op-Amp-Circuit-Design-2/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "df17092fca47f791bb78f06438256ad1fb2e189f87bcecd4bc0a1d9fbd4b592c",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/op-amp-diff-2.tex",
+    "sha256": "a39499a1da3dfc7a02b9473615fe3180697ea5bbde7aeb2c66debea691c1a085",
+    "scope": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "a39499a1da3dfc7a02b9473615fe3180697ea5bbde7aeb2c66debea691c1a085",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/op-amp-diff-2-solution.tex",
+    "sha256": "6498796364a1b44312d8fc8a089681ca8ddf5f15ebfc11ff81ab99c86d0dda55",
+    "scope": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "6498796364a1b44312d8fc8a089681ca8ddf5f15ebfc11ff81ab99c86d0dda55",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/09-Op-Amps/010-RC-OpAmp/RC-Opamp.tex",
+    "sha256": "4f6e2be158005701413793c4daa2ba64c51b31068bd8dbf24c3e19d413dff96c",
+    "scope": "Problems/09-Op-Amps/010-RC-OpAmp/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "4f6e2be158005701413793c4daa2ba64c51b31068bd8dbf24c3e19d413dff96c",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/09-Op-Amps/010-RC-OpAmp/RC-Opamp-Solution.tex",
+    "sha256": "a61957a4501bc498587c140106c5e6d59ecab125ec516030beca098dc912be8d",
+    "scope": "Problems/09-Op-Amps/010-RC-OpAmp/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "a61957a4501bc498587c140106c5e6d59ecab125ec516030beca098dc912be8d",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/10-Differential-Equations/001-diff-eq-1/diff-eq-1.tex",
+    "sha256": "9af8e8ea887e66133eb714aef092d945a5513f8bc17b93b56aec8fb87dfd0113",
+    "scope": "Problems/10-Differential-Equations/001-diff-eq-1/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "9af8e8ea887e66133eb714aef092d945a5513f8bc17b93b56aec8fb87dfd0113",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/10-Differential-Equations/001-diff-eq-1/diff-eq-1-solution.tex",
+    "sha256": "50f4418c81a6c79d86c787416d67ce9606912a163ceeabf39a91a340fee7fb41",
+    "scope": "Problems/10-Differential-Equations/001-diff-eq-1/S",
+    "git_mode": "100755",
+    "allowed_change": {
+      "old_url_bytes": "../activlab/activlab.html",
+      "new_url_bytes": "http://web.mit.edu/2.003/www/activlab/activlab.html",
+      "count": 1
+    },
+    "expected_final_sha256": "678d8a6230b0fc923d2f5d24f3bdd2003ac245deefe4784ec1a445b739d4d391"
+  },
+  {
+    "path": "Problems/10-Differential-Equations/002-diff-eq-2/diff-eq-2.tex",
+    "sha256": "00986cc396cea6e511294f73a1f5096c10d3fa393bcc56e296bb55a3241896ce",
+    "scope": "Problems/10-Differential-Equations/002-diff-eq-2/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "00986cc396cea6e511294f73a1f5096c10d3fa393bcc56e296bb55a3241896ce",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/10-Differential-Equations/002-diff-eq-2/diff-eq-2-solution.tex",
+    "sha256": "fd669f3875fc3416cd0b9d5c54c019035a5ab684a979d7a19baeeea9b0e6869a",
+    "scope": "Problems/10-Differential-Equations/002-diff-eq-2/S",
+    "git_mode": "100755",
+    "allowed_change": {
+      "old_url_bytes": "../ActivLab/activlab.html",
+      "new_url_bytes": "http://web.mit.edu/2.003/www/ActivLab/activlab.html",
+      "count": 1
+    },
+    "expected_final_sha256": "82a54f2e51923a96e210c3ee2ef84f146bce5298c04d44845f2a87f193e70212"
+  },
+  {
+    "path": "Problems/10-Differential-Equations/003-diff-eq-3/diff-eq-3.tex",
+    "sha256": "b5bf8fb461feb27c07ce8d76c3a8e6943696a77f8f7338d3e35ca65e4bed0347",
+    "scope": "Problems/10-Differential-Equations/003-diff-eq-3/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "b5bf8fb461feb27c07ce8d76c3a8e6943696a77f8f7338d3e35ca65e4bed0347",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/10-Differential-Equations/003-diff-eq-3/diff-eq-3-solution.tex",
+    "sha256": "1f0ebaf683ced613c8150be13e216149a15534cf100c3f5b8226d89d67370de2",
+    "scope": "Problems/10-Differential-Equations/003-diff-eq-3/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "1f0ebaf683ced613c8150be13e216149a15534cf100c3f5b8226d89d67370de2",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/10-Differential-Equations/004-euler-theorem-1/euler-theorem-1.tex",
+    "sha256": "d13e80f29d372a31cab89f69ab7594371109646f6a67ca137f62eb6215773eb1",
+    "scope": "Problems/10-Differential-Equations/004-euler-theorem-1/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "d13e80f29d372a31cab89f69ab7594371109646f6a67ca137f62eb6215773eb1",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/10-Differential-Equations/004-euler-theorem-1/euler-theorem-1-solution.tex",
+    "sha256": "ec8b5fb7aea0fb9c7c75bad544efee9ed9131527d0193486c7f3f3ca2feea9a1",
+    "scope": "Problems/10-Differential-Equations/004-euler-theorem-1/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "ec8b5fb7aea0fb9c7c75bad544efee9ed9131527d0193486c7f3f3ca2feea9a1",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/10-Differential-Equations/005-euler-theorem-2/euler-theorem-2.tex",
+    "sha256": "dd23715f94761e6a0a72e9706fe2f8f26e1d54904c0e2a0f8bde829e9486c6d6",
+    "scope": "Problems/10-Differential-Equations/005-euler-theorem-2/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "dd23715f94761e6a0a72e9706fe2f8f26e1d54904c0e2a0f8bde829e9486c6d6",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/10-Differential-Equations/005-euler-theorem-2/euler-theorem-2-solution.tex",
+    "sha256": "3d0c4b8f40a9c86512eac9322c3f00e0812672c212a4bba2a7c68a93a3a9882a",
+    "scope": "Problems/10-Differential-Equations/005-euler-theorem-2/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "3d0c4b8f40a9c86512eac9322c3f00e0812672c212a4bba2a7c68a93a3a9882a",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/10-Differential-Equations/006-Force-Step/Force-Step.tex",
+    "sha256": "3632d7545d94d25806fbf7e4c583463b119e6013bcd5fb538ad2b991b4e03eee",
+    "scope": "Problems/10-Differential-Equations/006-Force-Step/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "3632d7545d94d25806fbf7e4c583463b119e6013bcd5fb538ad2b991b4e03eee",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/10-Differential-Equations/006-Force-Step/Force-Step-solution.tex",
+    "sha256": "a3d0da7bf8d625ac84c96d93a6d4c5e175b71ec9e74e157bde69e1e58c0fe0cb",
+    "scope": "Problems/10-Differential-Equations/006-Force-Step/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "a3d0da7bf8d625ac84c96d93a6d4c5e175b71ec9e74e157bde69e1e58c0fe0cb",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/10-Differential-Equations/007-Input-Output/Input-Output.tex",
+    "sha256": "48aae9cf0ac22bea6f67ab32514e422d1eb6761abf206d9c0996d8a926f1fbe6",
+    "scope": "Problems/10-Differential-Equations/007-Input-Output/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "48aae9cf0ac22bea6f67ab32514e422d1eb6761abf206d9c0996d8a926f1fbe6",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/10-Differential-Equations/008-zir/zir.tex",
+    "sha256": "42f856bf0ca4a1f69018b7b2f1d1937e7e9cacfdbf23e5c2934cedeecb5b1893",
+    "scope": "Problems/10-Differential-Equations/008-zir/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "42f856bf0ca4a1f69018b7b2f1d1937e7e9cacfdbf23e5c2934cedeecb5b1893",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/10-Differential-Equations/008-zir/zir-solution.tex",
+    "sha256": "ea77539c6a0f321202c730c0899dfbf27154e44d04636f7fd750a7b27ffbbbbd",
+    "scope": "Problems/10-Differential-Equations/008-zir/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "ea77539c6a0f321202c730c0899dfbf27154e44d04636f7fd750a7b27ffbbbbd",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/10-Differential-Equations/009-zsr1/zsr1.tex",
+    "sha256": "e3638f8b82ae79a30a6f8d5886491cc9ed1676eaf6e97883244ae51294eec5c4",
+    "scope": "Problems/10-Differential-Equations/009-zsr1/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "e3638f8b82ae79a30a6f8d5886491cc9ed1676eaf6e97883244ae51294eec5c4",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/10-Differential-Equations/009-zsr1/zsr1-solution.tex",
+    "sha256": "6d7265a8ab55b7afa6d0de01674914ad3cfb6585882a5b0deac79144e964568a",
+    "scope": "Problems/10-Differential-Equations/009-zsr1/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "6d7265a8ab55b7afa6d0de01674914ad3cfb6585882a5b0deac79144e964568a",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/10-Differential-Equations/010-zsr-2/zsr-2.tex",
+    "sha256": "460a1d31f6b42b2486afdff0a4167f83eb3b71db4d2d00a0184b34979d3d929c",
+    "scope": "Problems/10-Differential-Equations/010-zsr-2/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "460a1d31f6b42b2486afdff0a4167f83eb3b71db4d2d00a0184b34979d3d929c",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/10-Differential-Equations/010-zsr-2/zsr-2-solution.tex",
+    "sha256": "317b68cdddb97046974ebeffd8011e7cc349ca404340398d00bd05915d9724fd",
+    "scope": "Problems/10-Differential-Equations/010-zsr-2/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "317b68cdddb97046974ebeffd8011e7cc349ca404340398d00bd05915d9724fd",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/10-Differential-Equations/011-Nonlinear-String-System/Nonlinear-String-System.tex",
+    "sha256": "7cd43d67fe9d29f3e6ee23f6d1e296780c72653216feec72777c796ef7a6b7bc",
+    "scope": "Problems/10-Differential-Equations/011-Nonlinear-String-System/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "7cd43d67fe9d29f3e6ee23f6d1e296780c72653216feec72777c796ef7a6b7bc",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/10-Differential-Equations/012-homogenous/homogenous.tex",
+    "sha256": "1c55f3d412cd2cf3a5803ee81104678d44ed7c7b9cf922ecb6c99bfe019c9c90",
+    "scope": "Problems/10-Differential-Equations/012-homogenous/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "1c55f3d412cd2cf3a5803ee81104678d44ed7c7b9cf922ecb6c99bfe019c9c90",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/10-Differential-Equations/012-homogenous/homogenous-solution.tex",
+    "sha256": "f5e5f628733f95783ca5711bd063b019189854c0bd2677afc051e170bfc89f3d",
+    "scope": "Problems/10-Differential-Equations/012-homogenous/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "f5e5f628733f95783ca5711bd063b019189854c0bd2677afc051e170bfc89f3d",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/11-Frequency-Response/001-Circuit-Bode-Plots/Circuit-Bode-Plots.tex",
+    "sha256": "568dd43eb9a0ec770b85e17f99404280bceb40443f4260d8499ee4304f21f261",
+    "scope": "Problems/11-Frequency-Response/001-Circuit-Bode-Plots/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "568dd43eb9a0ec770b85e17f99404280bceb40443f4260d8499ee4304f21f261",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/11-Frequency-Response/002-Sketch-Bode-Plots/Sketch-Bode-Plots.tex",
+    "sha256": "a63295988710414eed84079e3109f61e67c41b61f327d7d4212775454d802bd8",
+    "scope": "Problems/11-Frequency-Response/002-Sketch-Bode-Plots/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "a63295988710414eed84079e3109f61e67c41b61f327d7d4212775454d802bd8",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/11-Frequency-Response/002-Sketch-Bode-Plots/Sketch-Bode-Plots-solution.tex",
+    "sha256": "a1d93427d22a505fb2e9047eeca1fd45becf43f403fc19ed4586418c5db361f8",
+    "scope": "Problems/11-Frequency-Response/002-Sketch-Bode-Plots/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "a1d93427d22a505fb2e9047eeca1fd45becf43f403fc19ed4586418c5db361f8",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/11-Frequency-Response/003-LC-Frequency-Response/LC-Frequency-Response.tex",
+    "sha256": "2786c0f604440a4851def3e5a41caf55ff4a9ad81a2daabe1e963c0ea493d5cf",
+    "scope": "Problems/11-Frequency-Response/003-LC-Frequency-Response/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "2786c0f604440a4851def3e5a41caf55ff4a9ad81a2daabe1e963c0ea493d5cf",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/11-Frequency-Response/003-LC-Frequency-Response/LC-Frequency-Response-Solution.tex",
+    "sha256": "0c4391a05d0617c5384fed050377e8587d1ca3027666e6f6899e34b553ac7a60",
+    "scope": "Problems/11-Frequency-Response/003-LC-Frequency-Response/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "0c4391a05d0617c5384fed050377e8587d1ca3027666e6f6899e34b553ac7a60",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/11-Frequency-Response/004-LRC-Frequency-Response/LRC-Frequency-Response.tex",
+    "sha256": "75fd074c97cb068ae9f598f34f894bef31907cf72fc43d755a94c1a9845fb3b9",
+    "scope": "Problems/11-Frequency-Response/004-LRC-Frequency-Response/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "75fd074c97cb068ae9f598f34f894bef31907cf72fc43d755a94c1a9845fb3b9",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/11-Frequency-Response/004-LRC-Frequency-Response/LRC-Frequency-Response-Solution.tex",
+    "sha256": "bda6ef28e126a0d2030f3cc19cce7c45e27a263fe2790fee6c8793f50780d551",
+    "scope": "Problems/11-Frequency-Response/004-LRC-Frequency-Response/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "bda6ef28e126a0d2030f3cc19cce7c45e27a263fe2790fee6c8793f50780d551",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/11-Frequency-Response/005-Pole-Zero-Plots/Pole-Zero-Plots.tex",
+    "sha256": "7cee6a56c4b84fa4e77cafbe013e8f04f349d5e18d470958ac898c048e860c7a",
+    "scope": "Problems/11-Frequency-Response/005-Pole-Zero-Plots/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "7cee6a56c4b84fa4e77cafbe013e8f04f349d5e18d470958ac898c048e860c7a",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/001-First-Order-Zeros/First-Order-Zeros.tex",
+    "sha256": "b68f64b199ee9bad39223d5c23b6c3b0e8f6332b1e459af97ffc98eb14e06720",
+    "scope": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/001-First-Order-Zeros/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "b68f64b199ee9bad39223d5c23b6c3b0e8f6332b1e459af97ffc98eb14e06720",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/001-First-Order-Zeros/First-Order-Zeros-solution.tex",
+    "sha256": "c142c3f93fe26db68af1684d7c98c2ab173453c54f8f81c407099f3413ec8a34",
+    "scope": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/001-First-Order-Zeros/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "c142c3f93fe26db68af1684d7c98c2ab173453c54f8f81c407099f3413ec8a34",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/002-Laplace/Laplace.tex",
+    "sha256": "bfa434d36c90ab0b97b9f3484e4e97aca58eecaed2add175175d6969b2c81a24",
+    "scope": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/002-Laplace/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "bfa434d36c90ab0b97b9f3484e4e97aca58eecaed2add175175d6969b2c81a24",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/002-Laplace/Laplace-solution.tex",
+    "sha256": "2c4ba0594f21bbfc8951f3e712b7942707c5be6e047c22bd7eb293938bfc8cd3",
+    "scope": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/002-Laplace/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "2c4ba0594f21bbfc8951f3e712b7942707c5be6e047c22bd7eb293938bfc8cd3",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/003-Step-Zero/Step-Zero.tex",
+    "sha256": "c65f1f7bf952a1c3e61c37416f48407d769fc7f65ee58500f1084065a5e5e197",
+    "scope": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/003-Step-Zero/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "c65f1f7bf952a1c3e61c37416f48407d769fc7f65ee58500f1084065a5e5e197",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/003-Step-Zero/Step-Zero-Solution.tex",
+    "sha256": "044a88bdbd68f9025ff1bec4065092430e4b445745d01ebff66c0cc88eec57eb",
+    "scope": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/003-Step-Zero/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "044a88bdbd68f9025ff1bec4065092430e4b445745d01ebff66c0cc88eec57eb",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/004-laplace-to-time/laplace-to-time.tex",
+    "sha256": "3236d91214aa98b9b14842ad56ddc231edd0216c9fff614c4c38a7840ca5c0ce",
+    "scope": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/004-laplace-to-time/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "3236d91214aa98b9b14842ad56ddc231edd0216c9fff614c4c38a7840ca5c0ce",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/004-laplace-to-time/laplace-to-time-solution.tex",
+    "sha256": "8decc54d53753cc13841585a9ce63a19613e05688d805f9bf165d01707b7219c",
+    "scope": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/004-laplace-to-time/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "8decc54d53753cc13841585a9ce63a19613e05688d805f9bf165d01707b7219c",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/005-time-to-laplace/time-to-laplace.tex",
+    "sha256": "73c406316820686b46aff981b307d6eef2f7c69a6213eabb6ed0458f8ee75c36",
+    "scope": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/005-time-to-laplace/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "73c406316820686b46aff981b307d6eef2f7c69a6213eabb6ed0458f8ee75c36",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/005-time-to-laplace/time-to-laplace-solution.tex",
+    "sha256": "ece69b6da896b4fc2dfb38f4307db7ede5ca4caeab1be362c9b2ae83a8eddeda",
+    "scope": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/005-time-to-laplace/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "ece69b6da896b4fc2dfb38f4307db7ede5ca4caeab1be362c9b2ae83a8eddeda",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/006-laplace-transform/laplace-transform.tex",
+    "sha256": "cc22c1395ea80b77303b59e5f1144e77c9292b4a1fc64c042e23416ad7c71cfe",
+    "scope": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/006-laplace-transform/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "cc22c1395ea80b77303b59e5f1144e77c9292b4a1fc64c042e23416ad7c71cfe",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/006-laplace-transform/laplace-transform-solution.tex",
+    "sha256": "96ca341a6c362413baffa2fe8ea398e907b2f96de3b6a91fc7dcec52cbc015dd",
+    "scope": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/006-laplace-transform/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "96ca341a6c362413baffa2fe8ea398e907b2f96de3b6a91fc7dcec52cbc015dd",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/007-signal-in-time-and-frequency-domain/signal-in-time-and-frequency-domain.tex",
+    "sha256": "bdfed645af5815d4390ff696708e750619bd1ed02767db9b583bbae52d086c43",
+    "scope": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/007-signal-in-time-and-frequency-domain/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "bdfed645af5815d4390ff696708e750619bd1ed02767db9b583bbae52d086c43",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/007-signal-in-time-and-frequency-domain/signal-in-time-and-frequency-domain-solution.tex",
+    "sha256": "7b41d758a5b5ea331047371a211f547ef4f60d7e783bb46ffd32b99b66ee8146",
+    "scope": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/007-signal-in-time-and-frequency-domain/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "7b41d758a5b5ea331047371a211f547ef4f60d7e783bb46ffd32b99b66ee8146",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/008-transfer-function-and-time-constants/transfer-function-and-time-constants.tex",
+    "sha256": "c9fc86da44dc4660446119c0ebb3b450736e311d8444caa6a148f9cabda1d44a",
+    "scope": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/008-transfer-function-and-time-constants/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "c9fc86da44dc4660446119c0ebb3b450736e311d8444caa6a148f9cabda1d44a",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/008-transfer-function-and-time-constants/transfer-function-and-time-constants-solution.tex",
+    "sha256": "4a45fffe96a37a60c2297f2adfa0a40ed96a81e92b30797c58deb52a873c90c8",
+    "scope": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/008-transfer-function-and-time-constants/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "4a45fffe96a37a60c2297f2adfa0a40ed96a81e92b30797c58deb52a873c90c8",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/009-Fourier-Series-Inputs/Fourier-Series-Inputs.tex",
+    "sha256": "55b6072f2ff1ae84a59813eb3495777a021fd660bf6261016391388d280e1c60",
+    "scope": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/009-Fourier-Series-Inputs/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "55b6072f2ff1ae84a59813eb3495777a021fd660bf6261016391388d280e1c60",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/009-Fourier-Series-Inputs/Fourier-Series-Inputs-solution.tex",
+    "sha256": "d68b933ef560dcec4610974593c3c76c91375b399e8cb0b8ee58d45061d9bebb",
+    "scope": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/009-Fourier-Series-Inputs/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "d68b933ef560dcec4610974593c3c76c91375b399e8cb0b8ee58d45061d9bebb",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/010-spring-mass-system/spring-mass-system.tex",
+    "sha256": "78fe1d2e92783e330f957f294beb892b2f3cd3886cd896d29b8e20160ee94246",
+    "scope": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/010-spring-mass-system/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "78fe1d2e92783e330f957f294beb892b2f3cd3886cd896d29b8e20160ee94246",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/010-spring-mass-system/spring-mass-system-solution.tex",
+    "sha256": "66f0d211adee745c009b55a2bb06c220bb5f637875f02208ba3c863b956ba07b",
+    "scope": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/010-spring-mass-system/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "66f0d211adee745c009b55a2bb06c220bb5f637875f02208ba3c863b956ba07b",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/011-Transfer-Function/Transfer-Function.tex",
+    "sha256": "b7bcd5697f250f72264d90945e4510700b742c933cd42d9ec4e9f30674052ec6",
+    "scope": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/011-Transfer-Function/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "b7bcd5697f250f72264d90945e4510700b742c933cd42d9ec4e9f30674052ec6",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/011-Transfer-Function/Transfer-Function-Solution.tex",
+    "sha256": "35446ab318ba7ddbae6202bc6ab214fcbadb00a40a6ff4cf1f561a8240bba01f",
+    "scope": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/011-Transfer-Function/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "35446ab318ba7ddbae6202bc6ab214fcbadb00a40a6ff4cf1f561a8240bba01f",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/13-Controls/001-Rooftop-Antenna/Rooftop-Antenna.tex",
+    "sha256": "b1bc9dce03f204279191a02bee6fcabbe5827c24b5a87911dd22cdd174718328",
+    "scope": "Problems/13-Controls/001-Rooftop-Antenna/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "b1bc9dce03f204279191a02bee6fcabbe5827c24b5a87911dd22cdd174718328",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/13-Controls/001-Rooftop-Antenna/rooftop-antenna-solution.tex",
+    "sha256": "4b196e70e1b9962dbdf593e8bebe47c3583fd9858eea73f6206b0e13d4f186b4",
+    "scope": "Problems/13-Controls/001-Rooftop-Antenna/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "4b196e70e1b9962dbdf593e8bebe47c3583fd9858eea73f6206b0e13d4f186b4",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/13-Controls/002-Lead-Controller/Lead-Controller.tex",
+    "sha256": "efaf4c164e75124d895308cb35216ad6177fb8aa20c39afdb246f5ae028d82f0",
+    "scope": "Problems/13-Controls/002-Lead-Controller/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "efaf4c164e75124d895308cb35216ad6177fb8aa20c39afdb246f5ae028d82f0",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/13-Controls/003-Third-Order/Third-Order.tex",
+    "sha256": "1bab605000517b5a96f4582e28db9dbf0bd8c7dfaf3bee9c130927d363e070a2",
+    "scope": "Problems/13-Controls/003-Third-Order/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "1bab605000517b5a96f4582e28db9dbf0bd8c7dfaf3bee9c130927d363e070a2",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/13-Controls/003-Third-Order/Third-Order-Solution.tex",
+    "sha256": "3363be9d560500fbcfb4fae4a73217b28617d46517e0810e8e8146b1b9651ec2",
+    "scope": "Problems/13-Controls/003-Third-Order/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "3363be9d560500fbcfb4fae4a73217b28617d46517e0810e8e8146b1b9651ec2",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/13-Controls/004-Error-Constants/Error-Constants.tex",
+    "sha256": "2940a67f326ecab033f52807779791088ecc42afadd98ed0f8fc84c06bbceb19",
+    "scope": "Problems/13-Controls/004-Error-Constants/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "2940a67f326ecab033f52807779791088ecc42afadd98ed0f8fc84c06bbceb19",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/13-Controls/004-Error-Constants/Error-Constants-solution.tex",
+    "sha256": "fa5c02006bc39e79d09c120e0fcc508aa35b287b9d418618b7118a51a9674558",
+    "scope": "Problems/13-Controls/004-Error-Constants/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "fa5c02006bc39e79d09c120e0fcc508aa35b287b9d418618b7118a51a9674558",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/13-Controls/005-System-Type/System-Type.tex",
+    "sha256": "f356d8ee97782322ee0992fabfd10fd6e03eb41a8b48e1d573430293043f9770",
+    "scope": "Problems/13-Controls/005-System-Type/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "f356d8ee97782322ee0992fabfd10fd6e03eb41a8b48e1d573430293043f9770",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/13-Controls/005-System-Type/System-Type-solution.tex",
+    "sha256": "b5df8ebb19c18f93c24222f4feaf42b9a1049f47c2d36e839baae4449e7e5327",
+    "scope": "Problems/13-Controls/005-System-Type/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "b5df8ebb19c18f93c24222f4feaf42b9a1049f47c2d36e839baae4449e7e5327",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/13-Controls/006-Unity-Feedback/Unity-Feedback.tex",
+    "sha256": "9a19a1d52e36727098238b6fa78c29565780bbd845042f0b64ea01dcdf45d674",
+    "scope": "Problems/13-Controls/006-Unity-Feedback/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "9a19a1d52e36727098238b6fa78c29565780bbd845042f0b64ea01dcdf45d674",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/13-Controls/006-Unity-Feedback/Unity-Feedback-solution.tex",
+    "sha256": "f73eb55b58755f73d8091cf4d6ccc0a3bc005fae25ce0c3f64de632b5cbf78f3",
+    "scope": "Problems/13-Controls/006-Unity-Feedback/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "f73eb55b58755f73d8091cf4d6ccc0a3bc005fae25ce0c3f64de632b5cbf78f3",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/13-Controls/007-P-and-PI/P-and-PI.tex",
+    "sha256": "76289550aa4bb8c4c246343a3ae1da017fc7659a08353fb42e996ed259c15450",
+    "scope": "Problems/13-Controls/007-P-and-PI/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "76289550aa4bb8c4c246343a3ae1da017fc7659a08353fb42e996ed259c15450",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/14-Motors-and-Transformers/001-Locked-Load/Locked-Load.tex",
+    "sha256": "96aa6e64d07a5fab68e3afe89c2d481999388d80325935081fac40b04e391e41",
+    "scope": "Problems/14-Motors-and-Transformers/001-Locked-Load/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "96aa6e64d07a5fab68e3afe89c2d481999388d80325935081fac40b04e391e41",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/14-Motors-and-Transformers/001-Locked-Load/Locked-Load-Solution.tex",
+    "sha256": "704659973082ad47c26a1a2e4a4c6914900f53b5cb9f1a61aca011726cfd6fe0",
+    "scope": "Problems/14-Motors-and-Transformers/001-Locked-Load/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "704659973082ad47c26a1a2e4a4c6914900f53b5cb9f1a61aca011726cfd6fe0",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/14-Motors-and-Transformers/002-Motoring-with-a-Capacitor/Motoring-with-a-Capacitor.tex",
+    "sha256": "142fa4a59b7c1513aedd39af1fe61fbf2329cf158b6c5e75d3be5420264f33d1",
+    "scope": "Problems/14-Motors-and-Transformers/002-Motoring-with-a-Capacitor/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "142fa4a59b7c1513aedd39af1fe61fbf2329cf158b6c5e75d3be5420264f33d1",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/14-Motors-and-Transformers/002-Motoring-with-a-Capacitor/Motoring-with-a-Capacitor-solution.tex",
+    "sha256": "3bc1c794a06279676bf63502995d32f8e8d83b3996711d542c8d7d8f8dd29fc1",
+    "scope": "Problems/14-Motors-and-Transformers/002-Motoring-with-a-Capacitor/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "3bc1c794a06279676bf63502995d32f8e8d83b3996711d542c8d7d8f8dd29fc1",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/14-Motors-and-Transformers/003-Stage-Leadscrew/Stage-Leadscrew.tex",
+    "sha256": "a03c975e2d93452e60da2d310f30b7b828dfe9c3178f69cefc996c56054a18e2",
+    "scope": "Problems/14-Motors-and-Transformers/003-Stage-Leadscrew/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "a03c975e2d93452e60da2d310f30b7b828dfe9c3178f69cefc996c56054a18e2",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/14-Motors-and-Transformers/003-Stage-Leadscrew/Stage-Leadscrew-Solution.tex",
+    "sha256": "382dec2d2548a7f013262f4ef369873ca483e96dd0b7e75568d5da54a73a0bf1",
+    "scope": "Problems/14-Motors-and-Transformers/003-Stage-Leadscrew/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "382dec2d2548a7f013262f4ef369873ca483e96dd0b7e75568d5da54a73a0bf1",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/14-Motors-and-Transformers/004-mass-and-pulley/mass-and-pulley.tex",
+    "sha256": "83da08b69f78adf2408a0efe388de21e83d3102ada58d3f82e1da9851afa8059",
+    "scope": "Problems/14-Motors-and-Transformers/004-mass-and-pulley/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "83da08b69f78adf2408a0efe388de21e83d3102ada58d3f82e1da9851afa8059",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/14-Motors-and-Transformers/004-mass-and-pulley/mass-and-pulley-solution.tex",
+    "sha256": "d040890b2543304141e544b81fb770fed8957780e6d94092246f4316d7eea33d",
+    "scope": "Problems/14-Motors-and-Transformers/004-mass-and-pulley/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "d040890b2543304141e544b81fb770fed8957780e6d94092246f4316d7eea33d",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/14-Motors-and-Transformers/005-DC-Motors/DC-Motors.tex",
+    "sha256": "395996987495924a1656df826d192599995a291cee5c47c0b0c398b135d73542",
+    "scope": "Problems/14-Motors-and-Transformers/005-DC-Motors/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "395996987495924a1656df826d192599995a291cee5c47c0b0c398b135d73542",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/14-Motors-and-Transformers/005-DC-Motors/DC-Motors-Solution.tex",
+    "sha256": "31cd0d3317d25146fc63e1b158b69f4678ca026ed76b910a106e4abafcaf407c",
+    "scope": "Problems/14-Motors-and-Transformers/005-DC-Motors/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "31cd0d3317d25146fc63e1b158b69f4678ca026ed76b910a106e4abafcaf407c",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/14-Motors-and-Transformers/006-Gear-Train/Gear-Train.tex",
+    "sha256": "44ea661739a27598f1054202d307f194deb988322f8f5568e25824109c67cbe1",
+    "scope": "Problems/14-Motors-and-Transformers/006-Gear-Train/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "44ea661739a27598f1054202d307f194deb988322f8f5568e25824109c67cbe1",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/14-Motors-and-Transformers/006-Gear-Train/Gear-Train-Solution.tex",
+    "sha256": "05a81009e61cc95250a42be56076e17f208c97f222e284a8fb7aeb58ae3ee4b7",
+    "scope": "Problems/14-Motors-and-Transformers/006-Gear-Train/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "05a81009e61cc95250a42be56076e17f208c97f222e284a8fb7aeb58ae3ee4b7",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/14-Motors-and-Transformers/007-Non-Ideal-Transformer/Non-Ideal-Transformer.tex",
+    "sha256": "63ee6b2ccf1b196c95c5004e0f4bab46fcf8633e0f913ad2b341ed6ac484ffd0",
+    "scope": "Problems/14-Motors-and-Transformers/007-Non-Ideal-Transformer/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "63ee6b2ccf1b196c95c5004e0f4bab46fcf8633e0f913ad2b341ed6ac484ffd0",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/14-Motors-and-Transformers/007-Non-Ideal-Transformer/Non-Ideal-Transformer-Solution.tex",
+    "sha256": "b685e5c2e9260d2fa36cbeeaba59edea010385a5dfa7c4afeff00f75dba999f0",
+    "scope": "Problems/14-Motors-and-Transformers/007-Non-Ideal-Transformer/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "b685e5c2e9260d2fa36cbeeaba59edea010385a5dfa7c4afeff00f75dba999f0",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/14-Motors-and-Transformers/008-equivalent-mass-and-inertia2/equivalent-mass-and-inertia2.tex",
+    "sha256": "3942a661f5d7a85e49fd2cec206c9b8ab1c072a556cff5f7de4274a0131fae50",
+    "scope": "Problems/14-Motors-and-Transformers/008-equivalent-mass-and-inertia2/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "3942a661f5d7a85e49fd2cec206c9b8ab1c072a556cff5f7de4274a0131fae50",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/14-Motors-and-Transformers/008-equivalent-mass-and-inertia2/equivalent-mass-and-inertia2-solution.tex",
+    "sha256": "c5890269ff5b7685dfa5c675b7888be5dc52bd6e73580112410150586f6023a5",
+    "scope": "Problems/14-Motors-and-Transformers/008-equivalent-mass-and-inertia2/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "c5890269ff5b7685dfa5c675b7888be5dc52bd6e73580112410150586f6023a5",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/14-Motors-and-Transformers/009-inertiagear/inertiagear.tex",
+    "sha256": "31d5ab604db254af35b4cb91f7b8d7ba2887fa109ec66a83b6fd20fa8d7e77ad",
+    "scope": "Problems/14-Motors-and-Transformers/009-inertiagear/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "31d5ab604db254af35b4cb91f7b8d7ba2887fa109ec66a83b6fd20fa8d7e77ad",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/14-Motors-and-Transformers/010-motordrivenload/motordrivenload.tex",
+    "sha256": "5670fa27a59cf8ea72cf359946eb4e0c7988baeff85a8fa474e685bc4cc59a2c",
+    "scope": "Problems/14-Motors-and-Transformers/010-motordrivenload/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "5670fa27a59cf8ea72cf359946eb4e0c7988baeff85a8fa474e685bc4cc59a2c",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/15-MATLAB-and-Simulink/001-Spirograph/Spirograph.tex",
+    "sha256": "972a6265e39f15bca42ab645a31247f0f1a594b95fe76217cd5e6964d9691d22",
+    "scope": "Problems/15-MATLAB-and-Simulink/001-Spirograph/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "972a6265e39f15bca42ab645a31247f0f1a594b95fe76217cd5e6964d9691d22",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/15-MATLAB-and-Simulink/001-Spirograph/Spirograph-solution.tex",
+    "sha256": "9bec0bcc12565b2aa9a61cb8aa0122aa12542b14e3639792e1f1821e66d1ab5e",
+    "scope": "Problems/15-MATLAB-and-Simulink/001-Spirograph/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "9bec0bcc12565b2aa9a61cb8aa0122aa12542b14e3639792e1f1821e66d1ab5e",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/15-MATLAB-and-Simulink/002-Matlab-Plotting/Matlab-Plotting.tex",
+    "sha256": "81c80dde56e372e63f8a2285c7c0950177130d962733270544ba86b8005df41c",
+    "scope": "Problems/15-MATLAB-and-Simulink/002-Matlab-Plotting/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "81c80dde56e372e63f8a2285c7c0950177130d962733270544ba86b8005df41c",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/15-MATLAB-and-Simulink/002-Matlab-Plotting/Matlab-Plotting-solution.tex",
+    "sha256": "38ef12cb44b5f0f865bb121e2021c368a3d3cf49f53096f420e4cbec4a3fa9ee",
+    "scope": "Problems/15-MATLAB-and-Simulink/002-Matlab-Plotting/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "38ef12cb44b5f0f865bb121e2021c368a3d3cf49f53096f420e4cbec4a3fa9ee",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/15-MATLAB-and-Simulink/003-Simulink-Introduction/Simulink-Introduction.tex",
+    "sha256": "ba75121ac828c232435045d7940ed18b395b9e1873ade992b27ca097e1309487",
+    "scope": "Problems/15-MATLAB-and-Simulink/003-Simulink-Introduction/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "ba75121ac828c232435045d7940ed18b395b9e1873ade992b27ca097e1309487",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/15-MATLAB-and-Simulink/004-Wackygraph/Wackygraph.tex",
+    "sha256": "1f7cee271fdc9538c0c07395a0f12048a44dc3fc2f03e192be1024cc7ef900f5",
+    "scope": "Problems/15-MATLAB-and-Simulink/004-Wackygraph/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "1f7cee271fdc9538c0c07395a0f12048a44dc3fc2f03e192be1024cc7ef900f5",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/15-MATLAB-and-Simulink/004-Wackygraph/Wackygraph-solution.tex",
+    "sha256": "9564ae81b083d87425d273682b0c6fca195a3e5682f88978f3100756f171a484",
+    "scope": "Problems/15-MATLAB-and-Simulink/004-Wackygraph/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "9564ae81b083d87425d273682b0c6fca195a3e5682f88978f3100756f171a484",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/16-Case-Studies/001-CD-Player-1/CD-Player-1.tex",
+    "sha256": "34918eb4d733d4eb1b2e73439996b751cb5356f75de094491e198e5639fc884a",
+    "scope": "Problems/16-Case-Studies/001-CD-Player-1/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "34918eb4d733d4eb1b2e73439996b751cb5356f75de094491e198e5639fc884a",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/16-Case-Studies/001-CD-Player-1/CD-Player-1-Solution.tex",
+    "sha256": "98ae9cc130d7962ac6609c5d7a7b617345c1cca171f43af9f6c109a5b2947385",
+    "scope": "Problems/16-Case-Studies/001-CD-Player-1/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "98ae9cc130d7962ac6609c5d7a7b617345c1cca171f43af9f6c109a5b2947385",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/16-Case-Studies/002-CD-Player-2/CD-Player-2.tex",
+    "sha256": "09781a908583b8f1a9324876b714e172b51a2c334020a816f742e370cb28c881",
+    "scope": "Problems/16-Case-Studies/002-CD-Player-2/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "09781a908583b8f1a9324876b714e172b51a2c334020a816f742e370cb28c881",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/16-Case-Studies/002-CD-Player-2/CD-Player-2-Solution.tex",
+    "sha256": "bc91e93860cedb4de1ebb71b2322acb7d80b848590ce9f574700648e573f4da6",
+    "scope": "Problems/16-Case-Studies/002-CD-Player-2/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "bc91e93860cedb4de1ebb71b2322acb7d80b848590ce9f574700648e573f4da6",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/16-Case-Studies/003-CD-Player-3/CD-Player-3.tex",
+    "sha256": "71a43afbdf0e755481c40dacedbba68c3c4c91b03d080cd9edeb743da2346550",
+    "scope": "Problems/16-Case-Studies/003-CD-Player-3/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "71a43afbdf0e755481c40dacedbba68c3c4c91b03d080cd9edeb743da2346550",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/16-Case-Studies/003-CD-Player-3/CD-Player-3-Solution.tex",
+    "sha256": "fb8cf2bef8bf39ba1981caa26d6d5d837a6ecdc0d0d4744b3607791665930f1f",
+    "scope": "Problems/16-Case-Studies/003-CD-Player-3/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "fb8cf2bef8bf39ba1981caa26d6d5d837a6ecdc0d0d4744b3607791665930f1f",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/16-Case-Studies/004-Pinewood-Derby-1/Pinewood-Derby-1.tex",
+    "sha256": "20f87cd290514c82bb183d4322756bd1694b69a7251374d88263218eb4c5581f",
+    "scope": "Problems/16-Case-Studies/004-Pinewood-Derby-1/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "20f87cd290514c82bb183d4322756bd1694b69a7251374d88263218eb4c5581f",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/16-Case-Studies/004-Pinewood-Derby-1/Pinewood-Derby-1-Solution.tex",
+    "sha256": "7d21b174a53ef0c4b9f038fd0e444dfb1937cbf4e268d917417fbd149a88447f",
+    "scope": "Problems/16-Case-Studies/004-Pinewood-Derby-1/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "7d21b174a53ef0c4b9f038fd0e444dfb1937cbf4e268d917417fbd149a88447f",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/16-Case-Studies/005-Pinewood-Derby-2/Pinewood-Derby-2.tex",
+    "sha256": "e3b7ee3e404b727619b8d828fa5ea07645ccee59556f8215032cbba836ef9f7d",
+    "scope": "Problems/16-Case-Studies/005-Pinewood-Derby-2/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "e3b7ee3e404b727619b8d828fa5ea07645ccee59556f8215032cbba836ef9f7d",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/16-Case-Studies/005-Pinewood-Derby-2/Pinewood-Derby-2-Solution.tex",
+    "sha256": "f9b05442cd1bd93d0823e4d374fbe9e23f0e3618b5ba5a28dacea1d44c01a88d",
+    "scope": "Problems/16-Case-Studies/005-Pinewood-Derby-2/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "f9b05442cd1bd93d0823e4d374fbe9e23f0e3618b5ba5a28dacea1d44c01a88d",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/16-Case-Studies/006-Pinewood-Derby-3/Pinewood-Derby-3.tex",
+    "sha256": "0313354d90af36482cd7d6225722f398c75141946acc62d661aaae0eb0423fe1",
+    "scope": "Problems/16-Case-Studies/006-Pinewood-Derby-3/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "0313354d90af36482cd7d6225722f398c75141946acc62d661aaae0eb0423fe1",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/16-Case-Studies/006-Pinewood-Derby-3/Pinewood-Derby-3-Solution.tex",
+    "sha256": "af14540a13779b92c7c7c479defa735738cafe2fb7d966b845aa8748e5530f39",
+    "scope": "Problems/16-Case-Studies/006-Pinewood-Derby-3/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "af14540a13779b92c7c7c479defa735738cafe2fb7d966b845aa8748e5530f39",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/16-Case-Studies/007-Pinewood-Derby-4/Pinewood-Derby-4.tex",
+    "sha256": "132e6c1b2cf6157264b772e77b4ee551a5e4a07b5404d19b7d4ee9434c40c6f7",
+    "scope": "Problems/16-Case-Studies/007-Pinewood-Derby-4/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "132e6c1b2cf6157264b772e77b4ee551a5e4a07b5404d19b7d4ee9434c40c6f7",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/16-Case-Studies/007-Pinewood-Derby-4/Pinewood-Derby-4-Solution.tex",
+    "sha256": "ab89763d6a0487fe24f69354e4d5bc6c2794995443e3c5c16b30e0316016a2b5",
+    "scope": "Problems/16-Case-Studies/007-Pinewood-Derby-4/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "ab89763d6a0487fe24f69354e4d5bc6c2794995443e3c5c16b30e0316016a2b5",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/16-Case-Studies/008-Pinewood-Derby-5/Pinewood-Derby-5.tex",
+    "sha256": "ab7a7e7b71a6f55c64fd70e4ed21bd5084125ce5efb3df19b2c92b924dd9ec75",
+    "scope": "Problems/16-Case-Studies/008-Pinewood-Derby-5/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "ab7a7e7b71a6f55c64fd70e4ed21bd5084125ce5efb3df19b2c92b924dd9ec75",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/16-Case-Studies/008-Pinewood-Derby-5/Pinewood-Derby-5-Solution.tex",
+    "sha256": "92e792de9efcbbab3b91a5f2c1df603586ef30b64b2373bf0ba555d3cfdbea87",
+    "scope": "Problems/16-Case-Studies/008-Pinewood-Derby-5/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "92e792de9efcbbab3b91a5f2c1df603586ef30b64b2373bf0ba555d3cfdbea87",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/16-Case-Studies/009-Engine-Block-Vibration-1/Engine-Block-Vibration-1.tex",
+    "sha256": "66e52b363c967005a42e88a80111fc4dde67b479bd60a1eaeb4a063f0feb77d0",
+    "scope": "Problems/16-Case-Studies/009-Engine-Block-Vibration-1/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "66e52b363c967005a42e88a80111fc4dde67b479bd60a1eaeb4a063f0feb77d0",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/16-Case-Studies/009-Engine-Block-Vibration-1/Engine-Block-Vibration-1-Solution.tex",
+    "sha256": "98f70347fc2e2ac2a0266e63189fdedfd78fcdc565332aa59620338f69c07c9f",
+    "scope": "Problems/16-Case-Studies/009-Engine-Block-Vibration-1/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "98f70347fc2e2ac2a0266e63189fdedfd78fcdc565332aa59620338f69c07c9f",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/16-Case-Studies/010-Engine-Block-Vibration-2/Engine-Block-Vibration-2.tex",
+    "sha256": "333d4a42edbcfbbffa24f390e3bcc4d152360fd45a2735f7e3b6dde415707202",
+    "scope": "Problems/16-Case-Studies/010-Engine-Block-Vibration-2/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "333d4a42edbcfbbffa24f390e3bcc4d152360fd45a2735f7e3b6dde415707202",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/16-Case-Studies/010-Engine-Block-Vibration-2/Engine-Block-Vibration-2-Solution.tex",
+    "sha256": "f9f1b0f05055f5bbd4ab2f1bdadf1c851f5066897f447770e7e23d9d7df66d23",
+    "scope": "Problems/16-Case-Studies/010-Engine-Block-Vibration-2/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "f9f1b0f05055f5bbd4ab2f1bdadf1c851f5066897f447770e7e23d9d7df66d23",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/16-Case-Studies/011-Engine-Block-Vibration-3/Engine-Block-Vibration-3.tex",
+    "sha256": "0d15413cecbff6395c8f8840cb5d8995dc59bcbba2ac3af50bf91a9d162fa0da",
+    "scope": "Problems/16-Case-Studies/011-Engine-Block-Vibration-3/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "0d15413cecbff6395c8f8840cb5d8995dc59bcbba2ac3af50bf91a9d162fa0da",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/16-Case-Studies/011-Engine-Block-Vibration-3/Engine-Block-Vibration-3-Solution.tex",
+    "sha256": "d7b316e74ca477fa8780fe1d746961b4d239cdf9070bbd84077219770e670bb6",
+    "scope": "Problems/16-Case-Studies/011-Engine-Block-Vibration-3/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "d7b316e74ca477fa8780fe1d746961b4d239cdf9070bbd84077219770e670bb6",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/16-Case-Studies/012-Plate-On-Springs-1/Plate-On-Springs-1.tex",
+    "sha256": "bd75f9de142af866acc129475d154d372afbf0b20a61502017b3544610707880",
+    "scope": "Problems/16-Case-Studies/012-Plate-On-Springs-1/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "bd75f9de142af866acc129475d154d372afbf0b20a61502017b3544610707880",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/16-Case-Studies/012-Plate-On-Springs-1/Plate-On-Springs-1-Solution.tex",
+    "sha256": "5441b8a138c41f247b245f126ec0c2749aa0abc562d4e7cd7c9da51f9f8704d7",
+    "scope": "Problems/16-Case-Studies/012-Plate-On-Springs-1/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "5441b8a138c41f247b245f126ec0c2749aa0abc562d4e7cd7c9da51f9f8704d7",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/16-Case-Studies/013-Plate-On-Springs-2/Plate-On-Springs-2.tex",
+    "sha256": "524f6d500a157519d031d36b17eead428db982ca211fa6a8cdcf80f6b63d0921",
+    "scope": "Problems/16-Case-Studies/013-Plate-On-Springs-2/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "524f6d500a157519d031d36b17eead428db982ca211fa6a8cdcf80f6b63d0921",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/16-Case-Studies/013-Plate-On-Springs-2/Plate-On-Springs-2-Solution.tex",
+    "sha256": "0837127dd13feb62f65f1f09234ac44f1458c8a9fcacd6933cec2464783aeeda",
+    "scope": "Problems/16-Case-Studies/013-Plate-On-Springs-2/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "0837127dd13feb62f65f1f09234ac44f1458c8a9fcacd6933cec2464783aeeda",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/16-Case-Studies/014-Mousetrap-1/Mousetrap-1.tex",
+    "sha256": "363d8e7ea7a6f374275d14f522f3d84252f1a908a0ec97df6bd340c3499ffaea",
+    "scope": "Problems/16-Case-Studies/014-Mousetrap-1/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "363d8e7ea7a6f374275d14f522f3d84252f1a908a0ec97df6bd340c3499ffaea",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/16-Case-Studies/015-Mousetrap-2/Mousetrap-2.tex",
+    "sha256": "7090d9e974e3e2d1f0f16f99b0aca3eda1f574fdcb0cc359977d4a2b12425aa2",
+    "scope": "Problems/16-Case-Studies/015-Mousetrap-2/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "7090d9e974e3e2d1f0f16f99b0aca3eda1f574fdcb0cc359977d4a2b12425aa2",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/16-Case-Studies/016-Mousetrap-3/Mousetrap-3.tex",
+    "sha256": "eca34c93aa0f91e868f3202adb73ac69044499040f202c9cec6e3b917b34d9e8",
+    "scope": "Problems/16-Case-Studies/016-Mousetrap-3/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "eca34c93aa0f91e868f3202adb73ac69044499040f202c9cec6e3b917b34d9e8",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/16-Case-Studies/017-Mousetrap-4/Mousetrap-4.tex",
+    "sha256": "74807dc464ebec0ed54f83cd3c713641e90841a2009aa08de3d52d7f095f10eb",
+    "scope": "Problems/16-Case-Studies/017-Mousetrap-4/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "74807dc464ebec0ed54f83cd3c713641e90841a2009aa08de3d52d7f095f10eb",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/16-Case-Studies/018-Hydraulic-Elevator/Hydraulic-Elevator.tex",
+    "sha256": "1851c6661c6db6246390f294c7082de04dc79d20b052cfd4717790b81af545ae",
+    "scope": "Problems/16-Case-Studies/018-Hydraulic-Elevator/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "1851c6661c6db6246390f294c7082de04dc79d20b052cfd4717790b81af545ae",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/16-Case-Studies/018-Hydraulic-Elevator/Hydraulic-Elevator-solution.tex",
+    "sha256": "3731da6947e54ebc3e13040026aeaf34933a55780f68f74ab075388bb38f5e7a",
+    "scope": "Problems/16-Case-Studies/018-Hydraulic-Elevator/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "3731da6947e54ebc3e13040026aeaf34933a55780f68f74ab075388bb38f5e7a",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/16-Case-Studies/019-Servo-Position-Control/Servo-Position-Control.tex",
+    "sha256": "f3c6f7d607d70aa18a2d9da6e74ef4265de6ce8e0e556aa7610ed37487096428",
+    "scope": "Problems/16-Case-Studies/019-Servo-Position-Control/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "f3c6f7d607d70aa18a2d9da6e74ef4265de6ce8e0e556aa7610ed37487096428",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/16-Case-Studies/020-Servo-Frequency-Compensation/Servo-Frequency-Compensation.tex",
+    "sha256": "246f5a025e75a888dd2657e2aa48eb1f67cd5fc072c7e02be7ccbd818ed89a73",
+    "scope": "Problems/16-Case-Studies/020-Servo-Frequency-Compensation/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "246f5a025e75a888dd2657e2aa48eb1f67cd5fc072c7e02be7ccbd818ed89a73",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/16-Case-Studies/021-Servo-Torque-Disturbance/Servo-Torque-Disturbance.tex",
+    "sha256": "fadd6bc09ce65937be26b447de8a13ed1e6060a7141f53123e8176631c50656e",
+    "scope": "Problems/16-Case-Studies/021-Servo-Torque-Disturbance/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "fadd6bc09ce65937be26b447de8a13ed1e6060a7141f53123e8176631c50656e",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/Plate-On-Springs-Damped-1.tex",
+    "sha256": "fda2cee9391a0fa87f5bb63e78f9e0f9e96d7f6868c2622f112c27c9150b88cd",
+    "scope": "Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "fda2cee9391a0fa87f5bb63e78f9e0f9e96d7f6868c2622f112c27c9150b88cd",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/Plate-On-Springs-Damped-1-Solution.tex",
+    "sha256": "aaa642f8fb7f3da38d4ab36c266179d875281c13a67a61d6f3928dda720bf1c1",
+    "scope": "Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "aaa642f8fb7f3da38d4ab36c266179d875281c13a67a61d6f3928dda720bf1c1",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/16-Case-Studies/023-Plate-On-Springs-Damped-2/Plate-On-Springs-Damped-2.tex",
+    "sha256": "5c4dc161d0a4236796985840061ec2ea98bd208e3100b258f26f9ff9cdae679f",
+    "scope": "Problems/16-Case-Studies/023-Plate-On-Springs-Damped-2/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "5c4dc161d0a4236796985840061ec2ea98bd208e3100b258f26f9ff9cdae679f",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/16-Case-Studies/023-Plate-On-Springs-Damped-2/Plate-On-Springs-Damped-2-Solution.tex",
+    "sha256": "8bed392f9be71d205223212ed689307e8d60053bf32bd7370cf383c57e369488",
+    "scope": "Problems/16-Case-Studies/023-Plate-On-Springs-Damped-2/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "8bed392f9be71d205223212ed689307e8d60053bf32bd7370cf383c57e369488",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/16-Case-Studies/024-Plate-On-Springs-Damped-3/Plate-On-Springs-Damped-3.tex",
+    "sha256": "8f4d8c4a7b886f3d187864c7aad1b5dfdbb1119a1d194a855574bea2e4702845",
+    "scope": "Problems/16-Case-Studies/024-Plate-On-Springs-Damped-3/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "8f4d8c4a7b886f3d187864c7aad1b5dfdbb1119a1d194a855574bea2e4702845",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/16-Case-Studies/024-Plate-On-Springs-Damped-3/Plate-On-Springs-Damped-3-Solution.tex",
+    "sha256": "c33079778b28111385c52037a14a47c69a565311d7bd2de05ce603b6e6903a2b",
+    "scope": "Problems/16-Case-Studies/024-Plate-On-Springs-Damped-3/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "c33079778b28111385c52037a14a47c69a565311d7bd2de05ce603b6e6903a2b",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/16-Case-Studies/025-Plate-On-Springs-Damped-4/Plate-On-Springs-Damped-4.tex",
+    "sha256": "ffe1a9ec309acd6d8cd8208d99f9359fc23604cbe2c74446aac65dd01b22e3aa",
+    "scope": "Problems/16-Case-Studies/025-Plate-On-Springs-Damped-4/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "ffe1a9ec309acd6d8cd8208d99f9359fc23604cbe2c74446aac65dd01b22e3aa",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/16-Case-Studies/025-Plate-On-Springs-Damped-4/Plate-On-Springs-Damped-4-Solution.tex",
+    "sha256": "c98574d0a985dc6351b7151963f10ab7b05773a4f0106711027a76a7f93f5b0b",
+    "scope": "Problems/16-Case-Studies/025-Plate-On-Springs-Damped-4/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "c98574d0a985dc6351b7151963f10ab7b05773a4f0106711027a76a7f93f5b0b",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/16-Case-Studies/026-Plate-On-Springs-Damped-5/Plate-On-Springs-Damped-5.tex",
+    "sha256": "aa5b6c0cf32d632990171a5369ab23fd9d45058b7ad25af1f612215ac428e73a",
+    "scope": "Problems/16-Case-Studies/026-Plate-On-Springs-Damped-5/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "aa5b6c0cf32d632990171a5369ab23fd9d45058b7ad25af1f612215ac428e73a",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/16-Case-Studies/026-Plate-On-Springs-Damped-5/Plate-On-Springs-Damped-5-Solution.tex",
+    "sha256": "e28b87788f112eed12986e766c84acabee7079150c04a8513dee89e175ed9b7b",
+    "scope": "Problems/16-Case-Studies/026-Plate-On-Springs-Damped-5/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "e28b87788f112eed12986e766c84acabee7079150c04a8513dee89e175ed9b7b",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/16-Case-Studies/027-Plate-On-Springs-Damped-6/Plate-On-Springs-Damped-6.tex",
+    "sha256": "3875d08966badf256c79a8f3c0878c6379582771e94d5cd968e3c7943cb4b82c",
+    "scope": "Problems/16-Case-Studies/027-Plate-On-Springs-Damped-6/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "3875d08966badf256c79a8f3c0878c6379582771e94d5cd968e3c7943cb4b82c",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/16-Case-Studies/027-Plate-On-Springs-Damped-6/Plate-On-Springs-Damped-6-Solution.tex",
+    "sha256": "e482f8913841ec3fa80e65761c53f810e50b585790eecb8e86cdb6ad9cc54b0c",
+    "scope": "Problems/16-Case-Studies/027-Plate-On-Springs-Damped-6/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "e482f8913841ec3fa80e65761c53f810e50b585790eecb8e86cdb6ad9cc54b0c",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/16-Case-Studies/028-Shipping-Crate-1/Shipping-Crate-1.tex",
+    "sha256": "3e67699b752ec1a50242fa43774b6f5344def0aadc0531eb5885a4714da48a00",
+    "scope": "Problems/16-Case-Studies/028-Shipping-Crate-1/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "3e67699b752ec1a50242fa43774b6f5344def0aadc0531eb5885a4714da48a00",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/16-Case-Studies/028-Shipping-Crate-1/Shipping-Crate-1-Solution.tex",
+    "sha256": "0cd1a3ffdecc3cfa01b93549b4e99f281e5f29ccaa4373e2a0a0591b973edb75",
+    "scope": "Problems/16-Case-Studies/028-Shipping-Crate-1/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "0cd1a3ffdecc3cfa01b93549b4e99f281e5f29ccaa4373e2a0a0591b973edb75",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/16-Case-Studies/029-Shipping-Crate-2/Shipping-Crate-2.tex",
+    "sha256": "0c4afdc28ba6cd29766fbf4b5b5d975448a5414ed26c9f605a32b18f94523f96",
+    "scope": "Problems/16-Case-Studies/029-Shipping-Crate-2/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "0c4afdc28ba6cd29766fbf4b5b5d975448a5414ed26c9f605a32b18f94523f96",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/16-Case-Studies/029-Shipping-Crate-2/Shipping-Crate-2-Solution.tex",
+    "sha256": "b1a0742185af81870d348f6b6557a42ee82aa6fad47580c8b6be866562a4895f",
+    "scope": "Problems/16-Case-Studies/029-Shipping-Crate-2/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "b1a0742185af81870d348f6b6557a42ee82aa6fad47580c8b6be866562a4895f",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/001-Block-Diagrams/Block-Diagrams.tex",
+    "sha256": "63621aac5c264141e8ca9e3f4372f42fb82da41c4ce7c4336ad50d8b9c1a9120",
+    "scope": "Problems/17-Quiz-Problems/001-Block-Diagrams/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "63621aac5c264141e8ca9e3f4372f42fb82da41c4ce7c4336ad50d8b9c1a9120",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/001-Block-Diagrams/Block-Diagrams-solution.tex",
+    "sha256": "19d3793046f772a35510db18245b4104212f8afe579f9e5a51e240196b6f70a2",
+    "scope": "Problems/17-Quiz-Problems/001-Block-Diagrams/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "19d3793046f772a35510db18245b4104212f8afe579f9e5a51e240196b6f70a2",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/002-Complex-Translation/Complex-Translation.tex",
+    "sha256": "7d038b66c0e8fcfc1f4ffef9f04d51c1a762d44072301e4db10a439d42ff93d0",
+    "scope": "Problems/17-Quiz-Problems/002-Complex-Translation/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "7d038b66c0e8fcfc1f4ffef9f04d51c1a762d44072301e4db10a439d42ff93d0",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/003-Cylinder-Step/Cylinder-Step.tex",
+    "sha256": "3cf8f5238ae1763050593b4ee4f3781528875ac204e6e366215c52a2c6e10737",
+    "scope": "Problems/17-Quiz-Problems/003-Cylinder-Step/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "3cf8f5238ae1763050593b4ee4f3781528875ac204e6e366215c52a2c6e10737",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/003-Cylinder-Step/Cylinder-Step-solution.tex",
+    "sha256": "73edc1c9c9047d53ae9c29c97cc5797bd73b11e95f0a857420cf748b067b084e",
+    "scope": "Problems/17-Quiz-Problems/003-Cylinder-Step/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "73edc1c9c9047d53ae9c29c97cc5797bd73b11e95f0a857420cf748b067b084e",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/004-JKC-Frequency-Response/JKC-Frequency-Response.tex",
+    "sha256": "f1ecfa9e541462a4f60e17860f89c09cb3c5c09fab81e1f5442fcde3149ad2c7",
+    "scope": "Problems/17-Quiz-Problems/004-JKC-Frequency-Response/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "f1ecfa9e541462a4f60e17860f89c09cb3c5c09fab81e1f5442fcde3149ad2c7",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/004-JKC-Frequency-Response/JKC-Frequency-Response-solution.tex",
+    "sha256": "8ebdb6ccab2bc70248af4a87aa61d01af2fbaa58a172a9195df160668029109e",
+    "scope": "Problems/17-Quiz-Problems/004-JKC-Frequency-Response/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "8ebdb6ccab2bc70248af4a87aa61d01af2fbaa58a172a9195df160668029109e",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/005-Mass-Spring-Damper-Dynamics/Mass-Spring-Damper-Dynamics.tex",
+    "sha256": "1ded095c918060b31657f8323bf24763a39936de60d902d9801d927354e68967",
+    "scope": "Problems/17-Quiz-Problems/005-Mass-Spring-Damper-Dynamics/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "1ded095c918060b31657f8323bf24763a39936de60d902d9801d927354e68967",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/006-Op-Amp-Analysis/Op-Amp-Analysis.tex",
+    "sha256": "7dd2200e61678669c6d4b22f139fbe0638f81429f7ad0dd259a1ca8ba29a060f",
+    "scope": "Problems/17-Quiz-Problems/006-Op-Amp-Analysis/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "7dd2200e61678669c6d4b22f139fbe0638f81429f7ad0dd259a1ca8ba29a060f",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/006-Op-Amp-Analysis/Op-Amp-Analysis-solution.tex",
+    "sha256": "82821c3fb0e13ab182b527722b755da0a5668f0b2d546a11327c17f01c9d60cd",
+    "scope": "Problems/17-Quiz-Problems/006-Op-Amp-Analysis/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "82821c3fb0e13ab182b527722b755da0a5668f0b2d546a11327c17f01c9d60cd",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/007-RLC-Circuit-Analysis/RLC-Circuit-Analysis.tex",
+    "sha256": "0d7f4efb6e5b5b0340bdb6d5bc2a8c4f7248c35f76f3d4b1aef39920e69c42d5",
+    "scope": "Problems/17-Quiz-Problems/007-RLC-Circuit-Analysis/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "0d7f4efb6e5b5b0340bdb6d5bc2a8c4f7248c35f76f3d4b1aef39920e69c42d5",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/007-RLC-Circuit-Analysis/RLC-Circuit-Analysis-solution.tex",
+    "sha256": "b5e66ac0b1d68ab148e5eeded569d02969929d5c860126d145cc20daa512af80",
+    "scope": "Problems/17-Quiz-Problems/007-RLC-Circuit-Analysis/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "b5e66ac0b1d68ab148e5eeded569d02969929d5c860126d145cc20daa512af80",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/008-Sailing-For-Engineers/Sailing-for-engineers.tex",
+    "sha256": "46ede4a46cdc22dbf6133dd1556a29ec3cabc7e0f55d7191e47fe3c57e2a5631",
+    "scope": "Problems/17-Quiz-Problems/008-Sailing-For-Engineers/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "46ede4a46cdc22dbf6133dd1556a29ec3cabc7e0f55d7191e47fe3c57e2a5631",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/009-Second-Order-Step/second-order-step.tex",
+    "sha256": "c7af6955310ae1bfdae233ca5e705db90d6c57935d811a2555278f46761b1fbc",
+    "scope": "Problems/17-Quiz-Problems/009-Second-Order-Step/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "c7af6955310ae1bfdae233ca5e705db90d6c57935d811a2555278f46761b1fbc",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/010-Spring-Damper-Dynamics/Spring-Damper-Dynamics.tex",
+    "sha256": "5978a1ac6e5e068c663702708d9bfa1f9c24da080eb7251a0c52302137eb53fd",
+    "scope": "Problems/17-Quiz-Problems/010-Spring-Damper-Dynamics/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "5978a1ac6e5e068c663702708d9bfa1f9c24da080eb7251a0c52302137eb53fd",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/011-Blocks-for-op-amp-circuit/Blocks-for-op-amp-circuit.tex",
+    "sha256": "1f25493fc419f71dce48fde2317617f96eaf3e261f4c01e236312d352893073a",
+    "scope": "Problems/17-Quiz-Problems/011-Blocks-for-op-amp-circuit/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "1f25493fc419f71dce48fde2317617f96eaf3e261f4c01e236312d352893073a",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/012-Car-Fender-Protection/Car-Fender-Protection.tex",
+    "sha256": "dce53adcaeb04bdbfc9cc022a027f4d7f68c9f79cd6ba0dc48dac13cabba78b3",
+    "scope": "Problems/17-Quiz-Problems/012-Car-Fender-Protection/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "dce53adcaeb04bdbfc9cc022a027f4d7f68c9f79cd6ba0dc48dac13cabba78b3",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/013-Cu-Flywheel-with-Eddy-Current-Damper/Cu-Flywheel-with-Eddy-Current-Damper.tex",
+    "sha256": "785c04b6ce518d6d9b6bd2700aaff154f69124fc9521bcfb20b6e4d59991b34d",
+    "scope": "Problems/17-Quiz-Problems/013-Cu-Flywheel-with-Eddy-Current-Damper/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "785c04b6ce518d6d9b6bd2700aaff154f69124fc9521bcfb20b6e4d59991b34d",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/014-Current-Driven-RC-Circuit/Current-Driven-RC-Circuit.tex",
+    "sha256": "33741c1f54ce60eee3afb9b061373e1426ee169587ad59d1beb0fa98840832b8",
+    "scope": "Problems/17-Quiz-Problems/014-Current-Driven-RC-Circuit/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "33741c1f54ce60eee3afb9b061373e1426ee169587ad59d1beb0fa98840832b8",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/015-Driven-Mass-Spring-System/Driven-Mass-Spring-System.tex",
+    "sha256": "c496a18d31d069ac2d4e1a10c64e6bf8fd07bcf837d9e9473b6a3d6d991f815a",
+    "scope": "Problems/17-Quiz-Problems/015-Driven-Mass-Spring-System/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "c496a18d31d069ac2d4e1a10c64e6bf8fd07bcf837d9e9473b6a3d6d991f815a",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/016-Flywheel-Driven-by-Hanging-Mass/Flywheel-Driven-by-Hanging-Mass.tex",
+    "sha256": "8248cad19e440d1dc01c63ac74462fc8cdaf2b04936bc5e175aa6f7e1d0af056",
+    "scope": "Problems/17-Quiz-Problems/016-Flywheel-Driven-by-Hanging-Mass/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "8248cad19e440d1dc01c63ac74462fc8cdaf2b04936bc5e175aa6f7e1d0af056",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/017-Homogeneous-2nd-Order-DE/Homogeneous-2nd-Order-DE.tex",
+    "sha256": "1b68e1024c3c3de2f10ab211a46910fec8c255737466bd514f97741bf90af131",
+    "scope": "Problems/17-Quiz-Problems/017-Homogeneous-2nd-Order-DE/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "1b68e1024c3c3de2f10ab211a46910fec8c255737466bd514f97741bf90af131",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/018-Match-Pole-Zero-with-Step/Match-Pole-Zero-with-Step.tex",
+    "sha256": "f230cd88c9092322cd60a4793c0b3fa0d41b88a798619982a38164d38e3f9cf8",
+    "scope": "Problems/17-Quiz-Problems/018-Match-Pole-Zero-with-Step/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "f230cd88c9092322cd60a4793c0b3fa0d41b88a798619982a38164d38e3f9cf8",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/019-Opamp-Block-Transfer-Functions/Opamp-Block-Transfer-Functions.tex",
+    "sha256": "98f6641a35164fb99dc2975c0c8b833685123800e4f5b674b5acf4939f818cf5",
+    "scope": "Problems/17-Quiz-Problems/019-Opamp-Block-Transfer-Functions/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "98f6641a35164fb99dc2975c0c8b833685123800e4f5b674b5acf4939f818cf5",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/020-Piston-with-2nd-Order-Translation/Piston-with-2nd-Order-Translation.tex",
+    "sha256": "94a5b8046edd40ae2363ce8b1e062219e9f70f12f8a9a1d0a9abf21e30ab6c6e",
+    "scope": "Problems/17-Quiz-Problems/020-Piston-with-2nd-Order-Translation/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "94a5b8046edd40ae2363ce8b1e062219e9f70f12f8a9a1d0a9abf21e30ab6c6e",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/021-Pole-Zero-Bode-Matching/Pole-Zero-Bode-Matching.tex",
+    "sha256": "0d7ef8fa300e6ee8db970d07d0d3e8745aa5ff9e6e2fe885374593427ee6f217",
+    "scope": "Problems/17-Quiz-Problems/021-Pole-Zero-Bode-Matching/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "0d7ef8fa300e6ee8db970d07d0d3e8745aa5ff9e6e2fe885374593427ee6f217",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/022-Power-Semiconductor-Thermal-Problem/Power-Semiconductor-Thermal-Problem.tex",
+    "sha256": "8ae3e81e0fad39101e9925b4b0f051c0e939f1885293b7a614fbec9131a973be",
+    "scope": "Problems/17-Quiz-Problems/022-Power-Semiconductor-Thermal-Problem/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "8ae3e81e0fad39101e9925b4b0f051c0e939f1885293b7a614fbec9131a973be",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/023-Submersible-Hoist-System/Submersible-Hoist-System.tex",
+    "sha256": "672e559c16687679446720a4687588faa1e451bf5d75f3ffbf851109da65e43f",
+    "scope": "Problems/17-Quiz-Problems/023-Submersible-Hoist-System/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "672e559c16687679446720a4687588faa1e451bf5d75f3ffbf851109da65e43f",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/024-Transfer-Function-from-Pole-Zero-Plot/Transfer-Function-from-Pole-Zero-Plot.tex",
+    "sha256": "4fbb9c5467b4484dc3371a78857add0a110f3c5d131d46b7159f4ed800627050",
+    "scope": "Problems/17-Quiz-Problems/024-Transfer-Function-from-Pole-Zero-Plot/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "4fbb9c5467b4484dc3371a78857add0a110f3c5d131d46b7159f4ed800627050",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/025-Vaccine-cooler/Vaccine-Cooler.tex",
+    "sha256": "f08b3e4ac27959eef97caae15250285d96aa17bf4ab0ec0b3aa7d12bf8d9affd",
+    "scope": "Problems/17-Quiz-Problems/025-Vaccine-cooler/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "f08b3e4ac27959eef97caae15250285d96aa17bf4ab0ec0b3aa7d12bf8d9affd",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/026-Voltage-Driven-RRC-Circuit/Voltage-Driven-RRC-Circuit.tex",
+    "sha256": "a270bb25492a2abc5278880c6169f5be43caf1995217b8db16767d029727daea",
+    "scope": "Problems/17-Quiz-Problems/026-Voltage-Driven-RRC-Circuit/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "a270bb25492a2abc5278880c6169f5be43caf1995217b8db16767d029727daea",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/027-Linear-Mech-Pos-Source/Linear-Mech-Pos-Source.tex",
+    "sha256": "12f17c5e36d7d3d39eb17f4bb45cc8a42cdd0d35feeed53f9fd6064f1f3a2228",
+    "scope": "Problems/17-Quiz-Problems/027-Linear-Mech-Pos-Source/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "12f17c5e36d7d3d39eb17f4bb45cc8a42cdd0d35feeed53f9fd6064f1f3a2228",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/028-Nonlinear-Fluid-Response/Nonlinear-Fluid-Response.tex",
+    "sha256": "6b0aff86354a6da70f52cf38f95afe2d1e208bb41b0fe7b1fad37f9f099b3610",
+    "scope": "Problems/17-Quiz-Problems/028-Nonlinear-Fluid-Response/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "6b0aff86354a6da70f52cf38f95afe2d1e208bb41b0fe7b1fad37f9f099b3610",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/029-Thermal-Power-Chip-Analysis/Thermal-Power-Chip-Analysis.tex",
+    "sha256": "c33b575e0a2c23e8b5be2154864f068cc8d25309b846e914697c257a783c4bed",
+    "scope": "Problems/17-Quiz-Problems/029-Thermal-Power-Chip-Analysis/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "c33b575e0a2c23e8b5be2154864f068cc8d25309b846e914697c257a783c4bed",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/030-current-divider/current-divider.tex",
+    "sha256": "190cfc61ce31cf1d13ba81db4e93d7ce389dd92dcca0fa25b15d03230d8e4deb",
+    "scope": "Problems/17-Quiz-Problems/030-current-divider/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "190cfc61ce31cf1d13ba81db4e93d7ce389dd92dcca0fa25b15d03230d8e4deb",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/031-current-voltage-network/current-voltage-network.tex",
+    "sha256": "a21998ad00546ad5dbcf9e0049b29f5ce82087a0e1614fefc9370c0de33d1cfb",
+    "scope": "Problems/17-Quiz-Problems/031-current-voltage-network/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "a21998ad00546ad5dbcf9e0049b29f5ce82087a0e1614fefc9370c0de33d1cfb",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/032-motorwithdamper/motorwithdamper.tex",
+    "sha256": "debacbfb4ceb2fdb48807194d74f77b3feff6ac7bee771d66a0c5015e35dd89a",
+    "scope": "Problems/17-Quiz-Problems/032-motorwithdamper/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "debacbfb4ceb2fdb48807194d74f77b3feff6ac7bee771d66a0c5015e35dd89a",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/033-patient-therapy/patient-therapy.tex",
+    "sha256": "d09c3a6102fd4c823ebc58fd8a66ab02139e91fcdc35ffd27d4a20541b859190",
+    "scope": "Problems/17-Quiz-Problems/033-patient-therapy/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "d09c3a6102fd4c823ebc58fd8a66ab02139e91fcdc35ffd27d4a20541b859190",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/034-delay-transfer-function/delay-transfer-function.tex",
+    "sha256": "64abd8baa489da8ccbe203a0faec71d902fc594261c004241e23be79389502c7",
+    "scope": "Problems/17-Quiz-Problems/034-delay-transfer-function/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "64abd8baa489da8ccbe203a0faec71d902fc594261c004241e23be79389502c7",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/035-laplace-and-complex/laplace-and-complex.tex",
+    "sha256": "84b617b101ccbb15944f7b1068f9217cd22326e44e3869a84b734690bf9b24b8",
+    "scope": "Problems/17-Quiz-Problems/035-laplace-and-complex/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "84b617b101ccbb15944f7b1068f9217cd22326e44e3869a84b734690bf9b24b8",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/036-mechanical-stiffness/mechanical-stiffness.tex",
+    "sha256": "ecfba3781d6514542562be36f70f31a3c19bb682a7661b73f8156fd98897358e",
+    "scope": "Problems/17-Quiz-Problems/036-mechanical-stiffness/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "ecfba3781d6514542562be36f70f31a3c19bb682a7661b73f8156fd98897358e",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/18-Math-Techniques/001-complex-expression-reduction/complex-expression-reduction.tex",
+    "sha256": "9990611cdb98f3d1f3b6864fccddc5b9014e0709ca4a9ffbd45e544bc423e422",
+    "scope": "Problems/18-Math-Techniques/001-complex-expression-reduction/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "9990611cdb98f3d1f3b6864fccddc5b9014e0709ca4a9ffbd45e544bc423e422",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/18-Math-Techniques/001-complex-expression-reduction/complex-expression-reduction-solution.tex",
+    "sha256": "73971816efb0602eb896cce61a99e1141f287b3377816968f4ff7b6a61a1adb2",
+    "scope": "Problems/18-Math-Techniques/001-complex-expression-reduction/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "73971816efb0602eb896cce61a99e1141f287b3377816968f4ff7b6a61a1adb2",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/18-Math-Techniques/002-Complex-Expressions/complex-expressions.tex",
+    "sha256": "ede8eb5a5bf34e80518ba5030d88892fecda35a1ea5c1cc64cd3e0b696b91a73",
+    "scope": "Problems/18-Math-Techniques/002-Complex-Expressions/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "ede8eb5a5bf34e80518ba5030d88892fecda35a1ea5c1cc64cd3e0b696b91a73",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/18-Math-Techniques/002-Complex-Expressions/complex-expressions-solution.tex",
+    "sha256": "127f994388d18d8bdbde1c72dcad024d0e1ddd0034d166a9c6d0ed998d94beec",
+    "scope": "Problems/18-Math-Techniques/002-Complex-Expressions/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "127f994388d18d8bdbde1c72dcad024d0e1ddd0034d166a9c6d0ed998d94beec",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/18-Math-Techniques/003-Matrix-Operation-Practice/Matrix-Operation-Practice.tex",
+    "sha256": "0ce9642a2bdb9a8fa8161a3f2f70d0cceab29138484fb456f5acb840f512589d",
+    "scope": "Problems/18-Math-Techniques/003-Matrix-Operation-Practice/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "0ce9642a2bdb9a8fa8161a3f2f70d0cceab29138484fb456f5acb840f512589d",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/18-Math-Techniques/003-Matrix-Operation-Practice/Matrix-Operation-Practice-solution.tex",
+    "sha256": "c3ea11863383e38c9a1f570e12d35e1d97341d11bb8cde64ec9081ec9fb2bea8",
+    "scope": "Problems/18-Math-Techniques/003-Matrix-Operation-Practice/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "c3ea11863383e38c9a1f570e12d35e1d97341d11bb8cde64ec9081ec9fb2bea8",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/19-Recitation-Problems/001-R1/R1.tex",
+    "sha256": "94a0a63dd6c052a564c6f202fcbad9776cdca4827f5ddedf09e5523ebaa64e97",
+    "scope": "Problems/19-Recitation-Problems/001-R1/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "94a0a63dd6c052a564c6f202fcbad9776cdca4827f5ddedf09e5523ebaa64e97",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/19-Recitation-Problems/001-R1/R1-Solution.tex",
+    "sha256": "112d64aafbf09fe32d1cf93cd73dfbd71aeae1a4afbc43e9aaa3a6b17db6c09c",
+    "scope": "Problems/19-Recitation-Problems/001-R1/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "112d64aafbf09fe32d1cf93cd73dfbd71aeae1a4afbc43e9aaa3a6b17db6c09c",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/19-Recitation-Problems/002-R2/R2.tex",
+    "sha256": "4d15dfae43c0e62ba96077aa58e02b760151908b310fcf3464e29c63eb73079b",
+    "scope": "Problems/19-Recitation-Problems/002-R2/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "4d15dfae43c0e62ba96077aa58e02b760151908b310fcf3464e29c63eb73079b",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/19-Recitation-Problems/002-R2/R2-Solution.tex",
+    "sha256": "bbc6bcee44443add91fe750606f5bac2fa68300f334b01a45125392fee6fecd8",
+    "scope": "Problems/19-Recitation-Problems/002-R2/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "bbc6bcee44443add91fe750606f5bac2fa68300f334b01a45125392fee6fecd8",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/19-Recitation-Problems/003-R3/R3.tex",
+    "sha256": "bd62f56e6a1115f3116d7f7bcbb671d85bbefa6266963338bd36d5206fc092d4",
+    "scope": "Problems/19-Recitation-Problems/003-R3/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "bd62f56e6a1115f3116d7f7bcbb671d85bbefa6266963338bd36d5206fc092d4",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/19-Recitation-Problems/003-R3/R3-Solution.tex",
+    "sha256": "6a10c3f9c976aa7c3186fe3680cec790fdd0995758193b384ec8c01127fef884",
+    "scope": "Problems/19-Recitation-Problems/003-R3/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "6a10c3f9c976aa7c3186fe3680cec790fdd0995758193b384ec8c01127fef884",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/19-Recitation-Problems/004-R4/R4.tex",
+    "sha256": "186d24cad1f862d32386b5ef50ccd5cf5de57b894e409c85b8c255a0c20efbdd",
+    "scope": "Problems/19-Recitation-Problems/004-R4/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "186d24cad1f862d32386b5ef50ccd5cf5de57b894e409c85b8c255a0c20efbdd",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/19-Recitation-Problems/004-R4/R4-Solution.tex",
+    "sha256": "a31b6799aa17b60028fa7602ba99c06383fb1e2466562c2450490e06ab46fe9f",
+    "scope": "Problems/19-Recitation-Problems/004-R4/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "a31b6799aa17b60028fa7602ba99c06383fb1e2466562c2450490e06ab46fe9f",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/19-Recitation-Problems/005-R5/R5.tex",
+    "sha256": "baddbf268d190960076a909d65fe18d13e0d13dcd3a6e28a33747c40c1dc6011",
+    "scope": "Problems/19-Recitation-Problems/005-R5/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "baddbf268d190960076a909d65fe18d13e0d13dcd3a6e28a33747c40c1dc6011",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/19-Recitation-Problems/005-R5/R5-Solution.tex",
+    "sha256": "39bcc523f849e07e4313f493e269b606c6d1e924eb9a4f446825a984c6407486",
+    "scope": "Problems/19-Recitation-Problems/005-R5/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "39bcc523f849e07e4313f493e269b606c6d1e924eb9a4f446825a984c6407486",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/19-Recitation-Problems/006-R6/R6.tex",
+    "sha256": "abdb36350c7576b402d6f260667d88c1d9b2db73b8e4bbab4068d8db82d1e38b",
+    "scope": "Problems/19-Recitation-Problems/006-R6/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "abdb36350c7576b402d6f260667d88c1d9b2db73b8e4bbab4068d8db82d1e38b",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/19-Recitation-Problems/006-R6/R6-Solution.tex",
+    "sha256": "677f9e905d6eb0836eb14c51fab18abd853870e5981c59c41935bde178803347",
+    "scope": "Problems/19-Recitation-Problems/006-R6/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "677f9e905d6eb0836eb14c51fab18abd853870e5981c59c41935bde178803347",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/19-Recitation-Problems/007-R7/R7.tex",
+    "sha256": "403ffbf7d75616c73f413884da3a72bcd8337d5077277dde31e154505a8a3192",
+    "scope": "Problems/19-Recitation-Problems/007-R7/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "403ffbf7d75616c73f413884da3a72bcd8337d5077277dde31e154505a8a3192",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/19-Recitation-Problems/007-R7/R7-Solution.tex",
+    "sha256": "76b6276d8eb9ca8b135b1b3f1037c35b89d4c6932566a5e11e55bce84d06d148",
+    "scope": "Problems/19-Recitation-Problems/007-R7/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "76b6276d8eb9ca8b135b1b3f1037c35b89d4c6932566a5e11e55bce84d06d148",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/19-Recitation-Problems/008-R8/R8.tex",
+    "sha256": "a8cd13045a07d054124c6ace123288b8e1ed8491abb0994005641cc4e2153d1e",
+    "scope": "Problems/19-Recitation-Problems/008-R8/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "a8cd13045a07d054124c6ace123288b8e1ed8491abb0994005641cc4e2153d1e",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/19-Recitation-Problems/008-R8/R8-Solution.tex",
+    "sha256": "78b68fbcaf38905ebd9a3ebafb98dcb2eed013dd9b97ca1b83107af110d33db1",
+    "scope": "Problems/19-Recitation-Problems/008-R8/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "78b68fbcaf38905ebd9a3ebafb98dcb2eed013dd9b97ca1b83107af110d33db1",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/19-Recitation-Problems/009-R9/R9.tex",
+    "sha256": "9e0b60a8aacaa74bd9185dd641758b6a6452441fa37d1af8228a48afbbd52a0e",
+    "scope": "Problems/19-Recitation-Problems/009-R9/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "9e0b60a8aacaa74bd9185dd641758b6a6452441fa37d1af8228a48afbbd52a0e",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/19-Recitation-Problems/009-R9/R9-Solution.tex",
+    "sha256": "78b68fbcaf38905ebd9a3ebafb98dcb2eed013dd9b97ca1b83107af110d33db1",
+    "scope": "Problems/19-Recitation-Problems/009-R9/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "78b68fbcaf38905ebd9a3ebafb98dcb2eed013dd9b97ca1b83107af110d33db1",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/19-Recitation-Problems/010-R10/R10.tex",
+    "sha256": "3812aa610b304fd9cee42f6d26edf5bbae23565552f5bffa2a3be387957b7029",
+    "scope": "Problems/19-Recitation-Problems/010-R10/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "3812aa610b304fd9cee42f6d26edf5bbae23565552f5bffa2a3be387957b7029",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/19-Recitation-Problems/010-R10/R10-Solution.tex",
+    "sha256": "7b18778e32c035496b0dcfe3abcbd13dbd4f874abc4ed9ff60ef5a4217fa595f",
+    "scope": "Problems/19-Recitation-Problems/010-R10/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "7b18778e32c035496b0dcfe3abcbd13dbd4f874abc4ed9ff60ef5a4217fa595f",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/19-Recitation-Problems/011-R10A/R10A.tex",
+    "sha256": "bfa33d384442c5656d30eadda0a81d3f407d951e11451783a769de6d6877f4d5",
+    "scope": "Problems/19-Recitation-Problems/011-R10A/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "bfa33d384442c5656d30eadda0a81d3f407d951e11451783a769de6d6877f4d5",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/19-Recitation-Problems/011-R10A/R10A-Solution.tex",
+    "sha256": "21cd56639e51e933de170428508f3e2d5031acc9eeca8797c36061d852ed270d",
+    "scope": "Problems/19-Recitation-Problems/011-R10A/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "21cd56639e51e933de170428508f3e2d5031acc9eeca8797c36061d852ed270d",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/19-Recitation-Problems/012-R11/R11.tex",
+    "sha256": "7da52adf05f6a9de368f6acd3549a59d730c1cf69b7a0e7e72d6e5c53ff41d30",
+    "scope": "Problems/19-Recitation-Problems/012-R11/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "7da52adf05f6a9de368f6acd3549a59d730c1cf69b7a0e7e72d6e5c53ff41d30",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/19-Recitation-Problems/012-R11/R11-Solution.tex",
+    "sha256": "70b0a314032d3eff78925f7cd5298e27fad34a60f45e1cae0e68eae4511960e5",
+    "scope": "Problems/19-Recitation-Problems/012-R11/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "70b0a314032d3eff78925f7cd5298e27fad34a60f45e1cae0e68eae4511960e5",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/19-Recitation-Problems/013-R12/R12.tex",
+    "sha256": "968bf757609a53d344b0ffcd26280d17fdf9a9fc668e93998eee64cef438d536",
+    "scope": "Problems/19-Recitation-Problems/013-R12/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "968bf757609a53d344b0ffcd26280d17fdf9a9fc668e93998eee64cef438d536",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/19-Recitation-Problems/013-R12/R12-Solution.tex",
+    "sha256": "45f1ca14797176c4a5c2abe11837659c6e7ea5ec3698cd6b93ca6ca7fb24c40b",
+    "scope": "Problems/19-Recitation-Problems/013-R12/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "45f1ca14797176c4a5c2abe11837659c6e7ea5ec3698cd6b93ca6ca7fb24c40b",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/19-Recitation-Problems/014-R13/R13.tex",
+    "sha256": "8b1a2ee23f4ea87ed0544f83d68234b55e9192cb0b1a522aac658a9cc1e1d946",
+    "scope": "Problems/19-Recitation-Problems/014-R13/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "8b1a2ee23f4ea87ed0544f83d68234b55e9192cb0b1a522aac658a9cc1e1d946",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/19-Recitation-Problems/014-R13/R13-Solution.tex",
+    "sha256": "e5e4f53874cf8d99e7dfd2a65f13d00693d59db9ee3b6f20624602d2061ff314",
+    "scope": "Problems/19-Recitation-Problems/014-R13/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "e5e4f53874cf8d99e7dfd2a65f13d00693d59db9ee3b6f20624602d2061ff314",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/20-Recitation-Quizzes/001-R1Q/R1Q.tex",
+    "sha256": "7468da0186ea4796d77b1398dc112077c5022a7f24dee8fde7d20855ec542ca0",
+    "scope": "Problems/20-Recitation-Quizzes/001-R1Q/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "7468da0186ea4796d77b1398dc112077c5022a7f24dee8fde7d20855ec542ca0",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/20-Recitation-Quizzes/001-R1Q/R1Q-Solution.tex",
+    "sha256": "b757b39fa85d9cc7cdfb6f446517eca6ab18f45423467ad57cc9469aa740c9ae",
+    "scope": "Problems/20-Recitation-Quizzes/001-R1Q/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "b757b39fa85d9cc7cdfb6f446517eca6ab18f45423467ad57cc9469aa740c9ae",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/20-Recitation-Quizzes/002-R2Q/R2Q.tex",
+    "sha256": "e46b39a97f83297c910cdaf80b753babc82fe035511b03c6f9bb33c9b85228f9",
+    "scope": "Problems/20-Recitation-Quizzes/002-R2Q/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "e46b39a97f83297c910cdaf80b753babc82fe035511b03c6f9bb33c9b85228f9",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/20-Recitation-Quizzes/002-R2Q/R2Q-Solution.tex",
+    "sha256": "d38212ab68996104f5be1b568ddccb5bd768fe6e069fceb0c90fd850efc41b90",
+    "scope": "Problems/20-Recitation-Quizzes/002-R2Q/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "d38212ab68996104f5be1b568ddccb5bd768fe6e069fceb0c90fd850efc41b90",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/20-Recitation-Quizzes/003-R3Q/R3Q.tex",
+    "sha256": "a9945de671c5889d61fac4ecd95d7aea4b8209ee1646d1c7ecd3cc7b9a2f2e5b",
+    "scope": "Problems/20-Recitation-Quizzes/003-R3Q/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "a9945de671c5889d61fac4ecd95d7aea4b8209ee1646d1c7ecd3cc7b9a2f2e5b",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/20-Recitation-Quizzes/003-R3Q/R3Q-Solution.tex",
+    "sha256": "6630af02111dff44594743511705cd52346a385fab492c71b574cae4a3623a04",
+    "scope": "Problems/20-Recitation-Quizzes/003-R3Q/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "6630af02111dff44594743511705cd52346a385fab492c71b574cae4a3623a04",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/20-Recitation-Quizzes/004-R4Q/R4Q.tex",
+    "sha256": "f00c3912cbaba3f3afb02bb4670dc9a5f4ce98292a651a154013095274734a3f",
+    "scope": "Problems/20-Recitation-Quizzes/004-R4Q/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "f00c3912cbaba3f3afb02bb4670dc9a5f4ce98292a651a154013095274734a3f",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/20-Recitation-Quizzes/004-R4Q/R4Q-Solution.tex",
+    "sha256": "b5341bce0b9c14e053d2f4f2e11a360d650e7e8c51e48da5b49ed011ad45d221",
+    "scope": "Problems/20-Recitation-Quizzes/004-R4Q/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "b5341bce0b9c14e053d2f4f2e11a360d650e7e8c51e48da5b49ed011ad45d221",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/20-Recitation-Quizzes/005-R5Q/R5Q.tex",
+    "sha256": "faeefbfdf9a62831ed16d518c196589882033fb7806f3c25065b182fdd6b040b",
+    "scope": "Problems/20-Recitation-Quizzes/005-R5Q/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "faeefbfdf9a62831ed16d518c196589882033fb7806f3c25065b182fdd6b040b",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/20-Recitation-Quizzes/005-R5Q/R5Q-Solution.tex",
+    "sha256": "1d2cd2a8210005bf4d0e1ef19a911d346613e67c6a18e3025bdcfaab68290290",
+    "scope": "Problems/20-Recitation-Quizzes/005-R5Q/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "1d2cd2a8210005bf4d0e1ef19a911d346613e67c6a18e3025bdcfaab68290290",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/20-Recitation-Quizzes/006-R6Q/R6Q.tex",
+    "sha256": "c6ab66edd8942bb8d644b6216c60dd277d691250c1988b1ef62a08ec725c26aa",
+    "scope": "Problems/20-Recitation-Quizzes/006-R6Q/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "c6ab66edd8942bb8d644b6216c60dd277d691250c1988b1ef62a08ec725c26aa",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/20-Recitation-Quizzes/006-R6Q/R6Q-Solution.tex",
+    "sha256": "c5a8208c99e22d774fa9aa150ec4898ab0cd7e127f5124bcd204589491df83ae",
+    "scope": "Problems/20-Recitation-Quizzes/006-R6Q/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "c5a8208c99e22d774fa9aa150ec4898ab0cd7e127f5124bcd204589491df83ae",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/20-Recitation-Quizzes/007-R7Q/R7Q.tex",
+    "sha256": "da022759150f7ac8a3b6cc6031359aaf03953b153bc9293b62b2cee3ed105823",
+    "scope": "Problems/20-Recitation-Quizzes/007-R7Q/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "da022759150f7ac8a3b6cc6031359aaf03953b153bc9293b62b2cee3ed105823",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/20-Recitation-Quizzes/007-R7Q/R7Q-Solution.tex",
+    "sha256": "0b726458ef573a93796ed4c244c7bb77d6b14120207d57afc031bb3cb9bf0a45",
+    "scope": "Problems/20-Recitation-Quizzes/007-R7Q/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "0b726458ef573a93796ed4c244c7bb77d6b14120207d57afc031bb3cb9bf0a45",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/20-Recitation-Quizzes/008-R8Q/R8Q.tex",
+    "sha256": "1d6d1f01ad6e49352b61ed0c58bf8e0939a7864d045e3f6d94932b1da9357883",
+    "scope": "Problems/20-Recitation-Quizzes/008-R8Q/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "1d6d1f01ad6e49352b61ed0c58bf8e0939a7864d045e3f6d94932b1da9357883",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/20-Recitation-Quizzes/008-R8Q/R8Q-Solution.tex",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "scope": "Problems/20-Recitation-Quizzes/008-R8Q/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/20-Recitation-Quizzes/009-R9Q/R9Q.tex",
+    "sha256": "d5bac1373f27cea545a70dc99b4631df6b1bd47c79c36ad11209b42659a80501",
+    "scope": "Problems/20-Recitation-Quizzes/009-R9Q/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "d5bac1373f27cea545a70dc99b4631df6b1bd47c79c36ad11209b42659a80501",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/20-Recitation-Quizzes/009-R9Q/R9Q-Solution.tex",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "scope": "Problems/20-Recitation-Quizzes/009-R9Q/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/20-Recitation-Quizzes/010-R10Q/R10Q.tex",
+    "sha256": "7b27fba026b1d05235aa263fc3b81d1462c3a7f1f7975135c51f8ff35be110aa",
+    "scope": "Problems/20-Recitation-Quizzes/010-R10Q/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "7b27fba026b1d05235aa263fc3b81d1462c3a7f1f7975135c51f8ff35be110aa",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/20-Recitation-Quizzes/010-R10Q/R10Q-Solution.tex",
+    "sha256": "b2b5429ea4c2454551e81a95d2292bb983af1ec4fb3667468e1aa9bd046c427a",
+    "scope": "Problems/20-Recitation-Quizzes/010-R10Q/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "b2b5429ea4c2454551e81a95d2292bb983af1ec4fb3667468e1aa9bd046c427a",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/20-Recitation-Quizzes/011-R10AQ/R10AQ.tex",
+    "sha256": "7b132f207a20831984fb28352dcbc527ec8250fe2801d503bdcab1d5b4ade7cd",
+    "scope": "Problems/20-Recitation-Quizzes/011-R10AQ/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "7b132f207a20831984fb28352dcbc527ec8250fe2801d503bdcab1d5b4ade7cd",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/20-Recitation-Quizzes/011-R10AQ/R10AQ-Solution.tex",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "scope": "Problems/20-Recitation-Quizzes/011-R10AQ/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/20-Recitation-Quizzes/012-R11Q/R11Q.tex",
+    "sha256": "9e1a6f17f32aeece495d859454599139f2f9484ee0c52dad30e7a832ce0a8b40",
+    "scope": "Problems/20-Recitation-Quizzes/012-R11Q/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "9e1a6f17f32aeece495d859454599139f2f9484ee0c52dad30e7a832ce0a8b40",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/20-Recitation-Quizzes/012-R11Q/R11Q-Solution.tex",
+    "sha256": "fb904bc01294d5d39188a52a1daa479886b90d7c483574d6112d747ed7a6dd74",
+    "scope": "Problems/20-Recitation-Quizzes/012-R11Q/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "fb904bc01294d5d39188a52a1daa479886b90d7c483574d6112d747ed7a6dd74",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/20-Recitation-Quizzes/013-R12Q/R12Q.tex",
+    "sha256": "3248a189f92414ff62682cc662c34429901f212c80b676caefe4f71212785928",
+    "scope": "Problems/20-Recitation-Quizzes/013-R12Q/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "3248a189f92414ff62682cc662c34429901f212c80b676caefe4f71212785928",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/20-Recitation-Quizzes/013-R12Q/R12Q-Solution.tex",
+    "sha256": "5eaa045f81fd9f7305b7b6f6603dfa2b81a72d78d9a8e6c888d3df7a7544ad8c",
+    "scope": "Problems/20-Recitation-Quizzes/013-R12Q/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "5eaa045f81fd9f7305b7b6f6603dfa2b81a72d78d9a8e6c888d3df7a7544ad8c",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/20-Recitation-Quizzes/014-R13Q/R13Q.tex",
+    "sha256": "4a59ed11685860624f51d3002b9d837deab99cb6e1e3042853975646bcc59576",
+    "scope": "Problems/20-Recitation-Quizzes/014-R13Q/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "4a59ed11685860624f51d3002b9d837deab99cb6e1e3042853975646bcc59576",
+    "allowed_change": null
+  },
+  {
+    "path": "Problems/20-Recitation-Quizzes/014-R13Q/R13Q-Solution.tex",
+    "sha256": "2751a094add789fff5eda0b0fb9317279545416340bd57e55fd349ec67fa4faa",
+    "scope": "Problems/20-Recitation-Quizzes/014-R13Q/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "2751a094add789fff5eda0b0fb9317279545416340bd57e55fd349ec67fa4faa",
+    "allowed_change": null
+  },
+  {
+    "path": "ProblemsNew/New/014-R13/R13.tex",
+    "sha256": "8b1a2ee23f4ea87ed0544f83d68234b55e9192cb0b1a522aac658a9cc1e1d946",
+    "scope": "ProblemsNew/New/014-R13/P",
+    "git_mode": "100755",
+    "expected_final_sha256": "8b1a2ee23f4ea87ed0544f83d68234b55e9192cb0b1a522aac658a9cc1e1d946",
+    "allowed_change": null
+  },
+  {
+    "path": "ProblemsNew/New/014-R13/R13-Solution.tex",
+    "sha256": "e5e4f53874cf8d99e7dfd2a65f13d00693d59db9ee3b6f20624602d2061ff314",
+    "scope": "ProblemsNew/New/014-R13/S",
+    "git_mode": "100755",
+    "expected_final_sha256": "e5e4f53874cf8d99e7dfd2a65f13d00693d59db9ee3b6f20624602d2061ff314",
+    "allowed_change": null
+  }
+]

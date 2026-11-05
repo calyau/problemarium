@@ -1,0 +1,930 @@
+[
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "Second Order Derivation"
+    ],
+    "line": 3,
+    "path": "Problems/02-2nd-Order-Systems/004-Second-Order-Derivation-2/Second-Order-Derivation-2.tex",
+    "book": "main",
+    "scope": "Problems/02-2nd-Order-Systems/004-Second-Order-Derivation-2/P",
+    "raw_key": "Second Order Derivation",
+    "mouth_key": "Second Order Derivation",
+    "resolved_scopes": [
+      "Problems/02-2nd-Order-Systems/003-Second-Order-Derivation/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "Sliding Damped"
+    ],
+    "line": 86,
+    "path": "Problems/04-Mechanical-Systems/008-Rotating-Damped/Rotating-Damped-Solution.tex",
+    "book": "main",
+    "scope": "Problems/04-Mechanical-Systems/008-Rotating-Damped/S",
+    "raw_key": "Sliding Damped",
+    "mouth_key": "Sliding Damped",
+    "resolved_scopes": [
+      "Problems/04-Mechanical-Systems/021-Sliding-Damped/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "Engine Block Vibration 1"
+    ],
+    "line": 94,
+    "path": "Problems/04-Mechanical-Systems/019-Propeller-Shaft-Vibration/Propeller-Shaft-Vibration-Solution.tex",
+    "book": "main",
+    "scope": "Problems/04-Mechanical-Systems/019-Propeller-Shaft-Vibration/S",
+    "raw_key": "Engine Block Vibration 1",
+    "mouth_key": "Engine Block Vibration 1",
+    "resolved_scopes": [
+      "Problems/16-Case-Studies/009-Engine-Block-Vibration-1/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "Engine Block Vibration 1"
+    ],
+    "line": 96,
+    "path": "Problems/04-Mechanical-Systems/019-Propeller-Shaft-Vibration/Propeller-Shaft-Vibration-Solution.tex",
+    "book": "main",
+    "scope": "Problems/04-Mechanical-Systems/019-Propeller-Shaft-Vibration/S",
+    "raw_key": "Engine Block Vibration 1",
+    "mouth_key": "Engine Block Vibration 1",
+    "resolved_scopes": [
+      "Problems/16-Case-Studies/009-Engine-Block-Vibration-1/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "Engine Block Vibration 1"
+    ],
+    "line": 110,
+    "path": "Problems/04-Mechanical-Systems/019-Propeller-Shaft-Vibration/Propeller-Shaft-Vibration-Solution.tex",
+    "book": "main",
+    "scope": "Problems/04-Mechanical-Systems/019-Propeller-Shaft-Vibration/S",
+    "raw_key": "Engine Block Vibration 1",
+    "mouth_key": "Engine Block Vibration 1",
+    "resolved_scopes": [
+      "Problems/16-Case-Studies/009-Engine-Block-Vibration-1/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "Engine Block Vibration 1"
+    ],
+    "line": 119,
+    "path": "Problems/04-Mechanical-Systems/019-Propeller-Shaft-Vibration/Propeller-Shaft-Vibration-Solution.tex",
+    "book": "main",
+    "scope": "Problems/04-Mechanical-Systems/019-Propeller-Shaft-Vibration/S",
+    "raw_key": "Engine Block Vibration 1",
+    "mouth_key": "Engine Block Vibration 1",
+    "resolved_scopes": [
+      "Problems/16-Case-Studies/009-Engine-Block-Vibration-1/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "Compound Mass Spring Damper System 1"
+    ],
+    "line": 5,
+    "path": "Problems/04-Mechanical-Systems/029-massspringdampers-2/massspringdampers-2.tex",
+    "book": "main",
+    "scope": "Problems/04-Mechanical-Systems/029-massspringdampers-2/P",
+    "raw_key": "Compound Mass Spring Damper System 1",
+    "mouth_key": "Compound Mass Spring Damper System 1",
+    "resolved_scopes": [
+      "Problems/04-Mechanical-Systems/028-massspringdampers-1/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "Compound Mass Spring Damper System 1"
+    ],
+    "line": 1,
+    "path": "Problems/04-Mechanical-Systems/029-massspringdampers-2/massspringdampers-2-solution.tex",
+    "book": "main",
+    "scope": "Problems/04-Mechanical-Systems/029-massspringdampers-2/S",
+    "raw_key": "Compound Mass Spring Damper System 1",
+    "mouth_key": "Compound Mass Spring Damper System 1",
+    "resolved_scopes": [
+      "Problems/04-Mechanical-Systems/028-massspringdampers-1/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "Compound Mass Spring Damper System 1"
+    ],
+    "line": 20,
+    "path": "Problems/04-Mechanical-Systems/029-massspringdampers-2/massspringdampers-2-solution.tex",
+    "book": "main",
+    "scope": "Problems/04-Mechanical-Systems/029-massspringdampers-2/S",
+    "raw_key": "Compound Mass Spring Damper System 1",
+    "mouth_key": "Compound Mass Spring Damper System 1",
+    "resolved_scopes": [
+      "Problems/04-Mechanical-Systems/028-massspringdampers-1/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "The Hot Copper Block 1"
+    ],
+    "line": 3,
+    "path": "Problems/07-Thermal-Systems/003-thermalblock2/thermalblock2.tex",
+    "book": "main",
+    "scope": "Problems/07-Thermal-Systems/003-thermalblock2/P",
+    "raw_key": "The Hot Copper Block 1",
+    "mouth_key": "The Hot Copper Block 1",
+    "resolved_scopes": [
+      "Problems/07-Thermal-Systems/002-thermalblock1/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "The Hot Copper Block 1"
+    ],
+    "line": 3,
+    "path": "Problems/07-Thermal-Systems/003-thermalblock2/thermalblock2.tex",
+    "book": "main",
+    "scope": "Problems/07-Thermal-Systems/003-thermalblock2/P",
+    "raw_key": "The Hot Copper Block 1",
+    "mouth_key": "The Hot Copper Block 1",
+    "resolved_scopes": [
+      "Problems/07-Thermal-Systems/002-thermalblock1/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "The Hot Copper Block 1"
+    ],
+    "line": 8,
+    "path": "Problems/07-Thermal-Systems/003-thermalblock2/thermalblock2.tex",
+    "book": "main",
+    "scope": "Problems/07-Thermal-Systems/003-thermalblock2/P",
+    "raw_key": "The Hot Copper Block 1",
+    "mouth_key": "The Hot Copper Block 1",
+    "resolved_scopes": [
+      "Problems/07-Thermal-Systems/002-thermalblock1/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "Op-Amp Differentiator 1"
+    ],
+    "line": 3,
+    "path": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/op-amp-diff-2.tex",
+    "book": "main",
+    "scope": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/P",
+    "raw_key": "Op-Amp Differentiator 1",
+    "mouth_key": "Op-Amp Differentiator 1",
+    "resolved_scopes": [
+      "Problems/09-Op-Amps/004-Op-Amp-Diff-1/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "Op-Amp Differentiator 1"
+    ],
+    "line": 11,
+    "path": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/op-amp-diff-2.tex",
+    "book": "main",
+    "scope": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/P",
+    "raw_key": "Op-Amp Differentiator 1",
+    "mouth_key": "Op-Amp Differentiator 1",
+    "resolved_scopes": [
+      "Problems/09-Op-Amps/004-Op-Amp-Diff-1/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "Euler's Theorem 1"
+    ],
+    "line": 10,
+    "path": "Problems/10-Differential-Equations/005-euler-theorem-2/euler-theorem-2.tex",
+    "book": "main",
+    "scope": "Problems/10-Differential-Equations/005-euler-theorem-2/P",
+    "raw_key": "Euler's Theorem 1",
+    "mouth_key": "Euler's Theorem 1",
+    "resolved_scopes": [
+      "Problems/10-Differential-Equations/004-euler-theorem-1/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "Euler's Theorem 1"
+    ],
+    "line": 10,
+    "path": "Problems/10-Differential-Equations/005-euler-theorem-2/euler-theorem-2.tex",
+    "book": "main",
+    "scope": "Problems/10-Differential-Equations/005-euler-theorem-2/P",
+    "raw_key": "Euler's Theorem 1",
+    "mouth_key": "Euler's Theorem 1",
+    "resolved_scopes": [
+      "Problems/10-Differential-Equations/004-euler-theorem-1/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "Euler's Theorem 1"
+    ],
+    "line": 8,
+    "path": "Problems/10-Differential-Equations/005-euler-theorem-2/euler-theorem-2-solution.tex",
+    "book": "main",
+    "scope": "Problems/10-Differential-Equations/005-euler-theorem-2/S",
+    "raw_key": "Euler's Theorem 1",
+    "mouth_key": "Euler's Theorem 1",
+    "resolved_scopes": [
+      "Problems/10-Differential-Equations/004-euler-theorem-1/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "Euler's Theorem 1"
+    ],
+    "line": 29,
+    "path": "Problems/10-Differential-Equations/005-euler-theorem-2/euler-theorem-2-solution.tex",
+    "book": "main",
+    "scope": "Problems/10-Differential-Equations/005-euler-theorem-2/S",
+    "raw_key": "Euler's Theorem 1",
+    "mouth_key": "Euler's Theorem 1",
+    "resolved_scopes": [
+      "Problems/10-Differential-Equations/004-euler-theorem-1/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "Zero Step Response 1"
+    ],
+    "line": 2,
+    "path": "Problems/10-Differential-Equations/010-zsr-2/zsr-2.tex",
+    "book": "main",
+    "scope": "Problems/10-Differential-Equations/010-zsr-2/P",
+    "raw_key": "Zero Step Response 1",
+    "mouth_key": "Zero Step Response 1",
+    "resolved_scopes": [
+      "Problems/10-Differential-Equations/009-zsr1/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "Zero Step Response 1"
+    ],
+    "line": 10,
+    "path": "Problems/10-Differential-Equations/010-zsr-2/zsr-2.tex",
+    "book": "main",
+    "scope": "Problems/10-Differential-Equations/010-zsr-2/P",
+    "raw_key": "Zero Step Response 1",
+    "mouth_key": "Zero Step Response 1",
+    "resolved_scopes": [
+      "Problems/10-Differential-Equations/009-zsr1/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "Locked Load"
+    ],
+    "line": 3,
+    "path": "Problems/13-Controls/003-Third-Order/Third-Order.tex",
+    "book": "main",
+    "scope": "Problems/13-Controls/003-Third-Order/P",
+    "raw_key": "Locked Load",
+    "mouth_key": "Locked Load",
+    "resolved_scopes": [
+      "Problems/14-Motors-and-Transformers/001-Locked-Load/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "CD Player 1"
+    ],
+    "line": 3,
+    "path": "Problems/16-Case-Studies/002-CD-Player-2/CD-Player-2.tex",
+    "book": "main",
+    "scope": "Problems/16-Case-Studies/002-CD-Player-2/P",
+    "raw_key": "CD Player 1",
+    "mouth_key": "CD Player 1",
+    "resolved_scopes": [
+      "Problems/16-Case-Studies/001-CD-Player-1/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "CD Player 1"
+    ],
+    "line": 7,
+    "path": "Problems/16-Case-Studies/002-CD-Player-2/CD-Player-2-Solution.tex",
+    "book": "main",
+    "scope": "Problems/16-Case-Studies/002-CD-Player-2/S",
+    "raw_key": "CD Player 1",
+    "mouth_key": "CD Player 1",
+    "resolved_scopes": [
+      "Problems/16-Case-Studies/001-CD-Player-1/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "CD Player 1"
+    ],
+    "line": 11,
+    "path": "Problems/16-Case-Studies/003-CD-Player-3/CD-Player-3-Solution.tex",
+    "book": "main",
+    "scope": "Problems/16-Case-Studies/003-CD-Player-3/S",
+    "raw_key": "CD Player 1",
+    "mouth_key": "CD Player 1",
+    "resolved_scopes": [
+      "Problems/16-Case-Studies/001-CD-Player-1/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "Sliding Damped"
+    ],
+    "line": 82,
+    "path": "Problems/16-Case-Studies/003-CD-Player-3/CD-Player-3-Solution.tex",
+    "book": "main",
+    "scope": "Problems/16-Case-Studies/003-CD-Player-3/S",
+    "raw_key": "Sliding Damped",
+    "mouth_key": "Sliding Damped",
+    "resolved_scopes": [
+      "Problems/04-Mechanical-Systems/021-Sliding-Damped/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "Pinewood Derby 1"
+    ],
+    "line": 5,
+    "path": "Problems/16-Case-Studies/005-Pinewood-Derby-2/Pinewood-Derby-2.tex",
+    "book": "main",
+    "scope": "Problems/16-Case-Studies/005-Pinewood-Derby-2/P",
+    "raw_key": "Pinewood Derby 1",
+    "mouth_key": "Pinewood Derby 1",
+    "resolved_scopes": [
+      "Problems/16-Case-Studies/004-Pinewood-Derby-1/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "Pinewood Derby 2"
+    ],
+    "line": 5,
+    "path": "Problems/16-Case-Studies/006-Pinewood-Derby-3/Pinewood-Derby-3.tex",
+    "book": "main",
+    "scope": "Problems/16-Case-Studies/006-Pinewood-Derby-3/P",
+    "raw_key": "Pinewood Derby 2",
+    "mouth_key": "Pinewood Derby 2",
+    "resolved_scopes": [
+      "Problems/16-Case-Studies/005-Pinewood-Derby-2/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "Pinewood Derby 2"
+    ],
+    "line": 8,
+    "path": "Problems/16-Case-Studies/006-Pinewood-Derby-3/Pinewood-Derby-3.tex",
+    "book": "main",
+    "scope": "Problems/16-Case-Studies/006-Pinewood-Derby-3/P",
+    "raw_key": "Pinewood Derby 2",
+    "mouth_key": "Pinewood Derby 2",
+    "resolved_scopes": [
+      "Problems/16-Case-Studies/005-Pinewood-Derby-2/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "Pinewood Derby 2"
+    ],
+    "line": 9,
+    "path": "Problems/16-Case-Studies/006-Pinewood-Derby-3/Pinewood-Derby-3.tex",
+    "book": "main",
+    "scope": "Problems/16-Case-Studies/006-Pinewood-Derby-3/P",
+    "raw_key": "Pinewood Derby 2",
+    "mouth_key": "Pinewood Derby 2",
+    "resolved_scopes": [
+      "Problems/16-Case-Studies/005-Pinewood-Derby-2/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "Pinewood Derby 2"
+    ],
+    "line": 26,
+    "path": "Problems/16-Case-Studies/006-Pinewood-Derby-3/Pinewood-Derby-3-Solution.tex",
+    "book": "main",
+    "scope": "Problems/16-Case-Studies/006-Pinewood-Derby-3/S",
+    "raw_key": "Pinewood Derby 2",
+    "mouth_key": "Pinewood Derby 2",
+    "resolved_scopes": [
+      "Problems/16-Case-Studies/005-Pinewood-Derby-2/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "Pinewood Derby 1"
+    ],
+    "line": 4,
+    "path": "Problems/16-Case-Studies/007-Pinewood-Derby-4/Pinewood-Derby-4.tex",
+    "book": "main",
+    "scope": "Problems/16-Case-Studies/007-Pinewood-Derby-4/P",
+    "raw_key": "Pinewood Derby 1",
+    "mouth_key": "Pinewood Derby 1",
+    "resolved_scopes": [
+      "Problems/16-Case-Studies/004-Pinewood-Derby-1/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "Pinewood Derby 4"
+    ],
+    "line": 5,
+    "path": "Problems/16-Case-Studies/008-Pinewood-Derby-5/Pinewood-Derby-5.tex",
+    "book": "main",
+    "scope": "Problems/16-Case-Studies/008-Pinewood-Derby-5/P",
+    "raw_key": "Pinewood Derby 4",
+    "mouth_key": "Pinewood Derby 4",
+    "resolved_scopes": [
+      "Problems/16-Case-Studies/007-Pinewood-Derby-4/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "Pinewood Derby 4"
+    ],
+    "line": 8,
+    "path": "Problems/16-Case-Studies/008-Pinewood-Derby-5/Pinewood-Derby-5-Solution.tex",
+    "book": "main",
+    "scope": "Problems/16-Case-Studies/008-Pinewood-Derby-5/S",
+    "raw_key": "Pinewood Derby 4",
+    "mouth_key": "Pinewood Derby 4",
+    "resolved_scopes": [
+      "Problems/16-Case-Studies/007-Pinewood-Derby-4/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "Pinewood Derby 4"
+    ],
+    "line": 48,
+    "path": "Problems/16-Case-Studies/008-Pinewood-Derby-5/Pinewood-Derby-5-Solution.tex",
+    "book": "main",
+    "scope": "Problems/16-Case-Studies/008-Pinewood-Derby-5/S",
+    "raw_key": "Pinewood Derby 4",
+    "mouth_key": "Pinewood Derby 4",
+    "resolved_scopes": [
+      "Problems/16-Case-Studies/007-Pinewood-Derby-4/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "Engine Block Vibration 1"
+    ],
+    "line": 3,
+    "path": "Problems/16-Case-Studies/010-Engine-Block-Vibration-2/Engine-Block-Vibration-2.tex",
+    "book": "main",
+    "scope": "Problems/16-Case-Studies/010-Engine-Block-Vibration-2/P",
+    "raw_key": "Engine Block Vibration 1",
+    "mouth_key": "Engine Block Vibration 1",
+    "resolved_scopes": [
+      "Problems/16-Case-Studies/009-Engine-Block-Vibration-1/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "Engine Block Vibration 1"
+    ],
+    "line": 2,
+    "path": "Problems/16-Case-Studies/010-Engine-Block-Vibration-2/Engine-Block-Vibration-2-Solution.tex",
+    "book": "main",
+    "scope": "Problems/16-Case-Studies/010-Engine-Block-Vibration-2/S",
+    "raw_key": "Engine Block Vibration 1",
+    "mouth_key": "Engine Block Vibration 1",
+    "resolved_scopes": [
+      "Problems/16-Case-Studies/009-Engine-Block-Vibration-1/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "Engine Block Vibration 1"
+    ],
+    "line": 66,
+    "path": "Problems/16-Case-Studies/010-Engine-Block-Vibration-2/Engine-Block-Vibration-2-Solution.tex",
+    "book": "main",
+    "scope": "Problems/16-Case-Studies/010-Engine-Block-Vibration-2/S",
+    "raw_key": "Engine Block Vibration 1",
+    "mouth_key": "Engine Block Vibration 1",
+    "resolved_scopes": [
+      "Problems/16-Case-Studies/009-Engine-Block-Vibration-1/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "Engine Block Vibration 1"
+    ],
+    "line": 90,
+    "path": "Problems/16-Case-Studies/010-Engine-Block-Vibration-2/Engine-Block-Vibration-2-Solution.tex",
+    "book": "main",
+    "scope": "Problems/16-Case-Studies/010-Engine-Block-Vibration-2/S",
+    "raw_key": "Engine Block Vibration 1",
+    "mouth_key": "Engine Block Vibration 1",
+    "resolved_scopes": [
+      "Problems/16-Case-Studies/009-Engine-Block-Vibration-1/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "Engine Block Vibration 1"
+    ],
+    "line": 3,
+    "path": "Problems/16-Case-Studies/011-Engine-Block-Vibration-3/Engine-Block-Vibration-3.tex",
+    "book": "main",
+    "scope": "Problems/16-Case-Studies/011-Engine-Block-Vibration-3/P",
+    "raw_key": "Engine Block Vibration 1",
+    "mouth_key": "Engine Block Vibration 1",
+    "resolved_scopes": [
+      "Problems/16-Case-Studies/009-Engine-Block-Vibration-1/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "Engine Block Vibration 1"
+    ],
+    "line": 6,
+    "path": "Problems/16-Case-Studies/011-Engine-Block-Vibration-3/Engine-Block-Vibration-3-Solution.tex",
+    "book": "main",
+    "scope": "Problems/16-Case-Studies/011-Engine-Block-Vibration-3/S",
+    "raw_key": "Engine Block Vibration 1",
+    "mouth_key": "Engine Block Vibration 1",
+    "resolved_scopes": [
+      "Problems/16-Case-Studies/009-Engine-Block-Vibration-1/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "Plate On Springs 1"
+    ],
+    "line": 2,
+    "path": "Problems/16-Case-Studies/013-Plate-On-Springs-2/Plate-On-Springs-2-Solution.tex",
+    "book": "main",
+    "scope": "Problems/16-Case-Studies/013-Plate-On-Springs-2/S",
+    "raw_key": "Plate On Springs 1",
+    "mouth_key": "Plate On Springs 1",
+    "resolved_scopes": [
+      "Problems/16-Case-Studies/012-Plate-On-Springs-1/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "Plate On Springs 1"
+    ],
+    "line": 28,
+    "path": "Problems/16-Case-Studies/013-Plate-On-Springs-2/Plate-On-Springs-2-Solution.tex",
+    "book": "main",
+    "scope": "Problems/16-Case-Studies/013-Plate-On-Springs-2/S",
+    "raw_key": "Plate On Springs 1",
+    "mouth_key": "Plate On Springs 1",
+    "resolved_scopes": [
+      "Problems/16-Case-Studies/012-Plate-On-Springs-1/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "Servo Position Control"
+    ],
+    "line": 3,
+    "path": "Problems/16-Case-Studies/020-Servo-Frequency-Compensation/Servo-Frequency-Compensation.tex",
+    "book": "main",
+    "scope": "Problems/16-Case-Studies/020-Servo-Frequency-Compensation/P",
+    "raw_key": "Servo Position Control",
+    "mouth_key": "Servo Position Control",
+    "resolved_scopes": [
+      "Problems/16-Case-Studies/019-Servo-Position-Control/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "Servo Position Control"
+    ],
+    "line": 3,
+    "path": "Problems/16-Case-Studies/021-Servo-Torque-Disturbance/Servo-Torque-Disturbance.tex",
+    "book": "main",
+    "scope": "Problems/16-Case-Studies/021-Servo-Torque-Disturbance/P",
+    "raw_key": "Servo Position Control",
+    "mouth_key": "Servo Position Control",
+    "resolved_scopes": [
+      "Problems/16-Case-Studies/019-Servo-Position-Control/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "Servo Frequency Compensation"
+    ],
+    "line": 3,
+    "path": "Problems/16-Case-Studies/021-Servo-Torque-Disturbance/Servo-Torque-Disturbance.tex",
+    "book": "main",
+    "scope": "Problems/16-Case-Studies/021-Servo-Torque-Disturbance/P",
+    "raw_key": "Servo Frequency Compensation",
+    "mouth_key": "Servo Frequency Compensation",
+    "resolved_scopes": [
+      "Problems/16-Case-Studies/020-Servo-Frequency-Compensation/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "Plate On Springs Damped 1"
+    ],
+    "line": 3,
+    "path": "Problems/16-Case-Studies/023-Plate-On-Springs-Damped-2/Plate-On-Springs-Damped-2.tex",
+    "book": "main",
+    "scope": "Problems/16-Case-Studies/023-Plate-On-Springs-Damped-2/P",
+    "raw_key": "Plate On Springs Damped 1",
+    "mouth_key": "Plate On Springs Damped 1",
+    "resolved_scopes": [
+      "Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "Plate On Springs Damped 1"
+    ],
+    "line": 11,
+    "path": "Problems/16-Case-Studies/023-Plate-On-Springs-Damped-2/Plate-On-Springs-Damped-2-Solution.tex",
+    "book": "main",
+    "scope": "Problems/16-Case-Studies/023-Plate-On-Springs-Damped-2/S",
+    "raw_key": "Plate On Springs Damped 1",
+    "mouth_key": "Plate On Springs Damped 1",
+    "resolved_scopes": [
+      "Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "Plate On Springs Damped 1"
+    ],
+    "line": 24,
+    "path": "Problems/16-Case-Studies/023-Plate-On-Springs-Damped-2/Plate-On-Springs-Damped-2-Solution.tex",
+    "book": "main",
+    "scope": "Problems/16-Case-Studies/023-Plate-On-Springs-Damped-2/S",
+    "raw_key": "Plate On Springs Damped 1",
+    "mouth_key": "Plate On Springs Damped 1",
+    "resolved_scopes": [
+      "Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "Plate On Springs Damped 1"
+    ],
+    "line": 3,
+    "path": "Problems/16-Case-Studies/024-Plate-On-Springs-Damped-3/Plate-On-Springs-Damped-3.tex",
+    "book": "main",
+    "scope": "Problems/16-Case-Studies/024-Plate-On-Springs-Damped-3/P",
+    "raw_key": "Plate On Springs Damped 1",
+    "mouth_key": "Plate On Springs Damped 1",
+    "resolved_scopes": [
+      "Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "Plate On Springs Damped 2"
+    ],
+    "line": 8,
+    "path": "Problems/16-Case-Studies/024-Plate-On-Springs-Damped-3/Plate-On-Springs-Damped-3.tex",
+    "book": "main",
+    "scope": "Problems/16-Case-Studies/024-Plate-On-Springs-Damped-3/P",
+    "raw_key": "Plate On Springs Damped 2",
+    "mouth_key": "Plate On Springs Damped 2",
+    "resolved_scopes": [
+      "Problems/16-Case-Studies/023-Plate-On-Springs-Damped-2/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "Plate On Springs Damped 1"
+    ],
+    "line": 8,
+    "path": "Problems/16-Case-Studies/024-Plate-On-Springs-Damped-3/Plate-On-Springs-Damped-3.tex",
+    "book": "main",
+    "scope": "Problems/16-Case-Studies/024-Plate-On-Springs-Damped-3/P",
+    "raw_key": "Plate On Springs Damped 1",
+    "mouth_key": "Plate On Springs Damped 1",
+    "resolved_scopes": [
+      "Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "Plate On Springs Damped 1"
+    ],
+    "line": 2,
+    "path": "Problems/16-Case-Studies/024-Plate-On-Springs-Damped-3/Plate-On-Springs-Damped-3-Solution.tex",
+    "book": "main",
+    "scope": "Problems/16-Case-Studies/024-Plate-On-Springs-Damped-3/S",
+    "raw_key": "Plate On Springs Damped 1",
+    "mouth_key": "Plate On Springs Damped 1",
+    "resolved_scopes": [
+      "Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "Plate On Springs Damped 1"
+    ],
+    "line": 17,
+    "path": "Problems/16-Case-Studies/024-Plate-On-Springs-Damped-3/Plate-On-Springs-Damped-3-Solution.tex",
+    "book": "main",
+    "scope": "Problems/16-Case-Studies/024-Plate-On-Springs-Damped-3/S",
+    "raw_key": "Plate On Springs Damped 1",
+    "mouth_key": "Plate On Springs Damped 1",
+    "resolved_scopes": [
+      "Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "Plate On Springs Damped 1"
+    ],
+    "line": 33,
+    "path": "Problems/16-Case-Studies/024-Plate-On-Springs-Damped-3/Plate-On-Springs-Damped-3-Solution.tex",
+    "book": "main",
+    "scope": "Problems/16-Case-Studies/024-Plate-On-Springs-Damped-3/S",
+    "raw_key": "Plate On Springs Damped 1",
+    "mouth_key": "Plate On Springs Damped 1",
+    "resolved_scopes": [
+      "Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "Plate On Springs Damped 1"
+    ],
+    "line": 3,
+    "path": "Problems/16-Case-Studies/025-Plate-On-Springs-Damped-4/Plate-On-Springs-Damped-4.tex",
+    "book": "main",
+    "scope": "Problems/16-Case-Studies/025-Plate-On-Springs-Damped-4/P",
+    "raw_key": "Plate On Springs Damped 1",
+    "mouth_key": "Plate On Springs Damped 1",
+    "resolved_scopes": [
+      "Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "Plate On Springs Damped 1"
+    ],
+    "line": 3,
+    "path": "Problems/16-Case-Studies/026-Plate-On-Springs-Damped-5/Plate-On-Springs-Damped-5.tex",
+    "book": "main",
+    "scope": "Problems/16-Case-Studies/026-Plate-On-Springs-Damped-5/P",
+    "raw_key": "Plate On Springs Damped 1",
+    "mouth_key": "Plate On Springs Damped 1",
+    "resolved_scopes": [
+      "Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "Plate On Springs Damped 1"
+    ],
+    "line": 3,
+    "path": "Problems/16-Case-Studies/027-Plate-On-Springs-Damped-6/Plate-On-Springs-Damped-6.tex",
+    "book": "main",
+    "scope": "Problems/16-Case-Studies/027-Plate-On-Springs-Damped-6/P",
+    "raw_key": "Plate On Springs Damped 1",
+    "mouth_key": "Plate On Springs Damped 1",
+    "resolved_scopes": [
+      "Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/P"
+    ]
+  },
+  {
+    "macro": "probref",
+    "star": false,
+    "arguments": [
+      "Shipping Crate 1"
+    ],
+    "line": 3,
+    "path": "Problems/16-Case-Studies/029-Shipping-Crate-2/Shipping-Crate-2.tex",
+    "book": "main",
+    "scope": "Problems/16-Case-Studies/029-Shipping-Crate-2/P",
+    "raw_key": "Shipping Crate 1",
+    "mouth_key": "Shipping Crate 1",
+    "resolved_scopes": [
+      "Problems/16-Case-Studies/028-Shipping-Crate-1/P"
+    ]
+  }
+]

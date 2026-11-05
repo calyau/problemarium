@@ -1,0 +1,85 @@
+{
+  "source_pin": "6ea89292546a5dc8bf4137fcce57c6aba9a8ec47",
+  "phase": "source-derived readiness only, no generator/TeX/PDF acceptance",
+  "book_problems": {
+    "main": 213,
+    "staged": 1
+  },
+  "topic_counts": {
+    "main": 20,
+    "staged": 1
+  },
+  "solution_states": {
+    "main": {
+      "absent": 63,
+      "nonempty": 134,
+      "placeholder": 16
+    },
+    "staged": {
+      "placeholder": 1
+    }
+  },
+  "selected_tex_files": 365,
+  "selected_figure_calls": 446,
+  "selected_unique_asset_files": 439,
+  "macro_counts": {
+    "figref": 272,
+    "probref": 58,
+    "label": 40,
+    "ref": 11,
+    "eqref": 30,
+    "href": 2
+  },
+  "attachment_counts": {
+    "main": 40
+  },
+  "attachment_roles": {
+    "solution": 33,
+    "problem": 7
+  },
+  "stable_heading_count": 428,
+  "combined_p_s_ambiguous_aliases": {
+    "main": {
+      "Structure of Higher Order System Solutions": [
+        "Problems/03-Higher-Order-Systems/001-structure-higher/P",
+        "Problems/03-Higher-Order-Systems/002-structure-higher/P"
+      ],
+      "Structure of Higher Order System Solutions Solution": [
+        "Problems/03-Higher-Order-Systems/001-structure-higher/S",
+        "Problems/03-Higher-Order-Systems/002-structure-higher/S"
+      ],
+      "Recitation 12": [
+        "Problems/20-Recitation-Quizzes/013-R12Q/P",
+        "Problems/20-Recitation-Quizzes/014-R13Q/P"
+      ],
+      "Recitation 12 Solution": [
+        "Problems/20-Recitation-Quizzes/013-R12Q/S",
+        "Problems/20-Recitation-Quizzes/014-R13Q/S"
+      ]
+    },
+    "staged": {}
+  },
+  "probref_requests": 58,
+  "probref_issues": [],
+  "ordinary_local_ref_issues": [],
+  "longest_caption": {
+    "macro": "fig",
+    "star": false,
+    "arguments": [
+      "first1",
+      "width=4.5in",
+      "Step response and pole-zero plots for\n$a=$0.05,\n0.09, 0.11.  (a) Step response for $a=0.05$. (b) Pole-zero plot for\n$a=0.05$. (c) Step response for $a=0.09$. (d) Pole-zero plot for\n$a=0.09$. (e) Step response for $a=0.11$. (f) Pole-zero plot for\n$a=0.11$. "
+    ],
+    "line": 40,
+    "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/001-First-Order-Zeros/First-Order-Zeros-solution.tex",
+    "book": "main",
+    "scope": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/001-First-Order-Zeros/S",
+    "token": "first1",
+    "options": "width=4.5in",
+    "caption": "Step response and pole-zero plots for\n$a=$0.05,\n0.09, 0.11.  (a) Step response for $a=0.05$. (b) Pole-zero plot for\n$a=0.05$. (c) Step response for $a=0.09$. (d) Pole-zero plot for\n$a=0.09$. (e) Step response for $a=0.11$. (f) Pole-zero plot for\n$a=0.11$. ",
+    "caption_length": 256,
+    "actual_asset": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/001-First-Order-Zeros/first1.pdf",
+    "asset_sha256": "91f651091e96e258183604302ef18495dd2bf55d36510fbd74cb30de5bad5f9e"
+  },
+  "nonempty_state_not_mathematical_verification": true
+}

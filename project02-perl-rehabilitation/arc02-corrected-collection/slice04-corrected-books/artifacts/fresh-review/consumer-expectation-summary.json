@@ -1,0 +1,31 @@
+{
+  "source_pin": "6ea89292546a5dc8bf4137fcce57c6aba9a8ec47",
+  "alias_pool_counts": {
+    "main": {
+      "phase_heading_candidates": 426,
+      "distinct_alias_strings": 422,
+      "ambiguous_alias_strings": 4,
+      "eligible_legacy_aliases": 418
+    },
+    "staged": {
+      "phase_heading_candidates": 2,
+      "distinct_alias_strings": 2,
+      "ambiguous_alias_strings": 0,
+      "eligible_legacy_aliases": 2
+    }
+  },
+  "stable_problem_labels": 428,
+  "eligible_legacy_aliases": 420,
+  "expected_literal_ordinary_labels": 40,
+  "expected_figure_labels": 446,
+  "expected_authored_label_events_excluding_package_generated_labels": 1334,
+  "unchanged_selected_tex": 363,
+  "url_only_selected_tex": 2,
+  "original_ordinary_m": 100,
+  "original_unique_m_contents": 54,
+  "new_nested_m": 40,
+  "expected_final_ordinary_m": 140,
+  "expected_final_unique_m_contents": 54,
+  "expected_final_parser_inputs": 154,
+  "basis": "independent literal source/selection expectations; actual final aux, consumer inputs, filenames and expanded parser execution remain pending"
+}

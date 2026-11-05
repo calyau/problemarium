@@ -1,0 +1,12 @@
+{
+  "phase": "readiness planning-only accuracy verification; no source/runtime or finalArc2 verdict",
+  "commit": "b8e6707179fd736515aa2e78695fe3ed3bbe19cb",
+  "only_changed_path": "project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/ledger.md",
+  "intro_exact_replacement": 1,
+  "notes_exact_replacements": 6,
+  "all7_ids_criteria_verify_significance_origin_status_evidence_cells_unchanged": true,
+  "E1_06_row_entirely_unchanged": true,
+  "parent_blob_sha256": "61d6de9f9982088e70ce519318220a6e3c83007b596bf4cabab946e7c2831136",
+  "corrected_blob_sha256": "3827e3c5a181c5f1444d25eb533a4014f82c10249eee3345b518d0812010c8f3",
+  "resolved": "previous stale intro/companion-pending wording; no acceptance reversal or report/source change"
+}

@@ -1,0 +1,21 @@
+# Root output QA: corrected books
+
+**PASS within the scope below.** Exact production pin `54596d103cfd380f2ce935ea4d71162b567d2ef6`. Owner acceptance, saved-product copying, and final project composition are separate gates.
+
+The main book has 683 pages and the staged book six. All 689 pages were rendered at 60 dpi and visually inspected as page-labelled atlases. The final comparison independently found 667 unchanged main pages and five unchanged staged pages. Exactly the expected 16 main placeholder-message pages and staged page 6 changed; every changed page was reinspected at 144 dpi. No clipping, overlapping footer/caption, missing figure, or newly blank page was found. Main pages 31 and 62 were flagged at atlas size and cleared at 144 dpi.
+
+Reading-size review covers 97 main pages and all six staged pages at 144 dpi: all 52 reduced figure calls, the known tall op-amp diagrams, Kid-Skid scans, all seven intrinsic-rotation pages, longest captions, approved equation/title/lettering/missing-answer edits, and every changed unavailable-solution notice. Seventy-three main-page inspections carry forward only through identical final 144 dpi PNG hashes; 24 additional main pages and all six staged pages were inspected directly from the final PDF renders. The complete page lists, hashes, and review method are in `root-output-qa.json`.
+
+The verified 42-file active payload (two PDFs plus 40 nested MATLAB downloads) was ZIP-packed, extracted under `relocated Δ bundle with spaces`, and every payload hash checked. Official PDF.js 6.5.438 in isolated Chromium 156.0.8078.4 opened both relocated books. All 40 actual DOM link clicks downloaded the independently mapped canonical bytes and intended filenames, with problem/solution roles and source scopes preserved. There were no viewer JavaScript errors. The staged book has no download actions. The unmodified viewer uses its supported `docBaseUrl` setting, explicitly equal to the loaded PDF URL; the loopback server serves target files as attachments. External requests are blocked. No native Preview, file://, Firefox GUI, or universal-viewer claim is made.
+
+Main SHA-256: `3a5d5f0c26dc338baeee4cd8933169a358c907abe0f0c482bd9a1667f5b64fba`. Staged SHA-256: `8ceae940854d75f45f90a8921d6287cf57ab15d7477bb6c998c47c467f0f66a7`. Checked active-payload ZIP SHA-256: `2469349dc57bb1cf8ebad68bddb78b7b1b987c9360709d27eab27a28a3fc29f3`.
+
+## Evidence and limits
+
+`input-and-relocation-proof.json` verifies all 56 released local identities, manifest, independent target-map identity, actual actions, base absence and copied/extracted payloads. `exact-page-comparison.json` binds every candidate/final 60 dpi page hash. `full-size-rendered-pages.json` and `root-output-qa.json` bind the 144 dpi pages. `actual-viewer-01/viewer-results.json` contains click boxes, resolved targets, download filenames/bytes/hashes and HTTP request records; screenshots are retained in that directory. Full renders remain in this private QA directory.
+
+Poppler 26.04's supplemental word-box extractor aborts with a C++ string-range error on a controlled fixture and the actual books. Its result is explicitly unavailable, not zero errors; logs remain retained. The all-page visual review and separately reproduced strict 446-figure geometry checks provide the available layout evidence. Main-book imported assets retain unembedded font resources (ArialMT, Helvetica, Symbol, Times-Italic, Times-Roman, TimesNewRomanPS-BoldMT, TimesNewRomanPS-ItalicMT, TimesNewRomanPSMT); font substitution and legacy scan/typography quality remain documented limits. Main page 21's plain-text parameter arrays are inherited and complete, while its alternate page 22 is formatted. Teaching source and plot assets were not rewritten for appearance.
+
+P2-12's proposed plus-sign and script-name corrections are still pending the separate content-owner decision. Mathematical correctness of the entire collection and native MATLAB/Simulink compatibility are not certified by this output review.
+
+The first new-packet preparer stopped on an absent optional `supportingArtifacts` field before any payload copying. That failed empty preparation is retained separately; the corrected helper read the actual packet schema and completed all identity checks. The superseded 13eed renders and UI results remain explicitly superseded.

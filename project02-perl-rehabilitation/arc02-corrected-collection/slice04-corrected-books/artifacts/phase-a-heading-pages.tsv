@@ -1,0 +1,849 @@
+collection	label	number	physical_page	pdf_destination
+main	prob:id:Problems/01-1st-Order-Systems/001-First-Order/P	1.1	13	subsection.4
+main	prob:First Order Time Constant	1.1	13	subsection.4
+main	prob:id:Problems/01-1st-Order-Systems/002-Rise-Settle/P	1.2	14	subsection.8
+main	prob:Rise and Settling Times	1.2	14	subsection.8
+main	prob:id:Problems/01-1st-Order-Systems/003-First-order-system-response/P	1.3	15	subsection.9
+main	prob:First Order System Response	1.3	15	subsection.9
+main	prob:id:Problems/02-2nd-Order-Systems/001-Second-order-system-response/P	2.1	16	subsection.11
+main	prob:Second-Order System Response	2.1	16	subsection.11
+main	prob:id:Problems/02-2nd-Order-Systems/002-Second-Order/P	2.2	17	subsection.12
+main	prob:Second Order Responses	2.2	17	subsection.12
+main	prob:id:Problems/02-2nd-Order-Systems/003-Second-Order-Derivation/P	2.3	19	subsection.15
+main	prob:Second Order Derivation	2.3	19	subsection.15
+main	prob:id:Problems/02-2nd-Order-Systems/004-Second-Order-Derivation-2/P	2.4	20	subsection.16
+main	prob:Second Order Derivation Continued	2.4	20	subsection.16
+main	prob:id:Problems/03-Higher-Order-Systems/001-structure-higher/P	3.1	21	subsection.18
+main	prob:id:Problems/03-Higher-Order-Systems/002-structure-higher/P	3.2	22	subsection.19
+main	prob:id:Problems/04-Mechanical-Systems/001-Balloon/P	4.1	23	subsection.21
+main	prob:Balloon	4.1	23	subsection.21
+main	prob:id:Problems/04-Mechanical-Systems/002-Bungee-Jumper/P	4.2	24	subsection.23
+main	prob:Bungee Jumper	4.2	24	subsection.23
+main	prob:id:Problems/04-Mechanical-Systems/003-Elevator-Model/P	4.3	25	subsection.24
+main	prob:Elevator Model	4.3	25	subsection.24
+main	prob:id:Problems/04-Mechanical-Systems/004-Hoisting-for-Engineers/P	4.4	26	subsection.26
+main	prob:Hoisting for Engineers	4.4	26	subsection.26
+main	prob:id:Problems/04-Mechanical-Systems/005-Blocked-Springs/P	4.5	28	subsection.29
+main	prob:Blocked Springs	4.5	28	subsection.29
+main	prob:id:Problems/04-Mechanical-Systems/006-Engine-Vibration/P	4.6	30	subsection.37
+main	prob:Engine Vibration	4.6	30	subsection.37
+main	prob:id:Problems/04-Mechanical-Systems/007-Garage-Door/P	4.7	31	subsection.38
+main	prob:Garage Door	4.7	31	subsection.38
+main	prob:id:Problems/04-Mechanical-Systems/008-Rotating-Damped/P	4.8	33	subsection.41
+main	prob:Rotating Damped	4.8	33	subsection.41
+main	prob:id:Problems/04-Mechanical-Systems/009-Car-Suspension-1/P	4.9	34	subsection.43
+main	prob:Car Suspension 1	4.9	34	subsection.43
+main	prob:id:Problems/04-Mechanical-Systems/010-disk-drive/P	4.10	35	subsection.45
+main	prob:Disk Drive	4.10	35	subsection.45
+main	prob:id:Problems/04-Mechanical-Systems/011-Crashworthiness/P	4.11	37	subsection.52
+main	prob:Crashworthiness	4.11	37	subsection.52
+main	prob:id:Problems/04-Mechanical-Systems/012-Nonlinear-Rotational-System/P	4.12	39	subsection.56
+main	prob:Nonlinear Rotational System	4.12	39	subsection.56
+main	prob:id:Problems/04-Mechanical-Systems/013-developing-diffeq/P	4.13	40	subsection.58
+main	prob:Developing Differential Equations	4.13	40	subsection.58
+main	prob:id:Problems/04-Mechanical-Systems/014-MK-Freq-Response/P	4.14	41	subsection.60
+main	prob:Mass Spring System Frequency Response	4.14	41	subsection.60
+main	prob:id:Problems/04-Mechanical-Systems/015-Modeling/P	4.15	42	subsection.62
+main	prob:Modeling Practice	4.15	42	subsection.62
+main	prob:id:Problems/04-Mechanical-Systems/016-Small-Motion/P	4.16	43	subsection.66
+main	prob:Small Motion Transfer Function	4.16	43	subsection.66
+main	prob:id:Problems/04-Mechanical-Systems/017-MKB-Freq-Response/P	4.17	44	subsection.68
+main	prob:Mass Spring Damper System Frequency Response 1	4.17	44	subsection.68
+main	prob:id:Problems/04-Mechanical-Systems/018-MKB2-Freq-Response/P	4.18	45	subsection.70
+main	prob:Mass Spring Damper System Frequency Response 2	4.18	45	subsection.70
+main	prob:id:Problems/04-Mechanical-Systems/019-Propeller-Shaft-Vibration/P	4.19	46	subsection.72
+main	prob:Propeller Shaft Vibration	4.19	46	subsection.72
+main	prob:id:Problems/04-Mechanical-Systems/020-safe-packaging/P	4.20	47	subsection.73
+main	prob:Safe Packaging	4.20	47	subsection.73
+main	prob:id:Problems/04-Mechanical-Systems/021-Sliding-Damped/P	4.21	48	subsection.75
+main	prob:Sliding Damped	4.21	48	subsection.75
+main	prob:id:Problems/04-Mechanical-Systems/022-Toy-Flywheel/P	4.22	49	subsection.77
+main	prob:Toy Flywheel	4.22	49	subsection.77
+main	prob:id:Problems/04-Mechanical-Systems/023-Truck-Shocks/P	4.23	50	subsection.79
+main	prob:Truck Shocks	4.23	50	subsection.79
+main	prob:id:Problems/04-Mechanical-Systems/024-Car-Suspension-2/P	4.24	51	subsection.80
+main	prob:Car Suspension 2	4.24	51	subsection.80
+main	prob:id:Problems/04-Mechanical-Systems/025-Kid-Skid/P	4.25	52	subsection.86
+main	prob:Kid-Skid	4.25	52	subsection.86
+main	prob:id:Problems/04-Mechanical-Systems/026-Rolling-Machine/P	4.26	53	subsection.88
+main	prob:Rolling Machine	4.26	53	subsection.88
+main	prob:id:Problems/04-Mechanical-Systems/027-Sunday-Bike-Ride/P	4.27	54	subsection.91
+main	prob:Sunday Bike Ride	4.27	54	subsection.91
+main	prob:id:Problems/04-Mechanical-Systems/028-massspringdampers-1/P	4.28	55	subsection.93
+main	prob:Compound Mass Spring Damper System 1	4.28	55	subsection.93
+main	prob:id:Problems/04-Mechanical-Systems/029-massspringdampers-2/P	4.29	57	subsection.95
+main	prob:Compound Mass Spring Damper System 2	4.29	57	subsection.95
+main	prob:id:Problems/04-Mechanical-Systems/030-Wind-Induced-Building-Vibrations/P	4.30	58	subsection.97
+main	prob:Wind Induced Building Vibrations	4.30	58	subsection.97
+main	prob:id:Problems/05-Electrical-Systems/001-Camera-Flash/P	5.1	60	subsection.101
+main	prob:Camera Flash Circuit	5.1	60	subsection.101
+main	prob:id:Problems/05-Electrical-Systems/002-battery/P	5.2	61	subsection.102
+main	prob:Batteries and Capacitors	5.2	61	subsection.102
+main	prob:id:Problems/05-Electrical-Systems/003-Loaded-Motor/P	5.3	65	subsection.116
+main	prob:Loaded Motor	5.3	65	subsection.116
+main	prob:id:Problems/06-Fluid-Systems/001-Rotational-Fluid-System/P	6.1	66	subsection.119
+main	prob:Rotational Fluid System	6.1	66	subsection.119
+main	prob:id:Problems/06-Fluid-Systems/002-fluid-leak/P	6.2	67	subsection.121
+main	prob:Fluid Leak	6.2	67	subsection.121
+main	prob:id:Problems/06-Fluid-Systems/003-shower/P	6.3	68	subsection.123
+main	prob:Where'd the water go?	6.3	68	subsection.123
+main	prob:id:Problems/07-Thermal-Systems/001-thermal-block/P	7.1	70	subsection.127
+main	prob:Thermal Block Question	7.1	70	subsection.127
+main	prob:id:Problems/07-Thermal-Systems/002-thermalblock1/P	7.2	71	subsection.129
+main	prob:The Hot Copper Block 1	7.2	71	subsection.129
+main	prob:id:Problems/07-Thermal-Systems/003-thermalblock2/P	7.3	73	subsection.131
+main	prob:The Hot Copper Block 2	7.3	73	subsection.131
+main	prob:id:Problems/07-Thermal-Systems/004-transistor/P	7.4	74	subsection.133
+main	prob:Transistor on heat sink	7.4	74	subsection.133
+main	prob:id:Problems/08-Circuits/001-RC-Transfer-Function/P	8.1	76	subsection.136
+main	prob:RC Transfer Function	8.1	76	subsection.136
+main	prob:id:Problems/08-Circuits/002-RLC-Transfer-Function/P	8.2	77	subsection.138
+main	prob:RLC Transfer Function	8.2	77	subsection.138
+main	prob:id:Problems/08-Circuits/003-Bandpass-Filter/P	8.3	78	subsection.140
+main	prob:Bandpass Filter	8.3	78	subsection.140
+main	prob:id:Problems/08-Circuits/004-LC-Circuit-Differential-Equations/P	8.4	80	subsection.142
+main	prob:LC Circuit Differential Equations	8.4	80	subsection.142
+main	prob:id:Problems/08-Circuits/005-equivalent-impedance/P	8.5	81	subsection.144
+main	prob:Equivalent Impedance	8.5	81	subsection.144
+main	prob:id:Problems/08-Circuits/006-Circuit-Response/P	8.6	82	subsection.146
+main	prob:Circuit Response	8.6	82	subsection.146
+main	prob:id:Problems/08-Circuits/007-LRC-Circuit-1/P	8.7	84	subsection.151
+main	prob:LRC Circuit 1	8.7	84	subsection.151
+main	prob:id:Problems/08-Circuits/008-LRC-Circuit-2/P	8.8	85	subsection.153
+main	prob:LRC Circuit 2	8.8	85	subsection.153
+main	prob:id:Problems/08-Circuits/009-circuitstep/P	8.9	86	subsection.155
+main	prob:LR Circuit Step	8.9	86	subsection.155
+main	prob:id:Problems/09-Op-Amps/001-Opamp-Arithmetic/P	9.1	88	subsection.159
+main	prob:Opamp Arithmetic	9.1	88	subsection.159
+main	prob:id:Problems/09-Op-Amps/002-Inverting-Op-Amp/P	9.2	89	subsection.160
+main	prob:Inverting Op-Amp	9.2	89	subsection.160
+main	prob:id:Problems/09-Op-Amps/003-Opamp-Transfer-Function/P	9.3	90	subsection.162
+main	prob:Opamp Transfer Function	9.3	90	subsection.162
+main	prob:id:Problems/09-Op-Amps/004-Op-Amp-Diff-1/P	9.4	91	subsection.163
+main	prob:Op-Amp Differentiator 1	9.4	91	subsection.163
+main	prob:id:Problems/09-Op-Amps/005-Op-Amp-PI/P	9.5	92	subsection.165
+main	prob:Op-Amp Proportional plus Integral Controller	9.5	92	subsection.165
+main	prob:id:Problems/09-Op-Amps/006-Op-Amp-Circuit-Design-1/P	9.6	93	subsection.167
+main	prob:Op-Amp Circuit Design 1	9.6	93	subsection.167
+main	prob:id:Problems/09-Op-Amps/007-Op-Amp-Block/P	9.7	94	subsection.168
+main	prob:Op-Amp Block Diagram	9.7	94	subsection.168
+main	prob:id:Problems/09-Op-Amps/008-Op-Amp-Circuit-Design-2/P	9.8	95	subsection.170
+main	prob:Op-Amp Circuit Design 2	9.8	95	subsection.170
+main	prob:id:Problems/09-Op-Amps/009-Op-Amp-Diff-2/P	9.9	96	subsection.172
+main	prob:Op-Amp Differentiator 2	9.9	96	subsection.172
+main	prob:id:Problems/09-Op-Amps/010-RC-OpAmp/P	9.10	97	subsection.174
+main	prob:RC Op-Amp Frequency Response	9.10	97	subsection.174
+main	prob:id:Problems/10-Differential-Equations/001-diff-eq-1/P	10.1	98	subsection.178
+main	prob:Differential Equations 1	10.1	98	subsection.178
+main	prob:id:Problems/10-Differential-Equations/002-diff-eq-2/P	10.2	99	subsection.179
+main	prob:Differential Equations 2	10.2	99	subsection.179
+main	prob:id:Problems/10-Differential-Equations/003-diff-eq-3/P	10.3	100	subsection.180
+main	prob:Differential Equations 3	10.3	100	subsection.180
+main	prob:id:Problems/10-Differential-Equations/004-euler-theorem-1/P	10.4	101	subsection.181
+main	prob:Euler's Theorem 1	10.4	101	subsection.181
+main	prob:id:Problems/10-Differential-Equations/005-euler-theorem-2/P	10.5	102	subsection.182
+main	prob:Euler's Theorem 2	10.5	102	subsection.182
+main	prob:id:Problems/10-Differential-Equations/006-Force-Step/P	10.6	103	subsection.183
+main	prob:Force Steps	10.6	103	subsection.183
+main	prob:id:Problems/10-Differential-Equations/007-Input-Output/P	10.7	104	subsection.184
+main	prob:Input for Zero Output	10.7	104	subsection.184
+main	prob:id:Problems/10-Differential-Equations/008-zir/P	10.8	105	subsection.186
+main	prob:Zero Input Response	10.8	105	subsection.186
+main	prob:id:Problems/10-Differential-Equations/009-zsr1/P	10.9	106	subsection.188
+main	prob:Zero Step Response 1	10.9	106	subsection.188
+main	prob:id:Problems/10-Differential-Equations/010-zsr-2/P	10.10	107	subsection.190
+main	prob:Zero Step Response 2	10.10	107	subsection.190
+main	prob:id:Problems/10-Differential-Equations/011-Nonlinear-String-System/P	10.11	108	subsection.191
+main	prob:Nonlinear String System	10.11	108	subsection.191
+main	prob:id:Problems/10-Differential-Equations/012-homogenous/P	10.12	109	subsection.193
+main	prob:Homogenous and Particular Solutions	10.12	109	subsection.193
+main	prob:id:Problems/11-Frequency-Response/001-Circuit-Bode-Plots/P	11.1	111	subsection.197
+main	prob:Circuit Bode Plots	11.1	111	subsection.197
+main	prob:id:Problems/11-Frequency-Response/002-Sketch-Bode-Plots/P	11.2	112	subsection.199
+main	prob:Sketch Bode Plots	11.2	112	subsection.199
+main	prob:id:Problems/11-Frequency-Response/003-LC-Frequency-Response/P	11.3	113	subsection.200
+main	prob:LC Circuit Frequency Response	11.3	113	subsection.200
+main	prob:id:Problems/11-Frequency-Response/004-LRC-Frequency-Response/P	11.4	114	subsection.202
+main	prob:LRC Circuit Frequency Response	11.4	114	subsection.202
+main	prob:id:Problems/11-Frequency-Response/005-Pole-Zero-Plots/P	11.5	115	subsection.204
+main	prob:Pole-Zero Plots	11.5	115	subsection.204
+main	prob:id:Problems/12-Signals,-Transforms,-and-Transfer-Functions/001-First-Order-Zeros/P	12.1	116	subsection.207
+main	prob:First Order Zeros	12.1	116	subsection.207
+main	prob:id:Problems/12-Signals,-Transforms,-and-Transfer-Functions/002-Laplace/P	12.2	117	subsection.208
+main	prob:Laplace Practice	12.2	117	subsection.208
+main	prob:id:Problems/12-Signals,-Transforms,-and-Transfer-Functions/003-Step-Zero/P	12.3	118	subsection.209
+main	prob:Step-Zero	12.3	118	subsection.209
+main	prob:id:Problems/12-Signals,-Transforms,-and-Transfer-Functions/004-laplace-to-time/P	12.4	119	subsection.210
+main	prob:Laplace to Time	12.4	119	subsection.210
+main	prob:id:Problems/12-Signals,-Transforms,-and-Transfer-Functions/005-time-to-laplace/P	12.5	120	subsection.211
+main	prob:Time to Laplace	12.5	120	subsection.211
+main	prob:id:Problems/12-Signals,-Transforms,-and-Transfer-Functions/006-laplace-transform/P	12.6	121	subsection.212
+main	prob:Laplace Transform	12.6	121	subsection.212
+main	prob:id:Problems/12-Signals,-Transforms,-and-Transfer-Functions/007-signal-in-time-and-frequency-domain/P	12.7	122	subsection.213
+main	prob:Signal in Time and Frequency Domain	12.7	122	subsection.213
+main	prob:id:Problems/12-Signals,-Transforms,-and-Transfer-Functions/008-transfer-function-and-time-constants/P	12.8	123	subsection.214
+main	prob:Transfer Function and Time Constants	12.8	123	subsection.214
+main	prob:id:Problems/12-Signals,-Transforms,-and-Transfer-Functions/009-Fourier-Series-Inputs/P	12.9	124	subsection.216
+main	prob:Fourier Series Input	12.9	124	subsection.216
+main	prob:id:Problems/12-Signals,-Transforms,-and-Transfer-Functions/010-spring-mass-system/P	12.10	126	subsection.218
+main	prob:Spring Mass System	12.10	126	subsection.218
+main	prob:id:Problems/12-Signals,-Transforms,-and-Transfer-Functions/011-Transfer-Function/P	12.11	127	subsection.226
+main	prob:Transfer Function	12.11	127	subsection.226
+main	prob:id:Problems/13-Controls/001-Rooftop-Antenna/P	13.1	128	subsection.229
+main	prob:Rooftop Antenna	13.1	128	subsection.229
+main	prob:id:Problems/13-Controls/002-Lead-Controller/P	13.2	130	subsection.231
+main	prob:Lead Controller	13.2	130	subsection.231
+main	prob:id:Problems/13-Controls/003-Third-Order/P	13.3	131	subsection.233
+main	prob:Third Order	13.3	131	subsection.233
+main	prob:id:Problems/13-Controls/004-Error-Constants/P	13.4	132	subsection.234
+main	prob:Error Constants	13.4	132	subsection.234
+main	prob:id:Problems/13-Controls/005-System-Type/P	13.5	133	subsection.236
+main	prob:System Type	13.5	133	subsection.236
+main	prob:id:Problems/13-Controls/006-Unity-Feedback/P	13.6	134	subsection.238
+main	prob:Unity Feedback	13.6	134	subsection.238
+main	prob:id:Problems/13-Controls/007-P-and-PI/P	13.7	135	subsection.240
+main	prob:P and PI Controllers	13.7	135	subsection.240
+main	prob:id:Problems/14-Motors-and-Transformers/001-Locked-Load/P	14.1	136	subsection.242
+main	prob:Locked Load	14.1	136	subsection.242
+main	prob:id:Problems/14-Motors-and-Transformers/002-Motoring-with-a-Capacitor/P	14.2	138	subsection.246
+main	prob:Motoring with a Capacitor	14.2	138	subsection.246
+main	prob:id:Problems/14-Motors-and-Transformers/003-Stage-Leadscrew/P	14.3	139	subsection.248
+main	prob:Leadscrew with Translating Stage	14.3	139	subsection.248
+main	prob:id:Problems/14-Motors-and-Transformers/004-mass-and-pulley/P	14.4	140	subsection.250
+main	prob:Mass Pulley System	14.4	140	subsection.250
+main	prob:id:Problems/14-Motors-and-Transformers/005-DC-Motors/P	14.5	141	subsection.252
+main	prob:DC Motors	14.5	141	subsection.252
+main	prob:id:Problems/14-Motors-and-Transformers/006-Gear-Train/P	14.6	142	subsection.255
+main	prob:Gear Train	14.6	142	subsection.255
+main	prob:id:Problems/14-Motors-and-Transformers/007-Non-Ideal-Transformer/P	14.7	143	subsection.257
+main	prob:Non-Ideal Transformer	14.7	143	subsection.257
+main	prob:id:Problems/14-Motors-and-Transformers/008-equivalent-mass-and-inertia2/P	14.8	144	subsection.259
+main	prob:Equivalent Mass and Inertia	14.8	144	subsection.259
+main	prob:id:Problems/14-Motors-and-Transformers/009-inertiagear/P	14.9	145	subsection.263
+main	prob:Inertia in Geartrain	14.9	145	subsection.263
+main	prob:id:Problems/14-Motors-and-Transformers/010-motordrivenload/P	14.10	146	subsection.265
+main	prob:Motor Driving Inertia Through Gear Train	14.10	146	subsection.265
+main	prob:id:Problems/15-MATLAB-and-Simulink/001-Spirograph/P	15.1	147	subsection.268
+main	prob:Matlab Spirograph	15.1	147	subsection.268
+main	prob:id:Problems/15-MATLAB-and-Simulink/002-Matlab-Plotting/P	15.2	148	subsection.270
+main	prob:MATLAB Plotting	15.2	148	subsection.270
+main	prob:id:Problems/15-MATLAB-and-Simulink/003-Simulink-Introduction/P	15.3	149	subsection.271
+main	prob:Simulink Introduction	15.3	149	subsection.271
+main	prob:id:Problems/15-MATLAB-and-Simulink/004-Wackygraph/P	15.4	151	subsection.274
+main	prob:Wackygraph	15.4	151	subsection.274
+main	prob:id:Problems/16-Case-Studies/001-CD-Player-1/P	16.1	152	subsection.276
+main	prob:CD Player 1	16.1	152	subsection.276
+main	prob:id:Problems/16-Case-Studies/002-CD-Player-2/P	16.2	153	subsection.277
+main	prob:CD Player 2	16.2	153	subsection.277
+main	prob:id:Problems/16-Case-Studies/003-CD-Player-3/P	16.3	154	subsection.278
+main	prob:CD Player 3	16.3	154	subsection.278
+main	prob:id:Problems/16-Case-Studies/004-Pinewood-Derby-1/P	16.4	155	subsection.279
+main	prob:Pinewood Derby 1	16.4	155	subsection.279
+main	prob:id:Problems/16-Case-Studies/005-Pinewood-Derby-2/P	16.5	156	subsection.281
+main	prob:Pinewood Derby 2	16.5	156	subsection.281
+main	prob:id:Problems/16-Case-Studies/006-Pinewood-Derby-3/P	16.6	157	subsection.282
+main	prob:Pinewood Derby 3	16.6	157	subsection.282
+main	prob:id:Problems/16-Case-Studies/007-Pinewood-Derby-4/P	16.7	159	subsection.287
+main	prob:Pinewood Derby 4	16.7	159	subsection.287
+main	prob:id:Problems/16-Case-Studies/008-Pinewood-Derby-5/P	16.8	160	subsection.288
+main	prob:Pinewood Derby 5	16.8	160	subsection.288
+main	prob:id:Problems/16-Case-Studies/009-Engine-Block-Vibration-1/P	16.9	161	subsection.289
+main	prob:Engine Block Vibration 1	16.9	161	subsection.289
+main	prob:id:Problems/16-Case-Studies/010-Engine-Block-Vibration-2/P	16.10	162	subsection.290
+main	prob:Engine Block Vibration 2	16.10	162	subsection.290
+main	prob:id:Problems/16-Case-Studies/011-Engine-Block-Vibration-3/P	16.11	163	subsection.291
+main	prob:Engine Block Vibration 3	16.11	163	subsection.291
+main	prob:id:Problems/16-Case-Studies/012-Plate-On-Springs-1/P	16.12	164	subsection.292
+main	prob:Plate On Springs 1	16.12	164	subsection.292
+main	prob:id:Problems/16-Case-Studies/013-Plate-On-Springs-2/P	16.13	165	subsection.294
+main	prob:Plate On Springs 2	16.13	165	subsection.294
+main	prob:id:Problems/16-Case-Studies/014-Mousetrap-1/P	16.14	166	subsection.295
+main	prob:Mousetrap Dynamics 1	16.14	166	subsection.295
+main	prob:id:Problems/16-Case-Studies/015-Mousetrap-2/P	16.15	168	subsection.296
+main	prob:Mousetrap Dynamics 2	16.15	168	subsection.296
+main	prob:id:Problems/16-Case-Studies/016-Mousetrap-3/P	16.16	169	subsection.297
+main	prob:Mousetrap Dynamics 3	16.16	169	subsection.297
+main	prob:id:Problems/16-Case-Studies/017-Mousetrap-4/P	16.17	170	subsection.298
+main	prob:Mousetrap Dynamics 4	16.17	170	subsection.298
+main	prob:id:Problems/16-Case-Studies/018-Hydraulic-Elevator/P	16.18	171	subsection.299
+main	prob:Hydraulic Elevator Design	16.18	171	subsection.299
+main	prob:id:Problems/16-Case-Studies/019-Servo-Position-Control/P	16.19	172	subsection.305
+main	prob:Servo Position Control	16.19	172	subsection.305
+main	prob:id:Problems/16-Case-Studies/020-Servo-Frequency-Compensation/P	16.20	173	subsection.307
+main	prob:Servo Frequency Compensation	16.20	173	subsection.307
+main	prob:id:Problems/16-Case-Studies/021-Servo-Torque-Disturbance/P	16.21	174	subsection.309
+main	prob:Servo Torque Disturbance	16.21	174	subsection.309
+main	prob:id:Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/P	16.22	175	subsection.311
+main	prob:Plate On Springs Damped 1	16.22	175	subsection.311
+main	prob:id:Problems/16-Case-Studies/023-Plate-On-Springs-Damped-2/P	16.23	180	subsection.321
+main	prob:Plate On Springs Damped 2	16.23	180	subsection.321
+main	prob:id:Problems/16-Case-Studies/024-Plate-On-Springs-Damped-3/P	16.24	181	subsection.322
+main	prob:Plate On Springs Damped 3	16.24	181	subsection.322
+main	prob:id:Problems/16-Case-Studies/025-Plate-On-Springs-Damped-4/P	16.25	182	subsection.323
+main	prob:Plate On Springs Damped 4	16.25	182	subsection.323
+main	prob:id:Problems/16-Case-Studies/026-Plate-On-Springs-Damped-5/P	16.26	183	subsection.325
+main	prob:Plate On Springs Damped 5	16.26	183	subsection.325
+main	prob:id:Problems/16-Case-Studies/027-Plate-On-Springs-Damped-6/P	16.27	184	subsection.326
+main	prob:Plate On Springs Damped 6	16.27	184	subsection.326
+main	prob:id:Problems/16-Case-Studies/028-Shipping-Crate-1/P	16.28	185	subsection.327
+main	prob:Shipping Crate 1	16.28	185	subsection.327
+main	prob:id:Problems/16-Case-Studies/029-Shipping-Crate-2/P	16.29	186	subsection.329
+main	prob:Shipping Crate 2	16.29	186	subsection.329
+main	prob:id:Problems/17-Quiz-Problems/001-Block-Diagrams/P	17.1	187	subsection.331
+main	prob:Fun with Block Diagrams	17.1	187	subsection.331
+main	prob:id:Problems/17-Quiz-Problems/002-Complex-Translation/P	17.2	188	subsection.334
+main	prob:Complex Translation	17.2	188	subsection.334
+main	prob:id:Problems/17-Quiz-Problems/003-Cylinder-Step/P	17.3	189	subsection.336
+main	prob:Cylinder Step Response	17.3	189	subsection.336
+main	prob:id:Problems/17-Quiz-Problems/004-JKC-Frequency-Response/P	17.4	190	subsection.339
+main	prob:JKC Frequency Response 1	17.4	190	subsection.339
+main	prob:id:Problems/17-Quiz-Problems/005-Mass-Spring-Damper-Dynamics/P	17.5	191	subsection.342
+main	prob:Mass Spring Damper Dynamics	17.5	191	subsection.342
+main	prob:id:Problems/17-Quiz-Problems/006-Op-Amp-Analysis/P	17.6	192	subsection.344
+main	prob:Op-Amp Analysis	17.6	192	subsection.344
+main	prob:id:Problems/17-Quiz-Problems/007-RLC-Circuit-Analysis/P	17.7	193	subsection.346
+main	prob:RLC Circuit Analysis	17.7	193	subsection.346
+main	prob:id:Problems/17-Quiz-Problems/008-Sailing-For-Engineers/P	17.8	194	subsection.349
+main	prob:Sailing for Engineers	17.8	194	subsection.349
+main	prob:id:Problems/17-Quiz-Problems/009-Second-Order-Step/P	17.9	195	subsection.351
+main	prob:Second Order Step Response	17.9	195	subsection.351
+main	prob:id:Problems/17-Quiz-Problems/010-Spring-Damper-Dynamics/P	17.10	196	subsection.353
+main	prob:Spring Damper Dynamics	17.10	196	subsection.353
+main	prob:id:Problems/17-Quiz-Problems/011-Blocks-for-op-amp-circuit/P	17.11	197	subsection.355
+main	prob:Derive Blocks for Op-amp Circuit	17.11	197	subsection.355
+main	prob:id:Problems/17-Quiz-Problems/012-Car-Fender-Protection/P	17.12	199	subsection.358
+main	prob:Automobile Fender Spring/Damper System	17.12	199	subsection.358
+main	prob:id:Problems/17-Quiz-Problems/013-Cu-Flywheel-with-Eddy-Current-Damper/P	17.13	200	subsection.360
+main	prob:Cu Flywheel with Eddy Current Damper	17.13	200	subsection.360
+main	prob:id:Problems/17-Quiz-Problems/014-Current-Driven-RC-Circuit/P	17.14	201	subsection.362
+main	prob:Current Driven RC Circuit	17.14	201	subsection.362
+main	prob:id:Problems/17-Quiz-Problems/015-Driven-Mass-Spring-System/P	17.15	202	subsection.364
+main	prob:Driven Mass Spring System	17.15	202	subsection.364
+main	prob:id:Problems/17-Quiz-Problems/016-Flywheel-Driven-by-Hanging-Mass/P	17.16	203	subsection.366
+main	prob:Flywheel Driven by Hanging Mass	17.16	203	subsection.366
+main	prob:id:Problems/17-Quiz-Problems/017-Homogeneous-2nd-Order-DE/P	17.17	204	subsection.368
+main	prob:Homogeneous Second Order DE	17.17	204	subsection.368
+main	prob:id:Problems/17-Quiz-Problems/018-Match-Pole-Zero-with-Step/P	17.18	205	subsection.369
+main	prob:Match Pole/Zero Plots with Step Response	17.18	205	subsection.369
+main	prob:id:Problems/17-Quiz-Problems/019-Opamp-Block-Transfer-Functions/P	17.19	207	subsection.372
+main	prob:Opamp Block Transfer Functions	17.19	207	subsection.372
+main	prob:id:Problems/17-Quiz-Problems/020-Piston-with-2nd-Order-Translation/P	17.20	209	subsection.375
+main	prob:Piston with 2nd Order Translation	17.20	209	subsection.375
+main	prob:id:Problems/17-Quiz-Problems/021-Pole-Zero-Bode-Matching/P	17.21	210	subsection.377
+main	prob:Pole Zero Bode Matching	17.21	210	subsection.377
+main	prob:id:Problems/17-Quiz-Problems/022-Power-Semiconductor-Thermal-Problem/P	17.22	212	subsection.380
+main	prob:Power Semiconductor Thermal Problem	17.22	212	subsection.380
+main	prob:id:Problems/17-Quiz-Problems/023-Submersible-Hoist-System/P	17.23	213	subsection.382
+main	prob:Submersible Capsule Hoist System	17.23	213	subsection.382
+main	prob:id:Problems/17-Quiz-Problems/024-Transfer-Function-from-Pole-Zero-Plot/P	17.24	215	subsection.385
+main	prob:Transfer Function from Pole Zero Plot	17.24	215	subsection.385
+main	prob:id:Problems/17-Quiz-Problems/025-Vaccine-cooler/P	17.25	216	subsection.387
+main	prob:Vaccine Cooler	17.25	216	subsection.387
+main	prob:id:Problems/17-Quiz-Problems/026-Voltage-Driven-RRC-Circuit/P	17.26	218	subsection.390
+main	prob:Voltage Driven RRC Circuit	17.26	218	subsection.390
+main	prob:id:Problems/17-Quiz-Problems/027-Linear-Mech-Pos-Source/P	17.27	219	subsection.393
+main	prob:Linear Mechanical System with Position Input	17.27	219	subsection.393
+main	prob:id:Problems/17-Quiz-Problems/028-Nonlinear-Fluid-Response/P	17.28	220	subsection.395
+main	prob:Tank with Pump Inlet Lower than Outlet	17.28	220	subsection.395
+main	prob:id:Problems/17-Quiz-Problems/029-Thermal-Power-Chip-Analysis/P	17.29	222	subsection.398
+main	prob:Thermal Power Chip Analysis	17.29	222	subsection.398
+main	prob:id:Problems/17-Quiz-Problems/030-current-divider/P	17.30	223	subsection.400
+main	prob:Current Divider in Simple Network	17.30	223	subsection.400
+main	prob:id:Problems/17-Quiz-Problems/031-current-voltage-network/P	17.31	224	subsection.402
+main	prob:Voltage and Current Source Driving network	17.31	224	subsection.402
+main	prob:id:Problems/17-Quiz-Problems/032-motorwithdamper/P	17.32	225	subsection.404
+main	prob:Rotary Motor with Damper	17.32	225	subsection.404
+main	prob:id:Problems/17-Quiz-Problems/033-patient-therapy/P	17.33	226	subsection.406
+main	prob:Patient Rehabilitation	17.33	226	subsection.406
+main	prob:id:Problems/17-Quiz-Problems/034-delay-transfer-function/P	17.34	227	subsection.408
+main	prob:Delay Transfer Function	17.34	227	subsection.408
+main	prob:id:Problems/17-Quiz-Problems/035-laplace-and-complex/P	17.35	228	subsection.410
+main	prob:Laplace and Complex Numbers	17.35	228	subsection.410
+main	prob:id:Problems/17-Quiz-Problems/036-mechanical-stiffness/P	17.36	229	subsection.413
+main	prob:Mechanical Stiffness	17.36	229	subsection.413
+main	prob:id:Problems/18-Math-Techniques/001-complex-expression-reduction/P	18.1	230	subsection.417
+main	prob:Complex Expression Reduction	18.1	230	subsection.417
+main	prob:id:Problems/18-Math-Techniques/002-Complex-Expressions/P	18.2	231	subsection.418
+main	prob:Complex Expressions	18.2	231	subsection.418
+main	prob:id:Problems/18-Math-Techniques/003-Matrix-Operation-Practice/P	18.3	232	subsection.419
+main	prob:Matrix Operation Practice	18.3	232	subsection.419
+main	prob:id:Problems/19-Recitation-Problems/001-R1/P	19.1	233	subsection.421
+main	prob:Recitation 1 Problem	19.1	233	subsection.421
+main	prob:id:Problems/19-Recitation-Problems/002-R2/P	19.2	234	subsection.423
+main	prob:Recitation 2 Problem	19.2	234	subsection.423
+main	prob:id:Problems/19-Recitation-Problems/003-R3/P	19.3	235	subsection.425
+main	prob:Recitation 3 Problem	19.3	235	subsection.425
+main	prob:id:Problems/19-Recitation-Problems/004-R4/P	19.4	236	subsection.427
+main	prob:Recitation 4 Problem	19.4	236	subsection.427
+main	prob:id:Problems/19-Recitation-Problems/005-R5/P	19.5	237	subsection.429
+main	prob:Recitation 5 Problem	19.5	237	subsection.429
+main	prob:id:Problems/19-Recitation-Problems/006-R6/P	19.6	239	subsection.431
+main	prob:Recitation 6 Problem	19.6	239	subsection.431
+main	prob:id:Problems/19-Recitation-Problems/007-R7/P	19.7	240	subsection.433
+main	prob:Recitation 7 Problem	19.7	240	subsection.433
+main	prob:id:Problems/19-Recitation-Problems/008-R8/P	19.8	241	subsection.435
+main	prob:Recitation 8 Problem	19.8	241	subsection.435
+main	prob:id:Problems/19-Recitation-Problems/009-R9/P	19.9	242	subsection.437
+main	prob:Recitation 9 Problem	19.9	242	subsection.437
+main	prob:id:Problems/19-Recitation-Problems/010-R10/P	19.10	244	subsection.439
+main	prob:Recitation 10 Problem	19.10	244	subsection.439
+main	prob:id:Problems/19-Recitation-Problems/011-R10A/P	19.11	245	subsection.440
+main	prob:Recitation 10A Problem	19.11	245	subsection.440
+main	prob:id:Problems/19-Recitation-Problems/012-R11/P	19.12	246	subsection.442
+main	prob:Recitation 11 Problem	19.12	246	subsection.442
+main	prob:id:Problems/19-Recitation-Problems/013-R12/P	19.13	247	subsection.443
+main	prob:Recitation 12 Problem	19.13	247	subsection.443
+main	prob:id:Problems/19-Recitation-Problems/014-R13/P	19.14	248	subsection.445
+main	prob:Recitation 13 Problem	19.14	248	subsection.445
+main	prob:id:Problems/20-Recitation-Quizzes/001-R1Q/P	20.1	249	subsection.448
+main	prob:Recitation 1 Quiz	20.1	249	subsection.448
+main	prob:id:Problems/20-Recitation-Quizzes/002-R2Q/P	20.2	250	subsection.450
+main	prob:Recitation 2 Quiz	20.2	250	subsection.450
+main	prob:id:Problems/20-Recitation-Quizzes/003-R3Q/P	20.3	251	subsection.452
+main	prob:Recitation 3 Quiz	20.3	251	subsection.452
+main	prob:id:Problems/20-Recitation-Quizzes/004-R4Q/P	20.4	252	subsection.454
+main	prob:Recitation 4 Quiz	20.4	252	subsection.454
+main	prob:id:Problems/20-Recitation-Quizzes/005-R5Q/P	20.5	253	subsection.456
+main	prob:Recitation 5 Quiz	20.5	253	subsection.456
+main	prob:id:Problems/20-Recitation-Quizzes/006-R6Q/P	20.6	254	subsection.458
+main	prob:Recitation 6 Quiz	20.6	254	subsection.458
+main	prob:id:Problems/20-Recitation-Quizzes/007-R7Q/P	20.7	255	subsection.460
+main	prob:Recitation 7 Quiz	20.7	255	subsection.460
+main	prob:id:Problems/20-Recitation-Quizzes/008-R8Q/P	20.8	256	subsection.462
+main	prob:Recitation 8 Quiz	20.8	256	subsection.462
+main	prob:id:Problems/20-Recitation-Quizzes/009-R9Q/P	20.9	257	subsection.464
+main	prob:Recitation 9 Quiz	20.9	257	subsection.464
+main	prob:id:Problems/20-Recitation-Quizzes/010-R10Q/P	20.10	258	subsection.465
+main	prob:Recitation 10 Quiz	20.10	258	subsection.465
+main	prob:id:Problems/20-Recitation-Quizzes/011-R10AQ/P	20.11	259	subsection.467
+main	prob:Recitation 10A Quiz	20.11	259	subsection.467
+main	prob:id:Problems/20-Recitation-Quizzes/012-R11Q/P	20.12	260	subsection.469
+main	prob:Recitation 11 Quiz	20.12	260	subsection.469
+main	prob:id:Problems/20-Recitation-Quizzes/013-R12Q/P	20.13	261	subsection.470
+main	prob:id:Problems/20-Recitation-Quizzes/014-R13Q/P	20.14	262	subsection.473
+main	prob:id:Problems/01-1st-Order-Systems/001-First-Order/S	1.1	264	subsection.477
+main	prob:First Order Time Constant Solution	1.1	264	subsection.477
+main	prob:id:Problems/01-1st-Order-Systems/002-Rise-Settle/S	1.2	265	subsection.478
+main	prob:Rise and Settling Times Solution	1.2	265	subsection.478
+main	prob:id:Problems/01-1st-Order-Systems/003-First-order-system-response/S	1.3	266	subsection.483
+main	prob:First Order System Response Solution	1.3	266	subsection.483
+main	prob:id:Problems/02-2nd-Order-Systems/001-Second-order-system-response/S	2.1	268	subsection.487
+main	prob:Second-Order System Response Solution	2.1	268	subsection.487
+main	prob:id:Problems/02-2nd-Order-Systems/002-Second-Order/S	2.2	274	subsection.494
+main	prob:Second Order Responses Solution	2.2	274	subsection.494
+main	prob:id:Problems/02-2nd-Order-Systems/003-Second-Order-Derivation/S	2.3	275	subsection.496
+main	prob:Second Order Derivation Solution	2.3	275	subsection.496
+main	prob:id:Problems/02-2nd-Order-Systems/004-Second-Order-Derivation-2/S	2.4	276	subsection.497
+main	prob:Second Order Derivation Continued Solution	2.4	276	subsection.497
+main	prob:id:Problems/03-Higher-Order-Systems/001-structure-higher/S	3.1	277	subsection.499
+main	prob:id:Problems/03-Higher-Order-Systems/002-structure-higher/S	3.2	278	subsection.500
+main	prob:id:Problems/04-Mechanical-Systems/001-Balloon/S	4.1	282	subsection.509
+main	prob:Balloon Solution	4.1	282	subsection.509
+main	prob:id:Problems/04-Mechanical-Systems/002-Bungee-Jumper/S	4.2	285	subsection.513
+main	prob:Bungee Jumper Solution	4.2	285	subsection.513
+main	prob:id:Problems/04-Mechanical-Systems/003-Elevator-Model/S	4.3	287	subsection.515
+main	prob:Elevator Model Solution	4.3	287	subsection.515
+main	prob:id:Problems/04-Mechanical-Systems/004-Hoisting-for-Engineers/S	4.4	289	subsection.517
+main	prob:Hoisting for Engineers Solution	4.4	289	subsection.517
+main	prob:id:Problems/04-Mechanical-Systems/005-Blocked-Springs/S	4.5	290	subsection.518
+main	prob:Blocked Springs Solution	4.5	290	subsection.518
+main	prob:id:Problems/04-Mechanical-Systems/006-Engine-Vibration/S	4.6	295	subsection.524
+main	prob:Engine Vibration Solution	4.6	295	subsection.524
+main	prob:id:Problems/04-Mechanical-Systems/007-Garage-Door/S	4.7	296	subsection.525
+main	prob:Garage Door Solution	4.7	296	subsection.525
+main	prob:id:Problems/04-Mechanical-Systems/008-Rotating-Damped/S	4.8	298	subsection.527
+main	prob:Rotating Damped Solution	4.8	298	subsection.527
+main	prob:id:Problems/04-Mechanical-Systems/009-Car-Suspension-1/S	4.9	301	subsection.531
+main	prob:Car Suspension 1 Solution	4.9	301	subsection.531
+main	prob:id:Problems/04-Mechanical-Systems/010-disk-drive/S	4.10	303	subsection.543
+main	prob:Disk Drive Solution	4.10	303	subsection.543
+main	prob:id:Problems/04-Mechanical-Systems/011-Crashworthiness/S	4.11	306	subsection.552
+main	prob:Crashworthiness Solution	4.11	306	subsection.552
+main	prob:id:Problems/04-Mechanical-Systems/012-Nonlinear-Rotational-System/S	4.12	312	subsection.559
+main	prob:Nonlinear Rotational System Solution	4.12	312	subsection.559
+main	prob:id:Problems/04-Mechanical-Systems/013-developing-diffeq/S	4.13	313	subsection.560
+main	prob:Developing Differential Equations Solution	4.13	313	subsection.560
+main	prob:id:Problems/04-Mechanical-Systems/014-MK-Freq-Response/S	4.14	316	subsection.565
+main	prob:Mass Spring System Frequency Response Solution	4.14	316	subsection.565
+main	prob:id:Problems/04-Mechanical-Systems/015-Modeling/S	4.15	317	subsection.567
+main	prob:Modeling Practice Solution	4.15	317	subsection.567
+main	prob:id:Problems/04-Mechanical-Systems/016-Small-Motion/S	4.16	318	subsection.568
+main	prob:Small Motion Transfer Function Solution	4.16	318	subsection.568
+main	prob:id:Problems/04-Mechanical-Systems/017-MKB-Freq-Response/S	4.17	319	subsection.569
+main	prob:Mass Spring Damper System Frequency Response 1 Solution	4.17	319	subsection.569
+main	prob:id:Problems/04-Mechanical-Systems/018-MKB2-Freq-Response/S	4.18	320	subsection.571
+main	prob:Mass Spring Damper System Frequency Response 2 Solution	4.18	320	subsection.571
+main	prob:id:Problems/04-Mechanical-Systems/019-Propeller-Shaft-Vibration/S	4.19	323	subsection.576
+main	prob:Propeller Shaft Vibration Solution	4.19	323	subsection.576
+main	prob:id:Problems/04-Mechanical-Systems/020-safe-packaging/S	4.20	326	subsection.578
+main	prob:Safe Packaging Solution	4.20	326	subsection.578
+main	prob:id:Problems/04-Mechanical-Systems/021-Sliding-Damped/S	4.21	328	subsection.580
+main	prob:Sliding Damped Solution	4.21	328	subsection.580
+main	prob:id:Problems/04-Mechanical-Systems/022-Toy-Flywheel/S	4.22	331	subsection.585
+main	prob:Toy Flywheel Solution	4.22	331	subsection.585
+main	prob:id:Problems/04-Mechanical-Systems/023-Truck-Shocks/S	4.23	334	subsection.589
+main	prob:Truck Shocks Solution	4.23	334	subsection.589
+main	prob:id:Problems/04-Mechanical-Systems/024-Car-Suspension-2/S	4.24	335	subsection.591
+main	prob:Car Suspension 2 Solution	4.24	335	subsection.591
+main	prob:id:Problems/04-Mechanical-Systems/025-Kid-Skid/S	4.25	338	subsection.627
+main	prob:Kid-Skid Solution	4.25	338	subsection.627
+main	prob:id:Problems/04-Mechanical-Systems/026-Rolling-Machine/S	4.26	341	subsection.631
+main	prob:Rolling Machine Solution	4.26	341	subsection.631
+main	prob:id:Problems/04-Mechanical-Systems/027-Sunday-Bike-Ride/S	4.27	343	subsection.634
+main	prob:Sunday Bike Ride Solution	4.27	343	subsection.634
+main	prob:id:Problems/04-Mechanical-Systems/028-massspringdampers-1/S	4.28	346	subsection.638
+main	prob:Compound Mass Spring Damper System 1 Solution	4.28	346	subsection.638
+main	prob:id:Problems/04-Mechanical-Systems/029-massspringdampers-2/S	4.29	351	subsection.658
+main	prob:Compound Mass Spring Damper System 2 Solution	4.29	351	subsection.658
+main	prob:id:Problems/04-Mechanical-Systems/030-Wind-Induced-Building-Vibrations/S	4.30	353	subsection.660
+main	prob:Wind Induced Building Vibrations Solution	4.30	353	subsection.660
+main	prob:id:Problems/05-Electrical-Systems/001-Camera-Flash/S	5.1	356	subsection.665
+main	prob:Camera Flash Circuit Solution	5.1	356	subsection.665
+main	prob:id:Problems/05-Electrical-Systems/002-battery/S	5.2	357	subsection.666
+main	prob:Batteries and Capacitors Solution	5.2	357	subsection.666
+main	prob:id:Problems/05-Electrical-Systems/003-Loaded-Motor/S	5.3	362	subsection.679
+main	prob:Loaded Motor Solution	5.3	362	subsection.679
+main	prob:id:Problems/06-Fluid-Systems/001-Rotational-Fluid-System/S	6.1	363	subsection.681
+main	prob:Rotational Fluid System Solution	6.1	363	subsection.681
+main	prob:id:Problems/06-Fluid-Systems/002-fluid-leak/S	6.2	365	subsection.683
+main	prob:Fluid Leak Solution	6.2	365	subsection.683
+main	prob:id:Problems/06-Fluid-Systems/003-shower/S	6.3	366	subsection.684
+main	prob:Where'd the water go? Solution	6.3	366	subsection.684
+main	prob:id:Problems/07-Thermal-Systems/001-thermal-block/S	7.1	369	subsection.690
+main	prob:Thermal Block Question Solution	7.1	369	subsection.690
+main	prob:id:Problems/07-Thermal-Systems/002-thermalblock1/S	7.2	371	subsection.699
+main	prob:The Hot Copper Block 1 Solution	7.2	371	subsection.699
+main	prob:id:Problems/07-Thermal-Systems/003-thermalblock2/S	7.3	377	subsection.715
+main	prob:The Hot Copper Block 2 Solution	7.3	377	subsection.715
+main	prob:id:Problems/07-Thermal-Systems/004-transistor/S	7.4	381	subsection.729
+main	prob:Transistor on heat sink Solution	7.4	381	subsection.729
+main	prob:id:Problems/08-Circuits/001-RC-Transfer-Function/S	8.1	386	subsection.735
+main	prob:RC Transfer Function Solution	8.1	386	subsection.735
+main	prob:id:Problems/08-Circuits/002-RLC-Transfer-Function/S	8.2	388	subsection.737
+main	prob:RLC Transfer Function Solution	8.2	388	subsection.737
+main	prob:id:Problems/08-Circuits/003-Bandpass-Filter/S	8.3	390	subsection.740
+main	prob:Bandpass Filter Solution	8.3	390	subsection.740
+main	prob:id:Problems/08-Circuits/004-LC-Circuit-Differential-Equations/S	8.4	393	subsection.743
+main	prob:LC Circuit Differential Equations Solution	8.4	393	subsection.743
+main	prob:id:Problems/08-Circuits/005-equivalent-impedance/S	8.5	394	subsection.747
+main	prob:Equivalent Impedance Solution	8.5	394	subsection.747
+main	prob:id:Problems/08-Circuits/006-Circuit-Response/S	8.6	395	subsection.749
+main	prob:Circuit Response Solution	8.6	395	subsection.749
+main	prob:id:Problems/08-Circuits/007-LRC-Circuit-1/S	8.7	399	subsection.754
+main	prob:LRC Circuit 1 Solution	8.7	399	subsection.754
+main	prob:id:Problems/08-Circuits/008-LRC-Circuit-2/S	8.8	400	subsection.756
+main	prob:LRC Circuit 2 Solution	8.8	400	subsection.756
+main	prob:id:Problems/08-Circuits/009-circuitstep/S	8.9	403	subsection.767
+main	prob:LR Circuit Step Solution	8.9	403	subsection.767
+main	prob:id:Problems/09-Op-Amps/001-Opamp-Arithmetic/S	9.1	407	subsection.779
+main	prob:Opamp Arithmetic Solution	9.1	407	subsection.779
+main	prob:id:Problems/09-Op-Amps/002-Inverting-Op-Amp/S	9.2	408	subsection.780
+main	prob:Inverting Op-Amp Solution	9.2	408	subsection.780
+main	prob:id:Problems/09-Op-Amps/003-Opamp-Transfer-Function/S	9.3	409	subsection.781
+main	prob:Opamp Transfer Function Solution	9.3	409	subsection.781
+main	prob:id:Problems/09-Op-Amps/004-Op-Amp-Diff-1/S	9.4	410	subsection.782
+main	prob:Op-Amp Differentiator 1 Solution	9.4	410	subsection.782
+main	prob:id:Problems/09-Op-Amps/005-Op-Amp-PI/S	9.5	412	subsection.785
+main	prob:Op-Amp Proportional plus Integral Controller Solution	9.5	412	subsection.785
+main	prob:id:Problems/09-Op-Amps/006-Op-Amp-Circuit-Design-1/S	9.6	414	subsection.788
+main	prob:Op-Amp Circuit Design 1 Solution	9.6	414	subsection.788
+main	prob:id:Problems/09-Op-Amps/007-Op-Amp-Block/S	9.7	416	subsection.790
+main	prob:Op-Amp Block Diagram Solution	9.7	416	subsection.790
+main	prob:id:Problems/09-Op-Amps/008-Op-Amp-Circuit-Design-2/S	9.8	417	subsection.791
+main	prob:Op-Amp Circuit Design 2 Solution	9.8	417	subsection.791
+main	prob:id:Problems/09-Op-Amps/009-Op-Amp-Diff-2/S	9.9	419	subsection.794
+main	prob:Op-Amp Differentiator 2 Solution	9.9	419	subsection.794
+main	prob:id:Problems/09-Op-Amps/010-RC-OpAmp/S	9.10	424	subsection.803
+main	prob:RC Op-Amp Frequency Response Solution	9.10	424	subsection.803
+main	prob:id:Problems/10-Differential-Equations/001-diff-eq-1/S	10.1	427	subsection.807
+main	prob:Differential Equations 1 Solution	10.1	427	subsection.807
+main	prob:id:Problems/10-Differential-Equations/002-diff-eq-2/S	10.2	430	subsection.817
+main	prob:Differential Equations 2 Solution	10.2	430	subsection.817
+main	prob:id:Problems/10-Differential-Equations/003-diff-eq-3/S	10.3	433	subsection.827
+main	prob:Differential Equations 3 Solution	10.3	433	subsection.827
+main	prob:id:Problems/10-Differential-Equations/004-euler-theorem-1/S	10.4	436	subsection.833
+main	prob:Euler's Theorem 1 Solution	10.4	436	subsection.833
+main	prob:id:Problems/10-Differential-Equations/005-euler-theorem-2/S	10.5	438	subsection.836
+main	prob:Euler's Theorem 2 Solution	10.5	438	subsection.836
+main	prob:id:Problems/10-Differential-Equations/006-Force-Step/S	10.6	439	subsection.839
+main	prob:Force Steps Solution	10.6	439	subsection.839
+main	prob:id:Problems/10-Differential-Equations/007-Input-Output/S	10.7	440	subsection.844
+main	prob:Input for Zero Output Solution	10.7	440	subsection.844
+main	prob:id:Problems/10-Differential-Equations/008-zir/S	10.8	441	subsection.845
+main	prob:Zero Input Response Solution	10.8	441	subsection.845
+main	prob:id:Problems/10-Differential-Equations/009-zsr1/S	10.9	443	subsection.846
+main	prob:Zero Step Response 1 Solution	10.9	443	subsection.846
+main	prob:id:Problems/10-Differential-Equations/010-zsr-2/S	10.10	444	subsection.847
+main	prob:Zero Step Response 2 Solution	10.10	444	subsection.847
+main	prob:id:Problems/10-Differential-Equations/011-Nonlinear-String-System/S	10.11	447	subsection.855
+main	prob:Nonlinear String System Solution	10.11	447	subsection.855
+main	prob:id:Problems/10-Differential-Equations/012-homogenous/S	10.12	448	subsection.856
+main	prob:Homogenous and Particular Solutions Solution	10.12	448	subsection.856
+main	prob:id:Problems/11-Frequency-Response/001-Circuit-Bode-Plots/S	11.1	452	subsection.877
+main	prob:Circuit Bode Plots Solution	11.1	452	subsection.877
+main	prob:id:Problems/11-Frequency-Response/002-Sketch-Bode-Plots/S	11.2	453	subsection.878
+main	prob:Sketch Bode Plots Solution	11.2	453	subsection.878
+main	prob:id:Problems/11-Frequency-Response/003-LC-Frequency-Response/S	11.3	455	subsection.881
+main	prob:LC Circuit Frequency Response Solution	11.3	455	subsection.881
+main	prob:id:Problems/11-Frequency-Response/004-LRC-Frequency-Response/S	11.4	458	subsection.885
+main	prob:LRC Circuit Frequency Response Solution	11.4	458	subsection.885
+main	prob:id:Problems/11-Frequency-Response/005-Pole-Zero-Plots/S	11.5	462	subsection.889
+main	prob:Pole-Zero Plots Solution	11.5	462	subsection.889
+main	prob:id:Problems/12-Signals,-Transforms,-and-Transfer-Functions/001-First-Order-Zeros/S	12.1	463	subsection.891
+main	prob:First Order Zeros Solution	12.1	463	subsection.891
+main	prob:id:Problems/12-Signals,-Transforms,-and-Transfer-Functions/002-Laplace/S	12.2	466	subsection.902
+main	prob:Laplace Practice Solution	12.2	466	subsection.902
+main	prob:id:Problems/12-Signals,-Transforms,-and-Transfer-Functions/003-Step-Zero/S	12.3	467	subsection.903
+main	prob:Step-Zero Solution	12.3	467	subsection.903
+main	prob:id:Problems/12-Signals,-Transforms,-and-Transfer-Functions/004-laplace-to-time/S	12.4	469	subsection.911
+main	prob:Laplace to Time Solution	12.4	469	subsection.911
+main	prob:id:Problems/12-Signals,-Transforms,-and-Transfer-Functions/005-time-to-laplace/S	12.5	470	subsection.912
+main	prob:Time to Laplace Solution	12.5	470	subsection.912
+main	prob:id:Problems/12-Signals,-Transforms,-and-Transfer-Functions/006-laplace-transform/S	12.6	471	subsection.913
+main	prob:Laplace Transform Solution	12.6	471	subsection.913
+main	prob:id:Problems/12-Signals,-Transforms,-and-Transfer-Functions/007-signal-in-time-and-frequency-domain/S	12.7	472	subsection.914
+main	prob:Signal in Time and Frequency Domain Solution	12.7	472	subsection.914
+main	prob:id:Problems/12-Signals,-Transforms,-and-Transfer-Functions/008-transfer-function-and-time-constants/S	12.8	473	subsection.917
+main	prob:Transfer Function and Time Constants Solution	12.8	473	subsection.917
+main	prob:id:Problems/12-Signals,-Transforms,-and-Transfer-Functions/009-Fourier-Series-Inputs/S	12.9	477	subsection.922
+main	prob:Fourier Series Input Solution	12.9	477	subsection.922
+main	prob:id:Problems/12-Signals,-Transforms,-and-Transfer-Functions/010-spring-mass-system/S	12.10	485	subsection.931
+main	prob:Spring Mass System Solution	12.10	485	subsection.931
+main	prob:id:Problems/12-Signals,-Transforms,-and-Transfer-Functions/011-Transfer-Function/S	12.11	488	subsection.935
+main	prob:Transfer Function Solution	12.11	488	subsection.935
+main	prob:id:Problems/13-Controls/001-Rooftop-Antenna/S	13.1	490	subsection.940
+main	prob:Rooftop Antenna Solution	13.1	490	subsection.940
+main	prob:id:Problems/13-Controls/002-Lead-Controller/S	13.2	498	subsection.951
+main	prob:Lead Controller Solution	13.2	498	subsection.951
+main	prob:id:Problems/13-Controls/003-Third-Order/S	13.3	499	subsection.952
+main	prob:Third Order Solution	13.3	499	subsection.952
+main	prob:id:Problems/13-Controls/004-Error-Constants/S	13.4	502	subsection.958
+main	prob:Error Constants Solution	13.4	502	subsection.958
+main	prob:id:Problems/13-Controls/005-System-Type/S	13.5	503	subsection.960
+main	prob:System Type Solution	13.5	503	subsection.960
+main	prob:id:Problems/13-Controls/006-Unity-Feedback/S	13.6	508	subsection.966
+main	prob:Unity Feedback Solution	13.6	508	subsection.966
+main	prob:id:Problems/13-Controls/007-P-and-PI/S	13.7	510	subsection.969
+main	prob:P and PI Controllers Solution	13.7	510	subsection.969
+main	prob:id:Problems/14-Motors-and-Transformers/001-Locked-Load/S	14.1	511	subsection.971
+main	prob:Locked Load Solution	14.1	511	subsection.971
+main	prob:id:Problems/14-Motors-and-Transformers/002-Motoring-with-a-Capacitor/S	14.2	514	subsection.974
+main	prob:Motoring with a Capacitor Solution	14.2	514	subsection.974
+main	prob:id:Problems/14-Motors-and-Transformers/003-Stage-Leadscrew/S	14.3	515	subsection.976
+main	prob:Leadscrew with Translating Stage Solution	14.3	515	subsection.976
+main	prob:id:Problems/14-Motors-and-Transformers/004-mass-and-pulley/S	14.4	516	subsection.983
+main	prob:Mass Pulley System Solution	14.4	516	subsection.983
+main	prob:id:Problems/14-Motors-and-Transformers/005-DC-Motors/S	14.5	518	subsection.985
+main	prob:DC Motors Solution	14.5	518	subsection.985
+main	prob:id:Problems/14-Motors-and-Transformers/006-Gear-Train/S	14.6	519	subsection.986
+main	prob:Gear Train Solution	14.6	519	subsection.986
+main	prob:id:Problems/14-Motors-and-Transformers/007-Non-Ideal-Transformer/S	14.7	521	subsection.989
+main	prob:Non-Ideal Transformer Solution	14.7	521	subsection.989
+main	prob:id:Problems/14-Motors-and-Transformers/008-equivalent-mass-and-inertia2/S	14.8	524	subsection.992
+main	prob:Equivalent Mass and Inertia Solution	14.8	524	subsection.992
+main	prob:id:Problems/14-Motors-and-Transformers/009-inertiagear/S	14.9	526	subsection.996
+main	prob:Inertia in Geartrain Solution	14.9	526	subsection.996
+main	prob:id:Problems/14-Motors-and-Transformers/010-motordrivenload/S	14.10	527	subsection.997
+main	prob:Motor Driving Inertia Through Gear Train Solution	14.10	527	subsection.997
+main	prob:id:Problems/15-MATLAB-and-Simulink/001-Spirograph/S	15.1	528	subsection.999
+main	prob:Matlab Spirograph Solution	15.1	528	subsection.999
+main	prob:id:Problems/15-MATLAB-and-Simulink/002-Matlab-Plotting/S	15.2	532	subsection.1005
+main	prob:MATLAB Plotting Solution	15.2	532	subsection.1005
+main	prob:id:Problems/15-MATLAB-and-Simulink/003-Simulink-Introduction/S	15.3	534	subsection.1008
+main	prob:Simulink Introduction Solution	15.3	534	subsection.1008
+main	prob:id:Problems/15-MATLAB-and-Simulink/004-Wackygraph/S	15.4	535	subsection.1009
+main	prob:Wackygraph Solution	15.4	535	subsection.1009
+main	prob:id:Problems/16-Case-Studies/001-CD-Player-1/S	16.1	539	subsection.1015
+main	prob:CD Player 1 Solution	16.1	539	subsection.1015
+main	prob:id:Problems/16-Case-Studies/002-CD-Player-2/S	16.2	541	subsection.1016
+main	prob:CD Player 2 Solution	16.2	541	subsection.1016
+main	prob:id:Problems/16-Case-Studies/003-CD-Player-3/S	16.3	544	subsection.1020
+main	prob:CD Player 3 Solution	16.3	544	subsection.1020
+main	prob:id:Problems/16-Case-Studies/004-Pinewood-Derby-1/S	16.4	547	subsection.1023
+main	prob:Pinewood Derby 1 Solution	16.4	547	subsection.1023
+main	prob:id:Problems/16-Case-Studies/005-Pinewood-Derby-2/S	16.5	549	subsection.1025
+main	prob:Pinewood Derby 2 Solution	16.5	549	subsection.1025
+main	prob:id:Problems/16-Case-Studies/006-Pinewood-Derby-3/S	16.6	550	subsection.1026
+main	prob:Pinewood Derby 3 Solution	16.6	550	subsection.1026
+main	prob:id:Problems/16-Case-Studies/007-Pinewood-Derby-4/S	16.7	554	subsection.1034
+main	prob:Pinewood Derby 4 Solution	16.7	554	subsection.1034
+main	prob:id:Problems/16-Case-Studies/008-Pinewood-Derby-5/S	16.8	556	subsection.1036
+main	prob:Pinewood Derby 5 Solution	16.8	556	subsection.1036
+main	prob:id:Problems/16-Case-Studies/009-Engine-Block-Vibration-1/S	16.9	560	subsection.1041
+main	prob:Engine Block Vibration 1 Solution	16.9	560	subsection.1041
+main	prob:id:Problems/16-Case-Studies/010-Engine-Block-Vibration-2/S	16.10	563	subsection.1046
+main	prob:Engine Block Vibration 2 Solution	16.10	563	subsection.1046
+main	prob:id:Problems/16-Case-Studies/011-Engine-Block-Vibration-3/S	16.11	566	subsection.1050
+main	prob:Engine Block Vibration 3 Solution	16.11	566	subsection.1050
+main	prob:id:Problems/16-Case-Studies/012-Plate-On-Springs-1/S	16.12	570	subsection.1056
+main	prob:Plate On Springs 1 Solution	16.12	570	subsection.1056
+main	prob:id:Problems/16-Case-Studies/013-Plate-On-Springs-2/S	16.13	572	subsection.1058
+main	prob:Plate On Springs 2 Solution	16.13	572	subsection.1058
+main	prob:id:Problems/16-Case-Studies/014-Mousetrap-1/S	16.14	573	subsection.1059
+main	prob:Mousetrap Dynamics 1 Solution	16.14	573	subsection.1059
+main	prob:id:Problems/16-Case-Studies/015-Mousetrap-2/S	16.15	574	subsection.1060
+main	prob:Mousetrap Dynamics 2 Solution	16.15	574	subsection.1060
+main	prob:id:Problems/16-Case-Studies/016-Mousetrap-3/S	16.16	575	subsection.1061
+main	prob:Mousetrap Dynamics 3 Solution	16.16	575	subsection.1061
+main	prob:id:Problems/16-Case-Studies/017-Mousetrap-4/S	16.17	576	subsection.1062
+main	prob:Mousetrap Dynamics 4 Solution	16.17	576	subsection.1062
+main	prob:id:Problems/16-Case-Studies/018-Hydraulic-Elevator/S	16.18	577	subsection.1063
+main	prob:Hydraulic Elevator Design Solution	16.18	577	subsection.1063
+main	prob:id:Problems/16-Case-Studies/019-Servo-Position-Control/S	16.19	583	subsection.1067
+main	prob:Servo Position Control Solution	16.19	583	subsection.1067
+main	prob:id:Problems/16-Case-Studies/020-Servo-Frequency-Compensation/S	16.20	584	subsection.1068
+main	prob:Servo Frequency Compensation Solution	16.20	584	subsection.1068
+main	prob:id:Problems/16-Case-Studies/021-Servo-Torque-Disturbance/S	16.21	585	subsection.1069
+main	prob:Servo Torque Disturbance Solution	16.21	585	subsection.1069
+main	prob:id:Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/S	16.22	586	subsection.1070
+main	prob:Plate On Springs Damped 1 Solution	16.22	586	subsection.1070
+main	prob:id:Problems/16-Case-Studies/023-Plate-On-Springs-Damped-2/S	16.23	593	subsection.1077
+main	prob:Plate On Springs Damped 2 Solution	16.23	593	subsection.1077
+main	prob:id:Problems/16-Case-Studies/024-Plate-On-Springs-Damped-3/S	16.24	595	subsection.1081
+main	prob:Plate On Springs Damped 3 Solution	16.24	595	subsection.1081
+main	prob:id:Problems/16-Case-Studies/025-Plate-On-Springs-Damped-4/S	16.25	597	subsection.1083
+main	prob:Plate On Springs Damped 4 Solution	16.25	597	subsection.1083
+main	prob:id:Problems/16-Case-Studies/026-Plate-On-Springs-Damped-5/S	16.26	598	subsection.1084
+main	prob:Plate On Springs Damped 5 Solution	16.26	598	subsection.1084
+main	prob:id:Problems/16-Case-Studies/027-Plate-On-Springs-Damped-6/S	16.27	599	subsection.1085
+main	prob:Plate On Springs Damped 6 Solution	16.27	599	subsection.1085
+main	prob:id:Problems/16-Case-Studies/028-Shipping-Crate-1/S	16.28	603	subsection.1091
+main	prob:Shipping Crate 1 Solution	16.28	603	subsection.1091
+main	prob:id:Problems/16-Case-Studies/029-Shipping-Crate-2/S	16.29	604	subsection.1092
+main	prob:Shipping Crate 2 Solution	16.29	604	subsection.1092
+main	prob:id:Problems/17-Quiz-Problems/001-Block-Diagrams/S	17.1	606	subsection.1095
+main	prob:Fun with Block Diagrams Solution	17.1	606	subsection.1095
+main	prob:id:Problems/17-Quiz-Problems/002-Complex-Translation/S	17.2	607	subsection.1096
+main	prob:Complex Translation Solution	17.2	607	subsection.1096
+main	prob:id:Problems/17-Quiz-Problems/003-Cylinder-Step/S	17.3	608	subsection.1097
+main	prob:Cylinder Step Response Solution	17.3	608	subsection.1097
+main	prob:id:Problems/17-Quiz-Problems/004-JKC-Frequency-Response/S	17.4	609	subsection.1098
+main	prob:JKC Frequency Response 1 Solution	17.4	609	subsection.1098
+main	prob:id:Problems/17-Quiz-Problems/005-Mass-Spring-Damper-Dynamics/S	17.5	610	subsection.1099
+main	prob:Mass Spring Damper Dynamics Solution	17.5	610	subsection.1099
+main	prob:id:Problems/17-Quiz-Problems/006-Op-Amp-Analysis/S	17.6	611	subsection.1100
+main	prob:Op-Amp Analysis Solution	17.6	611	subsection.1100
+main	prob:id:Problems/17-Quiz-Problems/007-RLC-Circuit-Analysis/S	17.7	613	subsection.1103
+main	prob:RLC Circuit Analysis Solution	17.7	613	subsection.1103
+main	prob:id:Problems/17-Quiz-Problems/008-Sailing-For-Engineers/S	17.8	615	subsection.1106
+main	prob:Sailing for Engineers Solution	17.8	615	subsection.1106
+main	prob:id:Problems/17-Quiz-Problems/009-Second-Order-Step/S	17.9	616	subsection.1107
+main	prob:Second Order Step Response Solution	17.9	616	subsection.1107
+main	prob:id:Problems/17-Quiz-Problems/010-Spring-Damper-Dynamics/S	17.10	617	subsection.1108
+main	prob:Spring Damper Dynamics Solution	17.10	617	subsection.1108
+main	prob:id:Problems/17-Quiz-Problems/011-Blocks-for-op-amp-circuit/S	17.11	618	subsection.1109
+main	prob:Derive Blocks for Op-amp Circuit Solution	17.11	618	subsection.1109
+main	prob:id:Problems/17-Quiz-Problems/012-Car-Fender-Protection/S	17.12	619	subsection.1110
+main	prob:Automobile Fender Spring/Damper System Solution	17.12	619	subsection.1110
+main	prob:id:Problems/17-Quiz-Problems/013-Cu-Flywheel-with-Eddy-Current-Damper/S	17.13	620	subsection.1111
+main	prob:Cu Flywheel with Eddy Current Damper Solution	17.13	620	subsection.1111
+main	prob:id:Problems/17-Quiz-Problems/014-Current-Driven-RC-Circuit/S	17.14	621	subsection.1112
+main	prob:Current Driven RC Circuit Solution	17.14	621	subsection.1112
+main	prob:id:Problems/17-Quiz-Problems/015-Driven-Mass-Spring-System/S	17.15	622	subsection.1113
+main	prob:Driven Mass Spring System Solution	17.15	622	subsection.1113
+main	prob:id:Problems/17-Quiz-Problems/016-Flywheel-Driven-by-Hanging-Mass/S	17.16	623	subsection.1114
+main	prob:Flywheel Driven by Hanging Mass Solution	17.16	623	subsection.1114
+main	prob:id:Problems/17-Quiz-Problems/017-Homogeneous-2nd-Order-DE/S	17.17	624	subsection.1115
+main	prob:Homogeneous Second Order DE Solution	17.17	624	subsection.1115
+main	prob:id:Problems/17-Quiz-Problems/018-Match-Pole-Zero-with-Step/S	17.18	625	subsection.1116
+main	prob:Match Pole/Zero Plots with Step Response Solution	17.18	625	subsection.1116
+main	prob:id:Problems/17-Quiz-Problems/019-Opamp-Block-Transfer-Functions/S	17.19	626	subsection.1117
+main	prob:Opamp Block Transfer Functions Solution	17.19	626	subsection.1117
+main	prob:id:Problems/17-Quiz-Problems/020-Piston-with-2nd-Order-Translation/S	17.20	627	subsection.1118
+main	prob:Piston with 2nd Order Translation Solution	17.20	627	subsection.1118
+main	prob:id:Problems/17-Quiz-Problems/021-Pole-Zero-Bode-Matching/S	17.21	628	subsection.1119
+main	prob:Pole Zero Bode Matching Solution	17.21	628	subsection.1119
+main	prob:id:Problems/17-Quiz-Problems/022-Power-Semiconductor-Thermal-Problem/S	17.22	629	subsection.1120
+main	prob:Power Semiconductor Thermal Problem Solution	17.22	629	subsection.1120
+main	prob:id:Problems/17-Quiz-Problems/023-Submersible-Hoist-System/S	17.23	630	subsection.1121
+main	prob:Submersible Capsule Hoist System Solution	17.23	630	subsection.1121
+main	prob:id:Problems/17-Quiz-Problems/024-Transfer-Function-from-Pole-Zero-Plot/S	17.24	631	subsection.1122
+main	prob:Transfer Function from Pole Zero Plot Solution	17.24	631	subsection.1122
+main	prob:id:Problems/17-Quiz-Problems/025-Vaccine-cooler/S	17.25	632	subsection.1123
+main	prob:Vaccine Cooler Solution	17.25	632	subsection.1123
+main	prob:id:Problems/17-Quiz-Problems/026-Voltage-Driven-RRC-Circuit/S	17.26	633	subsection.1124
+main	prob:Voltage Driven RRC Circuit Solution	17.26	633	subsection.1124
+main	prob:id:Problems/17-Quiz-Problems/027-Linear-Mech-Pos-Source/S	17.27	634	subsection.1125
+main	prob:Linear Mechanical System with Position Input Solution	17.27	634	subsection.1125
+main	prob:id:Problems/17-Quiz-Problems/028-Nonlinear-Fluid-Response/S	17.28	635	subsection.1126
+main	prob:Tank with Pump Inlet Lower than Outlet Solution	17.28	635	subsection.1126
+main	prob:id:Problems/17-Quiz-Problems/029-Thermal-Power-Chip-Analysis/S	17.29	636	subsection.1127
+main	prob:Thermal Power Chip Analysis Solution	17.29	636	subsection.1127
+main	prob:id:Problems/17-Quiz-Problems/030-current-divider/S	17.30	637	subsection.1128
+main	prob:Current Divider in Simple Network Solution	17.30	637	subsection.1128
+main	prob:id:Problems/17-Quiz-Problems/031-current-voltage-network/S	17.31	638	subsection.1129
+main	prob:Voltage and Current Source Driving network Solution	17.31	638	subsection.1129
+main	prob:id:Problems/17-Quiz-Problems/032-motorwithdamper/S	17.32	639	subsection.1130
+main	prob:Rotary Motor with Damper Solution	17.32	639	subsection.1130
+main	prob:id:Problems/17-Quiz-Problems/033-patient-therapy/S	17.33	640	subsection.1131
+main	prob:Patient Rehabilitation Solution	17.33	640	subsection.1131
+main	prob:id:Problems/17-Quiz-Problems/034-delay-transfer-function/S	17.34	641	subsection.1132
+main	prob:Delay Transfer Function Solution	17.34	641	subsection.1132
+main	prob:id:Problems/17-Quiz-Problems/035-laplace-and-complex/S	17.35	642	subsection.1133
+main	prob:Laplace and Complex Numbers Solution	17.35	642	subsection.1133
+main	prob:id:Problems/17-Quiz-Problems/036-mechanical-stiffness/S	17.36	643	subsection.1134
+main	prob:Mechanical Stiffness Solution	17.36	643	subsection.1134
+main	prob:id:Problems/18-Math-Techniques/001-complex-expression-reduction/S	18.1	644	subsection.1136
+main	prob:Complex Expression Reduction Solution	18.1	644	subsection.1136
+main	prob:id:Problems/18-Math-Techniques/002-Complex-Expressions/S	18.2	645	subsection.1140
+main	prob:Complex Expressions Solution	18.2	645	subsection.1140
+main	prob:id:Problems/18-Math-Techniques/003-Matrix-Operation-Practice/S	18.3	646	subsection.1142
+main	prob:Matrix Operation Practice Solution	18.3	646	subsection.1142
+main	prob:id:Problems/19-Recitation-Problems/001-R1/S	19.1	647	subsection.1145
+main	prob:Recitation 1 Problem Solution	19.1	647	subsection.1145
+main	prob:id:Problems/19-Recitation-Problems/002-R2/S	19.2	648	subsection.1146
+main	prob:Recitation 2 Problem Solution	19.2	648	subsection.1146
+main	prob:id:Problems/19-Recitation-Problems/003-R3/S	19.3	654	subsection.1155
+main	prob:Recitation 3 Problem Solution	19.3	654	subsection.1155
+main	prob:id:Problems/19-Recitation-Problems/004-R4/S	19.4	656	subsection.1157
+main	prob:Recitation 4 Problem Solution	19.4	656	subsection.1157
+main	prob:id:Problems/19-Recitation-Problems/005-R5/S	19.5	657	subsection.1158
+main	prob:Recitation 5 Problem Solution	19.5	657	subsection.1158
+main	prob:id:Problems/19-Recitation-Problems/006-R6/S	19.6	659	subsection.1160
+main	prob:Recitation 6 Problem Solution	19.6	659	subsection.1160
+main	prob:id:Problems/19-Recitation-Problems/007-R7/S	19.7	661	subsection.1162
+main	prob:Recitation 7 Problem Solution	19.7	661	subsection.1162
+main	prob:id:Problems/19-Recitation-Problems/008-R8/S	19.8	662	subsection.1163
+main	prob:Recitation 8 Problem Solution	19.8	662	subsection.1163
+main	prob:id:Problems/19-Recitation-Problems/009-R9/S	19.9	663	subsection.1164
+main	prob:Recitation 9 Problem Solution	19.9	663	subsection.1164
+main	prob:id:Problems/19-Recitation-Problems/010-R10/S	19.10	664	subsection.1165
+main	prob:Recitation 10 Problem Solution	19.10	664	subsection.1165
+main	prob:id:Problems/19-Recitation-Problems/011-R10A/S	19.11	665	subsection.1166
+main	prob:Recitation 10A Problem Solution	19.11	665	subsection.1166
+main	prob:id:Problems/19-Recitation-Problems/012-R11/S	19.12	667	subsection.1170
+main	prob:Recitation 11 Problem Solution	19.12	667	subsection.1170
+main	prob:id:Problems/19-Recitation-Problems/013-R12/S	19.13	668	subsection.1171
+main	prob:Recitation 12 Problem Solution	19.13	668	subsection.1171
+main	prob:id:Problems/19-Recitation-Problems/014-R13/S	19.14	669	subsection.1172
+main	prob:Recitation 13 Problem Solution	19.14	669	subsection.1172
+main	prob:id:Problems/20-Recitation-Quizzes/001-R1Q/S	20.1	670	subsection.1174
+main	prob:Recitation 1 Quiz Solution	20.1	670	subsection.1174
+main	prob:id:Problems/20-Recitation-Quizzes/002-R2Q/S	20.2	671	subsection.1175
+main	prob:Recitation 2 Quiz Solution	20.2	671	subsection.1175
+main	prob:id:Problems/20-Recitation-Quizzes/003-R3Q/S	20.3	672	subsection.1177
+main	prob:Recitation 3 Quiz Solution	20.3	672	subsection.1177
+main	prob:id:Problems/20-Recitation-Quizzes/004-R4Q/S	20.4	673	subsection.1179
+main	prob:Recitation 4 Quiz Solution	20.4	673	subsection.1179
+main	prob:id:Problems/20-Recitation-Quizzes/005-R5Q/S	20.5	674	subsection.1181
+main	prob:Recitation 5 Quiz Solution	20.5	674	subsection.1181
+main	prob:id:Problems/20-Recitation-Quizzes/006-R6Q/S	20.6	675	subsection.1183
+main	prob:Recitation 6 Quiz Solution	20.6	675	subsection.1183
+main	prob:id:Problems/20-Recitation-Quizzes/007-R7Q/S	20.7	676	subsection.1184
+main	prob:Recitation 7 Quiz Solution	20.7	676	subsection.1184
+main	prob:id:Problems/20-Recitation-Quizzes/008-R8Q/S	20.8	677	subsection.1185
+main	prob:Recitation 8 Quiz Solution	20.8	677	subsection.1185
+main	prob:id:Problems/20-Recitation-Quizzes/009-R9Q/S	20.9	678	subsection.1186
+main	prob:Recitation 9 Quiz Solution	20.9	678	subsection.1186
+main	prob:id:Problems/20-Recitation-Quizzes/010-R10Q/S	20.10	679	subsection.1187
+main	prob:Recitation 10 Quiz Solution	20.10	679	subsection.1187
+main	prob:id:Problems/20-Recitation-Quizzes/011-R10AQ/S	20.11	680	subsection.1188
+main	prob:Recitation 10A Quiz Solution	20.11	680	subsection.1188
+main	prob:id:Problems/20-Recitation-Quizzes/012-R11Q/S	20.12	681	subsection.1189
+main	prob:Recitation 11 Quiz Solution	20.12	681	subsection.1189
+main	prob:id:Problems/20-Recitation-Quizzes/013-R12Q/S	20.13	682	subsection.1190
+main	prob:id:Problems/20-Recitation-Quizzes/014-R13Q/S	20.14	683	subsection.1191
+staged	prob:id:ProblemsNew/New/014-R13/P	1.1	4	subsection.4
+staged	prob:Recitation 13 Problem	1.1	4	subsection.4
+staged	prob:id:ProblemsNew/New/014-R13/S	1.1	6	subsection.8
+staged	prob:Recitation 13 Problem Solution	1.1	6	subsection.8

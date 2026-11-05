@@ -1,0 +1,55 @@
+{
+  "phase": "B parse-only census",
+  "source_pin": "692659383ed977a87129d379873342c839b4c1fe",
+  "baseline_pin": "6ea89292546a5dc8bf4137fcce57c6aba9a8ec47",
+  "evidence_directory": "/private/tmp/problemarium-phaseb-parse-6926593-rerun01",
+  "python": "/opt/homebrew/opt/python@3.14/bin/python3.14",
+  "python_flag": "-B",
+  "octave": "/opt/homebrew/bin/octave-cli",
+  "octave_version": "GNU Octave 11.3.0 (aarch64-apple-darwin24.6.0)",
+  "helper": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/release-1.1.x/t/test_matlab_runtime.py",
+  "helper_sha256": "426ce9bb95387ab9035df8d3939905824469c66660fac49080cbb7eb494c5c9f",
+  "operation": "parse-only; module main was not called; numerical_model_runs=0",
+  "population": {
+    "ordinary_m_paths": 140,
+    "original_baseline_m_paths": 100,
+    "baseline_unique_m_contents": 54,
+    "current_unique_m_contents": 54,
+    "alternate_paths": 13,
+    "zip_m_members": 1,
+    "parser_inputs": 154,
+    "parse_successes": 153,
+    "expected_negative": {
+      "path": "Old and Unused Files/Working Files/hw2_prob1.asv",
+      "identifier": "Octave:parse-error",
+      "location": "line 11, column 17"
+    },
+    "unexpected_failures": 0
+  },
+  "source_preservation": {
+    "tracked_snapshot_rows_before_after": 156,
+    "snapshot_sha256_before": "40d73cc238ceed2f019917696cbe5a76591e69c844c76d946b03d77126463ba9",
+    "snapshot_sha256_after": "40d73cc238ceed2f019917696cbe5a76591e69c844c76d946b03d77126463ba9",
+    "unchanged": true,
+    "original_m_identity_evidence": "phase-b-accepted6ea-original-m-identities.json",
+    "original_m_identity_sha256": "63849cb0c54fcea3284ae88a4c18b8533ab5142880bad52c005d2ca92351e335"
+  },
+  "census_summary_sha256": "1fe88fa8d7b73eaf6b23a9b791f0309d7a538490856950ca786a01c5a4c7a53c",
+  "artifacts": {
+    "command.json": "316089a647af7ecff9df40caae2186a4da727a1cda67ca078adc6dbdb9e122de",
+    "octave-version.stdout.txt": "84e0f9dcfca2cae8c7f84fe0d308c60292011d29e013c36982073d54264d78fc",
+    "octave-version.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "parse-inputs.json": "555f9dca3f088505002a40ab88d6fb68941c18237db5502d10cca0147b6c5a2d",
+    "parse-results.json": "b7dd9d9a91ee1accfe2fbd9384efcf4db2e2bc077b39d29ad520b7e19a1e0fad",
+    "parse-console.txt": "0f98387b8478fd7dc271965265a9c695fe8f39a35a7e8e58e4b652ab11770d6f",
+    "source-snapshot-before.json": "40d73cc238ceed2f019917696cbe5a76591e69c844c76d946b03d77126463ba9",
+    "source-snapshot-after.json": "40d73cc238ceed2f019917696cbe5a76591e69c844c76d946b03d77126463ba9"
+  },
+  "diagnostics": [
+    "The parse console emitted six non-fatal 'Invalid UTF-8 byte sequences have been replaced' warnings from parse_all; parser results contain no additional failures."
+  ],
+  "first_attempt": {
+    "output": "/private/tmp/problemarium-phaseb-parse-6926593",
+    "result": "No run: the pre-existing output directory was not fresh; the harness refused to overwrite it. The succeeding run used a new external directory and preserved that prior directory."
+  }
+}

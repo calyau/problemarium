@@ -1,0 +1,3557 @@
+[
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "01-1st-Order-Systems",
+    "problem": "001-First-Order",
+    "title": "First Order Time Constant",
+    "primary": "Problems/01-1st-Order-Systems/001-First-Order/First-Order.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/01-1st-Order-Systems/001-First-Order/P",
+      "S": "Problems/01-1st-Order-Systems/001-First-Order/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "01-1st-Order-Systems",
+    "problem": "002-Rise-Settle",
+    "title": "Rise and Settling Times",
+    "primary": "Problems/01-1st-Order-Systems/002-Rise-Settle/Rise-Settle.tex",
+    "solution": "Problems/01-1st-Order-Systems/002-Rise-Settle/Rise-Settle-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/01-1st-Order-Systems/002-Rise-Settle/P",
+      "S": "Problems/01-1st-Order-Systems/002-Rise-Settle/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "01-1st-Order-Systems",
+    "problem": "003-First-order-system-response",
+    "title": "First Order System Response",
+    "primary": "Problems/01-1st-Order-Systems/003-First-order-system-response/First-order-system-response.tex",
+    "solution": "Problems/01-1st-Order-Systems/003-First-order-system-response/First-order-system-response-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/01-1st-Order-Systems/003-First-order-system-response/P",
+      "S": "Problems/01-1st-Order-Systems/003-First-order-system-response/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "02-2nd-Order-Systems",
+    "problem": "001-Second-order-system-response",
+    "title": "Second-Order System Response",
+    "primary": "Problems/02-2nd-Order-Systems/001-Second-order-system-response/Second-order-system-response.tex",
+    "solution": "Problems/02-2nd-Order-Systems/001-Second-order-system-response/Second-order-system-response-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/02-2nd-Order-Systems/001-Second-order-system-response/P",
+      "S": "Problems/02-2nd-Order-Systems/001-Second-order-system-response/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "02-2nd-Order-Systems",
+    "problem": "002-Second-Order",
+    "title": "Second Order Responses",
+    "primary": "Problems/02-2nd-Order-Systems/002-Second-Order/Second-Order.tex",
+    "solution": "Problems/02-2nd-Order-Systems/002-Second-Order/second-order-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/02-2nd-Order-Systems/002-Second-Order/P",
+      "S": "Problems/02-2nd-Order-Systems/002-Second-Order/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "02-2nd-Order-Systems",
+    "problem": "003-Second-Order-Derivation",
+    "title": "Second Order Derivation",
+    "primary": "Problems/02-2nd-Order-Systems/003-Second-Order-Derivation/Second-Order-Derivation.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/02-2nd-Order-Systems/003-Second-Order-Derivation/P",
+      "S": "Problems/02-2nd-Order-Systems/003-Second-Order-Derivation/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "02-2nd-Order-Systems",
+    "problem": "004-Second-Order-Derivation-2",
+    "title": "Second Order Derivation Continued",
+    "primary": "Problems/02-2nd-Order-Systems/004-Second-Order-Derivation-2/Second-Order-Derivation-2.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/02-2nd-Order-Systems/004-Second-Order-Derivation-2/P",
+      "S": "Problems/02-2nd-Order-Systems/004-Second-Order-Derivation-2/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "03-Higher-Order-Systems",
+    "problem": "001-structure-higher",
+    "title": "Structure of Higher Order System Solutions",
+    "primary": "Problems/03-Higher-Order-Systems/001-structure-higher/structure-higher.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/03-Higher-Order-Systems/001-structure-higher/P",
+      "S": "Problems/03-Higher-Order-Systems/001-structure-higher/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "03-Higher-Order-Systems",
+    "problem": "002-structure-higher",
+    "title": "Structure of Higher Order System Solutions",
+    "primary": "Problems/03-Higher-Order-Systems/002-structure-higher/structure-higher.tex",
+    "solution": "Problems/03-Higher-Order-Systems/002-structure-higher/structure-higher-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/03-Higher-Order-Systems/002-structure-higher/P",
+      "S": "Problems/03-Higher-Order-Systems/002-structure-higher/S"
+    },
+    "scripts": [
+      {
+        "book": "main",
+        "source": "Problems/03-Higher-Order-Systems/002-structure-higher/structurehighersol.m",
+        "destination": "archive/Auxfiles/03-Higher-Order-Systems/002-structure-higher/structurehighersol.m",
+        "leaf": "structurehighersol.m",
+        "role": "solution",
+        "source_sha256": "517f0710bd522f310dc84d7680aa1f0c35ad18d25d9ae8235f67fb5839fc239b"
+      }
+    ]
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "04-Mechanical-Systems",
+    "problem": "001-Balloon",
+    "title": "Balloon",
+    "primary": "Problems/04-Mechanical-Systems/001-Balloon/Balloon.tex",
+    "solution": "Problems/04-Mechanical-Systems/001-Balloon/Balloon-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/04-Mechanical-Systems/001-Balloon/P",
+      "S": "Problems/04-Mechanical-Systems/001-Balloon/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "04-Mechanical-Systems",
+    "problem": "002-Bungee-Jumper",
+    "title": "Bungee Jumper",
+    "primary": "Problems/04-Mechanical-Systems/002-Bungee-Jumper/Bungee-Jumper.tex",
+    "solution": "Problems/04-Mechanical-Systems/002-Bungee-Jumper/Bungee-Jumper-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/04-Mechanical-Systems/002-Bungee-Jumper/P",
+      "S": "Problems/04-Mechanical-Systems/002-Bungee-Jumper/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "04-Mechanical-Systems",
+    "problem": "003-Elevator-Model",
+    "title": "Elevator Model",
+    "primary": "Problems/04-Mechanical-Systems/003-Elevator-Model/Elevator-Model.tex",
+    "solution": "Problems/04-Mechanical-Systems/003-Elevator-Model/Elevator-Model-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/04-Mechanical-Systems/003-Elevator-Model/P",
+      "S": "Problems/04-Mechanical-Systems/003-Elevator-Model/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "04-Mechanical-Systems",
+    "problem": "004-Hoisting-for-Engineers",
+    "title": "Hoisting for Engineers",
+    "primary": "Problems/04-Mechanical-Systems/004-Hoisting-for-Engineers/Hoisting-for-Engineers.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/04-Mechanical-Systems/004-Hoisting-for-Engineers/P",
+      "S": "Problems/04-Mechanical-Systems/004-Hoisting-for-Engineers/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "04-Mechanical-Systems",
+    "problem": "005-Blocked-Springs",
+    "title": "Blocked Springs",
+    "primary": "Problems/04-Mechanical-Systems/005-Blocked-Springs/Blocked-Springs.tex",
+    "solution": "Problems/04-Mechanical-Systems/005-Blocked-Springs/Blocked-Springs-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/04-Mechanical-Systems/005-Blocked-Springs/P",
+      "S": "Problems/04-Mechanical-Systems/005-Blocked-Springs/S"
+    },
+    "scripts": [
+      {
+        "book": "main",
+        "source": "Problems/04-Mechanical-Systems/005-Blocked-Springs/Eqblockedspringssol.m",
+        "destination": "archive/Auxfiles/04-Mechanical-Systems/005-Blocked-Springs/Eqblockedspringssol.m",
+        "leaf": "Eqblockedspringssol.m",
+        "role": "solution",
+        "source_sha256": "e72314ed955ee18c28862d35c957718e20f4e45cca50af8a8d49658b573e16aa"
+      },
+      {
+        "book": "main",
+        "source": "Problems/04-Mechanical-Systems/005-Blocked-Springs/blockedspringssol.m",
+        "destination": "archive/Auxfiles/04-Mechanical-Systems/005-Blocked-Springs/blockedspringssol.m",
+        "leaf": "blockedspringssol.m",
+        "role": "solution",
+        "source_sha256": "d07aab765a3e22ed35b9e022c99a008feb4d56027523f538a2004a8995a2b03a"
+      },
+      {
+        "book": "main",
+        "source": "Problems/04-Mechanical-Systems/005-Blocked-Springs/eqpos.m",
+        "destination": "archive/Auxfiles/04-Mechanical-Systems/005-Blocked-Springs/eqpos.m",
+        "leaf": "eqpos.m",
+        "role": "problem",
+        "source_sha256": "1b1b40e82a58e288fe5f1c534bb633d140d9265fa2c3575ebcef91d99125f25d"
+      },
+      {
+        "book": "main",
+        "source": "Problems/04-Mechanical-Systems/005-Blocked-Springs/pos.m",
+        "destination": "archive/Auxfiles/04-Mechanical-Systems/005-Blocked-Springs/pos.m",
+        "leaf": "pos.m",
+        "role": "problem",
+        "source_sha256": "421878378c0f9319f456ee1496c28cc80a7c7b9c7359cd45a778e629ac92f97a"
+      }
+    ]
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "04-Mechanical-Systems",
+    "problem": "006-Engine-Vibration",
+    "title": "Engine Vibration",
+    "primary": "Problems/04-Mechanical-Systems/006-Engine-Vibration/Engine-Vibration.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/04-Mechanical-Systems/006-Engine-Vibration/P",
+      "S": "Problems/04-Mechanical-Systems/006-Engine-Vibration/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "04-Mechanical-Systems",
+    "problem": "007-Garage-Door",
+    "title": "Garage Door",
+    "primary": "Problems/04-Mechanical-Systems/007-Garage-Door/Garage-Door.tex",
+    "solution": "Problems/04-Mechanical-Systems/007-Garage-Door/Garage-Door-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/04-Mechanical-Systems/007-Garage-Door/P",
+      "S": "Problems/04-Mechanical-Systems/007-Garage-Door/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "04-Mechanical-Systems",
+    "problem": "008-Rotating-Damped",
+    "title": "Rotating Damped",
+    "primary": "Problems/04-Mechanical-Systems/008-Rotating-Damped/Rotating-Damped.tex",
+    "solution": "Problems/04-Mechanical-Systems/008-Rotating-Damped/Rotating-Damped-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/04-Mechanical-Systems/008-Rotating-Damped/P",
+      "S": "Problems/04-Mechanical-Systems/008-Rotating-Damped/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "04-Mechanical-Systems",
+    "problem": "009-Car-Suspension-1",
+    "title": "Car Suspension 1",
+    "primary": "Problems/04-Mechanical-Systems/009-Car-Suspension-1/Car-Suspension-1.tex",
+    "solution": "Problems/04-Mechanical-Systems/009-Car-Suspension-1/Car-Suspension-1-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/04-Mechanical-Systems/009-Car-Suspension-1/P",
+      "S": "Problems/04-Mechanical-Systems/009-Car-Suspension-1/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "04-Mechanical-Systems",
+    "problem": "010-disk-drive",
+    "title": "Disk Drive",
+    "primary": "Problems/04-Mechanical-Systems/010-disk-drive/disk-drive.tex",
+    "solution": "Problems/04-Mechanical-Systems/010-disk-drive/disk-drive-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/04-Mechanical-Systems/010-disk-drive/P",
+      "S": "Problems/04-Mechanical-Systems/010-disk-drive/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "04-Mechanical-Systems",
+    "problem": "011-Crashworthiness",
+    "title": "Crashworthiness",
+    "primary": "Problems/04-Mechanical-Systems/011-Crashworthiness/Crashworthiness.tex",
+    "solution": "Problems/04-Mechanical-Systems/011-Crashworthiness/Crashworthiness-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/04-Mechanical-Systems/011-Crashworthiness/P",
+      "S": "Problems/04-Mechanical-Systems/011-Crashworthiness/S"
+    },
+    "scripts": [
+      {
+        "book": "main",
+        "source": "Problems/04-Mechanical-Systems/011-Crashworthiness/Eqcrashworthinesssol.m",
+        "destination": "archive/Auxfiles/04-Mechanical-Systems/011-Crashworthiness/Eqcrashworthinesssol.m",
+        "leaf": "Eqcrashworthinesssol.m",
+        "role": "solution",
+        "source_sha256": "9de1c11eda77cda3bd5ed7f4bbe1a0bcf6ee57fa00d60da203f2bbb4f6aa5d6c"
+      },
+      {
+        "book": "main",
+        "source": "Problems/04-Mechanical-Systems/011-Crashworthiness/crashworthinesssol.m",
+        "destination": "archive/Auxfiles/04-Mechanical-Systems/011-Crashworthiness/crashworthinesssol.m",
+        "leaf": "crashworthinesssol.m",
+        "role": "solution",
+        "source_sha256": "390629387507ea787e7d972e2e021240734a26134f08077fae3fb4204f3c6389"
+      },
+      {
+        "book": "main",
+        "source": "Problems/04-Mechanical-Systems/011-Crashworthiness/eqpos2.m",
+        "destination": "archive/Auxfiles/04-Mechanical-Systems/011-Crashworthiness/eqpos2.m",
+        "leaf": "eqpos2.m",
+        "role": "problem",
+        "source_sha256": "767cb851eee5c89f2a95ab6d7b3c02aa7e6942f522ce4fb24d9b1e1c7d6f89f4"
+      },
+      {
+        "book": "main",
+        "source": "Problems/04-Mechanical-Systems/011-Crashworthiness/pos2.m",
+        "destination": "archive/Auxfiles/04-Mechanical-Systems/011-Crashworthiness/pos2.m",
+        "leaf": "pos2.m",
+        "role": "problem",
+        "source_sha256": "43ed44b34e659dde8cf6bd9f8c483bb481c6d344a5dd84b8c4c2bf70e1503d2d"
+      }
+    ]
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "04-Mechanical-Systems",
+    "problem": "012-Nonlinear-Rotational-System",
+    "title": "Nonlinear Rotational System",
+    "primary": "Problems/04-Mechanical-Systems/012-Nonlinear-Rotational-System/Nonlinear-Rotational-System.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/04-Mechanical-Systems/012-Nonlinear-Rotational-System/P",
+      "S": "Problems/04-Mechanical-Systems/012-Nonlinear-Rotational-System/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "04-Mechanical-Systems",
+    "problem": "013-developing-diffeq",
+    "title": "Developing Differential Equations",
+    "primary": "Problems/04-Mechanical-Systems/013-developing-diffeq/developing-diffeq.tex",
+    "solution": "Problems/04-Mechanical-Systems/013-developing-diffeq/developing-diffeq-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/04-Mechanical-Systems/013-developing-diffeq/P",
+      "S": "Problems/04-Mechanical-Systems/013-developing-diffeq/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "04-Mechanical-Systems",
+    "problem": "014-MK-Freq-Response",
+    "title": "Mass Spring System Frequency Response",
+    "primary": "Problems/04-Mechanical-Systems/014-MK-Freq-Response/MK-Freq-Response.tex",
+    "solution": "Problems/04-Mechanical-Systems/014-MK-Freq-Response/MK-Freq-Response-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/04-Mechanical-Systems/014-MK-Freq-Response/P",
+      "S": "Problems/04-Mechanical-Systems/014-MK-Freq-Response/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "04-Mechanical-Systems",
+    "problem": "015-Modeling",
+    "title": "Modeling Practice",
+    "primary": "Problems/04-Mechanical-Systems/015-Modeling/Modeling.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/04-Mechanical-Systems/015-Modeling/P",
+      "S": "Problems/04-Mechanical-Systems/015-Modeling/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "04-Mechanical-Systems",
+    "problem": "016-Small-Motion",
+    "title": "Small Motion Transfer Function",
+    "primary": "Problems/04-Mechanical-Systems/016-Small-Motion/Small-Motion.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/04-Mechanical-Systems/016-Small-Motion/P",
+      "S": "Problems/04-Mechanical-Systems/016-Small-Motion/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "04-Mechanical-Systems",
+    "problem": "017-MKB-Freq-Response",
+    "title": "Mass Spring Damper System Frequency Response 1",
+    "primary": "Problems/04-Mechanical-Systems/017-MKB-Freq-Response/MKB-Freq-Response.tex",
+    "solution": "Problems/04-Mechanical-Systems/017-MKB-Freq-Response/MKB-Freq-Response-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/04-Mechanical-Systems/017-MKB-Freq-Response/P",
+      "S": "Problems/04-Mechanical-Systems/017-MKB-Freq-Response/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "04-Mechanical-Systems",
+    "problem": "018-MKB2-Freq-Response",
+    "title": "Mass Spring Damper System Frequency Response 2",
+    "primary": "Problems/04-Mechanical-Systems/018-MKB2-Freq-Response/MKB2-Freq-Response.tex",
+    "solution": "Problems/04-Mechanical-Systems/018-MKB2-Freq-Response/MKB2-Freq-Response-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/04-Mechanical-Systems/018-MKB2-Freq-Response/P",
+      "S": "Problems/04-Mechanical-Systems/018-MKB2-Freq-Response/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "04-Mechanical-Systems",
+    "problem": "019-Propeller-Shaft-Vibration",
+    "title": "Propeller Shaft Vibration",
+    "primary": "Problems/04-Mechanical-Systems/019-Propeller-Shaft-Vibration/Propeller-Shaft-Vibration.tex",
+    "solution": "Problems/04-Mechanical-Systems/019-Propeller-Shaft-Vibration/Propeller-Shaft-Vibration-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/04-Mechanical-Systems/019-Propeller-Shaft-Vibration/P",
+      "S": "Problems/04-Mechanical-Systems/019-Propeller-Shaft-Vibration/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "04-Mechanical-Systems",
+    "problem": "020-safe-packaging",
+    "title": "Safe Packaging",
+    "primary": "Problems/04-Mechanical-Systems/020-safe-packaging/safe-packaging.tex",
+    "solution": "Problems/04-Mechanical-Systems/020-safe-packaging/safe-packaging-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/04-Mechanical-Systems/020-safe-packaging/P",
+      "S": "Problems/04-Mechanical-Systems/020-safe-packaging/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "04-Mechanical-Systems",
+    "problem": "021-Sliding-Damped",
+    "title": "Sliding Damped",
+    "primary": "Problems/04-Mechanical-Systems/021-Sliding-Damped/Sliding-Damped.tex",
+    "solution": "Problems/04-Mechanical-Systems/021-Sliding-Damped/Sliding-Damped-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/04-Mechanical-Systems/021-Sliding-Damped/P",
+      "S": "Problems/04-Mechanical-Systems/021-Sliding-Damped/S"
+    },
+    "scripts": [
+      {
+        "book": "main",
+        "source": "Problems/04-Mechanical-Systems/021-Sliding-Damped/slidingsol.m",
+        "destination": "archive/Auxfiles/04-Mechanical-Systems/021-Sliding-Damped/slidingsol.m",
+        "leaf": "slidingsol.m",
+        "role": "solution",
+        "source_sha256": "2e8add035b56c50e90e48f445990bbe4f7c86e2d02f9bb0857332fc742ff5a21"
+      }
+    ]
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "04-Mechanical-Systems",
+    "problem": "022-Toy-Flywheel",
+    "title": "Toy Flywheel",
+    "primary": "Problems/04-Mechanical-Systems/022-Toy-Flywheel/Toy-Flywheel.tex",
+    "solution": "Problems/04-Mechanical-Systems/022-Toy-Flywheel/Toy-Flywheel-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/04-Mechanical-Systems/022-Toy-Flywheel/P",
+      "S": "Problems/04-Mechanical-Systems/022-Toy-Flywheel/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "04-Mechanical-Systems",
+    "problem": "023-Truck-Shocks",
+    "title": "Truck Shocks",
+    "primary": "Problems/04-Mechanical-Systems/023-Truck-Shocks/Truck-Shocks.tex",
+    "solution": "Problems/04-Mechanical-Systems/023-Truck-Shocks/Truck-Shocks-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/04-Mechanical-Systems/023-Truck-Shocks/P",
+      "S": "Problems/04-Mechanical-Systems/023-Truck-Shocks/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "04-Mechanical-Systems",
+    "problem": "024-Car-Suspension-2",
+    "title": "Car Suspension 2",
+    "primary": "Problems/04-Mechanical-Systems/024-Car-Suspension-2/Car-Suspension-2.tex",
+    "solution": "Problems/04-Mechanical-Systems/024-Car-Suspension-2/Car-Suspension-2-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/04-Mechanical-Systems/024-Car-Suspension-2/P",
+      "S": "Problems/04-Mechanical-Systems/024-Car-Suspension-2/S"
+    },
+    "scripts": [
+      {
+        "book": "main",
+        "source": "Problems/04-Mechanical-Systems/024-Car-Suspension-2/carsuspension2sol.m",
+        "destination": "archive/Auxfiles/04-Mechanical-Systems/024-Car-Suspension-2/carsuspension2sol.m",
+        "leaf": "carsuspension2sol.m",
+        "role": "solution",
+        "source_sha256": "d2fa85f4f61692905422a39486602a07fccc84c887fabe8edd5356450cfe79d5"
+      }
+    ]
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "04-Mechanical-Systems",
+    "problem": "025-Kid-Skid",
+    "title": "Kid-Skid",
+    "primary": "Problems/04-Mechanical-Systems/025-Kid-Skid/Kid-Skid.tex",
+    "solution": "Problems/04-Mechanical-Systems/025-Kid-Skid/Kid-Skid-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/04-Mechanical-Systems/025-Kid-Skid/P",
+      "S": "Problems/04-Mechanical-Systems/025-Kid-Skid/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "04-Mechanical-Systems",
+    "problem": "026-Rolling-Machine",
+    "title": "Rolling Machine",
+    "primary": "Problems/04-Mechanical-Systems/026-Rolling-Machine/Rolling-Machine.tex",
+    "solution": "Problems/04-Mechanical-Systems/026-Rolling-Machine/Rolling-Machine-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/04-Mechanical-Systems/026-Rolling-Machine/P",
+      "S": "Problems/04-Mechanical-Systems/026-Rolling-Machine/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "04-Mechanical-Systems",
+    "problem": "027-Sunday-Bike-Ride",
+    "title": "Sunday Bike Ride",
+    "primary": "Problems/04-Mechanical-Systems/027-Sunday-Bike-Ride/Sunday-Bike-Ride.tex",
+    "solution": "Problems/04-Mechanical-Systems/027-Sunday-Bike-Ride/Sunday-Bike-Ride-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/04-Mechanical-Systems/027-Sunday-Bike-Ride/P",
+      "S": "Problems/04-Mechanical-Systems/027-Sunday-Bike-Ride/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "04-Mechanical-Systems",
+    "problem": "028-massspringdampers-1",
+    "title": "Compound Mass Spring Damper System 1",
+    "primary": "Problems/04-Mechanical-Systems/028-massspringdampers-1/massspringdampers-1.tex",
+    "solution": "Problems/04-Mechanical-Systems/028-massspringdampers-1/massspringdampers-1-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/04-Mechanical-Systems/028-massspringdampers-1/P",
+      "S": "Problems/04-Mechanical-Systems/028-massspringdampers-1/S"
+    },
+    "scripts": [
+      {
+        "book": "main",
+        "source": "Problems/04-Mechanical-Systems/028-massspringdampers-1/msdsol.m",
+        "destination": "archive/Auxfiles/04-Mechanical-Systems/028-massspringdampers-1/msdsol.m",
+        "leaf": "msdsol.m",
+        "role": "solution",
+        "source_sha256": "3a3f1991d5e5f30305432e129e5c0ce6422f1c5f38df3f68c7a7004d5ac27395"
+      }
+    ]
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "04-Mechanical-Systems",
+    "problem": "029-massspringdampers-2",
+    "title": "Compound Mass Spring Damper System 2",
+    "primary": "Problems/04-Mechanical-Systems/029-massspringdampers-2/massspringdampers-2.tex",
+    "solution": "Problems/04-Mechanical-Systems/029-massspringdampers-2/massspringdampers-2-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/04-Mechanical-Systems/029-massspringdampers-2/P",
+      "S": "Problems/04-Mechanical-Systems/029-massspringdampers-2/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "04-Mechanical-Systems",
+    "problem": "030-Wind-Induced-Building-Vibrations",
+    "title": "Wind Induced Building Vibrations",
+    "primary": "Problems/04-Mechanical-Systems/030-Wind-Induced-Building-Vibrations/Wind-Induced-Building-Vibrations.tex",
+    "solution": "Problems/04-Mechanical-Systems/030-Wind-Induced-Building-Vibrations/Wind-Induced-Building-Vibrations-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/04-Mechanical-Systems/030-Wind-Induced-Building-Vibrations/P",
+      "S": "Problems/04-Mechanical-Systems/030-Wind-Induced-Building-Vibrations/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "05-Electrical-Systems",
+    "problem": "001-Camera-Flash",
+    "title": "Camera Flash Circuit",
+    "primary": "Problems/05-Electrical-Systems/001-Camera-Flash/Camera-Flash.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/05-Electrical-Systems/001-Camera-Flash/P",
+      "S": "Problems/05-Electrical-Systems/001-Camera-Flash/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "05-Electrical-Systems",
+    "problem": "002-battery",
+    "title": "Batteries and Capacitors",
+    "primary": "Problems/05-Electrical-Systems/002-battery/battery.tex",
+    "solution": "Problems/05-Electrical-Systems/002-battery/battery-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/05-Electrical-Systems/002-battery/P",
+      "S": "Problems/05-Electrical-Systems/002-battery/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "05-Electrical-Systems",
+    "problem": "003-Loaded-Motor",
+    "title": "Loaded Motor",
+    "primary": "Problems/05-Electrical-Systems/003-Loaded-Motor/Loaded-Motor.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/05-Electrical-Systems/003-Loaded-Motor/P",
+      "S": "Problems/05-Electrical-Systems/003-Loaded-Motor/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "06-Fluid-Systems",
+    "problem": "001-Rotational-Fluid-System",
+    "title": "Rotational Fluid System",
+    "primary": "Problems/06-Fluid-Systems/001-Rotational-Fluid-System/Rotational-Fluid-System.tex",
+    "solution": "Problems/06-Fluid-Systems/001-Rotational-Fluid-System/Rotational-Fluid-System-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/06-Fluid-Systems/001-Rotational-Fluid-System/P",
+      "S": "Problems/06-Fluid-Systems/001-Rotational-Fluid-System/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "06-Fluid-Systems",
+    "problem": "002-fluid-leak",
+    "title": "Fluid Leak",
+    "primary": "Problems/06-Fluid-Systems/002-fluid-leak/fluid-leak.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/06-Fluid-Systems/002-fluid-leak/P",
+      "S": "Problems/06-Fluid-Systems/002-fluid-leak/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "06-Fluid-Systems",
+    "problem": "003-shower",
+    "title": "Where'd the water go?",
+    "primary": "Problems/06-Fluid-Systems/003-shower/shower.tex",
+    "solution": "Problems/06-Fluid-Systems/003-shower/shower-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/06-Fluid-Systems/003-shower/P",
+      "S": "Problems/06-Fluid-Systems/003-shower/S"
+    },
+    "scripts": [
+      {
+        "book": "main",
+        "source": "Problems/06-Fluid-Systems/003-shower/showersol.m",
+        "destination": "archive/Auxfiles/06-Fluid-Systems/003-shower/showersol.m",
+        "leaf": "showersol.m",
+        "role": "solution",
+        "source_sha256": "111438624fa1f0803bef17bf31bc4a943c696fc460d097a88e19c425735c120d"
+      }
+    ]
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "07-Thermal-Systems",
+    "problem": "001-thermal-block",
+    "title": "Thermal Block Question",
+    "primary": "Problems/07-Thermal-Systems/001-thermal-block/thermal-block.tex",
+    "solution": "Problems/07-Thermal-Systems/001-thermal-block/thermal-block-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/07-Thermal-Systems/001-thermal-block/P",
+      "S": "Problems/07-Thermal-Systems/001-thermal-block/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "07-Thermal-Systems",
+    "problem": "002-thermalblock1",
+    "title": "The Hot Copper Block 1",
+    "primary": "Problems/07-Thermal-Systems/002-thermalblock1/thermalblock1.tex",
+    "solution": "Problems/07-Thermal-Systems/002-thermalblock1/thermalblock1-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/07-Thermal-Systems/002-thermalblock1/P",
+      "S": "Problems/07-Thermal-Systems/002-thermalblock1/S"
+    },
+    "scripts": [
+      {
+        "book": "main",
+        "source": "Problems/07-Thermal-Systems/002-thermalblock1/thermalblocksol.m",
+        "destination": "archive/Auxfiles/07-Thermal-Systems/002-thermalblock1/thermalblocksol.m",
+        "leaf": "thermalblocksol.m",
+        "role": "solution",
+        "source_sha256": "84f1ff920b0deea970a278d83d95e36cdd843e8c62d7179440c883b040718b86"
+      }
+    ]
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "07-Thermal-Systems",
+    "problem": "003-thermalblock2",
+    "title": "The Hot Copper Block 2",
+    "primary": "Problems/07-Thermal-Systems/003-thermalblock2/thermalblock2.tex",
+    "solution": "Problems/07-Thermal-Systems/003-thermalblock2/thermalblock2-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/07-Thermal-Systems/003-thermalblock2/P",
+      "S": "Problems/07-Thermal-Systems/003-thermalblock2/S"
+    },
+    "scripts": [
+      {
+        "book": "main",
+        "source": "Problems/07-Thermal-Systems/003-thermalblock2/thermalblock2sol.m",
+        "destination": "archive/Auxfiles/07-Thermal-Systems/003-thermalblock2/thermalblock2sol.m",
+        "leaf": "thermalblock2sol.m",
+        "role": "solution",
+        "source_sha256": "aa50baa4646246652182de57c77482607ef6852481b73d4d98c0ed6d2bf99803"
+      }
+    ]
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "07-Thermal-Systems",
+    "problem": "004-transistor",
+    "title": "Transistor on heat sink",
+    "primary": "Problems/07-Thermal-Systems/004-transistor/transistor.tex",
+    "solution": "Problems/07-Thermal-Systems/004-transistor/transistor-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/07-Thermal-Systems/004-transistor/P",
+      "S": "Problems/07-Thermal-Systems/004-transistor/S"
+    },
+    "scripts": [
+      {
+        "book": "main",
+        "source": "Problems/07-Thermal-Systems/004-transistor/transistorsol.m",
+        "destination": "archive/Auxfiles/07-Thermal-Systems/004-transistor/transistorsol.m",
+        "leaf": "transistorsol.m",
+        "role": "solution",
+        "source_sha256": "f7357b90a445952819dd1edd64c4479cb4ce2ca54900a30bd2fc7f02a0250bd1"
+      }
+    ]
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "08-Circuits",
+    "problem": "001-RC-Transfer-Function",
+    "title": "RC Transfer Function",
+    "primary": "Problems/08-Circuits/001-RC-Transfer-Function/RC-Transfer-Function.tex",
+    "solution": "Problems/08-Circuits/001-RC-Transfer-Function/RC-Transfer-Function-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/08-Circuits/001-RC-Transfer-Function/P",
+      "S": "Problems/08-Circuits/001-RC-Transfer-Function/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "08-Circuits",
+    "problem": "002-RLC-Transfer-Function",
+    "title": "RLC Transfer Function",
+    "primary": "Problems/08-Circuits/002-RLC-Transfer-Function/RLC-Transfer-Function.tex",
+    "solution": "Problems/08-Circuits/002-RLC-Transfer-Function/RLC-Transfer-Function-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/08-Circuits/002-RLC-Transfer-Function/P",
+      "S": "Problems/08-Circuits/002-RLC-Transfer-Function/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "08-Circuits",
+    "problem": "003-Bandpass-Filter",
+    "title": "Bandpass Filter",
+    "primary": "Problems/08-Circuits/003-Bandpass-Filter/Bandpass-Filter.tex",
+    "solution": "Problems/08-Circuits/003-Bandpass-Filter/Bandpass-Filter-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/08-Circuits/003-Bandpass-Filter/P",
+      "S": "Problems/08-Circuits/003-Bandpass-Filter/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "08-Circuits",
+    "problem": "004-LC-Circuit-Differential-Equations",
+    "title": "LC Circuit Differential Equations",
+    "primary": "Problems/08-Circuits/004-LC-Circuit-Differential-Equations/LC-Circuit-Differential-Equations.tex",
+    "solution": "Problems/08-Circuits/004-LC-Circuit-Differential-Equations/LC-Circuit-Differential-Equations-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/08-Circuits/004-LC-Circuit-Differential-Equations/P",
+      "S": "Problems/08-Circuits/004-LC-Circuit-Differential-Equations/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "08-Circuits",
+    "problem": "005-equivalent-impedance",
+    "title": "Equivalent Impedance",
+    "primary": "Problems/08-Circuits/005-equivalent-impedance/equivalent-impedance.tex",
+    "solution": "Problems/08-Circuits/005-equivalent-impedance/equivalent-impedance-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/08-Circuits/005-equivalent-impedance/P",
+      "S": "Problems/08-Circuits/005-equivalent-impedance/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "08-Circuits",
+    "problem": "006-Circuit-Response",
+    "title": "Circuit Response",
+    "primary": "Problems/08-Circuits/006-Circuit-Response/Circuit-Response.tex",
+    "solution": "Problems/08-Circuits/006-Circuit-Response/Circuit-Response-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/08-Circuits/006-Circuit-Response/P",
+      "S": "Problems/08-Circuits/006-Circuit-Response/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "08-Circuits",
+    "problem": "007-LRC-Circuit-1",
+    "title": "LRC Circuit 1",
+    "primary": "Problems/08-Circuits/007-LRC-Circuit-1/LRC-Circuit-1.tex",
+    "solution": "Problems/08-Circuits/007-LRC-Circuit-1/LRC-Circuit-1-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/08-Circuits/007-LRC-Circuit-1/P",
+      "S": "Problems/08-Circuits/007-LRC-Circuit-1/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "08-Circuits",
+    "problem": "008-LRC-Circuit-2",
+    "title": "LRC Circuit 2",
+    "primary": "Problems/08-Circuits/008-LRC-Circuit-2/LRC-Circuit-2.tex",
+    "solution": "Problems/08-Circuits/008-LRC-Circuit-2/LRC-Circuit-2-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/08-Circuits/008-LRC-Circuit-2/P",
+      "S": "Problems/08-Circuits/008-LRC-Circuit-2/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "08-Circuits",
+    "problem": "009-circuitstep",
+    "title": "LR Circuit Step",
+    "primary": "Problems/08-Circuits/009-circuitstep/circuitstep.tex",
+    "solution": "Problems/08-Circuits/009-circuitstep/circuitstep-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/08-Circuits/009-circuitstep/P",
+      "S": "Problems/08-Circuits/009-circuitstep/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "09-Op-Amps",
+    "problem": "001-Opamp-Arithmetic",
+    "title": "Opamp Arithmetic",
+    "primary": "Problems/09-Op-Amps/001-Opamp-Arithmetic/Opamp-Arithmetic.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/09-Op-Amps/001-Opamp-Arithmetic/P",
+      "S": "Problems/09-Op-Amps/001-Opamp-Arithmetic/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "09-Op-Amps",
+    "problem": "002-Inverting-Op-Amp",
+    "title": "Inverting Op-Amp",
+    "primary": "Problems/09-Op-Amps/002-Inverting-Op-Amp/Inverting-Op-Amp.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/09-Op-Amps/002-Inverting-Op-Amp/P",
+      "S": "Problems/09-Op-Amps/002-Inverting-Op-Amp/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "09-Op-Amps",
+    "problem": "003-Opamp-Transfer-Function",
+    "title": "Opamp Transfer Function",
+    "primary": "Problems/09-Op-Amps/003-Opamp-Transfer-Function/Opamp-Transfer-Function.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/09-Op-Amps/003-Opamp-Transfer-Function/P",
+      "S": "Problems/09-Op-Amps/003-Opamp-Transfer-Function/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "09-Op-Amps",
+    "problem": "004-Op-Amp-Diff-1",
+    "title": "Op-Amp Differentiator 1",
+    "primary": "Problems/09-Op-Amps/004-Op-Amp-Diff-1/op-amp-diff-1.tex",
+    "solution": "Problems/09-Op-Amps/004-Op-Amp-Diff-1/op-amp-diff-1-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/09-Op-Amps/004-Op-Amp-Diff-1/P",
+      "S": "Problems/09-Op-Amps/004-Op-Amp-Diff-1/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "09-Op-Amps",
+    "problem": "005-Op-Amp-PI",
+    "title": "Op-Amp Proportional plus Integral Controller",
+    "primary": "Problems/09-Op-Amps/005-Op-Amp-PI/op-amp-pi.tex",
+    "solution": "Problems/09-Op-Amps/005-Op-Amp-PI/op-amp-pi-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/09-Op-Amps/005-Op-Amp-PI/P",
+      "S": "Problems/09-Op-Amps/005-Op-Amp-PI/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "09-Op-Amps",
+    "problem": "006-Op-Amp-Circuit-Design-1",
+    "title": "Op-Amp Circuit Design 1",
+    "primary": "Problems/09-Op-Amps/006-Op-Amp-Circuit-Design-1/op-amp-circuit-design-1.tex",
+    "solution": "Problems/09-Op-Amps/006-Op-Amp-Circuit-Design-1/op-amp-circuit-design-1-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/09-Op-Amps/006-Op-Amp-Circuit-Design-1/P",
+      "S": "Problems/09-Op-Amps/006-Op-Amp-Circuit-Design-1/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "09-Op-Amps",
+    "problem": "007-Op-Amp-Block",
+    "title": "Op-Amp Block Diagram",
+    "primary": "Problems/09-Op-Amps/007-Op-Amp-Block/Op-Amp-Block.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/09-Op-Amps/007-Op-Amp-Block/P",
+      "S": "Problems/09-Op-Amps/007-Op-Amp-Block/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "09-Op-Amps",
+    "problem": "008-Op-Amp-Circuit-Design-2",
+    "title": "Op-Amp Circuit Design 2",
+    "primary": "Problems/09-Op-Amps/008-Op-Amp-Circuit-Design-2/op-amp-circuit-design-2.tex",
+    "solution": "Problems/09-Op-Amps/008-Op-Amp-Circuit-Design-2/op-amp-circuit-design-2-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/09-Op-Amps/008-Op-Amp-Circuit-Design-2/P",
+      "S": "Problems/09-Op-Amps/008-Op-Amp-Circuit-Design-2/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "09-Op-Amps",
+    "problem": "009-Op-Amp-Diff-2",
+    "title": "Op-Amp Differentiator 2",
+    "primary": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/op-amp-diff-2.tex",
+    "solution": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/op-amp-diff-2-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/P",
+      "S": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "09-Op-Amps",
+    "problem": "010-RC-OpAmp",
+    "title": "RC Op-Amp Frequency Response",
+    "primary": "Problems/09-Op-Amps/010-RC-OpAmp/RC-Opamp.tex",
+    "solution": "Problems/09-Op-Amps/010-RC-OpAmp/RC-Opamp-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/09-Op-Amps/010-RC-OpAmp/P",
+      "S": "Problems/09-Op-Amps/010-RC-OpAmp/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "10-Differential-Equations",
+    "problem": "001-diff-eq-1",
+    "title": "Differential Equations 1",
+    "primary": "Problems/10-Differential-Equations/001-diff-eq-1/diff-eq-1.tex",
+    "solution": "Problems/10-Differential-Equations/001-diff-eq-1/diff-eq-1-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/10-Differential-Equations/001-diff-eq-1/P",
+      "S": "Problems/10-Differential-Equations/001-diff-eq-1/S"
+    },
+    "scripts": [
+      {
+        "book": "main",
+        "source": "Problems/10-Differential-Equations/001-diff-eq-1/diffplot1sol.m",
+        "destination": "archive/Auxfiles/10-Differential-Equations/001-diff-eq-1/diffplot1sol.m",
+        "leaf": "diffplot1sol.m",
+        "role": "solution",
+        "source_sha256": "ae7487c83371ec26adf6616cb334c0cd1721d4fcb56885664ec43974ae010ada"
+      }
+    ]
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "10-Differential-Equations",
+    "problem": "002-diff-eq-2",
+    "title": "Differential Equations 2",
+    "primary": "Problems/10-Differential-Equations/002-diff-eq-2/diff-eq-2.tex",
+    "solution": "Problems/10-Differential-Equations/002-diff-eq-2/diff-eq-2-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/10-Differential-Equations/002-diff-eq-2/P",
+      "S": "Problems/10-Differential-Equations/002-diff-eq-2/S"
+    },
+    "scripts": [
+      {
+        "book": "main",
+        "source": "Problems/10-Differential-Equations/002-diff-eq-2/diff2sol.m",
+        "destination": "archive/Auxfiles/10-Differential-Equations/002-diff-eq-2/diff2sol.m",
+        "leaf": "diff2sol.m",
+        "role": "solution",
+        "source_sha256": "3f527dfac1c0792238c32274135de55b6213d498233d9a4c6f4a4adf39d629e2"
+      }
+    ]
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "10-Differential-Equations",
+    "problem": "003-diff-eq-3",
+    "title": "Differential Equations 3",
+    "primary": "Problems/10-Differential-Equations/003-diff-eq-3/diff-eq-3.tex",
+    "solution": "Problems/10-Differential-Equations/003-diff-eq-3/diff-eq-3-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/10-Differential-Equations/003-diff-eq-3/P",
+      "S": "Problems/10-Differential-Equations/003-diff-eq-3/S"
+    },
+    "scripts": [
+      {
+        "book": "main",
+        "source": "Problems/10-Differential-Equations/003-diff-eq-3/diff3sol.m",
+        "destination": "archive/Auxfiles/10-Differential-Equations/003-diff-eq-3/diff3sol.m",
+        "leaf": "diff3sol.m",
+        "role": "solution",
+        "source_sha256": "a562567cf0ddebae843baf6ba2738c0c8c66e4f2b500587c1efe925258103e20"
+      }
+    ]
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "10-Differential-Equations",
+    "problem": "004-euler-theorem-1",
+    "title": "Euler's Theorem 1",
+    "primary": "Problems/10-Differential-Equations/004-euler-theorem-1/euler-theorem-1.tex",
+    "solution": "Problems/10-Differential-Equations/004-euler-theorem-1/euler-theorem-1-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/10-Differential-Equations/004-euler-theorem-1/P",
+      "S": "Problems/10-Differential-Equations/004-euler-theorem-1/S"
+    },
+    "scripts": [
+      {
+        "book": "main",
+        "source": "Problems/10-Differential-Equations/004-euler-theorem-1/euler1sol.m",
+        "destination": "archive/Auxfiles/10-Differential-Equations/004-euler-theorem-1/euler1sol.m",
+        "leaf": "euler1sol.m",
+        "role": "solution",
+        "source_sha256": "1d7835204997adb6db1f3b9b64578c3ac34b761ab9abc5ea57a9d9fc347221bd"
+      }
+    ]
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "10-Differential-Equations",
+    "problem": "005-euler-theorem-2",
+    "title": "Euler's Theorem 2",
+    "primary": "Problems/10-Differential-Equations/005-euler-theorem-2/euler-theorem-2.tex",
+    "solution": "Problems/10-Differential-Equations/005-euler-theorem-2/euler-theorem-2-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/10-Differential-Equations/005-euler-theorem-2/P",
+      "S": "Problems/10-Differential-Equations/005-euler-theorem-2/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "10-Differential-Equations",
+    "problem": "006-Force-Step",
+    "title": "Force Steps",
+    "primary": "Problems/10-Differential-Equations/006-Force-Step/Force-Step.tex",
+    "solution": "Problems/10-Differential-Equations/006-Force-Step/Force-Step-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/10-Differential-Equations/006-Force-Step/P",
+      "S": "Problems/10-Differential-Equations/006-Force-Step/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "10-Differential-Equations",
+    "problem": "007-Input-Output",
+    "title": "Input for Zero Output",
+    "primary": "Problems/10-Differential-Equations/007-Input-Output/Input-Output.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/10-Differential-Equations/007-Input-Output/P",
+      "S": "Problems/10-Differential-Equations/007-Input-Output/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "10-Differential-Equations",
+    "problem": "008-zir",
+    "title": "Zero Input Response",
+    "primary": "Problems/10-Differential-Equations/008-zir/zir.tex",
+    "solution": "Problems/10-Differential-Equations/008-zir/zir-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/10-Differential-Equations/008-zir/P",
+      "S": "Problems/10-Differential-Equations/008-zir/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "10-Differential-Equations",
+    "problem": "009-zsr1",
+    "title": "Zero Step Response 1",
+    "primary": "Problems/10-Differential-Equations/009-zsr1/zsr1.tex",
+    "solution": "Problems/10-Differential-Equations/009-zsr1/zsr1-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/10-Differential-Equations/009-zsr1/P",
+      "S": "Problems/10-Differential-Equations/009-zsr1/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "10-Differential-Equations",
+    "problem": "010-zsr-2",
+    "title": "Zero Step Response 2",
+    "primary": "Problems/10-Differential-Equations/010-zsr-2/zsr-2.tex",
+    "solution": "Problems/10-Differential-Equations/010-zsr-2/zsr-2-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/10-Differential-Equations/010-zsr-2/P",
+      "S": "Problems/10-Differential-Equations/010-zsr-2/S"
+    },
+    "scripts": [
+      {
+        "book": "main",
+        "source": "Problems/10-Differential-Equations/010-zsr-2/zsrsol.m",
+        "destination": "archive/Auxfiles/10-Differential-Equations/010-zsr-2/zsrsol.m",
+        "leaf": "zsrsol.m",
+        "role": "solution",
+        "source_sha256": "f231f2cd43b22dc35287b8355dfb3f15f2d7c0ef609cb66ed310f9515d31b9e1"
+      }
+    ]
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "10-Differential-Equations",
+    "problem": "011-Nonlinear-String-System",
+    "title": "Nonlinear String System",
+    "primary": "Problems/10-Differential-Equations/011-Nonlinear-String-System/Nonlinear-String-System.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/10-Differential-Equations/011-Nonlinear-String-System/P",
+      "S": "Problems/10-Differential-Equations/011-Nonlinear-String-System/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "10-Differential-Equations",
+    "problem": "012-homogenous",
+    "title": "Homogenous and Particular Solutions",
+    "primary": "Problems/10-Differential-Equations/012-homogenous/homogenous.tex",
+    "solution": "Problems/10-Differential-Equations/012-homogenous/homogenous-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/10-Differential-Equations/012-homogenous/P",
+      "S": "Problems/10-Differential-Equations/012-homogenous/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "11-Frequency-Response",
+    "problem": "001-Circuit-Bode-Plots",
+    "title": "Circuit Bode Plots",
+    "primary": "Problems/11-Frequency-Response/001-Circuit-Bode-Plots/Circuit-Bode-Plots.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/11-Frequency-Response/001-Circuit-Bode-Plots/P",
+      "S": "Problems/11-Frequency-Response/001-Circuit-Bode-Plots/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "11-Frequency-Response",
+    "problem": "002-Sketch-Bode-Plots",
+    "title": "Sketch Bode Plots",
+    "primary": "Problems/11-Frequency-Response/002-Sketch-Bode-Plots/Sketch-Bode-Plots.tex",
+    "solution": "Problems/11-Frequency-Response/002-Sketch-Bode-Plots/Sketch-Bode-Plots-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/11-Frequency-Response/002-Sketch-Bode-Plots/P",
+      "S": "Problems/11-Frequency-Response/002-Sketch-Bode-Plots/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "11-Frequency-Response",
+    "problem": "003-LC-Frequency-Response",
+    "title": "LC Circuit Frequency Response",
+    "primary": "Problems/11-Frequency-Response/003-LC-Frequency-Response/LC-Frequency-Response.tex",
+    "solution": "Problems/11-Frequency-Response/003-LC-Frequency-Response/LC-Frequency-Response-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/11-Frequency-Response/003-LC-Frequency-Response/P",
+      "S": "Problems/11-Frequency-Response/003-LC-Frequency-Response/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "11-Frequency-Response",
+    "problem": "004-LRC-Frequency-Response",
+    "title": "LRC Circuit Frequency Response",
+    "primary": "Problems/11-Frequency-Response/004-LRC-Frequency-Response/LRC-Frequency-Response.tex",
+    "solution": "Problems/11-Frequency-Response/004-LRC-Frequency-Response/LRC-Frequency-Response-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/11-Frequency-Response/004-LRC-Frequency-Response/P",
+      "S": "Problems/11-Frequency-Response/004-LRC-Frequency-Response/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "11-Frequency-Response",
+    "problem": "005-Pole-Zero-Plots",
+    "title": "Pole-Zero Plots",
+    "primary": "Problems/11-Frequency-Response/005-Pole-Zero-Plots/Pole-Zero-Plots.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/11-Frequency-Response/005-Pole-Zero-Plots/P",
+      "S": "Problems/11-Frequency-Response/005-Pole-Zero-Plots/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "12-Signals,-Transforms,-and-Transfer-Functions",
+    "problem": "001-First-Order-Zeros",
+    "title": "First Order Zeros",
+    "primary": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/001-First-Order-Zeros/First-Order-Zeros.tex",
+    "solution": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/001-First-Order-Zeros/First-Order-Zeros-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/001-First-Order-Zeros/P",
+      "S": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/001-First-Order-Zeros/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "12-Signals,-Transforms,-and-Transfer-Functions",
+    "problem": "002-Laplace",
+    "title": "Laplace Practice",
+    "primary": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/002-Laplace/Laplace.tex",
+    "solution": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/002-Laplace/Laplace-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/002-Laplace/P",
+      "S": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/002-Laplace/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "12-Signals,-Transforms,-and-Transfer-Functions",
+    "problem": "003-Step-Zero",
+    "title": "Step-Zero",
+    "primary": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/003-Step-Zero/Step-Zero.tex",
+    "solution": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/003-Step-Zero/Step-Zero-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/003-Step-Zero/P",
+      "S": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/003-Step-Zero/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "12-Signals,-Transforms,-and-Transfer-Functions",
+    "problem": "004-laplace-to-time",
+    "title": "Laplace to Time",
+    "primary": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/004-laplace-to-time/laplace-to-time.tex",
+    "solution": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/004-laplace-to-time/laplace-to-time-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/004-laplace-to-time/P",
+      "S": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/004-laplace-to-time/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "12-Signals,-Transforms,-and-Transfer-Functions",
+    "problem": "005-time-to-laplace",
+    "title": "Time to Laplace",
+    "primary": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/005-time-to-laplace/time-to-laplace.tex",
+    "solution": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/005-time-to-laplace/time-to-laplace-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/005-time-to-laplace/P",
+      "S": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/005-time-to-laplace/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "12-Signals,-Transforms,-and-Transfer-Functions",
+    "problem": "006-laplace-transform",
+    "title": "Laplace Transform",
+    "primary": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/006-laplace-transform/laplace-transform.tex",
+    "solution": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/006-laplace-transform/laplace-transform-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/006-laplace-transform/P",
+      "S": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/006-laplace-transform/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "12-Signals,-Transforms,-and-Transfer-Functions",
+    "problem": "007-signal-in-time-and-frequency-domain",
+    "title": "Signal in Time and Frequency Domain",
+    "primary": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/007-signal-in-time-and-frequency-domain/signal-in-time-and-frequency-domain.tex",
+    "solution": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/007-signal-in-time-and-frequency-domain/signal-in-time-and-frequency-domain-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/007-signal-in-time-and-frequency-domain/P",
+      "S": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/007-signal-in-time-and-frequency-domain/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "12-Signals,-Transforms,-and-Transfer-Functions",
+    "problem": "008-transfer-function-and-time-constants",
+    "title": "Transfer Function and Time Constants",
+    "primary": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/008-transfer-function-and-time-constants/transfer-function-and-time-constants.tex",
+    "solution": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/008-transfer-function-and-time-constants/transfer-function-and-time-constants-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/008-transfer-function-and-time-constants/P",
+      "S": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/008-transfer-function-and-time-constants/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "12-Signals,-Transforms,-and-Transfer-Functions",
+    "problem": "009-Fourier-Series-Inputs",
+    "title": "Fourier Series Input",
+    "primary": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/009-Fourier-Series-Inputs/Fourier-Series-Inputs.tex",
+    "solution": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/009-Fourier-Series-Inputs/Fourier-Series-Inputs-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/009-Fourier-Series-Inputs/P",
+      "S": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/009-Fourier-Series-Inputs/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "12-Signals,-Transforms,-and-Transfer-Functions",
+    "problem": "010-spring-mass-system",
+    "title": "Spring Mass System",
+    "primary": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/010-spring-mass-system/spring-mass-system.tex",
+    "solution": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/010-spring-mass-system/spring-mass-system-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/010-spring-mass-system/P",
+      "S": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/010-spring-mass-system/S"
+    },
+    "scripts": [
+      {
+        "book": "main",
+        "source": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/010-spring-mass-system/springmasssol.m",
+        "destination": "archive/Auxfiles/12-Signals,-Transforms,-and-Transfer-Functions/010-spring-mass-system/springmasssol.m",
+        "leaf": "springmasssol.m",
+        "role": "solution",
+        "source_sha256": "dea29f7a4c8844974f6b466cb93076b7557791c6a96e1b77e2123489cf01d300"
+      }
+    ]
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "12-Signals,-Transforms,-and-Transfer-Functions",
+    "problem": "011-Transfer-Function",
+    "title": "Transfer Function",
+    "primary": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/011-Transfer-Function/Transfer-Function.tex",
+    "solution": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/011-Transfer-Function/Transfer-Function-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/011-Transfer-Function/P",
+      "S": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/011-Transfer-Function/S"
+    },
+    "scripts": [
+      {
+        "book": "main",
+        "source": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/011-Transfer-Function/tfsol.m",
+        "destination": "archive/Auxfiles/12-Signals,-Transforms,-and-Transfer-Functions/011-Transfer-Function/tfsol.m",
+        "leaf": "tfsol.m",
+        "role": "solution",
+        "source_sha256": "aceb07835fb478b127c77f4cdf58e90694641266bc8c443eb3f8fa37b01dfda1"
+      }
+    ]
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "13-Controls",
+    "problem": "001-Rooftop-Antenna",
+    "title": "Rooftop Antenna",
+    "primary": "Problems/13-Controls/001-Rooftop-Antenna/Rooftop-Antenna.tex",
+    "solution": "Problems/13-Controls/001-Rooftop-Antenna/rooftop-antenna-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/13-Controls/001-Rooftop-Antenna/P",
+      "S": "Problems/13-Controls/001-Rooftop-Antenna/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "13-Controls",
+    "problem": "002-Lead-Controller",
+    "title": "Lead Controller",
+    "primary": "Problems/13-Controls/002-Lead-Controller/Lead-Controller.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/13-Controls/002-Lead-Controller/P",
+      "S": "Problems/13-Controls/002-Lead-Controller/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "13-Controls",
+    "problem": "003-Third-Order",
+    "title": "Third Order",
+    "primary": "Problems/13-Controls/003-Third-Order/Third-Order.tex",
+    "solution": "Problems/13-Controls/003-Third-Order/Third-Order-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/13-Controls/003-Third-Order/P",
+      "S": "Problems/13-Controls/003-Third-Order/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "13-Controls",
+    "problem": "004-Error-Constants",
+    "title": "Error Constants",
+    "primary": "Problems/13-Controls/004-Error-Constants/Error-Constants.tex",
+    "solution": "Problems/13-Controls/004-Error-Constants/Error-Constants-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/13-Controls/004-Error-Constants/P",
+      "S": "Problems/13-Controls/004-Error-Constants/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "13-Controls",
+    "problem": "005-System-Type",
+    "title": "System Type",
+    "primary": "Problems/13-Controls/005-System-Type/System-Type.tex",
+    "solution": "Problems/13-Controls/005-System-Type/System-Type-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/13-Controls/005-System-Type/P",
+      "S": "Problems/13-Controls/005-System-Type/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "13-Controls",
+    "problem": "006-Unity-Feedback",
+    "title": "Unity Feedback",
+    "primary": "Problems/13-Controls/006-Unity-Feedback/Unity-Feedback.tex",
+    "solution": "Problems/13-Controls/006-Unity-Feedback/Unity-Feedback-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/13-Controls/006-Unity-Feedback/P",
+      "S": "Problems/13-Controls/006-Unity-Feedback/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "13-Controls",
+    "problem": "007-P-and-PI",
+    "title": "P and PI Controllers",
+    "primary": "Problems/13-Controls/007-P-and-PI/P-and-PI.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/13-Controls/007-P-and-PI/P",
+      "S": "Problems/13-Controls/007-P-and-PI/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "14-Motors-and-Transformers",
+    "problem": "001-Locked-Load",
+    "title": "Locked Load",
+    "primary": "Problems/14-Motors-and-Transformers/001-Locked-Load/Locked-Load.tex",
+    "solution": "Problems/14-Motors-and-Transformers/001-Locked-Load/Locked-Load-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/14-Motors-and-Transformers/001-Locked-Load/P",
+      "S": "Problems/14-Motors-and-Transformers/001-Locked-Load/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "14-Motors-and-Transformers",
+    "problem": "002-Motoring-with-a-Capacitor",
+    "title": "Motoring with a Capacitor",
+    "primary": "Problems/14-Motors-and-Transformers/002-Motoring-with-a-Capacitor/Motoring-with-a-Capacitor.tex",
+    "solution": "Problems/14-Motors-and-Transformers/002-Motoring-with-a-Capacitor/Motoring-with-a-Capacitor-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/14-Motors-and-Transformers/002-Motoring-with-a-Capacitor/P",
+      "S": "Problems/14-Motors-and-Transformers/002-Motoring-with-a-Capacitor/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "14-Motors-and-Transformers",
+    "problem": "003-Stage-Leadscrew",
+    "title": "Leadscrew with Translating Stage",
+    "primary": "Problems/14-Motors-and-Transformers/003-Stage-Leadscrew/Stage-Leadscrew.tex",
+    "solution": "Problems/14-Motors-and-Transformers/003-Stage-Leadscrew/Stage-Leadscrew-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/14-Motors-and-Transformers/003-Stage-Leadscrew/P",
+      "S": "Problems/14-Motors-and-Transformers/003-Stage-Leadscrew/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "14-Motors-and-Transformers",
+    "problem": "004-mass-and-pulley",
+    "title": "Mass Pulley System",
+    "primary": "Problems/14-Motors-and-Transformers/004-mass-and-pulley/mass-and-pulley.tex",
+    "solution": "Problems/14-Motors-and-Transformers/004-mass-and-pulley/mass-and-pulley-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/14-Motors-and-Transformers/004-mass-and-pulley/P",
+      "S": "Problems/14-Motors-and-Transformers/004-mass-and-pulley/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "14-Motors-and-Transformers",
+    "problem": "005-DC-Motors",
+    "title": "DC Motors",
+    "primary": "Problems/14-Motors-and-Transformers/005-DC-Motors/DC-Motors.tex",
+    "solution": "Problems/14-Motors-and-Transformers/005-DC-Motors/DC-Motors-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/14-Motors-and-Transformers/005-DC-Motors/P",
+      "S": "Problems/14-Motors-and-Transformers/005-DC-Motors/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "14-Motors-and-Transformers",
+    "problem": "006-Gear-Train",
+    "title": "Gear Train",
+    "primary": "Problems/14-Motors-and-Transformers/006-Gear-Train/Gear-Train.tex",
+    "solution": "Problems/14-Motors-and-Transformers/006-Gear-Train/Gear-Train-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/14-Motors-and-Transformers/006-Gear-Train/P",
+      "S": "Problems/14-Motors-and-Transformers/006-Gear-Train/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "14-Motors-and-Transformers",
+    "problem": "007-Non-Ideal-Transformer",
+    "title": "Non-Ideal Transformer",
+    "primary": "Problems/14-Motors-and-Transformers/007-Non-Ideal-Transformer/Non-Ideal-Transformer.tex",
+    "solution": "Problems/14-Motors-and-Transformers/007-Non-Ideal-Transformer/Non-Ideal-Transformer-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/14-Motors-and-Transformers/007-Non-Ideal-Transformer/P",
+      "S": "Problems/14-Motors-and-Transformers/007-Non-Ideal-Transformer/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "14-Motors-and-Transformers",
+    "problem": "008-equivalent-mass-and-inertia2",
+    "title": "Equivalent Mass and Inertia",
+    "primary": "Problems/14-Motors-and-Transformers/008-equivalent-mass-and-inertia2/equivalent-mass-and-inertia2.tex",
+    "solution": "Problems/14-Motors-and-Transformers/008-equivalent-mass-and-inertia2/equivalent-mass-and-inertia2-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/14-Motors-and-Transformers/008-equivalent-mass-and-inertia2/P",
+      "S": "Problems/14-Motors-and-Transformers/008-equivalent-mass-and-inertia2/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "14-Motors-and-Transformers",
+    "problem": "009-inertiagear",
+    "title": "Inertia in Geartrain",
+    "primary": "Problems/14-Motors-and-Transformers/009-inertiagear/inertiagear.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/14-Motors-and-Transformers/009-inertiagear/P",
+      "S": "Problems/14-Motors-and-Transformers/009-inertiagear/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "14-Motors-and-Transformers",
+    "problem": "010-motordrivenload",
+    "title": "Motor Driving Inertia Through Gear Train",
+    "primary": "Problems/14-Motors-and-Transformers/010-motordrivenload/motordrivenload.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/14-Motors-and-Transformers/010-motordrivenload/P",
+      "S": "Problems/14-Motors-and-Transformers/010-motordrivenload/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "15-MATLAB-and-Simulink",
+    "problem": "001-Spirograph",
+    "title": "Matlab Spirograph",
+    "primary": "Problems/15-MATLAB-and-Simulink/001-Spirograph/Spirograph.tex",
+    "solution": "Problems/15-MATLAB-and-Simulink/001-Spirograph/Spirograph-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/15-MATLAB-and-Simulink/001-Spirograph/P",
+      "S": "Problems/15-MATLAB-and-Simulink/001-Spirograph/S"
+    },
+    "scripts": [
+      {
+        "book": "main",
+        "source": "Problems/15-MATLAB-and-Simulink/001-Spirograph/spirograph.m",
+        "destination": "archive/Auxfiles/15-MATLAB-and-Simulink/001-Spirograph/spirograph.m",
+        "leaf": "spirograph.m",
+        "role": "problem",
+        "source_sha256": "72fad22e27f4b4317f47ff5189327c707e3d57f09e2a0922d361765df7c03208"
+      },
+      {
+        "book": "main",
+        "source": "Problems/15-MATLAB-and-Simulink/001-Spirograph/spirographsol.m",
+        "destination": "archive/Auxfiles/15-MATLAB-and-Simulink/001-Spirograph/spirographsol.m",
+        "leaf": "spirographsol.m",
+        "role": "solution",
+        "source_sha256": "3825ebb2d3ee9ea918e03c51b7f87072c150b8b7997ebd7510bc578fdc965893"
+      },
+      {
+        "book": "main",
+        "source": "Problems/15-MATLAB-and-Simulink/001-Spirograph/spisol.m",
+        "destination": "archive/Auxfiles/15-MATLAB-and-Simulink/001-Spirograph/spisol.m",
+        "leaf": "spisol.m",
+        "role": "solution",
+        "source_sha256": "59d7fbb45366c714c6f282e9d9bf94ce9bcf54e860584df341d05849e2d24a84"
+      }
+    ]
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "15-MATLAB-and-Simulink",
+    "problem": "002-Matlab-Plotting",
+    "title": "MATLAB Plotting",
+    "primary": "Problems/15-MATLAB-and-Simulink/002-Matlab-Plotting/Matlab-Plotting.tex",
+    "solution": "Problems/15-MATLAB-and-Simulink/002-Matlab-Plotting/Matlab-Plotting-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/15-MATLAB-and-Simulink/002-Matlab-Plotting/P",
+      "S": "Problems/15-MATLAB-and-Simulink/002-Matlab-Plotting/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "15-MATLAB-and-Simulink",
+    "problem": "003-Simulink-Introduction",
+    "title": "Simulink Introduction",
+    "primary": "Problems/15-MATLAB-and-Simulink/003-Simulink-Introduction/Simulink-Introduction.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/15-MATLAB-and-Simulink/003-Simulink-Introduction/P",
+      "S": "Problems/15-MATLAB-and-Simulink/003-Simulink-Introduction/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "15-MATLAB-and-Simulink",
+    "problem": "004-Wackygraph",
+    "title": "Wackygraph",
+    "primary": "Problems/15-MATLAB-and-Simulink/004-Wackygraph/Wackygraph.tex",
+    "solution": "Problems/15-MATLAB-and-Simulink/004-Wackygraph/Wackygraph-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/15-MATLAB-and-Simulink/004-Wackygraph/P",
+      "S": "Problems/15-MATLAB-and-Simulink/004-Wackygraph/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "16-Case-Studies",
+    "problem": "001-CD-Player-1",
+    "title": "CD Player 1",
+    "primary": "Problems/16-Case-Studies/001-CD-Player-1/CD-Player-1.tex",
+    "solution": "Problems/16-Case-Studies/001-CD-Player-1/CD-Player-1-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/16-Case-Studies/001-CD-Player-1/P",
+      "S": "Problems/16-Case-Studies/001-CD-Player-1/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "16-Case-Studies",
+    "problem": "002-CD-Player-2",
+    "title": "CD Player 2",
+    "primary": "Problems/16-Case-Studies/002-CD-Player-2/CD-Player-2.tex",
+    "solution": "Problems/16-Case-Studies/002-CD-Player-2/CD-Player-2-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/16-Case-Studies/002-CD-Player-2/P",
+      "S": "Problems/16-Case-Studies/002-CD-Player-2/S"
+    },
+    "scripts": [
+      {
+        "book": "main",
+        "source": "Problems/16-Case-Studies/002-CD-Player-2/EqVelFdbksol.m",
+        "destination": "archive/Auxfiles/16-Case-Studies/002-CD-Player-2/EqVelFdbksol.m",
+        "leaf": "EqVelFdbksol.m",
+        "role": "solution",
+        "source_sha256": "49a49eacc70b6dc9235eb5cfed412438450df7424a2966efc0131865ddd46e3a"
+      },
+      {
+        "book": "main",
+        "source": "Problems/16-Case-Studies/002-CD-Player-2/velfdbksol.m",
+        "destination": "archive/Auxfiles/16-Case-Studies/002-CD-Player-2/velfdbksol.m",
+        "leaf": "velfdbksol.m",
+        "role": "solution",
+        "source_sha256": "bff878c342cbe4012336a6f9ba56311646c6293f836de55367e18439f11c7430"
+      }
+    ]
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "16-Case-Studies",
+    "problem": "003-CD-Player-3",
+    "title": "CD Player 3",
+    "primary": "Problems/16-Case-Studies/003-CD-Player-3/CD-Player-3.tex",
+    "solution": "Problems/16-Case-Studies/003-CD-Player-3/CD-Player-3-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/16-Case-Studies/003-CD-Player-3/P",
+      "S": "Problems/16-Case-Studies/003-CD-Player-3/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "16-Case-Studies",
+    "problem": "004-Pinewood-Derby-1",
+    "title": "Pinewood Derby 1",
+    "primary": "Problems/16-Case-Studies/004-Pinewood-Derby-1/Pinewood-Derby-1.tex",
+    "solution": "Problems/16-Case-Studies/004-Pinewood-Derby-1/Pinewood-Derby-1-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/16-Case-Studies/004-Pinewood-Derby-1/P",
+      "S": "Problems/16-Case-Studies/004-Pinewood-Derby-1/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "16-Case-Studies",
+    "problem": "005-Pinewood-Derby-2",
+    "title": "Pinewood Derby 2",
+    "primary": "Problems/16-Case-Studies/005-Pinewood-Derby-2/Pinewood-Derby-2.tex",
+    "solution": "Problems/16-Case-Studies/005-Pinewood-Derby-2/Pinewood-Derby-2-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/16-Case-Studies/005-Pinewood-Derby-2/P",
+      "S": "Problems/16-Case-Studies/005-Pinewood-Derby-2/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "16-Case-Studies",
+    "problem": "006-Pinewood-Derby-3",
+    "title": "Pinewood Derby 3",
+    "primary": "Problems/16-Case-Studies/006-Pinewood-Derby-3/Pinewood-Derby-3.tex",
+    "solution": "Problems/16-Case-Studies/006-Pinewood-Derby-3/Pinewood-Derby-3-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/16-Case-Studies/006-Pinewood-Derby-3/P",
+      "S": "Problems/16-Case-Studies/006-Pinewood-Derby-3/S"
+    },
+    "scripts": [
+      {
+        "book": "main",
+        "source": "Problems/16-Case-Studies/006-Pinewood-Derby-3/car.m",
+        "destination": "archive/Auxfiles/16-Case-Studies/006-Pinewood-Derby-3/car.m",
+        "leaf": "car.m",
+        "role": "problem",
+        "source_sha256": "15233bd49eac6d3840c52d127ba4b341837430db8beca7638f3ddb04ed8fd660"
+      },
+      {
+        "book": "main",
+        "source": "Problems/16-Case-Studies/006-Pinewood-Derby-3/carsol.m",
+        "destination": "archive/Auxfiles/16-Case-Studies/006-Pinewood-Derby-3/carsol.m",
+        "leaf": "carsol.m",
+        "role": "solution",
+        "source_sha256": "a47a574ed4210f42688bc3da057dbb82509b81c4ceb9bf2aa5382b772b180785"
+      },
+      {
+        "book": "main",
+        "source": "Problems/16-Case-Studies/006-Pinewood-Derby-3/carvisc.m",
+        "destination": "archive/Auxfiles/16-Case-Studies/006-Pinewood-Derby-3/carvisc.m",
+        "leaf": "carvisc.m",
+        "role": "problem",
+        "source_sha256": "14dc2bddb24b6f48b8b40c9493a5f98ae6be7962cab95f2cb550a1a63839f46e"
+      },
+      {
+        "book": "main",
+        "source": "Problems/16-Case-Studies/006-Pinewood-Derby-3/carviscsol.m",
+        "destination": "archive/Auxfiles/16-Case-Studies/006-Pinewood-Derby-3/carviscsol.m",
+        "leaf": "carviscsol.m",
+        "role": "solution",
+        "source_sha256": "dd026c299478bcbe20785eb059629f13033b85229b886acc54b8930ca17cafb9"
+      }
+    ]
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "16-Case-Studies",
+    "problem": "007-Pinewood-Derby-4",
+    "title": "Pinewood Derby 4",
+    "primary": "Problems/16-Case-Studies/007-Pinewood-Derby-4/Pinewood-Derby-4.tex",
+    "solution": "Problems/16-Case-Studies/007-Pinewood-Derby-4/Pinewood-Derby-4-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/16-Case-Studies/007-Pinewood-Derby-4/P",
+      "S": "Problems/16-Case-Studies/007-Pinewood-Derby-4/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "16-Case-Studies",
+    "problem": "008-Pinewood-Derby-5",
+    "title": "Pinewood Derby 5",
+    "primary": "Problems/16-Case-Studies/008-Pinewood-Derby-5/Pinewood-Derby-5.tex",
+    "solution": "Problems/16-Case-Studies/008-Pinewood-Derby-5/Pinewood-Derby-5-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/16-Case-Studies/008-Pinewood-Derby-5/P",
+      "S": "Problems/16-Case-Studies/008-Pinewood-Derby-5/S"
+    },
+    "scripts": [
+      {
+        "book": "main",
+        "source": "Problems/16-Case-Studies/008-Pinewood-Derby-5/car2sol.m",
+        "destination": "archive/Auxfiles/16-Case-Studies/008-Pinewood-Derby-5/car2sol.m",
+        "leaf": "car2sol.m",
+        "role": "solution",
+        "source_sha256": "f36ceadaf348c04c709ca95a9f3f38592b807ec540453fcc394290ec8b2f6d8a"
+      },
+      {
+        "book": "main",
+        "source": "Problems/16-Case-Studies/008-Pinewood-Derby-5/cardragsol.m",
+        "destination": "archive/Auxfiles/16-Case-Studies/008-Pinewood-Derby-5/cardragsol.m",
+        "leaf": "cardragsol.m",
+        "role": "solution",
+        "source_sha256": "a29e8a9b384a750738e2cde626170f6dd6cb9201abe5583e2919911ae63167f3"
+      }
+    ]
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "16-Case-Studies",
+    "problem": "009-Engine-Block-Vibration-1",
+    "title": "Engine Block Vibration 1",
+    "primary": "Problems/16-Case-Studies/009-Engine-Block-Vibration-1/Engine-Block-Vibration-1.tex",
+    "solution": "Problems/16-Case-Studies/009-Engine-Block-Vibration-1/Engine-Block-Vibration-1-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/16-Case-Studies/009-Engine-Block-Vibration-1/P",
+      "S": "Problems/16-Case-Studies/009-Engine-Block-Vibration-1/S"
+    },
+    "scripts": [
+      {
+        "book": "main",
+        "source": "Problems/16-Case-Studies/009-Engine-Block-Vibration-1/enginebodesol.m",
+        "destination": "archive/Auxfiles/16-Case-Studies/009-Engine-Block-Vibration-1/enginebodesol.m",
+        "leaf": "enginebodesol.m",
+        "role": "solution",
+        "source_sha256": "a5b0c30440be3743ac581432d97059b88ba996b53371783fcc95b9153c29ba16"
+      }
+    ]
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "16-Case-Studies",
+    "problem": "010-Engine-Block-Vibration-2",
+    "title": "Engine Block Vibration 2",
+    "primary": "Problems/16-Case-Studies/010-Engine-Block-Vibration-2/Engine-Block-Vibration-2.tex",
+    "solution": "Problems/16-Case-Studies/010-Engine-Block-Vibration-2/Engine-Block-Vibration-2-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/16-Case-Studies/010-Engine-Block-Vibration-2/P",
+      "S": "Problems/16-Case-Studies/010-Engine-Block-Vibration-2/S"
+    },
+    "scripts": [
+      {
+        "book": "main",
+        "source": "Problems/16-Case-Studies/010-Engine-Block-Vibration-2/enginevibration2sol.m",
+        "destination": "archive/Auxfiles/16-Case-Studies/010-Engine-Block-Vibration-2/enginevibration2sol.m",
+        "leaf": "enginevibration2sol.m",
+        "role": "solution",
+        "source_sha256": "145ff9e5339fc4f287edee119950976de6069f9ece94236609099f9602c25115"
+      }
+    ]
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "16-Case-Studies",
+    "problem": "011-Engine-Block-Vibration-3",
+    "title": "Engine Block Vibration 3",
+    "primary": "Problems/16-Case-Studies/011-Engine-Block-Vibration-3/Engine-Block-Vibration-3.tex",
+    "solution": "Problems/16-Case-Studies/011-Engine-Block-Vibration-3/Engine-Block-Vibration-3-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/16-Case-Studies/011-Engine-Block-Vibration-3/P",
+      "S": "Problems/16-Case-Studies/011-Engine-Block-Vibration-3/S"
+    },
+    "scripts": [
+      {
+        "book": "main",
+        "source": "Problems/16-Case-Studies/011-Engine-Block-Vibration-3/EqEngStartsol.m",
+        "destination": "archive/Auxfiles/16-Case-Studies/011-Engine-Block-Vibration-3/EqEngStartsol.m",
+        "leaf": "EqEngStartsol.m",
+        "role": "solution",
+        "source_sha256": "b2b200044e7aea083d4606bcc58203c2bc584125eef9dedf86f718fee4ffcd53"
+      },
+      {
+        "book": "main",
+        "source": "Problems/16-Case-Studies/011-Engine-Block-Vibration-3/engstartsol.m",
+        "destination": "archive/Auxfiles/16-Case-Studies/011-Engine-Block-Vibration-3/engstartsol.m",
+        "leaf": "engstartsol.m",
+        "role": "solution",
+        "source_sha256": "dbfd895becf79bbf550d290dc78e4c08a211f3d988cb22b1fb72bc5cf5ca8f7b"
+      }
+    ]
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "16-Case-Studies",
+    "problem": "012-Plate-On-Springs-1",
+    "title": "Plate On Springs 1",
+    "primary": "Problems/16-Case-Studies/012-Plate-On-Springs-1/Plate-On-Springs-1.tex",
+    "solution": "Problems/16-Case-Studies/012-Plate-On-Springs-1/Plate-On-Springs-1-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/16-Case-Studies/012-Plate-On-Springs-1/P",
+      "S": "Problems/16-Case-Studies/012-Plate-On-Springs-1/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "16-Case-Studies",
+    "problem": "013-Plate-On-Springs-2",
+    "title": "Plate On Springs 2",
+    "primary": "Problems/16-Case-Studies/013-Plate-On-Springs-2/Plate-On-Springs-2.tex",
+    "solution": "Problems/16-Case-Studies/013-Plate-On-Springs-2/Plate-On-Springs-2-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/16-Case-Studies/013-Plate-On-Springs-2/P",
+      "S": "Problems/16-Case-Studies/013-Plate-On-Springs-2/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "16-Case-Studies",
+    "problem": "014-Mousetrap-1",
+    "title": "Mousetrap Dynamics 1",
+    "primary": "Problems/16-Case-Studies/014-Mousetrap-1/Mousetrap-1.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/16-Case-Studies/014-Mousetrap-1/P",
+      "S": "Problems/16-Case-Studies/014-Mousetrap-1/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "16-Case-Studies",
+    "problem": "015-Mousetrap-2",
+    "title": "Mousetrap Dynamics 2",
+    "primary": "Problems/16-Case-Studies/015-Mousetrap-2/Mousetrap-2.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/16-Case-Studies/015-Mousetrap-2/P",
+      "S": "Problems/16-Case-Studies/015-Mousetrap-2/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "16-Case-Studies",
+    "problem": "016-Mousetrap-3",
+    "title": "Mousetrap Dynamics 3",
+    "primary": "Problems/16-Case-Studies/016-Mousetrap-3/Mousetrap-3.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/16-Case-Studies/016-Mousetrap-3/P",
+      "S": "Problems/16-Case-Studies/016-Mousetrap-3/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "16-Case-Studies",
+    "problem": "017-Mousetrap-4",
+    "title": "Mousetrap Dynamics 4",
+    "primary": "Problems/16-Case-Studies/017-Mousetrap-4/Mousetrap-4.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/16-Case-Studies/017-Mousetrap-4/P",
+      "S": "Problems/16-Case-Studies/017-Mousetrap-4/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "16-Case-Studies",
+    "problem": "018-Hydraulic-Elevator",
+    "title": "Hydraulic Elevator Design",
+    "primary": "Problems/16-Case-Studies/018-Hydraulic-Elevator/Hydraulic-Elevator.tex",
+    "solution": "Problems/16-Case-Studies/018-Hydraulic-Elevator/Hydraulic-Elevator-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/16-Case-Studies/018-Hydraulic-Elevator/P",
+      "S": "Problems/16-Case-Studies/018-Hydraulic-Elevator/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "16-Case-Studies",
+    "problem": "019-Servo-Position-Control",
+    "title": "Servo Position Control",
+    "primary": "Problems/16-Case-Studies/019-Servo-Position-Control/Servo-Position-Control.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/16-Case-Studies/019-Servo-Position-Control/P",
+      "S": "Problems/16-Case-Studies/019-Servo-Position-Control/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "16-Case-Studies",
+    "problem": "020-Servo-Frequency-Compensation",
+    "title": "Servo Frequency Compensation",
+    "primary": "Problems/16-Case-Studies/020-Servo-Frequency-Compensation/Servo-Frequency-Compensation.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/16-Case-Studies/020-Servo-Frequency-Compensation/P",
+      "S": "Problems/16-Case-Studies/020-Servo-Frequency-Compensation/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "16-Case-Studies",
+    "problem": "021-Servo-Torque-Disturbance",
+    "title": "Servo Torque Disturbance",
+    "primary": "Problems/16-Case-Studies/021-Servo-Torque-Disturbance/Servo-Torque-Disturbance.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/16-Case-Studies/021-Servo-Torque-Disturbance/P",
+      "S": "Problems/16-Case-Studies/021-Servo-Torque-Disturbance/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "16-Case-Studies",
+    "problem": "022-Plate-On-Springs-Damped-1",
+    "title": "Plate On Springs Damped 1",
+    "primary": "Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/Plate-On-Springs-Damped-1.tex",
+    "solution": "Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/Plate-On-Springs-Damped-1-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/P",
+      "S": "Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "16-Case-Studies",
+    "problem": "023-Plate-On-Springs-Damped-2",
+    "title": "Plate On Springs Damped 2",
+    "primary": "Problems/16-Case-Studies/023-Plate-On-Springs-Damped-2/Plate-On-Springs-Damped-2.tex",
+    "solution": "Problems/16-Case-Studies/023-Plate-On-Springs-Damped-2/Plate-On-Springs-Damped-2-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/16-Case-Studies/023-Plate-On-Springs-Damped-2/P",
+      "S": "Problems/16-Case-Studies/023-Plate-On-Springs-Damped-2/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "16-Case-Studies",
+    "problem": "024-Plate-On-Springs-Damped-3",
+    "title": "Plate On Springs Damped 3",
+    "primary": "Problems/16-Case-Studies/024-Plate-On-Springs-Damped-3/Plate-On-Springs-Damped-3.tex",
+    "solution": "Problems/16-Case-Studies/024-Plate-On-Springs-Damped-3/Plate-On-Springs-Damped-3-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/16-Case-Studies/024-Plate-On-Springs-Damped-3/P",
+      "S": "Problems/16-Case-Studies/024-Plate-On-Springs-Damped-3/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "16-Case-Studies",
+    "problem": "025-Plate-On-Springs-Damped-4",
+    "title": "Plate On Springs Damped 4",
+    "primary": "Problems/16-Case-Studies/025-Plate-On-Springs-Damped-4/Plate-On-Springs-Damped-4.tex",
+    "solution": "Problems/16-Case-Studies/025-Plate-On-Springs-Damped-4/Plate-On-Springs-Damped-4-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/16-Case-Studies/025-Plate-On-Springs-Damped-4/P",
+      "S": "Problems/16-Case-Studies/025-Plate-On-Springs-Damped-4/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "16-Case-Studies",
+    "problem": "026-Plate-On-Springs-Damped-5",
+    "title": "Plate On Springs Damped 5",
+    "primary": "Problems/16-Case-Studies/026-Plate-On-Springs-Damped-5/Plate-On-Springs-Damped-5.tex",
+    "solution": "Problems/16-Case-Studies/026-Plate-On-Springs-Damped-5/Plate-On-Springs-Damped-5-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/16-Case-Studies/026-Plate-On-Springs-Damped-5/P",
+      "S": "Problems/16-Case-Studies/026-Plate-On-Springs-Damped-5/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "16-Case-Studies",
+    "problem": "027-Plate-On-Springs-Damped-6",
+    "title": "Plate On Springs Damped 6",
+    "primary": "Problems/16-Case-Studies/027-Plate-On-Springs-Damped-6/Plate-On-Springs-Damped-6.tex",
+    "solution": "Problems/16-Case-Studies/027-Plate-On-Springs-Damped-6/Plate-On-Springs-Damped-6-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/16-Case-Studies/027-Plate-On-Springs-Damped-6/P",
+      "S": "Problems/16-Case-Studies/027-Plate-On-Springs-Damped-6/S"
+    },
+    "scripts": [
+      {
+        "book": "main",
+        "source": "Problems/16-Case-Studies/027-Plate-On-Springs-Damped-6/eqpossol.m",
+        "destination": "archive/Auxfiles/16-Case-Studies/027-Plate-On-Springs-Damped-6/eqpossol.m",
+        "leaf": "eqpossol.m",
+        "role": "solution",
+        "source_sha256": "0022b541332408549bde8e76dcae72c99ff680ae60e03515ee3f62c31ce26ca1"
+      },
+      {
+        "book": "main",
+        "source": "Problems/16-Case-Studies/027-Plate-On-Springs-Damped-6/possol.m",
+        "destination": "archive/Auxfiles/16-Case-Studies/027-Plate-On-Springs-Damped-6/possol.m",
+        "leaf": "possol.m",
+        "role": "solution",
+        "source_sha256": "829cb11d2ab15644ecd7e716a78219b1c4dd41bb34e1a6fbde1ecd2a01b865d0"
+      }
+    ]
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "16-Case-Studies",
+    "problem": "028-Shipping-Crate-1",
+    "title": "Shipping Crate 1",
+    "primary": "Problems/16-Case-Studies/028-Shipping-Crate-1/Shipping-Crate-1.tex",
+    "solution": "Problems/16-Case-Studies/028-Shipping-Crate-1/Shipping-Crate-1-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/16-Case-Studies/028-Shipping-Crate-1/P",
+      "S": "Problems/16-Case-Studies/028-Shipping-Crate-1/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "16-Case-Studies",
+    "problem": "029-Shipping-Crate-2",
+    "title": "Shipping Crate 2",
+    "primary": "Problems/16-Case-Studies/029-Shipping-Crate-2/Shipping-Crate-2.tex",
+    "solution": "Problems/16-Case-Studies/029-Shipping-Crate-2/Shipping-Crate-2-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/16-Case-Studies/029-Shipping-Crate-2/P",
+      "S": "Problems/16-Case-Studies/029-Shipping-Crate-2/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "17-Quiz-Problems",
+    "problem": "001-Block-Diagrams",
+    "title": "Fun with Block Diagrams",
+    "primary": "Problems/17-Quiz-Problems/001-Block-Diagrams/Block-Diagrams.tex",
+    "solution": "Problems/17-Quiz-Problems/001-Block-Diagrams/Block-Diagrams-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/17-Quiz-Problems/001-Block-Diagrams/P",
+      "S": "Problems/17-Quiz-Problems/001-Block-Diagrams/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "17-Quiz-Problems",
+    "problem": "002-Complex-Translation",
+    "title": "Complex Translation",
+    "primary": "Problems/17-Quiz-Problems/002-Complex-Translation/Complex-Translation.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/17-Quiz-Problems/002-Complex-Translation/P",
+      "S": "Problems/17-Quiz-Problems/002-Complex-Translation/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "17-Quiz-Problems",
+    "problem": "003-Cylinder-Step",
+    "title": "Cylinder Step Response",
+    "primary": "Problems/17-Quiz-Problems/003-Cylinder-Step/Cylinder-Step.tex",
+    "solution": "Problems/17-Quiz-Problems/003-Cylinder-Step/Cylinder-Step-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/17-Quiz-Problems/003-Cylinder-Step/P",
+      "S": "Problems/17-Quiz-Problems/003-Cylinder-Step/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "17-Quiz-Problems",
+    "problem": "004-JKC-Frequency-Response",
+    "title": "JKC Frequency Response 1",
+    "primary": "Problems/17-Quiz-Problems/004-JKC-Frequency-Response/JKC-Frequency-Response.tex",
+    "solution": "Problems/17-Quiz-Problems/004-JKC-Frequency-Response/JKC-Frequency-Response-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/17-Quiz-Problems/004-JKC-Frequency-Response/P",
+      "S": "Problems/17-Quiz-Problems/004-JKC-Frequency-Response/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "17-Quiz-Problems",
+    "problem": "005-Mass-Spring-Damper-Dynamics",
+    "title": "Mass Spring Damper Dynamics",
+    "primary": "Problems/17-Quiz-Problems/005-Mass-Spring-Damper-Dynamics/Mass-Spring-Damper-Dynamics.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/17-Quiz-Problems/005-Mass-Spring-Damper-Dynamics/P",
+      "S": "Problems/17-Quiz-Problems/005-Mass-Spring-Damper-Dynamics/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "17-Quiz-Problems",
+    "problem": "006-Op-Amp-Analysis",
+    "title": "Op-Amp Analysis",
+    "primary": "Problems/17-Quiz-Problems/006-Op-Amp-Analysis/Op-Amp-Analysis.tex",
+    "solution": "Problems/17-Quiz-Problems/006-Op-Amp-Analysis/Op-Amp-Analysis-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/17-Quiz-Problems/006-Op-Amp-Analysis/P",
+      "S": "Problems/17-Quiz-Problems/006-Op-Amp-Analysis/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "17-Quiz-Problems",
+    "problem": "007-RLC-Circuit-Analysis",
+    "title": "RLC Circuit Analysis",
+    "primary": "Problems/17-Quiz-Problems/007-RLC-Circuit-Analysis/RLC-Circuit-Analysis.tex",
+    "solution": "Problems/17-Quiz-Problems/007-RLC-Circuit-Analysis/RLC-Circuit-Analysis-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/17-Quiz-Problems/007-RLC-Circuit-Analysis/P",
+      "S": "Problems/17-Quiz-Problems/007-RLC-Circuit-Analysis/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "17-Quiz-Problems",
+    "problem": "008-Sailing-For-Engineers",
+    "title": "Sailing for Engineers",
+    "primary": "Problems/17-Quiz-Problems/008-Sailing-For-Engineers/Sailing-for-engineers.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/17-Quiz-Problems/008-Sailing-For-Engineers/P",
+      "S": "Problems/17-Quiz-Problems/008-Sailing-For-Engineers/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "17-Quiz-Problems",
+    "problem": "009-Second-Order-Step",
+    "title": "Second Order Step Response",
+    "primary": "Problems/17-Quiz-Problems/009-Second-Order-Step/second-order-step.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/17-Quiz-Problems/009-Second-Order-Step/P",
+      "S": "Problems/17-Quiz-Problems/009-Second-Order-Step/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "17-Quiz-Problems",
+    "problem": "010-Spring-Damper-Dynamics",
+    "title": "Spring Damper Dynamics",
+    "primary": "Problems/17-Quiz-Problems/010-Spring-Damper-Dynamics/Spring-Damper-Dynamics.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/17-Quiz-Problems/010-Spring-Damper-Dynamics/P",
+      "S": "Problems/17-Quiz-Problems/010-Spring-Damper-Dynamics/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "17-Quiz-Problems",
+    "problem": "011-Blocks-for-op-amp-circuit",
+    "title": "Derive Blocks for Op-amp Circuit",
+    "primary": "Problems/17-Quiz-Problems/011-Blocks-for-op-amp-circuit/Blocks-for-op-amp-circuit.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/17-Quiz-Problems/011-Blocks-for-op-amp-circuit/P",
+      "S": "Problems/17-Quiz-Problems/011-Blocks-for-op-amp-circuit/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "17-Quiz-Problems",
+    "problem": "012-Car-Fender-Protection",
+    "title": "Automobile Fender Spring/Damper System",
+    "primary": "Problems/17-Quiz-Problems/012-Car-Fender-Protection/Car-Fender-Protection.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/17-Quiz-Problems/012-Car-Fender-Protection/P",
+      "S": "Problems/17-Quiz-Problems/012-Car-Fender-Protection/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "17-Quiz-Problems",
+    "problem": "013-Cu-Flywheel-with-Eddy-Current-Damper",
+    "title": "Cu Flywheel with Eddy Current Damper",
+    "primary": "Problems/17-Quiz-Problems/013-Cu-Flywheel-with-Eddy-Current-Damper/Cu-Flywheel-with-Eddy-Current-Damper.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/17-Quiz-Problems/013-Cu-Flywheel-with-Eddy-Current-Damper/P",
+      "S": "Problems/17-Quiz-Problems/013-Cu-Flywheel-with-Eddy-Current-Damper/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "17-Quiz-Problems",
+    "problem": "014-Current-Driven-RC-Circuit",
+    "title": "Current Driven RC Circuit",
+    "primary": "Problems/17-Quiz-Problems/014-Current-Driven-RC-Circuit/Current-Driven-RC-Circuit.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/17-Quiz-Problems/014-Current-Driven-RC-Circuit/P",
+      "S": "Problems/17-Quiz-Problems/014-Current-Driven-RC-Circuit/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "17-Quiz-Problems",
+    "problem": "015-Driven-Mass-Spring-System",
+    "title": "Driven Mass Spring System",
+    "primary": "Problems/17-Quiz-Problems/015-Driven-Mass-Spring-System/Driven-Mass-Spring-System.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/17-Quiz-Problems/015-Driven-Mass-Spring-System/P",
+      "S": "Problems/17-Quiz-Problems/015-Driven-Mass-Spring-System/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "17-Quiz-Problems",
+    "problem": "016-Flywheel-Driven-by-Hanging-Mass",
+    "title": "Flywheel Driven by Hanging Mass",
+    "primary": "Problems/17-Quiz-Problems/016-Flywheel-Driven-by-Hanging-Mass/Flywheel-Driven-by-Hanging-Mass.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/17-Quiz-Problems/016-Flywheel-Driven-by-Hanging-Mass/P",
+      "S": "Problems/17-Quiz-Problems/016-Flywheel-Driven-by-Hanging-Mass/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "17-Quiz-Problems",
+    "problem": "017-Homogeneous-2nd-Order-DE",
+    "title": "Homogeneous Second Order DE",
+    "primary": "Problems/17-Quiz-Problems/017-Homogeneous-2nd-Order-DE/Homogeneous-2nd-Order-DE.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/17-Quiz-Problems/017-Homogeneous-2nd-Order-DE/P",
+      "S": "Problems/17-Quiz-Problems/017-Homogeneous-2nd-Order-DE/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "17-Quiz-Problems",
+    "problem": "018-Match-Pole-Zero-with-Step",
+    "title": "Match Pole/Zero Plots with Step Response",
+    "primary": "Problems/17-Quiz-Problems/018-Match-Pole-Zero-with-Step/Match-Pole-Zero-with-Step.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/17-Quiz-Problems/018-Match-Pole-Zero-with-Step/P",
+      "S": "Problems/17-Quiz-Problems/018-Match-Pole-Zero-with-Step/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "17-Quiz-Problems",
+    "problem": "019-Opamp-Block-Transfer-Functions",
+    "title": "Opamp Block Transfer Functions",
+    "primary": "Problems/17-Quiz-Problems/019-Opamp-Block-Transfer-Functions/Opamp-Block-Transfer-Functions.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/17-Quiz-Problems/019-Opamp-Block-Transfer-Functions/P",
+      "S": "Problems/17-Quiz-Problems/019-Opamp-Block-Transfer-Functions/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "17-Quiz-Problems",
+    "problem": "020-Piston-with-2nd-Order-Translation",
+    "title": "Piston with 2nd Order Translation",
+    "primary": "Problems/17-Quiz-Problems/020-Piston-with-2nd-Order-Translation/Piston-with-2nd-Order-Translation.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/17-Quiz-Problems/020-Piston-with-2nd-Order-Translation/P",
+      "S": "Problems/17-Quiz-Problems/020-Piston-with-2nd-Order-Translation/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "17-Quiz-Problems",
+    "problem": "021-Pole-Zero-Bode-Matching",
+    "title": "Pole Zero Bode Matching",
+    "primary": "Problems/17-Quiz-Problems/021-Pole-Zero-Bode-Matching/Pole-Zero-Bode-Matching.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/17-Quiz-Problems/021-Pole-Zero-Bode-Matching/P",
+      "S": "Problems/17-Quiz-Problems/021-Pole-Zero-Bode-Matching/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "17-Quiz-Problems",
+    "problem": "022-Power-Semiconductor-Thermal-Problem",
+    "title": "Power Semiconductor Thermal Problem",
+    "primary": "Problems/17-Quiz-Problems/022-Power-Semiconductor-Thermal-Problem/Power-Semiconductor-Thermal-Problem.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/17-Quiz-Problems/022-Power-Semiconductor-Thermal-Problem/P",
+      "S": "Problems/17-Quiz-Problems/022-Power-Semiconductor-Thermal-Problem/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "17-Quiz-Problems",
+    "problem": "023-Submersible-Hoist-System",
+    "title": "Submersible Capsule Hoist System",
+    "primary": "Problems/17-Quiz-Problems/023-Submersible-Hoist-System/Submersible-Hoist-System.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/17-Quiz-Problems/023-Submersible-Hoist-System/P",
+      "S": "Problems/17-Quiz-Problems/023-Submersible-Hoist-System/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "17-Quiz-Problems",
+    "problem": "024-Transfer-Function-from-Pole-Zero-Plot",
+    "title": "Transfer Function from Pole Zero Plot",
+    "primary": "Problems/17-Quiz-Problems/024-Transfer-Function-from-Pole-Zero-Plot/Transfer-Function-from-Pole-Zero-Plot.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/17-Quiz-Problems/024-Transfer-Function-from-Pole-Zero-Plot/P",
+      "S": "Problems/17-Quiz-Problems/024-Transfer-Function-from-Pole-Zero-Plot/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "17-Quiz-Problems",
+    "problem": "025-Vaccine-cooler",
+    "title": "Vaccine Cooler",
+    "primary": "Problems/17-Quiz-Problems/025-Vaccine-cooler/Vaccine-Cooler.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/17-Quiz-Problems/025-Vaccine-cooler/P",
+      "S": "Problems/17-Quiz-Problems/025-Vaccine-cooler/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "17-Quiz-Problems",
+    "problem": "026-Voltage-Driven-RRC-Circuit",
+    "title": "Voltage Driven RRC Circuit",
+    "primary": "Problems/17-Quiz-Problems/026-Voltage-Driven-RRC-Circuit/Voltage-Driven-RRC-Circuit.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/17-Quiz-Problems/026-Voltage-Driven-RRC-Circuit/P",
+      "S": "Problems/17-Quiz-Problems/026-Voltage-Driven-RRC-Circuit/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "17-Quiz-Problems",
+    "problem": "027-Linear-Mech-Pos-Source",
+    "title": "Linear Mechanical System with Position Input",
+    "primary": "Problems/17-Quiz-Problems/027-Linear-Mech-Pos-Source/Linear-Mech-Pos-Source.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/17-Quiz-Problems/027-Linear-Mech-Pos-Source/P",
+      "S": "Problems/17-Quiz-Problems/027-Linear-Mech-Pos-Source/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "17-Quiz-Problems",
+    "problem": "028-Nonlinear-Fluid-Response",
+    "title": "Tank with Pump Inlet Lower than Outlet",
+    "primary": "Problems/17-Quiz-Problems/028-Nonlinear-Fluid-Response/Nonlinear-Fluid-Response.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/17-Quiz-Problems/028-Nonlinear-Fluid-Response/P",
+      "S": "Problems/17-Quiz-Problems/028-Nonlinear-Fluid-Response/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "17-Quiz-Problems",
+    "problem": "029-Thermal-Power-Chip-Analysis",
+    "title": "Thermal Power Chip Analysis",
+    "primary": "Problems/17-Quiz-Problems/029-Thermal-Power-Chip-Analysis/Thermal-Power-Chip-Analysis.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/17-Quiz-Problems/029-Thermal-Power-Chip-Analysis/P",
+      "S": "Problems/17-Quiz-Problems/029-Thermal-Power-Chip-Analysis/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "17-Quiz-Problems",
+    "problem": "030-current-divider",
+    "title": "Current Divider in Simple Network",
+    "primary": "Problems/17-Quiz-Problems/030-current-divider/current-divider.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/17-Quiz-Problems/030-current-divider/P",
+      "S": "Problems/17-Quiz-Problems/030-current-divider/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "17-Quiz-Problems",
+    "problem": "031-current-voltage-network",
+    "title": "Voltage and Current Source Driving network",
+    "primary": "Problems/17-Quiz-Problems/031-current-voltage-network/current-voltage-network.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/17-Quiz-Problems/031-current-voltage-network/P",
+      "S": "Problems/17-Quiz-Problems/031-current-voltage-network/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "17-Quiz-Problems",
+    "problem": "032-motorwithdamper",
+    "title": "Rotary Motor with Damper",
+    "primary": "Problems/17-Quiz-Problems/032-motorwithdamper/motorwithdamper.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/17-Quiz-Problems/032-motorwithdamper/P",
+      "S": "Problems/17-Quiz-Problems/032-motorwithdamper/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "17-Quiz-Problems",
+    "problem": "033-patient-therapy",
+    "title": "Patient Rehabilitation",
+    "primary": "Problems/17-Quiz-Problems/033-patient-therapy/patient-therapy.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/17-Quiz-Problems/033-patient-therapy/P",
+      "S": "Problems/17-Quiz-Problems/033-patient-therapy/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "17-Quiz-Problems",
+    "problem": "034-delay-transfer-function",
+    "title": "Delay Transfer Function",
+    "primary": "Problems/17-Quiz-Problems/034-delay-transfer-function/delay-transfer-function.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/17-Quiz-Problems/034-delay-transfer-function/P",
+      "S": "Problems/17-Quiz-Problems/034-delay-transfer-function/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "17-Quiz-Problems",
+    "problem": "035-laplace-and-complex",
+    "title": "Laplace and Complex Numbers",
+    "primary": "Problems/17-Quiz-Problems/035-laplace-and-complex/laplace-and-complex.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/17-Quiz-Problems/035-laplace-and-complex/P",
+      "S": "Problems/17-Quiz-Problems/035-laplace-and-complex/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "17-Quiz-Problems",
+    "problem": "036-mechanical-stiffness",
+    "title": "Mechanical Stiffness",
+    "primary": "Problems/17-Quiz-Problems/036-mechanical-stiffness/mechanical-stiffness.tex",
+    "solution": null,
+    "solution_state": "absent",
+    "stable_scopes": {
+      "P": "Problems/17-Quiz-Problems/036-mechanical-stiffness/P",
+      "S": "Problems/17-Quiz-Problems/036-mechanical-stiffness/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "18-Math-Techniques",
+    "problem": "001-complex-expression-reduction",
+    "title": "Complex Expression Reduction",
+    "primary": "Problems/18-Math-Techniques/001-complex-expression-reduction/complex-expression-reduction.tex",
+    "solution": "Problems/18-Math-Techniques/001-complex-expression-reduction/complex-expression-reduction-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/18-Math-Techniques/001-complex-expression-reduction/P",
+      "S": "Problems/18-Math-Techniques/001-complex-expression-reduction/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "18-Math-Techniques",
+    "problem": "002-Complex-Expressions",
+    "title": "Complex Expressions",
+    "primary": "Problems/18-Math-Techniques/002-Complex-Expressions/complex-expressions.tex",
+    "solution": "Problems/18-Math-Techniques/002-Complex-Expressions/complex-expressions-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/18-Math-Techniques/002-Complex-Expressions/P",
+      "S": "Problems/18-Math-Techniques/002-Complex-Expressions/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "18-Math-Techniques",
+    "problem": "003-Matrix-Operation-Practice",
+    "title": "Matrix Operation Practice",
+    "primary": "Problems/18-Math-Techniques/003-Matrix-Operation-Practice/Matrix-Operation-Practice.tex",
+    "solution": "Problems/18-Math-Techniques/003-Matrix-Operation-Practice/Matrix-Operation-Practice-solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/18-Math-Techniques/003-Matrix-Operation-Practice/P",
+      "S": "Problems/18-Math-Techniques/003-Matrix-Operation-Practice/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "19-Recitation-Problems",
+    "problem": "001-R1",
+    "title": "Recitation 1 Problem",
+    "primary": "Problems/19-Recitation-Problems/001-R1/R1.tex",
+    "solution": "Problems/19-Recitation-Problems/001-R1/R1-Solution.tex",
+    "solution_state": "placeholder",
+    "stable_scopes": {
+      "P": "Problems/19-Recitation-Problems/001-R1/P",
+      "S": "Problems/19-Recitation-Problems/001-R1/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "19-Recitation-Problems",
+    "problem": "002-R2",
+    "title": "Recitation 2 Problem",
+    "primary": "Problems/19-Recitation-Problems/002-R2/R2.tex",
+    "solution": "Problems/19-Recitation-Problems/002-R2/R2-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/19-Recitation-Problems/002-R2/P",
+      "S": "Problems/19-Recitation-Problems/002-R2/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "19-Recitation-Problems",
+    "problem": "003-R3",
+    "title": "Recitation 3 Problem",
+    "primary": "Problems/19-Recitation-Problems/003-R3/R3.tex",
+    "solution": "Problems/19-Recitation-Problems/003-R3/R3-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/19-Recitation-Problems/003-R3/P",
+      "S": "Problems/19-Recitation-Problems/003-R3/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "19-Recitation-Problems",
+    "problem": "004-R4",
+    "title": "Recitation 4 Problem",
+    "primary": "Problems/19-Recitation-Problems/004-R4/R4.tex",
+    "solution": "Problems/19-Recitation-Problems/004-R4/R4-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/19-Recitation-Problems/004-R4/P",
+      "S": "Problems/19-Recitation-Problems/004-R4/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "19-Recitation-Problems",
+    "problem": "005-R5",
+    "title": "Recitation 5 Problem",
+    "primary": "Problems/19-Recitation-Problems/005-R5/R5.tex",
+    "solution": "Problems/19-Recitation-Problems/005-R5/R5-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/19-Recitation-Problems/005-R5/P",
+      "S": "Problems/19-Recitation-Problems/005-R5/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "19-Recitation-Problems",
+    "problem": "006-R6",
+    "title": "Recitation 6 Problem",
+    "primary": "Problems/19-Recitation-Problems/006-R6/R6.tex",
+    "solution": "Problems/19-Recitation-Problems/006-R6/R6-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/19-Recitation-Problems/006-R6/P",
+      "S": "Problems/19-Recitation-Problems/006-R6/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "19-Recitation-Problems",
+    "problem": "007-R7",
+    "title": "Recitation 7 Problem",
+    "primary": "Problems/19-Recitation-Problems/007-R7/R7.tex",
+    "solution": "Problems/19-Recitation-Problems/007-R7/R7-Solution.tex",
+    "solution_state": "placeholder",
+    "stable_scopes": {
+      "P": "Problems/19-Recitation-Problems/007-R7/P",
+      "S": "Problems/19-Recitation-Problems/007-R7/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "19-Recitation-Problems",
+    "problem": "008-R8",
+    "title": "Recitation 8 Problem",
+    "primary": "Problems/19-Recitation-Problems/008-R8/R8.tex",
+    "solution": "Problems/19-Recitation-Problems/008-R8/R8-Solution.tex",
+    "solution_state": "placeholder",
+    "stable_scopes": {
+      "P": "Problems/19-Recitation-Problems/008-R8/P",
+      "S": "Problems/19-Recitation-Problems/008-R8/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "19-Recitation-Problems",
+    "problem": "009-R9",
+    "title": "Recitation 9 Problem",
+    "primary": "Problems/19-Recitation-Problems/009-R9/R9.tex",
+    "solution": "Problems/19-Recitation-Problems/009-R9/R9-Solution.tex",
+    "solution_state": "placeholder",
+    "stable_scopes": {
+      "P": "Problems/19-Recitation-Problems/009-R9/P",
+      "S": "Problems/19-Recitation-Problems/009-R9/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "19-Recitation-Problems",
+    "problem": "010-R10",
+    "title": "Recitation 10 Problem",
+    "primary": "Problems/19-Recitation-Problems/010-R10/R10.tex",
+    "solution": "Problems/19-Recitation-Problems/010-R10/R10-Solution.tex",
+    "solution_state": "placeholder",
+    "stable_scopes": {
+      "P": "Problems/19-Recitation-Problems/010-R10/P",
+      "S": "Problems/19-Recitation-Problems/010-R10/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "19-Recitation-Problems",
+    "problem": "011-R10A",
+    "title": "Recitation 10A Problem",
+    "primary": "Problems/19-Recitation-Problems/011-R10A/R10A.tex",
+    "solution": "Problems/19-Recitation-Problems/011-R10A/R10A-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/19-Recitation-Problems/011-R10A/P",
+      "S": "Problems/19-Recitation-Problems/011-R10A/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "19-Recitation-Problems",
+    "problem": "012-R11",
+    "title": "Recitation 11 Problem",
+    "primary": "Problems/19-Recitation-Problems/012-R11/R11.tex",
+    "solution": "Problems/19-Recitation-Problems/012-R11/R11-Solution.tex",
+    "solution_state": "placeholder",
+    "stable_scopes": {
+      "P": "Problems/19-Recitation-Problems/012-R11/P",
+      "S": "Problems/19-Recitation-Problems/012-R11/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "19-Recitation-Problems",
+    "problem": "013-R12",
+    "title": "Recitation 12 Problem",
+    "primary": "Problems/19-Recitation-Problems/013-R12/R12.tex",
+    "solution": "Problems/19-Recitation-Problems/013-R12/R12-Solution.tex",
+    "solution_state": "placeholder",
+    "stable_scopes": {
+      "P": "Problems/19-Recitation-Problems/013-R12/P",
+      "S": "Problems/19-Recitation-Problems/013-R12/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "19-Recitation-Problems",
+    "problem": "014-R13",
+    "title": "Recitation 13 Problem",
+    "primary": "Problems/19-Recitation-Problems/014-R13/R13.tex",
+    "solution": "Problems/19-Recitation-Problems/014-R13/R13-Solution.tex",
+    "solution_state": "placeholder",
+    "stable_scopes": {
+      "P": "Problems/19-Recitation-Problems/014-R13/P",
+      "S": "Problems/19-Recitation-Problems/014-R13/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "20-Recitation-Quizzes",
+    "problem": "001-R1Q",
+    "title": "Recitation 1 Quiz",
+    "primary": "Problems/20-Recitation-Quizzes/001-R1Q/R1Q.tex",
+    "solution": "Problems/20-Recitation-Quizzes/001-R1Q/R1Q-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/20-Recitation-Quizzes/001-R1Q/P",
+      "S": "Problems/20-Recitation-Quizzes/001-R1Q/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "20-Recitation-Quizzes",
+    "problem": "002-R2Q",
+    "title": "Recitation 2 Quiz",
+    "primary": "Problems/20-Recitation-Quizzes/002-R2Q/R2Q.tex",
+    "solution": "Problems/20-Recitation-Quizzes/002-R2Q/R2Q-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/20-Recitation-Quizzes/002-R2Q/P",
+      "S": "Problems/20-Recitation-Quizzes/002-R2Q/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "20-Recitation-Quizzes",
+    "problem": "003-R3Q",
+    "title": "Recitation 3 Quiz",
+    "primary": "Problems/20-Recitation-Quizzes/003-R3Q/R3Q.tex",
+    "solution": "Problems/20-Recitation-Quizzes/003-R3Q/R3Q-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/20-Recitation-Quizzes/003-R3Q/P",
+      "S": "Problems/20-Recitation-Quizzes/003-R3Q/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "20-Recitation-Quizzes",
+    "problem": "004-R4Q",
+    "title": "Recitation 4 Quiz",
+    "primary": "Problems/20-Recitation-Quizzes/004-R4Q/R4Q.tex",
+    "solution": "Problems/20-Recitation-Quizzes/004-R4Q/R4Q-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/20-Recitation-Quizzes/004-R4Q/P",
+      "S": "Problems/20-Recitation-Quizzes/004-R4Q/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "20-Recitation-Quizzes",
+    "problem": "005-R5Q",
+    "title": "Recitation 5 Quiz",
+    "primary": "Problems/20-Recitation-Quizzes/005-R5Q/R5Q.tex",
+    "solution": "Problems/20-Recitation-Quizzes/005-R5Q/R5Q-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/20-Recitation-Quizzes/005-R5Q/P",
+      "S": "Problems/20-Recitation-Quizzes/005-R5Q/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "20-Recitation-Quizzes",
+    "problem": "006-R6Q",
+    "title": "Recitation 6 Quiz",
+    "primary": "Problems/20-Recitation-Quizzes/006-R6Q/R6Q.tex",
+    "solution": "Problems/20-Recitation-Quizzes/006-R6Q/R6Q-Solution.tex",
+    "solution_state": "nonempty",
+    "stable_scopes": {
+      "P": "Problems/20-Recitation-Quizzes/006-R6Q/P",
+      "S": "Problems/20-Recitation-Quizzes/006-R6Q/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "20-Recitation-Quizzes",
+    "problem": "007-R7Q",
+    "title": "Recitation 7 Quiz",
+    "primary": "Problems/20-Recitation-Quizzes/007-R7Q/R7Q.tex",
+    "solution": "Problems/20-Recitation-Quizzes/007-R7Q/R7Q-Solution.tex",
+    "solution_state": "placeholder",
+    "stable_scopes": {
+      "P": "Problems/20-Recitation-Quizzes/007-R7Q/P",
+      "S": "Problems/20-Recitation-Quizzes/007-R7Q/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "20-Recitation-Quizzes",
+    "problem": "008-R8Q",
+    "title": "Recitation 8 Quiz",
+    "primary": "Problems/20-Recitation-Quizzes/008-R8Q/R8Q.tex",
+    "solution": "Problems/20-Recitation-Quizzes/008-R8Q/R8Q-Solution.tex",
+    "solution_state": "placeholder",
+    "stable_scopes": {
+      "P": "Problems/20-Recitation-Quizzes/008-R8Q/P",
+      "S": "Problems/20-Recitation-Quizzes/008-R8Q/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "20-Recitation-Quizzes",
+    "problem": "009-R9Q",
+    "title": "Recitation 9 Quiz",
+    "primary": "Problems/20-Recitation-Quizzes/009-R9Q/R9Q.tex",
+    "solution": "Problems/20-Recitation-Quizzes/009-R9Q/R9Q-Solution.tex",
+    "solution_state": "placeholder",
+    "stable_scopes": {
+      "P": "Problems/20-Recitation-Quizzes/009-R9Q/P",
+      "S": "Problems/20-Recitation-Quizzes/009-R9Q/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "20-Recitation-Quizzes",
+    "problem": "010-R10Q",
+    "title": "Recitation 10 Quiz",
+    "primary": "Problems/20-Recitation-Quizzes/010-R10Q/R10Q.tex",
+    "solution": "Problems/20-Recitation-Quizzes/010-R10Q/R10Q-Solution.tex",
+    "solution_state": "placeholder",
+    "stable_scopes": {
+      "P": "Problems/20-Recitation-Quizzes/010-R10Q/P",
+      "S": "Problems/20-Recitation-Quizzes/010-R10Q/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "20-Recitation-Quizzes",
+    "problem": "011-R10AQ",
+    "title": "Recitation 10A Quiz",
+    "primary": "Problems/20-Recitation-Quizzes/011-R10AQ/R10AQ.tex",
+    "solution": "Problems/20-Recitation-Quizzes/011-R10AQ/R10AQ-Solution.tex",
+    "solution_state": "placeholder",
+    "stable_scopes": {
+      "P": "Problems/20-Recitation-Quizzes/011-R10AQ/P",
+      "S": "Problems/20-Recitation-Quizzes/011-R10AQ/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "20-Recitation-Quizzes",
+    "problem": "012-R11Q",
+    "title": "Recitation 11 Quiz",
+    "primary": "Problems/20-Recitation-Quizzes/012-R11Q/R11Q.tex",
+    "solution": "Problems/20-Recitation-Quizzes/012-R11Q/R11Q-Solution.tex",
+    "solution_state": "placeholder",
+    "stable_scopes": {
+      "P": "Problems/20-Recitation-Quizzes/012-R11Q/P",
+      "S": "Problems/20-Recitation-Quizzes/012-R11Q/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "20-Recitation-Quizzes",
+    "problem": "013-R12Q",
+    "title": "Recitation 12",
+    "primary": "Problems/20-Recitation-Quizzes/013-R12Q/R12Q.tex",
+    "solution": "Problems/20-Recitation-Quizzes/013-R12Q/R12Q-Solution.tex",
+    "solution_state": "placeholder",
+    "stable_scopes": {
+      "P": "Problems/20-Recitation-Quizzes/013-R12Q/P",
+      "S": "Problems/20-Recitation-Quizzes/013-R12Q/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "main",
+    "collection": "Problems",
+    "topic": "20-Recitation-Quizzes",
+    "problem": "014-R13Q",
+    "title": "Recitation 12",
+    "primary": "Problems/20-Recitation-Quizzes/014-R13Q/R13Q.tex",
+    "solution": "Problems/20-Recitation-Quizzes/014-R13Q/R13Q-Solution.tex",
+    "solution_state": "placeholder",
+    "stable_scopes": {
+      "P": "Problems/20-Recitation-Quizzes/014-R13Q/P",
+      "S": "Problems/20-Recitation-Quizzes/014-R13Q/S"
+    },
+    "scripts": []
+  },
+  {
+    "book": "staged",
+    "collection": "ProblemsNew",
+    "topic": "New",
+    "problem": "014-R13",
+    "title": "Recitation 13 Problem",
+    "primary": "ProblemsNew/New/014-R13/R13.tex",
+    "solution": "ProblemsNew/New/014-R13/R13-Solution.tex",
+    "solution_state": "placeholder",
+    "stable_scopes": {
+      "P": "ProblemsNew/New/014-R13/P",
+      "S": "ProblemsNew/New/014-R13/S"
+    },
+    "scripts": []
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "scope": "readiness syntax/consumer witness retained from this reviewer actual Arc1 build, not new implementation acceptance",
+  "actual_aux_path": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc01-modern-perl-rebuild/artifacts/fresh-composition/main/archive/Archive.aux",
+  "aux_sha256": "f45daa0e15451647aebc0712ff4b3f3c09c65225089121949d21a2e3a48fe9ad",
+  "actual_aux_lines": [
+    "\\newlabel{underdamped solution }{{15}{304}{Car Suspension 1}{equation.537}{}}",
+    "\\newlabel{critically damped solution}{{19}{304}{Car Suspension 1}{equation.538}{}}",
+    "\\newlabel{underdamped solution }{{16}{339}{Car Suspension 2}{equation.607}{}}",
+    "\\newlabel{critically damped solution}{{25}{339}{Car Suspension 2}{equation.616}{}}"
+  ],
+  "raw_first_label_argument": "underdamped\nsolution ",
+  "raw_ref_argument": "underdamped solution ",
+  "ordinary_mouth_equivalent": "underdamped solution ",
+  "trailing_space_is_preserved": true,
+  "future_scoped_aux_and_destinations_must_be_checked_after_frozen_handoff": true
+}

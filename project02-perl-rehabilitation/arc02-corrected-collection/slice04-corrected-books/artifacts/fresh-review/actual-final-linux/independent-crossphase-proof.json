@@ -1,0 +1,20 @@
+{
+  "pin": "54596d103cfd380f2ce935ea4d71162b567d2ef6",
+  "positive_command": [
+    "/usr/local/bin/perl",
+    "/workspace/fresh-book-review-54596d1-c2jwcewc/source with spaces/Archive.pl",
+    "--source-root",
+    "/workspace/fresh-book-review-54596d1-c2jwcewc/cross phase source with spaces",
+    "--output",
+    "/workspace/fresh-book-review-54596d1-c2jwcewc/cross phase actual output"
+  ],
+  "positive_exit": 0,
+  "negative_exit": 1,
+  "negative_stderr": "Problemarium build: ambiguous legacy \\probref 'Example Solution' in '/workspace/fresh-book-review-54596d1-c2jwcewc/cross phase source with spaces/Problems/01-Scope/001-First/First.tex'; use an id:Problems/.../P or /S reference\n",
+  "actual_combined_pool_ambiguity": "Example Solution",
+  "unique_within_each_separate_phase": true,
+  "correctly_suppressed_actual_global_label": true,
+  "all_four_actual_stable_labels": true,
+  "positive_output": "/workspace/fresh-book-review-54596d1-c2jwcewc/cross phase actual output",
+  "host_output": "/private/tmp/problemarium fresh final books 54596d1 c2jwcewc/crossphase"
+}

@@ -1,0 +1,49 @@
+{
+  "status": "PASS final54596d1 source, full consumer/state/text and applicability gates; rootQA/PhaseB/Arc2 still pending",
+  "pin": "54596d103cfd380f2ce935ea4d71162b567d2ef6",
+  "complete_source_files": 1875,
+  "complete_source_directories": 310,
+  "full_source_snapshots_equal": true,
+  "linux_assertions": 234,
+  "builder_assertions": 153,
+  "focused_assertions": 81,
+  "syntax_checks": 10,
+  "actual_mac_and_linux_full_pdf_text_equal": false,
+  "cross_version_text_note": "All differences accounted:49 main pages,47 with known math-font ToUnicode substitutions and2 whitespace-only. Staged text exact. No whole-text parity claimed; full per-page differences retained.",
+  "actual_mac_and_linux_inventory_objects_equal": true,
+  "actual_mac_and_linux_driver_geometry_bytes_identical": true,
+  "inventory_serialization_note": "JSON key order differs; full parsed objects equal. Saved-product byte identity is a separate PhaseB gate.",
+  "all17placeholder_messages_truthful": true,
+  "all63absent_messages_distinct": true,
+  "old_message_absent": true,
+  "exact_final_delta": [
+    "archive/nosolution.tex",
+    "archivenew/nosolution.tex",
+    "t/book.t"
+  ],
+  "main_changed_text_pages": [
+    647,
+    661,
+    662,
+    663,
+    664,
+    667,
+    668,
+    669,
+    676,
+    677,
+    678,
+    679,
+    680,
+    681,
+    682,
+    683
+  ],
+  "staged_changed_text_pages": [
+    6
+  ],
+  "final_mac_main_sha256": "3a5d5f0c26dc338baeee4cd8933169a358c907abe0f0c482bd9a1667f5b64fba",
+  "final_mac_staged_sha256": "8ceae940854d75f45f90a8921d6287cf57ab15d7477bb6c998c47c467f0f66a7",
+  "own_linux_main_sha256": "ef76800feb67b1cf2d512d8e69c66a466719dda87ad3da170df81da9885d616f",
+  "own_linux_staged_sha256": "ba2289d276b817bcbbb46d25636116de2008935ab2e1c02b8dacb63f1535560e"
+}

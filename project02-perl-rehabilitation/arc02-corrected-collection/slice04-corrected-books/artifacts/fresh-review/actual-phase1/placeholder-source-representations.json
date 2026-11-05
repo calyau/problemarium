@@ -1,0 +1,121 @@
+[
+  {
+    "path": "Problems/19-Recitation-Problems/001-R1/R1-Solution.tex",
+    "sha256": "112d64aafbf09fe32d1cf93cd73dfbd71aeae1a4afbc43e9aaa3a6b17db6c09c",
+    "bytes": 32,
+    "empty": false,
+    "decoded": "% Recitation 1 Problem Solution "
+  },
+  {
+    "path": "Problems/19-Recitation-Problems/007-R7/R7-Solution.tex",
+    "sha256": "76b6276d8eb9ca8b135b1b3f1037c35b89d4c6932566a5e11e55bce84d06d148",
+    "bytes": 34,
+    "empty": false,
+    "decoded": "% Recitation 7 Problem Solution \r\n"
+  },
+  {
+    "path": "Problems/19-Recitation-Problems/008-R8/R8-Solution.tex",
+    "sha256": "78b68fbcaf38905ebd9a3ebafb98dcb2eed013dd9b97ca1b83107af110d33db1",
+    "bytes": 32,
+    "empty": false,
+    "decoded": "% Recitation 8 Problem Solution "
+  },
+  {
+    "path": "Problems/19-Recitation-Problems/009-R9/R9-Solution.tex",
+    "sha256": "78b68fbcaf38905ebd9a3ebafb98dcb2eed013dd9b97ca1b83107af110d33db1",
+    "bytes": 32,
+    "empty": false,
+    "decoded": "% Recitation 8 Problem Solution "
+  },
+  {
+    "path": "Problems/19-Recitation-Problems/010-R10/R10-Solution.tex",
+    "sha256": "7b18778e32c035496b0dcfe3abcbd13dbd4f874abc4ed9ff60ef5a4217fa595f",
+    "bytes": 33,
+    "empty": false,
+    "decoded": "% Recitation 10 Problem Solution "
+  },
+  {
+    "path": "Problems/19-Recitation-Problems/012-R11/R11-Solution.tex",
+    "sha256": "70b0a314032d3eff78925f7cd5298e27fad34a60f45e1cae0e68eae4511960e5",
+    "bytes": 33,
+    "empty": false,
+    "decoded": "% Recitation 11 Problem Solution "
+  },
+  {
+    "path": "Problems/19-Recitation-Problems/013-R12/R12-Solution.tex",
+    "sha256": "45f1ca14797176c4a5c2abe11837659c6e7ea5ec3698cd6b93ca6ca7fb24c40b",
+    "bytes": 33,
+    "empty": false,
+    "decoded": "% Recitation 12 Problem Solution "
+  },
+  {
+    "path": "Problems/19-Recitation-Problems/014-R13/R13-Solution.tex",
+    "sha256": "e5e4f53874cf8d99e7dfd2a65f13d00693d59db9ee3b6f20624602d2061ff314",
+    "bytes": 33,
+    "empty": false,
+    "decoded": "% Recitation 13 Problem Solution "
+  },
+  {
+    "path": "Problems/20-Recitation-Quizzes/007-R7Q/R7Q-Solution.tex",
+    "sha256": "0b726458ef573a93796ed4c244c7bb77d6b14120207d57afc031bb3cb9bf0a45",
+    "bytes": 29,
+    "empty": false,
+    "decoded": "% Recitation 7 Quiz Solution "
+  },
+  {
+    "path": "Problems/20-Recitation-Quizzes/008-R8Q/R8Q-Solution.tex",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0,
+    "empty": true,
+    "decoded": ""
+  },
+  {
+    "path": "Problems/20-Recitation-Quizzes/009-R9Q/R9Q-Solution.tex",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0,
+    "empty": true,
+    "decoded": ""
+  },
+  {
+    "path": "Problems/20-Recitation-Quizzes/010-R10Q/R10Q-Solution.tex",
+    "sha256": "b2b5429ea4c2454551e81a95d2292bb983af1ec4fb3667468e1aa9bd046c427a",
+    "bytes": 30,
+    "empty": false,
+    "decoded": "% Recitation 10 Quiz Solution "
+  },
+  {
+    "path": "Problems/20-Recitation-Quizzes/011-R10AQ/R10AQ-Solution.tex",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0,
+    "empty": true,
+    "decoded": ""
+  },
+  {
+    "path": "Problems/20-Recitation-Quizzes/012-R11Q/R11Q-Solution.tex",
+    "sha256": "fb904bc01294d5d39188a52a1daa479886b90d7c483574d6112d747ed7a6dd74",
+    "bytes": 30,
+    "empty": false,
+    "decoded": "% Recitation 11 Quiz Solution "
+  },
+  {
+    "path": "Problems/20-Recitation-Quizzes/013-R12Q/R12Q-Solution.tex",
+    "sha256": "5eaa045f81fd9f7305b7b6f6603dfa2b81a72d78d9a8e6c888d3df7a7544ad8c",
+    "bytes": 30,
+    "empty": false,
+    "decoded": "% Recitation 12 Quiz Solution "
+  },
+  {
+    "path": "Problems/20-Recitation-Quizzes/014-R13Q/R13Q-Solution.tex",
+    "sha256": "2751a094add789fff5eda0b0fb9317279545416340bd57e55fd349ec67fa4faa",
+    "bytes": 30,
+    "empty": false,
+    "decoded": "% Recitation 13 Quiz Solution "
+  },
+  {
+    "path": "ProblemsNew/New/014-R13/R13-Solution.tex",
+    "sha256": "e5e4f53874cf8d99e7dfd2a65f13d00693d59db9ee3b6f20624602d2061ff314",
+    "bytes": 33,
+    "empty": false,
+    "decoded": "% Recitation 13 Problem Solution "
+  }
+]

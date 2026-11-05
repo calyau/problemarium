@@ -1,0 +1,7 @@
+{
+  "complete_stdout_matched_all154input_paths": true,
+  "version": "ACTUAL_OCTAVE=11.3.0",
+  "legacy_invalid_utf8_warnings": 6,
+  "full_stderr": "warning: Invalid UTF-8 byte sequences have been replaced.\nwarning: called from\n    parse_projection at line 5 column 3\n\nwarning: Invalid UTF-8 byte sequences have been replaced.\nwarning: called from\n    parse_projection at line 5 column 3\n\nwarning: Invalid UTF-8 byte sequences have been replaced.\nwarning: called from\n    parse_projection at line 5 column 3\n\nwarning: Invalid UTF-8 byte sequences have been replaced.\nwarning: called from\n    parse_projection at line 5 column 3\n\nwarning: Invalid UTF-8 byte sequences have been replaced.\nwarning: called from\n    parse_projection at line 5 column 3\n\nwarning: Invalid UTF-8 byte sequences have been replaced.\nwarning: called from\n    parse_projection at line 5 column 3\n\n",
+  "limit": "No source recoding; parser-only current Octave proof, not nativeMATLAB certification."
+}

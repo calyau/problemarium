@@ -1,0 +1,21 @@
+{
+  "argv": [
+    "/opt/homebrew/opt/python@3.14/bin/python3.14",
+    "-B",
+    "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice04-corrected-books/artifacts/phase-b-parse-census.py",
+    "--source",
+    "/Users/oubiwann/lab/calyau/problemarium/.worktrees/release-1.1.x",
+    "--output",
+    "/private/tmp/problemarium-phaseb-parse-6926593-rerun01",
+    "--octave",
+    "/opt/homebrew/bin/octave-cli",
+    "--baseline",
+    "6ea89292546a5dc8bf4137fcce57c6aba9a8ec47",
+    "--phase-a-packet",
+    "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice04-corrected-books/artifacts/phase-a-iteration03-frozen-set.json"
+  ],
+  "cwd": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/release-1.1.x",
+  "mode": "parse-only",
+  "module_main_called": false,
+  "numerical_model_runs": 0
+}

@@ -1,0 +1,576 @@
+[
+  {
+    "macro": "ref",
+    "star": false,
+    "arguments": [
+      "eqn_prob1_sys"
+    ],
+    "line": 21,
+    "path": "Problems/04-Mechanical-Systems/009-Car-Suspension-1/Car-Suspension-1-solution.tex",
+    "book": "main",
+    "scope": "Problems/04-Mechanical-Systems/009-Car-Suspension-1/S",
+    "raw_key": "eqn_prob1_sys",
+    "mouth_key": "eqn_prob1_sys",
+    "local_target_count": 1
+  },
+  {
+    "macro": "ref",
+    "star": false,
+    "arguments": [
+      "underdamped solution "
+    ],
+    "line": 64,
+    "path": "Problems/04-Mechanical-Systems/009-Car-Suspension-1/Car-Suspension-1-solution.tex",
+    "book": "main",
+    "scope": "Problems/04-Mechanical-Systems/009-Car-Suspension-1/S",
+    "raw_key": "underdamped solution ",
+    "mouth_key": "underdamped solution ",
+    "local_target_count": 1
+  },
+  {
+    "macro": "ref",
+    "star": false,
+    "arguments": [
+      "critically damped solution"
+    ],
+    "line": 80,
+    "path": "Problems/04-Mechanical-Systems/009-Car-Suspension-1/Car-Suspension-1-solution.tex",
+    "book": "main",
+    "scope": "Problems/04-Mechanical-Systems/009-Car-Suspension-1/S",
+    "raw_key": "critically damped solution",
+    "mouth_key": "critically damped solution",
+    "local_target_count": 1
+  },
+  {
+    "macro": "ref",
+    "star": false,
+    "arguments": [
+      "underdamped solution "
+    ],
+    "line": 61,
+    "path": "Problems/04-Mechanical-Systems/024-Car-Suspension-2/Car-Suspension-2-solution.tex",
+    "book": "main",
+    "scope": "Problems/04-Mechanical-Systems/024-Car-Suspension-2/S",
+    "raw_key": "underdamped solution ",
+    "mouth_key": "underdamped solution ",
+    "local_target_count": 1
+  },
+  {
+    "macro": "ref",
+    "star": false,
+    "arguments": [
+      "critically damped solution"
+    ],
+    "line": 76,
+    "path": "Problems/04-Mechanical-Systems/024-Car-Suspension-2/Car-Suspension-2-solution.tex",
+    "book": "main",
+    "scope": "Problems/04-Mechanical-Systems/024-Car-Suspension-2/S",
+    "raw_key": "critically damped solution",
+    "mouth_key": "critically damped solution",
+    "local_target_count": 1
+  },
+  {
+    "macro": "eqref",
+    "star": false,
+    "arguments": [
+      "eq:1"
+    ],
+    "line": 24,
+    "path": "Problems/04-Mechanical-Systems/028-massspringdampers-1/massspringdampers-1-solution.tex",
+    "book": "main",
+    "scope": "Problems/04-Mechanical-Systems/028-massspringdampers-1/S",
+    "raw_key": "eq:1",
+    "mouth_key": "eq:1",
+    "local_target_count": 1
+  },
+  {
+    "macro": "eqref",
+    "star": false,
+    "arguments": [
+      "eq:2"
+    ],
+    "line": 24,
+    "path": "Problems/04-Mechanical-Systems/028-massspringdampers-1/massspringdampers-1-solution.tex",
+    "book": "main",
+    "scope": "Problems/04-Mechanical-Systems/028-massspringdampers-1/S",
+    "raw_key": "eq:2",
+    "mouth_key": "eq:2",
+    "local_target_count": 1
+  },
+  {
+    "macro": "eqref",
+    "star": false,
+    "arguments": [
+      "eq:3"
+    ],
+    "line": 24,
+    "path": "Problems/04-Mechanical-Systems/028-massspringdampers-1/massspringdampers-1-solution.tex",
+    "book": "main",
+    "scope": "Problems/04-Mechanical-Systems/028-massspringdampers-1/S",
+    "raw_key": "eq:3",
+    "mouth_key": "eq:3",
+    "local_target_count": 1
+  },
+  {
+    "macro": "eqref",
+    "star": false,
+    "arguments": [
+      "eq:4"
+    ],
+    "line": 36,
+    "path": "Problems/04-Mechanical-Systems/028-massspringdampers-1/massspringdampers-1-solution.tex",
+    "book": "main",
+    "scope": "Problems/04-Mechanical-Systems/028-massspringdampers-1/S",
+    "raw_key": "eq:4",
+    "mouth_key": "eq:4",
+    "local_target_count": 1
+  },
+  {
+    "macro": "eqref",
+    "star": false,
+    "arguments": [
+      "eq:5"
+    ],
+    "line": 40,
+    "path": "Problems/04-Mechanical-Systems/028-massspringdampers-1/massspringdampers-1-solution.tex",
+    "book": "main",
+    "scope": "Problems/04-Mechanical-Systems/028-massspringdampers-1/S",
+    "raw_key": "eq:5",
+    "mouth_key": "eq:5",
+    "local_target_count": 1
+  },
+  {
+    "macro": "eqref",
+    "star": false,
+    "arguments": [
+      "eq:4"
+    ],
+    "line": 48,
+    "path": "Problems/04-Mechanical-Systems/028-massspringdampers-1/massspringdampers-1-solution.tex",
+    "book": "main",
+    "scope": "Problems/04-Mechanical-Systems/028-massspringdampers-1/S",
+    "raw_key": "eq:4",
+    "mouth_key": "eq:4",
+    "local_target_count": 1
+  },
+  {
+    "macro": "eqref",
+    "star": false,
+    "arguments": [
+      "eq:6"
+    ],
+    "line": 48,
+    "path": "Problems/04-Mechanical-Systems/028-massspringdampers-1/massspringdampers-1-solution.tex",
+    "book": "main",
+    "scope": "Problems/04-Mechanical-Systems/028-massspringdampers-1/S",
+    "raw_key": "eq:6",
+    "mouth_key": "eq:6",
+    "local_target_count": 1
+  },
+  {
+    "macro": "eqref",
+    "star": false,
+    "arguments": [
+      "eq:6"
+    ],
+    "line": 48,
+    "path": "Problems/04-Mechanical-Systems/028-massspringdampers-1/massspringdampers-1-solution.tex",
+    "book": "main",
+    "scope": "Problems/04-Mechanical-Systems/028-massspringdampers-1/S",
+    "raw_key": "eq:6",
+    "mouth_key": "eq:6",
+    "local_target_count": 1
+  },
+  {
+    "macro": "eqref",
+    "star": false,
+    "arguments": [
+      "eq:6"
+    ],
+    "line": 49,
+    "path": "Problems/04-Mechanical-Systems/028-massspringdampers-1/massspringdampers-1-solution.tex",
+    "book": "main",
+    "scope": "Problems/04-Mechanical-Systems/028-massspringdampers-1/S",
+    "raw_key": "eq:6",
+    "mouth_key": "eq:6",
+    "local_target_count": 1
+  },
+  {
+    "macro": "eqref",
+    "star": false,
+    "arguments": [
+      "eq:6"
+    ],
+    "line": 49,
+    "path": "Problems/04-Mechanical-Systems/028-massspringdampers-1/massspringdampers-1-solution.tex",
+    "book": "main",
+    "scope": "Problems/04-Mechanical-Systems/028-massspringdampers-1/S",
+    "raw_key": "eq:6",
+    "mouth_key": "eq:6",
+    "local_target_count": 1
+  },
+  {
+    "macro": "eqref",
+    "star": false,
+    "arguments": [
+      "eq:7"
+    ],
+    "line": 49,
+    "path": "Problems/04-Mechanical-Systems/028-massspringdampers-1/massspringdampers-1-solution.tex",
+    "book": "main",
+    "scope": "Problems/04-Mechanical-Systems/028-massspringdampers-1/S",
+    "raw_key": "eq:7",
+    "mouth_key": "eq:7",
+    "local_target_count": 1
+  },
+  {
+    "macro": "eqref",
+    "star": false,
+    "arguments": [
+      "eq:6"
+    ],
+    "line": 62,
+    "path": "Problems/04-Mechanical-Systems/028-massspringdampers-1/massspringdampers-1-solution.tex",
+    "book": "main",
+    "scope": "Problems/04-Mechanical-Systems/028-massspringdampers-1/S",
+    "raw_key": "eq:6",
+    "mouth_key": "eq:6",
+    "local_target_count": 1
+  },
+  {
+    "macro": "eqref",
+    "star": false,
+    "arguments": [
+      "eq:first"
+    ],
+    "line": 17,
+    "path": "Problems/08-Circuits/004-LC-Circuit-Differential-Equations/LC-Circuit-Differential-Equations-solution.tex",
+    "book": "main",
+    "scope": "Problems/08-Circuits/004-LC-Circuit-Differential-Equations/S",
+    "raw_key": "eq:first",
+    "mouth_key": "eq:first",
+    "local_target_count": 1
+  },
+  {
+    "macro": "eqref",
+    "star": false,
+    "arguments": [
+      "eq:second"
+    ],
+    "line": 25,
+    "path": "Problems/08-Circuits/004-LC-Circuit-Differential-Equations/LC-Circuit-Differential-Equations-solution.tex",
+    "book": "main",
+    "scope": "Problems/08-Circuits/004-LC-Circuit-Differential-Equations/S",
+    "raw_key": "eq:second",
+    "mouth_key": "eq:second",
+    "local_target_count": 1
+  },
+  {
+    "macro": "eqref",
+    "star": false,
+    "arguments": [
+      "eq:first"
+    ],
+    "line": 12,
+    "path": "Problems/08-Circuits/005-equivalent-impedance/equivalent-impedance-solution.tex",
+    "book": "main",
+    "scope": "Problems/08-Circuits/005-equivalent-impedance/S",
+    "raw_key": "eq:first",
+    "mouth_key": "eq:first",
+    "local_target_count": 1
+  },
+  {
+    "macro": "eqref",
+    "star": false,
+    "arguments": [
+      "eq:2"
+    ],
+    "line": 13,
+    "path": "Problems/08-Circuits/008-LRC-Circuit-2/LRC-Circuit-2-Solution.tex",
+    "book": "main",
+    "scope": "Problems/08-Circuits/008-LRC-Circuit-2/S",
+    "raw_key": "eq:2",
+    "mouth_key": "eq:2",
+    "local_target_count": 1
+  },
+  {
+    "macro": "eqref",
+    "star": false,
+    "arguments": [
+      "eq:4"
+    ],
+    "line": 13,
+    "path": "Problems/08-Circuits/008-LRC-Circuit-2/LRC-Circuit-2-Solution.tex",
+    "book": "main",
+    "scope": "Problems/08-Circuits/008-LRC-Circuit-2/S",
+    "raw_key": "eq:4",
+    "mouth_key": "eq:4",
+    "local_target_count": 1
+  },
+  {
+    "macro": "eqref",
+    "star": false,
+    "arguments": [
+      "eq:3"
+    ],
+    "line": 17,
+    "path": "Problems/08-Circuits/008-LRC-Circuit-2/LRC-Circuit-2-Solution.tex",
+    "book": "main",
+    "scope": "Problems/08-Circuits/008-LRC-Circuit-2/S",
+    "raw_key": "eq:3",
+    "mouth_key": "eq:3",
+    "local_target_count": 1
+  },
+  {
+    "macro": "eqref",
+    "star": false,
+    "arguments": [
+      "eq:1"
+    ],
+    "line": 17,
+    "path": "Problems/08-Circuits/008-LRC-Circuit-2/LRC-Circuit-2-Solution.tex",
+    "book": "main",
+    "scope": "Problems/08-Circuits/008-LRC-Circuit-2/S",
+    "raw_key": "eq:1",
+    "mouth_key": "eq:1",
+    "local_target_count": 1
+  },
+  {
+    "macro": "eqref",
+    "star": false,
+    "arguments": [
+      "eq:5"
+    ],
+    "line": 22,
+    "path": "Problems/08-Circuits/008-LRC-Circuit-2/LRC-Circuit-2-Solution.tex",
+    "book": "main",
+    "scope": "Problems/08-Circuits/008-LRC-Circuit-2/S",
+    "raw_key": "eq:5",
+    "mouth_key": "eq:5",
+    "local_target_count": 1
+  },
+  {
+    "macro": "eqref",
+    "star": false,
+    "arguments": [
+      "eq:7"
+    ],
+    "line": 22,
+    "path": "Problems/08-Circuits/008-LRC-Circuit-2/LRC-Circuit-2-Solution.tex",
+    "book": "main",
+    "scope": "Problems/08-Circuits/008-LRC-Circuit-2/S",
+    "raw_key": "eq:7",
+    "mouth_key": "eq:7",
+    "local_target_count": 1
+  },
+  {
+    "macro": "eqref",
+    "star": false,
+    "arguments": [
+      "eq:8"
+    ],
+    "line": 27,
+    "path": "Problems/08-Circuits/008-LRC-Circuit-2/LRC-Circuit-2-Solution.tex",
+    "book": "main",
+    "scope": "Problems/08-Circuits/008-LRC-Circuit-2/S",
+    "raw_key": "eq:8",
+    "mouth_key": "eq:8",
+    "local_target_count": 1
+  },
+  {
+    "macro": "eqref",
+    "star": false,
+    "arguments": [
+      "eq:6"
+    ],
+    "line": 27,
+    "path": "Problems/08-Circuits/008-LRC-Circuit-2/LRC-Circuit-2-Solution.tex",
+    "book": "main",
+    "scope": "Problems/08-Circuits/008-LRC-Circuit-2/S",
+    "raw_key": "eq:6",
+    "mouth_key": "eq:6",
+    "local_target_count": 1
+  },
+  {
+    "macro": "eqref",
+    "star": false,
+    "arguments": [
+      "eq:9"
+    ],
+    "line": 43,
+    "path": "Problems/08-Circuits/008-LRC-Circuit-2/LRC-Circuit-2-Solution.tex",
+    "book": "main",
+    "scope": "Problems/08-Circuits/008-LRC-Circuit-2/S",
+    "raw_key": "eq:9",
+    "mouth_key": "eq:9",
+    "local_target_count": 1
+  },
+  {
+    "macro": "ref",
+    "star": false,
+    "arguments": [
+      "fred"
+    ],
+    "line": 9,
+    "path": "Problems/10-Differential-Equations/007-Input-Output/Input-Output.tex",
+    "book": "main",
+    "scope": "Problems/10-Differential-Equations/007-Input-Output/P",
+    "raw_key": "fred",
+    "mouth_key": "fred",
+    "local_target_count": 1
+  },
+  {
+    "macro": "ref",
+    "star": false,
+    "arguments": [
+      "eqn_inertia"
+    ],
+    "line": 21,
+    "path": "Problems/10-Differential-Equations/012-homogenous/homogenous-solution.tex",
+    "book": "main",
+    "scope": "Problems/10-Differential-Equations/012-homogenous/S",
+    "raw_key": "eqn_inertia",
+    "mouth_key": "eqn_inertia",
+    "local_target_count": 1
+  },
+  {
+    "macro": "ref",
+    "star": false,
+    "arguments": [
+      "eqn_damper"
+    ],
+    "line": 21,
+    "path": "Problems/10-Differential-Equations/012-homogenous/homogenous-solution.tex",
+    "book": "main",
+    "scope": "Problems/10-Differential-Equations/012-homogenous/S",
+    "raw_key": "eqn_damper",
+    "mouth_key": "eqn_damper",
+    "local_target_count": 1
+  },
+  {
+    "macro": "ref",
+    "star": false,
+    "arguments": [
+      "eqn_sys"
+    ],
+    "line": 38,
+    "path": "Problems/10-Differential-Equations/012-homogenous/homogenous-solution.tex",
+    "book": "main",
+    "scope": "Problems/10-Differential-Equations/012-homogenous/S",
+    "raw_key": "eqn_sys",
+    "mouth_key": "eqn_sys",
+    "local_target_count": 1
+  },
+  {
+    "macro": "ref",
+    "star": false,
+    "arguments": [
+      "eqn_sys"
+    ],
+    "line": 75,
+    "path": "Problems/10-Differential-Equations/012-homogenous/homogenous-solution.tex",
+    "book": "main",
+    "scope": "Problems/10-Differential-Equations/012-homogenous/S",
+    "raw_key": "eqn_sys",
+    "mouth_key": "eqn_sys",
+    "local_target_count": 1
+  },
+  {
+    "macro": "ref",
+    "star": false,
+    "arguments": [
+      "eqn_sys"
+    ],
+    "line": 95,
+    "path": "Problems/10-Differential-Equations/012-homogenous/homogenous-solution.tex",
+    "book": "main",
+    "scope": "Problems/10-Differential-Equations/012-homogenous/S",
+    "raw_key": "eqn_sys",
+    "mouth_key": "eqn_sys",
+    "local_target_count": 1
+  },
+  {
+    "macro": "eqref",
+    "star": false,
+    "arguments": [
+      "eq:first"
+    ],
+    "line": 25,
+    "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/007-signal-in-time-and-frequency-domain/signal-in-time-and-frequency-domain-solution.tex",
+    "book": "main",
+    "scope": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/007-signal-in-time-and-frequency-domain/S",
+    "raw_key": "eq:first",
+    "mouth_key": "eq:first",
+    "local_target_count": 1
+  },
+  {
+    "macro": "eqref",
+    "star": false,
+    "arguments": [
+      "eq:motion1"
+    ],
+    "line": 19,
+    "path": "Problems/14-Motors-and-Transformers/003-Stage-Leadscrew/Stage-Leadscrew-Solution.tex",
+    "book": "main",
+    "scope": "Problems/14-Motors-and-Transformers/003-Stage-Leadscrew/S",
+    "raw_key": "eq:motion1",
+    "mouth_key": "eq:motion1",
+    "local_target_count": 1
+  },
+  {
+    "macro": "eqref",
+    "star": false,
+    "arguments": [
+      "eq:motion2"
+    ],
+    "line": 19,
+    "path": "Problems/14-Motors-and-Transformers/003-Stage-Leadscrew/Stage-Leadscrew-Solution.tex",
+    "book": "main",
+    "scope": "Problems/14-Motors-and-Transformers/003-Stage-Leadscrew/S",
+    "raw_key": "eq:motion2",
+    "mouth_key": "eq:motion2",
+    "local_target_count": 1
+  },
+  {
+    "macro": "eqref",
+    "star": false,
+    "arguments": [
+      "eq:xtheta"
+    ],
+    "line": 24,
+    "path": "Problems/14-Motors-and-Transformers/003-Stage-Leadscrew/Stage-Leadscrew-Solution.tex",
+    "book": "main",
+    "scope": "Problems/14-Motors-and-Transformers/003-Stage-Leadscrew/S",
+    "raw_key": "eq:xtheta",
+    "mouth_key": "eq:xtheta",
+    "local_target_count": 1
+  },
+  {
+    "macro": "eqref",
+    "star": false,
+    "arguments": [
+      "eq:lap2"
+    ],
+    "line": 24,
+    "path": "Problems/14-Motors-and-Transformers/003-Stage-Leadscrew/Stage-Leadscrew-Solution.tex",
+    "book": "main",
+    "scope": "Problems/14-Motors-and-Transformers/003-Stage-Leadscrew/S",
+    "raw_key": "eq:lap2",
+    "mouth_key": "eq:lap2",
+    "local_target_count": 1
+  },
+  {
+    "macro": "eqref",
+    "star": false,
+    "arguments": [
+      "wacky"
+    ],
+    "line": 28,
+    "path": "Problems/15-MATLAB-and-Simulink/004-Wackygraph/Wackygraph-solution.tex",
+    "book": "main",
+    "scope": "Problems/15-MATLAB-and-Simulink/004-Wackygraph/S",
+    "raw_key": "wacky",
+    "mouth_key": "wacky",
+    "local_target_count": 1
+  }
+]

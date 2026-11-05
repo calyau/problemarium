@@ -1,0 +1,39 @@
+{
+  "status": "PASS exact46copy/preservation; final closure records still required",
+  "pin": "692659383ed977a87129d379873342c839b4c1fe",
+  "generated_from": "54596d103cfd380f2ce935ea4d71162b567d2ef6",
+  "saved_products": 6,
+  "canonical_nested_copies": 40,
+  "new_paths": 42,
+  "exact_changed_paths": 46,
+  "exact_cumulative_allowed_paths": 59,
+  "functional_paths_identical_to_executed545": 13,
+  "unchanged545existing_paths": 1871,
+  "unchanged6ea_paths_outside_allowlist": 1858,
+  "source_payloads": 1917,
+  "original_m_paths_unchanged": 100,
+  "current_m_paths": 140,
+  "unique_m_contents": 54,
+  "all365selected_tex_match363unchanged_plus2URLonly": true,
+  "all439assets_unchanged": true,
+  "heldP2_12spans_unchanged": true,
+  "original_historical_flat_copies_and393page_snapshot_unchanged": true,
+  "nine_maintenance_payloads_identical_to_accepted802": true,
+  "runtime_harness_identical_to_accepted6ea": true,
+  "protected_refs": {
+    "main": "24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0",
+    "origin/main": "24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0",
+    "1.0.0^{}": "24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0"
+  },
+  "commit_attribution": {
+    "author_name": "David Trumper",
+    "author_email": "trumper@mit.edu",
+    "committer_name": "Duncan McGreggor",
+    "committer_email": "oubiwann@gmail.com",
+    "parent": "54596d103cfd380f2ce935ea4d71162b567d2ef6"
+  },
+  "root_supporting_binding_matches_own46": true,
+  "owner_supporting_binding_matches_own46": true,
+  "root_binding_sha256": "5bacf93a57c9039f413b90f60c1bb8fac251260f9e2c7d87b5fe4bb39ff2cd26",
+  "final_verdict": "PENDING required final doer/owning closing and retrospective reads"
+}

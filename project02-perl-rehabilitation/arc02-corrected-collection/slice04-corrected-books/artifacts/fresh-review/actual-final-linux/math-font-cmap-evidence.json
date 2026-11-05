@@ -1,0 +1,610 @@
+[
+  {
+    "platform": "mac",
+    "page": 33,
+    "font": "/F46",
+    "base_font": "/XSPOXZ+CMBX12",
+    "embedded_font_sha256": "02ca235a2618e053ba90ca9e674dcd08942fc39979e30be40953c0be4a2d3f35",
+    "to_unicode": null
+  },
+  {
+    "platform": "mac",
+    "page": 33,
+    "font": "/F25",
+    "base_font": "/WAGEZJ+CMR10",
+    "embedded_font_sha256": "491ede63ecbd029e41633a0ac421d05caad41818b9bcf643f338a0ef276fee94",
+    "to_unicode": null
+  },
+  {
+    "platform": "mac",
+    "page": 33,
+    "font": "/F48",
+    "base_font": "/KDVWTJ+CMMI10",
+    "embedded_font_sha256": "fe6c9612d29b40da80779ed0096e7e70713a9759af3cec822a6518dc9cc33931",
+    "to_unicode": null
+  },
+  {
+    "platform": "mac",
+    "page": 33,
+    "font": "/F28",
+    "base_font": "/XBZRNM+CMR8",
+    "embedded_font_sha256": "190c64ea73d3dc8371302714a42dfd3ecddfad5070bd13c3e78f4ee8b0b2298c",
+    "to_unicode": null
+  },
+  {
+    "platform": "mac",
+    "page": 33,
+    "font": "/F31",
+    "base_font": "/ZJONGS+CMMI8",
+    "embedded_font_sha256": "a2d3c851b155cd12ae0e1a8527a2c11a35e5ba63515e35003c7cc7c2dc3e5b45",
+    "to_unicode": null
+  },
+  {
+    "platform": "mac",
+    "page": 33,
+    "font": "/F49",
+    "base_font": "/URDLQH+CMSY10",
+    "embedded_font_sha256": "6c5011b84bf3cc3784de7f37dd4eb381d6e18df7f6a4ba7482f46acde3995b1e",
+    "to_unicode": null
+  },
+  {
+    "platform": "mac",
+    "page": 33,
+    "font": "/F58",
+    "base_font": "/YQGZQN+CMTI10",
+    "embedded_font_sha256": "56e092c7327a5bbda51a03f9b2e8694d77a38399c1a8f89dae04f3806ff92780",
+    "to_unicode": null
+  },
+  {
+    "platform": "mac",
+    "page": 46,
+    "font": "/F46",
+    "base_font": "/XSPOXZ+CMBX12",
+    "embedded_font_sha256": "02ca235a2618e053ba90ca9e674dcd08942fc39979e30be40953c0be4a2d3f35",
+    "to_unicode": null
+  },
+  {
+    "platform": "mac",
+    "page": 46,
+    "font": "/F25",
+    "base_font": "/WAGEZJ+CMR10",
+    "embedded_font_sha256": "491ede63ecbd029e41633a0ac421d05caad41818b9bcf643f338a0ef276fee94",
+    "to_unicode": null
+  },
+  {
+    "platform": "mac",
+    "page": 46,
+    "font": "/F48",
+    "base_font": "/KDVWTJ+CMMI10",
+    "embedded_font_sha256": "fe6c9612d29b40da80779ed0096e7e70713a9759af3cec822a6518dc9cc33931",
+    "to_unicode": null
+  },
+  {
+    "platform": "mac",
+    "page": 46,
+    "font": "/F31",
+    "base_font": "/ZJONGS+CMMI8",
+    "embedded_font_sha256": "a2d3c851b155cd12ae0e1a8527a2c11a35e5ba63515e35003c7cc7c2dc3e5b45",
+    "to_unicode": null
+  },
+  {
+    "platform": "mac",
+    "page": 89,
+    "font": "/F46",
+    "base_font": "/XSPOXZ+CMBX12",
+    "embedded_font_sha256": "02ca235a2618e053ba90ca9e674dcd08942fc39979e30be40953c0be4a2d3f35",
+    "to_unicode": null
+  },
+  {
+    "platform": "mac",
+    "page": 89,
+    "font": "/F25",
+    "base_font": "/WAGEZJ+CMR10",
+    "embedded_font_sha256": "491ede63ecbd029e41633a0ac421d05caad41818b9bcf643f338a0ef276fee94",
+    "to_unicode": null
+  },
+  {
+    "platform": "mac",
+    "page": 89,
+    "font": "/F48",
+    "base_font": "/KDVWTJ+CMMI10",
+    "embedded_font_sha256": "fe6c9612d29b40da80779ed0096e7e70713a9759af3cec822a6518dc9cc33931",
+    "to_unicode": null
+  },
+  {
+    "platform": "mac",
+    "page": 89,
+    "font": "/F34",
+    "base_font": "/FSLYUN+CMSY8",
+    "embedded_font_sha256": "8185a42720ef6fd209ca1bfafdd4d83cdd020733935c703aebda410edd211fbb",
+    "to_unicode": null
+  },
+  {
+    "platform": "mac",
+    "page": 89,
+    "font": "/F31",
+    "base_font": "/ZJONGS+CMMI8",
+    "embedded_font_sha256": "a2d3c851b155cd12ae0e1a8527a2c11a35e5ba63515e35003c7cc7c2dc3e5b45",
+    "to_unicode": null
+  },
+  {
+    "platform": "mac",
+    "page": 89,
+    "font": "/F28",
+    "base_font": "/XBZRNM+CMR8",
+    "embedded_font_sha256": "190c64ea73d3dc8371302714a42dfd3ecddfad5070bd13c3e78f4ee8b0b2298c",
+    "to_unicode": null
+  },
+  {
+    "platform": "mac",
+    "page": 200,
+    "font": "/F46",
+    "base_font": "/XSPOXZ+CMBX12",
+    "embedded_font_sha256": "02ca235a2618e053ba90ca9e674dcd08942fc39979e30be40953c0be4a2d3f35",
+    "to_unicode": null
+  },
+  {
+    "platform": "mac",
+    "page": 200,
+    "font": "/F25",
+    "base_font": "/WAGEZJ+CMR10",
+    "embedded_font_sha256": "491ede63ecbd029e41633a0ac421d05caad41818b9bcf643f338a0ef276fee94",
+    "to_unicode": null
+  },
+  {
+    "platform": "mac",
+    "page": 200,
+    "font": "/F48",
+    "base_font": "/KDVWTJ+CMMI10",
+    "embedded_font_sha256": "fe6c9612d29b40da80779ed0096e7e70713a9759af3cec822a6518dc9cc33931",
+    "to_unicode": null
+  },
+  {
+    "platform": "mac",
+    "page": 200,
+    "font": "/F49",
+    "base_font": "/URDLQH+CMSY10",
+    "embedded_font_sha256": "6c5011b84bf3cc3784de7f37dd4eb381d6e18df7f6a4ba7482f46acde3995b1e",
+    "to_unicode": null
+  },
+  {
+    "platform": "mac",
+    "page": 200,
+    "font": "/F28",
+    "base_font": "/XBZRNM+CMR8",
+    "embedded_font_sha256": "190c64ea73d3dc8371302714a42dfd3ecddfad5070bd13c3e78f4ee8b0b2298c",
+    "to_unicode": null
+  },
+  {
+    "platform": "mac",
+    "page": 405,
+    "font": "/F25",
+    "base_font": "/WAGEZJ+CMR10",
+    "embedded_font_sha256": "491ede63ecbd029e41633a0ac421d05caad41818b9bcf643f338a0ef276fee94",
+    "to_unicode": null
+  },
+  {
+    "platform": "mac",
+    "page": 405,
+    "font": "/F48",
+    "base_font": "/KDVWTJ+CMMI10",
+    "embedded_font_sha256": "fe6c9612d29b40da80779ed0096e7e70713a9759af3cec822a6518dc9cc33931",
+    "to_unicode": null
+  },
+  {
+    "platform": "mac",
+    "page": 405,
+    "font": "/F49",
+    "base_font": "/URDLQH+CMSY10",
+    "embedded_font_sha256": "6c5011b84bf3cc3784de7f37dd4eb381d6e18df7f6a4ba7482f46acde3995b1e",
+    "to_unicode": null
+  },
+  {
+    "platform": "mac",
+    "page": 405,
+    "font": "/F50",
+    "base_font": "/HRUJHP+CMEX10",
+    "embedded_font_sha256": "424c7f91f3851d3dc36c78cb3aaba9884446fa5ac0c375b6b20b417fcd01c99a",
+    "to_unicode": null
+  },
+  {
+    "platform": "mac",
+    "page": 405,
+    "font": "/F31",
+    "base_font": "/ZJONGS+CMMI8",
+    "embedded_font_sha256": "a2d3c851b155cd12ae0e1a8527a2c11a35e5ba63515e35003c7cc7c2dc3e5b45",
+    "to_unicode": null
+  },
+  {
+    "platform": "mac",
+    "page": 405,
+    "font": "/F29",
+    "base_font": "/ZRXFPU+CMR6",
+    "embedded_font_sha256": "f61429f1ac00d5ba86753c96bdffda1f4cb0272c4fc04cfe29a3a31124921e1b",
+    "to_unicode": null
+  },
+  {
+    "platform": "mac",
+    "page": 405,
+    "font": "/F28",
+    "base_font": "/XBZRNM+CMR8",
+    "embedded_font_sha256": "190c64ea73d3dc8371302714a42dfd3ecddfad5070bd13c3e78f4ee8b0b2298c",
+    "to_unicode": null
+  },
+  {
+    "platform": "mac",
+    "page": 405,
+    "font": "/F51",
+    "base_font": "/GMBUNT+MSAM10",
+    "embedded_font_sha256": "b4e4420fccc13aa55400276c30069e021a95383c27bba855a135f9e80f8559fa",
+    "to_unicode": null
+  },
+  {
+    "platform": "mac",
+    "page": 405,
+    "font": "/F34",
+    "base_font": "/FSLYUN+CMSY8",
+    "embedded_font_sha256": "8185a42720ef6fd209ca1bfafdd4d83cdd020733935c703aebda410edd211fbb",
+    "to_unicode": null
+  },
+  {
+    "platform": "mac",
+    "page": 655,
+    "font": "/F25",
+    "base_font": "/WAGEZJ+CMR10",
+    "embedded_font_sha256": "491ede63ecbd029e41633a0ac421d05caad41818b9bcf643f338a0ef276fee94",
+    "to_unicode": null
+  },
+  {
+    "platform": "mac",
+    "page": 655,
+    "font": "/F48",
+    "base_font": "/KDVWTJ+CMMI10",
+    "embedded_font_sha256": "fe6c9612d29b40da80779ed0096e7e70713a9759af3cec822a6518dc9cc33931",
+    "to_unicode": null
+  },
+  {
+    "platform": "mac",
+    "page": 655,
+    "font": "/F31",
+    "base_font": "/ZJONGS+CMMI8",
+    "embedded_font_sha256": "a2d3c851b155cd12ae0e1a8527a2c11a35e5ba63515e35003c7cc7c2dc3e5b45",
+    "to_unicode": null
+  },
+  {
+    "platform": "mac",
+    "page": 655,
+    "font": "/F49",
+    "base_font": "/URDLQH+CMSY10",
+    "embedded_font_sha256": "6c5011b84bf3cc3784de7f37dd4eb381d6e18df7f6a4ba7482f46acde3995b1e",
+    "to_unicode": null
+  },
+  {
+    "platform": "mac",
+    "page": 655,
+    "font": "/F28",
+    "base_font": "/XBZRNM+CMR8",
+    "embedded_font_sha256": "190c64ea73d3dc8371302714a42dfd3ecddfad5070bd13c3e78f4ee8b0b2298c",
+    "to_unicode": null
+  },
+  {
+    "platform": "mac",
+    "page": 655,
+    "font": "/F34",
+    "base_font": "/FSLYUN+CMSY8",
+    "embedded_font_sha256": "8185a42720ef6fd209ca1bfafdd4d83cdd020733935c703aebda410edd211fbb",
+    "to_unicode": null
+  },
+  {
+    "platform": "mac",
+    "page": 655,
+    "font": "/F50",
+    "base_font": "/HRUJHP+CMEX10",
+    "embedded_font_sha256": "424c7f91f3851d3dc36c78cb3aaba9884446fa5ac0c375b6b20b417fcd01c99a",
+    "to_unicode": null
+  },
+  {
+    "platform": "linux",
+    "page": 33,
+    "font": "/F58",
+    "base_font": "/XSPOXZ+CMBX12",
+    "embedded_font_sha256": "02ca235a2618e053ba90ca9e674dcd08942fc39979e30be40953c0be4a2d3f35",
+    "to_unicode": "%!PS-Adobe-3.0 Resource-CMap\n%%DocumentNeededResources: ProcSet (CIDInit)\n%%IncludeResource: ProcSet (CIDInit)\n%%BeginResource: CMap (TeX-cmbx12-builtin-0)\n%%Title: (TeX-cmbx12-builtin-0 TeX cmbx12-builtin 0)\n%%Version: 1.000\n%%EndComments\n/CIDInit /ProcSet findresource begin\n12 dict begin\nbegincmap\n/CIDSystemInfo\n<< /Registry (TeX)\n/Ordering (cmbx12-builtin)\n/Supplement 0\n>> def\n/CMapName /TeX-cmbx12-builtin-0 def\n/CMapType 2 def\n1 begincodespacerange\n<00> <FF>\nendcodespacerange\n7 beginbfrange\n<07> <08> <03A5>\n<23> <26> <0023>\n<28> <3B> <0028>\n<3F> <5B> <003F>\n<61> <7A> <0061>\n<7B> <7C> <2013>\n<A8> <A9> <03A5>\nendbfrange\n78 beginbfchar\n<00> <0393>\n<01> <2206>\n<02> <0398>\n<03> <039B>\n<04> <039E>\n<05> <03A0>\n<06> <03A3>\n<09> <03A8>\n<0A> <2126>\n<0B> <00660066>\n<0C> <00660069>\n<0D> <0066006C>\n<0E> <006600660069>\n<0F> <00660066006C>\n<10> <0131>\n<11> <0237>\n<12> <0060>\n<13> <00B4>\n<14> <02C7>\n<15> <02D8>\n<16> <00AF>\n<17> <02DA>\n<18> <00B8>\n<19> <00DF>\n<1A> <00E6>\n<1B> <0153>\n<1C> <00F8>\n<1D> <00C6>\n<1E> <0152>\n<1F> <00D8>\n<21> <0021>\n<22> <201D>\n<27> <2019>\n<3C> <00A1>\n<3D> <003D>\n<3E> <00BF>\n<5C> <201C>\n<5D> <005D>\n<5E> <02C6>\n<5F> <02D9>\n<60> <2018>\n<7D> <02DD>\n<7E> <02DC>\n<7F> <00A8>\n<A0> <0020>\n<A1> <0393>\n<A2> <2206>\n<A3> <0398>\n<A4> <039B>\n<A5> <039E>\n<A6> <03A0>\n<A7> <03A3>\n<AA> <03A8>\n<AB> <00AD>\n<AC> <00A0>\n<AD> <2126>\n<AE> <00660066>\n<AF> <00660069>\n<B0> <0066006C>\n<B1> <006600660069>\n<B2> <00660066006C>\n<B3> <0131>\n<B4> <0237>\n<B5> <0060>\n<B6> <00B4>\n<B7> <02C7>\n<B8> <02D8>\n<B9> <00AF>\n<BA> <02DA>\n<BB> <00B8>\n<BC> <00DF>\n<BD> <00E6>\n<BE> <0153>\n<BF> <00F8>\n<C0> <00C6>\n<C1> <0152>\n<C2> <00D8>\n<C4> <00A8>\nendbfchar\nendcmap\nCMapName currentdict /CMap defineresource pop\nend\nend\n%%EndResource\n%%EOF\n"
+  },
+  {
+    "platform": "linux",
+    "page": 33,
+    "font": "/F37",
+    "base_font": "/WAGEZJ+CMR10",
+    "embedded_font_sha256": "491ede63ecbd029e41633a0ac421d05caad41818b9bcf643f338a0ef276fee94",
+    "to_unicode": "%!PS-Adobe-3.0 Resource-CMap\n%%DocumentNeededResources: ProcSet (CIDInit)\n%%IncludeResource: ProcSet (CIDInit)\n%%BeginResource: CMap (TeX-cmr10-builtin-0)\n%%Title: (TeX-cmr10-builtin-0 TeX cmr10-builtin 0)\n%%Version: 1.000\n%%EndComments\n/CIDInit /ProcSet findresource begin\n12 dict begin\nbegincmap\n/CIDSystemInfo\n<< /Registry (TeX)\n/Ordering (cmr10-builtin)\n/Supplement 0\n>> def\n/CMapName /TeX-cmr10-builtin-0 def\n/CMapType 2 def\n1 begincodespacerange\n<00> <FF>\nendcodespacerange\n7 beginbfrange\n<07> <08> <03A5>\n<23> <26> <0023>\n<28> <3B> <0028>\n<3F> <5B> <003F>\n<61> <7A> <0061>\n<7B> <7C> <2013>\n<A8> <A9> <03A5>\nendbfrange\n78 beginbfchar\n<00> <0393>\n<01> <2206>\n<02> <0398>\n<03> <039B>\n<04> <039E>\n<05> <03A0>\n<06> <03A3>\n<09> <03A8>\n<0A> <2126>\n<0B> <00660066>\n<0C> <00660069>\n<0D> <0066006C>\n<0E> <006600660069>\n<0F> <00660066006C>\n<10> <0131>\n<11> <0237>\n<12> <0060>\n<13> <00B4>\n<14> <02C7>\n<15> <02D8>\n<16> <00AF>\n<17> <02DA>\n<18> <00B8>\n<19> <00DF>\n<1A> <00E6>\n<1B> <0153>\n<1C> <00F8>\n<1D> <00C6>\n<1E> <0152>\n<1F> <00D8>\n<21> <0021>\n<22> <201D>\n<27> <2019>\n<3C> <00A1>\n<3D> <003D>\n<3E> <00BF>\n<5C> <201C>\n<5D> <005D>\n<5E> <02C6>\n<5F> <02D9>\n<60> <2018>\n<7D> <02DD>\n<7E> <02DC>\n<7F> <00A8>\n<A0> <0020>\n<A1> <0393>\n<A2> <2206>\n<A3> <0398>\n<A4> <039B>\n<A5> <039E>\n<A6> <03A0>\n<A7> <03A3>\n<AA> <03A8>\n<AB> <00AD>\n<AC> <00A0>\n<AD> <2126>\n<AE> <00660066>\n<AF> <00660069>\n<B0> <0066006C>\n<B1> <006600660069>\n<B2> <00660066006C>\n<B3> <0131>\n<B4> <0237>\n<B5> <0060>\n<B6> <00B4>\n<B7> <02C7>\n<B8> <02D8>\n<B9> <00AF>\n<BA> <02DA>\n<BB> <00B8>\n<BC> <00DF>\n<BD> <00E6>\n<BE> <0153>\n<BF> <00F8>\n<C0> <00C6>\n<C1> <0152>\n<C2> <00D8>\n<C4> <00A8>\nendbfchar\nendcmap\nCMapName currentdict /CMap defineresource pop\nend\nend\n%%EndResource\n%%EOF\n"
+  },
+  {
+    "platform": "linux",
+    "page": 33,
+    "font": "/F60",
+    "base_font": "/KDVWTJ+CMMI10",
+    "embedded_font_sha256": "fe6c9612d29b40da80779ed0096e7e70713a9759af3cec822a6518dc9cc33931",
+    "to_unicode": "%!PS-Adobe-3.0 Resource-CMap\n%%DocumentNeededResources: ProcSet (CIDInit)\n%%IncludeResource: ProcSet (CIDInit)\n%%BeginResource: CMap (TeX-cmmi10-builtin-0)\n%%Title: (TeX-cmmi10-builtin-0 TeX cmmi10-builtin 0)\n%%Version: 1.000\n%%EndComments\n/CIDInit /ProcSet findresource begin\n12 dict begin\nbegincmap\n/CIDSystemInfo\n<< /Registry (TeX)\n/Ordering (cmmi10-builtin)\n/Supplement 0\n>> def\n/CMapName /TeX-cmmi10-builtin-0 def\n/CMapType 2 def\n1 begincodespacerange\n<00> <FF>\nendcodespacerange\n20 beginbfrange\n<07> <08> <03A5>\n<0B> <0E> <03B1>\n<10> <15> <03B6>\n<17> <18> <03BD>\n<19> <1A> <03C0>\n<1B> <1D> <03C3>\n<1F> <21> <03C7>\n<28> <29> <21BC>\n<2A> <2B> <21C0>\n<30> <39> <0030>\n<41> <5A> <0041>\n<5B> <5D> <266D>\n<61> <7A> <0061>\n<A8> <A9> <03A5>\n<AE> <B1> <03B1>\n<B3> <B8> <03B6>\n<BA> <BB> <03BD>\n<BC> <BD> <03C0>\n<BE> <C0> <03C3>\n<C2> <C3> <03C7>\nendbfrange\n48 beginbfchar\n<00> <0393>\n<01> <2206>\n<02> <0398>\n<03> <039B>\n<04> <039E>\n<05> <03A0>\n<06> <03A3>\n<09> <03A8>\n<0A> <2126>\n<0F> <03F5>\n<16> <00B5>\n<1E> <03D5>\n<22> <03B5>\n<23> <03D1>\n<24> <03D6>\n<25> <03F1>\n<26> <03C2>\n<27> <03C6>\n<2E> <25B7>\n<2F> <25C1>\n<3A> <002E>\n<3B> <002C>\n<3C> <003C>\n<3D> <002F>\n<3E> <003E>\n<3F> <22C6>\n<40> <2202>\n<5E> <2323>\n<5F> <2322>\n<60> <2113>\n<7B> <0131>\n<7C> <0237>\n<7D> <2118>\n<7E> <20D7>\n<80> <03C8>\n<A0> <0020>\n<A1> <0393>\n<A2> <2206>\n<A3> <0398>\n<A4> <039B>\n<A5> <039E>\n<A6> <03A0>\n<A7> <03A3>\n<AA> <03A8>\n<AD> <2126>\n<B2> <03F5>\n<B9> <00B5>\n<C1> <03D5>\nendbfchar\nendcmap\nCMapName currentdict /CMap defineresource pop\nend\nend\n%%EndResource\n%%EOF\n"
+  },
+  {
+    "platform": "linux",
+    "page": 33,
+    "font": "/F40",
+    "base_font": "/XBZRNM+CMR8",
+    "embedded_font_sha256": "190c64ea73d3dc8371302714a42dfd3ecddfad5070bd13c3e78f4ee8b0b2298c",
+    "to_unicode": "%!PS-Adobe-3.0 Resource-CMap\n%%DocumentNeededResources: ProcSet (CIDInit)\n%%IncludeResource: ProcSet (CIDInit)\n%%BeginResource: CMap (TeX-cmr8-builtin-0)\n%%Title: (TeX-cmr8-builtin-0 TeX cmr8-builtin 0)\n%%Version: 1.000\n%%EndComments\n/CIDInit /ProcSet findresource begin\n12 dict begin\nbegincmap\n/CIDSystemInfo\n<< /Registry (TeX)\n/Ordering (cmr8-builtin)\n/Supplement 0\n>> def\n/CMapName /TeX-cmr8-builtin-0 def\n/CMapType 2 def\n1 begincodespacerange\n<00> <FF>\nendcodespacerange\n7 beginbfrange\n<07> <08> <03A5>\n<23> <26> <0023>\n<28> <3B> <0028>\n<3F> <5B> <003F>\n<61> <7A> <0061>\n<7B> <7C> <2013>\n<A8> <A9> <03A5>\nendbfrange\n78 beginbfchar\n<00> <0393>\n<01> <2206>\n<02> <0398>\n<03> <039B>\n<04> <039E>\n<05> <03A0>\n<06> <03A3>\n<09> <03A8>\n<0A> <2126>\n<0B> <00660066>\n<0C> <00660069>\n<0D> <0066006C>\n<0E> <006600660069>\n<0F> <00660066006C>\n<10> <0131>\n<11> <0237>\n<12> <0060>\n<13> <00B4>\n<14> <02C7>\n<15> <02D8>\n<16> <00AF>\n<17> <02DA>\n<18> <00B8>\n<19> <00DF>\n<1A> <00E6>\n<1B> <0153>\n<1C> <00F8>\n<1D> <00C6>\n<1E> <0152>\n<1F> <00D8>\n<21> <0021>\n<22> <201D>\n<27> <2019>\n<3C> <00A1>\n<3D> <003D>\n<3E> <00BF>\n<5C> <201C>\n<5D> <005D>\n<5E> <02C6>\n<5F> <02D9>\n<60> <2018>\n<7D> <02DD>\n<7E> <02DC>\n<7F> <00A8>\n<A0> <0020>\n<A1> <0393>\n<A2> <2206>\n<A3> <0398>\n<A4> <039B>\n<A5> <039E>\n<A6> <03A0>\n<A7> <03A3>\n<AA> <03A8>\n<AB> <00AD>\n<AC> <00A0>\n<AD> <2126>\n<AE> <00660066>\n<AF> <00660069>\n<B0> <0066006C>\n<B1> <006600660069>\n<B2> <00660066006C>\n<B3> <0131>\n<B4> <0237>\n<B5> <0060>\n<B6> <00B4>\n<B7> <02C7>\n<B8> <02D8>\n<B9> <00AF>\n<BA> <02DA>\n<BB> <00B8>\n<BC> <00DF>\n<BD> <00E6>\n<BE> <0153>\n<BF> <00F8>\n<C0> <00C6>\n<C1> <0152>\n<C2> <00D8>\n<C4> <00A8>\nendbfchar\nendcmap\nCMapName currentdict /CMap defineresource pop\nend\nend\n%%EndResource\n%%EOF\n"
+  },
+  {
+    "platform": "linux",
+    "page": 33,
+    "font": "/F43",
+    "base_font": "/ZJONGS+CMMI8",
+    "embedded_font_sha256": "a2d3c851b155cd12ae0e1a8527a2c11a35e5ba63515e35003c7cc7c2dc3e5b45",
+    "to_unicode": "%!PS-Adobe-3.0 Resource-CMap\n%%DocumentNeededResources: ProcSet (CIDInit)\n%%IncludeResource: ProcSet (CIDInit)\n%%BeginResource: CMap (TeX-cmmi8-builtin-0)\n%%Title: (TeX-cmmi8-builtin-0 TeX cmmi8-builtin 0)\n%%Version: 1.000\n%%EndComments\n/CIDInit /ProcSet findresource begin\n12 dict begin\nbegincmap\n/CIDSystemInfo\n<< /Registry (TeX)\n/Ordering (cmmi8-builtin)\n/Supplement 0\n>> def\n/CMapName /TeX-cmmi8-builtin-0 def\n/CMapType 2 def\n1 begincodespacerange\n<00> <FF>\nendcodespacerange\n20 beginbfrange\n<07> <08> <03A5>\n<0B> <0E> <03B1>\n<10> <15> <03B6>\n<17> <18> <03BD>\n<19> <1A> <03C0>\n<1B> <1D> <03C3>\n<1F> <21> <03C7>\n<28> <29> <21BC>\n<2A> <2B> <21C0>\n<30> <39> <0030>\n<41> <5A> <0041>\n<5B> <5D> <266D>\n<61> <7A> <0061>\n<A8> <A9> <03A5>\n<AE> <B1> <03B1>\n<B3> <B8> <03B6>\n<BA> <BB> <03BD>\n<BC> <BD> <03C0>\n<BE> <C0> <03C3>\n<C2> <C3> <03C7>\nendbfrange\n48 beginbfchar\n<00> <0393>\n<01> <2206>\n<02> <0398>\n<03> <039B>\n<04> <039E>\n<05> <03A0>\n<06> <03A3>\n<09> <03A8>\n<0A> <2126>\n<0F> <03F5>\n<16> <00B5>\n<1E> <03D5>\n<22> <03B5>\n<23> <03D1>\n<24> <03D6>\n<25> <03F1>\n<26> <03C2>\n<27> <03C6>\n<2E> <25B7>\n<2F> <25C1>\n<3A> <002E>\n<3B> <002C>\n<3C> <003C>\n<3D> <002F>\n<3E> <003E>\n<3F> <22C6>\n<40> <2202>\n<5E> <2323>\n<5F> <2322>\n<60> <2113>\n<7B> <0131>\n<7C> <0237>\n<7D> <2118>\n<7E> <20D7>\n<80> <03C8>\n<A0> <0020>\n<A1> <0393>\n<A2> <2206>\n<A3> <0398>\n<A4> <039B>\n<A5> <039E>\n<A6> <03A0>\n<A7> <03A3>\n<AA> <03A8>\n<AD> <2126>\n<B2> <03F5>\n<B9> <00B5>\n<C1> <03D5>\nendbfchar\nendcmap\nCMapName currentdict /CMap defineresource pop\nend\nend\n%%EndResource\n%%EOF\n"
+  },
+  {
+    "platform": "linux",
+    "page": 33,
+    "font": "/F61",
+    "base_font": "/URDLQH+CMSY10",
+    "embedded_font_sha256": "6c5011b84bf3cc3784de7f37dd4eb381d6e18df7f6a4ba7482f46acde3995b1e",
+    "to_unicode": "%!PS-Adobe-3.0 Resource-CMap\n%%DocumentNeededResources: ProcSet (CIDInit)\n%%IncludeResource: ProcSet (CIDInit)\n%%BeginResource: CMap (TeX-cmsy10-builtin-0)\n%%Title: (TeX-cmsy10-builtin-0 TeX cmsy10-builtin 0)\n%%Version: 1.000\n%%EndComments\n/CIDInit /ProcSet findresource begin\n12 dict begin\nbegincmap\n/CIDSystemInfo\n<< /Registry (TeX)\n/Ordering (cmsy10-builtin)\n/Supplement 0\n>> def\n/CMapName /TeX-cmsy10-builtin-0 def\n/CMapType 2 def\n1 begincodespacerange\n<00> <FF>\nendcodespacerange\n27 beginbfrange\n<08> <0C> <2295>\n<12> <13> <2286>\n<14> <15> <2264>\n<16> <17> <2AAF>\n<1A> <1B> <2282>\n<1C> <1D> <226A>\n<1E> <1F> <227A>\n<23> <24> <2193>\n<25> <26> <2197>\n<2B> <2C> <21D3>\n<3E> <3F> <22A4>\n<41> <5A> <0041>\n<5E> <5F> <2227>\n<60> <61> <22A2>\n<62> <63> <230A>\n<64> <65> <2308>\n<68> <69> <27E8>\n<76> <77> <2291>\n<79> <7A> <2020>\n<A9> <AA> <2295>\n<AD> <AF> <2297>\n<B5> <B6> <2286>\n<B7> <B8> <2264>\n<B9> <BA> <2AAF>\n<BD> <BE> <2282>\n<BF> <C0> <226A>\n<C1> <C2> <227A>\nendbfrange\n81 beginbfchar\n<00> <2212>\n<01> <00B7>\n<02> <00D7>\n<03> <2217>\n<04> <00F7>\n<05> <22C4>\n<06> <00B1>\n<07> <2213>\n<0D> <20DD>\n<0E> <25E6>\n<0F> <2022>\n<10> <224D>\n<11> <2261>\n<18> <223C>\n<19> <2248>\n<20> <2190>\n<21> <2192>\n<22> <2191>\n<27> <2243>\n<28> <21D0>\n<29> <21D2>\n<2A> <21D1>\n<2D> <2196>\n<2E> <2199>\n<2F> <221D>\n<30> <2032>\n<31> <221E>\n<32> <2208>\n<33> <220B>\n<34> <25B3>\n<35> <25BD>\n<36> <0338>\n<38> <2200>\n<39> <2203>\n<3A> <00AC>\n<3B> <2205>\n<3C> <211C>\n<3D> <2111>\n<40> <2135>\n<5B> <222A>\n<5C> <2229>\n<5D> <228E>\n<66> <007B>\n<67> <007D>\n<6A> <007C>\n<6B> <2225>\n<6C> <2195>\n<6D> <21D5>\n<6E> <005C>\n<6F> <2240>\n<70> <221A>\n<71> <2A3F>\n<72> <2207>\n<73> <222B>\n<74> <2294>\n<75> <2293>\n<78> <00A7>\n<7B> <00B6>\n<7C> <2663>\n<7D> <2662>\n<7E> <2661>\n<7F> <2660>\n<80> <2190>\n<A0> <0020>\n<A1> <2212>\n<A2> <00B7>\n<A3> <00D7>\n<A4> <2217>\n<A5> <00F7>\n<A6> <22C4>\n<A7> <00B1>\n<A8> <2213>\n<B0> <20DD>\n<B1> <25E6>\n<B2> <2022>\n<B3> <224D>\n<B4> <2261>\n<BB> <223C>\n<BC> <2248>\n<C3> <2190>\n<C4> <2660>\nendbfchar\nendcmap\nCMapName currentdict /CMap defineresource pop\nend\nend\n%%EndResource\n%%EOF\n"
+  },
+  {
+    "platform": "linux",
+    "page": 33,
+    "font": "/F70",
+    "base_font": "/YQGZQN+CMTI10",
+    "embedded_font_sha256": "56e092c7327a5bbda51a03f9b2e8694d77a38399c1a8f89dae04f3806ff92780",
+    "to_unicode": "%!PS-Adobe-3.0 Resource-CMap\n%%DocumentNeededResources: ProcSet (CIDInit)\n%%IncludeResource: ProcSet (CIDInit)\n%%BeginResource: CMap (TeX-cmti10-builtin-0)\n%%Title: (TeX-cmti10-builtin-0 TeX cmti10-builtin 0)\n%%Version: 1.000\n%%EndComments\n/CIDInit /ProcSet findresource begin\n12 dict begin\nbegincmap\n/CIDSystemInfo\n<< /Registry (TeX)\n/Ordering (cmti10-builtin)\n/Supplement 0\n>> def\n/CMapName /TeX-cmti10-builtin-0 def\n/CMapType 2 def\n1 begincodespacerange\n<00> <FF>\nendcodespacerange\n7 beginbfrange\n<07> <08> <03A5>\n<25> <26> <0025>\n<28> <3B> <0028>\n<3F> <5B> <003F>\n<61> <7A> <0061>\n<7B> <7C> <2013>\n<A8> <A9> <03A5>\nendbfrange\n80 beginbfchar\n<00> <0393>\n<01> <2206>\n<02> <0398>\n<03> <039B>\n<04> <039E>\n<05> <03A0>\n<06> <03A3>\n<09> <03A8>\n<0A> <2126>\n<0B> <00660066>\n<0C> <00660069>\n<0D> <0066006C>\n<0E> <006600660069>\n<0F> <00660066006C>\n<10> <0131>\n<11> <0237>\n<12> <0060>\n<13> <00B4>\n<14> <02C7>\n<15> <02D8>\n<16> <00AF>\n<17> <02DA>\n<18> <00B8>\n<19> <00DF>\n<1A> <00E6>\n<1B> <0153>\n<1C> <00F8>\n<1D> <00C6>\n<1E> <0152>\n<1F> <00D8>\n<21> <0021>\n<22> <201D>\n<23> <0023>\n<24> <00A3>\n<27> <2019>\n<3C> <00A1>\n<3D> <003D>\n<3E> <00BF>\n<5C> <201C>\n<5D> <005D>\n<5E> <02C6>\n<5F> <02D9>\n<60> <2018>\n<7D> <02DD>\n<7E> <02DC>\n<7F> <00A8>\n<A0> <0020>\n<A1> <0393>\n<A2> <2206>\n<A3> <0398>\n<A4> <039B>\n<A5> <039E>\n<A6> <03A0>\n<A7> <03A3>\n<AA> <03A8>\n<AB> <00AD>\n<AC> <00A0>\n<AD> <2126>\n<AE> <00660066>\n<AF> <00660069>\n<B0> <0066006C>\n<B1> <006600660069>\n<B2> <00660066006C>\n<B3> <0131>\n<B4> <0237>\n<B5> <0060>\n<B6> <00B4>\n<B7> <02C7>\n<B8> <02D8>\n<B9> <00AF>\n<BA> <02DA>\n<BB> <00B8>\n<BC> <00DF>\n<BD> <00E6>\n<BE> <0153>\n<BF> <00F8>\n<C0> <00C6>\n<C1> <0152>\n<C2> <00D8>\n<C4> <00A8>\nendbfchar\nendcmap\nCMapName currentdict /CMap defineresource pop\nend\nend\n%%EndResource\n%%EOF\n"
+  },
+  {
+    "platform": "linux",
+    "page": 46,
+    "font": "/F58",
+    "base_font": "/XSPOXZ+CMBX12",
+    "embedded_font_sha256": "02ca235a2618e053ba90ca9e674dcd08942fc39979e30be40953c0be4a2d3f35",
+    "to_unicode": "%!PS-Adobe-3.0 Resource-CMap\n%%DocumentNeededResources: ProcSet (CIDInit)\n%%IncludeResource: ProcSet (CIDInit)\n%%BeginResource: CMap (TeX-cmbx12-builtin-0)\n%%Title: (TeX-cmbx12-builtin-0 TeX cmbx12-builtin 0)\n%%Version: 1.000\n%%EndComments\n/CIDInit /ProcSet findresource begin\n12 dict begin\nbegincmap\n/CIDSystemInfo\n<< /Registry (TeX)\n/Ordering (cmbx12-builtin)\n/Supplement 0\n>> def\n/CMapName /TeX-cmbx12-builtin-0 def\n/CMapType 2 def\n1 begincodespacerange\n<00> <FF>\nendcodespacerange\n7 beginbfrange\n<07> <08> <03A5>\n<23> <26> <0023>\n<28> <3B> <0028>\n<3F> <5B> <003F>\n<61> <7A> <0061>\n<7B> <7C> <2013>\n<A8> <A9> <03A5>\nendbfrange\n78 beginbfchar\n<00> <0393>\n<01> <2206>\n<02> <0398>\n<03> <039B>\n<04> <039E>\n<05> <03A0>\n<06> <03A3>\n<09> <03A8>\n<0A> <2126>\n<0B> <00660066>\n<0C> <00660069>\n<0D> <0066006C>\n<0E> <006600660069>\n<0F> <00660066006C>\n<10> <0131>\n<11> <0237>\n<12> <0060>\n<13> <00B4>\n<14> <02C7>\n<15> <02D8>\n<16> <00AF>\n<17> <02DA>\n<18> <00B8>\n<19> <00DF>\n<1A> <00E6>\n<1B> <0153>\n<1C> <00F8>\n<1D> <00C6>\n<1E> <0152>\n<1F> <00D8>\n<21> <0021>\n<22> <201D>\n<27> <2019>\n<3C> <00A1>\n<3D> <003D>\n<3E> <00BF>\n<5C> <201C>\n<5D> <005D>\n<5E> <02C6>\n<5F> <02D9>\n<60> <2018>\n<7D> <02DD>\n<7E> <02DC>\n<7F> <00A8>\n<A0> <0020>\n<A1> <0393>\n<A2> <2206>\n<A3> <0398>\n<A4> <039B>\n<A5> <039E>\n<A6> <03A0>\n<A7> <03A3>\n<AA> <03A8>\n<AB> <00AD>\n<AC> <00A0>\n<AD> <2126>\n<AE> <00660066>\n<AF> <00660069>\n<B0> <0066006C>\n<B1> <006600660069>\n<B2> <00660066006C>\n<B3> <0131>\n<B4> <0237>\n<B5> <0060>\n<B6> <00B4>\n<B7> <02C7>\n<B8> <02D8>\n<B9> <00AF>\n<BA> <02DA>\n<BB> <00B8>\n<BC> <00DF>\n<BD> <00E6>\n<BE> <0153>\n<BF> <00F8>\n<C0> <00C6>\n<C1> <0152>\n<C2> <00D8>\n<C4> <00A8>\nendbfchar\nendcmap\nCMapName currentdict /CMap defineresource pop\nend\nend\n%%EndResource\n%%EOF\n"
+  },
+  {
+    "platform": "linux",
+    "page": 46,
+    "font": "/F37",
+    "base_font": "/WAGEZJ+CMR10",
+    "embedded_font_sha256": "491ede63ecbd029e41633a0ac421d05caad41818b9bcf643f338a0ef276fee94",
+    "to_unicode": "%!PS-Adobe-3.0 Resource-CMap\n%%DocumentNeededResources: ProcSet (CIDInit)\n%%IncludeResource: ProcSet (CIDInit)\n%%BeginResource: CMap (TeX-cmr10-builtin-0)\n%%Title: (TeX-cmr10-builtin-0 TeX cmr10-builtin 0)\n%%Version: 1.000\n%%EndComments\n/CIDInit /ProcSet findresource begin\n12 dict begin\nbegincmap\n/CIDSystemInfo\n<< /Registry (TeX)\n/Ordering (cmr10-builtin)\n/Supplement 0\n>> def\n/CMapName /TeX-cmr10-builtin-0 def\n/CMapType 2 def\n1 begincodespacerange\n<00> <FF>\nendcodespacerange\n7 beginbfrange\n<07> <08> <03A5>\n<23> <26> <0023>\n<28> <3B> <0028>\n<3F> <5B> <003F>\n<61> <7A> <0061>\n<7B> <7C> <2013>\n<A8> <A9> <03A5>\nendbfrange\n78 beginbfchar\n<00> <0393>\n<01> <2206>\n<02> <0398>\n<03> <039B>\n<04> <039E>\n<05> <03A0>\n<06> <03A3>\n<09> <03A8>\n<0A> <2126>\n<0B> <00660066>\n<0C> <00660069>\n<0D> <0066006C>\n<0E> <006600660069>\n<0F> <00660066006C>\n<10> <0131>\n<11> <0237>\n<12> <0060>\n<13> <00B4>\n<14> <02C7>\n<15> <02D8>\n<16> <00AF>\n<17> <02DA>\n<18> <00B8>\n<19> <00DF>\n<1A> <00E6>\n<1B> <0153>\n<1C> <00F8>\n<1D> <00C6>\n<1E> <0152>\n<1F> <00D8>\n<21> <0021>\n<22> <201D>\n<27> <2019>\n<3C> <00A1>\n<3D> <003D>\n<3E> <00BF>\n<5C> <201C>\n<5D> <005D>\n<5E> <02C6>\n<5F> <02D9>\n<60> <2018>\n<7D> <02DD>\n<7E> <02DC>\n<7F> <00A8>\n<A0> <0020>\n<A1> <0393>\n<A2> <2206>\n<A3> <0398>\n<A4> <039B>\n<A5> <039E>\n<A6> <03A0>\n<A7> <03A3>\n<AA> <03A8>\n<AB> <00AD>\n<AC> <00A0>\n<AD> <2126>\n<AE> <00660066>\n<AF> <00660069>\n<B0> <0066006C>\n<B1> <006600660069>\n<B2> <00660066006C>\n<B3> <0131>\n<B4> <0237>\n<B5> <0060>\n<B6> <00B4>\n<B7> <02C7>\n<B8> <02D8>\n<B9> <00AF>\n<BA> <02DA>\n<BB> <00B8>\n<BC> <00DF>\n<BD> <00E6>\n<BE> <0153>\n<BF> <00F8>\n<C0> <00C6>\n<C1> <0152>\n<C2> <00D8>\n<C4> <00A8>\nendbfchar\nendcmap\nCMapName currentdict /CMap defineresource pop\nend\nend\n%%EndResource\n%%EOF\n"
+  },
+  {
+    "platform": "linux",
+    "page": 46,
+    "font": "/F60",
+    "base_font": "/KDVWTJ+CMMI10",
+    "embedded_font_sha256": "fe6c9612d29b40da80779ed0096e7e70713a9759af3cec822a6518dc9cc33931",
+    "to_unicode": "%!PS-Adobe-3.0 Resource-CMap\n%%DocumentNeededResources: ProcSet (CIDInit)\n%%IncludeResource: ProcSet (CIDInit)\n%%BeginResource: CMap (TeX-cmmi10-builtin-0)\n%%Title: (TeX-cmmi10-builtin-0 TeX cmmi10-builtin 0)\n%%Version: 1.000\n%%EndComments\n/CIDInit /ProcSet findresource begin\n12 dict begin\nbegincmap\n/CIDSystemInfo\n<< /Registry (TeX)\n/Ordering (cmmi10-builtin)\n/Supplement 0\n>> def\n/CMapName /TeX-cmmi10-builtin-0 def\n/CMapType 2 def\n1 begincodespacerange\n<00> <FF>\nendcodespacerange\n20 beginbfrange\n<07> <08> <03A5>\n<0B> <0E> <03B1>\n<10> <15> <03B6>\n<17> <18> <03BD>\n<19> <1A> <03C0>\n<1B> <1D> <03C3>\n<1F> <21> <03C7>\n<28> <29> <21BC>\n<2A> <2B> <21C0>\n<30> <39> <0030>\n<41> <5A> <0041>\n<5B> <5D> <266D>\n<61> <7A> <0061>\n<A8> <A9> <03A5>\n<AE> <B1> <03B1>\n<B3> <B8> <03B6>\n<BA> <BB> <03BD>\n<BC> <BD> <03C0>\n<BE> <C0> <03C3>\n<C2> <C3> <03C7>\nendbfrange\n48 beginbfchar\n<00> <0393>\n<01> <2206>\n<02> <0398>\n<03> <039B>\n<04> <039E>\n<05> <03A0>\n<06> <03A3>\n<09> <03A8>\n<0A> <2126>\n<0F> <03F5>\n<16> <00B5>\n<1E> <03D5>\n<22> <03B5>\n<23> <03D1>\n<24> <03D6>\n<25> <03F1>\n<26> <03C2>\n<27> <03C6>\n<2E> <25B7>\n<2F> <25C1>\n<3A> <002E>\n<3B> <002C>\n<3C> <003C>\n<3D> <002F>\n<3E> <003E>\n<3F> <22C6>\n<40> <2202>\n<5E> <2323>\n<5F> <2322>\n<60> <2113>\n<7B> <0131>\n<7C> <0237>\n<7D> <2118>\n<7E> <20D7>\n<80> <03C8>\n<A0> <0020>\n<A1> <0393>\n<A2> <2206>\n<A3> <0398>\n<A4> <039B>\n<A5> <039E>\n<A6> <03A0>\n<A7> <03A3>\n<AA> <03A8>\n<AD> <2126>\n<B2> <03F5>\n<B9> <00B5>\n<C1> <03D5>\nendbfchar\nendcmap\nCMapName currentdict /CMap defineresource pop\nend\nend\n%%EndResource\n%%EOF\n"
+  },
+  {
+    "platform": "linux",
+    "page": 46,
+    "font": "/F43",
+    "base_font": "/ZJONGS+CMMI8",
+    "embedded_font_sha256": "a2d3c851b155cd12ae0e1a8527a2c11a35e5ba63515e35003c7cc7c2dc3e5b45",
+    "to_unicode": "%!PS-Adobe-3.0 Resource-CMap\n%%DocumentNeededResources: ProcSet (CIDInit)\n%%IncludeResource: ProcSet (CIDInit)\n%%BeginResource: CMap (TeX-cmmi8-builtin-0)\n%%Title: (TeX-cmmi8-builtin-0 TeX cmmi8-builtin 0)\n%%Version: 1.000\n%%EndComments\n/CIDInit /ProcSet findresource begin\n12 dict begin\nbegincmap\n/CIDSystemInfo\n<< /Registry (TeX)\n/Ordering (cmmi8-builtin)\n/Supplement 0\n>> def\n/CMapName /TeX-cmmi8-builtin-0 def\n/CMapType 2 def\n1 begincodespacerange\n<00> <FF>\nendcodespacerange\n20 beginbfrange\n<07> <08> <03A5>\n<0B> <0E> <03B1>\n<10> <15> <03B6>\n<17> <18> <03BD>\n<19> <1A> <03C0>\n<1B> <1D> <03C3>\n<1F> <21> <03C7>\n<28> <29> <21BC>\n<2A> <2B> <21C0>\n<30> <39> <0030>\n<41> <5A> <0041>\n<5B> <5D> <266D>\n<61> <7A> <0061>\n<A8> <A9> <03A5>\n<AE> <B1> <03B1>\n<B3> <B8> <03B6>\n<BA> <BB> <03BD>\n<BC> <BD> <03C0>\n<BE> <C0> <03C3>\n<C2> <C3> <03C7>\nendbfrange\n48 beginbfchar\n<00> <0393>\n<01> <2206>\n<02> <0398>\n<03> <039B>\n<04> <039E>\n<05> <03A0>\n<06> <03A3>\n<09> <03A8>\n<0A> <2126>\n<0F> <03F5>\n<16> <00B5>\n<1E> <03D5>\n<22> <03B5>\n<23> <03D1>\n<24> <03D6>\n<25> <03F1>\n<26> <03C2>\n<27> <03C6>\n<2E> <25B7>\n<2F> <25C1>\n<3A> <002E>\n<3B> <002C>\n<3C> <003C>\n<3D> <002F>\n<3E> <003E>\n<3F> <22C6>\n<40> <2202>\n<5E> <2323>\n<5F> <2322>\n<60> <2113>\n<7B> <0131>\n<7C> <0237>\n<7D> <2118>\n<7E> <20D7>\n<80> <03C8>\n<A0> <0020>\n<A1> <0393>\n<A2> <2206>\n<A3> <0398>\n<A4> <039B>\n<A5> <039E>\n<A6> <03A0>\n<A7> <03A3>\n<AA> <03A8>\n<AD> <2126>\n<B2> <03F5>\n<B9> <00B5>\n<C1> <03D5>\nendbfchar\nendcmap\nCMapName currentdict /CMap defineresource pop\nend\nend\n%%EndResource\n%%EOF\n"
+  },
+  {
+    "platform": "linux",
+    "page": 89,
+    "font": "/F58",
+    "base_font": "/XSPOXZ+CMBX12",
+    "embedded_font_sha256": "02ca235a2618e053ba90ca9e674dcd08942fc39979e30be40953c0be4a2d3f35",
+    "to_unicode": "%!PS-Adobe-3.0 Resource-CMap\n%%DocumentNeededResources: ProcSet (CIDInit)\n%%IncludeResource: ProcSet (CIDInit)\n%%BeginResource: CMap (TeX-cmbx12-builtin-0)\n%%Title: (TeX-cmbx12-builtin-0 TeX cmbx12-builtin 0)\n%%Version: 1.000\n%%EndComments\n/CIDInit /ProcSet findresource begin\n12 dict begin\nbegincmap\n/CIDSystemInfo\n<< /Registry (TeX)\n/Ordering (cmbx12-builtin)\n/Supplement 0\n>> def\n/CMapName /TeX-cmbx12-builtin-0 def\n/CMapType 2 def\n1 begincodespacerange\n<00> <FF>\nendcodespacerange\n7 beginbfrange\n<07> <08> <03A5>\n<23> <26> <0023>\n<28> <3B> <0028>\n<3F> <5B> <003F>\n<61> <7A> <0061>\n<7B> <7C> <2013>\n<A8> <A9> <03A5>\nendbfrange\n78 beginbfchar\n<00> <0393>\n<01> <2206>\n<02> <0398>\n<03> <039B>\n<04> <039E>\n<05> <03A0>\n<06> <03A3>\n<09> <03A8>\n<0A> <2126>\n<0B> <00660066>\n<0C> <00660069>\n<0D> <0066006C>\n<0E> <006600660069>\n<0F> <00660066006C>\n<10> <0131>\n<11> <0237>\n<12> <0060>\n<13> <00B4>\n<14> <02C7>\n<15> <02D8>\n<16> <00AF>\n<17> <02DA>\n<18> <00B8>\n<19> <00DF>\n<1A> <00E6>\n<1B> <0153>\n<1C> <00F8>\n<1D> <00C6>\n<1E> <0152>\n<1F> <00D8>\n<21> <0021>\n<22> <201D>\n<27> <2019>\n<3C> <00A1>\n<3D> <003D>\n<3E> <00BF>\n<5C> <201C>\n<5D> <005D>\n<5E> <02C6>\n<5F> <02D9>\n<60> <2018>\n<7D> <02DD>\n<7E> <02DC>\n<7F> <00A8>\n<A0> <0020>\n<A1> <0393>\n<A2> <2206>\n<A3> <0398>\n<A4> <039B>\n<A5> <039E>\n<A6> <03A0>\n<A7> <03A3>\n<AA> <03A8>\n<AB> <00AD>\n<AC> <00A0>\n<AD> <2126>\n<AE> <00660066>\n<AF> <00660069>\n<B0> <0066006C>\n<B1> <006600660069>\n<B2> <00660066006C>\n<B3> <0131>\n<B4> <0237>\n<B5> <0060>\n<B6> <00B4>\n<B7> <02C7>\n<B8> <02D8>\n<B9> <00AF>\n<BA> <02DA>\n<BB> <00B8>\n<BC> <00DF>\n<BD> <00E6>\n<BE> <0153>\n<BF> <00F8>\n<C0> <00C6>\n<C1> <0152>\n<C2> <00D8>\n<C4> <00A8>\nendbfchar\nendcmap\nCMapName currentdict /CMap defineresource pop\nend\nend\n%%EndResource\n%%EOF\n"
+  },
+  {
+    "platform": "linux",
+    "page": 89,
+    "font": "/F37",
+    "base_font": "/WAGEZJ+CMR10",
+    "embedded_font_sha256": "491ede63ecbd029e41633a0ac421d05caad41818b9bcf643f338a0ef276fee94",
+    "to_unicode": "%!PS-Adobe-3.0 Resource-CMap\n%%DocumentNeededResources: ProcSet (CIDInit)\n%%IncludeResource: ProcSet (CIDInit)\n%%BeginResource: CMap (TeX-cmr10-builtin-0)\n%%Title: (TeX-cmr10-builtin-0 TeX cmr10-builtin 0)\n%%Version: 1.000\n%%EndComments\n/CIDInit /ProcSet findresource begin\n12 dict begin\nbegincmap\n/CIDSystemInfo\n<< /Registry (TeX)\n/Ordering (cmr10-builtin)\n/Supplement 0\n>> def\n/CMapName /TeX-cmr10-builtin-0 def\n/CMapType 2 def\n1 begincodespacerange\n<00> <FF>\nendcodespacerange\n7 beginbfrange\n<07> <08> <03A5>\n<23> <26> <0023>\n<28> <3B> <0028>\n<3F> <5B> <003F>\n<61> <7A> <0061>\n<7B> <7C> <2013>\n<A8> <A9> <03A5>\nendbfrange\n78 beginbfchar\n<00> <0393>\n<01> <2206>\n<02> <0398>\n<03> <039B>\n<04> <039E>\n<05> <03A0>\n<06> <03A3>\n<09> <03A8>\n<0A> <2126>\n<0B> <00660066>\n<0C> <00660069>\n<0D> <0066006C>\n<0E> <006600660069>\n<0F> <00660066006C>\n<10> <0131>\n<11> <0237>\n<12> <0060>\n<13> <00B4>\n<14> <02C7>\n<15> <02D8>\n<16> <00AF>\n<17> <02DA>\n<18> <00B8>\n<19> <00DF>\n<1A> <00E6>\n<1B> <0153>\n<1C> <00F8>\n<1D> <00C6>\n<1E> <0152>\n<1F> <00D8>\n<21> <0021>\n<22> <201D>\n<27> <2019>\n<3C> <00A1>\n<3D> <003D>\n<3E> <00BF>\n<5C> <201C>\n<5D> <005D>\n<5E> <02C6>\n<5F> <02D9>\n<60> <2018>\n<7D> <02DD>\n<7E> <02DC>\n<7F> <00A8>\n<A0> <0020>\n<A1> <0393>\n<A2> <2206>\n<A3> <0398>\n<A4> <039B>\n<A5> <039E>\n<A6> <03A0>\n<A7> <03A3>\n<AA> <03A8>\n<AB> <00AD>\n<AC> <00A0>\n<AD> <2126>\n<AE> <00660066>\n<AF> <00660069>\n<B0> <0066006C>\n<B1> <006600660069>\n<B2> <00660066006C>\n<B3> <0131>\n<B4> <0237>\n<B5> <0060>\n<B6> <00B4>\n<B7> <02C7>\n<B8> <02D8>\n<B9> <00AF>\n<BA> <02DA>\n<BB> <00B8>\n<BC> <00DF>\n<BD> <00E6>\n<BE> <0153>\n<BF> <00F8>\n<C0> <00C6>\n<C1> <0152>\n<C2> <00D8>\n<C4> <00A8>\nendbfchar\nendcmap\nCMapName currentdict /CMap defineresource pop\nend\nend\n%%EndResource\n%%EOF\n"
+  },
+  {
+    "platform": "linux",
+    "page": 89,
+    "font": "/F60",
+    "base_font": "/KDVWTJ+CMMI10",
+    "embedded_font_sha256": "fe6c9612d29b40da80779ed0096e7e70713a9759af3cec822a6518dc9cc33931",
+    "to_unicode": "%!PS-Adobe-3.0 Resource-CMap\n%%DocumentNeededResources: ProcSet (CIDInit)\n%%IncludeResource: ProcSet (CIDInit)\n%%BeginResource: CMap (TeX-cmmi10-builtin-0)\n%%Title: (TeX-cmmi10-builtin-0 TeX cmmi10-builtin 0)\n%%Version: 1.000\n%%EndComments\n/CIDInit /ProcSet findresource begin\n12 dict begin\nbegincmap\n/CIDSystemInfo\n<< /Registry (TeX)\n/Ordering (cmmi10-builtin)\n/Supplement 0\n>> def\n/CMapName /TeX-cmmi10-builtin-0 def\n/CMapType 2 def\n1 begincodespacerange\n<00> <FF>\nendcodespacerange\n20 beginbfrange\n<07> <08> <03A5>\n<0B> <0E> <03B1>\n<10> <15> <03B6>\n<17> <18> <03BD>\n<19> <1A> <03C0>\n<1B> <1D> <03C3>\n<1F> <21> <03C7>\n<28> <29> <21BC>\n<2A> <2B> <21C0>\n<30> <39> <0030>\n<41> <5A> <0041>\n<5B> <5D> <266D>\n<61> <7A> <0061>\n<A8> <A9> <03A5>\n<AE> <B1> <03B1>\n<B3> <B8> <03B6>\n<BA> <BB> <03BD>\n<BC> <BD> <03C0>\n<BE> <C0> <03C3>\n<C2> <C3> <03C7>\nendbfrange\n48 beginbfchar\n<00> <0393>\n<01> <2206>\n<02> <0398>\n<03> <039B>\n<04> <039E>\n<05> <03A0>\n<06> <03A3>\n<09> <03A8>\n<0A> <2126>\n<0F> <03F5>\n<16> <00B5>\n<1E> <03D5>\n<22> <03B5>\n<23> <03D1>\n<24> <03D6>\n<25> <03F1>\n<26> <03C2>\n<27> <03C6>\n<2E> <25B7>\n<2F> <25C1>\n<3A> <002E>\n<3B> <002C>\n<3C> <003C>\n<3D> <002F>\n<3E> <003E>\n<3F> <22C6>\n<40> <2202>\n<5E> <2323>\n<5F> <2322>\n<60> <2113>\n<7B> <0131>\n<7C> <0237>\n<7D> <2118>\n<7E> <20D7>\n<80> <03C8>\n<A0> <0020>\n<A1> <0393>\n<A2> <2206>\n<A3> <0398>\n<A4> <039B>\n<A5> <039E>\n<A6> <03A0>\n<A7> <03A3>\n<AA> <03A8>\n<AD> <2126>\n<B2> <03F5>\n<B9> <00B5>\n<C1> <03D5>\nendbfchar\nendcmap\nCMapName currentdict /CMap defineresource pop\nend\nend\n%%EndResource\n%%EOF\n"
+  },
+  {
+    "platform": "linux",
+    "page": 89,
+    "font": "/F46",
+    "base_font": "/FSLYUN+CMSY8",
+    "embedded_font_sha256": "8185a42720ef6fd209ca1bfafdd4d83cdd020733935c703aebda410edd211fbb",
+    "to_unicode": "%!PS-Adobe-3.0 Resource-CMap\n%%DocumentNeededResources: ProcSet (CIDInit)\n%%IncludeResource: ProcSet (CIDInit)\n%%BeginResource: CMap (TeX-cmsy8-builtin-0)\n%%Title: (TeX-cmsy8-builtin-0 TeX cmsy8-builtin 0)\n%%Version: 1.000\n%%EndComments\n/CIDInit /ProcSet findresource begin\n12 dict begin\nbegincmap\n/CIDSystemInfo\n<< /Registry (TeX)\n/Ordering (cmsy8-builtin)\n/Supplement 0\n>> def\n/CMapName /TeX-cmsy8-builtin-0 def\n/CMapType 2 def\n1 begincodespacerange\n<00> <FF>\nendcodespacerange\n27 beginbfrange\n<08> <0C> <2295>\n<12> <13> <2286>\n<14> <15> <2264>\n<16> <17> <2AAF>\n<1A> <1B> <2282>\n<1C> <1D> <226A>\n<1E> <1F> <227A>\n<23> <24> <2193>\n<25> <26> <2197>\n<2B> <2C> <21D3>\n<3E> <3F> <22A4>\n<41> <5A> <0041>\n<5E> <5F> <2227>\n<60> <61> <22A2>\n<62> <63> <230A>\n<64> <65> <2308>\n<68> <69> <27E8>\n<76> <77> <2291>\n<79> <7A> <2020>\n<A9> <AA> <2295>\n<AD> <AF> <2297>\n<B5> <B6> <2286>\n<B7> <B8> <2264>\n<B9> <BA> <2AAF>\n<BD> <BE> <2282>\n<BF> <C0> <226A>\n<C1> <C2> <227A>\nendbfrange\n81 beginbfchar\n<00> <2212>\n<01> <00B7>\n<02> <00D7>\n<03> <2217>\n<04> <00F7>\n<05> <22C4>\n<06> <00B1>\n<07> <2213>\n<0D> <20DD>\n<0E> <25E6>\n<0F> <2022>\n<10> <224D>\n<11> <2261>\n<18> <223C>\n<19> <2248>\n<20> <2190>\n<21> <2192>\n<22> <2191>\n<27> <2243>\n<28> <21D0>\n<29> <21D2>\n<2A> <21D1>\n<2D> <2196>\n<2E> <2199>\n<2F> <221D>\n<30> <2032>\n<31> <221E>\n<32> <2208>\n<33> <220B>\n<34> <25B3>\n<35> <25BD>\n<36> <0338>\n<38> <2200>\n<39> <2203>\n<3A> <00AC>\n<3B> <2205>\n<3C> <211C>\n<3D> <2111>\n<40> <2135>\n<5B> <222A>\n<5C> <2229>\n<5D> <228E>\n<66> <007B>\n<67> <007D>\n<6A> <007C>\n<6B> <2225>\n<6C> <2195>\n<6D> <21D5>\n<6E> <005C>\n<6F> <2240>\n<70> <221A>\n<71> <2A3F>\n<72> <2207>\n<73> <222B>\n<74> <2294>\n<75> <2293>\n<78> <00A7>\n<7B> <00B6>\n<7C> <2663>\n<7D> <2662>\n<7E> <2661>\n<7F> <2660>\n<80> <2190>\n<A0> <0020>\n<A1> <2212>\n<A2> <00B7>\n<A3> <00D7>\n<A4> <2217>\n<A5> <00F7>\n<A6> <22C4>\n<A7> <00B1>\n<A8> <2213>\n<B0> <20DD>\n<B1> <25E6>\n<B2> <2022>\n<B3> <224D>\n<B4> <2261>\n<BB> <223C>\n<BC> <2248>\n<C3> <2190>\n<C4> <2660>\nendbfchar\nendcmap\nCMapName currentdict /CMap defineresource pop\nend\nend\n%%EndResource\n%%EOF\n"
+  },
+  {
+    "platform": "linux",
+    "page": 89,
+    "font": "/F43",
+    "base_font": "/ZJONGS+CMMI8",
+    "embedded_font_sha256": "a2d3c851b155cd12ae0e1a8527a2c11a35e5ba63515e35003c7cc7c2dc3e5b45",
+    "to_unicode": "%!PS-Adobe-3.0 Resource-CMap\n%%DocumentNeededResources: ProcSet (CIDInit)\n%%IncludeResource: ProcSet (CIDInit)\n%%BeginResource: CMap (TeX-cmmi8-builtin-0)\n%%Title: (TeX-cmmi8-builtin-0 TeX cmmi8-builtin 0)\n%%Version: 1.000\n%%EndComments\n/CIDInit /ProcSet findresource begin\n12 dict begin\nbegincmap\n/CIDSystemInfo\n<< /Registry (TeX)\n/Ordering (cmmi8-builtin)\n/Supplement 0\n>> def\n/CMapName /TeX-cmmi8-builtin-0 def\n/CMapType 2 def\n1 begincodespacerange\n<00> <FF>\nendcodespacerange\n20 beginbfrange\n<07> <08> <03A5>\n<0B> <0E> <03B1>\n<10> <15> <03B6>\n<17> <18> <03BD>\n<19> <1A> <03C0>\n<1B> <1D> <03C3>\n<1F> <21> <03C7>\n<28> <29> <21BC>\n<2A> <2B> <21C0>\n<30> <39> <0030>\n<41> <5A> <0041>\n<5B> <5D> <266D>\n<61> <7A> <0061>\n<A8> <A9> <03A5>\n<AE> <B1> <03B1>\n<B3> <B8> <03B6>\n<BA> <BB> <03BD>\n<BC> <BD> <03C0>\n<BE> <C0> <03C3>\n<C2> <C3> <03C7>\nendbfrange\n48 beginbfchar\n<00> <0393>\n<01> <2206>\n<02> <0398>\n<03> <039B>\n<04> <039E>\n<05> <03A0>\n<06> <03A3>\n<09> <03A8>\n<0A> <2126>\n<0F> <03F5>\n<16> <00B5>\n<1E> <03D5>\n<22> <03B5>\n<23> <03D1>\n<24> <03D6>\n<25> <03F1>\n<26> <03C2>\n<27> <03C6>\n<2E> <25B7>\n<2F> <25C1>\n<3A> <002E>\n<3B> <002C>\n<3C> <003C>\n<3D> <002F>\n<3E> <003E>\n<3F> <22C6>\n<40> <2202>\n<5E> <2323>\n<5F> <2322>\n<60> <2113>\n<7B> <0131>\n<7C> <0237>\n<7D> <2118>\n<7E> <20D7>\n<80> <03C8>\n<A0> <0020>\n<A1> <0393>\n<A2> <2206>\n<A3> <0398>\n<A4> <039B>\n<A5> <039E>\n<A6> <03A0>\n<A7> <03A3>\n<AA> <03A8>\n<AD> <2126>\n<B2> <03F5>\n<B9> <00B5>\n<C1> <03D5>\nendbfchar\nendcmap\nCMapName currentdict /CMap defineresource pop\nend\nend\n%%EndResource\n%%EOF\n"
+  },
+  {
+    "platform": "linux",
+    "page": 89,
+    "font": "/F40",
+    "base_font": "/XBZRNM+CMR8",
+    "embedded_font_sha256": "190c64ea73d3dc8371302714a42dfd3ecddfad5070bd13c3e78f4ee8b0b2298c",
+    "to_unicode": "%!PS-Adobe-3.0 Resource-CMap\n%%DocumentNeededResources: ProcSet (CIDInit)\n%%IncludeResource: ProcSet (CIDInit)\n%%BeginResource: CMap (TeX-cmr8-builtin-0)\n%%Title: (TeX-cmr8-builtin-0 TeX cmr8-builtin 0)\n%%Version: 1.000\n%%EndComments\n/CIDInit /ProcSet findresource begin\n12 dict begin\nbegincmap\n/CIDSystemInfo\n<< /Registry (TeX)\n/Ordering (cmr8-builtin)\n/Supplement 0\n>> def\n/CMapName /TeX-cmr8-builtin-0 def\n/CMapType 2 def\n1 begincodespacerange\n<00> <FF>\nendcodespacerange\n7 beginbfrange\n<07> <08> <03A5>\n<23> <26> <0023>\n<28> <3B> <0028>\n<3F> <5B> <003F>\n<61> <7A> <0061>\n<7B> <7C> <2013>\n<A8> <A9> <03A5>\nendbfrange\n78 beginbfchar\n<00> <0393>\n<01> <2206>\n<02> <0398>\n<03> <039B>\n<04> <039E>\n<05> <03A0>\n<06> <03A3>\n<09> <03A8>\n<0A> <2126>\n<0B> <00660066>\n<0C> <00660069>\n<0D> <0066006C>\n<0E> <006600660069>\n<0F> <00660066006C>\n<10> <0131>\n<11> <0237>\n<12> <0060>\n<13> <00B4>\n<14> <02C7>\n<15> <02D8>\n<16> <00AF>\n<17> <02DA>\n<18> <00B8>\n<19> <00DF>\n<1A> <00E6>\n<1B> <0153>\n<1C> <00F8>\n<1D> <00C6>\n<1E> <0152>\n<1F> <00D8>\n<21> <0021>\n<22> <201D>\n<27> <2019>\n<3C> <00A1>\n<3D> <003D>\n<3E> <00BF>\n<5C> <201C>\n<5D> <005D>\n<5E> <02C6>\n<5F> <02D9>\n<60> <2018>\n<7D> <02DD>\n<7E> <02DC>\n<7F> <00A8>\n<A0> <0020>\n<A1> <0393>\n<A2> <2206>\n<A3> <0398>\n<A4> <039B>\n<A5> <039E>\n<A6> <03A0>\n<A7> <03A3>\n<AA> <03A8>\n<AB> <00AD>\n<AC> <00A0>\n<AD> <2126>\n<AE> <00660066>\n<AF> <00660069>\n<B0> <0066006C>\n<B1> <006600660069>\n<B2> <00660066006C>\n<B3> <0131>\n<B4> <0237>\n<B5> <0060>\n<B6> <00B4>\n<B7> <02C7>\n<B8> <02D8>\n<B9> <00AF>\n<BA> <02DA>\n<BB> <00B8>\n<BC> <00DF>\n<BD> <00E6>\n<BE> <0153>\n<BF> <00F8>\n<C0> <00C6>\n<C1> <0152>\n<C2> <00D8>\n<C4> <00A8>\nendbfchar\nendcmap\nCMapName currentdict /CMap defineresource pop\nend\nend\n%%EndResource\n%%EOF\n"
+  },
+  {
+    "platform": "linux",
+    "page": 200,
+    "font": "/F58",
+    "base_font": "/XSPOXZ+CMBX12",
+    "embedded_font_sha256": "02ca235a2618e053ba90ca9e674dcd08942fc39979e30be40953c0be4a2d3f35",
+    "to_unicode": "%!PS-Adobe-3.0 Resource-CMap\n%%DocumentNeededResources: ProcSet (CIDInit)\n%%IncludeResource: ProcSet (CIDInit)\n%%BeginResource: CMap (TeX-cmbx12-builtin-0)\n%%Title: (TeX-cmbx12-builtin-0 TeX cmbx12-builtin 0)\n%%Version: 1.000\n%%EndComments\n/CIDInit /ProcSet findresource begin\n12 dict begin\nbegincmap\n/CIDSystemInfo\n<< /Registry (TeX)\n/Ordering (cmbx12-builtin)\n/Supplement 0\n>> def\n/CMapName /TeX-cmbx12-builtin-0 def\n/CMapType 2 def\n1 begincodespacerange\n<00> <FF>\nendcodespacerange\n7 beginbfrange\n<07> <08> <03A5>\n<23> <26> <0023>\n<28> <3B> <0028>\n<3F> <5B> <003F>\n<61> <7A> <0061>\n<7B> <7C> <2013>\n<A8> <A9> <03A5>\nendbfrange\n78 beginbfchar\n<00> <0393>\n<01> <2206>\n<02> <0398>\n<03> <039B>\n<04> <039E>\n<05> <03A0>\n<06> <03A3>\n<09> <03A8>\n<0A> <2126>\n<0B> <00660066>\n<0C> <00660069>\n<0D> <0066006C>\n<0E> <006600660069>\n<0F> <00660066006C>\n<10> <0131>\n<11> <0237>\n<12> <0060>\n<13> <00B4>\n<14> <02C7>\n<15> <02D8>\n<16> <00AF>\n<17> <02DA>\n<18> <00B8>\n<19> <00DF>\n<1A> <00E6>\n<1B> <0153>\n<1C> <00F8>\n<1D> <00C6>\n<1E> <0152>\n<1F> <00D8>\n<21> <0021>\n<22> <201D>\n<27> <2019>\n<3C> <00A1>\n<3D> <003D>\n<3E> <00BF>\n<5C> <201C>\n<5D> <005D>\n<5E> <02C6>\n<5F> <02D9>\n<60> <2018>\n<7D> <02DD>\n<7E> <02DC>\n<7F> <00A8>\n<A0> <0020>\n<A1> <0393>\n<A2> <2206>\n<A3> <0398>\n<A4> <039B>\n<A5> <039E>\n<A6> <03A0>\n<A7> <03A3>\n<AA> <03A8>\n<AB> <00AD>\n<AC> <00A0>\n<AD> <2126>\n<AE> <00660066>\n<AF> <00660069>\n<B0> <0066006C>\n<B1> <006600660069>\n<B2> <00660066006C>\n<B3> <0131>\n<B4> <0237>\n<B5> <0060>\n<B6> <00B4>\n<B7> <02C7>\n<B8> <02D8>\n<B9> <00AF>\n<BA> <02DA>\n<BB> <00B8>\n<BC> <00DF>\n<BD> <00E6>\n<BE> <0153>\n<BF> <00F8>\n<C0> <00C6>\n<C1> <0152>\n<C2> <00D8>\n<C4> <00A8>\nendbfchar\nendcmap\nCMapName currentdict /CMap defineresource pop\nend\nend\n%%EndResource\n%%EOF\n"
+  },
+  {
+    "platform": "linux",
+    "page": 200,
+    "font": "/F37",
+    "base_font": "/WAGEZJ+CMR10",
+    "embedded_font_sha256": "491ede63ecbd029e41633a0ac421d05caad41818b9bcf643f338a0ef276fee94",
+    "to_unicode": "%!PS-Adobe-3.0 Resource-CMap\n%%DocumentNeededResources: ProcSet (CIDInit)\n%%IncludeResource: ProcSet (CIDInit)\n%%BeginResource: CMap (TeX-cmr10-builtin-0)\n%%Title: (TeX-cmr10-builtin-0 TeX cmr10-builtin 0)\n%%Version: 1.000\n%%EndComments\n/CIDInit /ProcSet findresource begin\n12 dict begin\nbegincmap\n/CIDSystemInfo\n<< /Registry (TeX)\n/Ordering (cmr10-builtin)\n/Supplement 0\n>> def\n/CMapName /TeX-cmr10-builtin-0 def\n/CMapType 2 def\n1 begincodespacerange\n<00> <FF>\nendcodespacerange\n7 beginbfrange\n<07> <08> <03A5>\n<23> <26> <0023>\n<28> <3B> <0028>\n<3F> <5B> <003F>\n<61> <7A> <0061>\n<7B> <7C> <2013>\n<A8> <A9> <03A5>\nendbfrange\n78 beginbfchar\n<00> <0393>\n<01> <2206>\n<02> <0398>\n<03> <039B>\n<04> <039E>\n<05> <03A0>\n<06> <03A3>\n<09> <03A8>\n<0A> <2126>\n<0B> <00660066>\n<0C> <00660069>\n<0D> <0066006C>\n<0E> <006600660069>\n<0F> <00660066006C>\n<10> <0131>\n<11> <0237>\n<12> <0060>\n<13> <00B4>\n<14> <02C7>\n<15> <02D8>\n<16> <00AF>\n<17> <02DA>\n<18> <00B8>\n<19> <00DF>\n<1A> <00E6>\n<1B> <0153>\n<1C> <00F8>\n<1D> <00C6>\n<1E> <0152>\n<1F> <00D8>\n<21> <0021>\n<22> <201D>\n<27> <2019>\n<3C> <00A1>\n<3D> <003D>\n<3E> <00BF>\n<5C> <201C>\n<5D> <005D>\n<5E> <02C6>\n<5F> <02D9>\n<60> <2018>\n<7D> <02DD>\n<7E> <02DC>\n<7F> <00A8>\n<A0> <0020>\n<A1> <0393>\n<A2> <2206>\n<A3> <0398>\n<A4> <039B>\n<A5> <039E>\n<A6> <03A0>\n<A7> <03A3>\n<AA> <03A8>\n<AB> <00AD>\n<AC> <00A0>\n<AD> <2126>\n<AE> <00660066>\n<AF> <00660069>\n<B0> <0066006C>\n<B1> <006600660069>\n<B2> <00660066006C>\n<B3> <0131>\n<B4> <0237>\n<B5> <0060>\n<B6> <00B4>\n<B7> <02C7>\n<B8> <02D8>\n<B9> <00AF>\n<BA> <02DA>\n<BB> <00B8>\n<BC> <00DF>\n<BD> <00E6>\n<BE> <0153>\n<BF> <00F8>\n<C0> <00C6>\n<C1> <0152>\n<C2> <00D8>\n<C4> <00A8>\nendbfchar\nendcmap\nCMapName currentdict /CMap defineresource pop\nend\nend\n%%EndResource\n%%EOF\n"
+  },
+  {
+    "platform": "linux",
+    "page": 200,
+    "font": "/F60",
+    "base_font": "/KDVWTJ+CMMI10",
+    "embedded_font_sha256": "fe6c9612d29b40da80779ed0096e7e70713a9759af3cec822a6518dc9cc33931",
+    "to_unicode": "%!PS-Adobe-3.0 Resource-CMap\n%%DocumentNeededResources: ProcSet (CIDInit)\n%%IncludeResource: ProcSet (CIDInit)\n%%BeginResource: CMap (TeX-cmmi10-builtin-0)\n%%Title: (TeX-cmmi10-builtin-0 TeX cmmi10-builtin 0)\n%%Version: 1.000\n%%EndComments\n/CIDInit /ProcSet findresource begin\n12 dict begin\nbegincmap\n/CIDSystemInfo\n<< /Registry (TeX)\n/Ordering (cmmi10-builtin)\n/Supplement 0\n>> def\n/CMapName /TeX-cmmi10-builtin-0 def\n/CMapType 2 def\n1 begincodespacerange\n<00> <FF>\nendcodespacerange\n20 beginbfrange\n<07> <08> <03A5>\n<0B> <0E> <03B1>\n<10> <15> <03B6>\n<17> <18> <03BD>\n<19> <1A> <03C0>\n<1B> <1D> <03C3>\n<1F> <21> <03C7>\n<28> <29> <21BC>\n<2A> <2B> <21C0>\n<30> <39> <0030>\n<41> <5A> <0041>\n<5B> <5D> <266D>\n<61> <7A> <0061>\n<A8> <A9> <03A5>\n<AE> <B1> <03B1>\n<B3> <B8> <03B6>\n<BA> <BB> <03BD>\n<BC> <BD> <03C0>\n<BE> <C0> <03C3>\n<C2> <C3> <03C7>\nendbfrange\n48 beginbfchar\n<00> <0393>\n<01> <2206>\n<02> <0398>\n<03> <039B>\n<04> <039E>\n<05> <03A0>\n<06> <03A3>\n<09> <03A8>\n<0A> <2126>\n<0F> <03F5>\n<16> <00B5>\n<1E> <03D5>\n<22> <03B5>\n<23> <03D1>\n<24> <03D6>\n<25> <03F1>\n<26> <03C2>\n<27> <03C6>\n<2E> <25B7>\n<2F> <25C1>\n<3A> <002E>\n<3B> <002C>\n<3C> <003C>\n<3D> <002F>\n<3E> <003E>\n<3F> <22C6>\n<40> <2202>\n<5E> <2323>\n<5F> <2322>\n<60> <2113>\n<7B> <0131>\n<7C> <0237>\n<7D> <2118>\n<7E> <20D7>\n<80> <03C8>\n<A0> <0020>\n<A1> <0393>\n<A2> <2206>\n<A3> <0398>\n<A4> <039B>\n<A5> <039E>\n<A6> <03A0>\n<A7> <03A3>\n<AA> <03A8>\n<AD> <2126>\n<B2> <03F5>\n<B9> <00B5>\n<C1> <03D5>\nendbfchar\nendcmap\nCMapName currentdict /CMap defineresource pop\nend\nend\n%%EndResource\n%%EOF\n"
+  },
+  {
+    "platform": "linux",
+    "page": 200,
+    "font": "/F61",
+    "base_font": "/URDLQH+CMSY10",
+    "embedded_font_sha256": "6c5011b84bf3cc3784de7f37dd4eb381d6e18df7f6a4ba7482f46acde3995b1e",
+    "to_unicode": "%!PS-Adobe-3.0 Resource-CMap\n%%DocumentNeededResources: ProcSet (CIDInit)\n%%IncludeResource: ProcSet (CIDInit)\n%%BeginResource: CMap (TeX-cmsy10-builtin-0)\n%%Title: (TeX-cmsy10-builtin-0 TeX cmsy10-builtin 0)\n%%Version: 1.000\n%%EndComments\n/CIDInit /ProcSet findresource begin\n12 dict begin\nbegincmap\n/CIDSystemInfo\n<< /Registry (TeX)\n/Ordering (cmsy10-builtin)\n/Supplement 0\n>> def\n/CMapName /TeX-cmsy10-builtin-0 def\n/CMapType 2 def\n1 begincodespacerange\n<00> <FF>\nendcodespacerange\n27 beginbfrange\n<08> <0C> <2295>\n<12> <13> <2286>\n<14> <15> <2264>\n<16> <17> <2AAF>\n<1A> <1B> <2282>\n<1C> <1D> <226A>\n<1E> <1F> <227A>\n<23> <24> <2193>\n<25> <26> <2197>\n<2B> <2C> <21D3>\n<3E> <3F> <22A4>\n<41> <5A> <0041>\n<5E> <5F> <2227>\n<60> <61> <22A2>\n<62> <63> <230A>\n<64> <65> <2308>\n<68> <69> <27E8>\n<76> <77> <2291>\n<79> <7A> <2020>\n<A9> <AA> <2295>\n<AD> <AF> <2297>\n<B5> <B6> <2286>\n<B7> <B8> <2264>\n<B9> <BA> <2AAF>\n<BD> <BE> <2282>\n<BF> <C0> <226A>\n<C1> <C2> <227A>\nendbfrange\n81 beginbfchar\n<00> <2212>\n<01> <00B7>\n<02> <00D7>\n<03> <2217>\n<04> <00F7>\n<05> <22C4>\n<06> <00B1>\n<07> <2213>\n<0D> <20DD>\n<0E> <25E6>\n<0F> <2022>\n<10> <224D>\n<11> <2261>\n<18> <223C>\n<19> <2248>\n<20> <2190>\n<21> <2192>\n<22> <2191>\n<27> <2243>\n<28> <21D0>\n<29> <21D2>\n<2A> <21D1>\n<2D> <2196>\n<2E> <2199>\n<2F> <221D>\n<30> <2032>\n<31> <221E>\n<32> <2208>\n<33> <220B>\n<34> <25B3>\n<35> <25BD>\n<36> <0338>\n<38> <2200>\n<39> <2203>\n<3A> <00AC>\n<3B> <2205>\n<3C> <211C>\n<3D> <2111>\n<40> <2135>\n<5B> <222A>\n<5C> <2229>\n<5D> <228E>\n<66> <007B>\n<67> <007D>\n<6A> <007C>\n<6B> <2225>\n<6C> <2195>\n<6D> <21D5>\n<6E> <005C>\n<6F> <2240>\n<70> <221A>\n<71> <2A3F>\n<72> <2207>\n<73> <222B>\n<74> <2294>\n<75> <2293>\n<78> <00A7>\n<7B> <00B6>\n<7C> <2663>\n<7D> <2662>\n<7E> <2661>\n<7F> <2660>\n<80> <2190>\n<A0> <0020>\n<A1> <2212>\n<A2> <00B7>\n<A3> <00D7>\n<A4> <2217>\n<A5> <00F7>\n<A6> <22C4>\n<A7> <00B1>\n<A8> <2213>\n<B0> <20DD>\n<B1> <25E6>\n<B2> <2022>\n<B3> <224D>\n<B4> <2261>\n<BB> <223C>\n<BC> <2248>\n<C3> <2190>\n<C4> <2660>\nendbfchar\nendcmap\nCMapName currentdict /CMap defineresource pop\nend\nend\n%%EndResource\n%%EOF\n"
+  },
+  {
+    "platform": "linux",
+    "page": 200,
+    "font": "/F40",
+    "base_font": "/XBZRNM+CMR8",
+    "embedded_font_sha256": "190c64ea73d3dc8371302714a42dfd3ecddfad5070bd13c3e78f4ee8b0b2298c",
+    "to_unicode": "%!PS-Adobe-3.0 Resource-CMap\n%%DocumentNeededResources: ProcSet (CIDInit)\n%%IncludeResource: ProcSet (CIDInit)\n%%BeginResource: CMap (TeX-cmr8-builtin-0)\n%%Title: (TeX-cmr8-builtin-0 TeX cmr8-builtin 0)\n%%Version: 1.000\n%%EndComments\n/CIDInit /ProcSet findresource begin\n12 dict begin\nbegincmap\n/CIDSystemInfo\n<< /Registry (TeX)\n/Ordering (cmr8-builtin)\n/Supplement 0\n>> def\n/CMapName /TeX-cmr8-builtin-0 def\n/CMapType 2 def\n1 begincodespacerange\n<00> <FF>\nendcodespacerange\n7 beginbfrange\n<07> <08> <03A5>\n<23> <26> <0023>\n<28> <3B> <0028>\n<3F> <5B> <003F>\n<61> <7A> <0061>\n<7B> <7C> <2013>\n<A8> <A9> <03A5>\nendbfrange\n78 beginbfchar\n<00> <0393>\n<01> <2206>\n<02> <0398>\n<03> <039B>\n<04> <039E>\n<05> <03A0>\n<06> <03A3>\n<09> <03A8>\n<0A> <2126>\n<0B> <00660066>\n<0C> <00660069>\n<0D> <0066006C>\n<0E> <006600660069>\n<0F> <00660066006C>\n<10> <0131>\n<11> <0237>\n<12> <0060>\n<13> <00B4>\n<14> <02C7>\n<15> <02D8>\n<16> <00AF>\n<17> <02DA>\n<18> <00B8>\n<19> <00DF>\n<1A> <00E6>\n<1B> <0153>\n<1C> <00F8>\n<1D> <00C6>\n<1E> <0152>\n<1F> <00D8>\n<21> <0021>\n<22> <201D>\n<27> <2019>\n<3C> <00A1>\n<3D> <003D>\n<3E> <00BF>\n<5C> <201C>\n<5D> <005D>\n<5E> <02C6>\n<5F> <02D9>\n<60> <2018>\n<7D> <02DD>\n<7E> <02DC>\n<7F> <00A8>\n<A0> <0020>\n<A1> <0393>\n<A2> <2206>\n<A3> <0398>\n<A4> <039B>\n<A5> <039E>\n<A6> <03A0>\n<A7> <03A3>\n<AA> <03A8>\n<AB> <00AD>\n<AC> <00A0>\n<AD> <2126>\n<AE> <00660066>\n<AF> <00660069>\n<B0> <0066006C>\n<B1> <006600660069>\n<B2> <00660066006C>\n<B3> <0131>\n<B4> <0237>\n<B5> <0060>\n<B6> <00B4>\n<B7> <02C7>\n<B8> <02D8>\n<B9> <00AF>\n<BA> <02DA>\n<BB> <00B8>\n<BC> <00DF>\n<BD> <00E6>\n<BE> <0153>\n<BF> <00F8>\n<C0> <00C6>\n<C1> <0152>\n<C2> <00D8>\n<C4> <00A8>\nendbfchar\nendcmap\nCMapName currentdict /CMap defineresource pop\nend\nend\n%%EndResource\n%%EOF\n"
+  },
+  {
+    "platform": "linux",
+    "page": 405,
+    "font": "/F37",
+    "base_font": "/WAGEZJ+CMR10",
+    "embedded_font_sha256": "491ede63ecbd029e41633a0ac421d05caad41818b9bcf643f338a0ef276fee94",
+    "to_unicode": "%!PS-Adobe-3.0 Resource-CMap\n%%DocumentNeededResources: ProcSet (CIDInit)\n%%IncludeResource: ProcSet (CIDInit)\n%%BeginResource: CMap (TeX-cmr10-builtin-0)\n%%Title: (TeX-cmr10-builtin-0 TeX cmr10-builtin 0)\n%%Version: 1.000\n%%EndComments\n/CIDInit /ProcSet findresource begin\n12 dict begin\nbegincmap\n/CIDSystemInfo\n<< /Registry (TeX)\n/Ordering (cmr10-builtin)\n/Supplement 0\n>> def\n/CMapName /TeX-cmr10-builtin-0 def\n/CMapType 2 def\n1 begincodespacerange\n<00> <FF>\nendcodespacerange\n7 beginbfrange\n<07> <08> <03A5>\n<23> <26> <0023>\n<28> <3B> <0028>\n<3F> <5B> <003F>\n<61> <7A> <0061>\n<7B> <7C> <2013>\n<A8> <A9> <03A5>\nendbfrange\n78 beginbfchar\n<00> <0393>\n<01> <2206>\n<02> <0398>\n<03> <039B>\n<04> <039E>\n<05> <03A0>\n<06> <03A3>\n<09> <03A8>\n<0A> <2126>\n<0B> <00660066>\n<0C> <00660069>\n<0D> <0066006C>\n<0E> <006600660069>\n<0F> <00660066006C>\n<10> <0131>\n<11> <0237>\n<12> <0060>\n<13> <00B4>\n<14> <02C7>\n<15> <02D8>\n<16> <00AF>\n<17> <02DA>\n<18> <00B8>\n<19> <00DF>\n<1A> <00E6>\n<1B> <0153>\n<1C> <00F8>\n<1D> <00C6>\n<1E> <0152>\n<1F> <00D8>\n<21> <0021>\n<22> <201D>\n<27> <2019>\n<3C> <00A1>\n<3D> <003D>\n<3E> <00BF>\n<5C> <201C>\n<5D> <005D>\n<5E> <02C6>\n<5F> <02D9>\n<60> <2018>\n<7D> <02DD>\n<7E> <02DC>\n<7F> <00A8>\n<A0> <0020>\n<A1> <0393>\n<A2> <2206>\n<A3> <0398>\n<A4> <039B>\n<A5> <039E>\n<A6> <03A0>\n<A7> <03A3>\n<AA> <03A8>\n<AB> <00AD>\n<AC> <00A0>\n<AD> <2126>\n<AE> <00660066>\n<AF> <00660069>\n<B0> <0066006C>\n<B1> <006600660069>\n<B2> <00660066006C>\n<B3> <0131>\n<B4> <0237>\n<B5> <0060>\n<B6> <00B4>\n<B7> <02C7>\n<B8> <02D8>\n<B9> <00AF>\n<BA> <02DA>\n<BB> <00B8>\n<BC> <00DF>\n<BD> <00E6>\n<BE> <0153>\n<BF> <00F8>\n<C0> <00C6>\n<C1> <0152>\n<C2> <00D8>\n<C4> <00A8>\nendbfchar\nendcmap\nCMapName currentdict /CMap defineresource pop\nend\nend\n%%EndResource\n%%EOF\n"
+  },
+  {
+    "platform": "linux",
+    "page": 405,
+    "font": "/F60",
+    "base_font": "/KDVWTJ+CMMI10",
+    "embedded_font_sha256": "fe6c9612d29b40da80779ed0096e7e70713a9759af3cec822a6518dc9cc33931",
+    "to_unicode": "%!PS-Adobe-3.0 Resource-CMap\n%%DocumentNeededResources: ProcSet (CIDInit)\n%%IncludeResource: ProcSet (CIDInit)\n%%BeginResource: CMap (TeX-cmmi10-builtin-0)\n%%Title: (TeX-cmmi10-builtin-0 TeX cmmi10-builtin 0)\n%%Version: 1.000\n%%EndComments\n/CIDInit /ProcSet findresource begin\n12 dict begin\nbegincmap\n/CIDSystemInfo\n<< /Registry (TeX)\n/Ordering (cmmi10-builtin)\n/Supplement 0\n>> def\n/CMapName /TeX-cmmi10-builtin-0 def\n/CMapType 2 def\n1 begincodespacerange\n<00> <FF>\nendcodespacerange\n20 beginbfrange\n<07> <08> <03A5>\n<0B> <0E> <03B1>\n<10> <15> <03B6>\n<17> <18> <03BD>\n<19> <1A> <03C0>\n<1B> <1D> <03C3>\n<1F> <21> <03C7>\n<28> <29> <21BC>\n<2A> <2B> <21C0>\n<30> <39> <0030>\n<41> <5A> <0041>\n<5B> <5D> <266D>\n<61> <7A> <0061>\n<A8> <A9> <03A5>\n<AE> <B1> <03B1>\n<B3> <B8> <03B6>\n<BA> <BB> <03BD>\n<BC> <BD> <03C0>\n<BE> <C0> <03C3>\n<C2> <C3> <03C7>\nendbfrange\n48 beginbfchar\n<00> <0393>\n<01> <2206>\n<02> <0398>\n<03> <039B>\n<04> <039E>\n<05> <03A0>\n<06> <03A3>\n<09> <03A8>\n<0A> <2126>\n<0F> <03F5>\n<16> <00B5>\n<1E> <03D5>\n<22> <03B5>\n<23> <03D1>\n<24> <03D6>\n<25> <03F1>\n<26> <03C2>\n<27> <03C6>\n<2E> <25B7>\n<2F> <25C1>\n<3A> <002E>\n<3B> <002C>\n<3C> <003C>\n<3D> <002F>\n<3E> <003E>\n<3F> <22C6>\n<40> <2202>\n<5E> <2323>\n<5F> <2322>\n<60> <2113>\n<7B> <0131>\n<7C> <0237>\n<7D> <2118>\n<7E> <20D7>\n<80> <03C8>\n<A0> <0020>\n<A1> <0393>\n<A2> <2206>\n<A3> <0398>\n<A4> <039B>\n<A5> <039E>\n<A6> <03A0>\n<A7> <03A3>\n<AA> <03A8>\n<AD> <2126>\n<B2> <03F5>\n<B9> <00B5>\n<C1> <03D5>\nendbfchar\nendcmap\nCMapName currentdict /CMap defineresource pop\nend\nend\n%%EndResource\n%%EOF\n"
+  },
+  {
+    "platform": "linux",
+    "page": 405,
+    "font": "/F61",
+    "base_font": "/URDLQH+CMSY10",
+    "embedded_font_sha256": "6c5011b84bf3cc3784de7f37dd4eb381d6e18df7f6a4ba7482f46acde3995b1e",
+    "to_unicode": "%!PS-Adobe-3.0 Resource-CMap\n%%DocumentNeededResources: ProcSet (CIDInit)\n%%IncludeResource: ProcSet (CIDInit)\n%%BeginResource: CMap (TeX-cmsy10-builtin-0)\n%%Title: (TeX-cmsy10-builtin-0 TeX cmsy10-builtin 0)\n%%Version: 1.000\n%%EndComments\n/CIDInit /ProcSet findresource begin\n12 dict begin\nbegincmap\n/CIDSystemInfo\n<< /Registry (TeX)\n/Ordering (cmsy10-builtin)\n/Supplement 0\n>> def\n/CMapName /TeX-cmsy10-builtin-0 def\n/CMapType 2 def\n1 begincodespacerange\n<00> <FF>\nendcodespacerange\n27 beginbfrange\n<08> <0C> <2295>\n<12> <13> <2286>\n<14> <15> <2264>\n<16> <17> <2AAF>\n<1A> <1B> <2282>\n<1C> <1D> <226A>\n<1E> <1F> <227A>\n<23> <24> <2193>\n<25> <26> <2197>\n<2B> <2C> <21D3>\n<3E> <3F> <22A4>\n<41> <5A> <0041>\n<5E> <5F> <2227>\n<60> <61> <22A2>\n<62> <63> <230A>\n<64> <65> <2308>\n<68> <69> <27E8>\n<76> <77> <2291>\n<79> <7A> <2020>\n<A9> <AA> <2295>\n<AD> <AF> <2297>\n<B5> <B6> <2286>\n<B7> <B8> <2264>\n<B9> <BA> <2AAF>\n<BD> <BE> <2282>\n<BF> <C0> <226A>\n<C1> <C2> <227A>\nendbfrange\n81 beginbfchar\n<00> <2212>\n<01> <00B7>\n<02> <00D7>\n<03> <2217>\n<04> <00F7>\n<05> <22C4>\n<06> <00B1>\n<07> <2213>\n<0D> <20DD>\n<0E> <25E6>\n<0F> <2022>\n<10> <224D>\n<11> <2261>\n<18> <223C>\n<19> <2248>\n<20> <2190>\n<21> <2192>\n<22> <2191>\n<27> <2243>\n<28> <21D0>\n<29> <21D2>\n<2A> <21D1>\n<2D> <2196>\n<2E> <2199>\n<2F> <221D>\n<30> <2032>\n<31> <221E>\n<32> <2208>\n<33> <220B>\n<34> <25B3>\n<35> <25BD>\n<36> <0338>\n<38> <2200>\n<39> <2203>\n<3A> <00AC>\n<3B> <2205>\n<3C> <211C>\n<3D> <2111>\n<40> <2135>\n<5B> <222A>\n<5C> <2229>\n<5D> <228E>\n<66> <007B>\n<67> <007D>\n<6A> <007C>\n<6B> <2225>\n<6C> <2195>\n<6D> <21D5>\n<6E> <005C>\n<6F> <2240>\n<70> <221A>\n<71> <2A3F>\n<72> <2207>\n<73> <222B>\n<74> <2294>\n<75> <2293>\n<78> <00A7>\n<7B> <00B6>\n<7C> <2663>\n<7D> <2662>\n<7E> <2661>\n<7F> <2660>\n<80> <2190>\n<A0> <0020>\n<A1> <2212>\n<A2> <00B7>\n<A3> <00D7>\n<A4> <2217>\n<A5> <00F7>\n<A6> <22C4>\n<A7> <00B1>\n<A8> <2213>\n<B0> <20DD>\n<B1> <25E6>\n<B2> <2022>\n<B3> <224D>\n<B4> <2261>\n<BB> <223C>\n<BC> <2248>\n<C3> <2190>\n<C4> <2660>\nendbfchar\nendcmap\nCMapName currentdict /CMap defineresource pop\nend\nend\n%%EndResource\n%%EOF\n"
+  },
+  {
+    "platform": "linux",
+    "page": 405,
+    "font": "/F62",
+    "base_font": "/HRUJHP+CMEX10",
+    "embedded_font_sha256": "424c7f91f3851d3dc36c78cb3aaba9884446fa5ac0c375b6b20b417fcd01c99a",
+    "to_unicode": "%!PS-Adobe-3.0 Resource-CMap\n%%DocumentNeededResources: ProcSet (CIDInit)\n%%IncludeResource: ProcSet (CIDInit)\n%%BeginResource: CMap (TeX-cmex10-builtin-0)\n%%Title: (TeX-cmex10-builtin-0 TeX cmex10-builtin 0)\n%%Version: 1.000\n%%EndComments\n/CIDInit /ProcSet findresource begin\n12 dict begin\nbegincmap\n/CIDSystemInfo\n<< /Registry (TeX)\n/Ordering (cmex10-builtin)\n/Supplement 0\n>> def\n/CMapName /TeX-cmex10-builtin-0 def\n/CMapType 2 def\n1 begincodespacerange\n<00> <FF>\nendcodespacerange\n1 beginbfrange\n<D7> <D8> <03A5>\nendbfrange\n31 beginbfchar\n<30> <F8EB>\n<31> <F8F6>\n<32> <F8EE>\n<33> <F8F9>\n<34> <F8F0>\n<35> <F8FB>\n<36> <F8EF>\n<37> <F8FA>\n<38> <F8F1>\n<39> <F8FC>\n<3A> <F8F3>\n<3B> <F8FE>\n<3C> <F8F2>\n<3D> <F8FD>\n<3E> <F8F4>\n<3F> <F8E6>\n<40> <F8ED>\n<41> <F8F8>\n<42> <F8EC>\n<43> <F8F7>\n<9F> <221A>\n<A0> <0020>\n<D0> <0393>\n<D1> <2206>\n<D2> <0398>\n<D3> <039B>\n<D4> <039E>\n<D5> <03A0>\n<D6> <03A3>\n<D9> <03A8>\n<DA> <2126>\nendbfchar\nendcmap\nCMapName currentdict /CMap defineresource pop\nend\nend\n%%EndResource\n%%EOF\n"
+  },
+  {
+    "platform": "linux",
+    "page": 405,
+    "font": "/F43",
+    "base_font": "/ZJONGS+CMMI8",
+    "embedded_font_sha256": "a2d3c851b155cd12ae0e1a8527a2c11a35e5ba63515e35003c7cc7c2dc3e5b45",
+    "to_unicode": "%!PS-Adobe-3.0 Resource-CMap\n%%DocumentNeededResources: ProcSet (CIDInit)\n%%IncludeResource: ProcSet (CIDInit)\n%%BeginResource: CMap (TeX-cmmi8-builtin-0)\n%%Title: (TeX-cmmi8-builtin-0 TeX cmmi8-builtin 0)\n%%Version: 1.000\n%%EndComments\n/CIDInit /ProcSet findresource begin\n12 dict begin\nbegincmap\n/CIDSystemInfo\n<< /Registry (TeX)\n/Ordering (cmmi8-builtin)\n/Supplement 0\n>> def\n/CMapName /TeX-cmmi8-builtin-0 def\n/CMapType 2 def\n1 begincodespacerange\n<00> <FF>\nendcodespacerange\n20 beginbfrange\n<07> <08> <03A5>\n<0B> <0E> <03B1>\n<10> <15> <03B6>\n<17> <18> <03BD>\n<19> <1A> <03C0>\n<1B> <1D> <03C3>\n<1F> <21> <03C7>\n<28> <29> <21BC>\n<2A> <2B> <21C0>\n<30> <39> <0030>\n<41> <5A> <0041>\n<5B> <5D> <266D>\n<61> <7A> <0061>\n<A8> <A9> <03A5>\n<AE> <B1> <03B1>\n<B3> <B8> <03B6>\n<BA> <BB> <03BD>\n<BC> <BD> <03C0>\n<BE> <C0> <03C3>\n<C2> <C3> <03C7>\nendbfrange\n48 beginbfchar\n<00> <0393>\n<01> <2206>\n<02> <0398>\n<03> <039B>\n<04> <039E>\n<05> <03A0>\n<06> <03A3>\n<09> <03A8>\n<0A> <2126>\n<0F> <03F5>\n<16> <00B5>\n<1E> <03D5>\n<22> <03B5>\n<23> <03D1>\n<24> <03D6>\n<25> <03F1>\n<26> <03C2>\n<27> <03C6>\n<2E> <25B7>\n<2F> <25C1>\n<3A> <002E>\n<3B> <002C>\n<3C> <003C>\n<3D> <002F>\n<3E> <003E>\n<3F> <22C6>\n<40> <2202>\n<5E> <2323>\n<5F> <2322>\n<60> <2113>\n<7B> <0131>\n<7C> <0237>\n<7D> <2118>\n<7E> <20D7>\n<80> <03C8>\n<A0> <0020>\n<A1> <0393>\n<A2> <2206>\n<A3> <0398>\n<A4> <039B>\n<A5> <039E>\n<A6> <03A0>\n<A7> <03A3>\n<AA> <03A8>\n<AD> <2126>\n<B2> <03F5>\n<B9> <00B5>\n<C1> <03D5>\nendbfchar\nendcmap\nCMapName currentdict /CMap defineresource pop\nend\nend\n%%EndResource\n%%EOF\n"
+  },
+  {
+    "platform": "linux",
+    "page": 405,
+    "font": "/F41",
+    "base_font": "/ZRXFPU+CMR6",
+    "embedded_font_sha256": "f61429f1ac00d5ba86753c96bdffda1f4cb0272c4fc04cfe29a3a31124921e1b",
+    "to_unicode": "%!PS-Adobe-3.0 Resource-CMap\n%%DocumentNeededResources: ProcSet (CIDInit)\n%%IncludeResource: ProcSet (CIDInit)\n%%BeginResource: CMap (TeX-cmr6-builtin-0)\n%%Title: (TeX-cmr6-builtin-0 TeX cmr6-builtin 0)\n%%Version: 1.000\n%%EndComments\n/CIDInit /ProcSet findresource begin\n12 dict begin\nbegincmap\n/CIDSystemInfo\n<< /Registry (TeX)\n/Ordering (cmr6-builtin)\n/Supplement 0\n>> def\n/CMapName /TeX-cmr6-builtin-0 def\n/CMapType 2 def\n1 begincodespacerange\n<00> <FF>\nendcodespacerange\n7 beginbfrange\n<07> <08> <03A5>\n<23> <26> <0023>\n<28> <3B> <0028>\n<3F> <5B> <003F>\n<61> <7A> <0061>\n<7B> <7C> <2013>\n<A8> <A9> <03A5>\nendbfrange\n78 beginbfchar\n<00> <0393>\n<01> <2206>\n<02> <0398>\n<03> <039B>\n<04> <039E>\n<05> <03A0>\n<06> <03A3>\n<09> <03A8>\n<0A> <2126>\n<0B> <00660066>\n<0C> <00660069>\n<0D> <0066006C>\n<0E> <006600660069>\n<0F> <00660066006C>\n<10> <0131>\n<11> <0237>\n<12> <0060>\n<13> <00B4>\n<14> <02C7>\n<15> <02D8>\n<16> <00AF>\n<17> <02DA>\n<18> <00B8>\n<19> <00DF>\n<1A> <00E6>\n<1B> <0153>\n<1C> <00F8>\n<1D> <00C6>\n<1E> <0152>\n<1F> <00D8>\n<21> <0021>\n<22> <201D>\n<27> <2019>\n<3C> <00A1>\n<3D> <003D>\n<3E> <00BF>\n<5C> <201C>\n<5D> <005D>\n<5E> <02C6>\n<5F> <02D9>\n<60> <2018>\n<7D> <02DD>\n<7E> <02DC>\n<7F> <00A8>\n<A0> <0020>\n<A1> <0393>\n<A2> <2206>\n<A3> <0398>\n<A4> <039B>\n<A5> <039E>\n<A6> <03A0>\n<A7> <03A3>\n<AA> <03A8>\n<AB> <00AD>\n<AC> <00A0>\n<AD> <2126>\n<AE> <00660066>\n<AF> <00660069>\n<B0> <0066006C>\n<B1> <006600660069>\n<B2> <00660066006C>\n<B3> <0131>\n<B4> <0237>\n<B5> <0060>\n<B6> <00B4>\n<B7> <02C7>\n<B8> <02D8>\n<B9> <00AF>\n<BA> <02DA>\n<BB> <00B8>\n<BC> <00DF>\n<BD> <00E6>\n<BE> <0153>\n<BF> <00F8>\n<C0> <00C6>\n<C1> <0152>\n<C2> <00D8>\n<C4> <00A8>\nendbfchar\nendcmap\nCMapName currentdict /CMap defineresource pop\nend\nend\n%%EndResource\n%%EOF\n"
+  },
+  {
+    "platform": "linux",
+    "page": 405,
+    "font": "/F40",
+    "base_font": "/XBZRNM+CMR8",
+    "embedded_font_sha256": "190c64ea73d3dc8371302714a42dfd3ecddfad5070bd13c3e78f4ee8b0b2298c",
+    "to_unicode": "%!PS-Adobe-3.0 Resource-CMap\n%%DocumentNeededResources: ProcSet (CIDInit)\n%%IncludeResource: ProcSet (CIDInit)\n%%BeginResource: CMap (TeX-cmr8-builtin-0)\n%%Title: (TeX-cmr8-builtin-0 TeX cmr8-builtin 0)\n%%Version: 1.000\n%%EndComments\n/CIDInit /ProcSet findresource begin\n12 dict begin\nbegincmap\n/CIDSystemInfo\n<< /Registry (TeX)\n/Ordering (cmr8-builtin)\n/Supplement 0\n>> def\n/CMapName /TeX-cmr8-builtin-0 def\n/CMapType 2 def\n1 begincodespacerange\n<00> <FF>\nendcodespacerange\n7 beginbfrange\n<07> <08> <03A5>\n<23> <26> <0023>\n<28> <3B> <0028>\n<3F> <5B> <003F>\n<61> <7A> <0061>\n<7B> <7C> <2013>\n<A8> <A9> <03A5>\nendbfrange\n78 beginbfchar\n<00> <0393>\n<01> <2206>\n<02> <0398>\n<03> <039B>\n<04> <039E>\n<05> <03A0>\n<06> <03A3>\n<09> <03A8>\n<0A> <2126>\n<0B> <00660066>\n<0C> <00660069>\n<0D> <0066006C>\n<0E> <006600660069>\n<0F> <00660066006C>\n<10> <0131>\n<11> <0237>\n<12> <0060>\n<13> <00B4>\n<14> <02C7>\n<15> <02D8>\n<16> <00AF>\n<17> <02DA>\n<18> <00B8>\n<19> <00DF>\n<1A> <00E6>\n<1B> <0153>\n<1C> <00F8>\n<1D> <00C6>\n<1E> <0152>\n<1F> <00D8>\n<21> <0021>\n<22> <201D>\n<27> <2019>\n<3C> <00A1>\n<3D> <003D>\n<3E> <00BF>\n<5C> <201C>\n<5D> <005D>\n<5E> <02C6>\n<5F> <02D9>\n<60> <2018>\n<7D> <02DD>\n<7E> <02DC>\n<7F> <00A8>\n<A0> <0020>\n<A1> <0393>\n<A2> <2206>\n<A3> <0398>\n<A4> <039B>\n<A5> <039E>\n<A6> <03A0>\n<A7> <03A3>\n<AA> <03A8>\n<AB> <00AD>\n<AC> <00A0>\n<AD> <2126>\n<AE> <00660066>\n<AF> <00660069>\n<B0> <0066006C>\n<B1> <006600660069>\n<B2> <00660066006C>\n<B3> <0131>\n<B4> <0237>\n<B5> <0060>\n<B6> <00B4>\n<B7> <02C7>\n<B8> <02D8>\n<B9> <00AF>\n<BA> <02DA>\n<BB> <00B8>\n<BC> <00DF>\n<BD> <00E6>\n<BE> <0153>\n<BF> <00F8>\n<C0> <00C6>\n<C1> <0152>\n<C2> <00D8>\n<C4> <00A8>\nendbfchar\nendcmap\nCMapName currentdict /CMap defineresource pop\nend\nend\n%%EndResource\n%%EOF\n"
+  },
+  {
+    "platform": "linux",
+    "page": 405,
+    "font": "/F63",
+    "base_font": "/GMBUNT+MSAM10",
+    "embedded_font_sha256": "b4e4420fccc13aa55400276c30069e021a95383c27bba855a135f9e80f8559fa",
+    "to_unicode": "%!PS-Adobe-3.0 Resource-CMap\n%%DocumentNeededResources: ProcSet (CIDInit)\n%%IncludeResource: ProcSet (CIDInit)\n%%BeginResource: CMap (TeX-msam10-builtin-0)\n%%Title: (TeX-msam10-builtin-0 TeX msam10-builtin 0)\n%%Version: 1.000\n%%EndComments\n/CIDInit /ProcSet findresource begin\n12 dict begin\nbegincmap\n/CIDSystemInfo\n<< /Registry (TeX)\n/Ordering (msam10-builtin)\n/Supplement 0\n>> def\n/CMapName /TeX-msam10-builtin-0 def\n/CMapType 2 def\n1 begincodespacerange\n<00> <FF>\nendcodespacerange\n20 beginbfrange\n<0D> <0E> <22A9>\n<1E> <1F> <21B0>\n<22> <23> <21AB>\n<29> <2A> <2234>\n<30> <31> <2A95>\n<32> <33> <22DE>\n<40> <41> <228F>\n<51> <52> <22DA>\n<53> <54> <2A8B>\n<59> <5A> <22BB>\n<5C> <5E> <2220>\n<62> <63> <22D0>\n<68> <69> <22CB>\n<6A> <6B> <2AC5>\n<6E> <6F> <226A>\n<70> <71> <231C>\n<78> <79> <231E>\n<7D> <7E> <229A>\n<B0> <B1> <22A9>\n<C1> <C2> <21B0>\nendbfrange\n100 beginbfchar\n<00> <22A1>\n<01> <229E>\n<02> <22A0>\n<03> <25A1>\n<04> <25A0>\n<06> <2662>\n<07> <2666>\n<08> <27F3>\n<09> <27F2>\n<0A> <21CC>\n<0B> <21CB>\n<0C> <229F>\n<0F> <22A8>\n<10> <21A0>\n<11> <219E>\n<12> <21D4>\n<13> <21D2>\n<14> <21C8>\n<15> <21CA>\n<16> <21BE>\n<17> <21C2>\n<18> <21BF>\n<19> <21C3>\n<1A> <21A3>\n<1B> <21A2>\n<1C> <21C6>\n<1D> <21C4>\n<20> <21DD>\n<21> <21AD>\n<24> <229C>\n<25> <227F>\n<26> <2273>\n<27> <2A86>\n<28> <22B8>\n<2B> <2251>\n<2C> <225C>\n<2D> <227E>\n<2E> <2272>\n<2F> <2A85>\n<34> <227C>\n<35> <2266>\n<36> <2A7D>\n<37> <2276>\n<38> <2035>\n<3A> <2253>\n<3B> <2252>\n<3C> <227D>\n<3D> <2267>\n<3E> <2A7E>\n<3F> <2277>\n<42> <25B7>\n<43> <25C1>\n<44> <22B5>\n<45> <22B4>\n<46> <22C6>\n<47> <226C>\n<48> <25BC>\n<49> <25B6>\n<4A> <25C0>\n<4D> <25B3>\n<4E> <25B2>\n<4F> <25BD>\n<50> <2256>\n<55> <00A5>\n<56> <21DB>\n<57> <21DA>\n<58> <2713>\n<5B> <2A5E>\n<5F> <221D>\n<60> <2323>\n<61> <2322>\n<64> <22D3>\n<65> <22D2>\n<66> <22CF>\n<67> <22CE>\n<6C> <224F>\n<6D> <224E>\n<72> <00AE>\n<73> <24C8>\n<74> <22D4>\n<75> <2214>\n<76> <223D>\n<77> <22CD>\n<7A> <2720>\n<7B> <2201>\n<7C> <22BA>\n<7F> <2296>\n<80> <21DD>\n<A0> <0020>\n<A1> <22A1>\n<A2> <229E>\n<A3> <22A0>\n<A4> <25A1>\n<A5> <25A0>\n<A7> <2662>\n<A8> <2666>\n<A9> <27F3>\n<AA> <27F2>\n<AD> <21CC>\n<AE> <21CB>\nendbfchar\n18 beginbfchar\n<AF> <229F>\n<B2> <22A8>\n<B3> <21A0>\n<B4> <219E>\n<B5> <21D4>\n<B6> <21D2>\n<B7> <21C8>\n<B8> <21CA>\n<B9> <21BE>\n<BA> <21C2>\n<BB> <21BF>\n<BC> <21C3>\n<BD> <21A3>\n<BE> <21A2>\n<BF> <21C6>\n<C0> <21C4>\n<C3> <21DD>\n<C4> <2296>\nendbfchar\nendcmap\nCMapName currentdict /CMap defineresource pop\nend\nend\n%%EndResource\n%%EOF\n"
+  },
+  {
+    "platform": "linux",
+    "page": 405,
+    "font": "/F46",
+    "base_font": "/FSLYUN+CMSY8",
+    "embedded_font_sha256": "8185a42720ef6fd209ca1bfafdd4d83cdd020733935c703aebda410edd211fbb",
+    "to_unicode": "%!PS-Adobe-3.0 Resource-CMap\n%%DocumentNeededResources: ProcSet (CIDInit)\n%%IncludeResource: ProcSet (CIDInit)\n%%BeginResource: CMap (TeX-cmsy8-builtin-0)\n%%Title: (TeX-cmsy8-builtin-0 TeX cmsy8-builtin 0)\n%%Version: 1.000\n%%EndComments\n/CIDInit /ProcSet findresource begin\n12 dict begin\nbegincmap\n/CIDSystemInfo\n<< /Registry (TeX)\n/Ordering (cmsy8-builtin)\n/Supplement 0\n>> def\n/CMapName /TeX-cmsy8-builtin-0 def\n/CMapType 2 def\n1 begincodespacerange\n<00> <FF>\nendcodespacerange\n27 beginbfrange\n<08> <0C> <2295>\n<12> <13> <2286>\n<14> <15> <2264>\n<16> <17> <2AAF>\n<1A> <1B> <2282>\n<1C> <1D> <226A>\n<1E> <1F> <227A>\n<23> <24> <2193>\n<25> <26> <2197>\n<2B> <2C> <21D3>\n<3E> <3F> <22A4>\n<41> <5A> <0041>\n<5E> <5F> <2227>\n<60> <61> <22A2>\n<62> <63> <230A>\n<64> <65> <2308>\n<68> <69> <27E8>\n<76> <77> <2291>\n<79> <7A> <2020>\n<A9> <AA> <2295>\n<AD> <AF> <2297>\n<B5> <B6> <2286>\n<B7> <B8> <2264>\n<B9> <BA> <2AAF>\n<BD> <BE> <2282>\n<BF> <C0> <226A>\n<C1> <C2> <227A>\nendbfrange\n81 beginbfchar\n<00> <2212>\n<01> <00B7>\n<02> <00D7>\n<03> <2217>\n<04> <00F7>\n<05> <22C4>\n<06> <00B1>\n<07> <2213>\n<0D> <20DD>\n<0E> <25E6>\n<0F> <2022>\n<10> <224D>\n<11> <2261>\n<18> <223C>\n<19> <2248>\n<20> <2190>\n<21> <2192>\n<22> <2191>\n<27> <2243>\n<28> <21D0>\n<29> <21D2>\n<2A> <21D1>\n<2D> <2196>\n<2E> <2199>\n<2F> <221D>\n<30> <2032>\n<31> <221E>\n<32> <2208>\n<33> <220B>\n<34> <25B3>\n<35> <25BD>\n<36> <0338>\n<38> <2200>\n<39> <2203>\n<3A> <00AC>\n<3B> <2205>\n<3C> <211C>\n<3D> <2111>\n<40> <2135>\n<5B> <222A>\n<5C> <2229>\n<5D> <228E>\n<66> <007B>\n<67> <007D>\n<6A> <007C>\n<6B> <2225>\n<6C> <2195>\n<6D> <21D5>\n<6E> <005C>\n<6F> <2240>\n<70> <221A>\n<71> <2A3F>\n<72> <2207>\n<73> <222B>\n<74> <2294>\n<75> <2293>\n<78> <00A7>\n<7B> <00B6>\n<7C> <2663>\n<7D> <2662>\n<7E> <2661>\n<7F> <2660>\n<80> <2190>\n<A0> <0020>\n<A1> <2212>\n<A2> <00B7>\n<A3> <00D7>\n<A4> <2217>\n<A5> <00F7>\n<A6> <22C4>\n<A7> <00B1>\n<A8> <2213>\n<B0> <20DD>\n<B1> <25E6>\n<B2> <2022>\n<B3> <224D>\n<B4> <2261>\n<BB> <223C>\n<BC> <2248>\n<C3> <2190>\n<C4> <2660>\nendbfchar\nendcmap\nCMapName currentdict /CMap defineresource pop\nend\nend\n%%EndResource\n%%EOF\n"
+  },
+  {
+    "platform": "linux",
+    "page": 655,
+    "font": "/F37",
+    "base_font": "/WAGEZJ+CMR10",
+    "embedded_font_sha256": "491ede63ecbd029e41633a0ac421d05caad41818b9bcf643f338a0ef276fee94",
+    "to_unicode": "%!PS-Adobe-3.0 Resource-CMap\n%%DocumentNeededResources: ProcSet (CIDInit)\n%%IncludeResource: ProcSet (CIDInit)\n%%BeginResource: CMap (TeX-cmr10-builtin-0)\n%%Title: (TeX-cmr10-builtin-0 TeX cmr10-builtin 0)\n%%Version: 1.000\n%%EndComments\n/CIDInit /ProcSet findresource begin\n12 dict begin\nbegincmap\n/CIDSystemInfo\n<< /Registry (TeX)\n/Ordering (cmr10-builtin)\n/Supplement 0\n>> def\n/CMapName /TeX-cmr10-builtin-0 def\n/CMapType 2 def\n1 begincodespacerange\n<00> <FF>\nendcodespacerange\n7 beginbfrange\n<07> <08> <03A5>\n<23> <26> <0023>\n<28> <3B> <0028>\n<3F> <5B> <003F>\n<61> <7A> <0061>\n<7B> <7C> <2013>\n<A8> <A9> <03A5>\nendbfrange\n78 beginbfchar\n<00> <0393>\n<01> <2206>\n<02> <0398>\n<03> <039B>\n<04> <039E>\n<05> <03A0>\n<06> <03A3>\n<09> <03A8>\n<0A> <2126>\n<0B> <00660066>\n<0C> <00660069>\n<0D> <0066006C>\n<0E> <006600660069>\n<0F> <00660066006C>\n<10> <0131>\n<11> <0237>\n<12> <0060>\n<13> <00B4>\n<14> <02C7>\n<15> <02D8>\n<16> <00AF>\n<17> <02DA>\n<18> <00B8>\n<19> <00DF>\n<1A> <00E6>\n<1B> <0153>\n<1C> <00F8>\n<1D> <00C6>\n<1E> <0152>\n<1F> <00D8>\n<21> <0021>\n<22> <201D>\n<27> <2019>\n<3C> <00A1>\n<3D> <003D>\n<3E> <00BF>\n<5C> <201C>\n<5D> <005D>\n<5E> <02C6>\n<5F> <02D9>\n<60> <2018>\n<7D> <02DD>\n<7E> <02DC>\n<7F> <00A8>\n<A0> <0020>\n<A1> <0393>\n<A2> <2206>\n<A3> <0398>\n<A4> <039B>\n<A5> <039E>\n<A6> <03A0>\n<A7> <03A3>\n<AA> <03A8>\n<AB> <00AD>\n<AC> <00A0>\n<AD> <2126>\n<AE> <00660066>\n<AF> <00660069>\n<B0> <0066006C>\n<B1> <006600660069>\n<B2> <00660066006C>\n<B3> <0131>\n<B4> <0237>\n<B5> <0060>\n<B6> <00B4>\n<B7> <02C7>\n<B8> <02D8>\n<B9> <00AF>\n<BA> <02DA>\n<BB> <00B8>\n<BC> <00DF>\n<BD> <00E6>\n<BE> <0153>\n<BF> <00F8>\n<C0> <00C6>\n<C1> <0152>\n<C2> <00D8>\n<C4> <00A8>\nendbfchar\nendcmap\nCMapName currentdict /CMap defineresource pop\nend\nend\n%%EndResource\n%%EOF\n"
+  },
+  {
+    "platform": "linux",
+    "page": 655,
+    "font": "/F60",
+    "base_font": "/KDVWTJ+CMMI10",
+    "embedded_font_sha256": "fe6c9612d29b40da80779ed0096e7e70713a9759af3cec822a6518dc9cc33931",
+    "to_unicode": "%!PS-Adobe-3.0 Resource-CMap\n%%DocumentNeededResources: ProcSet (CIDInit)\n%%IncludeResource: ProcSet (CIDInit)\n%%BeginResource: CMap (TeX-cmmi10-builtin-0)\n%%Title: (TeX-cmmi10-builtin-0 TeX cmmi10-builtin 0)\n%%Version: 1.000\n%%EndComments\n/CIDInit /ProcSet findresource begin\n12 dict begin\nbegincmap\n/CIDSystemInfo\n<< /Registry (TeX)\n/Ordering (cmmi10-builtin)\n/Supplement 0\n>> def\n/CMapName /TeX-cmmi10-builtin-0 def\n/CMapType 2 def\n1 begincodespacerange\n<00> <FF>\nendcodespacerange\n20 beginbfrange\n<07> <08> <03A5>\n<0B> <0E> <03B1>\n<10> <15> <03B6>\n<17> <18> <03BD>\n<19> <1A> <03C0>\n<1B> <1D> <03C3>\n<1F> <21> <03C7>\n<28> <29> <21BC>\n<2A> <2B> <21C0>\n<30> <39> <0030>\n<41> <5A> <0041>\n<5B> <5D> <266D>\n<61> <7A> <0061>\n<A8> <A9> <03A5>\n<AE> <B1> <03B1>\n<B3> <B8> <03B6>\n<BA> <BB> <03BD>\n<BC> <BD> <03C0>\n<BE> <C0> <03C3>\n<C2> <C3> <03C7>\nendbfrange\n48 beginbfchar\n<00> <0393>\n<01> <2206>\n<02> <0398>\n<03> <039B>\n<04> <039E>\n<05> <03A0>\n<06> <03A3>\n<09> <03A8>\n<0A> <2126>\n<0F> <03F5>\n<16> <00B5>\n<1E> <03D5>\n<22> <03B5>\n<23> <03D1>\n<24> <03D6>\n<25> <03F1>\n<26> <03C2>\n<27> <03C6>\n<2E> <25B7>\n<2F> <25C1>\n<3A> <002E>\n<3B> <002C>\n<3C> <003C>\n<3D> <002F>\n<3E> <003E>\n<3F> <22C6>\n<40> <2202>\n<5E> <2323>\n<5F> <2322>\n<60> <2113>\n<7B> <0131>\n<7C> <0237>\n<7D> <2118>\n<7E> <20D7>\n<80> <03C8>\n<A0> <0020>\n<A1> <0393>\n<A2> <2206>\n<A3> <0398>\n<A4> <039B>\n<A5> <039E>\n<A6> <03A0>\n<A7> <03A3>\n<AA> <03A8>\n<AD> <2126>\n<B2> <03F5>\n<B9> <00B5>\n<C1> <03D5>\nendbfchar\nendcmap\nCMapName currentdict /CMap defineresource pop\nend\nend\n%%EndResource\n%%EOF\n"
+  },
+  {
+    "platform": "linux",
+    "page": 655,
+    "font": "/F43",
+    "base_font": "/ZJONGS+CMMI8",
+    "embedded_font_sha256": "a2d3c851b155cd12ae0e1a8527a2c11a35e5ba63515e35003c7cc7c2dc3e5b45",
+    "to_unicode": "%!PS-Adobe-3.0 Resource-CMap\n%%DocumentNeededResources: ProcSet (CIDInit)\n%%IncludeResource: ProcSet (CIDInit)\n%%BeginResource: CMap (TeX-cmmi8-builtin-0)\n%%Title: (TeX-cmmi8-builtin-0 TeX cmmi8-builtin 0)\n%%Version: 1.000\n%%EndComments\n/CIDInit /ProcSet findresource begin\n12 dict begin\nbegincmap\n/CIDSystemInfo\n<< /Registry (TeX)\n/Ordering (cmmi8-builtin)\n/Supplement 0\n>> def\n/CMapName /TeX-cmmi8-builtin-0 def\n/CMapType 2 def\n1 begincodespacerange\n<00> <FF>\nendcodespacerange\n20 beginbfrange\n<07> <08> <03A5>\n<0B> <0E> <03B1>\n<10> <15> <03B6>\n<17> <18> <03BD>\n<19> <1A> <03C0>\n<1B> <1D> <03C3>\n<1F> <21> <03C7>\n<28> <29> <21BC>\n<2A> <2B> <21C0>\n<30> <39> <0030>\n<41> <5A> <0041>\n<5B> <5D> <266D>\n<61> <7A> <0061>\n<A8> <A9> <03A5>\n<AE> <B1> <03B1>\n<B3> <B8> <03B6>\n<BA> <BB> <03BD>\n<BC> <BD> <03C0>\n<BE> <C0> <03C3>\n<C2> <C3> <03C7>\nendbfrange\n48 beginbfchar\n<00> <0393>\n<01> <2206>\n<02> <0398>\n<03> <039B>\n<04> <039E>\n<05> <03A0>\n<06> <03A3>\n<09> <03A8>\n<0A> <2126>\n<0F> <03F5>\n<16> <00B5>\n<1E> <03D5>\n<22> <03B5>\n<23> <03D1>\n<24> <03D6>\n<25> <03F1>\n<26> <03C2>\n<27> <03C6>\n<2E> <25B7>\n<2F> <25C1>\n<3A> <002E>\n<3B> <002C>\n<3C> <003C>\n<3D> <002F>\n<3E> <003E>\n<3F> <22C6>\n<40> <2202>\n<5E> <2323>\n<5F> <2322>\n<60> <2113>\n<7B> <0131>\n<7C> <0237>\n<7D> <2118>\n<7E> <20D7>\n<80> <03C8>\n<A0> <0020>\n<A1> <0393>\n<A2> <2206>\n<A3> <0398>\n<A4> <039B>\n<A5> <039E>\n<A6> <03A0>\n<A7> <03A3>\n<AA> <03A8>\n<AD> <2126>\n<B2> <03F5>\n<B9> <00B5>\n<C1> <03D5>\nendbfchar\nendcmap\nCMapName currentdict /CMap defineresource pop\nend\nend\n%%EndResource\n%%EOF\n"
+  },
+  {
+    "platform": "linux",
+    "page": 655,
+    "font": "/F61",
+    "base_font": "/URDLQH+CMSY10",
+    "embedded_font_sha256": "6c5011b84bf3cc3784de7f37dd4eb381d6e18df7f6a4ba7482f46acde3995b1e",
+    "to_unicode": "%!PS-Adobe-3.0 Resource-CMap\n%%DocumentNeededResources: ProcSet (CIDInit)\n%%IncludeResource: ProcSet (CIDInit)\n%%BeginResource: CMap (TeX-cmsy10-builtin-0)\n%%Title: (TeX-cmsy10-builtin-0 TeX cmsy10-builtin 0)\n%%Version: 1.000\n%%EndComments\n/CIDInit /ProcSet findresource begin\n12 dict begin\nbegincmap\n/CIDSystemInfo\n<< /Registry (TeX)\n/Ordering (cmsy10-builtin)\n/Supplement 0\n>> def\n/CMapName /TeX-cmsy10-builtin-0 def\n/CMapType 2 def\n1 begincodespacerange\n<00> <FF>\nendcodespacerange\n27 beginbfrange\n<08> <0C> <2295>\n<12> <13> <2286>\n<14> <15> <2264>\n<16> <17> <2AAF>\n<1A> <1B> <2282>\n<1C> <1D> <226A>\n<1E> <1F> <227A>\n<23> <24> <2193>\n<25> <26> <2197>\n<2B> <2C> <21D3>\n<3E> <3F> <22A4>\n<41> <5A> <0041>\n<5E> <5F> <2227>\n<60> <61> <22A2>\n<62> <63> <230A>\n<64> <65> <2308>\n<68> <69> <27E8>\n<76> <77> <2291>\n<79> <7A> <2020>\n<A9> <AA> <2295>\n<AD> <AF> <2297>\n<B5> <B6> <2286>\n<B7> <B8> <2264>\n<B9> <BA> <2AAF>\n<BD> <BE> <2282>\n<BF> <C0> <226A>\n<C1> <C2> <227A>\nendbfrange\n81 beginbfchar\n<00> <2212>\n<01> <00B7>\n<02> <00D7>\n<03> <2217>\n<04> <00F7>\n<05> <22C4>\n<06> <00B1>\n<07> <2213>\n<0D> <20DD>\n<0E> <25E6>\n<0F> <2022>\n<10> <224D>\n<11> <2261>\n<18> <223C>\n<19> <2248>\n<20> <2190>\n<21> <2192>\n<22> <2191>\n<27> <2243>\n<28> <21D0>\n<29> <21D2>\n<2A> <21D1>\n<2D> <2196>\n<2E> <2199>\n<2F> <221D>\n<30> <2032>\n<31> <221E>\n<32> <2208>\n<33> <220B>\n<34> <25B3>\n<35> <25BD>\n<36> <0338>\n<38> <2200>\n<39> <2203>\n<3A> <00AC>\n<3B> <2205>\n<3C> <211C>\n<3D> <2111>\n<40> <2135>\n<5B> <222A>\n<5C> <2229>\n<5D> <228E>\n<66> <007B>\n<67> <007D>\n<6A> <007C>\n<6B> <2225>\n<6C> <2195>\n<6D> <21D5>\n<6E> <005C>\n<6F> <2240>\n<70> <221A>\n<71> <2A3F>\n<72> <2207>\n<73> <222B>\n<74> <2294>\n<75> <2293>\n<78> <00A7>\n<7B> <00B6>\n<7C> <2663>\n<7D> <2662>\n<7E> <2661>\n<7F> <2660>\n<80> <2190>\n<A0> <0020>\n<A1> <2212>\n<A2> <00B7>\n<A3> <00D7>\n<A4> <2217>\n<A5> <00F7>\n<A6> <22C4>\n<A7> <00B1>\n<A8> <2213>\n<B0> <20DD>\n<B1> <25E6>\n<B2> <2022>\n<B3> <224D>\n<B4> <2261>\n<BB> <223C>\n<BC> <2248>\n<C3> <2190>\n<C4> <2660>\nendbfchar\nendcmap\nCMapName currentdict /CMap defineresource pop\nend\nend\n%%EndResource\n%%EOF\n"
+  },
+  {
+    "platform": "linux",
+    "page": 655,
+    "font": "/F40",
+    "base_font": "/XBZRNM+CMR8",
+    "embedded_font_sha256": "190c64ea73d3dc8371302714a42dfd3ecddfad5070bd13c3e78f4ee8b0b2298c",
+    "to_unicode": "%!PS-Adobe-3.0 Resource-CMap\n%%DocumentNeededResources: ProcSet (CIDInit)\n%%IncludeResource: ProcSet (CIDInit)\n%%BeginResource: CMap (TeX-cmr8-builtin-0)\n%%Title: (TeX-cmr8-builtin-0 TeX cmr8-builtin 0)\n%%Version: 1.000\n%%EndComments\n/CIDInit /ProcSet findresource begin\n12 dict begin\nbegincmap\n/CIDSystemInfo\n<< /Registry (TeX)\n/Ordering (cmr8-builtin)\n/Supplement 0\n>> def\n/CMapName /TeX-cmr8-builtin-0 def\n/CMapType 2 def\n1 begincodespacerange\n<00> <FF>\nendcodespacerange\n7 beginbfrange\n<07> <08> <03A5>\n<23> <26> <0023>\n<28> <3B> <0028>\n<3F> <5B> <003F>\n<61> <7A> <0061>\n<7B> <7C> <2013>\n<A8> <A9> <03A5>\nendbfrange\n78 beginbfchar\n<00> <0393>\n<01> <2206>\n<02> <0398>\n<03> <039B>\n<04> <039E>\n<05> <03A0>\n<06> <03A3>\n<09> <03A8>\n<0A> <2126>\n<0B> <00660066>\n<0C> <00660069>\n<0D> <0066006C>\n<0E> <006600660069>\n<0F> <00660066006C>\n<10> <0131>\n<11> <0237>\n<12> <0060>\n<13> <00B4>\n<14> <02C7>\n<15> <02D8>\n<16> <00AF>\n<17> <02DA>\n<18> <00B8>\n<19> <00DF>\n<1A> <00E6>\n<1B> <0153>\n<1C> <00F8>\n<1D> <00C6>\n<1E> <0152>\n<1F> <00D8>\n<21> <0021>\n<22> <201D>\n<27> <2019>\n<3C> <00A1>\n<3D> <003D>\n<3E> <00BF>\n<5C> <201C>\n<5D> <005D>\n<5E> <02C6>\n<5F> <02D9>\n<60> <2018>\n<7D> <02DD>\n<7E> <02DC>\n<7F> <00A8>\n<A0> <0020>\n<A1> <0393>\n<A2> <2206>\n<A3> <0398>\n<A4> <039B>\n<A5> <039E>\n<A6> <03A0>\n<A7> <03A3>\n<AA> <03A8>\n<AB> <00AD>\n<AC> <00A0>\n<AD> <2126>\n<AE> <00660066>\n<AF> <00660069>\n<B0> <0066006C>\n<B1> <006600660069>\n<B2> <00660066006C>\n<B3> <0131>\n<B4> <0237>\n<B5> <0060>\n<B6> <00B4>\n<B7> <02C7>\n<B8> <02D8>\n<B9> <00AF>\n<BA> <02DA>\n<BB> <00B8>\n<BC> <00DF>\n<BD> <00E6>\n<BE> <0153>\n<BF> <00F8>\n<C0> <00C6>\n<C1> <0152>\n<C2> <00D8>\n<C4> <00A8>\nendbfchar\nendcmap\nCMapName currentdict /CMap defineresource pop\nend\nend\n%%EndResource\n%%EOF\n"
+  },
+  {
+    "platform": "linux",
+    "page": 655,
+    "font": "/F46",
+    "base_font": "/FSLYUN+CMSY8",
+    "embedded_font_sha256": "8185a42720ef6fd209ca1bfafdd4d83cdd020733935c703aebda410edd211fbb",
+    "to_unicode": "%!PS-Adobe-3.0 Resource-CMap\n%%DocumentNeededResources: ProcSet (CIDInit)\n%%IncludeResource: ProcSet (CIDInit)\n%%BeginResource: CMap (TeX-cmsy8-builtin-0)\n%%Title: (TeX-cmsy8-builtin-0 TeX cmsy8-builtin 0)\n%%Version: 1.000\n%%EndComments\n/CIDInit /ProcSet findresource begin\n12 dict begin\nbegincmap\n/CIDSystemInfo\n<< /Registry (TeX)\n/Ordering (cmsy8-builtin)\n/Supplement 0\n>> def\n/CMapName /TeX-cmsy8-builtin-0 def\n/CMapType 2 def\n1 begincodespacerange\n<00> <FF>\nendcodespacerange\n27 beginbfrange\n<08> <0C> <2295>\n<12> <13> <2286>\n<14> <15> <2264>\n<16> <17> <2AAF>\n<1A> <1B> <2282>\n<1C> <1D> <226A>\n<1E> <1F> <227A>\n<23> <24> <2193>\n<25> <26> <2197>\n<2B> <2C> <21D3>\n<3E> <3F> <22A4>\n<41> <5A> <0041>\n<5E> <5F> <2227>\n<60> <61> <22A2>\n<62> <63> <230A>\n<64> <65> <2308>\n<68> <69> <27E8>\n<76> <77> <2291>\n<79> <7A> <2020>\n<A9> <AA> <2295>\n<AD> <AF> <2297>\n<B5> <B6> <2286>\n<B7> <B8> <2264>\n<B9> <BA> <2AAF>\n<BD> <BE> <2282>\n<BF> <C0> <226A>\n<C1> <C2> <227A>\nendbfrange\n81 beginbfchar\n<00> <2212>\n<01> <00B7>\n<02> <00D7>\n<03> <2217>\n<04> <00F7>\n<05> <22C4>\n<06> <00B1>\n<07> <2213>\n<0D> <20DD>\n<0E> <25E6>\n<0F> <2022>\n<10> <224D>\n<11> <2261>\n<18> <223C>\n<19> <2248>\n<20> <2190>\n<21> <2192>\n<22> <2191>\n<27> <2243>\n<28> <21D0>\n<29> <21D2>\n<2A> <21D1>\n<2D> <2196>\n<2E> <2199>\n<2F> <221D>\n<30> <2032>\n<31> <221E>\n<32> <2208>\n<33> <220B>\n<34> <25B3>\n<35> <25BD>\n<36> <0338>\n<38> <2200>\n<39> <2203>\n<3A> <00AC>\n<3B> <2205>\n<3C> <211C>\n<3D> <2111>\n<40> <2135>\n<5B> <222A>\n<5C> <2229>\n<5D> <228E>\n<66> <007B>\n<67> <007D>\n<6A> <007C>\n<6B> <2225>\n<6C> <2195>\n<6D> <21D5>\n<6E> <005C>\n<6F> <2240>\n<70> <221A>\n<71> <2A3F>\n<72> <2207>\n<73> <222B>\n<74> <2294>\n<75> <2293>\n<78> <00A7>\n<7B> <00B6>\n<7C> <2663>\n<7D> <2662>\n<7E> <2661>\n<7F> <2660>\n<80> <2190>\n<A0> <0020>\n<A1> <2212>\n<A2> <00B7>\n<A3> <00D7>\n<A4> <2217>\n<A5> <00F7>\n<A6> <22C4>\n<A7> <00B1>\n<A8> <2213>\n<B0> <20DD>\n<B1> <25E6>\n<B2> <2022>\n<B3> <224D>\n<B4> <2261>\n<BB> <223C>\n<BC> <2248>\n<C3> <2190>\n<C4> <2660>\nendbfchar\nendcmap\nCMapName currentdict /CMap defineresource pop\nend\nend\n%%EndResource\n%%EOF\n"
+  },
+  {
+    "platform": "linux",
+    "page": 655,
+    "font": "/F62",
+    "base_font": "/HRUJHP+CMEX10",
+    "embedded_font_sha256": "424c7f91f3851d3dc36c78cb3aaba9884446fa5ac0c375b6b20b417fcd01c99a",
+    "to_unicode": "%!PS-Adobe-3.0 Resource-CMap\n%%DocumentNeededResources: ProcSet (CIDInit)\n%%IncludeResource: ProcSet (CIDInit)\n%%BeginResource: CMap (TeX-cmex10-builtin-0)\n%%Title: (TeX-cmex10-builtin-0 TeX cmex10-builtin 0)\n%%Version: 1.000\n%%EndComments\n/CIDInit /ProcSet findresource begin\n12 dict begin\nbegincmap\n/CIDSystemInfo\n<< /Registry (TeX)\n/Ordering (cmex10-builtin)\n/Supplement 0\n>> def\n/CMapName /TeX-cmex10-builtin-0 def\n/CMapType 2 def\n1 begincodespacerange\n<00> <FF>\nendcodespacerange\n1 beginbfrange\n<D7> <D8> <03A5>\nendbfrange\n31 beginbfchar\n<30> <F8EB>\n<31> <F8F6>\n<32> <F8EE>\n<33> <F8F9>\n<34> <F8F0>\n<35> <F8FB>\n<36> <F8EF>\n<37> <F8FA>\n<38> <F8F1>\n<39> <F8FC>\n<3A> <F8F3>\n<3B> <F8FE>\n<3C> <F8F2>\n<3D> <F8FD>\n<3E> <F8F4>\n<3F> <F8E6>\n<40> <F8ED>\n<41> <F8F8>\n<42> <F8EC>\n<43> <F8F7>\n<9F> <221A>\n<A0> <0020>\n<D0> <0393>\n<D1> <2206>\n<D2> <0398>\n<D3> <039B>\n<D4> <039E>\n<D5> <03A0>\n<D6> <03A3>\n<D9> <03A8>\n<DA> <2126>\nendbfchar\nendcmap\nCMapName currentdict /CMap defineresource pop\nend\nend\n%%EndResource\n%%EOF\n"
+  }
+]

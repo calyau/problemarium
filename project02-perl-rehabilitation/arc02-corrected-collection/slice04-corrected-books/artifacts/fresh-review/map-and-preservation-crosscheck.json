@@ -1,0 +1,144 @@
+{
+  "source_pin": "6ea89292546a5dc8bf4137fcce57c6aba9a8ec47",
+  "all_four_large_maps_loaded_and_inspected_programmatically": true,
+  "maps": {
+    "source-readiness-and-allowlist.json": {
+      "sha256": "74d5f68292a8fecdd7a36937d7033ce7d39a63c2b1854980e783815a70afd216",
+      "bytes": 79378
+    },
+    "selected-reference-map.json": {
+      "sha256": "46ab94df44778728eef03a1444e8d47395285476243eb0342d6b59160f31c018",
+      "bytes": 86830
+    },
+    "cross-phase-alias-readiness.json": {
+      "sha256": "9ec09b61c455896144a0419c08bcc7ecbca681dda2e9e4e4032e06c484ebe5c6",
+      "bytes": 21243
+    },
+    "caption-fit-readiness.json": {
+      "sha256": "99a7863b379cb1c229ef19d259d81ec01b5837fcc2a6883e9068efe36df929b4",
+      "bytes": 4157
+    }
+  },
+  "selected_tex_set_matches": 365,
+  "selected_asset_set_matches": 439,
+  "all_export_rows_match": 40,
+  "all_literal_reference_map_rows_match": 405,
+  "all_selected_tex_and_assets_unchanged_since_0bce": true,
+  "keyspace_rows": [
+    {
+      "macro": "label",
+      "star": false,
+      "arguments": [
+        "underdamped\nsolution "
+      ],
+      "line": 46,
+      "path": "Problems/04-Mechanical-Systems/009-Car-Suspension-1/Car-Suspension-1-solution.tex",
+      "book": "main",
+      "scope": "Problems/04-Mechanical-Systems/009-Car-Suspension-1/S"
+    },
+    {
+      "macro": "label",
+      "star": false,
+      "arguments": [
+        "critically damped solution"
+      ],
+      "line": 60,
+      "path": "Problems/04-Mechanical-Systems/009-Car-Suspension-1/Car-Suspension-1-solution.tex",
+      "book": "main",
+      "scope": "Problems/04-Mechanical-Systems/009-Car-Suspension-1/S"
+    },
+    {
+      "macro": "ref",
+      "star": false,
+      "arguments": [
+        "underdamped solution "
+      ],
+      "line": 64,
+      "path": "Problems/04-Mechanical-Systems/009-Car-Suspension-1/Car-Suspension-1-solution.tex",
+      "book": "main",
+      "scope": "Problems/04-Mechanical-Systems/009-Car-Suspension-1/S"
+    },
+    {
+      "macro": "ref",
+      "star": false,
+      "arguments": [
+        "critically damped solution"
+      ],
+      "line": 80,
+      "path": "Problems/04-Mechanical-Systems/009-Car-Suspension-1/Car-Suspension-1-solution.tex",
+      "book": "main",
+      "scope": "Problems/04-Mechanical-Systems/009-Car-Suspension-1/S"
+    },
+    {
+      "macro": "label",
+      "star": false,
+      "arguments": [
+        "underdamped solution "
+      ],
+      "line": 37,
+      "path": "Problems/04-Mechanical-Systems/024-Car-Suspension-2/Car-Suspension-2-solution.tex",
+      "book": "main",
+      "scope": "Problems/04-Mechanical-Systems/024-Car-Suspension-2/S"
+    },
+    {
+      "macro": "label",
+      "star": false,
+      "arguments": [
+        "critically damped solution"
+      ],
+      "line": 57,
+      "path": "Problems/04-Mechanical-Systems/024-Car-Suspension-2/Car-Suspension-2-solution.tex",
+      "book": "main",
+      "scope": "Problems/04-Mechanical-Systems/024-Car-Suspension-2/S"
+    },
+    {
+      "macro": "ref",
+      "star": false,
+      "arguments": [
+        "underdamped solution "
+      ],
+      "line": 61,
+      "path": "Problems/04-Mechanical-Systems/024-Car-Suspension-2/Car-Suspension-2-solution.tex",
+      "book": "main",
+      "scope": "Problems/04-Mechanical-Systems/024-Car-Suspension-2/S"
+    },
+    {
+      "macro": "ref",
+      "star": false,
+      "arguments": [
+        "critically damped solution"
+      ],
+      "line": 76,
+      "path": "Problems/04-Mechanical-Systems/024-Car-Suspension-2/Car-Suspension-2-solution.tex",
+      "book": "main",
+      "scope": "Problems/04-Mechanical-Systems/024-Car-Suspension-2/S"
+    }
+  ],
+  "source_url_rows": [
+    {
+      "macro": "href",
+      "star": false,
+      "arguments": [
+        "../activlab/activlab.html",
+        "ActivLab"
+      ],
+      "line": 34,
+      "path": "Problems/10-Differential-Equations/001-diff-eq-1/diff-eq-1-solution.tex",
+      "book": "main",
+      "scope": "Problems/10-Differential-Equations/001-diff-eq-1/S"
+    },
+    {
+      "macro": "href",
+      "star": false,
+      "arguments": [
+        "../ActivLab/activlab.html",
+        "ActivLab"
+      ],
+      "line": 43,
+      "path": "Problems/10-Differential-Equations/002-diff-eq-2/diff-eq-2-solution.tex",
+      "book": "main",
+      "scope": "Problems/10-Differential-Equations/002-diff-eq-2/S"
+    }
+  ],
+  "repeated_figure_label_scopes": []
+}

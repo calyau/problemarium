@@ -1,0 +1,16 @@
+[
+  {
+    "scope": "ProblemsNew/New/014-R13/P",
+    "label": "prob:id:ProblemsNew/New/014-R13/P",
+    "number": "1.1",
+    "page": 4,
+    "destination": "subsection.4"
+  },
+  {
+    "scope": "ProblemsNew/New/014-R13/S",
+    "label": "prob:id:ProblemsNew/New/014-R13/S",
+    "number": "1.1",
+    "page": 6,
+    "destination": "subsection.8"
+  }
+]

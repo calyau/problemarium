@@ -1,0 +1,555 @@
+[
+  {
+    "scope": "Problems/01-1st-Order-Systems/001-First-Order/S",
+    "page": 264,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/02-2nd-Order-Systems/003-Second-Order-Derivation/S",
+    "page": 275,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/02-2nd-Order-Systems/004-Second-Order-Derivation-2/S",
+    "page": 276,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/03-Higher-Order-Systems/001-structure-higher/S",
+    "page": 277,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/004-Hoisting-for-Engineers/S",
+    "page": 289,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/006-Engine-Vibration/S",
+    "page": 295,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/012-Nonlinear-Rotational-System/S",
+    "page": 312,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/015-Modeling/S",
+    "page": 317,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/04-Mechanical-Systems/016-Small-Motion/S",
+    "page": 318,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/05-Electrical-Systems/001-Camera-Flash/S",
+    "page": 356,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/05-Electrical-Systems/003-Loaded-Motor/S",
+    "page": 362,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/06-Fluid-Systems/002-fluid-leak/S",
+    "page": 365,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/09-Op-Amps/001-Opamp-Arithmetic/S",
+    "page": 407,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/09-Op-Amps/002-Inverting-Op-Amp/S",
+    "page": 408,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/09-Op-Amps/003-Opamp-Transfer-Function/S",
+    "page": 409,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/09-Op-Amps/007-Op-Amp-Block/S",
+    "page": 416,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/10-Differential-Equations/007-Input-Output/S",
+    "page": 440,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/10-Differential-Equations/011-Nonlinear-String-System/S",
+    "page": 447,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/11-Frequency-Response/001-Circuit-Bode-Plots/S",
+    "page": 452,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/11-Frequency-Response/005-Pole-Zero-Plots/S",
+    "page": 462,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/13-Controls/002-Lead-Controller/S",
+    "page": 498,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/13-Controls/007-P-and-PI/S",
+    "page": 510,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/14-Motors-and-Transformers/009-inertiagear/S",
+    "page": 526,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/14-Motors-and-Transformers/010-motordrivenload/S",
+    "page": 527,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/15-MATLAB-and-Simulink/003-Simulink-Introduction/S",
+    "page": 534,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/16-Case-Studies/014-Mousetrap-1/S",
+    "page": 573,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/16-Case-Studies/015-Mousetrap-2/S",
+    "page": 574,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/16-Case-Studies/016-Mousetrap-3/S",
+    "page": 575,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/16-Case-Studies/017-Mousetrap-4/S",
+    "page": 576,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/16-Case-Studies/019-Servo-Position-Control/S",
+    "page": 583,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/16-Case-Studies/020-Servo-Frequency-Compensation/S",
+    "page": 584,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/16-Case-Studies/021-Servo-Torque-Disturbance/S",
+    "page": 585,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/17-Quiz-Problems/002-Complex-Translation/S",
+    "page": 607,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/17-Quiz-Problems/005-Mass-Spring-Damper-Dynamics/S",
+    "page": 610,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/17-Quiz-Problems/008-Sailing-For-Engineers/S",
+    "page": 615,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/17-Quiz-Problems/009-Second-Order-Step/S",
+    "page": 616,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/17-Quiz-Problems/010-Spring-Damper-Dynamics/S",
+    "page": 617,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/17-Quiz-Problems/011-Blocks-for-op-amp-circuit/S",
+    "page": 618,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/17-Quiz-Problems/012-Car-Fender-Protection/S",
+    "page": 619,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/17-Quiz-Problems/013-Cu-Flywheel-with-Eddy-Current-Damper/S",
+    "page": 620,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/17-Quiz-Problems/014-Current-Driven-RC-Circuit/S",
+    "page": 621,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/17-Quiz-Problems/015-Driven-Mass-Spring-System/S",
+    "page": 622,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/17-Quiz-Problems/016-Flywheel-Driven-by-Hanging-Mass/S",
+    "page": 623,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/17-Quiz-Problems/017-Homogeneous-2nd-Order-DE/S",
+    "page": 624,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/17-Quiz-Problems/018-Match-Pole-Zero-with-Step/S",
+    "page": 625,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/17-Quiz-Problems/019-Opamp-Block-Transfer-Functions/S",
+    "page": 626,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/17-Quiz-Problems/020-Piston-with-2nd-Order-Translation/S",
+    "page": 627,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/17-Quiz-Problems/021-Pole-Zero-Bode-Matching/S",
+    "page": 628,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/17-Quiz-Problems/022-Power-Semiconductor-Thermal-Problem/S",
+    "page": 629,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/17-Quiz-Problems/023-Submersible-Hoist-System/S",
+    "page": 630,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/17-Quiz-Problems/024-Transfer-Function-from-Pole-Zero-Plot/S",
+    "page": 631,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/17-Quiz-Problems/025-Vaccine-cooler/S",
+    "page": 632,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/17-Quiz-Problems/026-Voltage-Driven-RRC-Circuit/S",
+    "page": 633,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/17-Quiz-Problems/027-Linear-Mech-Pos-Source/S",
+    "page": 634,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/17-Quiz-Problems/028-Nonlinear-Fluid-Response/S",
+    "page": 635,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/17-Quiz-Problems/029-Thermal-Power-Chip-Analysis/S",
+    "page": 636,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/17-Quiz-Problems/030-current-divider/S",
+    "page": 637,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/17-Quiz-Problems/031-current-voltage-network/S",
+    "page": 638,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/17-Quiz-Problems/032-motorwithdamper/S",
+    "page": 639,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/17-Quiz-Problems/033-patient-therapy/S",
+    "page": 640,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/17-Quiz-Problems/034-delay-transfer-function/S",
+    "page": 641,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/17-Quiz-Problems/035-laplace-and-complex/S",
+    "page": 642,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/17-Quiz-Problems/036-mechanical-stiffness/S",
+    "page": 643,
+    "state": "absent",
+    "actual_message": "No written solution is included in this archive.",
+    "status": "truthful absent notice"
+  },
+  {
+    "scope": "Problems/19-Recitation-Problems/001-R1/S",
+    "page": 647,
+    "state": "placeholder",
+    "actual_message": "No written solution is available in the selected archive file; the source contains the placeholder statement.",
+    "status": "SUPERSEDED: inaccurate representation; correction required"
+  },
+  {
+    "scope": "Problems/19-Recitation-Problems/007-R7/S",
+    "page": 661,
+    "state": "placeholder",
+    "actual_message": "No written solution is available in the selected archive file; the source contains the placeholder statement.",
+    "status": "SUPERSEDED: inaccurate representation; correction required"
+  },
+  {
+    "scope": "Problems/19-Recitation-Problems/008-R8/S",
+    "page": 662,
+    "state": "placeholder",
+    "actual_message": "No written solution is available in the selected archive file; the source contains the placeholder statement.",
+    "status": "SUPERSEDED: inaccurate representation; correction required"
+  },
+  {
+    "scope": "Problems/19-Recitation-Problems/009-R9/S",
+    "page": 663,
+    "state": "placeholder",
+    "actual_message": "No written solution is available in the selected archive file; the source contains the placeholder statement.",
+    "status": "SUPERSEDED: inaccurate representation; correction required"
+  },
+  {
+    "scope": "Problems/19-Recitation-Problems/010-R10/S",
+    "page": 664,
+    "state": "placeholder",
+    "actual_message": "No written solution is available in the selected archive file; the source contains the placeholder statement.",
+    "status": "SUPERSEDED: inaccurate representation; correction required"
+  },
+  {
+    "scope": "Problems/19-Recitation-Problems/012-R11/S",
+    "page": 667,
+    "state": "placeholder",
+    "actual_message": "No written solution is available in the selected archive file; the source contains the placeholder statement.",
+    "status": "SUPERSEDED: inaccurate representation; correction required"
+  },
+  {
+    "scope": "Problems/19-Recitation-Problems/013-R12/S",
+    "page": 668,
+    "state": "placeholder",
+    "actual_message": "No written solution is available in the selected archive file; the source contains the placeholder statement.",
+    "status": "SUPERSEDED: inaccurate representation; correction required"
+  },
+  {
+    "scope": "Problems/19-Recitation-Problems/014-R13/S",
+    "page": 669,
+    "state": "placeholder",
+    "actual_message": "No written solution is available in the selected archive file; the source contains the placeholder statement.",
+    "status": "SUPERSEDED: inaccurate representation; correction required"
+  },
+  {
+    "scope": "Problems/20-Recitation-Quizzes/007-R7Q/S",
+    "page": 676,
+    "state": "placeholder",
+    "actual_message": "No written solution is available in the selected archive file; the source contains the placeholder statement.",
+    "status": "SUPERSEDED: inaccurate representation; correction required"
+  },
+  {
+    "scope": "Problems/20-Recitation-Quizzes/008-R8Q/S",
+    "page": 677,
+    "state": "placeholder",
+    "actual_message": "No written solution is available in the selected archive file; the source contains the placeholder statement.",
+    "status": "SUPERSEDED: inaccurate representation; correction required"
+  },
+  {
+    "scope": "Problems/20-Recitation-Quizzes/009-R9Q/S",
+    "page": 678,
+    "state": "placeholder",
+    "actual_message": "No written solution is available in the selected archive file; the source contains the placeholder statement.",
+    "status": "SUPERSEDED: inaccurate representation; correction required"
+  },
+  {
+    "scope": "Problems/20-Recitation-Quizzes/010-R10Q/S",
+    "page": 679,
+    "state": "placeholder",
+    "actual_message": "No written solution is available in the selected archive file; the source contains the placeholder statement.",
+    "status": "SUPERSEDED: inaccurate representation; correction required"
+  },
+  {
+    "scope": "Problems/20-Recitation-Quizzes/011-R10AQ/S",
+    "page": 680,
+    "state": "placeholder",
+    "actual_message": "No written solution is available in the selected archive file; the source contains the placeholder statement.",
+    "status": "SUPERSEDED: inaccurate representation; correction required"
+  },
+  {
+    "scope": "Problems/20-Recitation-Quizzes/012-R11Q/S",
+    "page": 681,
+    "state": "placeholder",
+    "actual_message": "No written solution is available in the selected archive file; the source contains the placeholder statement.",
+    "status": "SUPERSEDED: inaccurate representation; correction required"
+  },
+  {
+    "scope": "Problems/20-Recitation-Quizzes/013-R12Q/S",
+    "page": 682,
+    "state": "placeholder",
+    "actual_message": "No written solution is available in the selected archive file; the source contains the placeholder statement.",
+    "status": "SUPERSEDED: inaccurate representation; correction required"
+  },
+  {
+    "scope": "Problems/20-Recitation-Quizzes/014-R13Q/S",
+    "page": 683,
+    "state": "placeholder",
+    "actual_message": "No written solution is available in the selected archive file; the source contains the placeholder statement.",
+    "status": "SUPERSEDED: inaccurate representation; correction required"
+  }
+]

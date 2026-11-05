@@ -1,0 +1,1906 @@
+[
+  {
+    "path": "Problems/01-1st-Order-Systems/001-First-Order/First-Order.tex",
+    "scope": "Problems/01-1st-Order-Systems/001-First-Order/P",
+    "raw_key": "Amp-Time",
+    "local_target_count": 1,
+    "actual_asset": "Problems/01-1st-Order-Systems/001-First-Order/Amp-Time.pdf"
+  },
+  {
+    "path": "Problems/02-2nd-Order-Systems/002-Second-Order/Second-Order.tex",
+    "scope": "Problems/02-2nd-Order-Systems/002-Second-Order/P",
+    "raw_key": "Settling",
+    "local_target_count": 1,
+    "actual_asset": "Problems/02-2nd-Order-Systems/002-Second-Order/Settling.pdf"
+  },
+  {
+    "path": "Problems/03-Higher-Order-Systems/002-structure-higher/structure-higher-solution.tex",
+    "scope": "Problems/03-Higher-Order-Systems/002-structure-higher/S",
+    "raw_key": "pset_2_p1_case1_xi",
+    "local_target_count": 1,
+    "actual_asset": "Problems/03-Higher-Order-Systems/002-structure-higher/pset_2_p1_case1_xi.pdf"
+  },
+  {
+    "path": "Problems/03-Higher-Order-Systems/002-structure-higher/structure-higher-solution.tex",
+    "scope": "Problems/03-Higher-Order-Systems/002-structure-higher/S",
+    "raw_key": "pset_2_p1_case3_xi",
+    "local_target_count": 1,
+    "actual_asset": "Problems/03-Higher-Order-Systems/002-structure-higher/pset_2_p1_case3_xi.pdf"
+  },
+  {
+    "path": "Problems/03-Higher-Order-Systems/002-structure-higher/structure-higher-solution.tex",
+    "scope": "Problems/03-Higher-Order-Systems/002-structure-higher/S",
+    "raw_key": "pset_2_p1_case1_1",
+    "local_target_count": 1,
+    "actual_asset": "Problems/03-Higher-Order-Systems/002-structure-higher/pset_2_p1_case1_1.pdf"
+  },
+  {
+    "path": "Problems/03-Higher-Order-Systems/002-structure-higher/structure-higher-solution.tex",
+    "scope": "Problems/03-Higher-Order-Systems/002-structure-higher/S",
+    "raw_key": "pset_2_p1_case3_1",
+    "local_target_count": 1,
+    "actual_asset": "Problems/03-Higher-Order-Systems/002-structure-higher/pset_2_p1_case3_1.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/001-Balloon/Balloon.tex",
+    "scope": "Problems/04-Mechanical-Systems/001-Balloon/P",
+    "raw_key": "balloonfig",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/001-Balloon/BalloonFig.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/001-Balloon/Balloon-Solution.tex",
+    "scope": "Problems/04-Mechanical-Systems/001-Balloon/S",
+    "raw_key": "2_003HW_6Sol_1",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/001-Balloon/2_003HW_6Sol_1.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/002-Bungee-Jumper/Bungee-Jumper-Solution.tex",
+    "scope": "Problems/04-Mechanical-Systems/002-Bungee-Jumper/S",
+    "raw_key": "2_003HW_4Sol_3",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/002-Bungee-Jumper/2_003HW_4Sol_3.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/003-Elevator-Model/Elevator-Model.tex",
+    "scope": "Problems/04-Mechanical-Systems/003-Elevator-Model/P",
+    "raw_key": "Elevator-ModelFig",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/003-Elevator-Model/Elevator-ModelFig.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/004-Hoisting-for-Engineers/Hoisting-for-Engineers.tex",
+    "scope": "Problems/04-Mechanical-Systems/004-Hoisting-for-Engineers/P",
+    "raw_key": "hoist",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/004-Hoisting-for-Engineers/hoist.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/005-Blocked-Springs/Blocked-Springs.tex",
+    "scope": "Problems/04-Mechanical-Systems/005-Blocked-Springs/P",
+    "raw_key": "Blocked-SpringsFig",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/005-Blocked-Springs/Blocked-SpringsFig.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/005-Blocked-Springs/Blocked-Springs-Solution.tex",
+    "scope": "Problems/04-Mechanical-Systems/005-Blocked-Springs/S",
+    "raw_key": "2_003HW_6Sol_2_1",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/005-Blocked-Springs/2_003HW_6Sol_2_1.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/005-Blocked-Springs/Blocked-Springs-Solution.tex",
+    "scope": "Problems/04-Mechanical-Systems/005-Blocked-Springs/S",
+    "raw_key": "2_003HW_6Sol_2_2",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/005-Blocked-Springs/2_003HW_6Sol_2_2.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/005-Blocked-Springs/Blocked-Springs-Solution.tex",
+    "scope": "Problems/04-Mechanical-Systems/005-Blocked-Springs/S",
+    "raw_key": "2_003HW_6Sol_2_3",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/005-Blocked-Springs/2_003HW_6Sol_2_3.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/007-Garage-Door/Garage-Door.tex",
+    "scope": "Problems/04-Mechanical-Systems/007-Garage-Door/P",
+    "raw_key": "Garage-DoorFig",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/007-Garage-Door/Garage-DoorFig.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/007-Garage-Door/Garage-Door.tex",
+    "scope": "Problems/04-Mechanical-Systems/007-Garage-Door/P",
+    "raw_key": "Garage-DoorFig2",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/007-Garage-Door/Garage-DoorFig2.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/008-Rotating-Damped/Rotating-Damped.tex",
+    "scope": "Problems/04-Mechanical-Systems/008-Rotating-Damped/P",
+    "raw_key": "Rotating-DampedFig",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/008-Rotating-Damped/Rotating-DampedFig.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/008-Rotating-Damped/Rotating-Damped-Solution.tex",
+    "scope": "Problems/04-Mechanical-Systems/008-Rotating-Damped/S",
+    "raw_key": "2_003HW_8Sol_2_M",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/008-Rotating-Damped/2_003HW_8Sol_2_M.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/008-Rotating-Damped/Rotating-Damped-Solution.tex",
+    "scope": "Problems/04-Mechanical-Systems/008-Rotating-Damped/S",
+    "raw_key": "2_003HW_8Sol_2_p",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/008-Rotating-Damped/2_003HW_8Sol_2_p.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/009-Car-Suspension-1/Car-Suspension-1.tex",
+    "scope": "Problems/04-Mechanical-Systems/009-Car-Suspension-1/P",
+    "raw_key": "Car-Suspension",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/009-Car-Suspension-1/Car-Suspension.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/009-Car-Suspension-1/Car-Suspension-1-solution.tex",
+    "scope": "Problems/04-Mechanical-Systems/009-Car-Suspension-1/S",
+    "raw_key": "car1",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/009-Car-Suspension-1/car1.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/010-disk-drive/disk-drive.tex",
+    "scope": "Problems/04-Mechanical-Systems/010-disk-drive/P",
+    "raw_key": "disk_drive",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/010-disk-drive/disk_drive.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/010-disk-drive/disk-drive-solution.tex",
+    "scope": "Problems/04-Mechanical-Systems/010-disk-drive/S",
+    "raw_key": "disk_drive_f1",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/010-disk-drive/disk_drive_f1.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/010-disk-drive/disk-drive-solution.tex",
+    "scope": "Problems/04-Mechanical-Systems/010-disk-drive/S",
+    "raw_key": "disk_drive_d",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/010-disk-drive/disk_drive_d.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/010-disk-drive/disk-drive-solution.tex",
+    "scope": "Problems/04-Mechanical-Systems/010-disk-drive/S",
+    "raw_key": "disk_drive_d",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/010-disk-drive/disk_drive_d.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/011-Crashworthiness/Crashworthiness-Solution.tex",
+    "scope": "Problems/04-Mechanical-Systems/011-Crashworthiness/S",
+    "raw_key": "CrashworthinessFig",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/011-Crashworthiness/CrashworthinessFig.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/011-Crashworthiness/Crashworthiness-Solution.tex",
+    "scope": "Problems/04-Mechanical-Systems/011-Crashworthiness/S",
+    "raw_key": "2_003HW_6Sol_3_2",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/011-Crashworthiness/2_003HW_6Sol_3_2.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/011-Crashworthiness/Crashworthiness-Solution.tex",
+    "scope": "Problems/04-Mechanical-Systems/011-Crashworthiness/S",
+    "raw_key": "2_003HW_6Sol_3_4",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/011-Crashworthiness/2_003HW_6Sol_3_4.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/012-Nonlinear-Rotational-System/Nonlinear-Rotational-System.tex",
+    "scope": "Problems/04-Mechanical-Systems/012-Nonlinear-Rotational-System/P",
+    "raw_key": "nonlinear_rot",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/012-Nonlinear-Rotational-System/nonlinear_rot.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/013-developing-diffeq/developing-diffeq.tex",
+    "scope": "Problems/04-Mechanical-Systems/013-developing-diffeq/P",
+    "raw_key": "ddefig",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/013-developing-diffeq/ddefig.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/013-developing-diffeq/developing-diffeq-solution.tex",
+    "scope": "Problems/04-Mechanical-Systems/013-developing-diffeq/S",
+    "raw_key": "rotate",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/013-developing-diffeq/rotate.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/013-developing-diffeq/developing-diffeq-solution.tex",
+    "scope": "Problems/04-Mechanical-Systems/013-developing-diffeq/S",
+    "raw_key": "trans",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/013-developing-diffeq/trans.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/013-developing-diffeq/developing-diffeq-solution.tex",
+    "scope": "Problems/04-Mechanical-Systems/013-developing-diffeq/S",
+    "raw_key": "rotatefbd",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/013-developing-diffeq/rotatefbd.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/013-developing-diffeq/developing-diffeq-solution.tex",
+    "scope": "Problems/04-Mechanical-Systems/013-developing-diffeq/S",
+    "raw_key": "transfbd",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/013-developing-diffeq/transfbd.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/014-MK-Freq-Response/MK-Freq-Response-Solution.tex",
+    "scope": "Problems/04-Mechanical-Systems/014-MK-Freq-Response/S",
+    "raw_key": "bode",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/014-MK-Freq-Response/bode.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/015-Modeling/Modeling.tex",
+    "scope": "Problems/04-Mechanical-Systems/015-Modeling/P",
+    "raw_key": "spring-mass-damper",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/015-Modeling/spring-mass-damper.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/016-Small-Motion/Small-Motion.tex",
+    "scope": "Problems/04-Mechanical-Systems/016-Small-Motion/P",
+    "raw_key": "springmasslink",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/016-Small-Motion/springmasslink.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/017-MKB-Freq-Response/MKB-Freq-Response-Solution.tex",
+    "scope": "Problems/04-Mechanical-Systems/017-MKB-Freq-Response/S",
+    "raw_key": "bode",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/017-MKB-Freq-Response/bode.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/018-MKB2-Freq-Response/MKB2-Freq-Response.tex",
+    "scope": "Problems/04-Mechanical-Systems/018-MKB2-Freq-Response/P",
+    "raw_key": "mkb2sys",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/018-MKB2-Freq-Response/mkb2sys.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/018-MKB2-Freq-Response/MKB2-Freq-Response-Solution.tex",
+    "scope": "Problems/04-Mechanical-Systems/018-MKB2-Freq-Response/S",
+    "raw_key": "bode",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/018-MKB2-Freq-Response/bode.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/018-MKB2-Freq-Response/MKB2-Freq-Response-Solution.tex",
+    "scope": "Problems/04-Mechanical-Systems/018-MKB2-Freq-Response/S",
+    "raw_key": "pz2",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/018-MKB2-Freq-Response/pz2.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/020-safe-packaging/safe-packaging.tex",
+    "scope": "Problems/04-Mechanical-Systems/020-safe-packaging/P",
+    "raw_key": "packaging",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/020-safe-packaging/packaging.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/020-safe-packaging/safe-packaging.tex",
+    "scope": "Problems/04-Mechanical-Systems/020-safe-packaging/P",
+    "raw_key": "packaging",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/020-safe-packaging/packaging.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/020-safe-packaging/safe-packaging.tex",
+    "scope": "Problems/04-Mechanical-Systems/020-safe-packaging/P",
+    "raw_key": "packaging",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/020-safe-packaging/packaging.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/021-Sliding-Damped/Sliding-Damped.tex",
+    "scope": "Problems/04-Mechanical-Systems/021-Sliding-Damped/P",
+    "raw_key": "sliding-dampedfig",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/021-Sliding-Damped/Sliding-DampedFig.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/021-Sliding-Damped/Sliding-Damped-Solution.tex",
+    "scope": "Problems/04-Mechanical-Systems/021-Sliding-Damped/S",
+    "raw_key": "2_003HW_8Sol_1_M",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/021-Sliding-Damped/2_003HW_8Sol_1_M.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/021-Sliding-Damped/Sliding-Damped-Solution.tex",
+    "scope": "Problems/04-Mechanical-Systems/021-Sliding-Damped/S",
+    "raw_key": "2_003HW_8Sol_1_p",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/021-Sliding-Damped/2_003HW_8Sol_1_p.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/022-Toy-Flywheel/Toy-Flywheel.tex",
+    "scope": "Problems/04-Mechanical-Systems/022-Toy-Flywheel/P",
+    "raw_key": "figp2",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/022-Toy-Flywheel/figp2.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/022-Toy-Flywheel/Toy-Flywheel-Solution.tex",
+    "scope": "Problems/04-Mechanical-Systems/022-Toy-Flywheel/S",
+    "raw_key": "fbd2",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/022-Toy-Flywheel/fbd2.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/022-Toy-Flywheel/Toy-Flywheel-Solution.tex",
+    "scope": "Problems/04-Mechanical-Systems/022-Toy-Flywheel/S",
+    "raw_key": "stepr",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/022-Toy-Flywheel/stepr.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/022-Toy-Flywheel/Toy-Flywheel-Solution.tex",
+    "scope": "Problems/04-Mechanical-Systems/022-Toy-Flywheel/S",
+    "raw_key": "stepr2",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/022-Toy-Flywheel/stepr2.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/024-Car-Suspension-2/Car-Suspension-2.tex",
+    "scope": "Problems/04-Mechanical-Systems/024-Car-Suspension-2/P",
+    "raw_key": "Car-Suspension",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/024-Car-Suspension-2/Car-Suspension.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/024-Car-Suspension-2/Car-Suspension-2-solution.tex",
+    "scope": "Problems/04-Mechanical-Systems/024-Car-Suspension-2/S",
+    "raw_key": "car1",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/024-Car-Suspension-2/car1.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/025-Kid-Skid/Kid-Skid.tex",
+    "scope": "Problems/04-Mechanical-Systems/025-Kid-Skid/P",
+    "raw_key": "kidskid",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/025-Kid-Skid/kidskid.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/026-Rolling-Machine/Rolling-Machine.tex",
+    "scope": "Problems/04-Mechanical-Systems/026-Rolling-Machine/P",
+    "raw_key": "rollerstep",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/026-Rolling-Machine/rollerstep.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/028-massspringdampers-1/massspringdampers-1.tex",
+    "scope": "Problems/04-Mechanical-Systems/028-massspringdampers-1/P",
+    "raw_key": "msdfig1",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/028-massspringdampers-1/msdfig1.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/028-massspringdampers-1/massspringdampers-1-solution.tex",
+    "scope": "Problems/04-Mechanical-Systems/028-massspringdampers-1/S",
+    "raw_key": "msdfbd1",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/028-massspringdampers-1/msdfbd1.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/028-massspringdampers-1/massspringdampers-1-solution.tex",
+    "scope": "Problems/04-Mechanical-Systems/028-massspringdampers-1/S",
+    "raw_key": "msdfbd2",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/028-massspringdampers-1/msdfbd2.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/028-massspringdampers-1/massspringdampers-1-solution.tex",
+    "scope": "Problems/04-Mechanical-Systems/028-massspringdampers-1/S",
+    "raw_key": "msdfbd3",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/028-massspringdampers-1/msdfbd3.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/028-massspringdampers-1/massspringdampers-1-solution.tex",
+    "scope": "Problems/04-Mechanical-Systems/028-massspringdampers-1/S",
+    "raw_key": "msdplot1",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/028-massspringdampers-1/msdplot1.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/028-massspringdampers-1/massspringdampers-1-solution.tex",
+    "scope": "Problems/04-Mechanical-Systems/028-massspringdampers-1/S",
+    "raw_key": "msdplot2",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/028-massspringdampers-1/msdplot2.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/029-massspringdampers-2/massspringdampers-2.tex",
+    "scope": "Problems/04-Mechanical-Systems/029-massspringdampers-2/P",
+    "raw_key": "msdfig1",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/029-massspringdampers-2/msdfig1.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/029-massspringdampers-2/massspringdampers-2-solution.tex",
+    "scope": "Problems/04-Mechanical-Systems/029-massspringdampers-2/S",
+    "raw_key": "msd2plot",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/029-massspringdampers-2/msd2plot.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/030-Wind-Induced-Building-Vibrations/Wind-Induced-Building-Vibrations.tex",
+    "scope": "Problems/04-Mechanical-Systems/030-Wind-Induced-Building-Vibrations/P",
+    "raw_key": "windinput",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/030-Wind-Induced-Building-Vibrations/windinput.pdf"
+  },
+  {
+    "path": "Problems/04-Mechanical-Systems/030-Wind-Induced-Building-Vibrations/Wind-Induced-Building-Vibrations.tex",
+    "scope": "Problems/04-Mechanical-Systems/030-Wind-Induced-Building-Vibrations/P",
+    "raw_key": "buildingsway",
+    "local_target_count": 1,
+    "actual_asset": "Problems/04-Mechanical-Systems/030-Wind-Induced-Building-Vibrations/buildingsway.pdf"
+  },
+  {
+    "path": "Problems/05-Electrical-Systems/002-battery/battery.tex",
+    "scope": "Problems/05-Electrical-Systems/002-battery/P",
+    "raw_key": "AABatt2",
+    "local_target_count": 1,
+    "actual_asset": "Problems/05-Electrical-Systems/002-battery/AABatt2.pdf"
+  },
+  {
+    "path": "Problems/05-Electrical-Systems/002-battery/battery.tex",
+    "scope": "Problems/05-Electrical-Systems/002-battery/P",
+    "raw_key": "Battschem2",
+    "local_target_count": 1,
+    "actual_asset": "Problems/05-Electrical-Systems/002-battery/Battschem2.pdf"
+  },
+  {
+    "path": "Problems/05-Electrical-Systems/002-battery/battery.tex",
+    "scope": "Problems/05-Electrical-Systems/002-battery/P",
+    "raw_key": "Battcirc",
+    "local_target_count": 1,
+    "actual_asset": "Problems/05-Electrical-Systems/002-battery/Battcirc.pdf"
+  },
+  {
+    "path": "Problems/05-Electrical-Systems/002-battery/battery.tex",
+    "scope": "Problems/05-Electrical-Systems/002-battery/P",
+    "raw_key": "Cap2",
+    "local_target_count": 1,
+    "actual_asset": "Problems/05-Electrical-Systems/002-battery/Cap2.pdf"
+  },
+  {
+    "path": "Problems/05-Electrical-Systems/002-battery/battery.tex",
+    "scope": "Problems/05-Electrical-Systems/002-battery/P",
+    "raw_key": "eleccapschem",
+    "local_target_count": 1,
+    "actual_asset": "Problems/05-Electrical-Systems/002-battery/eleccapschem.pdf"
+  },
+  {
+    "path": "Problems/05-Electrical-Systems/002-battery/battery.tex",
+    "scope": "Problems/05-Electrical-Systems/002-battery/P",
+    "raw_key": "eleccapcirc",
+    "local_target_count": 1,
+    "actual_asset": "Problems/05-Electrical-Systems/002-battery/eleccapcirc.pdf"
+  },
+  {
+    "path": "Problems/05-Electrical-Systems/002-battery/battery-solution.tex",
+    "scope": "Problems/05-Electrical-Systems/002-battery/S",
+    "raw_key": "pole1",
+    "local_target_count": 1,
+    "actual_asset": "Problems/05-Electrical-Systems/002-battery/pole1.pdf"
+  },
+  {
+    "path": "Problems/05-Electrical-Systems/002-battery/battery-solution.tex",
+    "scope": "Problems/05-Electrical-Systems/002-battery/S",
+    "raw_key": "pole2",
+    "local_target_count": 1,
+    "actual_asset": "Problems/05-Electrical-Systems/002-battery/pole2.pdf"
+  },
+  {
+    "path": "Problems/05-Electrical-Systems/003-Loaded-Motor/Loaded-Motor.tex",
+    "scope": "Problems/05-Electrical-Systems/003-Loaded-Motor/P",
+    "raw_key": "motorload",
+    "local_target_count": 1,
+    "actual_asset": "Problems/05-Electrical-Systems/003-Loaded-Motor/motorload.pdf"
+  },
+  {
+    "path": "Problems/06-Fluid-Systems/001-Rotational-Fluid-System/Rotational-Fluid-System.tex",
+    "scope": "Problems/06-Fluid-Systems/001-Rotational-Fluid-System/P",
+    "raw_key": "figp1",
+    "local_target_count": 1,
+    "actual_asset": "Problems/06-Fluid-Systems/001-Rotational-Fluid-System/figp1.pdf"
+  },
+  {
+    "path": "Problems/06-Fluid-Systems/001-Rotational-Fluid-System/Rotational-Fluid-System-Solution.tex",
+    "scope": "Problems/06-Fluid-Systems/001-Rotational-Fluid-System/S",
+    "raw_key": "FBD1",
+    "local_target_count": 1,
+    "actual_asset": "Problems/06-Fluid-Systems/001-Rotational-Fluid-System/FBD1.pdf"
+  },
+  {
+    "path": "Problems/06-Fluid-Systems/002-fluid-leak/fluid-leak.tex",
+    "scope": "Problems/06-Fluid-Systems/002-fluid-leak/P",
+    "raw_key": "fluidfig1",
+    "local_target_count": 1,
+    "actual_asset": "Problems/06-Fluid-Systems/002-fluid-leak/fluidfig1.pdf"
+  },
+  {
+    "path": "Problems/06-Fluid-Systems/003-shower/shower-solution.tex",
+    "scope": "Problems/06-Fluid-Systems/003-shower/S",
+    "raw_key": "showerplot1",
+    "local_target_count": 1,
+    "actual_asset": "Problems/06-Fluid-Systems/003-shower/showerplot1.pdf"
+  },
+  {
+    "path": "Problems/06-Fluid-Systems/003-shower/shower-solution.tex",
+    "scope": "Problems/06-Fluid-Systems/003-shower/S",
+    "raw_key": "showerplot2",
+    "local_target_count": 1,
+    "actual_asset": "Problems/06-Fluid-Systems/003-shower/showerplot2.pdf"
+  },
+  {
+    "path": "Problems/07-Thermal-Systems/001-thermal-block/thermal-block-solution.tex",
+    "scope": "Problems/07-Thermal-Systems/001-thermal-block/S",
+    "raw_key": "thermal_diagram",
+    "local_target_count": 1,
+    "actual_asset": "Problems/07-Thermal-Systems/001-thermal-block/thermal_diagram.pdf"
+  },
+  {
+    "path": "Problems/07-Thermal-Systems/001-thermal-block/thermal-block-solution.tex",
+    "scope": "Problems/07-Thermal-Systems/001-thermal-block/S",
+    "raw_key": "thermalprob",
+    "local_target_count": 1,
+    "actual_asset": "Problems/07-Thermal-Systems/001-thermal-block/thermalprob.pdf"
+  },
+  {
+    "path": "Problems/07-Thermal-Systems/002-thermalblock1/thermalblock1.tex",
+    "scope": "Problems/07-Thermal-Systems/002-thermalblock1/P",
+    "raw_key": "thermalblockfig",
+    "local_target_count": 1,
+    "actual_asset": "Problems/07-Thermal-Systems/002-thermalblock1/thermalblockfig.pdf"
+  },
+  {
+    "path": "Problems/07-Thermal-Systems/002-thermalblock1/thermalblock1-solution.tex",
+    "scope": "Problems/07-Thermal-Systems/002-thermalblock1/S",
+    "raw_key": "thermalfig1",
+    "local_target_count": 1,
+    "actual_asset": "Problems/07-Thermal-Systems/002-thermalblock1/thermalfig1.pdf"
+  },
+  {
+    "path": "Problems/07-Thermal-Systems/002-thermalblock1/thermalblock1-solution.tex",
+    "scope": "Problems/07-Thermal-Systems/002-thermalblock1/S",
+    "raw_key": "thermalfig1",
+    "local_target_count": 1,
+    "actual_asset": "Problems/07-Thermal-Systems/002-thermalblock1/thermalfig1.pdf"
+  },
+  {
+    "path": "Problems/07-Thermal-Systems/002-thermalblock1/thermalblock1-solution.tex",
+    "scope": "Problems/07-Thermal-Systems/002-thermalblock1/S",
+    "raw_key": "syspoles",
+    "local_target_count": 1,
+    "actual_asset": "Problems/07-Thermal-Systems/002-thermalblock1/syspoles.pdf"
+  },
+  {
+    "path": "Problems/07-Thermal-Systems/002-thermalblock1/thermalblock1-solution.tex",
+    "scope": "Problems/07-Thermal-Systems/002-thermalblock1/S",
+    "raw_key": "time1",
+    "local_target_count": 1,
+    "actual_asset": "Problems/07-Thermal-Systems/002-thermalblock1/time1.pdf"
+  },
+  {
+    "path": "Problems/07-Thermal-Systems/002-thermalblock1/thermalblock1-solution.tex",
+    "scope": "Problems/07-Thermal-Systems/002-thermalblock1/S",
+    "raw_key": "time2",
+    "local_target_count": 1,
+    "actual_asset": "Problems/07-Thermal-Systems/002-thermalblock1/time2.pdf"
+  },
+  {
+    "path": "Problems/07-Thermal-Systems/003-thermalblock2/thermalblock2.tex",
+    "scope": "Problems/07-Thermal-Systems/003-thermalblock2/P",
+    "raw_key": "tb2fig1",
+    "local_target_count": 1,
+    "actual_asset": "Problems/07-Thermal-Systems/003-thermalblock2/tb2fig1.pdf"
+  },
+  {
+    "path": "Problems/07-Thermal-Systems/003-thermalblock2/thermalblock2-solution.tex",
+    "scope": "Problems/07-Thermal-Systems/003-thermalblock2/S",
+    "raw_key": "tbdiagram",
+    "local_target_count": 1,
+    "actual_asset": "Problems/07-Thermal-Systems/003-thermalblock2/tbdiagram.pdf"
+  },
+  {
+    "path": "Problems/07-Thermal-Systems/003-thermalblock2/thermalblock2-solution.tex",
+    "scope": "Problems/07-Thermal-Systems/003-thermalblock2/S",
+    "raw_key": "tbdiagram",
+    "local_target_count": 1,
+    "actual_asset": "Problems/07-Thermal-Systems/003-thermalblock2/tbdiagram.pdf"
+  },
+  {
+    "path": "Problems/07-Thermal-Systems/003-thermalblock2/thermalblock2-solution.tex",
+    "scope": "Problems/07-Thermal-Systems/003-thermalblock2/S",
+    "raw_key": "tb2plot",
+    "local_target_count": 1,
+    "actual_asset": "Problems/07-Thermal-Systems/003-thermalblock2/tb2plot.pdf"
+  },
+  {
+    "path": "Problems/07-Thermal-Systems/004-transistor/transistor.tex",
+    "scope": "Problems/07-Thermal-Systems/004-transistor/P",
+    "raw_key": "transfig",
+    "local_target_count": 1,
+    "actual_asset": "Problems/07-Thermal-Systems/004-transistor/transfig.pdf"
+  },
+  {
+    "path": "Problems/07-Thermal-Systems/004-transistor/transistor-solution.tex",
+    "scope": "Problems/07-Thermal-Systems/004-transistor/S",
+    "raw_key": "transcir1",
+    "local_target_count": 1,
+    "actual_asset": "Problems/07-Thermal-Systems/004-transistor/transcir1.pdf"
+  },
+  {
+    "path": "Problems/07-Thermal-Systems/004-transistor/transistor-solution.tex",
+    "scope": "Problems/07-Thermal-Systems/004-transistor/S",
+    "raw_key": "transcir2",
+    "local_target_count": 1,
+    "actual_asset": "Problems/07-Thermal-Systems/004-transistor/transcir2.pdf"
+  },
+  {
+    "path": "Problems/08-Circuits/001-RC-Transfer-Function/RC-Transfer-Function.tex",
+    "scope": "Problems/08-Circuits/001-RC-Transfer-Function/P",
+    "raw_key": "circuit1",
+    "local_target_count": 1,
+    "actual_asset": "Problems/08-Circuits/001-RC-Transfer-Function/Circuit1.pdf"
+  },
+  {
+    "path": "Problems/08-Circuits/002-RLC-Transfer-Function/RLC-Transfer-Function.tex",
+    "scope": "Problems/08-Circuits/002-RLC-Transfer-Function/P",
+    "raw_key": "circuit2",
+    "local_target_count": 1,
+    "actual_asset": "Problems/08-Circuits/002-RLC-Transfer-Function/Circuit2.pdf"
+  },
+  {
+    "path": "Problems/08-Circuits/002-RLC-Transfer-Function/RLC-Transfer-Function-solution.tex",
+    "scope": "Problems/08-Circuits/002-RLC-Transfer-Function/S",
+    "raw_key": "lrcstep",
+    "local_target_count": 1,
+    "actual_asset": "Problems/08-Circuits/002-RLC-Transfer-Function/lrcstep.pdf"
+  },
+  {
+    "path": "Problems/08-Circuits/003-Bandpass-Filter/Bandpass-Filter.tex",
+    "scope": "Problems/08-Circuits/003-Bandpass-Filter/P",
+    "raw_key": "bandpassfilter",
+    "local_target_count": 1,
+    "actual_asset": "Problems/08-Circuits/003-Bandpass-Filter/bandpassfilter.pdf"
+  },
+  {
+    "path": "Problems/08-Circuits/003-Bandpass-Filter/Bandpass-Filter-Solution.tex",
+    "scope": "Problems/08-Circuits/003-Bandpass-Filter/S",
+    "raw_key": "bode",
+    "local_target_count": 1,
+    "actual_asset": "Problems/08-Circuits/003-Bandpass-Filter/bode.pdf"
+  },
+  {
+    "path": "Problems/08-Circuits/003-Bandpass-Filter/Bandpass-Filter-Solution.tex",
+    "scope": "Problems/08-Circuits/003-Bandpass-Filter/S",
+    "raw_key": "attenuation",
+    "local_target_count": 1,
+    "actual_asset": "Problems/08-Circuits/003-Bandpass-Filter/attenuation.pdf"
+  },
+  {
+    "path": "Problems/08-Circuits/004-LC-Circuit-Differential-Equations/LC-Circuit-Differential-Equations.tex",
+    "scope": "Problems/08-Circuits/004-LC-Circuit-Differential-Equations/P",
+    "raw_key": "lccircuit",
+    "local_target_count": 1,
+    "actual_asset": "Problems/08-Circuits/004-LC-Circuit-Differential-Equations/lccircuit.pdf"
+  },
+  {
+    "path": "Problems/08-Circuits/004-LC-Circuit-Differential-Equations/LC-Circuit-Differential-Equations-solution.tex",
+    "scope": "Problems/08-Circuits/004-LC-Circuit-Differential-Equations/S",
+    "raw_key": "LCcircsolution",
+    "local_target_count": 1,
+    "actual_asset": "Problems/08-Circuits/004-LC-Circuit-Differential-Equations/LCcircsolution.pdf"
+  },
+  {
+    "path": "Problems/08-Circuits/005-equivalent-impedance/equivalent-impedance.tex",
+    "scope": "Problems/08-Circuits/005-equivalent-impedance/P",
+    "raw_key": "equivimp",
+    "local_target_count": 1,
+    "actual_asset": "Problems/08-Circuits/005-equivalent-impedance/equivimp.pdf"
+  },
+  {
+    "path": "Problems/08-Circuits/008-LRC-Circuit-2/LRC-Circuit-2-Solution.tex",
+    "scope": "Problems/08-Circuits/008-LRC-Circuit-2/S",
+    "raw_key": "lrc2plot",
+    "local_target_count": 1,
+    "actual_asset": "Problems/08-Circuits/008-LRC-Circuit-2/lrc2plot.pdf"
+  },
+  {
+    "path": "Problems/08-Circuits/009-circuitstep/circuitstep-solution.tex",
+    "scope": "Problems/08-Circuits/009-circuitstep/S",
+    "raw_key": "circuitfig2",
+    "local_target_count": 1,
+    "actual_asset": "Problems/08-Circuits/009-circuitstep/circuitfig2.pdf"
+  },
+  {
+    "path": "Problems/08-Circuits/009-circuitstep/circuitstep-solution.tex",
+    "scope": "Problems/08-Circuits/009-circuitstep/S",
+    "raw_key": "bodeplot",
+    "local_target_count": 1,
+    "actual_asset": "Problems/08-Circuits/009-circuitstep/bodeplot.pdf"
+  },
+  {
+    "path": "Problems/09-Op-Amps/002-Inverting-Op-Amp/Inverting-Op-Amp.tex",
+    "scope": "Problems/09-Op-Amps/002-Inverting-Op-Amp/P",
+    "raw_key": "opamp",
+    "local_target_count": 1,
+    "actual_asset": "Problems/09-Op-Amps/002-Inverting-Op-Amp/opamp.pdf"
+  },
+  {
+    "path": "Problems/09-Op-Amps/004-Op-Amp-Diff-1/op-amp-diff-1.tex",
+    "scope": "Problems/09-Op-Amps/004-Op-Amp-Diff-1/P",
+    "raw_key": "opamp1",
+    "local_target_count": 1,
+    "actual_asset": "Problems/09-Op-Amps/004-Op-Amp-Diff-1/opamp1.pdf"
+  },
+  {
+    "path": "Problems/09-Op-Amps/004-Op-Amp-Diff-1/op-amp-diff-1-solution.tex",
+    "scope": "Problems/09-Op-Amps/004-Op-Amp-Diff-1/S",
+    "raw_key": "stepresponse",
+    "local_target_count": 1,
+    "actual_asset": "Problems/09-Op-Amps/004-Op-Amp-Diff-1/stepresponse.pdf"
+  },
+  {
+    "path": "Problems/09-Op-Amps/004-Op-Amp-Diff-1/op-amp-diff-1-solution.tex",
+    "scope": "Problems/09-Op-Amps/004-Op-Amp-Diff-1/S",
+    "raw_key": "bode",
+    "local_target_count": 1,
+    "actual_asset": "Problems/09-Op-Amps/004-Op-Amp-Diff-1/bode.pdf"
+  },
+  {
+    "path": "Problems/09-Op-Amps/005-Op-Amp-PI/op-amp-pi.tex",
+    "scope": "Problems/09-Op-Amps/005-Op-Amp-PI/P",
+    "raw_key": "opamp2",
+    "local_target_count": 1,
+    "actual_asset": "Problems/09-Op-Amps/005-Op-Amp-PI/opamp2.pdf"
+  },
+  {
+    "path": "Problems/09-Op-Amps/005-Op-Amp-PI/op-amp-pi-solution.tex",
+    "scope": "Problems/09-Op-Amps/005-Op-Amp-PI/S",
+    "raw_key": "stepresponse",
+    "local_target_count": 1,
+    "actual_asset": "Problems/09-Op-Amps/005-Op-Amp-PI/stepresponse.pdf"
+  },
+  {
+    "path": "Problems/09-Op-Amps/005-Op-Amp-PI/op-amp-pi-solution.tex",
+    "scope": "Problems/09-Op-Amps/005-Op-Amp-PI/S",
+    "raw_key": "bode",
+    "local_target_count": 1,
+    "actual_asset": "Problems/09-Op-Amps/005-Op-Amp-PI/bode.pdf"
+  },
+  {
+    "path": "Problems/09-Op-Amps/006-Op-Amp-Circuit-Design-1/op-amp-circuit-design-1-solution.tex",
+    "scope": "Problems/09-Op-Amps/006-Op-Amp-Circuit-Design-1/S",
+    "raw_key": "sumamp",
+    "local_target_count": 1,
+    "actual_asset": "Problems/09-Op-Amps/006-Op-Amp-Circuit-Design-1/sumamp.pdf"
+  },
+  {
+    "path": "Problems/09-Op-Amps/007-Op-Amp-Block/Op-Amp-Block.tex",
+    "scope": "Problems/09-Op-Amps/007-Op-Amp-Block/P",
+    "raw_key": "opamp",
+    "local_target_count": 1,
+    "actual_asset": "Problems/09-Op-Amps/007-Op-Amp-Block/opamp.pdf"
+  },
+  {
+    "path": "Problems/09-Op-Amps/008-Op-Amp-Circuit-Design-2/op-amp-circuit-design-2-solution.tex",
+    "scope": "Problems/09-Op-Amps/008-Op-Amp-Circuit-Design-2/S",
+    "raw_key": "firststage",
+    "local_target_count": 1,
+    "actual_asset": "Problems/09-Op-Amps/008-Op-Amp-Circuit-Design-2/firststage.pdf"
+  },
+  {
+    "path": "Problems/09-Op-Amps/008-Op-Amp-Circuit-Design-2/op-amp-circuit-design-2-solution.tex",
+    "scope": "Problems/09-Op-Amps/008-Op-Amp-Circuit-Design-2/S",
+    "raw_key": "negunity",
+    "local_target_count": 1,
+    "actual_asset": "Problems/09-Op-Amps/008-Op-Amp-Circuit-Design-2/negunity.pdf"
+  },
+  {
+    "path": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/op-amp-diff-2.tex",
+    "scope": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/P",
+    "raw_key": "opamp1",
+    "local_target_count": 1,
+    "actual_asset": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/opamp1.pdf"
+  },
+  {
+    "path": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/op-amp-diff-2.tex",
+    "scope": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/P",
+    "raw_key": "opamp1",
+    "local_target_count": 1,
+    "actual_asset": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/opamp1.pdf"
+  },
+  {
+    "path": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/op-amp-diff-2-solution.tex",
+    "scope": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/S",
+    "raw_key": "circuitcascade",
+    "local_target_count": 1,
+    "actual_asset": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/circuitcascade.pdf"
+  },
+  {
+    "path": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/op-amp-diff-2-solution.tex",
+    "scope": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/S",
+    "raw_key": "blockd",
+    "local_target_count": 1,
+    "actual_asset": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/blockd.pdf"
+  },
+  {
+    "path": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/op-amp-diff-2-solution.tex",
+    "scope": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/S",
+    "raw_key": "blockinv",
+    "local_target_count": 1,
+    "actual_asset": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/blockinv.pdf"
+  },
+  {
+    "path": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/op-amp-diff-2-solution.tex",
+    "scope": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/S",
+    "raw_key": "blockcascade",
+    "local_target_count": 1,
+    "actual_asset": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/blockcascade.pdf"
+  },
+  {
+    "path": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/op-amp-diff-2-solution.tex",
+    "scope": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/S",
+    "raw_key": "polezero",
+    "local_target_count": 1,
+    "actual_asset": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/polezero.pdf"
+  },
+  {
+    "path": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/op-amp-diff-2-solution.tex",
+    "scope": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/S",
+    "raw_key": "stepwithoutdynamics",
+    "local_target_count": 1,
+    "actual_asset": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/stepwithoutdynamics.pdf"
+  },
+  {
+    "path": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/op-amp-diff-2-solution.tex",
+    "scope": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/S",
+    "raw_key": "stepexact",
+    "local_target_count": 1,
+    "actual_asset": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/stepexact.pdf"
+  },
+  {
+    "path": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/op-amp-diff-2-solution.tex",
+    "scope": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/S",
+    "raw_key": "bode",
+    "local_target_count": 1,
+    "actual_asset": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/bode.pdf"
+  },
+  {
+    "path": "Problems/09-Op-Amps/010-RC-OpAmp/RC-Opamp.tex",
+    "scope": "Problems/09-Op-Amps/010-RC-OpAmp/P",
+    "raw_key": "bodemag",
+    "local_target_count": 1,
+    "actual_asset": "Problems/09-Op-Amps/010-RC-OpAmp/bodemag.pdf"
+  },
+  {
+    "path": "Problems/09-Op-Amps/010-RC-OpAmp/RC-Opamp-Solution.tex",
+    "scope": "Problems/09-Op-Amps/010-RC-OpAmp/S",
+    "raw_key": "p3",
+    "local_target_count": 1,
+    "actual_asset": "Problems/09-Op-Amps/010-RC-OpAmp/p3.pdf"
+  },
+  {
+    "path": "Problems/09-Op-Amps/010-RC-OpAmp/RC-Opamp-Solution.tex",
+    "scope": "Problems/09-Op-Amps/010-RC-OpAmp/S",
+    "raw_key": "p3_1",
+    "local_target_count": 1,
+    "actual_asset": "Problems/09-Op-Amps/010-RC-OpAmp/p3_1.pdf"
+  },
+  {
+    "path": "Problems/10-Differential-Equations/001-diff-eq-1/diff-eq-1-solution.tex",
+    "scope": "Problems/10-Differential-Equations/001-diff-eq-1/S",
+    "raw_key": "diffplot1",
+    "local_target_count": 1,
+    "actual_asset": "Problems/10-Differential-Equations/001-diff-eq-1/diffplot1.pdf"
+  },
+  {
+    "path": "Problems/10-Differential-Equations/001-diff-eq-1/diff-eq-1-solution.tex",
+    "scope": "Problems/10-Differential-Equations/001-diff-eq-1/S",
+    "raw_key": "diffsystem",
+    "local_target_count": 1,
+    "actual_asset": "Problems/10-Differential-Equations/001-diff-eq-1/diffsystem.pdf"
+  },
+  {
+    "path": "Problems/10-Differential-Equations/002-diff-eq-2/diff-eq-2-solution.tex",
+    "scope": "Problems/10-Differential-Equations/002-diff-eq-2/S",
+    "raw_key": "diff2fig1",
+    "local_target_count": 1,
+    "actual_asset": "Problems/10-Differential-Equations/002-diff-eq-2/diff2fig1.pdf"
+  },
+  {
+    "path": "Problems/10-Differential-Equations/002-diff-eq-2/diff-eq-2-solution.tex",
+    "scope": "Problems/10-Differential-Equations/002-diff-eq-2/S",
+    "raw_key": "diff2fig2",
+    "local_target_count": 1,
+    "actual_asset": "Problems/10-Differential-Equations/002-diff-eq-2/diff2fig2.pdf"
+  },
+  {
+    "path": "Problems/10-Differential-Equations/002-diff-eq-2/diff-eq-2-solution.tex",
+    "scope": "Problems/10-Differential-Equations/002-diff-eq-2/S",
+    "raw_key": "diff2fig2",
+    "local_target_count": 1,
+    "actual_asset": "Problems/10-Differential-Equations/002-diff-eq-2/diff2fig2.pdf"
+  },
+  {
+    "path": "Problems/10-Differential-Equations/002-diff-eq-2/diff-eq-2-solution.tex",
+    "scope": "Problems/10-Differential-Equations/002-diff-eq-2/S",
+    "raw_key": "diff2fig3",
+    "local_target_count": 1,
+    "actual_asset": "Problems/10-Differential-Equations/002-diff-eq-2/diff2fig3.pdf"
+  },
+  {
+    "path": "Problems/10-Differential-Equations/003-diff-eq-3/diff-eq-3-solution.tex",
+    "scope": "Problems/10-Differential-Equations/003-diff-eq-3/S",
+    "raw_key": "diff3plots",
+    "local_target_count": 1,
+    "actual_asset": "Problems/10-Differential-Equations/003-diff-eq-3/diff3plots.pdf"
+  },
+  {
+    "path": "Problems/10-Differential-Equations/004-euler-theorem-1/euler-theorem-1-solution.tex",
+    "scope": "Problems/10-Differential-Equations/004-euler-theorem-1/S",
+    "raw_key": "eulerfig",
+    "local_target_count": 1,
+    "actual_asset": "Problems/10-Differential-Equations/004-euler-theorem-1/eulerfig.pdf"
+  },
+  {
+    "path": "Problems/10-Differential-Equations/008-zir/zir.tex",
+    "scope": "Problems/10-Differential-Equations/008-zir/P",
+    "raw_key": "zirfig",
+    "local_target_count": 1,
+    "actual_asset": "Problems/10-Differential-Equations/008-zir/zirfig.pdf"
+  },
+  {
+    "path": "Problems/10-Differential-Equations/009-zsr1/zsr1.tex",
+    "scope": "Problems/10-Differential-Equations/009-zsr1/P",
+    "raw_key": "zsrfig",
+    "local_target_count": 1,
+    "actual_asset": "Problems/10-Differential-Equations/009-zsr1/zsrfig.pdf"
+  },
+  {
+    "path": "Problems/10-Differential-Equations/010-zsr-2/zsr-2-solution.tex",
+    "scope": "Problems/10-Differential-Equations/010-zsr-2/S",
+    "raw_key": "rotary_step_sketch",
+    "local_target_count": 1,
+    "actual_asset": "Problems/10-Differential-Equations/010-zsr-2/rotary_step_sketch.pdf"
+  },
+  {
+    "path": "Problems/10-Differential-Equations/010-zsr-2/zsr-2-solution.tex",
+    "scope": "Problems/10-Differential-Equations/010-zsr-2/S",
+    "raw_key": "trans_step_sketch",
+    "local_target_count": 1,
+    "actual_asset": "Problems/10-Differential-Equations/010-zsr-2/trans_step_sketch.pdf"
+  },
+  {
+    "path": "Problems/10-Differential-Equations/010-zsr-2/zsr-2-solution.tex",
+    "scope": "Problems/10-Differential-Equations/010-zsr-2/S",
+    "raw_key": "rotary_step",
+    "local_target_count": 1,
+    "actual_asset": "Problems/10-Differential-Equations/010-zsr-2/rotary_step.pdf"
+  },
+  {
+    "path": "Problems/10-Differential-Equations/010-zsr-2/zsr-2-solution.tex",
+    "scope": "Problems/10-Differential-Equations/010-zsr-2/S",
+    "raw_key": "trans_step",
+    "local_target_count": 1,
+    "actual_asset": "Problems/10-Differential-Equations/010-zsr-2/trans_step.pdf"
+  },
+  {
+    "path": "Problems/10-Differential-Equations/011-Nonlinear-String-System/Nonlinear-String-System.tex",
+    "scope": "Problems/10-Differential-Equations/011-Nonlinear-String-System/P",
+    "raw_key": "nonlinear_string",
+    "local_target_count": 1,
+    "actual_asset": "Problems/10-Differential-Equations/011-Nonlinear-String-System/nonlinear_string.pdf"
+  },
+  {
+    "path": "Problems/10-Differential-Equations/012-homogenous/homogenous.tex",
+    "scope": "Problems/10-Differential-Equations/012-homogenous/P",
+    "raw_key": "assembly",
+    "local_target_count": 1,
+    "actual_asset": "Problems/10-Differential-Equations/012-homogenous/assembly.pdf"
+  },
+  {
+    "path": "Problems/10-Differential-Equations/012-homogenous/homogenous.tex",
+    "scope": "Problems/10-Differential-Equations/012-homogenous/P",
+    "raw_key": "lumped",
+    "local_target_count": 1,
+    "actual_asset": "Problems/10-Differential-Equations/012-homogenous/lumped.pdf"
+  },
+  {
+    "path": "Problems/10-Differential-Equations/012-homogenous/homogenous-solution.tex",
+    "scope": "Problems/10-Differential-Equations/012-homogenous/S",
+    "raw_key": "rotationalsys",
+    "local_target_count": 1,
+    "actual_asset": "Problems/10-Differential-Equations/012-homogenous/rotationalsys.pdf"
+  },
+  {
+    "path": "Problems/10-Differential-Equations/012-homogenous/homogenous-solution.tex",
+    "scope": "Problems/10-Differential-Equations/012-homogenous/S",
+    "raw_key": "rotationalfbd",
+    "local_target_count": 1,
+    "actual_asset": "Problems/10-Differential-Equations/012-homogenous/rotationalfbd.pdf"
+  },
+  {
+    "path": "Problems/10-Differential-Equations/012-homogenous/homogenous-solution.tex",
+    "scope": "Problems/10-Differential-Equations/012-homogenous/S",
+    "raw_key": "rotstepresponse",
+    "local_target_count": 1,
+    "actual_asset": "Problems/10-Differential-Equations/012-homogenous/rotstepresponse.pdf"
+  },
+  {
+    "path": "Problems/10-Differential-Equations/012-homogenous/homogenous-solution.tex",
+    "scope": "Problems/10-Differential-Equations/012-homogenous/S",
+    "raw_key": "sinresponse",
+    "local_target_count": 1,
+    "actual_asset": "Problems/10-Differential-Equations/012-homogenous/sinresponse.pdf"
+  },
+  {
+    "path": "Problems/11-Frequency-Response/001-Circuit-Bode-Plots/Circuit-Bode-Plots.tex",
+    "scope": "Problems/11-Frequency-Response/001-Circuit-Bode-Plots/P",
+    "raw_key": "Circuits",
+    "local_target_count": 1,
+    "actual_asset": "Problems/11-Frequency-Response/001-Circuit-Bode-Plots/Circuits.pdf"
+  },
+  {
+    "path": "Problems/11-Frequency-Response/003-LC-Frequency-Response/LC-Frequency-Response-Solution.tex",
+    "scope": "Problems/11-Frequency-Response/003-LC-Frequency-Response/S",
+    "raw_key": "polezero",
+    "local_target_count": 1,
+    "actual_asset": "Problems/11-Frequency-Response/003-LC-Frequency-Response/polezero.pdf"
+  },
+  {
+    "path": "Problems/11-Frequency-Response/003-LC-Frequency-Response/LC-Frequency-Response-Solution.tex",
+    "scope": "Problems/11-Frequency-Response/003-LC-Frequency-Response/S",
+    "raw_key": "stepresponse",
+    "local_target_count": 1,
+    "actual_asset": "Problems/11-Frequency-Response/003-LC-Frequency-Response/stepresponse.pdf"
+  },
+  {
+    "path": "Problems/11-Frequency-Response/003-LC-Frequency-Response/LC-Frequency-Response-Solution.tex",
+    "scope": "Problems/11-Frequency-Response/003-LC-Frequency-Response/S",
+    "raw_key": "bode",
+    "local_target_count": 1,
+    "actual_asset": "Problems/11-Frequency-Response/003-LC-Frequency-Response/bode.pdf"
+  },
+  {
+    "path": "Problems/11-Frequency-Response/004-LRC-Frequency-Response/LRC-Frequency-Response-Solution.tex",
+    "scope": "Problems/11-Frequency-Response/004-LRC-Frequency-Response/S",
+    "raw_key": "polezero",
+    "local_target_count": 1,
+    "actual_asset": "Problems/11-Frequency-Response/004-LRC-Frequency-Response/polezero.pdf"
+  },
+  {
+    "path": "Problems/11-Frequency-Response/004-LRC-Frequency-Response/LRC-Frequency-Response-Solution.tex",
+    "scope": "Problems/11-Frequency-Response/004-LRC-Frequency-Response/S",
+    "raw_key": "stepresponse",
+    "local_target_count": 1,
+    "actual_asset": "Problems/11-Frequency-Response/004-LRC-Frequency-Response/stepresponse.pdf"
+  },
+  {
+    "path": "Problems/11-Frequency-Response/004-LRC-Frequency-Response/LRC-Frequency-Response-Solution.tex",
+    "scope": "Problems/11-Frequency-Response/004-LRC-Frequency-Response/S",
+    "raw_key": "bode",
+    "local_target_count": 1,
+    "actual_asset": "Problems/11-Frequency-Response/004-LRC-Frequency-Response/bode.pdf"
+  },
+  {
+    "path": "Problems/11-Frequency-Response/005-Pole-Zero-Plots/Pole-Zero-Plots.tex",
+    "scope": "Problems/11-Frequency-Response/005-Pole-Zero-Plots/P",
+    "raw_key": "PZplots",
+    "local_target_count": 1,
+    "actual_asset": "Problems/11-Frequency-Response/005-Pole-Zero-Plots/PZplots.pdf"
+  },
+  {
+    "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/001-First-Order-Zeros/First-Order-Zeros-solution.tex",
+    "scope": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/001-First-Order-Zeros/S",
+    "raw_key": "first1",
+    "local_target_count": 1,
+    "actual_asset": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/001-First-Order-Zeros/first1.pdf"
+  },
+  {
+    "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/001-First-Order-Zeros/First-Order-Zeros-solution.tex",
+    "scope": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/001-First-Order-Zeros/S",
+    "raw_key": "first2",
+    "local_target_count": 1,
+    "actual_asset": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/001-First-Order-Zeros/first2.pdf"
+  },
+  {
+    "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/001-First-Order-Zeros/First-Order-Zeros-solution.tex",
+    "scope": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/001-First-Order-Zeros/S",
+    "raw_key": "first3",
+    "local_target_count": 1,
+    "actual_asset": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/001-First-Order-Zeros/first3.pdf"
+  },
+  {
+    "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/008-transfer-function-and-time-constants/transfer-function-and-time-constants.tex",
+    "scope": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/008-transfer-function-and-time-constants/P",
+    "raw_key": "transfunccircuit",
+    "local_target_count": 1,
+    "actual_asset": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/008-transfer-function-and-time-constants/transfunccircuit.pdf"
+  },
+  {
+    "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/008-transfer-function-and-time-constants/transfer-function-and-time-constants-solution.tex",
+    "scope": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/008-transfer-function-and-time-constants/S",
+    "raw_key": "polezerosym",
+    "local_target_count": 1,
+    "actual_asset": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/008-transfer-function-and-time-constants/polezerosym.pdf"
+  },
+  {
+    "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/009-Fourier-Series-Inputs/Fourier-Series-Inputs.tex",
+    "scope": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/009-Fourier-Series-Inputs/P",
+    "raw_key": "triwave",
+    "local_target_count": 1,
+    "actual_asset": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/009-Fourier-Series-Inputs/triwave.pdf"
+  },
+  {
+    "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/010-spring-mass-system/spring-mass-system.tex",
+    "scope": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/010-spring-mass-system/P",
+    "raw_key": "fig1",
+    "local_target_count": 1,
+    "actual_asset": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/010-spring-mass-system/fig1.pdf"
+  },
+  {
+    "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/010-spring-mass-system/spring-mass-system.tex",
+    "scope": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/010-spring-mass-system/P",
+    "raw_key": "fig2",
+    "local_target_count": 1,
+    "actual_asset": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/010-spring-mass-system/fig2.pdf"
+  },
+  {
+    "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/010-spring-mass-system/spring-mass-system-solution.tex",
+    "scope": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/010-spring-mass-system/S",
+    "raw_key": "pset_2_p3",
+    "local_target_count": 1,
+    "actual_asset": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/010-spring-mass-system/pset_2_p3.pdf"
+  },
+  {
+    "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/010-spring-mass-system/spring-mass-system-solution.tex",
+    "scope": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/010-spring-mass-system/S",
+    "raw_key": "pset2_3_b",
+    "local_target_count": 1,
+    "actual_asset": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/010-spring-mass-system/pset2_3_b.pdf"
+  },
+  {
+    "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/011-Transfer-Function/Transfer-Function-Solution.tex",
+    "scope": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/011-Transfer-Function/S",
+    "raw_key": "tfsfig1",
+    "local_target_count": 1,
+    "actual_asset": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/011-Transfer-Function/tfsfig1.pdf"
+  },
+  {
+    "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/011-Transfer-Function/Transfer-Function-Solution.tex",
+    "scope": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/011-Transfer-Function/S",
+    "raw_key": "tfsfig2",
+    "local_target_count": 1,
+    "actual_asset": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/011-Transfer-Function/tfsfig2.pdf"
+  },
+  {
+    "path": "Problems/13-Controls/001-Rooftop-Antenna/Rooftop-Antenna.tex",
+    "scope": "Problems/13-Controls/001-Rooftop-Antenna/P",
+    "raw_key": "antenna",
+    "local_target_count": 1,
+    "actual_asset": "Problems/13-Controls/001-Rooftop-Antenna/antenna.pdf"
+  },
+  {
+    "path": "Problems/13-Controls/001-Rooftop-Antenna/Rooftop-Antenna.tex",
+    "scope": "Problems/13-Controls/001-Rooftop-Antenna/P",
+    "raw_key": "antenna",
+    "local_target_count": 1,
+    "actual_asset": "Problems/13-Controls/001-Rooftop-Antenna/antenna.pdf"
+  },
+  {
+    "path": "Problems/13-Controls/001-Rooftop-Antenna/rooftop-antenna-solution.tex",
+    "scope": "Problems/13-Controls/001-Rooftop-Antenna/S",
+    "raw_key": "blockdiagram",
+    "local_target_count": 1,
+    "actual_asset": "Problems/13-Controls/001-Rooftop-Antenna/blockdiagram.pdf"
+  },
+  {
+    "path": "Problems/13-Controls/001-Rooftop-Antenna/rooftop-antenna-solution.tex",
+    "scope": "Problems/13-Controls/001-Rooftop-Antenna/S",
+    "raw_key": "blockdiagram",
+    "local_target_count": 1,
+    "actual_asset": "Problems/13-Controls/001-Rooftop-Antenna/blockdiagram.pdf"
+  },
+  {
+    "path": "Problems/13-Controls/001-Rooftop-Antenna/rooftop-antenna-solution.tex",
+    "scope": "Problems/13-Controls/001-Rooftop-Antenna/S",
+    "raw_key": "blockdiagram",
+    "local_target_count": 1,
+    "actual_asset": "Problems/13-Controls/001-Rooftop-Antenna/blockdiagram.pdf"
+  },
+  {
+    "path": "Problems/13-Controls/001-Rooftop-Antenna/rooftop-antenna-solution.tex",
+    "scope": "Problems/13-Controls/001-Rooftop-Antenna/S",
+    "raw_key": "blockdiagram",
+    "local_target_count": 1,
+    "actual_asset": "Problems/13-Controls/001-Rooftop-Antenna/blockdiagram.pdf"
+  },
+  {
+    "path": "Problems/13-Controls/001-Rooftop-Antenna/rooftop-antenna-solution.tex",
+    "scope": "Problems/13-Controls/001-Rooftop-Antenna/S",
+    "raw_key": "blockdiagram",
+    "local_target_count": 1,
+    "actual_asset": "Problems/13-Controls/001-Rooftop-Antenna/blockdiagram.pdf"
+  },
+  {
+    "path": "Problems/13-Controls/001-Rooftop-Antenna/rooftop-antenna-solution.tex",
+    "scope": "Problems/13-Controls/001-Rooftop-Antenna/S",
+    "raw_key": "blockdiagram",
+    "local_target_count": 1,
+    "actual_asset": "Problems/13-Controls/001-Rooftop-Antenna/blockdiagram.pdf"
+  },
+  {
+    "path": "Problems/13-Controls/001-Rooftop-Antenna/rooftop-antenna-solution.tex",
+    "scope": "Problems/13-Controls/001-Rooftop-Antenna/S",
+    "raw_key": "blockdiagram",
+    "local_target_count": 1,
+    "actual_asset": "Problems/13-Controls/001-Rooftop-Antenna/blockdiagram.pdf"
+  },
+  {
+    "path": "Problems/13-Controls/001-Rooftop-Antenna/rooftop-antenna-solution.tex",
+    "scope": "Problems/13-Controls/001-Rooftop-Antenna/S",
+    "raw_key": "blockdiagram",
+    "local_target_count": 1,
+    "actual_asset": "Problems/13-Controls/001-Rooftop-Antenna/blockdiagram.pdf"
+  },
+  {
+    "path": "Problems/13-Controls/001-Rooftop-Antenna/rooftop-antenna-solution.tex",
+    "scope": "Problems/13-Controls/001-Rooftop-Antenna/S",
+    "raw_key": "polestep",
+    "local_target_count": 1,
+    "actual_asset": "Problems/13-Controls/001-Rooftop-Antenna/polestep.pdf"
+  },
+  {
+    "path": "Problems/13-Controls/001-Rooftop-Antenna/rooftop-antenna-solution.tex",
+    "scope": "Problems/13-Controls/001-Rooftop-Antenna/S",
+    "raw_key": "bode10",
+    "local_target_count": 1,
+    "actual_asset": "Problems/13-Controls/001-Rooftop-Antenna/bode10.pdf"
+  },
+  {
+    "path": "Problems/13-Controls/001-Rooftop-Antenna/rooftop-antenna-solution.tex",
+    "scope": "Problems/13-Controls/001-Rooftop-Antenna/S",
+    "raw_key": "polestep",
+    "local_target_count": 1,
+    "actual_asset": "Problems/13-Controls/001-Rooftop-Antenna/polestep.pdf"
+  },
+  {
+    "path": "Problems/13-Controls/001-Rooftop-Antenna/rooftop-antenna-solution.tex",
+    "scope": "Problems/13-Controls/001-Rooftop-Antenna/S",
+    "raw_key": "bode10",
+    "local_target_count": 1,
+    "actual_asset": "Problems/13-Controls/001-Rooftop-Antenna/bode10.pdf"
+  },
+  {
+    "path": "Problems/13-Controls/001-Rooftop-Antenna/rooftop-antenna-solution.tex",
+    "scope": "Problems/13-Controls/001-Rooftop-Antenna/S",
+    "raw_key": "bode2",
+    "local_target_count": 1,
+    "actual_asset": "Problems/13-Controls/001-Rooftop-Antenna/bode2.pdf"
+  },
+  {
+    "path": "Problems/13-Controls/001-Rooftop-Antenna/rooftop-antenna-solution.tex",
+    "scope": "Problems/13-Controls/001-Rooftop-Antenna/S",
+    "raw_key": "polestep100",
+    "local_target_count": 1,
+    "actual_asset": "Problems/13-Controls/001-Rooftop-Antenna/polestep100.pdf"
+  },
+  {
+    "path": "Problems/13-Controls/001-Rooftop-Antenna/rooftop-antenna-solution.tex",
+    "scope": "Problems/13-Controls/001-Rooftop-Antenna/S",
+    "raw_key": "bode100",
+    "local_target_count": 1,
+    "actual_asset": "Problems/13-Controls/001-Rooftop-Antenna/bode100.pdf"
+  },
+  {
+    "path": "Problems/13-Controls/001-Rooftop-Antenna/rooftop-antenna-solution.tex",
+    "scope": "Problems/13-Controls/001-Rooftop-Antenna/S",
+    "raw_key": "bodeneg100",
+    "local_target_count": 1,
+    "actual_asset": "Problems/13-Controls/001-Rooftop-Antenna/bodeneg100.pdf"
+  },
+  {
+    "path": "Problems/13-Controls/001-Rooftop-Antenna/rooftop-antenna-solution.tex",
+    "scope": "Problems/13-Controls/001-Rooftop-Antenna/S",
+    "raw_key": "polestep1000",
+    "local_target_count": 1,
+    "actual_asset": "Problems/13-Controls/001-Rooftop-Antenna/polestep1000.pdf"
+  },
+  {
+    "path": "Problems/13-Controls/001-Rooftop-Antenna/rooftop-antenna-solution.tex",
+    "scope": "Problems/13-Controls/001-Rooftop-Antenna/S",
+    "raw_key": "bode1000",
+    "local_target_count": 1,
+    "actual_asset": "Problems/13-Controls/001-Rooftop-Antenna/bode1000.pdf"
+  },
+  {
+    "path": "Problems/13-Controls/001-Rooftop-Antenna/rooftop-antenna-solution.tex",
+    "scope": "Problems/13-Controls/001-Rooftop-Antenna/S",
+    "raw_key": "bodeneg1000",
+    "local_target_count": 1,
+    "actual_asset": "Problems/13-Controls/001-Rooftop-Antenna/bodeneg1000.pdf"
+  },
+  {
+    "path": "Problems/13-Controls/002-Lead-Controller/Lead-Controller.tex",
+    "scope": "Problems/13-Controls/002-Lead-Controller/P",
+    "raw_key": "poslooplab",
+    "local_target_count": 1,
+    "actual_asset": "Problems/13-Controls/002-Lead-Controller/poslooplab.pdf"
+  },
+  {
+    "path": "Problems/13-Controls/003-Third-Order/Third-Order-Solution.tex",
+    "scope": "Problems/13-Controls/003-Third-Order/S",
+    "raw_key": "2_003HW_7Sol_4",
+    "local_target_count": 1,
+    "actual_asset": "Problems/13-Controls/003-Third-Order/2_003HW_7Sol_4.pdf"
+  },
+  {
+    "path": "Problems/13-Controls/006-Unity-Feedback/Unity-Feedback.tex",
+    "scope": "Problems/13-Controls/006-Unity-Feedback/P",
+    "raw_key": "unityblock",
+    "local_target_count": 1,
+    "actual_asset": "Problems/13-Controls/006-Unity-Feedback/unityblock.pdf"
+  },
+  {
+    "path": "Problems/14-Motors-and-Transformers/001-Locked-Load/Locked-Load.tex",
+    "scope": "Problems/14-Motors-and-Transformers/001-Locked-Load/P",
+    "raw_key": "Locked-LoadFig",
+    "local_target_count": 1,
+    "actual_asset": "Problems/14-Motors-and-Transformers/001-Locked-Load/Locked-LoadFig.pdf"
+  },
+  {
+    "path": "Problems/14-Motors-and-Transformers/001-Locked-Load/Locked-Load-Solution.tex",
+    "scope": "Problems/14-Motors-and-Transformers/001-Locked-Load/S",
+    "raw_key": "2_003HW_7Sol_3",
+    "local_target_count": 1,
+    "actual_asset": "Problems/14-Motors-and-Transformers/001-Locked-Load/2_003HW_7Sol_3.pdf"
+  },
+  {
+    "path": "Problems/14-Motors-and-Transformers/002-Motoring-with-a-Capacitor/Motoring-with-a-Capacitor.tex",
+    "scope": "Problems/14-Motors-and-Transformers/002-Motoring-with-a-Capacitor/P",
+    "raw_key": "motor",
+    "local_target_count": 1,
+    "actual_asset": "Problems/14-Motors-and-Transformers/002-Motoring-with-a-Capacitor/motor.pdf"
+  },
+  {
+    "path": "Problems/14-Motors-and-Transformers/002-Motoring-with-a-Capacitor/Motoring-with-a-Capacitor-solution.tex",
+    "scope": "Problems/14-Motors-and-Transformers/002-Motoring-with-a-Capacitor/S",
+    "raw_key": "fbd",
+    "local_target_count": 1,
+    "actual_asset": "Problems/14-Motors-and-Transformers/002-Motoring-with-a-Capacitor/fbd.pdf"
+  },
+  {
+    "path": "Problems/14-Motors-and-Transformers/003-Stage-Leadscrew/Stage-Leadscrew.tex",
+    "scope": "Problems/14-Motors-and-Transformers/003-Stage-Leadscrew/P",
+    "raw_key": "Leadscrew",
+    "local_target_count": 1,
+    "actual_asset": "Problems/14-Motors-and-Transformers/003-Stage-Leadscrew/Leadscrew.pdf"
+  },
+  {
+    "path": "Problems/14-Motors-and-Transformers/005-DC-Motors/DC-Motors.tex",
+    "scope": "Problems/14-Motors-and-Transformers/005-DC-Motors/P",
+    "raw_key": "dcmotor2",
+    "local_target_count": 1,
+    "actual_asset": "Problems/14-Motors-and-Transformers/005-DC-Motors/dcmotor2.pdf"
+  },
+  {
+    "path": "Problems/14-Motors-and-Transformers/006-Gear-Train/Gear-Train-Solution.tex",
+    "scope": "Problems/14-Motors-and-Transformers/006-Gear-Train/S",
+    "raw_key": "geartrain2",
+    "local_target_count": 1,
+    "actual_asset": "Problems/14-Motors-and-Transformers/006-Gear-Train/geartrain2.pdf"
+  },
+  {
+    "path": "Problems/14-Motors-and-Transformers/006-Gear-Train/Gear-Train-Solution.tex",
+    "scope": "Problems/14-Motors-and-Transformers/006-Gear-Train/S",
+    "raw_key": "geartrain3",
+    "local_target_count": 1,
+    "actual_asset": "Problems/14-Motors-and-Transformers/006-Gear-Train/geartrain3.pdf"
+  },
+  {
+    "path": "Problems/14-Motors-and-Transformers/007-Non-Ideal-Transformer/Non-Ideal-Transformer-Solution.tex",
+    "scope": "Problems/14-Motors-and-Transformers/007-Non-Ideal-Transformer/S",
+    "raw_key": "nitfig1",
+    "local_target_count": 1,
+    "actual_asset": "Problems/14-Motors-and-Transformers/007-Non-Ideal-Transformer/nitfig1.pdf"
+  },
+  {
+    "path": "Problems/14-Motors-and-Transformers/007-Non-Ideal-Transformer/Non-Ideal-Transformer-Solution.tex",
+    "scope": "Problems/14-Motors-and-Transformers/007-Non-Ideal-Transformer/S",
+    "raw_key": "nitfig2",
+    "local_target_count": 1,
+    "actual_asset": "Problems/14-Motors-and-Transformers/007-Non-Ideal-Transformer/nitfig2.pdf"
+  },
+  {
+    "path": "Problems/14-Motors-and-Transformers/008-equivalent-mass-and-inertia2/equivalent-mass-and-inertia2.tex",
+    "scope": "Problems/14-Motors-and-Transformers/008-equivalent-mass-and-inertia2/P",
+    "raw_key": "cantileveredmass",
+    "local_target_count": 1,
+    "actual_asset": "Problems/14-Motors-and-Transformers/008-equivalent-mass-and-inertia2/cantileveredmass.pdf"
+  },
+  {
+    "path": "Problems/14-Motors-and-Transformers/008-equivalent-mass-and-inertia2/equivalent-mass-and-inertia2.tex",
+    "scope": "Problems/14-Motors-and-Transformers/008-equivalent-mass-and-inertia2/P",
+    "raw_key": "cart",
+    "local_target_count": 1,
+    "actual_asset": "Problems/14-Motors-and-Transformers/008-equivalent-mass-and-inertia2/cart.pdf"
+  },
+  {
+    "path": "Problems/14-Motors-and-Transformers/008-equivalent-mass-and-inertia2/equivalent-mass-and-inertia2.tex",
+    "scope": "Problems/14-Motors-and-Transformers/008-equivalent-mass-and-inertia2/P",
+    "raw_key": "pulleysys",
+    "local_target_count": 1,
+    "actual_asset": "Problems/14-Motors-and-Transformers/008-equivalent-mass-and-inertia2/pulleysys.pdf"
+  },
+  {
+    "path": "Problems/14-Motors-and-Transformers/009-inertiagear/inertiagear.tex",
+    "scope": "Problems/14-Motors-and-Transformers/009-inertiagear/P",
+    "raw_key": "gearinertia",
+    "local_target_count": 1,
+    "actual_asset": "Problems/14-Motors-and-Transformers/009-inertiagear/gearinertia.pdf"
+  },
+  {
+    "path": "Problems/14-Motors-and-Transformers/009-inertiagear/inertiagear.tex",
+    "scope": "Problems/14-Motors-and-Transformers/009-inertiagear/P",
+    "raw_key": "gearinertia",
+    "local_target_count": 1,
+    "actual_asset": "Problems/14-Motors-and-Transformers/009-inertiagear/gearinertia.pdf"
+  },
+  {
+    "path": "Problems/14-Motors-and-Transformers/010-motordrivenload/motordrivenload.tex",
+    "scope": "Problems/14-Motors-and-Transformers/010-motordrivenload/P",
+    "raw_key": "motorload",
+    "local_target_count": 1,
+    "actual_asset": "Problems/14-Motors-and-Transformers/010-motordrivenload/motorload.pdf"
+  },
+  {
+    "path": "Problems/15-MATLAB-and-Simulink/001-Spirograph/Spirograph-solution.tex",
+    "scope": "Problems/15-MATLAB-and-Simulink/001-Spirograph/S",
+    "raw_key": "graph1",
+    "local_target_count": 1,
+    "actual_asset": "Problems/15-MATLAB-and-Simulink/001-Spirograph/graph1.pdf"
+  },
+  {
+    "path": "Problems/15-MATLAB-and-Simulink/001-Spirograph/Spirograph-solution.tex",
+    "scope": "Problems/15-MATLAB-and-Simulink/001-Spirograph/S",
+    "raw_key": "graph1",
+    "local_target_count": 1,
+    "actual_asset": "Problems/15-MATLAB-and-Simulink/001-Spirograph/graph1.pdf"
+  },
+  {
+    "path": "Problems/15-MATLAB-and-Simulink/004-Wackygraph/Wackygraph-solution.tex",
+    "scope": "Problems/15-MATLAB-and-Simulink/004-Wackygraph/S",
+    "raw_key": "fig1_wacky_sol",
+    "local_target_count": 1,
+    "actual_asset": "Problems/15-MATLAB-and-Simulink/004-Wackygraph/fig1_wacky_sol.pdf"
+  },
+  {
+    "path": "Problems/15-MATLAB-and-Simulink/004-Wackygraph/Wackygraph-solution.tex",
+    "scope": "Problems/15-MATLAB-and-Simulink/004-Wackygraph/S",
+    "raw_key": "fig2_wacky_sol",
+    "local_target_count": 1,
+    "actual_asset": "Problems/15-MATLAB-and-Simulink/004-Wackygraph/fig2_wacky_sol.pdf"
+  },
+  {
+    "path": "Problems/15-MATLAB-and-Simulink/004-Wackygraph/Wackygraph-solution.tex",
+    "scope": "Problems/15-MATLAB-and-Simulink/004-Wackygraph/S",
+    "raw_key": "fig3_wacky_sol",
+    "local_target_count": 1,
+    "actual_asset": "Problems/15-MATLAB-and-Simulink/004-Wackygraph/fig3_wacky_sol.pdf"
+  },
+  {
+    "path": "Problems/16-Case-Studies/002-CD-Player-2/CD-Player-2-Solution.tex",
+    "scope": "Problems/16-Case-Studies/002-CD-Player-2/S",
+    "raw_key": "2_003HW_7Sol_2",
+    "local_target_count": 1,
+    "actual_asset": "Problems/16-Case-Studies/002-CD-Player-2/2_003HW_7Sol_2.pdf"
+  },
+  {
+    "path": "Problems/16-Case-Studies/003-CD-Player-3/CD-Player-3-Solution.tex",
+    "scope": "Problems/16-Case-Studies/003-CD-Player-3/S",
+    "raw_key": "2_003HW_8Sol_3_M",
+    "local_target_count": 1,
+    "actual_asset": "Problems/16-Case-Studies/003-CD-Player-3/2_003HW_8Sol_3_M.pdf"
+  },
+  {
+    "path": "Problems/16-Case-Studies/003-CD-Player-3/CD-Player-3-Solution.tex",
+    "scope": "Problems/16-Case-Studies/003-CD-Player-3/S",
+    "raw_key": "2_003HW_8Sol_3_p",
+    "local_target_count": 1,
+    "actual_asset": "Problems/16-Case-Studies/003-CD-Player-3/2_003HW_8Sol_3_p.pdf"
+  },
+  {
+    "path": "Problems/16-Case-Studies/004-Pinewood-Derby-1/Pinewood-Derby-1.tex",
+    "scope": "Problems/16-Case-Studies/004-Pinewood-Derby-1/P",
+    "raw_key": "pinewood-derbyfig",
+    "local_target_count": 1,
+    "actual_asset": "Problems/16-Case-Studies/004-Pinewood-Derby-1/Pinewood-DerbyFig.pdf"
+  },
+  {
+    "path": "Problems/16-Case-Studies/006-Pinewood-Derby-3/Pinewood-Derby-3-Solution.tex",
+    "scope": "Problems/16-Case-Studies/006-Pinewood-Derby-3/S",
+    "raw_key": "2_003HW_1_4",
+    "local_target_count": 1,
+    "actual_asset": "Problems/16-Case-Studies/006-Pinewood-Derby-3/2_003HW_1_4.pdf"
+  },
+  {
+    "path": "Problems/16-Case-Studies/008-Pinewood-Derby-5/Pinewood-Derby-5-Solution.tex",
+    "scope": "Problems/16-Case-Studies/008-Pinewood-Derby-5/S",
+    "raw_key": "2_003HW_2_2d_2",
+    "local_target_count": 1,
+    "actual_asset": "Problems/16-Case-Studies/008-Pinewood-Derby-5/2_003HW_2_2d_2.pdf"
+  },
+  {
+    "path": "Problems/16-Case-Studies/008-Pinewood-Derby-5/Pinewood-Derby-5-Solution.tex",
+    "scope": "Problems/16-Case-Studies/008-Pinewood-Derby-5/S",
+    "raw_key": "2_003HW-2-2d_1",
+    "local_target_count": 1,
+    "actual_asset": "Problems/16-Case-Studies/008-Pinewood-Derby-5/2_003HW-2-2d_1.pdf"
+  },
+  {
+    "path": "Problems/16-Case-Studies/010-Engine-Block-Vibration-2/Engine-Block-Vibration-2-Solution.tex",
+    "scope": "Problems/16-Case-Studies/010-Engine-Block-Vibration-2/S",
+    "raw_key": "2_003HW_9Sol_2_1",
+    "local_target_count": 1,
+    "actual_asset": "Problems/16-Case-Studies/010-Engine-Block-Vibration-2/2_003HW_9Sol_2_1.pdf"
+  },
+  {
+    "path": "Problems/16-Case-Studies/010-Engine-Block-Vibration-2/Engine-Block-Vibration-2-Solution.tex",
+    "scope": "Problems/16-Case-Studies/010-Engine-Block-Vibration-2/S",
+    "raw_key": "2_003HW_9Sol_2_2",
+    "local_target_count": 1,
+    "actual_asset": "Problems/16-Case-Studies/010-Engine-Block-Vibration-2/2_003HW_9Sol_2_2.pdf"
+  },
+  {
+    "path": "Problems/16-Case-Studies/012-Plate-On-Springs-1/Plate-On-Springs-1.tex",
+    "scope": "Problems/16-Case-Studies/012-Plate-On-Springs-1/P",
+    "raw_key": "Plate-On-SpringsFig",
+    "local_target_count": 1,
+    "actual_asset": "Problems/16-Case-Studies/012-Plate-On-Springs-1/Plate-On-SpringsFig.pdf"
+  },
+  {
+    "path": "Problems/16-Case-Studies/018-Hydraulic-Elevator/Hydraulic-Elevator-solution.tex",
+    "scope": "Problems/16-Case-Studies/018-Hydraulic-Elevator/S",
+    "raw_key": "elevatorplot1",
+    "local_target_count": 1,
+    "actual_asset": "Problems/16-Case-Studies/018-Hydraulic-Elevator/elevatorplot1.pdf"
+  },
+  {
+    "path": "Problems/16-Case-Studies/018-Hydraulic-Elevator/Hydraulic-Elevator-solution.tex",
+    "scope": "Problems/16-Case-Studies/018-Hydraulic-Elevator/S",
+    "raw_key": "elevatorplot2",
+    "local_target_count": 1,
+    "actual_asset": "Problems/16-Case-Studies/018-Hydraulic-Elevator/elevatorplot2.pdf"
+  },
+  {
+    "path": "Problems/16-Case-Studies/018-Hydraulic-Elevator/Hydraulic-Elevator-solution.tex",
+    "scope": "Problems/16-Case-Studies/018-Hydraulic-Elevator/S",
+    "raw_key": "elevatorplot3",
+    "local_target_count": 1,
+    "actual_asset": "Problems/16-Case-Studies/018-Hydraulic-Elevator/elevatorplot3.pdf"
+  },
+  {
+    "path": "Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/Plate-On-Springs-Damped-1.tex",
+    "scope": "Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/P",
+    "raw_key": "Plate-On-Springs-DampedFig",
+    "local_target_count": 1,
+    "actual_asset": "Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/Plate-On-Springs-DampedFig.pdf"
+  },
+  {
+    "path": "Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/Plate-On-Springs-Damped-1-Solution.tex",
+    "scope": "Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/S",
+    "raw_key": "2_003HW_3_1a1",
+    "local_target_count": 1,
+    "actual_asset": "Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/2_003HW_3_1a1.pdf"
+  },
+  {
+    "path": "Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/Plate-On-Springs-Damped-1-Solution.tex",
+    "scope": "Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/S",
+    "raw_key": "2_003HW_3_1a1",
+    "local_target_count": 1,
+    "actual_asset": "Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/2_003HW_3_1a1.pdf"
+  },
+  {
+    "path": "Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/Plate-On-Springs-Damped-1-Solution.tex",
+    "scope": "Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/S",
+    "raw_key": "2_003HW_3_1a2",
+    "local_target_count": 1,
+    "actual_asset": "Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/2_003HW_3_1a2.pdf"
+  },
+  {
+    "path": "Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/Plate-On-Springs-Damped-1-Solution.tex",
+    "scope": "Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/S",
+    "raw_key": "2_003HW_3_1b1",
+    "local_target_count": 1,
+    "actual_asset": "Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/2_003HW_3_1b1.pdf"
+  },
+  {
+    "path": "Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/Plate-On-Springs-Damped-1-Solution.tex",
+    "scope": "Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/S",
+    "raw_key": "2_003HW_3_1b2",
+    "local_target_count": 1,
+    "actual_asset": "Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/2_003HW_3_1b2.pdf"
+  },
+  {
+    "path": "Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/Plate-On-Springs-Damped-1-Solution.tex",
+    "scope": "Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/S",
+    "raw_key": "2_003HW_3_1c",
+    "local_target_count": 1,
+    "actual_asset": "Problems/16-Case-Studies/022-Plate-On-Springs-Damped-1/2_003HW_3_1c.pdf"
+  },
+  {
+    "path": "Problems/16-Case-Studies/023-Plate-On-Springs-Damped-2/Plate-On-Springs-Damped-2-Solution.tex",
+    "scope": "Problems/16-Case-Studies/023-Plate-On-Springs-Damped-2/S",
+    "raw_key": "2_003HW_3_2a",
+    "local_target_count": 1,
+    "actual_asset": "Problems/16-Case-Studies/023-Plate-On-Springs-Damped-2/2_003HW_3_2a.pdf"
+  },
+  {
+    "path": "Problems/16-Case-Studies/023-Plate-On-Springs-Damped-2/Plate-On-Springs-Damped-2-Solution.tex",
+    "scope": "Problems/16-Case-Studies/023-Plate-On-Springs-Damped-2/S",
+    "raw_key": "2_003HW_3_2b",
+    "local_target_count": 1,
+    "actual_asset": "Problems/16-Case-Studies/023-Plate-On-Springs-Damped-2/2_003HW_3_2b.pdf"
+  },
+  {
+    "path": "Problems/16-Case-Studies/023-Plate-On-Springs-Damped-2/Plate-On-Springs-Damped-2-Solution.tex",
+    "scope": "Problems/16-Case-Studies/023-Plate-On-Springs-Damped-2/S",
+    "raw_key": "2_003HW_3_2c",
+    "local_target_count": 1,
+    "actual_asset": "Problems/16-Case-Studies/023-Plate-On-Springs-Damped-2/2_003HW_3_2c.pdf"
+  },
+  {
+    "path": "Problems/16-Case-Studies/024-Plate-On-Springs-Damped-3/Plate-On-Springs-Damped-3-Solution.tex",
+    "scope": "Problems/16-Case-Studies/024-Plate-On-Springs-Damped-3/S",
+    "raw_key": "2_003HW_3_3",
+    "local_target_count": 1,
+    "actual_asset": "Problems/16-Case-Studies/024-Plate-On-Springs-Damped-3/2_003HW_3_3.pdf"
+  },
+  {
+    "path": "Problems/16-Case-Studies/024-Plate-On-Springs-Damped-3/Plate-On-Springs-Damped-3-Solution.tex",
+    "scope": "Problems/16-Case-Studies/024-Plate-On-Springs-Damped-3/S",
+    "raw_key": "2_003HW_3_3",
+    "local_target_count": 1,
+    "actual_asset": "Problems/16-Case-Studies/024-Plate-On-Springs-Damped-3/2_003HW_3_3.pdf"
+  },
+  {
+    "path": "Problems/16-Case-Studies/025-Plate-On-Springs-Damped-4/Plate-On-Springs-Damped-4.tex",
+    "scope": "Problems/16-Case-Studies/025-Plate-On-Springs-Damped-4/P",
+    "raw_key": "Plate-On-Springs-Damped-4Fig",
+    "local_target_count": 1,
+    "actual_asset": "Problems/16-Case-Studies/025-Plate-On-Springs-Damped-4/Plate-On-Springs-Damped-4Fig.pdf"
+  },
+  {
+    "path": "Problems/16-Case-Studies/028-Shipping-Crate-1/Shipping-Crate-1.tex",
+    "scope": "Problems/16-Case-Studies/028-Shipping-Crate-1/P",
+    "raw_key": "shipping-cratefig",
+    "local_target_count": 1,
+    "actual_asset": "Problems/16-Case-Studies/028-Shipping-Crate-1/Shipping-CrateFig.pdf"
+  },
+  {
+    "path": "Problems/16-Case-Studies/029-Shipping-Crate-2/Shipping-Crate-2-Solution.tex",
+    "scope": "Problems/16-Case-Studies/029-Shipping-Crate-2/S",
+    "raw_key": "2_003HW_5Sol_1",
+    "local_target_count": 1,
+    "actual_asset": "Problems/16-Case-Studies/029-Shipping-Crate-2/2_003HW_5Sol_1.pdf"
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/001-Block-Diagrams/Block-Diagrams.tex",
+    "scope": "Problems/17-Quiz-Problems/001-Block-Diagrams/P",
+    "raw_key": "block1",
+    "local_target_count": 1,
+    "actual_asset": "Problems/17-Quiz-Problems/001-Block-Diagrams/block1.pdf"
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/001-Block-Diagrams/Block-Diagrams.tex",
+    "scope": "Problems/17-Quiz-Problems/001-Block-Diagrams/P",
+    "raw_key": "block2",
+    "local_target_count": 1,
+    "actual_asset": "Problems/17-Quiz-Problems/001-Block-Diagrams/block2.pdf"
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/002-Complex-Translation/Complex-Translation.tex",
+    "scope": "Problems/17-Quiz-Problems/002-Complex-Translation/P",
+    "raw_key": "cart",
+    "local_target_count": 1,
+    "actual_asset": "Problems/17-Quiz-Problems/002-Complex-Translation/cart.pdf"
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/003-Cylinder-Step/Cylinder-Step.tex",
+    "scope": "Problems/17-Quiz-Problems/003-Cylinder-Step/P",
+    "raw_key": "model",
+    "local_target_count": 1,
+    "actual_asset": "Problems/17-Quiz-Problems/003-Cylinder-Step/model.pdf"
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/004-JKC-Frequency-Response/JKC-Frequency-Response.tex",
+    "scope": "Problems/17-Quiz-Problems/004-JKC-Frequency-Response/P",
+    "raw_key": "model",
+    "local_target_count": 1,
+    "actual_asset": "Problems/17-Quiz-Problems/004-JKC-Frequency-Response/model.pdf"
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/004-JKC-Frequency-Response/JKC-Frequency-Response.tex",
+    "scope": "Problems/17-Quiz-Problems/004-JKC-Frequency-Response/P",
+    "raw_key": "bode",
+    "local_target_count": 1,
+    "actual_asset": "Problems/17-Quiz-Problems/004-JKC-Frequency-Response/bode.pdf"
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/006-Op-Amp-Analysis/Op-Amp-Analysis-solution.tex",
+    "scope": "Problems/17-Quiz-Problems/006-Op-Amp-Analysis/S",
+    "raw_key": "bode",
+    "local_target_count": 1,
+    "actual_asset": "Problems/17-Quiz-Problems/006-Op-Amp-Analysis/bode.pdf"
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/006-Op-Amp-Analysis/Op-Amp-Analysis-solution.tex",
+    "scope": "Problems/17-Quiz-Problems/006-Op-Amp-Analysis/S",
+    "raw_key": "pole",
+    "local_target_count": 1,
+    "actual_asset": "Problems/17-Quiz-Problems/006-Op-Amp-Analysis/pole.pdf"
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/007-RLC-Circuit-Analysis/RLC-Circuit-Analysis-solution.tex",
+    "scope": "Problems/17-Quiz-Problems/007-RLC-Circuit-Analysis/S",
+    "raw_key": "bode",
+    "local_target_count": 1,
+    "actual_asset": "Problems/17-Quiz-Problems/007-RLC-Circuit-Analysis/bode.pdf"
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/010-Spring-Damper-Dynamics/Spring-Damper-Dynamics.tex",
+    "scope": "Problems/17-Quiz-Problems/010-Spring-Damper-Dynamics/P",
+    "raw_key": "sys",
+    "local_target_count": 1,
+    "actual_asset": "Problems/17-Quiz-Problems/010-Spring-Damper-Dynamics/sys.pdf"
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/023-Submersible-Hoist-System/Submersible-Hoist-System.tex",
+    "scope": "Problems/17-Quiz-Problems/023-Submersible-Hoist-System/P",
+    "raw_key": "caphoist",
+    "local_target_count": 1,
+    "actual_asset": "Problems/17-Quiz-Problems/023-Submersible-Hoist-System/caphoist.pdf"
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/023-Submersible-Hoist-System/Submersible-Hoist-System.tex",
+    "scope": "Problems/17-Quiz-Problems/023-Submersible-Hoist-System/P",
+    "raw_key": "bodeplothoist2",
+    "local_target_count": 1,
+    "actual_asset": "Problems/17-Quiz-Problems/023-Submersible-Hoist-System/bodeplothoist2.pdf"
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/025-Vaccine-cooler/Vaccine-Cooler.tex",
+    "scope": "Problems/17-Quiz-Problems/025-Vaccine-cooler/P",
+    "raw_key": "vaccinecooler",
+    "local_target_count": 1,
+    "actual_asset": "Problems/17-Quiz-Problems/025-Vaccine-cooler/vaccinecooler.pdf"
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/027-Linear-Mech-Pos-Source/Linear-Mech-Pos-Source.tex",
+    "scope": "Problems/17-Quiz-Problems/027-Linear-Mech-Pos-Source/P",
+    "raw_key": "mechsys",
+    "local_target_count": 1,
+    "actual_asset": "Problems/17-Quiz-Problems/027-Linear-Mech-Pos-Source/mechsys.pdf"
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/028-Nonlinear-Fluid-Response/Nonlinear-Fluid-Response.tex",
+    "scope": "Problems/17-Quiz-Problems/028-Nonlinear-Fluid-Response/P",
+    "raw_key": "fluid",
+    "local_target_count": 1,
+    "actual_asset": "Problems/17-Quiz-Problems/028-Nonlinear-Fluid-Response/fluid.pdf"
+  },
+  {
+    "path": "Problems/17-Quiz-Problems/029-Thermal-Power-Chip-Analysis/Thermal-Power-Chip-Analysis.tex",
+    "scope": "Problems/17-Quiz-Problems/029-Thermal-Power-Chip-Analysis/P",
+    "raw_key": "chip",
+    "local_target_count": 1,
+    "actual_asset": "Problems/17-Quiz-Problems/029-Thermal-Power-Chip-Analysis/chip.pdf"
+  },
+  {
+    "path": "Problems/19-Recitation-Problems/001-R1/R1.tex",
+    "scope": "Problems/19-Recitation-Problems/001-R1/P",
+    "raw_key": "figR1",
+    "local_target_count": 1,
+    "actual_asset": "Problems/19-Recitation-Problems/001-R1/figR1.pdf"
+  },
+  {
+    "path": "Problems/19-Recitation-Problems/003-R3/R3.tex",
+    "scope": "Problems/19-Recitation-Problems/003-R3/P",
+    "raw_key": "figR3",
+    "local_target_count": 1,
+    "actual_asset": "Problems/19-Recitation-Problems/003-R3/figR3.pdf"
+  },
+  {
+    "path": "Problems/19-Recitation-Problems/004-R4/R4.tex",
+    "scope": "Problems/19-Recitation-Problems/004-R4/P",
+    "raw_key": "figR4",
+    "local_target_count": 1,
+    "actual_asset": "Problems/19-Recitation-Problems/004-R4/figR4.pdf"
+  },
+  {
+    "path": "Problems/19-Recitation-Problems/005-R5/R5-Solution.tex",
+    "scope": "Problems/19-Recitation-Problems/005-R5/S",
+    "raw_key": "figR5s",
+    "local_target_count": 1,
+    "actual_asset": "Problems/19-Recitation-Problems/005-R5/figR5s.pdf"
+  },
+  {
+    "path": "Problems/19-Recitation-Problems/007-R7/R7.tex",
+    "scope": "Problems/19-Recitation-Problems/007-R7/P",
+    "raw_key": "figR7",
+    "local_target_count": 1,
+    "actual_asset": "Problems/19-Recitation-Problems/007-R7/figR7.pdf"
+  },
+  {
+    "path": "Problems/19-Recitation-Problems/008-R8/R8.tex",
+    "scope": "Problems/19-Recitation-Problems/008-R8/P",
+    "raw_key": "figR8",
+    "local_target_count": 1,
+    "actual_asset": "Problems/19-Recitation-Problems/008-R8/figR8.pdf"
+  },
+  {
+    "path": "Problems/19-Recitation-Problems/009-R9/R9.tex",
+    "scope": "Problems/19-Recitation-Problems/009-R9/P",
+    "raw_key": "figR9",
+    "local_target_count": 1,
+    "actual_asset": "Problems/19-Recitation-Problems/009-R9/figR9.pdf"
+  },
+  {
+    "path": "Problems/20-Recitation-Quizzes/001-R1Q/R1Q.tex",
+    "scope": "Problems/20-Recitation-Quizzes/001-R1Q/P",
+    "raw_key": "figR1Q",
+    "local_target_count": 1,
+    "actual_asset": "Problems/20-Recitation-Quizzes/001-R1Q/figR1Q.pdf"
+  },
+  {
+    "path": "Problems/20-Recitation-Quizzes/004-R4Q/R4Q.tex",
+    "scope": "Problems/20-Recitation-Quizzes/004-R4Q/P",
+    "raw_key": "figR4Q",
+    "local_target_count": 1,
+    "actual_asset": "Problems/20-Recitation-Quizzes/004-R4Q/figR4Q.pdf"
+  },
+  {
+    "path": "Problems/20-Recitation-Quizzes/005-R5Q/R5Q.tex",
+    "scope": "Problems/20-Recitation-Quizzes/005-R5Q/P",
+    "raw_key": "figR5Q",
+    "local_target_count": 1,
+    "actual_asset": "Problems/20-Recitation-Quizzes/005-R5Q/figR5Q.pdf"
+  },
+  {
+    "path": "Problems/20-Recitation-Quizzes/007-R7Q/R7Q.tex",
+    "scope": "Problems/20-Recitation-Quizzes/007-R7Q/P",
+    "raw_key": "figR7Q",
+    "local_target_count": 1,
+    "actual_asset": "Problems/20-Recitation-Quizzes/007-R7Q/figR7Q.pdf"
+  }
+]

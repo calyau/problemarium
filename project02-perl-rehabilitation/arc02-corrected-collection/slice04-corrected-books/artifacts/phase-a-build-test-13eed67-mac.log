@@ -1,0 +1,20 @@
+Problemarium build: output must be outside selected source tree '/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium fixture with spaces ;9Y4Kqv/source ; should-not-run'
+Problemarium build: output must be outside selected source tree '/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium fixture with spaces ;9Y4Kqv/source ; should-not-run'
+Problemarium build: output must be outside selected source tree '/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium fixture with spaces ;9Y4Kqv/source ; should-not-run'
+Problemarium build: missing figure 'ActiveMissingLineEnding.pdf' referenced by '/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium fixture with spaces ;9Y4Kqv/source ; should-not-run/Problems/01-Topic/002-Alpha/Alpha.tex'
+Problemarium build: missing figure 'ActiveMissingLineEnding.pdf' referenced by '/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium fixture with spaces ;9Y4Kqv/source ; should-not-run/Problems/01-Topic/002-Alpha/Alpha.tex'
+Problemarium build: missing figure 'ActiveMissingLineEnding.pdf' referenced by '/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium fixture with spaces ;9Y4Kqv/source ; should-not-run/Problems/01-Topic/002-Alpha/Alpha.tex'
+Problemarium build: missing figure 'ActiveMissingLineEnding.pdf' referenced by '/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium fixture with spaces ;9Y4Kqv/source ; should-not-run/Problems/01-Topic/002-Alpha/Alpha.tex'
+Problemarium build: output already exists (including symlink): '/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium fixture with spaces ;9Y4Kqv/first output'
+Problemarium build: missing required input 'Missing.tex' in '/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium fixture with spaces ;9Y4Kqv/missing primary/Problems/01-Topic/001-Missing'
+Problemarium build: cannot read title '/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium fixture with spaces ;9Y4Kqv/unreadable primary source/Problems/01-Topic/001-Read/Read.tex': Permission denied
+Problemarium build: cannot copy '/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium fixture with spaces ;9Y4Kqv/unreadable attachment source/Problems/01-Topic/001-Read/data.m' to '/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium fixture with spaces ;9Y4Kqv/.problemarium-build-XZ6eA4/archive/Auxfiles/01-Topic/001-Read/data.m': Permission denied
+Error in tempdir() using /private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium fixture with spaces ;9Y4Kqv/blocked-parent/.problemarium-build-XXXXXX: Could not create directory /private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium fixture with spaces ;9Y4Kqv/blocked-parent/.problemarium-build-w21iVw: Permission denied at /Users/oubiwann/lab/calyau/problemarium/.worktrees/release-1.1.x/lib/Problemarium/Builder.pm line 136.
+Problemarium build: duplicate problem identifier 001
+Problemarium build: cannot find pdflatex 'problemarium-no-such-pdflatex' on PATH
+Problemarium build: pdflatex pass 1 exited 9; see retained log '/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium fixture with spaces ;9Y4Kqv/.problemarium-build-DEuVOD/archive/pdflatex-pass-1.log'
+Problemarium build: pdflatex pass 1 exited 9; see retained log '/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium fixture with spaces ;9Y4Kqv/.problemarium-build-4VOPoM/archive/pdflatex-pass-1.log'
+t/build.t .. ok
+All tests successful.
+Files=1, Tests=153,  4 wallclock secs ( 0.01 usr  0.00 sys +  3.16 cusr  0.39 csys =  3.56 CPU)
+Result: PASS

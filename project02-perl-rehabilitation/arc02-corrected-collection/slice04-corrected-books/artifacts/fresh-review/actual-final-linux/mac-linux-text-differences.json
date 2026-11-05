@@ -1,0 +1,1164 @@
+[
+  {
+    "page": 33,
+    "differences": [
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "e ratioA(\u2126)/Ao and the phase angle \u03c6(\u2126) of this system. 33",
+        "linux_context": "e ratioA(\u2126)/Ao and the phase angle \u03d5(\u2126) of this system. 33"
+      }
+    ],
+    "whitespace_only": false
+  },
+  {
+    "page": 41,
+    "differences": [
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "y-state response x(t) = M sin(\u03c9t + \u03c6), with expressions for M (\u03c9) and \u03c6",
+        "linux_context": "y-state response x(t) = M sin(\u03c9t + \u03d5), with expressions for M (\u03c9) and \u03d5"
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "\u03c6), with expressions for M (\u03c9) and \u03c6(\u03c9). (b) Make hand sketches of M (\u03c9",
+        "linux_context": "\u03d5), with expressions for M (\u03c9) and \u03d5(\u03c9). (b) Make hand sketches of M (\u03c9"
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "ersus \u03c9 on log-log coordinates and \u03c6(\u03c9) versus \u03c9 on semi-log coordinate",
+        "linux_context": "ersus \u03c9 on log-log coordinates and \u03d5(\u03c9) versus \u03c9 on semi-log coordinate"
+      }
+    ],
+    "whitespace_only": false
+  },
+  {
+    "page": 44,
+    "differences": [
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "y-state response x(t) = M sin(\u03c9t + \u03c6), with expressions for M (\u03c9) and \u03c6",
+        "linux_context": "y-state response x(t) = M sin(\u03c9t + \u03d5), with expressions for M (\u03c9) and \u03d5"
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "\u03c6), with expressions for M (\u03c9) and \u03c6(\u03c9). (b) Make hand sketches of M (\u03c9",
+        "linux_context": "\u03d5), with expressions for M (\u03c9) and \u03d5(\u03c9). (b) Make hand sketches of M (\u03c9"
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "ersus \u03c9 on log-log coordinates and \u03c6(\u03c9) versus \u03c9 on semi-log coordinate",
+        "linux_context": "ersus \u03c9 on log-log coordinates and \u03d5(\u03c9) versus \u03c9 on semi-log coordinate"
+      }
+    ],
+    "whitespace_only": false
+  },
+  {
+    "page": 46,
+    "differences": [
+      {
+        "mac": "\u000f",
+        "linux": "\u03f5",
+        "mac_context": "med to take the form \u2126 \u03b8eng = \u2126t + \u000f sin t 2 \u000f \u2126 \u03c9eng = \u2126(1 + cos t) 2 ",
+        "linux_context": "med to take the form \u2126 \u03b8eng = \u2126t + \u03f5 sin t 2 \u03f5 \u2126 \u03c9eng = \u2126(1 + cos t) 2 "
+      },
+      {
+        "mac": "\u000f",
+        "linux": "\u03f5",
+        "mac_context": "e the form \u2126 \u03b8eng = \u2126t + \u000f sin t 2 \u000f \u2126 \u03c9eng = \u2126(1 + cos t) 2 2 (b) Use ",
+        "linux_context": "e the form \u2126 \u03b8eng = \u2126t + \u03f5 sin t 2 \u03f5 \u2126 \u03c9eng = \u2126(1 + cos t) 2 2 (b) Use "
+      }
+    ],
+    "whitespace_only": false
+  },
+  {
+    "page": 48,
+    "differences": [
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "e ratioA(\u2126)/Ao and the phase angle \u03c6(\u2126) of this system. 48",
+        "linux_context": "e ratioA(\u2126)/Ao and the phase angle \u03d5(\u2126) of this system. 48"
+      }
+    ],
+    "whitespace_only": false
+  },
+  {
+    "page": 86,
+    "differences": [
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": " have the form Vo (t) = M sin(\u03c9t + \u03c6). Using the numerical values of th",
+        "linux_context": " have the form Vo (t) = M sin(\u03c9t + \u03d5). Using the numerical values of th"
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "e, calculate expressions for M and \u03c6 as a function of \u03c9. (d) Make plots",
+        "linux_context": "e, calculate expressions for M and \u03d5 as a function of \u03c9. (d) Make plots"
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "d) Make plots by hand of M (\u03c9) and \u03c6(\u03c9). For the plots, use logarithmic",
+        "linux_context": "d) Make plots by hand of M (\u03c9) and \u03d5(\u03c9). For the plots, use logarithmic"
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "g axes for M , and linear axes for \u03c6. That is, the magnitude is display",
+        "linux_context": "g axes for M , and linear axes for \u03d5. That is, the magnitude is display"
+      }
+    ],
+    "whitespace_only": false
+  },
+  {
+    "page": 89,
+    "differences": [
+      {
+        "mac": "0",
+        "linux": "\u2032",
+        "mac_context": "amp connection, with a capacitor C 0 connected between the inverting in",
+        "linux_context": "amp connection, with a capacitor C \u2032 connected between the inverting in"
+      }
+    ],
+    "whitespace_only": false
+  },
+  {
+    "page": 102,
+    "differences": [
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "e A cos \u03c9t + B sin \u03c9t = M cos(\u03c9t + \u03c6) where A, B, M , and \u03c6 are real. W",
+        "linux_context": "e A cos \u03c9t + B sin \u03c9t = M cos(\u03c9t + \u03d5) where A, B, M , and \u03d5 are real. W"
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": " M cos(\u03c9t + \u03c6) where A, B, M , and \u03c6 are real. What is the resulting re",
+        "linux_context": " M cos(\u03c9t + \u03d5) where A, B, M , and \u03d5 are real. What is the resulting re"
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "g relationship between A,B and M , \u03c6? (b) What is the relationship betw",
+        "linux_context": "g relationship between A,B and M , \u03d5? (b) What is the relationship betw"
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "at is the relationship between M , \u03c6, and c as defined in Problem 10.4?",
+        "linux_context": "at is the relationship between M , \u03d5, and c as defined in Problem 10.4?"
+      }
+    ],
+    "whitespace_only": false
+  },
+  {
+    "page": 113,
+    "differences": [
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": " have the form Vo (t) = M sin(\u03c9t + \u03c6). Calculate expressions for M and ",
+        "linux_context": " have the form Vo (t) = M sin(\u03c9t + \u03d5). Calculate expressions for M and "
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "). Calculate expressions for M and \u03c6 as a function of \u03c9. (d) Make plots",
+        "linux_context": "). Calculate expressions for M and \u03d5 as a function of \u03c9. (d) Make plots"
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "d) Make plots by hand of M (\u03c9) and \u03c6(\u03c9). For the plots, use logarithmic",
+        "linux_context": "d) Make plots by hand of M (\u03c9) and \u03d5(\u03c9). For the plots, use logarithmic"
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "g axes for M , and linear axes for \u03c6. That is, the magnitude is display",
+        "linux_context": "g axes for M , and linear axes for \u03d5. That is, the magnitude is display"
+      }
+    ],
+    "whitespace_only": false
+  },
+  {
+    "page": 114,
+    "differences": [
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": " have the form Vo (t) = M sin(\u03c9t + \u03c6). Calculate expressions for M and ",
+        "linux_context": " have the form Vo (t) = M sin(\u03c9t + \u03d5). Calculate expressions for M and "
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "). Calculate expressions for M and \u03c6 as a function of \u03c9. (d) Make plots",
+        "linux_context": "). Calculate expressions for M and \u03d5 as a function of \u03c9. (d) Make plots"
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "d) Make plots by hand of M (\u03c9) and \u03c6(\u03c9). For the plots, use logarithmic",
+        "linux_context": "d) Make plots by hand of M (\u03c9) and \u03d5(\u03c9). For the plots, use logarithmic"
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "g axes for M , and linear axes for \u03c6. That is, the magnitude is display",
+        "linux_context": "g axes for M , and linear axes for \u03d5. That is, the magnitude is display"
+      }
+    ],
+    "whitespace_only": false
+  },
+  {
+    "page": 130,
+    "differences": [
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "\u03c9c = 100 rad/sec, and phase margin \u03c6 \u2265 45\u25e6 . Explain how you developed ",
+        "linux_context": "\u03c9c = 100 rad/sec, and phase margin \u03d5 \u2265 45\u25e6 . Explain how you developed "
+      }
+    ],
+    "whitespace_only": false
+  },
+  {
+    "page": 190,
+    "differences": [
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "on for the system output \u03b8(t) when \u03c6(t) = sin (\u03c9t) and \u03c9 = 1.1, 10, and",
+        "linux_context": "on for the system output \u03b8(t) when \u03d5(t) = sin (\u03c9t) and \u03c9 = 1.1, 10, and"
+      }
+    ],
+    "whitespace_only": false
+  },
+  {
+    "page": 200,
+    "differences": [
+      {
+        "mac": "6",
+        "linux": "\u0338",
+        "mac_context": "n in the string as T . Note that T 6= mg in general. (b) Write the equa",
+        "linux_context": "n in the string as T . Note that T \u0338= mg in general. (b) Write the equa"
+      }
+    ],
+    "whitespace_only": false
+  },
+  {
+    "page": 204,
+    "differences": [
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": " the form y(t) = M e\u2212\u03c3t cos(\u03c9d t + \u03c6). What are the numerical values of",
+        "linux_context": " the form y(t) = M e\u2212\u03c3t cos(\u03c9d t + \u03d5). What are the numerical values of"
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": " are the numerical values of M and \u03c6? (d) Make a reasonably accurate pl",
+        "linux_context": " are the numerical values of M and \u03d5? (d) Make a reasonably accurate pl"
+      }
+    ],
+    "whitespace_only": false
+  },
+  {
+    "page": 232,
+    "differences": [
+      {
+        "mac": "0",
+        "linux": "\u2032",
+        "mac_context": "ration Practice Assume X = [1 2 3 ]0 , Y = [9 8 0]0 and Z = [s2 s 1]0 ,",
+        "linux_context": "ration Practice Assume X = [1 2 3 ]\u2032 , Y = [9 8 0]\u2032 and Z = [s2 s 1]\u2032 ,"
+      },
+      {
+        "mac": "0",
+        "linux": "\u2032",
+        "mac_context": " Assume X = [1 2 3 ]0 , Y = [9 8 0]0 and Z = [s2 s 1]0 , where 0 denote",
+        "linux_context": " Assume X = [1 2 3 ]\u2032 , Y = [9 8 0]\u2032 and Z = [s2 s 1]\u2032 , where \u2032 denote"
+      },
+      {
+        "mac": "0",
+        "linux": "\u2032",
+        "mac_context": " ]0 , Y = [9 8 0]0 and Z = [s2 s 1]0 , where 0 denotes transpose operat",
+        "linux_context": " ]\u2032 , Y = [9 8 0]\u2032 and Z = [s2 s 1]\u2032 , where \u2032 denotes transpose operat"
+      },
+      {
+        "mac": "0",
+        "linux": "\u2032",
+        "mac_context": "[9 8 0]0 and Z = [s2 s 1]0 , where 0 denotes transpose operation. Calcu",
+        "linux_context": "[9 8 0]\u2032 and Z = [s2 s 1]\u2032 , where \u2032 denotes transpose operation. Calcu"
+      },
+      {
+        "mac": "0",
+        "linux": "\u2032",
+        "mac_context": "lowing expressions: (a) \u22125X; (b) X 0 Y ; (c) XY 0 ; (d) Find the roots ",
+        "linux_context": "lowing expressions: (a) \u22125X; (b) X \u2032 Y ; (c) XY \u2032 ; (d) Find the roots "
+      },
+      {
+        "mac": "0",
+        "linux": "\u2032",
+        "mac_context": "sions: (a) \u22125X; (b) X 0 Y ; (c) XY 0 ; (d) Find the roots of the equati",
+        "linux_context": "sions: (a) \u22125X; (b) X \u2032 Y ; (c) XY \u2032 ; (d) Find the roots of the equati"
+      },
+      {
+        "mac": "0",
+        "linux": "\u2032",
+        "mac_context": ") Find the roots of the equation X 0 Z = 0 232",
+        "linux_context": ") Find the roots of the equation X \u2032 Z = 0 232"
+      }
+    ],
+    "whitespace_only": false
+  },
+  {
+    "page": 258,
+    "differences": [
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "tate response is x(t) = M sin \u03c9t + \u03c6. Let m = 1, b = 1, and k = 1. x(t ",
+        "linux_context": "tate response is x(t) = M sin \u03c9t + \u03d5. Let m = 1, b = 1, and k = 1. x(t "
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": " ) . Let m=1, b=1, k=1. Find M and \u03c6 for \u03c9 = 1. Find M and \u03c6 for \u03c9 = 1 ",
+        "linux_context": " ) . Let m=1, b=1, k=1. Find M and \u03d5 for \u03c9 = 1. Find M and \u03c6 for \u03c9 = 1 "
+      }
+    ],
+    "whitespace_only": false
+  },
+  {
+    "page": 279,
+    "differences": [
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": " C2 e\u22122t + C3 \u221a e\u22122.5t cos(4.33t + \u03c63 ) 1 \u2212 0.52 Case III s1,2 = \u22121 \u00b1 9",
+        "linux_context": " C2 e\u22122t + C3 \u221a e\u22122.5t cos(4.33t + \u03d53 ) 1 \u2212 0.52 Case III s1,2 = \u22121 \u00b1 9"
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": " 5 1 1 x(t) = C1 \u221a e\u2212t cos(9.95t + \u03c61 ) + C2 \u221a e\u22122.5t cos(4.33t + \u03c62 ) ",
+        "linux_context": " 5 1 1 x(t) = C1 \u221a e\u2212t cos(9.95t + \u03d51 ) + C2 \u221a e\u22122.5t cos(4.33t + \u03d52 ) "
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "t + \u03c61 ) + C2 \u221a e\u22122.5t cos(4.33t + \u03c62 ) 1 \u2212 0.1 2 1 \u2212 0.52 (b) Case A -",
+        "linux_context": "t + \u03d51 ) + C2 \u221a e\u22122.5t cos(4.33t + \u03d52 ) 1 \u2212 0.1 2 1 \u2212 0.52 (b) Case A -"
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "The 2nd assumption I made was that \u03c6n = 0. Figures 3.2.1-3.2.3 show the",
+        "linux_context": "The 2nd assumption I made was that \u03d5n = 0. Figures 3.2.1-3.2.3 show the"
+      }
+    ],
+    "whitespace_only": false
+  },
+  {
+    "page": 280,
+    "differences": [
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": " an input force, in which case the \u03c6n 6= 0 and c1 6= c2 .... For refere",
+        "linux_context": " an input force, in which case the \u03d5n \u0338= 0 and c1 \u0338= c2 .... For refere"
+      },
+      {
+        "mac": "6",
+        "linux": "\u0338",
+        "mac_context": " input force, in which case the \u03c6n 6= 0 and c1 6= c2 .... For reference",
+        "linux_context": " input force, in which case the \u03d5n \u0338= 0 and c1 \u0338= c2 .... For reference"
+      },
+      {
+        "mac": "6",
+        "linux": "\u0338",
+        "mac_context": ", in which case the \u03c6n 6= 0 and c1 6= c2 .... For reference, ... I have",
+        "linux_context": ", in which case the \u03d5n \u0338= 0 and c1 \u0338= c2 .... For reference, ... I have"
+      }
+    ],
+    "whitespace_only": false
+  },
+  {
+    "page": 285,
+    "differences": [
+      {
+        "mac": "0",
+        "linux": "\u2032",
+        "mac_context": "ues of h0 \u2212 h1 = 200 feet, ho \u2212 hB 0 = 240 feet, and \u2206 = 40 feet. The r",
+        "linux_context": "ues of h0 \u2212 h1 = 200 feet, ho \u2212 hB \u2032 = 240 feet, and \u2206 = 40 feet. The r"
+      },
+      {
+        "mac": "0",
+        "linux": "\u2032",
+        "mac_context": "\u2206 = 40 feet. The result is (ho \u2212 hA0 ) = 240 \u00b1 132.7 feet The physicall",
+        "linux_context": "\u2206 = 40 feet. The result is (ho \u2212 hA\u2032 ) = 240 \u00b1 132.7 feet The physicall"
+      }
+    ],
+    "whitespace_only": false
+  },
+  {
+    "page": 298,
+    "differences": [
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": " solution , if Ta Ta 1 A= = q exp(i\u03c6) 2B + iI\u2126 2B 1 + ( I\u2126 )2 2B where ",
+        "linux_context": " solution , if Ta Ta 1 A= = q exp(i\u03d5) 2B + iI\u2126 2B 1 + ( I\u2126 )2 2B where "
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "+ ( I\u2126 )2 2B where the phase angle \u03c6 is fixed by the relation I\u2126 tan \u03c6 ",
+        "linux_context": "+ ( I\u2126 )2 2B where the phase angle \u03d5 is fixed by the relation I\u2126 tan \u03d5 "
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": " \u03c6 is fixed by the relation I\u2126 tan \u03c6 = \u2212 2B The steady-state solution t",
+        "linux_context": " \u03d5 is fixed by the relation I\u2126 tan \u03d5 = \u2212 2B The steady-state solution t"
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "(i\u2126t), which is Ta 1 \u03c9= q sin(\u2126t + \u03c6) 2B 1 + ( I\u2126 )2 2B The magnitude o",
+        "linux_context": "(i\u2126t), which is Ta 1 \u03c9= q sin(\u2126t + \u03d5) 2B 1 + ( I\u2126 )2 2B The magnitude o"
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "I\u2126 )2 2B and the phase angle is I\u2126 \u03c6 = \u2212 tan\u22121 2B For the case where Ta",
+        "linux_context": "I\u2126 )2 2B and the phase angle is I\u2126 \u03d5 = \u2212 tan\u22121 2B For the case where Ta"
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "on-meters, the values of M (\u2126) and \u03c6(\u2126) for the frequencies \u2126 = 50 rad/",
+        "linux_context": "on-meters, the values of M (\u2126) and \u03d5(\u2126) for the frequencies \u2126 = 50 rad/"
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "001)(50) 2 = 196.1 r/s, 1+( 0.01 ) \u03c6(50) = tan\u22121 (0.001)(50)/0.01 = 1.3",
+        "linux_context": "001)(50) 2 = 196.1 r/s, 1+( 0.01 ) \u03d5(50) = tan\u22121 (0.001)(50)/0.01 = 1.3"
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": " (0.001)(5) = 894 r/s, 1+( 0.01 )2 \u03c6(5) = tan\u22121 (0.001)(5)/0.01 = 0.463",
+        "linux_context": " (0.001)(5) = 894 r/s, 1+( 0.01 )2 \u03d5(5) = tan\u22121 (0.001)(5)/0.01 = 0.463"
+      }
+    ],
+    "whitespace_only": false
+  },
+  {
+    "page": 299,
+    "differences": [
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": ".001)(0.5) 2 = 999 r/s, 1+( 0.01 ) \u03c6(0.5) = tan\u22121 (0.001)(0.5)/0.01 = 0",
+        "linux_context": ".001)(0.5) 2 = 999 r/s, 1+( 0.01 ) \u03d5(0.5) = tan\u22121 (0.001)(0.5)/0.01 = 0"
+      }
+    ],
+    "whitespace_only": false
+  },
+  {
+    "page": 316,
+    "differences": [
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": " (s) |100 \u2212 \u03c9 2 | The phase is 0 0 \u03c6 = tan\u22121 \u2212 tan\u22121 1 100 \u2212 \u03c9 2 = 0 , ",
+        "linux_context": " (s) |100 \u2212 \u03c9 2 | The phase is 0 0 \u03d5 = tan\u22121 \u2212 tan\u22121 1 100 \u2212 \u03c9 2 = 0 , "
+      }
+    ],
+    "whitespace_only": false
+  },
+  {
+    "page": 319,
+    "differences": [
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "00 \u2212 \u03c9 2 )2 + \u03c9 2 The phase is 0 \u03c9 \u03c6 = tan\u22121 \u2212 tan\u22121 1 100 \u2212 \u03c9 2 \u03c9 = \u2212 ",
+        "linux_context": "00 \u2212 \u03c9 2 )2 + \u03c9 2 The phase is 0 \u03c9 \u03d5 = tan\u22121 \u2212 tan\u22121 1 100 \u2212 \u03c9 2 \u03c9 = \u2212 "
+      }
+    ],
+    "whitespace_only": false
+  },
+  {
+    "page": 323,
+    "differences": [
+      {
+        "mac": "\u000f",
+        "linux": "\u03f5",
+        "mac_context": "ngine end of the shaft \u2126 \u03b8e = \u2126t + \u000f sin t 2 Take the output to be the ",
+        "linux_context": "ngine end of the shaft \u2126 \u03b8e = \u2126t + \u03f5 sin t 2 Take the output to be the "
+      },
+      {
+        "mac": "\u000f",
+        "linux": "\u03f5",
+        "mac_context": " 0 1 \uf8f2 \u03b8 p \uf8fd \uf8f2 0 \uf8fdK \u2126 =\uf8f0 \uf8fb + (\u2126t + \u000f sin t) dt \uf8f3 \u03c9 \uf8fe \u2212K/I \u2212B/I \uf8f3 \u03c9 \uf8fe \uf8f3 ",
+        "linux_context": " 0 1 \uf8f2 \u03b8 p \uf8fd \uf8f2 0 \uf8fdK \u2126 =\uf8f0 \uf8fb + (\u2126t + \u03f5 sin t) dt \uf8f3 \u03c9 \uf8fe \u2212K/I \u2212B/I \uf8f3 \u03c9 \uf8fe \uf8f3 "
+      }
+    ],
+    "whitespace_only": false
+  },
+  {
+    "page": 324,
+    "differences": [
+      {
+        "mac": "\u000f",
+        "linux": "\u03f5",
+        "mac_context": " d2 \u03b8p d\u03b8p \u2126 I 2 +B + K\u03b8p = K(\u2126t + \u000f sin t) dt dt 2 The input motion co",
+        "linux_context": " d2 \u03b8p d\u03b8p \u2126 I 2 +B + K\u03b8p = K(\u2126t + \u03f5 sin t) dt dt 2 The input motion co"
+      },
+      {
+        "mac": "\u000f",
+        "linux": "\u03f5",
+        "mac_context": " equation d2 \u03c8 d\u03c8 \u2126 I 2 +B + K\u03c8 = K\u000f sin t dt dt 2 A solution is sought",
+        "linux_context": " equation d2 \u03c8 d\u03c8 \u2126 I 2 +B + K\u03c8 = K\u03f5 sin t dt dt 2 A solution is sought"
+      },
+      {
+        "mac": "\u000f",
+        "linux": "\u03f5",
+        "mac_context": "y the relation K A \u03c9o2 = K \u21262I = 2 \u000f \u2212 + i B\u2126 I 4 \u03c9o2 \u2212 \u2126 + i\u03b6\u03c9o \u2126 2I 4",
+        "linux_context": "y the relation K A \u03c9o2 = K \u21262I = 2 \u03f5 \u2212 + i B\u2126 I 4 \u03c9o2 \u2212 \u2126 + i\u03b6\u03c9o \u2126 2I 4"
+      }
+    ],
+    "whitespace_only": false
+  },
+  {
+    "page": 327,
+    "differences": [
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "(t) = p e\u2212\u03b6\u03c9n t sin (t\u03c9n 1 \u2212 \u03b6 2 + \u03c6) + 1 k 1 \u2212 \u03b62 v p0 p xf ree (t) = ",
+        "linux_context": "(t) = p e\u2212\u03b6\u03c9n t sin (t\u03c9n 1 \u2212 \u03b6 2 + \u03d5) + 1 k 1 \u2212 \u03b62 v p0 p xf ree (t) = "
+      }
+    ],
+    "whitespace_only": false
+  },
+  {
+    "page": 328,
+    "differences": [
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": " solution , if fa fa 1 A= = q exp(i\u03c6) b + im\u2126 b 1 + ( m\u2126 )2 b where the",
+        "linux_context": " solution , if fa fa 1 A= = q exp(i\u03d5) b + im\u2126 b 1 + ( m\u2126 )2 b where the"
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": " + ( m\u2126 )2 b where the phase angle \u03c6 is fixed by the relation m\u2126 tan \u03c6 ",
+        "linux_context": " + ( m\u2126 )2 b where the phase angle \u03d5 is fixed by the relation m\u2126 tan \u03d5 "
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": " \u03c6 is fixed by the relation m\u2126 tan \u03c6 = \u2212 b The steady-state solution to",
+        "linux_context": " \u03d5 is fixed by the relation m\u2126 tan \u03d5 = \u2212 b The steady-state solution to"
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "(i\u2126t), which is fa 1 v= q sin(\u2126t + \u03c6) b 1 + ( m\u2126 )2 b The magnitude of ",
+        "linux_context": "(i\u2126t), which is fa 1 v= q sin(\u2126t + \u03d5) b 1 + ( m\u2126 )2 b The magnitude of "
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": " m\u2126 )2 b and the phase angle is m\u2126 \u03c6 = \u2212 tan\u22121 b For the case where fa ",
+        "linux_context": " m\u2126 )2 b and the phase angle is m\u2126 \u03d5 = \u2212 tan\u22121 b For the case where fa "
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "0 Newtons, the values of M (\u2126) and \u03c6(\u2126) for the frequencies \u2126 = 0.5 rad",
+        "linux_context": "0 Newtons, the values of M (\u2126) and \u03d5(\u2126) for the frequencies \u2126 = 0.5 rad"
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "0)(0.5) 2 = 0.01961 m/s, 1+( 100 ) \u03c6(0.5) = tan\u22121 (1000)(0.5)/100 = 1.3",
+        "linux_context": "0)(0.5) 2 = 0.01961 m/s, 1+( 100 ) \u03d5(0.5) = tan\u22121 (1000)(0.5)/100 = 1.3"
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "0)(0.05) 2 = 0.0894 m/s, 1+( 100 ) \u03c6(0.05) = tan\u22121 (1000)(0.05)/100 = 0",
+        "linux_context": "0)(0.05) 2 = 0.0894 m/s, 1+( 100 ) \u03d5(0.05) = tan\u22121 (1000)(0.05)/100 = 0"
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": ")(0.005) 2 = 0.0999 m/s, 1+( 100 ) \u03c6(0.005) = tan\u22121 (1000)(0.005)/100 =",
+        "linux_context": ")(0.005) 2 = 0.0999 m/s, 1+( 100 ) \u03d5(0.005) = tan\u22121 (1000)(0.005)/100 ="
+      }
+    ],
+    "whitespace_only": false
+  },
+  {
+    "page": 405,
+    "differences": [
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "evaluated at s = j\u03c9, and the vaule \u03c6 is the phase of the transfer funct",
+        "linux_context": "evaluated at s = j\u03c9, and the vaule \u03d5 is the phase of the transfer funct"
+      },
+      {
+        "mac": "=",
+        "linux": "\u2111",
+        "mac_context": " phase of the transfer function is =H(j\u03c9) \u0014 \u0015 \u22121 \u2220H(j\u03c9) = tan <H(j\u03c9) L ",
+        "linux_context": " phase of the transfer function is \u2111H(j\u03c9) \u0014 \u0015 \u22121 \u2220H(j\u03c9) = tan \u211cH(j\u03c9) L "
+      },
+      {
+        "mac": "<",
+        "linux": "\u211c",
+        "mac_context": "tion is =H(j\u03c9) \u0014 \u0015 \u22121 \u2220H(j\u03c9) = tan <H(j\u03c9) L ! \u22121 R2 \u03c9 = \u2212 tan R1 R2 + 1",
+        "linux_context": "tion is \u2111H(j\u03c9) \u0014 \u0015 \u22121 \u2220H(j\u03c9) = tan \u211cH(j\u03c9) L ! \u22121 R2 \u03c9 = \u2212 tan R1 R2 + 1"
+      }
+    ],
+    "whitespace_only": false
+  },
+  {
+    "page": 406,
+    "differences": [
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "Figure 8.9.3: Bode Plot, M and \u03c6 406",
+        "linux_context": "Figure 8.9.3: Bode Plot, M and \u03d5 406"
+      }
+    ],
+    "whitespace_only": false
+  },
+  {
+    "page": 410,
+    "differences": [
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "C\u03c9) + 1 (2\u03c9)2 + 1 The phase is \u03c0 \u03c0 \u03c6= \u2212 arctan R1 C\u03c9 = \u2212 arctan(2\u03c9) 2 2",
+        "linux_context": "C\u03c9) + 1 (2\u03c9)2 + 1 The phase is \u03c0 \u03c0 \u03d5= \u2212 arctan R1 C\u03c9 = \u2212 arctan(2\u03c9) 2 2"
+      }
+    ],
+    "whitespace_only": false
+  },
+  {
+    "page": 412,
+    "differences": [
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "M= = Ri C\u03c9 0.1\u03c9 The phase is 3\u03c0 3\u03c0 \u03c6 = arctan Rf C\u03c9 \u2212 = arctan \u03c9 \u2212 2 2 ",
+        "linux_context": "M= = Ri C\u03c9 0.1\u03c9 The phase is 3\u03c0 3\u03c0 \u03d5 = arctan Rf C\u03c9 \u2212 = arctan \u03c9 \u2212 2 2 "
+      }
+    ],
+    "whitespace_only": false
+  },
+  {
+    "page": 436,
+    "differences": [
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": " Three Forms of Euler\u2019s Theorem: ej\u03c6 = cos \u03c6 + j sin \u03c6 \uf8f1 j\u03c9t \u2212j\u03c9t \uf8fc cos",
+        "linux_context": " Three Forms of Euler\u2019s Theorem: ej\u03d5 = cos \u03d5 + j sin \u03d5 \uf8f1 j\u03c9t \u2212j\u03c9t \uf8fc cos"
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "orms of Euler\u2019s Theorem: ej\u03c6 = cos \u03c6 + j sin \u03c6 \uf8f1 j\u03c9t \u2212j\u03c9t \uf8fc cos \u03c6 = \uf8f3 e",
+        "linux_context": "orms of Euler\u2019s Theorem: ej\u03d5 = cos \u03d5 + j sin \u03d5 \uf8f1 j\u03c9t \u2212j\u03c9t \uf8fc cos \u03d5 = \uf8f3 e"
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "ler\u2019s Theorem: ej\u03c6 = cos \u03c6 + j sin \u03c6 \uf8f1 j\u03c9t \u2212j\u03c9t \uf8fc cos \u03c6 = \uf8f3 e +e2 \uf8fe \uf8f1 j",
+        "linux_context": "ler\u2019s Theorem: ej\u03d5 = cos \u03d5 + j sin \u03d5 \uf8f1 j\u03c9t \u2212j\u03c9t \uf8fc cos \u03d5 = \uf8f3 e +e2 \uf8fe \uf8f1 j"
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "= cos \u03c6 + j sin \u03c6 \uf8f1 j\u03c9t \u2212j\u03c9t \uf8fc cos \u03c6 = \uf8f3 e +e2 \uf8fe \uf8f1 j\u03c9t \u2212j\u03c9t \uf8fc sin \u03c6 = \uf8f3",
+        "linux_context": "= cos \u03d5 + j sin \u03d5 \uf8f1 j\u03c9t \u2212j\u03c9t \uf8fc cos \u03d5 = \uf8f3 e +e2 \uf8fe \uf8f1 j\u03c9t \u2212j\u03c9t \uf8fc sin \u03d5 = \uf8f3"
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "cos \u03c6 = \uf8f3 e +e2 \uf8fe \uf8f1 j\u03c9t \u2212j\u03c9t \uf8fc sin \u03c6 = \uf8f3 e \u2212e2j \uf8fe (a) cej\u03c9t + c\u2217 e\u2212j\u03c9t ",
+        "linux_context": "cos \u03d5 = \uf8f3 e +e2 \uf8fe \uf8f1 j\u03c9t \u2212j\u03c9t \uf8fc sin \u03d5 = \uf8f3 e \u2212e2j \uf8fe (a) cej\u03c9t + c\u2217 e\u2212j\u03c9t "
+      }
+    ],
+    "whitespace_only": false
+  },
+  {
+    "page": 438,
+    "differences": [
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": ".5 Euler\u2019s Theorem 2 (a) \uf8f1 \uf8fc ej(\u03c9t+\u03c6) + e\u2212j(\u03c9t+\u03c6) \uf8f4 M cos \u03c9t + \u03c6 = M \uf8f4 ",
+        "linux_context": ".5 Euler\u2019s Theorem 2 (a) \uf8f1 \uf8fc ej(\u03c9t+\u03d5) + e\u2212j(\u03c9t+\u03d5) \uf8f4 M cos \u03c9t + \u03d5 = M \uf8f4 "
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "heorem 2 (a) \uf8f1 \uf8fc ej(\u03c9t+\u03c6) + e\u2212j(\u03c9t+\u03c6) \uf8f4 M cos \u03c9t + \u03c6 = M \uf8f4 \uf8f4 \uf8f4 \uf8f4 \uf8f4 \uf8f3 2 ",
+        "linux_context": "heorem 2 (a) \uf8f1 \uf8fc ej(\u03c9t+\u03d5) + e\u2212j(\u03c9t+\u03d5) \uf8f4 M cos \u03c9t + \u03d5 = M \uf8f4 \uf8f4 \uf8f4 \uf8f4 \uf8f4 \uf8f3 2 "
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": " ej(\u03c9t+\u03c6) + e\u2212j(\u03c9t+\u03c6) \uf8f4 M cos \u03c9t + \u03c6 = M \uf8f4 \uf8f4 \uf8f4 \uf8f4 \uf8f4 \uf8f3 2 \uf8fe M \u0010 j\u03c9t j\u03c6 \u0011 =",
+        "linux_context": " ej(\u03c9t+\u03d5) + e\u2212j(\u03c9t+\u03d5) \uf8f4 M cos \u03c9t + \u03d5 = M \uf8f4 \uf8f4 \uf8f4 \uf8f4 \uf8f4 \uf8f3 2 \uf8fe M \u0010 j\u03c9t j\u03d5 \u0011 ="
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "t + \u03c6 = M \uf8f4 \uf8f4 \uf8f4 \uf8f4 \uf8f4 \uf8f3 2 \uf8fe M \u0010 j\u03c9t j\u03c6 \u0011 = e e + e\u2212j\u03c9t e\u2212j\u03c6 2 M j\u03c9t j\u03c6 M ",
+        "linux_context": "t + \u03d5 = M \uf8f4 \uf8f4 \uf8f4 \uf8f4 \uf8f4 \uf8f3 2 \uf8fe M \u0010 j\u03c9t j\u03d5 \u0011 = e e + e\u2212j\u03c9t e\u2212j\u03d5 2 M j\u03c9t j\u03d5 M "
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": " 2 \uf8fe M \u0010 j\u03c9t j\u03c6 \u0011 = e e + e\u2212j\u03c9t e\u2212j\u03c6 2 M j\u03c9t j\u03c6 M \u2212j\u03c9t \u2212j\u03c6 = e e + e e ",
+        "linux_context": " 2 \uf8fe M \u0010 j\u03c9t j\u03d5 \u0011 = e e + e\u2212j\u03c9t e\u2212j\u03d5 2 M j\u03c9t j\u03d5 M \u2212j\u03c9t \u2212j\u03d5 = e e + e e "
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "t j\u03c6 \u0011 = e e + e\u2212j\u03c9t e\u2212j\u03c6 2 M j\u03c9t j\u03c6 M \u2212j\u03c9t \u2212j\u03c6 = e e + e e 2 2 From Pr",
+        "linux_context": "t j\u03d5 \u0011 = e e + e\u2212j\u03c9t e\u2212j\u03d5 2 M j\u03c9t j\u03d5 M \u2212j\u03c9t \u2212j\u03d5 = e e + e e 2 2 From Pr"
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "e + e\u2212j\u03c9t e\u2212j\u03c6 2 M j\u03c9t j\u03c6 M \u2212j\u03c9t \u2212j\u03c6 = e e + e e 2 2 From Problem 10.4:",
+        "linux_context": "e + e\u2212j\u03c9t e\u2212j\u03d5 2 M j\u03c9t j\u03d5 M \u2212j\u03c9t \u2212j\u03d5 = e e + e e 2 2 From Problem 10.4:"
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": " \uf8fe+B\uf8f3 \uf8f4 \uf8f4 \uf8f4 \uf8f4 \uf8f4 \uf8f4 2 2j \uf8fe so A B M j\u03c6 j\u03c9t A B M \u2212j\u03c6 \u2212j\u03c9t \uf8f1 \uf8fc \uf8f1 \uf8fc \uf8f3 + \uf8f4 \uf8f4",
+        "linux_context": " \uf8fe+B\uf8f3 \uf8f4 \uf8f4 \uf8f4 \uf8f4 \uf8f4 \uf8f4 2 2j \uf8fe so A B M j\u03d5 j\u03c9t A B M \u2212j\u03d5 \u2212j\u03c9t \uf8f1 \uf8fc \uf8f1 \uf8fc \uf8f3 + \uf8f4 \uf8f4"
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "\uf8f4 \uf8f4 2 2j \uf8fe so A B M j\u03c6 j\u03c9t A B M \u2212j\u03c6 \u2212j\u03c9t \uf8f1 \uf8fc \uf8f1 \uf8fc \uf8f3 + \uf8f4 \uf8f4 \uf8fe ej\u03c9t = e e ",
+        "linux_context": "\uf8f4 \uf8f4 2 2j \uf8fe so A B M j\u03d5 j\u03c9t A B M \u2212j\u03d5 \u2212j\u03c9t \uf8f1 \uf8fc \uf8f1 \uf8fc \uf8f3 + \uf8f4 \uf8f4 \uf8fe ej\u03c9t = e e "
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "\uf8fe e\u2212j\u03c9t = e e 2 2j 2 2 2j 2 A B M j\u03c6 A B M \u2212j\u03c6 \uf8f1 \uf8fc \uf8f1 \uf8fc \uf8f3 + \uf8f4 \uf8f4 \uf8fe= e \uf8f3 \u2212",
+        "linux_context": "\uf8fe e\u2212j\u03c9t = e e 2 2j 2 2 2j 2 A B M j\u03d5 A B M \u2212j\u03d5 \uf8f1 \uf8fc \uf8f1 \uf8fc \uf8f3 + \uf8f4 \uf8f4 \uf8fe= e \uf8f3 \u2212"
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "e e 2 2j 2 2 2j 2 A B M j\u03c6 A B M \u2212j\u03c6 \uf8f1 \uf8fc \uf8f1 \uf8fc \uf8f3 + \uf8f4 \uf8f4 \uf8fe= e \uf8f3 \u2212 \uf8f4 \uf8f4 \uf8fe= e ",
+        "linux_context": "e e 2 2j 2 2 2j 2 A B M j\u03d5 A B M \u2212j\u03d5 \uf8f1 \uf8fc \uf8f1 \uf8fc \uf8f3 + \uf8f4 \uf8f4 \uf8fe= e \uf8f3 \u2212 \uf8f4 \uf8f4 \uf8fe= e "
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "2 2j 2 2 2j 2 therefore M A B (cos \u03c6 + j sin \u03c6) = \u2212 j 2 2 2 M cos \u03c6 = A",
+        "linux_context": "2 2j 2 2 2j 2 therefore M A B (cos \u03d5 + j sin \u03d5) = \u2212 j 2 2 2 M cos \u03d5 = A"
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "j 2 therefore M A B (cos \u03c6 + j sin \u03c6) = \u2212 j 2 2 2 M cos \u03c6 = A M sin \u03c6 =",
+        "linux_context": "j 2 therefore M A B (cos \u03d5 + j sin \u03d5) = \u2212 j 2 2 2 M cos \u03d5 = A M sin \u03d5 ="
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "cos \u03c6 + j sin \u03c6) = \u2212 j 2 2 2 M cos \u03c6 = A M sin \u03c6 = B 2 cos \u03c6 + sin \u03c62 =",
+        "linux_context": "cos \u03d5 + j sin \u03d5) = \u2212 j 2 2 2 M cos \u03d5 = A M sin \u03d5 = B 2 cos \u03d5 + sin \u03d52 ="
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "n \u03c6) = \u2212 j 2 2 2 M cos \u03c6 = A M sin \u03c6 = B 2 cos \u03c6 + sin \u03c62 = A2 + B 2 2 ",
+        "linux_context": "n \u03d5) = \u2212 j 2 2 2 M cos \u03d5 = A M sin \u03d5 = B 2 cos \u03d5 + sin \u03d52 = A2 + B 2 2 "
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": " 2 2 M cos \u03c6 = A M sin \u03c6 = B 2 cos \u03c6 + sin \u03c62 = A2 + B 2 2 \u0001 M \u2212B tan \u03c6",
+        "linux_context": " 2 2 M cos \u03d5 = A M sin \u03d5 = B 2 cos \u03d5 + sin \u03d52 = A2 + B 2 2 \u0001 M \u2212B tan \u03d5"
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "os \u03c6 = A M sin \u03c6 = B 2 cos \u03c6 + sin \u03c62 = A2 + B 2 2 \u0001 M \u2212B tan \u03c6 = A (b)",
+        "linux_context": "os \u03d5 = A M sin \u03d5 = B 2 cos \u03d5 + sin \u03d52 = A2 + B 2 2 \u0001 M \u2212B tan \u03d5 = A (b)"
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "\u03c6 + sin \u03c62 = A2 + B 2 2 \u0001 M \u2212B tan \u03c6 = A (b) ={c} M = 4(<{c})2 + 4(={c}",
+        "linux_context": "\u03d5 + sin \u03d52 = A2 + B 2 2 \u0001 M \u2212B tan \u03d5 = A (b) \u2111{c} M = 4(\u211c{c})2 + 4(\u2111{c}"
+      },
+      {
+        "mac": "=",
+        "linux": "\u2111",
+        "mac_context": " = A2 + B 2 2 \u0001 M \u2212B tan \u03c6 = A (b) ={c} M = 4(<{c})2 + 4(={c})2 and tan",
+        "linux_context": " = A2 + B 2 2 \u0001 M \u2212B tan \u03d5 = A (b) \u2111{c} M = 4(\u211c{c})2 + 4(\u2111{c})2 and tan"
+      },
+      {
+        "mac": "<",
+        "linux": "\u211c",
+        "mac_context": " 2 \u0001 M \u2212B tan \u03c6 = A (b) ={c} M = 4(<{c})2 + 4(={c})2 and tan \u03c6 = <{c} M",
+        "linux_context": " 2 \u0001 M \u2212B tan \u03d5 = A (b) \u2111{c} M = 4(\u211c{c})2 + 4(\u2111{c})2 and tan \u03d5 = \u211c{c} M"
+      },
+      {
+        "mac": "=",
+        "linux": "\u2111",
+        "mac_context": "an \u03c6 = A (b) ={c} M = 4(<{c})2 + 4(={c})2 and tan \u03c6 = <{c} M is the amp",
+        "linux_context": "an \u03d5 = A (b) \u2111{c} M = 4(\u211c{c})2 + 4(\u2111{c})2 and tan \u03d5 = \u211c{c} M is the amp"
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "c} M = 4(<{c})2 + 4(={c})2 and tan \u03c6 = <{c} M is the amplitude of the w",
+        "linux_context": "c} M = 4(\u211c{c})2 + 4(\u2111{c})2 and tan \u03d5 = \u211c{c} M is the amplitude of the w"
+      },
+      {
+        "mac": "<",
+        "linux": "\u211c",
+        "mac_context": " = 4(<{c})2 + 4(={c})2 and tan \u03c6 = <{c} M is the amplitude of the wavef",
+        "linux_context": " = 4(\u211c{c})2 + 4(\u2111{c})2 and tan \u03d5 = \u211c{c} M is the amplitude of the wavef"
+      }
+    ],
+    "whitespace_only": false
+  },
+  {
+    "page": 442,
+    "differences": [
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "t) = X0 e\u2212\u03b6\u03c9n t cos 1 \u2212 \u03b6 2 \u03c9n t \u2212 \u03c6 where v \uf8eb \uf8f6 u !2 u v0 + \u03b6\u03c9n x0 x0 ",
+        "linux_context": "t) = X0 e\u2212\u03b6\u03c9n t cos 1 \u2212 \u03b6 2 \u03c9n t \u2212 \u03d5 where v \uf8eb \uf8f6 u !2 u v0 + \u03b6\u03c9n x0 x0 "
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "u v0 + \u03b6\u03c9n x0 x0 X0 = tx20 + p and \u03c6 = tan\u22121 \uf8ed v0 +\u03b6\u03c9n x0 \uf8f8 \u03c9n 1 \u2212 \u03b6 2 ",
+        "linux_context": "u v0 + \u03b6\u03c9n x0 x0 X0 = tx20 + p and \u03d5 = tan\u22121 \uf8ed v0 +\u03b6\u03c9n x0 \uf8f8 \u03c9n 1 \u2212 \u03b6 2 "
+      }
+    ],
+    "whitespace_only": false
+  },
+  {
+    "page": 457,
+    "differences": [
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "(s) |1 \u2212 LC\u03c9 2 | The phase is L\u03c9 0 \u03c6 = tan\u22121 \u2212 tan\u22121 0 1 \u2212 LC\u03c9 2 1 1 = ",
+        "linux_context": "(s) |1 \u2212 LC\u03c9 2 | The phase is L\u03c9 0 \u03d5 = tan\u22121 \u2212 tan\u22121 0 1 \u2212 LC\u03c9 2 1 1 = "
+      }
+    ],
+    "whitespace_only": false
+  },
+  {
+    "page": 460,
+    "differences": [
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "2 )2 + L \u0001 R\u03c9 The phase is L L\u03c9 R\u03c9 \u03c6 = tan\u22121 \u2212 tan\u22121 0 1 \u2212 LC\u03c9 2 L R\u03c9 =",
+        "linux_context": "2 )2 + L \u0001 R\u03c9 The phase is L L\u03c9 R\u03c9 \u03d5 = tan\u22121 \u2212 tan\u22121 0 1 \u2212 LC\u03c9 2 L R\u03c9 ="
+      }
+    ],
+    "whitespace_only": false
+  },
+  {
+    "page": 485,
+    "differences": [
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "5t p L = 1 \u2212 \u221a e sin( 1 \u2212 0.52 t + \u03c6) s(s2 + s + 1) 1 \u2212 0.52 1 p x(t) =",
+        "linux_context": "5t p L = 1 \u2212 \u221a e sin( 1 \u2212 0.52 t + \u03d5) s(s2 + s + 1) 1 \u2212 0.52 1 p x(t) ="
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "e\u22120.5(t\u22122) sin( 1 \u2212 0.52 (t \u2212 2) + \u03c6)] 1 \u2212 0.52 1 p \u2212u(t \u2212 10)[1 \u2212 \u221a e\u2212",
+        "linux_context": "e\u22120.5(t\u22122) sin( 1 \u2212 0.52 (t \u2212 2) + \u03d5)] 1 \u2212 0.52 1 p \u2212u(t \u2212 10)[1 \u2212 \u221a e\u2212"
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "0.5(t\u221210) sin( 1 \u2212 0.52 (t \u2212 10) + \u03c6)] 1 \u2212 0.52 p \u03c6 = tan\u22121 ( 1 \u2212 0.52 ",
+        "linux_context": "0.5(t\u221210) sin( 1 \u2212 0.52 (t \u2212 10) + \u03d5)] 1 \u2212 0.52 p \u03d5 = tan\u22121 ( 1 \u2212 0.52 "
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "1 \u2212 0.52 (t \u2212 10) + \u03c6)] 1 \u2212 0.52 p \u03c6 = tan\u22121 ( 1 \u2212 0.52 /0.5) 1.2 1 0.8",
+        "linux_context": "1 \u2212 0.52 (t \u2212 10) + \u03d5)] 1 \u2212 0.52 p \u03d5 = tan\u22121 ( 1 \u2212 0.52 /0.5) 1.2 1 0.8"
+      }
+    ],
+    "whitespace_only": false
+  },
+  {
+    "page": 493,
+    "differences": [
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "Js + 10Km ) 10s2 + 100s \u03c9c = 1 r/s \u03c6c = \u221295.8o \u2192 \u03c6m = 84.2o 50 Magnitud",
+        "linux_context": "Js + 10Km ) 10s2 + 100s \u03c9c = 1 r/s \u03d5c = \u221295.8o \u2192 \u03d5m = 84.2o 50 Magnitud"
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "s2 + 100s \u03c9c = 1 r/s \u03c6c = \u221295.8o \u2192 \u03c6m = 84.2o 50 Magnitude (dB) 0 -50 -",
+        "linux_context": "s2 + 100s \u03c9c = 1 r/s \u03d5c = \u221295.8o \u2192 \u03d5m = 84.2o 50 Magnitude (dB) 0 -50 -"
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": " L(s) = 1 (0 dB). The phase margin \u03c6m = 180o \u2212 \u03c6c where \u03c6c is the phase",
+        "linux_context": " L(s) = 1 (0 dB). The phase margin \u03d5m = 180o \u2212 \u03d5c where \u03d5c is the phase"
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": " dB). The phase margin \u03c6m = 180o \u2212 \u03c6c where \u03c6c is the phase of L(s) at ",
+        "linux_context": " dB). The phase margin \u03d5m = 180o \u2212 \u03d5c where \u03d5c is the phase of L(s) at "
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": " phase margin \u03c6m = 180o \u2212 \u03c6c where \u03c6c is the phase of L(s) at \u03c9c . (f) ",
+        "linux_context": " phase margin \u03d5m = 180o \u2212 \u03d5c where \u03d5c is the phase of L(s) at \u03c9c . (f) "
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "0 L(s) = 2 10s + 100s \u03c9c = 7.8 r/s \u03c6c = \u2212128o \u2192 \u03c6m = 52o 493",
+        "linux_context": "0 L(s) = 2 10s + 100s \u03c9c = 7.8 r/s \u03d5c = \u2212128o \u2192 \u03d5m = 52o 493"
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "s + 100s \u03c9c = 7.8 r/s \u03c6c = \u2212128o \u2192 \u03c6m = 52o 493",
+        "linux_context": "s + 100s \u03c9c = 7.8 r/s \u03d5c = \u2212128o \u2192 \u03d5m = 52o 493"
+      }
+    ],
+    "whitespace_only": false
+  },
+  {
+    "page": 496,
+    "differences": [
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "0 L(s) = 10s2 + 100s \u03c9c = 30.7 r/s \u03c6c = \u2212162o \u2192 \u03c6m = 18o Figure 13.1.8 ",
+        "linux_context": "0 L(s) = 10s2 + 100s \u03c9c = 30.7 r/s \u03d5c = \u2212162o \u2192 \u03d5m = 18o Figure 13.1.8 "
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": " + 100s \u03c9c = 30.7 r/s \u03c6c = \u2212162o \u2192 \u03c6m = 18o Figure 13.1.8 shows the pol",
+        "linux_context": " + 100s \u03c9c = 30.7 r/s \u03d5c = \u2212162o \u2192 \u03d5m = 18o Figure 13.1.8 shows the pol"
+      }
+    ],
+    "whitespace_only": false
+  },
+  {
+    "page": 524,
+    "differences": [
+      {
+        "mac": "0",
+        "linux": "\u2032",
+        "mac_context": "Free Body Diagram for 1-a fm = mv\u0307 0 v v0 = \u2212 a b 0 a v = \u2212 v b a fm = ",
+        "linux_context": "Free Body Diagram for 1-a fm = mv\u0307 \u2032 v v\u2032 = \u2212 a b \u2032 a v = \u2212 v b a fm = "
+      },
+      {
+        "mac": "0",
+        "linux": "\u2032",
+        "mac_context": "Body Diagram for 1-a fm = mv\u0307 0 v v0 = \u2212 a b 0 a v = \u2212 v b a fm = \u2212m v\u0307",
+        "linux_context": "Body Diagram for 1-a fm = mv\u0307 \u2032 v v\u2032 = \u2212 a b \u2032 a v = \u2212 v b a fm = \u2212m v\u0307"
+      },
+      {
+        "mac": "0",
+        "linux": "\u2032",
+        "mac_context": "am for 1-a fm = mv\u0307 0 v v0 = \u2212 a b 0 a v = \u2212 v b a fm = \u2212m v\u0307 b af = \u2212b",
+        "linux_context": "am for 1-a fm = mv\u0307 \u2032 v v\u2032 = \u2212 a b \u2032 a v = \u2212 v b a fm = \u2212m v\u0307 b af = \u2212b"
+      }
+    ],
+    "whitespace_only": false
+  },
+  {
+    "page": 525,
+    "differences": [
+      {
+        "mac": "0",
+        "linux": "\u2032",
+        "mac_context": "(f1 \u2212 f2 ) + T Pulley #2 \u03a3T = J \u03c9\u0307 0 Pulley 1 Pulley 2 f1 f1 \u03c9' \u03c9 r r 1",
+        "linux_context": "(f1 \u2212 f2 ) + T Pulley #2 \u03a3T = J \u03c9\u0307 \u2032 Pulley 1 Pulley 2 f1 f1 \u03c9' \u03c9 r r 1"
+      }
+    ],
+    "whitespace_only": false
+  },
+  {
+    "page": 544,
+    "differences": [
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "onse amplitude and the phase angle \u03c6(\u2126) for an input torque of Tm = Ta ",
+        "linux_context": "onse amplitude and the phase angle \u03d5(\u2126) for an input torque of Tm = Ta "
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "a sin \u2126t are Ta 1 I\u2126 M (\u2126) = q and \u03c6(\u2126) = \u2212 tan\u22121 Bm 1 + ( I\u2126 )2 Bm Bm ",
+        "linux_context": "a sin \u2126t are Ta 1 I\u2126 M (\u2126) = q and \u03d5(\u2126) = \u2212 tan\u22121 Bm 1 + ( I\u2126 )2 Bm Bm "
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "M (1) 1 (9e \u2212 6)(1) =q = 0.995 and \u03c6 = tan\u22121 = 5.71 deg M (0) (9e\u22126)(1)",
+        "linux_context": "M (1) 1 (9e \u2212 6)(1) =q = 0.995 and \u03d5 = tan\u22121 = 5.71 deg M (0) (9e\u22126)(1)"
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "M (5) 1 (9e \u2212 6)(5) =q = 0.894 and \u03c6 = tan\u22121 = 26.6 deg M (0) (9e\u22126)(5)",
+        "linux_context": "M (5) 1 (9e \u2212 6)(5) =q = 0.894 and \u03d5 = tan\u22121 = 26.6 deg M (0) (9e\u22126)(5)"
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "(15) 1 (9e \u2212 6)(15) =q = 0.555 and \u03c6 = tan\u22121 = 56.3 deg M (0) (9e\u22126)(15",
+        "linux_context": "(15) 1 (9e \u2212 6)(15) =q = 0.555 and \u03d5 = tan\u22121 = 56.3 deg M (0) (9e\u22126)(15"
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "(1) 1 (5.9e \u2212 5)(1) =q = 0.647 and \u03c6 = tan\u22121 = 33.2 deg M (0) 1 + ( (5.",
+        "linux_context": "(1) 1 (5.9e \u2212 5)(1) =q = 0.647 and \u03d5 = tan\u22121 = 33.2 deg M (0) 1 + ( (5."
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "5) 1 (5.9e \u2212 5)(5) =q = 0.1671 and \u03c6 = tan\u22121 = 73.0 deg M (0) 1 + ( (5.",
+        "linux_context": "5) 1 (5.9e \u2212 5)(5) =q = 0.1671 and \u03d5 = tan\u22121 = 73.0 deg M (0) 1 + ( (5."
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": ") 1 (5.9e \u2212 5)(15) =q = 0.0564 and \u03c6 = tan\u22121 = 84.2 deg M (0) 1 + ( (5.",
+        "linux_context": ") 1 (5.9e \u2212 5)(15) =q = 0.0564 and \u03d5 = tan\u22121 = 84.2 deg M (0) 1 + ( (5."
+      }
+    ],
+    "whitespace_only": false
+  },
+  {
+    "page": 547,
+    "differences": [],
+    "whitespace_only": true
+  },
+  {
+    "page": 554,
+    "differences": [
+      {
+        "mac": " ",
+        "linux": "",
+        "mac_context": "ariables v and t Z v Z t dv ACd 2 = \u2212 dt vo v 0 m \u22121 1 ACd + =\u2212 t v vo ",
+        "linux_context": "ariables v and t Z v Z t dv ACd 2 =\u2212 dt vo v 0 m \u22121 1 ACd + =\u2212 t v vo "
+      }
+    ],
+    "whitespace_only": false
+  },
+  {
+    "page": 589,
+    "differences": [],
+    "whitespace_only": true
+  },
+  {
+    "page": 609,
+    "differences": [
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "tion for this system is \u03c9(s) k = 2 \u03c6(s) Js + cs + k r k Thus \u03c9n = J c 2",
+        "linux_context": "tion for this system is \u03c9(s) k = 2 \u03d5(s) Js + cs + k r k Thus \u03c9n = J c 2"
+      }
+    ],
+    "whitespace_only": false
+  },
+  {
+    "page": 611,
+    "differences": [
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "C2 )\u03c9)2 \u0012 \u0013 \u25e6 \u22121 (R1 C1 + R2 C2 )\u03c9 \u03c6(\u03c9) = 90 \u2212 tan (1 \u2212 R1 R2 C1 C2 \u03c9 2",
+        "linux_context": "C2 )\u03c9)2 \u0012 \u0013 \u25e6 \u22121 (R1 C1 + R2 C2 )\u03c9 \u03d5(\u03c9) = 90 \u2212 tan (1 \u2212 R1 R2 C1 C2 \u03c9 2"
+      }
+    ],
+    "whitespace_only": false
+  },
+  {
+    "page": 644,
+    "differences": [
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": "s Add, where the modulus of z = rei\u03c6 is r and the argument is \u03c6. We fin",
+        "linux_context": "s Add, where the modulus of z = rei\u03d5 is r and the argument is \u03d5. We fin"
+      },
+      {
+        "mac": "\u03c6",
+        "linux": "\u03d5",
+        "mac_context": " z = rei\u03c6 is r and the argument is \u03c6. We find (2 + 3i)(4 \u2212 5i) = 23.086",
+        "linux_context": " z = rei\u03d5 is r and the argument is \u03d5. We find (2 + 3i)(4 \u2212 5i) = 23.086"
+      }
+    ],
+    "whitespace_only": false
+  },
+  {
+    "page": 655,
+    "differences": [
+      {
+        "mac": "\u03d5",
+        "linux": "\u03c6",
+        "mac_context": "s \u03c9d t + sin \u03c9d t = \u2212 e sin \u03c9d t + \u03d5 k \u03c9d k \u03c9d 655",
+        "linux_context": "s \u03c9d t + sin \u03c9d t = \u2212 e sin \u03c9d t + \u03c6 k \u03c9d k \u03c9d 655"
+      }
+    ],
+    "whitespace_only": false
+  }
+]

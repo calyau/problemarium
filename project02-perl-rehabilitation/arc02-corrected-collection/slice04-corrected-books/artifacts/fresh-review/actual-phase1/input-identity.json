@@ -1,0 +1,10 @@
+{
+  "production_pin": "13eed67df07f2705e997ea601ea6a7a7201c3319",
+  "source_export": "/private/tmp/problemarium fresh books 13eed67 aqeb9wgm/source",
+  "frozen_packet": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice04-corrected-books/artifacts/cdc-review/root-output-handoff-13eed67.json",
+  "packet_sha256": "39e1c0e880e78a22c3bd9ed680e8d97695dd82b64cc4539bf86c3504f8af7ec6",
+  "verified_file_identities": 56,
+  "verified_supporting_identities": 3,
+  "manifest_and_independent_map_hashes_match": true,
+  "no_code_test_or_old_build_execution": true
+}

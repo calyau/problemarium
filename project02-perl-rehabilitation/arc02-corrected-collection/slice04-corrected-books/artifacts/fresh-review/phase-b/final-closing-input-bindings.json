@@ -1,0 +1,52 @@
+[
+  {
+    "path": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice04-corrected-books/closing-report.md",
+    "sha256": "2ab5444a0011d4a89045e56796e8613eb7e868c3a9867f8401010ef2108f8561",
+    "bytes": 10412
+  },
+  {
+    "path": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice04-corrected-books/artifacts/cc-execution.md",
+    "sha256": "95359403e210a968525aec36fcbc1222a2ea7084e4724d1bfcb77df1bee0a10a",
+    "bytes": 40330
+  },
+  {
+    "path": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice04-corrected-books/cdc-verification.md",
+    "sha256": "6491bbb93d9307ad8a6372dc4632db4dc440888c9f281c99cd845a4c7a5072a7",
+    "bytes": 6740
+  },
+  {
+    "path": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice04-corrected-books/cdc-retrospective.md",
+    "sha256": "86ed4acc27e2e84f268cc1463786acc5f4d99f1578b20bd9bc208c56b3851ec1",
+    "bytes": 3543
+  },
+  {
+    "path": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/closing-report.md",
+    "sha256": "cf37dfc62cce8c46704094e1d26975b98e7cc9b3222add735579f9fe721e6fc4",
+    "bytes": 2790
+  },
+  {
+    "path": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/cdc-retrospective.md",
+    "sha256": "7b4a5179a47f52ba47b17b410a704e6ef7505d819e91177ad8a521ab8a9a6d07",
+    "bytes": 2986
+  },
+  {
+    "path": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/arc-plan.md",
+    "sha256": "9bf8e60181bccbe730b8fd441a94e176022a05fa31ad80cae4b6b7e7220f2d92",
+    "bytes": 5690
+  },
+  {
+    "path": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/ledger.md",
+    "sha256": "1b4fcab8e005986d6064e324a9b8f3fec9b61c6bf020930616f9be34330dbb19",
+    "bytes": 2018
+  },
+  {
+    "path": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/project-plan.md",
+    "sha256": "597f3bc07bbdce54c98883e6e0a617aa2b61a5f7811b21822d00406e202a7449",
+    "bytes": 33748
+  },
+  {
+    "path": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/ledger.md",
+    "sha256": "8679260e6d10b32b238789bdbe910aa1aedd8e2cb53e3497fb85921a340372bd",
+    "bytes": 18439
+  }
+]

@@ -1,0 +1,41 @@
+{
+  "reviewer": "/root/project02_arc01_review",
+  "model": "OpenAI gpt-6.1-sol/high",
+  "pin": "692659383ed977a87129d379873342c839b4c1fe",
+  "selection": "own complete1917Git-object export inventory; no doer helper import or numerical harness",
+  "ordinary_paths": 140,
+  "ordinary_unique_contents": 54,
+  "alternate_paths": 13,
+  "zip_members": 1,
+  "parser_inputs": 154,
+  "ordinary_successes": 140,
+  "total_successes": 153,
+  "sole_expected_negative": [
+    {
+      "path": "Old and Unused Files/Working Files/hw2_prob1.asv",
+      "ok": false,
+      "identifier": "Octave:parse-error",
+      "message": "syntax error near line 11, column 17 in file /private/tmp/problemarium fresh phase B 6926593 6lay5znw/independent parse output/inputs/145/hw2_prob1.asv"
+    }
+  ],
+  "source_snapshot_entries": 2260,
+  "source_files": 1917,
+  "source_directories": 343,
+  "full_source_paths_types_modes_mtime_bytes_unchanged": true,
+  "argv": [
+    "/opt/homebrew/bin/octave-cli",
+    "--no-init-file",
+    "--no-site-file",
+    "--no-history",
+    "--quiet",
+    "/private/tmp/problemarium fresh phase B 6926593 6lay5znw/independent parse output/parse_projection.m"
+  ],
+  "cwd": "/private/tmp/problemarium fresh phase B 6926593 6lay5znw/independent parse output",
+  "exit": 0,
+  "seconds": 0.6542,
+  "stdout_sha256": "c99e9b66eeb0f54bc14aef0598ee05d6b440336f4c03969724a0b469a4a43802",
+  "stderr_sha256": "49ed95f0beb6b7abe61aeb032f5c9958327e2392e015d3ea51db89033462bf8e",
+  "numerical_models_executed": 0,
+  "module_main_called": false,
+  "completed_utc": "2026-11-05T14:19:26.346398+00:00"
+}

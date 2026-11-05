@@ -1,0 +1,73 @@
+{
+  "intrinsic_rotation_calls": [
+    {
+      "asset": "Problems/04-Mechanical-Systems/025-Kid-Skid/kid_skid_sol3.pdf",
+      "rotation": 90,
+      "scope": "Problems/04-Mechanical-Systems/025-Kid-Skid/S",
+      "token": "kid_skid_sol3",
+      "physical_page": 340
+    },
+    {
+      "asset": "Problems/08-Circuits/004-LC-Circuit-Differential-Equations/lccircuit.pdf",
+      "rotation": 270,
+      "scope": "Problems/08-Circuits/004-LC-Circuit-Differential-Equations/P",
+      "token": "lccircuit",
+      "physical_page": 80
+    },
+    {
+      "asset": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/blockcascade.pdf",
+      "rotation": -90,
+      "scope": "Problems/09-Op-Amps/009-Op-Amp-Diff-2/S",
+      "token": "blockcascade",
+      "physical_page": 420
+    },
+    {
+      "asset": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/008-transfer-function-and-time-constants/transfunccircuit.pdf",
+      "rotation": 270,
+      "scope": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/008-transfer-function-and-time-constants/P",
+      "token": "transfunccircuit",
+      "physical_page": 123
+    },
+    {
+      "asset": "Problems/13-Controls/006-Unity-Feedback/sol_unity2.pdf",
+      "rotation": 90,
+      "scope": "Problems/13-Controls/006-Unity-Feedback/S",
+      "token": "sol_unity2",
+      "physical_page": 509
+    },
+    {
+      "asset": "Problems/17-Quiz-Problems/011-Blocks-for-op-amp-circuit/block.pdf",
+      "rotation": 270,
+      "scope": "Problems/17-Quiz-Problems/011-Blocks-for-op-amp-circuit/P",
+      "token": "block",
+      "physical_page": 198
+    },
+    {
+      "asset": "Problems/17-Quiz-Problems/028-Nonlinear-Fluid-Response/fluid.pdf",
+      "rotation": 180,
+      "scope": "Problems/17-Quiz-Problems/028-Nonlinear-Fluid-Response/P",
+      "token": "fluid",
+      "physical_page": 220
+    }
+  ],
+  "longest_captions": [
+    {
+      "caption_length": 256,
+      "scope": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/001-First-Order-Zeros/S",
+      "token": "first1",
+      "physical_page": 464
+    },
+    {
+      "caption_length": 241,
+      "scope": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/001-First-Order-Zeros/S",
+      "token": "first2",
+      "physical_page": 464
+    },
+    {
+      "caption_length": 170,
+      "scope": "Problems/17-Quiz-Problems/025-Vaccine-cooler/P",
+      "token": "controlplot",
+      "physical_page": 217
+    }
+  ]
+}

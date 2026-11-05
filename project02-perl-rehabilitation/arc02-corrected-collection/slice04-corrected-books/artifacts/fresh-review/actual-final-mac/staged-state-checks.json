@@ -1,0 +1,16 @@
+[
+  {
+    "platform": "mac",
+    "scope": "ProblemsNew/New/014-R13/S",
+    "state": "placeholder",
+    "page": 6,
+    "actual_message": "No written solution is available in the selected archive file; it is an unfilled placeholder."
+  },
+  {
+    "platform": "linux",
+    "scope": "ProblemsNew/New/014-R13/S",
+    "state": "placeholder",
+    "page": 6,
+    "actual_message": "No written solution is available in the selected archive file; it is an unfilled placeholder."
+  }
+]

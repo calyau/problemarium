@@ -1,0 +1,9 @@
+commit 692659383ed977a87129d379873342c839b4c1fe
+Author:     David Trumper <trumper@mit.edu>
+AuthorDate: Thu Nov 5 08:07:55 2026 -0600
+Commit:     Duncan McGreggor <oubiwann@gmail.com>
+CommitDate: Thu Nov 5 08:07:55 2026 -0600
+
+    Publish corrected books and nested downloads
+    
+    Generated from the maintained Perl/TeX book builders under Duncan McGreggor's authorized AI-assisted workflow. David Trumper's authorship is the underlying teaching material; this commit does not claim personal execution by David or a new approval from him.

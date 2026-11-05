@@ -1,0 +1,31 @@
+{
+  "phase": "readiness expected fixture only; no implementation run",
+  "records": [
+    {
+      "title": "Example",
+      "scope": "Problems/01-Test/001-Example"
+    },
+    {
+      "title": "Example Solution",
+      "scope": "Problems/01-Test/002-Example-Solution"
+    }
+  ],
+  "combined_pool": {
+    "Example": [
+      "Problems/01-Test/001-Example/P"
+    ],
+    "Example Solution": [
+      "Problems/01-Test/001-Example/S",
+      "Problems/01-Test/002-Example-Solution/P"
+    ],
+    "Example Solution Solution": [
+      "Problems/01-Test/002-Example-Solution/S"
+    ]
+  },
+  "ambiguous_request": "Example Solution",
+  "stable_requests_must_distinguish": [
+    "Problems/01-Test/001-Example/S",
+    "Problems/01-Test/002-Example-Solution/P"
+  ],
+  "reason": "Same-book P(title Example Solution) collides with S(title Example); separate phase pools would incorrectly accept this legacy alias."
+}

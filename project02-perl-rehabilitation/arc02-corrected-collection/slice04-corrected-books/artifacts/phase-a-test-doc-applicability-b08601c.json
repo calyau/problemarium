@@ -1,0 +1,421 @@
+{
+  "assignment": "Slice04 corrective iteration02 test/documentation applicability",
+  "productionBuiltFromCommit": "13eed67df07f2705e997ea601ea6a7a7201c3319",
+  "finalTestDocumentationCommit": "b08601c2769728abb3eabfe0a9482a502110afdf",
+  "sourceWorktreeClean": true,
+  "productionRuntimeDeltaBetweenPins": "none",
+  "onlyChangedPaths": [
+    "README.md",
+    "docs/BUILDING.md",
+    "t/book.t"
+  ],
+  "selectedPreservationFunctionalIdentityArtifact": {
+    "path": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice04-corrected-books/artifacts/phase-a-input-identities.json",
+    "sha256": "1e48008d64a372ca31a19706fb5a2785b44baa1333a2de13a7bfda80aaa5c0a0",
+    "bytes": 137124
+  },
+  "runtimeListingInputs": {
+    "canonicalMatlabSourceCount": 40,
+    "allMatchBothMacAndLinuxInventoriesAndContainerCopy": true,
+    "sources": [
+      {
+        "source": "Problems/03-Higher-Order-Systems/002-structure-higher/structurehighersol.m",
+        "destination": "archive/Auxfiles/03-Higher-Order-Systems/002-structure-higher/structurehighersol.m",
+        "filename": "structurehighersol.m",
+        "role": "solution",
+        "sha256": "517f0710bd522f310dc84d7680aa1f0c35ad18d25d9ae8235f67fb5839fc239b",
+        "bytes": 545
+      },
+      {
+        "source": "Problems/04-Mechanical-Systems/005-Blocked-Springs/eqpos.m",
+        "destination": "archive/Auxfiles/04-Mechanical-Systems/005-Blocked-Springs/eqpos.m",
+        "filename": "eqpos.m",
+        "role": "problem",
+        "sha256": "1b1b40e82a58e288fe5f1c534bb633d140d9265fa2c3575ebcef91d99125f25d",
+        "bytes": 192
+      },
+      {
+        "source": "Problems/04-Mechanical-Systems/005-Blocked-Springs/pos.m",
+        "destination": "archive/Auxfiles/04-Mechanical-Systems/005-Blocked-Springs/pos.m",
+        "filename": "pos.m",
+        "role": "problem",
+        "sha256": "421878378c0f9319f456ee1496c28cc80a7c7b9c7359cd45a778e629ac92f97a",
+        "bytes": 1417
+      },
+      {
+        "source": "Problems/04-Mechanical-Systems/005-Blocked-Springs/Eqblockedspringssol.m",
+        "destination": "archive/Auxfiles/04-Mechanical-Systems/005-Blocked-Springs/Eqblockedspringssol.m",
+        "filename": "Eqblockedspringssol.m",
+        "role": "solution",
+        "sha256": "e72314ed955ee18c28862d35c957718e20f4e45cca50af8a8d49658b573e16aa",
+        "bytes": 292
+      },
+      {
+        "source": "Problems/04-Mechanical-Systems/005-Blocked-Springs/blockedspringssol.m",
+        "destination": "archive/Auxfiles/04-Mechanical-Systems/005-Blocked-Springs/blockedspringssol.m",
+        "filename": "blockedspringssol.m",
+        "role": "solution",
+        "sha256": "d07aab765a3e22ed35b9e022c99a008feb4d56027523f538a2004a8995a2b03a",
+        "bytes": 1040
+      },
+      {
+        "source": "Problems/04-Mechanical-Systems/011-Crashworthiness/eqpos2.m",
+        "destination": "archive/Auxfiles/04-Mechanical-Systems/011-Crashworthiness/eqpos2.m",
+        "filename": "eqpos2.m",
+        "role": "problem",
+        "sha256": "767cb851eee5c89f2a95ab6d7b3c02aa7e6942f522ce4fb24d9b1e1c7d6f89f4",
+        "bytes": 194
+      },
+      {
+        "source": "Problems/04-Mechanical-Systems/011-Crashworthiness/pos2.m",
+        "destination": "archive/Auxfiles/04-Mechanical-Systems/011-Crashworthiness/pos2.m",
+        "filename": "pos2.m",
+        "role": "problem",
+        "sha256": "43ed44b34e659dde8cf6bd9f8c483bb481c6d344a5dd84b8c4c2bf70e1503d2d",
+        "bytes": 1419
+      },
+      {
+        "source": "Problems/04-Mechanical-Systems/011-Crashworthiness/Eqcrashworthinesssol.m",
+        "destination": "archive/Auxfiles/04-Mechanical-Systems/011-Crashworthiness/Eqcrashworthinesssol.m",
+        "filename": "Eqcrashworthinesssol.m",
+        "role": "solution",
+        "sha256": "9de1c11eda77cda3bd5ed7f4bbe1a0bcf6ee57fa00d60da203f2bbb4f6aa5d6c",
+        "bytes": 263
+      },
+      {
+        "source": "Problems/04-Mechanical-Systems/011-Crashworthiness/crashworthinesssol.m",
+        "destination": "archive/Auxfiles/04-Mechanical-Systems/011-Crashworthiness/crashworthinesssol.m",
+        "filename": "crashworthinesssol.m",
+        "role": "solution",
+        "sha256": "390629387507ea787e7d972e2e021240734a26134f08077fae3fb4204f3c6389",
+        "bytes": 1551
+      },
+      {
+        "source": "Problems/04-Mechanical-Systems/021-Sliding-Damped/slidingsol.m",
+        "destination": "archive/Auxfiles/04-Mechanical-Systems/021-Sliding-Damped/slidingsol.m",
+        "filename": "slidingsol.m",
+        "role": "solution",
+        "sha256": "2e8add035b56c50e90e48f445990bbe4f7c86e2d02f9bb0857332fc742ff5a21",
+        "bytes": 486
+      },
+      {
+        "source": "Problems/04-Mechanical-Systems/024-Car-Suspension-2/carsuspension2sol.m",
+        "destination": "archive/Auxfiles/04-Mechanical-Systems/024-Car-Suspension-2/carsuspension2sol.m",
+        "filename": "carsuspension2sol.m",
+        "role": "solution",
+        "sha256": "d2fa85f4f61692905422a39486602a07fccc84c887fabe8edd5356450cfe79d5",
+        "bytes": 411
+      },
+      {
+        "source": "Problems/04-Mechanical-Systems/028-massspringdampers-1/msdsol.m",
+        "destination": "archive/Auxfiles/04-Mechanical-Systems/028-massspringdampers-1/msdsol.m",
+        "filename": "msdsol.m",
+        "role": "solution",
+        "sha256": "3a3f1991d5e5f30305432e129e5c0ce6422f1c5f38df3f68c7a7004d5ac27395",
+        "bytes": 248
+      },
+      {
+        "source": "Problems/06-Fluid-Systems/003-shower/showersol.m",
+        "destination": "archive/Auxfiles/06-Fluid-Systems/003-shower/showersol.m",
+        "filename": "showersol.m",
+        "role": "solution",
+        "sha256": "111438624fa1f0803bef17bf31bc4a943c696fc460d097a88e19c425735c120d",
+        "bytes": 285
+      },
+      {
+        "source": "Problems/07-Thermal-Systems/002-thermalblock1/thermalblocksol.m",
+        "destination": "archive/Auxfiles/07-Thermal-Systems/002-thermalblock1/thermalblocksol.m",
+        "filename": "thermalblocksol.m",
+        "role": "solution",
+        "sha256": "84f1ff920b0deea970a278d83d95e36cdd843e8c62d7179440c883b040718b86",
+        "bytes": 1396
+      },
+      {
+        "source": "Problems/07-Thermal-Systems/003-thermalblock2/thermalblock2sol.m",
+        "destination": "archive/Auxfiles/07-Thermal-Systems/003-thermalblock2/thermalblock2sol.m",
+        "filename": "thermalblock2sol.m",
+        "role": "solution",
+        "sha256": "aa50baa4646246652182de57c77482607ef6852481b73d4d98c0ed6d2bf99803",
+        "bytes": 709
+      },
+      {
+        "source": "Problems/07-Thermal-Systems/004-transistor/transistorsol.m",
+        "destination": "archive/Auxfiles/07-Thermal-Systems/004-transistor/transistorsol.m",
+        "filename": "transistorsol.m",
+        "role": "solution",
+        "sha256": "f7357b90a445952819dd1edd64c4479cb4ce2ca54900a30bd2fc7f02a0250bd1",
+        "bytes": 762
+      },
+      {
+        "source": "Problems/10-Differential-Equations/001-diff-eq-1/diffplot1sol.m",
+        "destination": "archive/Auxfiles/10-Differential-Equations/001-diff-eq-1/diffplot1sol.m",
+        "filename": "diffplot1sol.m",
+        "role": "solution",
+        "sha256": "ae7487c83371ec26adf6616cb334c0cd1721d4fcb56885664ec43974ae010ada",
+        "bytes": 151
+      },
+      {
+        "source": "Problems/10-Differential-Equations/002-diff-eq-2/diff2sol.m",
+        "destination": "archive/Auxfiles/10-Differential-Equations/002-diff-eq-2/diff2sol.m",
+        "filename": "diff2sol.m",
+        "role": "solution",
+        "sha256": "3f527dfac1c0792238c32274135de55b6213d498233d9a4c6f4a4adf39d629e2",
+        "bytes": 973
+      },
+      {
+        "source": "Problems/10-Differential-Equations/003-diff-eq-3/diff3sol.m",
+        "destination": "archive/Auxfiles/10-Differential-Equations/003-diff-eq-3/diff3sol.m",
+        "filename": "diff3sol.m",
+        "role": "solution",
+        "sha256": "a562567cf0ddebae843baf6ba2738c0c8c66e4f2b500587c1efe925258103e20",
+        "bytes": 618
+      },
+      {
+        "source": "Problems/10-Differential-Equations/004-euler-theorem-1/euler1sol.m",
+        "destination": "archive/Auxfiles/10-Differential-Equations/004-euler-theorem-1/euler1sol.m",
+        "filename": "euler1sol.m",
+        "role": "solution",
+        "sha256": "1d7835204997adb6db1f3b9b64578c3ac34b761ab9abc5ea57a9d9fc347221bd",
+        "bytes": 470
+      },
+      {
+        "source": "Problems/10-Differential-Equations/010-zsr-2/zsrsol.m",
+        "destination": "archive/Auxfiles/10-Differential-Equations/010-zsr-2/zsrsol.m",
+        "filename": "zsrsol.m",
+        "role": "solution",
+        "sha256": "f231f2cd43b22dc35287b8355dfb3f15f2d7c0ef609cb66ed310f9515d31b9e1",
+        "bytes": 337
+      },
+      {
+        "source": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/010-spring-mass-system/springmasssol.m",
+        "destination": "archive/Auxfiles/12-Signals,-Transforms,-and-Transfer-Functions/010-spring-mass-system/springmasssol.m",
+        "filename": "springmasssol.m",
+        "role": "solution",
+        "sha256": "dea29f7a4c8844974f6b466cb93076b7557791c6a96e1b77e2123489cf01d300",
+        "bytes": 643
+      },
+      {
+        "source": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/011-Transfer-Function/tfsol.m",
+        "destination": "archive/Auxfiles/12-Signals,-Transforms,-and-Transfer-Functions/011-Transfer-Function/tfsol.m",
+        "filename": "tfsol.m",
+        "role": "solution",
+        "sha256": "aceb07835fb478b127c77f4cdf58e90694641266bc8c443eb3f8fa37b01dfda1",
+        "bytes": 209
+      },
+      {
+        "source": "Problems/15-MATLAB-and-Simulink/001-Spirograph/spirograph.m",
+        "destination": "archive/Auxfiles/15-MATLAB-and-Simulink/001-Spirograph/spirograph.m",
+        "filename": "spirograph.m",
+        "role": "problem",
+        "sha256": "72fad22e27f4b4317f47ff5189327c707e3d57f09e2a0922d361765df7c03208",
+        "bytes": 284
+      },
+      {
+        "source": "Problems/15-MATLAB-and-Simulink/001-Spirograph/spirographsol.m",
+        "destination": "archive/Auxfiles/15-MATLAB-and-Simulink/001-Spirograph/spirographsol.m",
+        "filename": "spirographsol.m",
+        "role": "solution",
+        "sha256": "3825ebb2d3ee9ea918e03c51b7f87072c150b8b7997ebd7510bc578fdc965893",
+        "bytes": 1537
+      },
+      {
+        "source": "Problems/15-MATLAB-and-Simulink/001-Spirograph/spisol.m",
+        "destination": "archive/Auxfiles/15-MATLAB-and-Simulink/001-Spirograph/spisol.m",
+        "filename": "spisol.m",
+        "role": "solution",
+        "sha256": "59d7fbb45366c714c6f282e9d9bf94ce9bcf54e860584df341d05849e2d24a84",
+        "bytes": 184
+      },
+      {
+        "source": "Problems/16-Case-Studies/002-CD-Player-2/EqVelFdbksol.m",
+        "destination": "archive/Auxfiles/16-Case-Studies/002-CD-Player-2/EqVelFdbksol.m",
+        "filename": "EqVelFdbksol.m",
+        "role": "solution",
+        "sha256": "49a49eacc70b6dc9235eb5cfed412438450df7424a2966efc0131865ddd46e3a",
+        "bytes": 517
+      },
+      {
+        "source": "Problems/16-Case-Studies/002-CD-Player-2/velfdbksol.m",
+        "destination": "archive/Auxfiles/16-Case-Studies/002-CD-Player-2/velfdbksol.m",
+        "filename": "velfdbksol.m",
+        "role": "solution",
+        "sha256": "bff878c342cbe4012336a6f9ba56311646c6293f836de55367e18439f11c7430",
+        "bytes": 1256
+      },
+      {
+        "source": "Problems/16-Case-Studies/006-Pinewood-Derby-3/car.m",
+        "destination": "archive/Auxfiles/16-Case-Studies/006-Pinewood-Derby-3/car.m",
+        "filename": "car.m",
+        "role": "problem",
+        "sha256": "15233bd49eac6d3840c52d127ba4b341837430db8beca7638f3ddb04ed8fd660",
+        "bytes": 1068
+      },
+      {
+        "source": "Problems/16-Case-Studies/006-Pinewood-Derby-3/carvisc.m",
+        "destination": "archive/Auxfiles/16-Case-Studies/006-Pinewood-Derby-3/carvisc.m",
+        "filename": "carvisc.m",
+        "role": "problem",
+        "sha256": "14dc2bddb24b6f48b8b40c9493a5f98ae6be7962cab95f2cb550a1a63839f46e",
+        "bytes": 451
+      },
+      {
+        "source": "Problems/16-Case-Studies/006-Pinewood-Derby-3/carsol.m",
+        "destination": "archive/Auxfiles/16-Case-Studies/006-Pinewood-Derby-3/carsol.m",
+        "filename": "carsol.m",
+        "role": "solution",
+        "sha256": "a47a574ed4210f42688bc3da057dbb82509b81c4ceb9bf2aa5382b772b180785",
+        "bytes": 1072
+      },
+      {
+        "source": "Problems/16-Case-Studies/006-Pinewood-Derby-3/carviscsol.m",
+        "destination": "archive/Auxfiles/16-Case-Studies/006-Pinewood-Derby-3/carviscsol.m",
+        "filename": "carviscsol.m",
+        "role": "solution",
+        "sha256": "dd026c299478bcbe20785eb059629f13033b85229b886acc54b8930ca17cafb9",
+        "bytes": 481
+      },
+      {
+        "source": "Problems/16-Case-Studies/008-Pinewood-Derby-5/car2sol.m",
+        "destination": "archive/Auxfiles/16-Case-Studies/008-Pinewood-Derby-5/car2sol.m",
+        "filename": "car2sol.m",
+        "role": "solution",
+        "sha256": "f36ceadaf348c04c709ca95a9f3f38592b807ec540453fcc394290ec8b2f6d8a",
+        "bytes": 1168
+      },
+      {
+        "source": "Problems/16-Case-Studies/008-Pinewood-Derby-5/cardragsol.m",
+        "destination": "archive/Auxfiles/16-Case-Studies/008-Pinewood-Derby-5/cardragsol.m",
+        "filename": "cardragsol.m",
+        "role": "solution",
+        "sha256": "a29e8a9b384a750738e2cde626170f6dd6cb9201abe5583e2919911ae63167f3",
+        "bytes": 543
+      },
+      {
+        "source": "Problems/16-Case-Studies/009-Engine-Block-Vibration-1/enginebodesol.m",
+        "destination": "archive/Auxfiles/16-Case-Studies/009-Engine-Block-Vibration-1/enginebodesol.m",
+        "filename": "enginebodesol.m",
+        "role": "solution",
+        "sha256": "a5b0c30440be3743ac581432d97059b88ba996b53371783fcc95b9153c29ba16",
+        "bytes": 782
+      },
+      {
+        "source": "Problems/16-Case-Studies/010-Engine-Block-Vibration-2/enginevibration2sol.m",
+        "destination": "archive/Auxfiles/16-Case-Studies/010-Engine-Block-Vibration-2/enginevibration2sol.m",
+        "filename": "enginevibration2sol.m",
+        "role": "solution",
+        "sha256": "145ff9e5339fc4f287edee119950976de6069f9ece94236609099f9602c25115",
+        "bytes": 751
+      },
+      {
+        "source": "Problems/16-Case-Studies/011-Engine-Block-Vibration-3/EqEngStartsol.m",
+        "destination": "archive/Auxfiles/16-Case-Studies/011-Engine-Block-Vibration-3/EqEngStartsol.m",
+        "filename": "EqEngStartsol.m",
+        "role": "solution",
+        "sha256": "b2b200044e7aea083d4606bcc58203c2bc584125eef9dedf86f718fee4ffcd53",
+        "bytes": 239
+      },
+      {
+        "source": "Problems/16-Case-Studies/011-Engine-Block-Vibration-3/engstartsol.m",
+        "destination": "archive/Auxfiles/16-Case-Studies/011-Engine-Block-Vibration-3/engstartsol.m",
+        "filename": "engstartsol.m",
+        "role": "solution",
+        "sha256": "dbfd895becf79bbf550d290dc78e4c08a211f3d988cb22b1fb72bc5cf5ca8f7b",
+        "bytes": 1969
+      },
+      {
+        "source": "Problems/16-Case-Studies/027-Plate-On-Springs-Damped-6/eqpossol.m",
+        "destination": "archive/Auxfiles/16-Case-Studies/027-Plate-On-Springs-Damped-6/eqpossol.m",
+        "filename": "eqpossol.m",
+        "role": "solution",
+        "sha256": "0022b541332408549bde8e76dcae72c99ff680ae60e03515ee3f62c31ce26ca1",
+        "bytes": 202
+      },
+      {
+        "source": "Problems/16-Case-Studies/027-Plate-On-Springs-Damped-6/possol.m",
+        "destination": "archive/Auxfiles/16-Case-Studies/027-Plate-On-Springs-Damped-6/possol.m",
+        "filename": "possol.m",
+        "role": "solution",
+        "sha256": "829cb11d2ab15644ecd7e716a78219b1c4dd41bb34e1a6fbde1ecd2a01b865d0",
+        "bytes": 1423
+      }
+    ],
+    "wrappers": [
+      {
+        "path": "Archive.pl",
+        "sha256": "7d2c5636eede7660e55fba8dce5482eb1e02203adda6de229968da5a02580768",
+        "bytes": 378,
+        "linuxCopySha256": "7d2c5636eede7660e55fba8dce5482eb1e02203adda6de229968da5a02580768"
+      },
+      {
+        "path": "ArchiveNew.pl",
+        "sha256": "3f57068a59f0a99040bdef1e1a88a1cfcf4b62704d2ea0c143938e21d6102daa",
+        "bytes": 380,
+        "linuxCopySha256": "3f57068a59f0a99040bdef1e1a88a1cfcf4b62704d2ea0c143938e21d6102daa"
+      }
+    ]
+  },
+  "testResults": {
+    "macOS": {
+      "builderSuiteAtBuiltFromPin": "153/153 PASS",
+      "focusedSuiteAtFinalPin": "78/78 PASS",
+      "pdftotext": "1/2/3 rendered proof assertions"
+    },
+    "strictLinux": {
+      "container": "problemarium-project02-linux, Debian 13, uid 65534, texmf_casefold_search=0",
+      "builderSuiteAtBuiltFromPin": "153/153 PASS",
+      "focusedSuiteAtFinalPin": "78/78 PASS",
+      "pdftotext": "1/2/3 rendered proof assertions"
+    }
+  },
+  "retainedLogs": {
+    "macBook": {
+      "path": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice04-corrected-books/artifacts/phase-a-book-test-iteration02-mac.log",
+      "sha256": "992c35b38f131972d1e0a41144c119b6e8a075102f775db03dfaee733d5367f9",
+      "bytes": 5927
+    },
+    "linuxBook": {
+      "path": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice04-corrected-books/artifacts/phase-a-book-test-iteration02-linux.log",
+      "sha256": "a5d7208f14b5f660619df2e9f2b6e6b719fc47081fe8286f00e5c08efc5163f2",
+      "bytes": 5615
+    },
+    "macBuilder": {
+      "path": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice04-corrected-books/artifacts/phase-a-build-test-13eed67-mac.log",
+      "sha256": "851b0d3111399bdbacb6982063267b22a437b6dd76cfd38c20b58bc12035f341",
+      "bytes": 3690
+    },
+    "linuxBuilder": {
+      "path": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice04-corrected-books/artifacts/phase-a-build-test-13eed67-linux.log",
+      "sha256": "be42a4b1765e6487d8f348da44dabc7bac547638fd3240fa65f330608c8a1973",
+      "bytes": 2830
+    }
+  },
+  "fullBuildsNotRepeatedBecauseOnlyTestDocsChanged": true,
+  "frozenRootQAArtifacts": {
+    "frozenManifest": {
+      "path": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice04-corrected-books/artifacts/phase-a-frozen-set.json",
+      "sha256": "384b31c8629589688060f90324c982e3e264126583078e3bfcf2fdcbe10c37c5",
+      "bytes": 57300
+    },
+    "inputIdentitySet": {
+      "path": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice04-corrected-books/artifacts/phase-a-input-identities.json",
+      "sha256": "1e48008d64a372ca31a19706fb5a2785b44baa1333a2de13a7bfda80aaa5c0a0",
+      "bytes": 137124
+    },
+    "figurePageMap": {
+      "path": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice04-corrected-books/artifacts/phase-a-figure-pages.tsv",
+      "sha256": "76e27eb71ed30a9b0aa660c5d8bbc4a2413778add74da616c79baf57012aa503",
+      "bytes": 81567
+    },
+    "headingPageMap": {
+      "path": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice04-corrected-books/artifacts/phase-a-heading-pages.tsv",
+      "sha256": "d41adcbfe59efbc07b595cac46ac40e444e0982c8161e64424ef6f016929970d",
+      "bytes": 63938
+    },
+    "rootHandoff": {
+      "path": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice04-corrected-books/artifacts/cdc-review/root-output-handoff-13eed67.json",
+      "sha256": "39e1c0e880e78a22c3bd9ed680e8d97695dd82b64cc4539bf86c3504f8af7ec6",
+      "bytes": 38218
+    }
+  },
+  "phaseAState": "immutable PDFs remain built from 13eed67; root viewer/layout QA is underway; PhaseB and independent acceptance are not claimed"
+}

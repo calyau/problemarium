@@ -1,0 +1,20 @@
+Problemarium build: output must be outside selected source tree '/tmp/problemarium fixture with spaces ;C6O0Cm/source ; should-not-run'
+Problemarium build: output must be outside selected source tree '/tmp/problemarium fixture with spaces ;C6O0Cm/source ; should-not-run'
+Problemarium build: output must be outside selected source tree '/tmp/problemarium fixture with spaces ;C6O0Cm/source ; should-not-run'
+Problemarium build: missing figure 'ActiveMissingLineEnding.pdf' referenced by '/tmp/problemarium fixture with spaces ;C6O0Cm/source ; should-not-run/Problems/01-Topic/002-Alpha/Alpha.tex'
+Problemarium build: missing figure 'ActiveMissingLineEnding.pdf' referenced by '/tmp/problemarium fixture with spaces ;C6O0Cm/source ; should-not-run/Problems/01-Topic/002-Alpha/Alpha.tex'
+Problemarium build: missing figure 'ActiveMissingLineEnding.pdf' referenced by '/tmp/problemarium fixture with spaces ;C6O0Cm/source ; should-not-run/Problems/01-Topic/002-Alpha/Alpha.tex'
+Problemarium build: missing figure 'ActiveMissingLineEnding.pdf' referenced by '/tmp/problemarium fixture with spaces ;C6O0Cm/source ; should-not-run/Problems/01-Topic/002-Alpha/Alpha.tex'
+Problemarium build: output already exists (including symlink): '/tmp/problemarium fixture with spaces ;C6O0Cm/first output'
+Problemarium build: missing required input 'Missing.tex' in '/tmp/problemarium fixture with spaces ;C6O0Cm/missing primary/Problems/01-Topic/001-Missing'
+Problemarium build: cannot read title '/tmp/problemarium fixture with spaces ;C6O0Cm/unreadable primary source/Problems/01-Topic/001-Read/Read.tex': Permission denied
+Problemarium build: cannot copy '/tmp/problemarium fixture with spaces ;C6O0Cm/unreadable attachment source/Problems/01-Topic/001-Read/data.m' to '/tmp/problemarium fixture with spaces ;C6O0Cm/.problemarium-build-1oij6j/archive/Auxfiles/01-Topic/001-Read/data.m': Permission denied
+Error in tempdir() using /tmp/problemarium fixture with spaces ;C6O0Cm/blocked-parent/.problemarium-build-XXXXXX: Could not create directory /tmp/problemarium fixture with spaces ;C6O0Cm/blocked-parent/.problemarium-build-pUtnJ0: Permission denied at /workspace/cc-slice04-source-13eed67/lib/Problemarium/Builder.pm line 136.
+Problemarium build: duplicate problem identifier 001
+Problemarium build: cannot find pdflatex 'problemarium-no-such-pdflatex' on PATH
+Problemarium build: pdflatex pass 1 exited 9; see retained log '/tmp/problemarium fixture with spaces ;C6O0Cm/.problemarium-build-NIhTgF/archive/pdflatex-pass-1.log'
+Problemarium build: pdflatex pass 1 exited 9; see retained log '/tmp/problemarium fixture with spaces ;C6O0Cm/.problemarium-build-GIvRY4/archive/pdflatex-pass-1.log'
+t/build.t .. ok
+All tests successful.
+Files=1, Tests=153,  2 wallclock secs ( 0.01 usr  0.00 sys +  1.58 cusr  0.16 csys =  1.75 CPU)
+Result: PASS

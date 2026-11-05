@@ -1,0 +1,22 @@
+{
+  "status": "PASS for bound identities/maps; old rendered placeholder wording remains superseded/pending correction",
+  "source_pin": "13eed67df07f2705e997ea601ea6a7a7201c3319",
+  "selected_tex": 365,
+  "unchanged_tex": 363,
+  "exact_url_only_tex": 2,
+  "assets": 439,
+  "canonical_scripts": 40,
+  "selected_identity_rows": 815,
+  "heading_map_rows": 848,
+  "figure_map_rows": 446,
+  "final_test_doc_delta": [
+    "README.md",
+    "docs/BUILDING.md",
+    "t/book.t"
+  ],
+  "applicability_sha256": "e9292f6b2c74d7c187cbbc0a6f2fd442853b060016c135f94258db046dcab558",
+  "placeholder_source_count": 17,
+  "empty_placeholder_sources": 3,
+  "comment_only_placeholder_sources": 14,
+  "independent_extra_internal_action": "Sunday-Bike-Ride/P source footnote[1], actual Hfootnote.92; sole extra internal body annotation beyond 371 authored references"
+}

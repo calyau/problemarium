@@ -1,0 +1,64 @@
+{
+  "phase": "final evidence read/binding, not a substituted runtime claim",
+  "doer_parser_index_sha256": "683641b1b6863c3df977d0728b534da68676e19c013331ec442c7575206b92a0",
+  "doer_script_sha256": "db136c08c0c4fa89289e469e8bb36576433e1d37ece7ced5cc1574ef7efa9c87",
+  "all8indexed_files_and_census_summary_verified": true,
+  "all154path_hashes_and_result_flags_match_own_independent_projection": true,
+  "helper_matches_accepted_final_git_export": true,
+  "doer_numerical_models_executed": 0,
+  "doer_source_snapshot_rows": 156,
+  "own_source_snapshot_entries": 2260,
+  "original100M_identity_evidence_verified": true,
+  "all_frozen_editorial_companion_files_unchanged": [
+    {
+      "path": "/Users/oubiwann/Documents/ChatGPT/David Trumper/Problemarium Editorial Changes/editorial-corrections.md",
+      "sha256": "b35a7005e10e8ba83706e34a52ef09380214a2bc0ea124507d99f61751441848",
+      "bytes": 9315
+    },
+    {
+      "path": "/Users/oubiwann/Documents/ChatGPT/David Trumper/Problemarium Editorial Changes/main.tex",
+      "sha256": "596dc5f989eaf98cefca4d08da82d6eac1d52929f802dd4715bf751c02eccd2b",
+      "bytes": 14240
+    },
+    {
+      "path": "/Users/oubiwann/Documents/ChatGPT/David Trumper/Problemarium Editorial Changes/report-header.tex",
+      "sha256": "33b58f122fc78075fca54544221511eab522a790e88d9acc5048f796ad294570",
+      "bytes": 793
+    },
+    {
+      "path": "/Users/oubiwann/Documents/ChatGPT/David Trumper/Problemarium Editorial Changes/build-report.sh",
+      "sha256": "3469f1d5146edb1e2e60ed6c38c9f1bde96f670b09de3ed8190eeb77ee7e07b3",
+      "bytes": 969
+    },
+    {
+      "path": "/Users/oubiwann/Documents/ChatGPT/David Trumper/Problemarium Editorial Changes/README.md",
+      "sha256": "3fdfd3fb6af80330705b7c0933281f26519886e0e5b26744492d62238c412233",
+      "bytes": 2430
+    },
+    {
+      "path": "/Users/oubiwann/Documents/ChatGPT/David Trumper/Problemarium Editorial Changes/applied-editorial-content.patch",
+      "sha256": "f76860e54525cb4695e2ada7cdbaba8a9466d68fa2b85e14b8dd8842b83fe027",
+      "bytes": 54506
+    },
+    {
+      "path": "/Users/oubiwann/Documents/ChatGPT/David Trumper/Problemarium Editorial Changes/patch-provenance.json",
+      "sha256": "c8341faa7bccb8f0a7f2df283542d7c48c24bbdeccede48d540b57a5cb7cbdb1",
+      "bytes": 1829
+    },
+    {
+      "path": "/Users/oubiwann/Documents/ChatGPT/David Trumper/Problemarium Editorial Changes/canonical-record.md",
+      "sha256": "ee1a214d321c7f928ab17b81303ef21873dfd1bcfc18744a8c947328e9db33eb",
+      "bytes": 9655
+    },
+    {
+      "path": "/Users/oubiwann/Documents/ChatGPT/David Trumper/Problemarium Editorial Changes/Problemarium-Editorial-Corrections.pdf",
+      "sha256": "9e6461447a2d0f1106f9fc608516bd3df73e1a8432ba4e412f00884bfe33904d",
+      "bytes": 156648
+    },
+    {
+      "path": "/Users/oubiwann/Documents/ChatGPT/David Trumper/Problemarium Editorial Changes/Problemarium-Editorial-Corrections-LaTeX.zip",
+      "sha256": "3c961ef4a5613a125558e660f0cec78de8fc8057bee97ae1bf30a2d2132d4aca",
+      "bytes": 57017
+    }
+  ]
+}

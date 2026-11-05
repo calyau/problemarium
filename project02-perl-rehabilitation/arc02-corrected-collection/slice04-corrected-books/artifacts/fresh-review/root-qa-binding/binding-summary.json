@@ -1,0 +1,20 @@
+{
+  "status": "PASS root-attributed final actual UI/layout gate accepted and independently identity-bound",
+  "reviewer_of_binding": "/root/project02_arc01_review",
+  "actual_image_and_UI_reviewer": "root",
+  "pin": "54596d103cfd380f2ce935ea4d71162b567d2ef6",
+  "root_record_sha256": "fd4cce4e9590a54cd9649fd7e78bf649f28555563c3e1ccb9f17f4a0de573ab8",
+  "root_json_sha256": "3ec2e7fa0886ddbeb3503c76ca6eabc63d1287197169e8b9c5c9d054e069a658",
+  "all_final60dpi_PNGs_hashed": 689,
+  "all144dpi_PNGs_hashed": 103,
+  "actual_UI_download_records_against_own_map": 40,
+  "ZIP_and_relocated_payloads_hashed": 42,
+  "limits": [
+    "Poppler 26.04 pdftotext bbox/layout aborts on both the controlled fixture and books; unavailable is not a zero-error result. Retained logs, strict TeX geometry checks and actual visual inspection are the available evidence.",
+    "Legacy scans, embedded source-page typography, and font substitution remain; no asset replot/retyping or universal-viewer claim.",
+    "Main page21 has inherited plain-text parameter-array typography; complete and unclipped.",
+    "P2-12 missing plus and script-name mismatch remain held pending the separate owner decision. This layout result does not certify all mathematics or native MATLAB/Simulink.",
+    "No native Preview, file://, Firefox GUI or universal-viewer claim."
+  ],
+  "full_independent_phaseB_Arc2_acceptance": "PENDING"
+}
