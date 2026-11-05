@@ -3,7 +3,7 @@
 project: project02-perl-rehabilitation
 status: active
 created: 2026-11-04
-plan-version: 1.1
+plan-version: 1.2
 owner: Duncan McGreggor
 content-owner: David Trumper
 source-baseline: 24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0
@@ -254,6 +254,91 @@ their runtime and coverage limits; they cannot be reported as MATLAB certificati
   only the affected gates. No acceptance or model substitution may be inferred.
 - A later merge, `1.1.0` release tag or push requires its own instruction.
 
+## Pending content-owner decisions — reviewable proposals, not applied
+
+Prepared by CDC on 2026-11-04 against source baseline `24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0`. Duncan coordinates David's decisions. The following exact proposal is **not applied to release source**; approval must be recorded before the affected changes. The first PDF retains baseline mathematics.
+
+- **TEX-006:** replace the second repeated second derivative in both higher-order variants with `a_1 dx/dt`. The supplied coefficient vector is `[1,10,35,50,24]`; its polynomial factors as `(s+1)(s+2)(s+3)(s+4)`. Preserve both variants and their different exposition.
+- **MATLAB-004:** change only three displayed plot titles from `1000y` to `10000y` (two in diff2sol, one in diff3sol), matching the supplied statements/models; computed solutions are unchanged.
+- **TEX-008 and newly observed P2-08:** letter Differential Equations 2 as `(a)` through `(e)`. Its existing solution omits the envelope-bound answer; insert an explicit unavailable-solution sentence for `(d)` so the existing physical-system answer correctly becomes `(e)`, without inventing a solution. Correct that solution's isolated `t=.01s` prose to the source problem's `t=0.1s` conditions. This omission/time typo is a newly recorded editorial finding; it is not silently included in the old audit claim.
+
+```diff
+--- a/Problems/03-Higher-Order-Systems/001-structure-higher/structure-higher.tex
++++ b/Problems/03-Higher-Order-Systems/001-structure-higher/structure-higher.tex
+@@ -4,5 +4,5 @@
+ 
+ $$
+-a_4 {d^4 x\over dt^4} + a_3 {d^3 x\over dt^3} + a_2 {d^2 x\over dt^2} + a_2 {d^2 x\over dt^2} + a_0 x = bu(t)
++a_4 {d^4 x\over dt^4} + a_3 {d^3 x\over dt^3} + a_2 {d^2 x\over dt^2} + a_1 {d x\over dt} + a_0 x = bu(t)
+ $$
+ Where x would be the roll angle and u the desired stabilizer fin angle.
+
+--- a/Problems/03-Higher-Order-Systems/002-structure-higher/structure-higher.tex
++++ b/Problems/03-Higher-Order-Systems/002-structure-higher/structure-higher.tex
+@@ -4,5 +4,5 @@
+ 
+ $$
+-a_4 {d^4 x\over dt^4} + a_3 {d^3 x\over dt^3} + a_2 {d^2 x\over dt^2} + a_2 {d^2 x\over dt^2} + a_0 x = bu(t)
++a_4 {d^4 x\over dt^4} + a_3 {d^3 x\over dt^3} + a_2 {d^2 x\over dt^2} + a_1 {d x\over dt} + a_0 x = bu(t)
+ $$
+ 
+
+--- a/Problems/10-Differential-Equations/002-diff-eq-2/diff2sol.m
++++ b/Problems/10-Differential-Equations/002-diff-eq-2/diff2sol.m
+@@ -24,5 +24,5 @@
+ y=c1*exp(-sigma*t).*cos(wd*t)+c2*exp(-sigma*t).*sin(wd*t);
+ plot(t,y)
+-title('d^2y/dt^2+10dy/dt+1000y=0 with dy/dt(0.1 s)=0 m/s and y(0.1 s)= -3 m')
++title('d^2y/dt^2+10dy/dt+10000y=0 with dy/dt(0.1 s)=0 m/s and y(0.1 s)= -3 m')
+ xlabel('time (s)')
+ ylabel('position (m)')
+@@ -31,5 +31,5 @@
+ y=c1*exp(-sigma*t).*cos(wd*t)+c2*exp(-sigma*t).*sin(wd*t);
+ plot(t,y)
+-title('d^2y/dt^2+10dy/dt+1000y=0 with dy/dt(0.1 s)=0 m/s and y(0.1 s)= -3 m')
++title('d^2y/dt^2+10dy/dt+10000y=0 with dy/dt(0.1 s)=0 m/s and y(0.1 s)= -3 m')
+ xlabel('time (s)')
+ ylabel('position (m)')
+--- a/Problems/10-Differential-Equations/003-diff-eq-3/diff3sol.m
++++ b/Problems/10-Differential-Equations/003-diff-eq-3/diff3sol.m
+@@ -8,5 +8,5 @@
+ subplot(3,1,1)
+ plot(t,y)
+-title('d^2y/dt^2+200dy/dt+1000y=0 with dy/dt(0 s)=1 m/s and y(0 s)= 1 m')
++title('d^2y/dt^2+200dy/dt+10000y=0 with dy/dt(0 s)=1 m/s and y(0 s)= 1 m')
+ xlabel('time (s)')
+ ylabel('position (m)')
+
+--- a/Problems/10-Differential-Equations/002-diff-eq-2/diff-eq-2.tex
++++ b/Problems/10-Differential-Equations/002-diff-eq-2/diff-eq-2.tex
+@@ -11,7 +11,7 @@
+ \item[(c)]
+ Use Matlab to plot this response in the range $-0.5 \leq t \leq 1$. Indicate on your plot that the auxilary conditions are met.
+-\item[(c)]
++\item[(d)]
+ At what time is the value of the response guaranteed to be below $10^{-3}$? Do not calculate the exact time value when this occurs, but provide a bound using the exponential envelope of the waveform.
+-\item[(d)]
++\item[(e)]
+ Design a mechanical system which will have the differential equation given above. Clearly indicate the physical variable that $y$ represents, as well as the numerical values of the mechanical system parameters.
+ \end{itemize}
+--- a/Problems/10-Differential-Equations/002-diff-eq-2/diff-eq-2-solution.tex
++++ b/Problems/10-Differential-Equations/002-diff-eq-2/diff-eq-2-solution.tex
+@@ -30,7 +30,9 @@
+ \item
+ \fig{diff2fig1}{width=4in}{Plot of Position vs. time}
+-We can zoom in on the plot shown in Figure \figref{diff2fig1} near the given initial conditions to look at $\dot y$ and $y$ at $t=.01$s. This zoomed plot is shown in Figure \figref{diff2fig2}.
++We can zoom in on the plot shown in Figure \figref{diff2fig1} near the given initial conditions to look at $\dot y$ and $y$ at $t=0.1$s. This zoomed plot is shown in Figure \figref{diff2fig2}.
+ \fig{diff2fig2}{width=4in}{Zoomed Plot of Position vs. time}
+ If we look at Figure \figref{diff2fig2} at $t=0.1$s, we can see that the position is approximately -3 m. Because the position curve is at a peak, we can also conclude that the velocity $\dot y$ is 0.
++
++\item No solution to this part is preserved in the source archive.
+ 
+ \item One physical system would be a mass-spring-dashpot system like the one shown below. The variable
+
+```
+
+Other held decisions remain separate: PUB-001's source acknowledgements/terms, and historical register D31/D41/D46 reconciliation. Software syntax and interface corrections may continue without changing these mathematical statements. This proposal does not certify the rest of the mathematics.
+
 ## Version history
 
 - 2026-11-04 — Plan 1.0: translate Duncan's six requested steps into three
@@ -264,3 +349,5 @@ their runtime and coverage limits; they cannot be reported as MATLAB certificati
   CDC 6.1 Sol High / CC 6 Luna High, branch `release/1.1.x`, and worktree
   `release-1.1.x`. Record direct routine handoffs, separate review and local commits;
   preserve David's editorial gates and separate merge/publication authority.
+
+- 2026-11-04 — Plan 1.2: source-grounded unapplied content proposals prepared during Arc 1; record P2-08 (missing answer/isolated time typo) for Arc 2, retaining owner approval gates.
