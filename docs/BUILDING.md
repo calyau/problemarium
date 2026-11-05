@@ -30,7 +30,8 @@ the PDF after a rendered build, `inventory.json`, per-pass TeX logs, and
 `Auxfiles/<topic>/<problem>/<filename>` attachment copies. A `Problems` or
 `ProblemsNew` symlink points back to the read-only source so the TeX driver can
 use the established relative paths. Inventory paths identify the exact selected
-source and solution files and figure mappings.
+source and solution files; figure mapping values are complete selected PDF
+filenames, including their actual extension spelling.
 
 ## Supported and historical tools
 

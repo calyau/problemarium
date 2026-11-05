@@ -9,6 +9,7 @@ use JSON::PP qw(decode_json);
 use Encode qw(encode);
 use File::Find qw(find);
 use Digest::SHA qw(sha256_hex);
+use File::Copy qw(copy);
 
 my $repo = abs_path(File::Spec->catdir(File::Spec->curdir));
 my $perl = $^X;
@@ -55,11 +56,11 @@ is(invoke('Archive.pl','--source-root',$root,'--output',$output,'--generate-only
 is(tree_digest($root),$source_before_positive,'positive generation preserves complete source paths and bytes');
 ok(-l File::Spec->catfile($output,'Problems'),'workspace links read-only source collection');
 my $driver = do { local $/; open my $fh,'<',File::Spec->catfile($output,'archive','Archive.tex') or die $!; <$fh> };
-like($driver,qr/\\inputproblem\{Zebra\xAE title\}\{001-Zebra\}\{zebra\}/,'primary input uses exact selected primary filename stem');
-like($driver,qr/\\inputsolution\{Zebra\xAE title\}\{001-Zebra\}\{zEBra-sOLUTION\}/,'case-folded solution selection uses actual stem');
-like($driver,qr/pmfig:Diagram\\endcsname\{diagram\}/,'case-folded figure is mapped to actual PDF stem');
+like($driver,qr/\\inputproblem\{Zebra\xAE title\}\{001-Zebra\}\{zebra\.tex\}/,'primary input carries exact selected complete filename');
+like($driver,qr/\\inputsolution\{Zebra\xAE title\}\{001-Zebra\}\{zEBra-sOLUTION\.tex\}/,'case-folded solution selection carries exact complete filename');
+like($driver,qr/pmfig:Diagram\\endcsname\{diagram\.pdf\}/,'case-folded figure maps to actual complete PDF filename');
 unlike($driver,qr/CommentOnlyMissing|EvenSlashCommentMissing/,'comment-only and even-backslash commented figures are not required inputs');
-like($driver,qr/pmfig:Diagram\\endcsname\{diagram\}/,'escaped percent preserves active figure call after it');
+like($driver,qr/pmfig:Diagram\\endcsname\{diagram\.pdf\}/,'escaped percent preserves active figure call after it');
 unlike($driver,qr/xdebug\.m/,'x-prefixed attachment omitted');
 like($driver,qr/\\inputscript\{carsol\.m\}/,'solution script appears in solutions portion');
 unlike(substr($driver,0,index($driver,'\\chapter{Solutions}')),qr/carsol\.m|sol\.m/,'solution scripts do not leak into problem portion');
@@ -67,8 +68,9 @@ my $inv = decode_json(do { local $/; open my $fh,'<',File::Spec->catfile($output
 is($inv->{problems},2,'initial inventory includes the two preexisting problems');
 is_deeply([map { $_->{problem} } @{$inv->{inputs}}],[qw(001-Zebra 002-Alpha)],'ordering preserves IDs despite reverse creation order');
 for my $row (@{$inv->{inputs}}) {
-  my ($filename) = $row->{source} =~ m{([^/]+)\z}; $filename =~ s/\.tex\z//i;
-  like($driver,qr/\\inputproblem\{[^}]*\}\{$row->{problem}\}\{$filename\}/,"driver consumes exact inventory primary stem for $row->{problem}");
+  my ($filename) = $row->{source} =~ m{([^/]+)\z};
+  like($driver,qr/\\inputproblem\{[^}]*\}\{\Q$row->{problem}\E\}\{\Q$filename\E\}/,"driver consumes exact inventory primary filename for $row->{problem}");
+  if ($row->{solution}) { my ($solution)= $row->{solution}=~m{([^/]+)\z}; like($driver,qr/\\inputsolution\{[^}]*\}\{\Q$row->{problem}\E\}\{\Q$solution\E\}/,"driver consumes exact inventory solution filename for $row->{problem}") }
 }
 my $source_before_rejections=tree_digest($root);
 my $inside=File::Spec->catdir($root,'Problems','01-Topic','004-Direct');
@@ -93,8 +95,8 @@ for my $ending ([LF=>"\n","\n","\n"],[CRLF=>"\r\n","\r\n","\r\n"],[CR=>"\r","\r"
   my $line_output=File::Spec->catdir($tmp,"line-ending-$label");
   is(invoke('Archive.pl','--source-root',$root,'--output',$line_output,'--generate-only'),0,"$label comments ignored and escaped-percent active figure accepted");
   my $line_driver=do { local $/; open my $df,'<:raw',File::Spec->catfile($line_output,'archive','Archive.tex') or die $!; <$df> };
-  like($line_driver,qr/\\inputproblem\{Alpha title\}\{002-Alpha\}\{Alpha\}/,"$label title is exactly the first logical line");
-  like($line_driver,qr/pmfig:AlphaDiagram\\endcsname\{alphaDiagram\}/,"$label active figure maps to exact available alias");
+  like($line_driver,qr/\\inputproblem\{Alpha title\}\{002-Alpha\}\{Alpha\.tex\}/,"$label title is exactly the first logical line");
+  like($line_driver,qr/pmfig:AlphaDiagram\\endcsname\{alphaDiagram\.PDF\}/,"$label active figure maps to exact available alias");
   open $af,'>:raw',$alpha_tex or die $!;
   print {$af} '% Alpha title'.$title_nl.'% comment ends at this logical newline'.$comment_nl.'\\fig{ActiveMissingLineEnding}{}{}'.$active_nl;
   close $af;
@@ -207,5 +209,49 @@ my @relative_marks=glob(File::Spec->catfile($tmp,'.problemarium-build-*','archiv
 ok(@relative_marks,'relative pdflatex executable actually ran from the staged book directory');
 my @staging = glob(File::Spec->catfile($tmp,'.problemarium-build-*'));
 ok(@staging >= 1,'failed staging is retained for diagnosis');
+
+# Exercise full case-preserved TeX filenames through each real maintained header.
+my @tex_case=qw(tex teX tEx tEX Tex TeX TEx TEX);
+my @pdf_case=qw(pdf pdF pDf pDF Pdf PdF PDf PDF);
+my $matrix_root=File::Spec->catdir($tmp,'reader matrix source');
+my $figure_fixture=File::Spec->catfile($repo,'Problems','04-Mechanical-Systems','018-MKB2-Freq-Response','bode.pdf');
+ok(-s $figure_fixture,'real PDF fixture asset is available');
+for my $kind (qw(main staged)) {
+  my $collection=$kind eq 'main' ? 'Problems' : 'ProblemsNew';
+  my $archive=$kind eq 'main' ? 'archive' : 'archivenew';
+  my $header=$kind eq 'main' ? 'ArchiveHeader.tex' : 'ArchiveNewHeader.tex';
+  my $wrapper=$kind eq 'main' ? 'Archive.pl' : 'ArchiveNew.pl';
+  make_path(File::Spec->catdir($matrix_root,$archive));
+  for my $file ($header,'nosolution.tex') { ok(copy(File::Spec->catfile($repo,$archive,$file),File::Spec->catfile($matrix_root,$archive,$file)),"copied maintained $kind $file") }
+  my $topic=$kind eq 'main' ? '01-Format-Matrix' : 'Format-Matrix';
+  for my $i (0..7) {
+    my $n=$i+1; my $stem=sprintf('Case%02d',$n); my $problem=$kind eq 'main' ? sprintf('%03d-%s',$n,$stem) : $stem;
+    my $dir=File::Spec->catdir($matrix_root,$collection,$topic,$problem); make_path($dir);
+    my $primary=lc($stem).'.'.$tex_case[$i];
+    my $solution=uc($stem).'-sOLUTION.'.$tex_case[($i+1)%8];
+    my $figure='somefigure.'.$pdf_case[$i];
+    for my $entry ([$primary,"% Matrix $n title\n\\fig{SomeFigure}{width=0.1in}{matrix figure}\n"],[$solution,"% Matrix solution\n\\fig{SomeFigure}{width=0.1in}{matrix solution figure}\n"]) {
+      open my $fh,'>:raw',File::Spec->catfile($dir,$entry->[0]) or die $!; print {$fh} $entry->[1] or die $!; close $fh or die $!;
+    }
+    ok(copy($figure_fixture,File::Spec->catfile($dir,$figure)),"copied valid matrix PDF $figure");
+  }
+  my $matrix_output=File::Spec->catdir($tmp,"reader matrix $kind output");
+  is(invoke($wrapper,'--source-root',$matrix_root,'--output',$matrix_output),0,"real $kind builder and TeX render all extension-case variants");
+  my $pdf=$kind eq 'main' ? File::Spec->catfile($matrix_output,'archive','Archive.pdf') : File::Spec->catfile($matrix_output,'archivenew','ArchiveNew.pdf');
+  ok(-s $pdf,"real $kind extension matrix PDF exists");
+  my $driver_path=$kind eq 'main' ? File::Spec->catfile($matrix_output,'archive','Archive.tex') : File::Spec->catfile($matrix_output,'archivenew','ArchiveNew.tex');
+  my $matrix_driver=do { local $/; open my $dh,'<:raw',$driver_path or die $!; <$dh> };
+  my $matrix_inventory=decode_json(do { local $/; open my $ih,'<:raw',File::Spec->catfile($matrix_output,'inventory.json') or die $!; <$ih> });
+  is($matrix_inventory->{problems},8,"$kind inventory covers all eight extension variants");
+  for my $row (@{$matrix_inventory->{inputs}}) {
+    my ($primary_name)=$row->{source}=~m{([^/]+)\z};
+    my $problem_pattern=quotemeta($row->{problem}); my $primary_pattern=quotemeta($primary_name);
+    ok($matrix_driver =~ /\\inputproblem\{[^}]*\}\{$problem_pattern\}\{$primary_pattern\}/,"$kind driver carries exact primary filename $primary_name");
+    my ($solution_name)=$row->{solution}=~m{([^/]+)\z}; my $solution_pattern=quotemeta($solution_name);
+    ok($matrix_driver =~ /\\inputsolution\{[^}]*\}\{$problem_pattern\}\{$solution_pattern\}/,"$kind driver carries exact solution filename $solution_name");
+    my $index=$kind eq 'main' ? (substr($row->{problem},0,3)-1) : (substr($row->{problem},4,2)-1);
+    is($row->{figures}{SomeFigure},'somefigure.'.$pdf_case[$index],"$kind full figure filename is inventoried for $row->{problem}");
+  }
+}
 
 done_testing();

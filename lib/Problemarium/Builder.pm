@@ -38,7 +38,7 @@ sub _tex_uncomment {
 sub _figmaps {
  my ($dir,$tex)=@_; my $body=_tex_uncomment(_slurp($tex)); my %req; while ($body =~ /\\fig\s*\{([^{}]+)\}/g) { $req{$1}=1 }
  my @pdf=grep { /\.pdf\z/i } _files($dir); my %map;
- for my $r (sort keys %req) { my @m=grep { lc($_) eq lc("$r.pdf") } @pdf; _fail("missing figure '$r.pdf' referenced by '$tex'") unless @m; _fail("ambiguous figure '$r.pdf' referenced by '$tex': ".join(', ',@m)) if @m>1; (my $stem=$m[0]) =~ s/\.pdf\z//i; $map{$r}=$stem }
+ for my $r (sort keys %req) { my @m=grep { lc($_) eq lc("$r.pdf") } @pdf; _fail("missing figure '$r.pdf' referenced by '$tex'") unless @m; _fail("ambiguous figure '$r.pdf' referenced by '$tex': ".join(', ',@m)) if @m>1; $map{$r}=$m[0] }
  return \%map;
 }
 sub _figtex { my ($m)=@_; return join '',map { "\\expandafter\\def\\csname pmfig:$_\\endcsname{".$m->{$_}."}\n" } sort keys %$m }
@@ -58,13 +58,13 @@ sub _scan_collection {
 sub _driver {
  my ($records)=@_; my $s="\\chapter{Problems}\n"; my %topic_seen;
  for my $r (@$records) { if (!$topic_seen{$r->{topic}}++) { $s.="\\topic{$r->{topic_title}}{$r->{topic}}\n" }
-  $s.="\\begingroup\n"._figtex($r->{figures}); (my $primary_stem=$r->{primary}) =~ s/\.tex\z//i; $s.="\\inputproblem{$r->{title}}{$r->{problem}}{$primary_stem}\n";
+  $s.="\\begingroup\n"._figtex($r->{figures}); $s.="\\inputproblem{$r->{title}}{$r->{problem}}{$r->{primary}}\n";
   my @files=(@{$r->{problem_scripts}},@{$r->{movies}}); for my $f (@files) { my $rel=join '/', $r->{topic},$r->{problem},$f; $s.="\\inputfile{$rel}\n" if $f =~ /\.mov\z/i; $s.="\\inputscript{$f}{$r->{problem}}{$rel}\n" if $f =~ /\.m\z/i }
   $s.="\\endgroup\\newpage\n";
  }
  $s.="\\chapter{Solutions}\n"; %topic_seen=();
  for my $r (@$records) { if (!$topic_seen{$r->{topic}}++) { $s.="\\topic{$r->{topic_title}}{$r->{topic}}\n" }
-  $s.="\\begingroup\n"._figtex($r->{figures}); $s.=defined($r->{solution}) ? "\\inputsolution{$r->{title}}{$r->{problem}}{".do{my $x=$r->{solution};$x=~s/\.tex\z//i;$x}."}\n" : "\\inputnosolution{$r->{title}}{$r->{problem}}\n";
+  $s.="\\begingroup\n"._figtex($r->{figures}); $s.=defined($r->{solution}) ? "\\inputsolution{$r->{title}}{$r->{problem}}{$r->{solution}}\n" : "\\inputnosolution{$r->{title}}{$r->{problem}}\n";
   for my $f (@{$r->{solution_scripts}}) { my $rel=join '/', $r->{topic},$r->{problem},$f; $s.="\\inputscript{$f}{$r->{problem}}{$rel}\n" }
   $s.="\\endgroup\\newpage\n";
  }

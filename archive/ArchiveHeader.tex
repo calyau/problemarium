@@ -10,6 +10,14 @@
 \usepackage[cp1252]{inputenc}
 \usepackage[margin=1.0in,nohead, foot=.5in]{geometry}	%Sets 1 inch margins
 \usepackage{graphicx}				%Allows graphic usage
+\DeclareGraphicsRule{.pdf}{pdf}{.pdf}{}
+\DeclareGraphicsRule{.pdF}{pdf}{.pdF}{}
+\DeclareGraphicsRule{.pDf}{pdf}{.pDf}{}
+\DeclareGraphicsRule{.pDF}{pdf}{.pDF}{}
+\DeclareGraphicsRule{.Pdf}{pdf}{.Pdf}{}
+\DeclareGraphicsRule{.PdF}{pdf}{.PdF}{}
+\DeclareGraphicsRule{.PDf}{pdf}{.PDf}{}
+\DeclareGraphicsRule{.PDF}{pdf}{.PDF}{}
 \usepackage{amssymb}				%AMS Math Library
 \usepackage{verbatim}				%Package for verbatim input for script inclusion
 \usepackage{float}					%Advanced Package for floating figures ([H] produces better results than [htbp])
@@ -77,8 +85,8 @@
 %User Commands. These commands are used in individual tex files. Editing command names will require editing all tex source files.
 
 %Fig, command to place figures. First input is file name (no extension), second is size parameters (width, height, scale, rotation etc), and third is caption. 
-\newcommand{\pmfigresolve}[1]{\ifcsname pmfig:#1\endcsname\csname pmfig:#1\endcsname\else #1\fi}
-\newcommand{\fig}[3]{\def\figpath{\problemdir \pmfigresolve{#1}} \begin{figure}[H] \begin{center}\includegraphics[#2]{\figpath.\gmode} \caption{#3}\figlabel{#1}\end{center}\end{figure}}
+\newcommand{\pmfigresolve}[1]{\ifcsname pmfig:#1\endcsname\csname pmfig:#1\endcsname\else #1.\gmode\fi}
+\newcommand{\fig}[3]{\def\figpath{\problemdir \pmfigresolve{#1}} \begin{figure}[H] \begin{center}\includegraphics[#2]{\figpath} \caption{#3}\figlabel{#1}\end{center}\end{figure}}
 
 %Figref, command used to refer to figures. Single argument is figure file name (no extension).
 \newcommand{\figref}[1]{\ref{fig:#1 \problemfiglabel}}
