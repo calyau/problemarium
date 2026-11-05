@@ -1,3 +1,11 @@
+# Supplemental followup retrospective — current phase
+
+Duncan's later explicit two-span authorization is carried in supplemental Arc4, preserving the original accepted engineering outcome below. Exact byte-preserving teaching and main-only propagation pass actual Mac/Linux and root visual/configured-reader gates, with all unrelated executable/script/staged/download identities retained. A separate canonical addendum and separate polished sharing artifacts preserve the earlier six-file report. Final companion/closure observations will be appended after their actual gates; P2-DODOperator and the two explicit David clarifications remain separate.
+
+The followup reinforced attribution and access boundaries: source/full-SHA checks caught a coordination transcription error, complete final-record reading caught false fresh Mac-build attribution, and ordinary checkout/offline portability required separate planning evidence locators. The owning CDC also corrected its prompt filename convention without work replay; these are recorded in the child retrospective with role responsibility.
+
+## Preserved earlier three-arc engineering retrospective at4b
+
 # Project2 engineering retrospective
 
 Closed for the independently accepted engineering scope after all three arcs executed. Owner/operator acceptance and the held content proposal remain distinct open gates.

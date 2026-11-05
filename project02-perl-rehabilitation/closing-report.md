@@ -1,3 +1,9 @@
+# Supplemental P2-12 followup — current engineering handoff status
+
+**Source/main technical validation passes at clean b6ee9d2cae3c3cd5046fa07e198b23b5c29a051a; final separate companions/bundle and fresh closure remain pending.** Duncan explicitly authorized the formerly held two spans on2026-11-05. The exact teaching correction9bf, checked main producte91 and final canonical addendum are applied; [supplemental arc close](arc04-authorized-diffeq1-followup/closing-report.md) records actual source/main preservation and technical evidence. P2-12 remains open pending final acceptance, P2-DODOperator remains open, and PUB/P2-05 remain explicitly deferred. The prior three-arc accepted result and its original reports/book ZIP remain preserved below at4b; their old held-P2-12 wording describes that earlier accepted stage only.
+
+## Preserved earlier engineering handoff at4b
+
 # Project2 engineering handoff — owner acceptance remains open
 
 Final engineering candidate is `4b51208eea7a47f1772775b5aab9b857270cac08` on local `release/1.1.x`, worktree `.worktrees/release-1.1.x`. All three arcs and composed engineering readiness are independently accepted; canonical ledgers record the actual fresh final verdict. The exact pre-close records reviewed by the fresh context are preserved at planningefc1a2e. This is not a release, publication or claim that the held content proposal is resolved.

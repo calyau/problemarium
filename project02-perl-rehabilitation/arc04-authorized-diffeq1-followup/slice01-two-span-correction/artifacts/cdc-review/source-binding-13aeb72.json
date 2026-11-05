@@ -1,0 +1,27 @@
+{
+  "baseline": "4b51208eea7a47f1772775b5aab9b857270cac08",
+  "final_pin": "13aeb72e274633dd63880248f066a234569b0c9d",
+  "source_status": "clean",
+  "tracked_files": 1916,
+  "unchanged_baseline_records": 1913,
+  "exact_changed_paths": [
+    "Problems/10-Differential-Equations/001-diff-eq-1/diff-eq-1-solution.tex",
+    "archive/Archive.pdf",
+    "docs/changes/2026-11-05-diffeq1-corrections.md"
+  ],
+  "all_actual_worktree_payload_hashes_and_executable_modes_match_git": true,
+  "expected_sha256s": {
+    "archive/Archive.pdf": "1d7046fd7c9c3a7f241cb2588c72bd8acf157285440b8db1321e7fa9f38fc7af",
+    "Problems/10-Differential-Equations/001-diff-eq-1/diff-eq-1-solution.tex": "0ea60028d1592ca9e4f9d17cc1f14520e852bba627b0849e137606edf6ad9e7e"
+  },
+  "protected_refs": {
+    "main": "24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0",
+    "origin/main": "24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0",
+    "release/1.0.x": "24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0",
+    "1.0.0^{}": "24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0",
+    "1.0.0": "5fd3b0b2cfb4c0b86d70edfa8a284c0acce23b01"
+  },
+  "prior_saved_products_unchanged_except_checked_main": true,
+  "all_staged_downloads_assets_M_drivers_inventories_unchanged_by_complete_tree_comparison": true,
+  "status": "PASS actual source/product byte binding at superseded doc pin13aeb72; canonical wording corrected in iteration03 before final companion freeze"
+}

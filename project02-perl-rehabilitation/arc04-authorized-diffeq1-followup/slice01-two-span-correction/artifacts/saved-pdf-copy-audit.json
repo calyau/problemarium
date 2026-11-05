@@ -1,0 +1,19 @@
+{
+  "authorized_source_pin": "f213c60b304c3ef799f6cd1a566a82df3fa8996a",
+  "accepted_candidate": "/private/tmp/problemarium arc4 diffeq1 9bf7f13 main run01/archive/Archive.pdf",
+  "accepted_sha256": "1d7046fd7c9c3a7f241cb2588c72bd8acf157285440b8db1321e7fa9f38fc7af",
+  "accepted_bytes": 13153930,
+  "destination": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/release-1.1.x/archive/Archive.pdf",
+  "old_saved_sha256": "3a5d5f0c26dc338baeee4cd8933169a358c907abe0f0c482bd9a1667f5b64fba",
+  "old_saved_bytes": 13153941,
+  "old_saved_mode": "000755",
+  "new_saved_sha256": "1d7046fd7c9c3a7f241cb2588c72bd8acf157285440b8db1321e7fa9f38fc7af",
+  "new_saved_bytes": 13153930,
+  "new_saved_mode": "000755",
+  "exact_bytes_copied": true,
+  "destination_mode_preserved": true,
+  "source_status_before": "",
+  "source_status_after": " M archive/Archive.pdf\n",
+  "copied_utc": "2026-11-05T16:58:12.552710+00:00",
+  "scope": "one authorized path only; commit not yet created"
+}
