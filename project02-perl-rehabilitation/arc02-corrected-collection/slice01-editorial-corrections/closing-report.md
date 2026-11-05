@@ -77,3 +77,7 @@ The canonical report now states the original part sequence `(a,b,c,c,d)` and cor
 Iteration checks ran: `review_iteration01_inputs.py` joined all 1,865 CDC proof rows against the snapshot and e00 blobs; `verify_iteration01_report.py` proved exactly the four authorized precommit text changes; `verify_iteration01_committed_report.py` verified the actual new Git blob, one-path commit, all 11 unchanged content blobs, protected refs, and clean worktree. No source build, Octave run, PDF regeneration, or broad suite was repeated because the source content and runtime are unchanged. The report commit fixes documentation only; it does not establish acceptance.
 
 **Handoff:** source ownership returns to CDC, clean and frozen at `0bce0b8e8f104b9e74456ae835530464b9e84959`. E1-06 and CDC's independent acceptance remain open; prior first-attempt evidence and all earlier sections remain intact.
+
+## CDC accepted closure — 2026-11-05
+
+Actual owning-CDC content/model/byte/book review and fresh separate asset/companion review pass at content e00 and canonical0bce. All seven rows done; source remains clean at0bce. Final5page report and editable8memberZIP are hash-bound in fresh-cdc-output-verification.md. See cdc-verification.md/cdc-retrospective.md for actual independent verdict/analysis. This supersedes prior open/pending doer statuses as current closure; their chronology remains above. Parent software and held/deferred content items retain separate rows and owners.

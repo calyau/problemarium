@@ -3,7 +3,7 @@
 project: project02-perl-rehabilitation
 status: active
 created: 2026-11-04
-plan-version: 1.8
+plan-version: 1.9
 owner: Duncan McGreggor
 content-owner: David Trumper
 source-baseline: 24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0
@@ -260,7 +260,7 @@ their runtime and coverage limits; they cannot be reported as MATLAB certificati
 
 ## Pending content-owner decisions — reviewable proposals, not applied
 
-Prepared by CDC on 2026-11-04 against source baseline `24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0`. Duncan coordinates David's decisions. The following exact proposal is **approved but not yet applied to release source**. On 2026-11-04 Duncan explicitly answered “Authorize these specific edits” to the asynchronous review of this exact section. This supersedes the David-review hold for these listed changes only, with mathematical/model checks retained. Apply them in Arc 2 after preserving the first PDF; all other source/reuse and historical-register decisions remain held. The first PDF retains baseline mathematics.
+Prepared by CDC on 2026-11-04 against source baseline `24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0`. Duncan coordinates David's decisions. The following exact proposal is **applied and independently accepted** in Arc2 slice01 on2026-11-05: content commit `e00afcb05ccf7e99cb60af0c48e9a27cf13543d4`, corrected canonical record `0bce0b8e8f104b9e74456ae835530464b9e84959`. Its former approved-but-unapplied state is superseded; the exact original proposal below remains the authorization witness. On 2026-11-04 Duncan explicitly answered “Authorize these specific edits” to the asynchronous review of this exact section. This supersedes the David-review hold for these listed changes only, with mathematical/model checks retained. Apply them in Arc 2 after preserving the first PDF; all other source/reuse and historical-register decisions remain held. The first PDF retains baseline mathematics.
 
 - **TEX-006:** replace the second repeated second derivative in both higher-order variants with `a_1 dx/dt`. The supplied coefficient vector is `[1,10,35,50,24]`; its polynomial factors as `(s+1)(s+2)(s+3)(s+4)`. Preserve both variants and their different exposition.
 - **MATLAB-004:** change only three displayed plot titles from `1000y` to `10000y` (two in diff2sol, one in diff3sol), matching the supplied statements/models; computed solutions are unchanged.
@@ -408,3 +408,5 @@ CDC read the complete statement, solution and actual script and confirmed the mi
 - 2026-11-04 — Plan 1.7: Duncan explicitly deferred historical-register clarification to David and selected document-notices/defer-clarification for PUB-001. Preserve exact notes, mappings, absent-solution state and original terms; source-facing documentation remains required via P2-11. Owner David via Duncan, re-entry on clarification/concrete error reproduction or applicability/acknowledgement decisions. These are deferred, not fixed.
 
 - 2026-11-05 — Plan 1.8: root surfaced two concrete DiffEq1 solution inconsistencies during attachment-source inspection; CDC independently read full immutable statement/solution/model and records exact held P2-12 proposal. Existing six-file assignment unchanged; content authorization not inferred.
+
+- 2026-11-05 — Plan 1.9: Arc2slice01 independently closed all7rows, including actual11path content/propagation and final5page editable/PDF report; update approved proposal to applied commits while retaining original witness. Source notices/tools selected next; P2-12 remains separately held.

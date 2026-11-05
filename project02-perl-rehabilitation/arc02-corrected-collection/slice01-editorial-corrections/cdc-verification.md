@@ -1,6 +1,6 @@
 # CDC verification — approved editorial corrections
 
-Reviewer `/root/project02_cdc`, approved SolHigh CDC, separate from LunaHigh implementing CC. **Current verdict: applied content and corrected canonical record independently accepted at0bce0b8e8f104b9e74456ae835530464b9e84959; shareable companion E1-06 remains open.** No acceptance is inferred from the source commit or passing doer checks.
+Reviewer `/root/project02_cdc`, approved SolHigh CDC, separate from LunaHigh implementing CC. **Current verdict: applied content and corrected canonical record independently accepted at0bce0b8e8f104b9e74456ae835530464b9e84959; all7rows done and slice closed after fresh final companion PASS.** No acceptance is inferred from the source commit or passing doer checks.
 
 ## Immutable content review during separate report authorship — 2026-11-05
 
@@ -39,3 +39,9 @@ Read actual f87→0bce doc delta: all4requested report corrections are accurate;
 Read the complete actual [fresh independent output verification](fresh-cdc-output-verification.md): approved separate SolHigh CDC phase1PASS on actual e00vsb4 committed PDF blobs, all original operators/resources/metadata/boxes/-1000 preserved except3approved Tj title operands; own144dpi crops differ only in declared title strip and all3full plots visually fit. This is separately attributed independent evidence, not CDC prototype acceptance. Root's final companion phase2 is still explicitly pending.
 
 Current row walk: E1-01 exact text/propagation done; E1-02 models/lettering/time/missing-answer done; E1-03 actual PDF invariants/pixel/fit done; E1-04 fresh complete intermediate books done; E1-05 accurate canonical record/provenance done; E1-07 scopes/attribution/protected refs/independent source review+retrospective done. **E1-06 remains open** until root's actual final editable/PDF companion is independently inspected. Slice remains active solely for this output gate; no overall project/Arc2 completion inferred. P2-12 remains separate and unapplied.
+
+## Final companion gate and slice closure — 2026-11-05
+
+Read complete actual fresh independent Phase2final verdict plus root's frozen10file handoff. Exact canonical0bce/content e00 identities, all5PDFpages, fonts/links, complete8memberZIP, Markdown/standaloneLaTeX consistency and source/authority/validation bounds pass. PDF SHA2569e6461447a2d0f1106f9fc608516bd3df73e1a8432ba4e412f00884bfe33904d; editableZIP3c961ef4a5613a125558e660f0cec78de8fc8057bee97ae1bf30a2d2132d4aca. Root independently accepted its companion; owning CDC accepts E1-06 against the fresh actual report evidence.
+
+All E1-01..07 done; slice accepted/closed at0bce0b8e8f104b9e74456ae835530464b9e84959. User's clear shareable six-file report is delivered with twoAux/threeplot propagation, actual sourceSHA/byte/model/graph evidence and unavailable-answer disclosure. Project remains active; tools/MATLAB/labels/states/links/fit/finalbooks/Unix work still required. P2-12 separately held/unapplied, P2-05/PUB explicitly deferred with P2-11docs required. No scope silently dropped, no release/publication action implied.

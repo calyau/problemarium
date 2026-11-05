@@ -1,0 +1,197 @@
+              Problemarium: Editorial Correction Record
+
+             Sofie (OpenAI Codex), in collaboration with Duncan McGreggor
+
+                                        5 November 2026
+
+
+Scope and authorization
+This record describes the specific mathematical and editorial changes authorized by Duncan
+McGreggor on 4 November 2026 for Problemarium Project 2. It is prepared for David Trumper,
+whose teaching collection is being maintained. It does not attribute that authorization to David
+personally.
+Status, 5 November 2026: applied and independently checked.
+Content commit e00afcb05ccf7e99cb60af0c48e9a27cf13543d4 contains the changes below. The resulting
+book previews verify this editorial patch; the broader Project 2 software and layout corrections are
+still in progress.
+The reference is the published 1.0.0 archive, commit 24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0.
+Implementation takes place on release/1.1.x. The first regenerated book preserves the original
+mathematics as a comparison baseline; these corrections belong to the following stage.
+
+                    Change group                      Audit IDs           Files
+                    Fourth-order equation             TEX-006                2
+                    MATLAB plot-title coefficients    MATLAB-004             2
+                    Question/solution alignment       TEX-008 / P2-08        2
+
+
+There are six canonical source files, two existing script-download copies and three plot PDF
+assets: 11 tracked content paths in this commit. Copies and rendered assets are listed separately
+below. No new answer has been invented for a part whose solution is absent from the surviving
+archive.
+
+
+
+
+                                                 1
+Problemarium                                                                                 Editorial corrections
+
+
+Fourth-order equation: restore the first derivative
+Both higher-order variants contain the same repeated second-derivative term.
+Before
+
+
+                            𝑎 4 𝑥 (4) + 𝑎 3 𝑥 (3) + 𝑎 2 𝑥 (2) + 𝑎 2 𝑥 (2) + 𝑎 0 𝑥 = 𝑏𝑢(𝑡).
+
+Applied correction
+
+
+                            𝑎 4 𝑥 (4) + 𝑎 3 𝑥 (3) + 𝑎 2 𝑥 (2) + 𝑎 1 𝑥 (1) + 𝑎 0 𝑥 = 𝑏𝑢(𝑡).
+
+Replace only the second occurrence of 𝑎 2 𝑥 (2) with 𝑎 1 𝑥 (1) . The derivative sequence is then fourth,
+third, second, first and zeroth order. The supplied coefficient vector [1, 10, 35, 50, 24] provides an
+independent consistency check:
+
+
+                      𝑠 4 + 10𝑠 3 + 35𝑠 2 + 50𝑠 + 24 = (𝑠 + 1)(𝑠 + 2)(𝑠 + 3)(𝑠 + 4).
+
+The two teaching variants remain distinct. Their different exposition is preserved; the repeated-
+derivative error is corrected in both.
+Affected canonical files
+   • Problems/03-Higher-Order-Systems/001-structure-higher/structure-higher.tex
+   • Problems/03-Higher-Order-Systems/002-structure-higher/structure-higher.tex
+Validation: the exact source changes, coefficient-vector identity and both rendered statements were
+checked. This verifies the specific correction; it does not independently establish every mathematical
+statement in the collection.
+
+
+
+
+                                                          2
+Problemarium                                                                          Editorial corrections
+
+
+MATLAB plots: make the titles match the equations
+Three displayed titles say 1000y, although the associated statements and models use 10000y. Change
+the displayed coefficient only.
+
+                   Source       Title occurrences       Before   Applied correction
+                   diff2sol.m                      2    1000y    10000y
+                   diff3sol.m                      1    1000y    10000y
+
+
+The corrected titles in diff2sol.m describe
+
+
+                                        𝑦 00 + 10𝑦 0 + 10000𝑦 = 0,
+
+and the title in diff3sol.m describes
+
+
+                                        𝑦 00 + 200𝑦 0 + 10000𝑦 = 0.
+
+These are title corrections. The changes alter neither the equations used in the numerical calculation
+nor the auxiliary conditions.
+Affected canonical files
+   • Problems/10-Differential-Equations/002-diff-eq-2/diff2sol.m
+   • Problems/10-Differential-Equations/003-diff-eq-3/diff3sol.m
+Propagated current copies and rendered assets
+   • archive/Auxfiles/diff2sol.m
+   • archive/Auxfiles/diff3sol.m
+   • Problems/10-Differential-Equations/002-diff-eq-2/diff2fig1.pdf
+   • Problems/10-Differential-Equations/002-diff-eq-2/diff2fig2.pdf
+   • Problems/10-Differential-Equations/003-diff-eq-3/diff3plots.pdf
+The existing PDF plots were edited at the title-text operation, without redrawing the curves.
+The legitimate -1000 axis tick in diff3plots.pdf is retained. Historical export fields, including
+author lhawe2, creator and creation dates, remain intact. The old producer is recorded separately;
+producer/modification fields explicitly identify the new maintenance rather than implying an
+untouched 2004 file.
+Validation: independent checks confirm one changed title-text operation in each PDF and unchanged
+curve/axis operations, fonts and page geometry. Matched 144-dpi renders differ only in the title
+area, and all titles fit. Before/after Octave numerical outputs are identical; the embedded plots and
+listings were also inspected in the real book preview.
+
+
+
+
+                                                    3
+Problemarium                                                                      Editorial corrections
+
+
+Differential Equations 2: align the questions and answers
+Repair the duplicated part label
+The problem has five questions labelled (a), (b), (c), (c), (d). The last two labels become (d)
+and (e), yielding the sequence (a) through (e). The envelope-bound question is therefore (d), and
+the mechanical-system design question is (e). The question text itself is retained.
+
+Disclose the missing answer
+The surviving solution has only four enumerated answers. Its final answer is a physical-system
+example; there is no preserved answer to the envelope-bound question. Insert an explicit item for
+(d):
+
+     No solution to this part is preserved in the source archive.
+The existing physical-system answer then becomes (e) and matches the repaired question lettering.
+This is an honest record of an omission, not a newly derived solution or a claim that the answer was
+checked and found correct.
+
+Correct the time annotation
+The solution’s discussion of a zoomed plot has one occurrence of t=.01s. Change it to t=0.1s,
+matching the source problem’s auxiliary conditions and the adjacent explanation. The conditions
+and the numerical model are not changed.
+Affected canonical files
+   • Problems/10-Differential-Equations/002-diff-eq-2/diff-eq-2.tex
+   • Problems/10-Differential-Equations/002-diff-eq-2/diff-eq-2-solution.tex
+Validation: source-byte comparisons and rendered-page inspection confirm the five labels, explicit
+unavailable answer (d), corresponding physical-system answer (e), and the 0.1s annotation. No
+answer was invented for the missing part.
+
+
+
+
+                                                 4
+Problemarium                                                                        Editorial corrections
+
+
+Verification and preservation record
+The content commit shown above was applied on 5 November 2026, after Duncan’s 4 November
+authorization. It credits David Trumper trumper@mit.edu for the mathematics and teaching
+material, with Duncan as committer and approving coordinator. Its message explicitly records
+AI-assisted maintenance and does not represent personal execution or review by David.
+The independent checks cover the following:
+   • Source fidelity: all six canonical text files and both download copies match the exact approved
+     byte-span transforms. Legacy CRLF line endings and Git modes are preserved; the download
+     copies match their canonical scripts.
+   • Numerical consistency: four fresh before/after Octave 11.3.0 processes completed, retaining
+     identical numerical arrays and parameters while changing the intended titles. The quartic
+     factorization and the stated auxiliary conditions were checked. This is Octave evidence, not
+     native MATLAB or Simulink certification.
+   • Figure preservation: separate review reopened the actual committed plot PDFs against the
+     original blobs. Exactly one title-text operation changed in each; all other drawing operations
+     and decoded resources/fonts are identical. Page geometry, historical export attribution and
+     the legitimate -1000 tick remain. Pixel comparison and complete-plot visual inspection confirm
+     title fit.
+   • Real book previews: independent public generator-to-TeX runs produced a 691-page main
+     book and six-page staged book. The main population remains 213 problems across 20 topics,
+     150 selected solution files (including 16 placeholders), 63 absent-solution entries and 40
+     byte-matching attachments; staging contains one problem and one placeholder solution file.
+     Rendering leaves the source snapshots unchanged. These are intermediate editorial previews,
+     not final acceptance of the wider software, reference, link, placeholder and layout work.
+   • Reproducible content patch: the supplied binary Git patch was checked with git apply
+     --check --index and actually applied to isolated original 1.0.0 files. Every resulting byte and
+     Git mode matches the 11-path content commit. The patch covers these content changes, not
+     the separate modern-Perl builder repairs.
+The first rebuilt comparison source is b4cb930cf5adc44502db263fc4a874da07f08ec9. The canonical
+applied change record, docs/changes/2026-11-04-editorial-corrections.md, is supplied unchanged
+from its independently reviewed documentation commit 0bce0b8e8f104b9e74456ae835530464b9e84959.
+Its detailed evidence distinguishes precommit preview inputs from actual committed bytes. This
+report summarizes those records; serialized PDF files and metadata are not claimed byte-identical.
+The original 1.0.0 tag remains recoverable. David’s teaching-material attribution, student and faculty
+credits, successive TA acknowledgements and original notices are retained. Other engineering and
+rendering-only fixes are documented separately. Neither these checks nor a successful book build
+establishes that every problem and solution has been independently re-derived.
+
+
+
+
+                                                  5
+

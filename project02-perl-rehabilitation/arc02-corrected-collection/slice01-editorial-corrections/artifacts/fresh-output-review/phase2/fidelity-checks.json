@@ -1,0 +1,40 @@
+{
+  "content_commit": "e00afcb05ccf7e99cb60af0c48e9a27cf13543d4",
+  "canonical_doc_commit": "0bce0b8e8f104b9e74456ae835530464b9e84959",
+  "only_doc_path_changed_since_content": [
+    "docs/changes/2026-11-04-editorial-corrections.md"
+  ],
+  "markdown_header_to_exact_tex": true,
+  "pandoc_command": [
+    "pandoc",
+    "editorial-corrections.md",
+    "--from=markdown+tex_math_dollars",
+    "--to=latex",
+    "--standalone",
+    "--include-in-header=report-header.tex",
+    "--variable=fontsize:11pt",
+    "--variable=papersize:letter",
+    "--variable=geometry:margin=1in",
+    "--variable=colorlinks:true",
+    "--variable=linkcolor:ink",
+    "--variable=urlcolor:ink",
+    "--metadata=title:Problemarium: Editorial Correction Record",
+    "--metadata=author:Sofie (OpenAI Codex), in collaboration with Duncan McGreggor",
+    "--metadata=date:5 November 2026",
+    "--output=-"
+  ],
+  "pandoc_exit": 0,
+  "stdout_format_note": "The first stdout probe omitted --to=latex; unlike output main.tex, stdout has no .tex extension to select LaTeX. Repeated with explicit format and exact byte match; no root output changed.",
+  "all_pdf_fonts_embedded": true,
+  "font_rows": 10,
+  "build_log_warning_lines": [],
+  "pdf_url_actions": "Page  Type          URL\n   5  Annotation    mailto:trumper@mit.edu\n",
+  "final_pdf_visually_inspected_pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "content_fidelity_review": "PASS: 6 canonical + 2 Aux + 3 plot PDF paths, applied Nov5 authorized DuncanNov4, quartic and derivative/title/lettering/time/missing-answer changes; bounded proof and authorship distinctions retained"
+}

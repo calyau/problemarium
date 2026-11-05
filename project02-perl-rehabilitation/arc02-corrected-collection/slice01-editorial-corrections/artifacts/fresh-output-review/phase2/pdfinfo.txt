@@ -1,0 +1,22 @@
+Title:           Problemarium: Editorial Correction Record
+Subject:         
+Keywords:        
+Author:          Sofie (OpenAI Codex), in collaboration with Duncan McGreggor
+Creator:         LaTeX via pandoc
+Producer:        pdfTeX-1.40.21
+CreationDate:    Thu Nov  5 01:25:31 2026 CST
+ModDate:         Thu Nov  5 01:25:31 2026 CST
+Custom Metadata: yes
+Metadata Stream: no
+Tagged:          no
+UserProperties:  no
+Suspects:        no
+Form:            none
+JavaScript:      no
+Pages:           5
+Encrypted:       no
+Page size:       612 x 792 pts (letter)
+Page rot:        0
+File size:       156648 bytes
+Optimized:       no
+PDF version:     1.5

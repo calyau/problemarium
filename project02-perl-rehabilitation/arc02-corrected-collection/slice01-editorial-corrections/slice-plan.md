@@ -1,6 +1,6 @@
 # Slice1 — Approved editorial corrections and report
 
-status: active
+status: closed
 plan-version: 1.0
 source-baseline: b4cb930cf5adc44502db263fc4a874da07f08ec9
 current-assignment: cc-prompt-iteration01.md
@@ -17,3 +17,5 @@ Actual byte-span, numerical/script, vector/resource/pixel and real book-preview 
 - 2026-11-05 — cc-prompt.md issued after fresh Arc1 PASS; approved same LunaHigh CC, exact source b4cb930, exclusive source mutation ownership after complete intake. All rows open; no acceptance pre-filled.
 
 - 2026-11-05 — cc-prompt-iteration01.md: one consolidated docs-only correction after independent immutable report read; original lettering, invalid link, polynomial notation and precommit-build input/count identity. Content e00 unchanged; no criteria/model/scope reset.
+
+- 2026-11-05 — closed at accepted0bce after actual content/canonical review and fresh independent final companion PASS; all7rows done. Exact11content paths and source/report provenance retained.

@@ -1,0 +1,117 @@
+{
+  "canonical_document_commit": "0bce0b8e8f104b9e74456ae835530464b9e84959",
+  "content_commit": "e00afcb05ccf7e99cb60af0c48e9a27cf13543d4",
+  "all_handoff_files_match": true,
+  "files": [
+    {
+      "path": "/Users/oubiwann/Documents/ChatGPT/David Trumper/Problemarium Editorial Changes/editorial-corrections.md",
+      "sha256": "b35a7005e10e8ba83706e34a52ef09380214a2bc0ea124507d99f61751441848",
+      "bytes": 9315
+    },
+    {
+      "path": "/Users/oubiwann/Documents/ChatGPT/David Trumper/Problemarium Editorial Changes/main.tex",
+      "sha256": "596dc5f989eaf98cefca4d08da82d6eac1d52929f802dd4715bf751c02eccd2b",
+      "bytes": 14240
+    },
+    {
+      "path": "/Users/oubiwann/Documents/ChatGPT/David Trumper/Problemarium Editorial Changes/report-header.tex",
+      "sha256": "33b58f122fc78075fca54544221511eab522a790e88d9acc5048f796ad294570",
+      "bytes": 793
+    },
+    {
+      "path": "/Users/oubiwann/Documents/ChatGPT/David Trumper/Problemarium Editorial Changes/build-report.sh",
+      "sha256": "3469f1d5146edb1e2e60ed6c38c9f1bde96f670b09de3ed8190eeb77ee7e07b3",
+      "bytes": 969
+    },
+    {
+      "path": "/Users/oubiwann/Documents/ChatGPT/David Trumper/Problemarium Editorial Changes/README.md",
+      "sha256": "3fdfd3fb6af80330705b7c0933281f26519886e0e5b26744492d62238c412233",
+      "bytes": 2430
+    },
+    {
+      "path": "/Users/oubiwann/Documents/ChatGPT/David Trumper/Problemarium Editorial Changes/applied-editorial-content.patch",
+      "sha256": "f76860e54525cb4695e2ada7cdbaba8a9466d68fa2b85e14b8dd8842b83fe027",
+      "bytes": 54506
+    },
+    {
+      "path": "/Users/oubiwann/Documents/ChatGPT/David Trumper/Problemarium Editorial Changes/patch-provenance.json",
+      "sha256": "c8341faa7bccb8f0a7f2df283542d7c48c24bbdeccede48d540b57a5cb7cbdb1",
+      "bytes": 1829
+    },
+    {
+      "path": "/Users/oubiwann/Documents/ChatGPT/David Trumper/Problemarium Editorial Changes/canonical-record.md",
+      "sha256": "ee1a214d321c7f928ab17b81303ef21873dfd1bcfc18744a8c947328e9db33eb",
+      "bytes": 9655
+    },
+    {
+      "path": "/Users/oubiwann/Documents/ChatGPT/David Trumper/Problemarium Editorial Changes/Problemarium-Editorial-Corrections.pdf",
+      "sha256": "9e6461447a2d0f1106f9fc608516bd3df73e1a8432ba4e412f00884bfe33904d",
+      "bytes": 156648
+    },
+    {
+      "path": "/Users/oubiwann/Documents/ChatGPT/David Trumper/Problemarium Editorial Changes/Problemarium-Editorial-Corrections-LaTeX.zip",
+      "sha256": "3c961ef4a5613a125558e660f0cec78de8fc8057bee97ae1bf30a2d2132d4aca",
+      "bytes": 57017
+    }
+  ],
+  "canonical_copy_equals_pinned_git_blob": true,
+  "zip_exact_input_membership": true,
+  "zip_integrity_test_passed": true,
+  "zip_members": [
+    {
+      "name": "editorial-corrections.md",
+      "bytes": 9315,
+      "sha256": "b35a7005e10e8ba83706e34a52ef09380214a2bc0ea124507d99f61751441848",
+      "matches_final_input": true
+    },
+    {
+      "name": "main.tex",
+      "bytes": 14240,
+      "sha256": "596dc5f989eaf98cefca4d08da82d6eac1d52929f802dd4715bf751c02eccd2b",
+      "matches_final_input": true
+    },
+    {
+      "name": "report-header.tex",
+      "bytes": 793,
+      "sha256": "33b58f122fc78075fca54544221511eab522a790e88d9acc5048f796ad294570",
+      "matches_final_input": true
+    },
+    {
+      "name": "build-report.sh",
+      "bytes": 969,
+      "sha256": "3469f1d5146edb1e2e60ed6c38c9f1bde96f670b09de3ed8190eeb77ee7e07b3",
+      "matches_final_input": true
+    },
+    {
+      "name": "README.md",
+      "bytes": 2430,
+      "sha256": "3fdfd3fb6af80330705b7c0933281f26519886e0e5b26744492d62238c412233",
+      "matches_final_input": true
+    },
+    {
+      "name": "applied-editorial-content.patch",
+      "bytes": 54506,
+      "sha256": "f76860e54525cb4695e2ada7cdbaba8a9466d68fa2b85e14b8dd8842b83fe027",
+      "matches_final_input": true
+    },
+    {
+      "name": "patch-provenance.json",
+      "bytes": 1829,
+      "sha256": "c8341faa7bccb8f0a7f2df283542d7c48c24bbdeccede48d540b57a5cb7cbdb1",
+      "matches_final_input": true
+    },
+    {
+      "name": "canonical-record.md",
+      "bytes": 9655,
+      "sha256": "ee1a214d321c7f928ab17b81303ef21873dfd1bcfc18744a8c947328e9db33eb",
+      "matches_final_input": true
+    }
+  ],
+  "rendered_actual_final_pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ]
+}
