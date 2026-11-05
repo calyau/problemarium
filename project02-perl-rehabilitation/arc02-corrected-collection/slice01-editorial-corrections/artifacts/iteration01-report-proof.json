@@ -1,0 +1,15 @@
+{
+  "predecessor": "f87d5e260a29f49bd92fe46a1aea688aa2ddc62b",
+  "content_commit": "e00afcb05ccf7e99cb60af0c48e9a27cf13543d4",
+  "report_path": "docs/changes/2026-11-04-editorial-corrections.md",
+  "report_changed_only_by_four_exact_corrections": true,
+  "no_markdown_or_invalid_commit_links": true,
+  "changed_source_paths": [
+    "docs/changes/2026-11-04-editorial-corrections.md"
+  ],
+  "content_commit_blob_count": 11,
+  "all_content_blobs_still_equal_e00": true,
+  "cdc_input_rows_reviewed": 1865,
+  "diff_check": "PASS",
+  "result": "PASS"
+}

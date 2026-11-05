@@ -1,0 +1,194 @@
+[
+  {
+    "argv": [
+      "git",
+      "-C",
+      "/Users/oubiwann/lab/calyau/problemarium/.worktrees/release-1.1.x",
+      "show",
+      "b4cb930cf5adc44502db263fc4a874da07f08ec9:Problems/10-Differential-Equations/002-diff-eq-2/diff2fig1.pdf"
+    ],
+    "exit": 0,
+    "stderr": "",
+    "stdout_bytes": 28555,
+    "stdout_sha256": "ea1199223dbe31b58a1e1f501b90ef6d06c928f834896bf3aaf48c1f35ee5f93"
+  },
+  {
+    "argv": [
+      "pdftoppm",
+      "-f",
+      "1",
+      "-l",
+      "1",
+      "-singlefile",
+      "-r",
+      "144",
+      "-cropbox",
+      "-png",
+      "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/fresh-output-review/diff2fig1/before.pdf",
+      "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/fresh-output-review/diff2fig1/before"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "git",
+      "-C",
+      "/Users/oubiwann/lab/calyau/problemarium/.worktrees/release-1.1.x",
+      "show",
+      "e00afcb05ccf7e99cb60af0c48e9a27cf13543d4:Problems/10-Differential-Equations/002-diff-eq-2/diff2fig1.pdf"
+    ],
+    "exit": 0,
+    "stderr": "",
+    "stdout_bytes": 41721,
+    "stdout_sha256": "a706facdf6af7268abea08fba8db225b2a60fe8c80e3abcbfc4877a477e6c347"
+  },
+  {
+    "argv": [
+      "pdftoppm",
+      "-f",
+      "1",
+      "-l",
+      "1",
+      "-singlefile",
+      "-r",
+      "144",
+      "-cropbox",
+      "-png",
+      "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/fresh-output-review/diff2fig1/after.pdf",
+      "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/fresh-output-review/diff2fig1/after"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "git",
+      "-C",
+      "/Users/oubiwann/lab/calyau/problemarium/.worktrees/release-1.1.x",
+      "show",
+      "b4cb930cf5adc44502db263fc4a874da07f08ec9:Problems/10-Differential-Equations/002-diff-eq-2/diff2fig2.pdf"
+    ],
+    "exit": 0,
+    "stderr": "",
+    "stdout_bytes": 23990,
+    "stdout_sha256": "4aeef5a94d24d35c67f8c2dcf4ed2fd898710f97df0dea412d0ca776e96ab2b3"
+  },
+  {
+    "argv": [
+      "pdftoppm",
+      "-f",
+      "1",
+      "-l",
+      "1",
+      "-singlefile",
+      "-r",
+      "144",
+      "-cropbox",
+      "-png",
+      "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/fresh-output-review/diff2fig2/before.pdf",
+      "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/fresh-output-review/diff2fig2/before"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "git",
+      "-C",
+      "/Users/oubiwann/lab/calyau/problemarium/.worktrees/release-1.1.x",
+      "show",
+      "e00afcb05ccf7e99cb60af0c48e9a27cf13543d4:Problems/10-Differential-Equations/002-diff-eq-2/diff2fig2.pdf"
+    ],
+    "exit": 0,
+    "stderr": "",
+    "stdout_bytes": 29558,
+    "stdout_sha256": "a2490d7641b8625aecd3155997f5520769ac7c107110f94315eafe61d8fbef37"
+  },
+  {
+    "argv": [
+      "pdftoppm",
+      "-f",
+      "1",
+      "-l",
+      "1",
+      "-singlefile",
+      "-r",
+      "144",
+      "-cropbox",
+      "-png",
+      "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/fresh-output-review/diff2fig2/after.pdf",
+      "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/fresh-output-review/diff2fig2/after"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "git",
+      "-C",
+      "/Users/oubiwann/lab/calyau/problemarium/.worktrees/release-1.1.x",
+      "show",
+      "b4cb930cf5adc44502db263fc4a874da07f08ec9:Problems/10-Differential-Equations/003-diff-eq-3/diff3plots.pdf"
+    ],
+    "exit": 0,
+    "stderr": "",
+    "stdout_bytes": 27331,
+    "stdout_sha256": "5b3da2a70058ffaa933cb76cb71173f07e9af4bdf2d542244de62a96793c9072"
+  },
+  {
+    "argv": [
+      "pdftoppm",
+      "-f",
+      "1",
+      "-l",
+      "1",
+      "-singlefile",
+      "-r",
+      "144",
+      "-cropbox",
+      "-png",
+      "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/fresh-output-review/diff3plots/before.pdf",
+      "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/fresh-output-review/diff3plots/before"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "git",
+      "-C",
+      "/Users/oubiwann/lab/calyau/problemarium/.worktrees/release-1.1.x",
+      "show",
+      "e00afcb05ccf7e99cb60af0c48e9a27cf13543d4:Problems/10-Differential-Equations/003-diff-eq-3/diff3plots.pdf"
+    ],
+    "exit": 0,
+    "stderr": "",
+    "stdout_bytes": 35859,
+    "stdout_sha256": "f0e2cda4827d907ac3f856dedaffc11cbdad86f0f4df5c0809e84d726e1ef4ac"
+  },
+  {
+    "argv": [
+      "pdftoppm",
+      "-f",
+      "1",
+      "-l",
+      "1",
+      "-singlefile",
+      "-r",
+      "144",
+      "-cropbox",
+      "-png",
+      "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/fresh-output-review/diff3plots/after.pdf",
+      "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/fresh-output-review/diff3plots/after"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": ""
+  }
+]

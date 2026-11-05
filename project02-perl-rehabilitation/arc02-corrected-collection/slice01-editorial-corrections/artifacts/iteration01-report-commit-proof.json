@@ -1,0 +1,18 @@
+{
+  "previous_report_commit": "f87d5e260a29f49bd92fe46a1aea688aa2ddc62b",
+  "corrective_report_commit": "0bce0b8e8f104b9e74456ae835530464b9e84959",
+  "content_commit": "e00afcb05ccf7e99cb60af0c48e9a27cf13543d4",
+  "changed_source_paths": [
+    "docs/changes/2026-11-04-editorial-corrections.md"
+  ],
+  "exactly_four_approved_report_corrections": true,
+  "invalid_commit_links": 0,
+  "content_paths_preserved": 11,
+  "source_clean": true,
+  "main_and_tag_1.0.0": "24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0",
+  "manifest_blob": "7eab28c7375264e1dece03d8ee24873e887ba614",
+  "mailmap_blob": "8b41c514cbac9ff6935f650c36f20ecc1f9d5655",
+  "markdown_diff_check": "PASS",
+  "cdc_input_rows_read_and_joined": 1865,
+  "result": "PASS"
+}

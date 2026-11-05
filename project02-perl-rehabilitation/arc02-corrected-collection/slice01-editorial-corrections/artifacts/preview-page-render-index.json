@@ -1,0 +1,56 @@
+[
+  {
+    "book": "main",
+    "page": 21,
+    "png": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/preview-pages/main-page-021.png",
+    "sha256": "57062baee55f7b21c8ddc4089fafb96a21f933f3c01a48f1196d77d0f2528df5"
+  },
+  {
+    "book": "main",
+    "page": 22,
+    "png": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/preview-pages/main-page-022.png",
+    "sha256": "246d781351f19481d27d80152940718c2ab46bceea1687f89e581d1298720f40"
+  },
+  {
+    "book": "main",
+    "page": 101,
+    "png": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/preview-pages/main-page-101.png",
+    "sha256": "faeeaa0fb8501b2e00462ea58f72c0dfdf2acc37c4c1369ee6bb7260eaa72e40"
+  },
+  {
+    "book": "main",
+    "page": 434,
+    "png": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/preview-pages/main-page-434.png",
+    "sha256": "ae84f2bb3af5c0f03947fb333aa34c1a857eb08462209bd5532eb9ba54ab5242"
+  },
+  {
+    "book": "main",
+    "page": 435,
+    "png": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/preview-pages/main-page-435.png",
+    "sha256": "7f1d704f415705298620b348b72b2d4c976adbd52329236cb237b8105b12d71e"
+  },
+  {
+    "book": "main",
+    "page": 436,
+    "png": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/preview-pages/main-page-436.png",
+    "sha256": "e1ae691c075757afb42d4bf8bc88764846c009ec53aa13ad814d840b461b4f71"
+  },
+  {
+    "book": "main",
+    "page": 438,
+    "png": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/preview-pages/main-page-438.png",
+    "sha256": "139819bd433729933823009427d9f59bd5ae2d9914ac0ea3677f669dfbbf970a"
+  },
+  {
+    "book": "staged",
+    "page": 1,
+    "png": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/preview-pages/staged-page-001.png",
+    "sha256": "6340197de28a5ded54f31e16591fcabb29184fef56491c6c5ecd415be3a1948a"
+  },
+  {
+    "book": "staged",
+    "page": 6,
+    "png": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/preview-pages/staged-page-006.png",
+    "sha256": "df0118cb5ace50189de73e74bfad6ddc2dadb9f66e78de2bbcea29dcb000b8a4"
+  }
+]

@@ -1,0 +1,123 @@
+{
+  "baseline": "b4cb930cf5adc44502db263fc4a874da07f08ec9",
+  "commit": "e00afcb05ccf7e99cb60af0c48e9a27cf13543d4",
+  "changed_paths": [
+    "Problems/03-Higher-Order-Systems/001-structure-higher/structure-higher.tex",
+    "Problems/03-Higher-Order-Systems/002-structure-higher/structure-higher.tex",
+    "Problems/10-Differential-Equations/002-diff-eq-2/diff-eq-2-solution.tex",
+    "Problems/10-Differential-Equations/002-diff-eq-2/diff-eq-2.tex",
+    "Problems/10-Differential-Equations/002-diff-eq-2/diff2fig1.pdf",
+    "Problems/10-Differential-Equations/002-diff-eq-2/diff2fig2.pdf",
+    "Problems/10-Differential-Equations/002-diff-eq-2/diff2sol.m",
+    "Problems/10-Differential-Equations/003-diff-eq-3/diff3plots.pdf",
+    "Problems/10-Differential-Equations/003-diff-eq-3/diff3sol.m",
+    "archive/Auxfiles/diff2sol.m",
+    "archive/Auxfiles/diff3sol.m"
+  ],
+  "changed_path_count": 11,
+  "text_blobs": [
+    {
+      "path": "Problems/03-Higher-Order-Systems/001-structure-higher/structure-higher.tex",
+      "original_sha256": "d8333161d7f5f425b1bc54586a5f2b6aa8d92ddb5d40e3ee17cfbf38e080a5a7",
+      "committed_sha256": "4e388cfb2286ac7871fb0bb278033d85d6fa42f4fd0aa78b228529120a054fbb",
+      "bytes_outside_exact_spans_identical": true
+    },
+    {
+      "path": "Problems/03-Higher-Order-Systems/002-structure-higher/structure-higher.tex",
+      "original_sha256": "4ae8923b15e21163b653a4d09035f08bfd3e66dea0f8237043e03ca073e5fe2f",
+      "committed_sha256": "c164d9b19e3707e6d1e95762676badb23c8b5f928bfae604a2b9daf6925a2e53",
+      "bytes_outside_exact_spans_identical": true
+    },
+    {
+      "path": "Problems/10-Differential-Equations/002-diff-eq-2/diff2sol.m",
+      "original_sha256": "5be9cc28301aeeb74d8a8e53e8aebc73316823b481fe8903cccd1effd46f84ed",
+      "committed_sha256": "3f527dfac1c0792238c32274135de55b6213d498233d9a4c6f4a4adf39d629e2",
+      "bytes_outside_exact_spans_identical": true
+    },
+    {
+      "path": "Problems/10-Differential-Equations/003-diff-eq-3/diff3sol.m",
+      "original_sha256": "c12fec1869e79f72e156a294baee7c038d18429e1495d2ed8a9e261d63762d1b",
+      "committed_sha256": "a562567cf0ddebae843baf6ba2738c0c8c66e4f2b500587c1efe925258103e20",
+      "bytes_outside_exact_spans_identical": true
+    },
+    {
+      "path": "Problems/10-Differential-Equations/002-diff-eq-2/diff-eq-2.tex",
+      "original_sha256": "0cb197809fc464ad7adc9379c205987f86385cdae668c270dfc173d4b094d67a",
+      "committed_sha256": "00986cc396cea6e511294f73a1f5096c10d3fa393bcc56e296bb55a3241896ce",
+      "bytes_outside_exact_spans_identical": true
+    },
+    {
+      "path": "Problems/10-Differential-Equations/002-diff-eq-2/diff-eq-2-solution.tex",
+      "original_sha256": "94d41274ad30deaeeebfdc66ccb1431dcc05403e165fea168d8e4b0de8b1158a",
+      "committed_sha256": "fd669f3875fc3416cd0b9d5c54c019035a5ab684a979d7a19baeeea9b0e6869a",
+      "bytes_outside_exact_spans_identical": true
+    },
+    {
+      "path": "archive/Auxfiles/diff2sol.m",
+      "original_sha256": "5be9cc28301aeeb74d8a8e53e8aebc73316823b481fe8903cccd1effd46f84ed",
+      "committed_sha256": "3f527dfac1c0792238c32274135de55b6213d498233d9a4c6f4a4adf39d629e2",
+      "bytes_outside_exact_spans_identical": true
+    },
+    {
+      "path": "archive/Auxfiles/diff3sol.m",
+      "original_sha256": "c12fec1869e79f72e156a294baee7c038d18429e1495d2ed8a9e261d63762d1b",
+      "committed_sha256": "a562567cf0ddebae843baf6ba2738c0c8c66e4f2b500587c1efe925258103e20",
+      "bytes_outside_exact_spans_identical": true
+    }
+  ],
+  "canonical_aux_byte_identity": true,
+  "pdf_blobs": [
+    {
+      "path": "Problems/10-Differential-Equations/002-diff-eq-2/diff2fig1.pdf",
+      "original_sha256": "ea1199223dbe31b58a1e1f501b90ef6d06c928f834896bf3aaf48c1f35ee5f93",
+      "committed_sha256": "a706facdf6af7268abea08fba8db225b2a60fe8c80e3abcbfc4877a477e6c347",
+      "page_count": 1,
+      "operation_count": 1352,
+      "only_changed_operation": [
+        1344
+      ],
+      "resources_equal": true,
+      "media_and_crop_boxes_equal": true,
+      "author_creator_creationdate_title_equal": true,
+      "original_producer_retained": "Acrobat Distiller 5.0.5 (Windows)",
+      "axis_tick_1000_unchanged": false
+    },
+    {
+      "path": "Problems/10-Differential-Equations/002-diff-eq-2/diff2fig2.pdf",
+      "original_sha256": "4aeef5a94d24d35c67f8c2dcf4ed2fd898710f97df0dea412d0ca776e96ab2b3",
+      "committed_sha256": "a2490d7641b8625aecd3155997f5520769ac7c107110f94315eafe61d8fbef37",
+      "page_count": 1,
+      "operation_count": 598,
+      "only_changed_operation": [
+        590
+      ],
+      "resources_equal": true,
+      "media_and_crop_boxes_equal": true,
+      "author_creator_creationdate_title_equal": true,
+      "original_producer_retained": "Acrobat Distiller 5.0.5 (Windows)",
+      "axis_tick_1000_unchanged": false
+    },
+    {
+      "path": "Problems/10-Differential-Equations/003-diff-eq-3/diff3plots.pdf",
+      "original_sha256": "5b3da2a70058ffaa933cb76cb71173f07e9af4bdf2d542244de62a96793c9072",
+      "committed_sha256": "f0e2cda4827d907ac3f856dedaffc11cbdad86f0f4df5c0809e84d726e1ef4ac",
+      "page_count": 1,
+      "operation_count": 1009,
+      "only_changed_operation": [
+        347
+      ],
+      "resources_equal": true,
+      "media_and_crop_boxes_equal": true,
+      "author_creator_creationdate_title_equal": true,
+      "original_producer_retained": "Acrobat Distiller 5.0.5 (Windows)",
+      "axis_tick_1000_unchanged": true
+    }
+  ],
+  "source_worktree_clean": true,
+  "main": "24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0",
+  "tag_1.0.0": "24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0",
+  "manifest_blob": "7eab28c7375264e1dece03d8ee24873e887ba614",
+  "mailmap_blob": "8b41c514cbac9ff6935f650c36f20ecc1f9d5655",
+  "committed_diff_check": "PASS with cr-at-eol",
+  "result": "PASS"
+}

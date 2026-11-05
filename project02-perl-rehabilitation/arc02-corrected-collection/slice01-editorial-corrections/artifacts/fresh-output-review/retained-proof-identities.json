@@ -1,0 +1,48 @@
+{
+  "actual_author": "/root/project02_cdc",
+  "content_pin": "e00afcb05ccf7e99cb60af0c48e9a27cf13543d4",
+  "personally_executed_by_this_reviewer": false,
+  "reason_applicable": "Actual unchanged e00 content; separately corrected Markdown cannot affect numerical arrays, book inputs or plot assets.",
+  "files": [
+    {
+      "path": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/cdc-e00afcb/independent-builds.json",
+      "sha256": "660dec9459363591256be7650d3071b0fcea2d348102ea974050dd406255090f",
+      "bytes": 2252
+    },
+    {
+      "path": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/cdc-e00afcb/independent-model-proof.json",
+      "sha256": "57012edb408c64bc5915680e0a7a55fcce229e2725f19d9b3292780e6d7a1893",
+      "bytes": 117550
+    },
+    {
+      "path": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/cdc-e00afcb/independent-text-proof.json",
+      "sha256": "1ab12003dc375298f9dd3a8debd2f0293016b5cd6f1c49d05610fbb3b9767967",
+      "bytes": 3684
+    },
+    {
+      "path": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/cdc-e00afcb/build-input-commit-proof.json",
+      "sha256": "9089475f3836e5e8ffb0ba420b1f1d4ded2a9b5627edc003965791575860afb5",
+      "bytes": 389710
+    },
+    {
+      "path": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/cdc-e00afcb/main-stdout.log",
+      "sha256": "fc41df1cc247271e4b164421f0df392ed20df29735fc486953f5c7f9a879fcc2",
+      "bytes": 198
+    },
+    {
+      "path": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/cdc-e00afcb/main-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/cdc-e00afcb/staged-stdout.log",
+      "sha256": "b31c6c206c927d9aac6ff79175ed24409d7242cbda1fc246100b197385361de2",
+      "bytes": 198
+    },
+    {
+      "path": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/cdc-e00afcb/staged-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    }
+  ]
+}

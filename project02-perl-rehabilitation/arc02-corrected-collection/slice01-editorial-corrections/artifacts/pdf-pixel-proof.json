@@ -1,0 +1,72 @@
+{
+  "baseline": "b4cb930cf5adc44502db263fc4a874da07f08ec9",
+  "render_command": "/opt/homebrew/bin/pdftoppm -singlefile -png -r 144 -cropbox",
+  "results": [
+    {
+      "path": "Problems/10-Differential-Equations/002-diff-eq-2/diff2fig1.pdf",
+      "resolution_dpi": 144,
+      "cropbox": true,
+      "image_size": [
+        974,
+        804
+      ],
+      "difference_bbox": [
+        410,
+        9,
+        827,
+        29
+      ],
+      "different_pixels": 3994,
+      "within_top_title_strip": true,
+      "before_sha256": "99f60bd82a25fb1fed058d6b634c21ac2e6d37cdb518cdf9f7ef1f04882f5a9f",
+      "after_sha256": "1c2428fd3eb8213a463bc4b364d2bf5c15526a7405e07494d724df49f0018b10",
+      "before_png": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/pdf-renders/before/diff2fig1.png",
+      "after_png": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/pdf-renders/after/diff2fig1.png",
+      "diff_png": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/pdf-renders/diff/diff2fig1-diff.png"
+    },
+    {
+      "path": "Problems/10-Differential-Equations/002-diff-eq-2/diff2fig2.pdf",
+      "resolution_dpi": 144,
+      "cropbox": true,
+      "image_size": [
+        957,
+        801
+      ],
+      "difference_bbox": [
+        394,
+        11,
+        811,
+        31
+      ],
+      "different_pixels": 3994,
+      "within_top_title_strip": true,
+      "before_sha256": "1722222728877b79201e9256cc9b25bdefbc9f4065dfe31bedc247125fe633b8",
+      "after_sha256": "49f18591b5c00a78593e5e1fc1996c22071550e89f43f26892933c3e8d3dd9fc",
+      "before_png": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/pdf-renders/before/diff2fig2.png",
+      "after_png": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/pdf-renders/after/diff2fig2.png",
+      "diff_png": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/pdf-renders/diff/diff2fig2-diff.png"
+    },
+    {
+      "path": "Problems/10-Differential-Equations/003-diff-eq-3/diff3plots.pdf",
+      "resolution_dpi": 144,
+      "cropbox": true,
+      "image_size": [
+        1003,
+        811
+      ],
+      "difference_bbox": [
+        459,
+        12,
+        837,
+        32
+      ],
+      "different_pixels": 3627,
+      "within_top_title_strip": true,
+      "before_sha256": "e29b42be81a63bb03316c47c7a306b13139ab55c1912f8362ac0712e908e650d",
+      "after_sha256": "decd92dcfad7dd6b84de8eac3561de633e9cb7adf104a5c8dd9d29f4a39a074c",
+      "before_png": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/pdf-renders/before/diff3plots.png",
+      "after_png": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/pdf-renders/after/diff3plots.png",
+      "diff_png": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/pdf-renders/diff/diff3plots-diff.png"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "source_pin_before": "b4cb930cf5adc44502db263fc4a874da07f08ec9",
+  "perl": "v5.44.0",
+  "pdflatex": "pdfTeX 3.14159265-2.6-1.40.21 (TeX Live 2020)",
+  "commands": [
+    {
+      "label": "main",
+      "command": [
+        "/opt/homebrew/bin/perl5.44.0",
+        "/Users/oubiwann/lab/calyau/problemarium/.worktrees/release-1.1.x/Archive.pl",
+        "--output",
+        "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/previews/main output",
+        "--pdflatex",
+        "/Library/TeX/texbin/pdflatex"
+      ],
+      "cwd": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/release-1.1.x",
+      "exit": 0,
+      "stdout": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/main-build.stdout.txt",
+      "stderr": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/main-build.stderr.txt",
+      "output": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/previews/main output"
+    },
+    {
+      "label": "staged",
+      "command": [
+        "/opt/homebrew/bin/perl5.44.0",
+        "/Users/oubiwann/lab/calyau/problemarium/.worktrees/release-1.1.x/ArchiveNew.pl",
+        "--output",
+        "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/previews/staged output",
+        "--pdflatex",
+        "/Library/TeX/texbin/pdflatex"
+      ],
+      "cwd": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/release-1.1.x",
+      "exit": 0,
+      "stdout": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/staged-build.stdout.txt",
+      "stderr": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/staged-build.stderr.txt",
+      "output": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/previews/staged output"
+    }
+  ],
+  "results": [
+    {
+      "label": "main",
+      "output": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/previews/main output",
+      "inventory": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/previews/main output/inventory.json",
+      "inventory_top_keys": [
+        "attachments",
+        "collection",
+        "inputs",
+        "problems",
+        "topics"
+      ],
+      "pdf": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/previews/main output/archive/Archive.pdf",
+      "pdf_sha256": "507aad33477374517a82c186e1ae5df0394f4c56fa62afdffe8f4ad2a5c92e56",
+      "pdfinfo": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/main-pdfinfo.txt",
+      "drivers": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/previews/main output/archive/Archive.tex",
+      "build_log": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/previews/main output/archive/Archive.log"
+    },
+    {
+      "label": "staged",
+      "output": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/previews/staged output",
+      "inventory": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/previews/staged output/inventory.json",
+      "inventory_top_keys": [
+        "attachments",
+        "collection",
+        "inputs",
+        "problems",
+        "topics"
+      ],
+      "pdf": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/previews/staged output/archivenew/ArchiveNew.pdf",
+      "pdf_sha256": "d26cef1ed1482bbaa1ddd2a489bb464f99b787d6b325b998b02f4065b59e9cf6",
+      "pdfinfo": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/staged-pdfinfo.txt",
+      "drivers": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/previews/staged output/archivenew/ArchiveNew.tex",
+      "build_log": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/previews/staged output/archivenew/ArchiveNew.log"
+    }
+  ],
+  "source_snapshots_equal": true,
+  "snapshot_counts": {
+    "files": 1866,
+    "directories": 309,
+    "symlinks": 0
+  },
+  "snapshot_sha256": "46cb6cc806608523312f2fe2ccf3c7725ec1774b034dd362dd0b326694342f9d"
+}

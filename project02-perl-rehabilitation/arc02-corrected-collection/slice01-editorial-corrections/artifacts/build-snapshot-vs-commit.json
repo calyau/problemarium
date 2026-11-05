@@ -1,0 +1,14 @@
+{
+  "snapshot_record": "source-snapshot-before-previews.json (after-previews snapshot has same canonical hash)",
+  "preview_source_state": "worktree changes subsequently committed without further content edits",
+  "content_commit": "e00afcb05ccf7e99cb60af0c48e9a27cf13543d4",
+  "git_tree_entry_count": 1865,
+  "snapshot_file_or_symlink_entry_count": 1866,
+  "extra_path": ".git",
+  "extra_path_interpretation": "administrative linked-worktree pointer file, not a project source path; excluded from Git tree",
+  "missing_git_paths": [],
+  "blob_mismatches": [],
+  "git_paths_byte_identity": "all exact Git-tree blob contents SHA256-match the build-time snapshot",
+  "build_time_head": "b4cb930cf5adc44502db263fc4a874da07f08ec9",
+  "result": "PASS"
+}

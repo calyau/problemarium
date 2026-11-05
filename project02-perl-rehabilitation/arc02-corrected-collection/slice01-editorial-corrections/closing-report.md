@@ -55,3 +55,25 @@ All CC-created durable implementation evidence is under this slice's `artifacts/
 ## Ownership handoff
 
 Source mutation ownership returns to `/root/project02_cdc` for the assigned independent review. The source is frozen and clean at `f87d5e260a29f49bd92fe46a1aea688aa2ddc62b`; no source repair will be made until CDC issues the promised preserved documentation-only corrective prompt. The Linux container was not needed or altered. No push, tag, merge, publication, or external message occurred.
+
+## Corrective iteration 01 — canonical report accuracy (2026-11-05)
+
+This dated addendum preserves the initial doer report and records completion of the issued documentation-only corrective prompt. Source mutation remained limited to `docs/changes/2026-11-04-editorial-corrections.md`. The report commit is `0bce0b8e8f104b9e74456ae835530464b9e84959`, parent `f87d5e260a29f49bd92fe46a1aea688aa2ddc62b`; it is a new one-path commit with normal configured Duncan attribution. Content commit `e00afcb05ccf7e99cb60af0c48e9a27cf13543d4` and all 11 content blobs are unchanged. Final source HEAD is clean at `0bce0b8e8f104b9e74456ae835530464b9e84959`.
+
+The canonical report now states the original part sequence `(a,b,c,c,d)` and corrected `(a,b,c,d,e)` accurately, presents the full content SHA as plain code without a fabricated relative link, writes the exact quartic identity with its coefficient vector correctly distinguished, and explains the precommit preview’s b4 HEAD plus 11 intended working-tree changes and exact e00 content identity. It also clarifies the 1,865 Git payload paths versus the 1,866-file snapshot that included the administrative `.git` pointer, 309 directories and no symlinks; both CC and independent CDC proof paths are listed.
+
+### Current seven-row doer attestation
+
+| Row | Current CC status | Evidence / independent gate |
+| --- | --- | --- |
+| **E1-01** | **Implementation complete** | Six canonical edits and two Aux propagations match exact expected bytes and e00 committed blobs. CDC acceptance remains pending. |
+| **E1-02** | **Implementation complete** | Model/title, part lettering, time annotation and explicit unavailable-(d) evidence remains as in the initial report; Octave only. CDC acceptance remains pending. |
+| **E1-03** | **Implementation complete** | Three committed PDF title edits retain operator/resource/metadata/pixel invariants. CDC acceptance remains pending. |
+| **E1-04** | **Intermediate previews complete** | Main/staged real builds and all population/attachment/source-input proofs remain applicable at e00; no repeat was run for this report-only iteration. CDC acceptance remains pending. |
+| **E1-05** | **Corrected report committed** | Canonical report is in commit `0bce0b8e8f104b9e74456ae835530464b9e84959`. Exact four-correction and source-scope proof: `artifacts/iteration01-report-commit-proof.json`. CDC review remains pending. |
+| **E1-06** | **Open — root-owned companion pending** | Root's editable LaTeX/PDF companion and its inspection remain pending. |
+| **E1-07** | **CC preservation checks complete; independent gate open** | The two report commits each change only the report path; the content commit has the exact 11-path scope. All 11 content blobs, main/tag/manifest/mailmap and clean state are preserved. CDC independent acceptance remains pending. |
+
+Iteration checks ran: `review_iteration01_inputs.py` joined all 1,865 CDC proof rows against the snapshot and e00 blobs; `verify_iteration01_report.py` proved exactly the four authorized precommit text changes; `verify_iteration01_committed_report.py` verified the actual new Git blob, one-path commit, all 11 unchanged content blobs, protected refs, and clean worktree. No source build, Octave run, PDF regeneration, or broad suite was repeated because the source content and runtime are unchanged. The report commit fixes documentation only; it does not establish acceptance.
+
+**Handoff:** source ownership returns to CDC, clean and frozen at `0bce0b8e8f104b9e74456ae835530464b9e84959`. E1-06 and CDC's independent acceptance remain open; prior first-attempt evidence and all earlier sections remain intact.

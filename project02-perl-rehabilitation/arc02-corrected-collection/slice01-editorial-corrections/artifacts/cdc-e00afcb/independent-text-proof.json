@@ -1,0 +1,91 @@
+{
+  "reviewer": "/root/project02_cdc",
+  "before": "b4cb930cf5adc44502db263fc4a874da07f08ec9",
+  "after": "e00afcb05ccf7e99cb60af0c48e9a27cf13543d4",
+  "text_path_count": 8,
+  "all_exact_approved_bytes_and_modes": true,
+  "rows": [
+    {
+      "path": "Problems/03-Higher-Order-Systems/001-structure-higher/structure-higher.tex",
+      "exact_approved_transform": true,
+      "approved_span_count": 1,
+      "old_sha256": "d8333161d7f5f425b1bc54586a5f2b6aa8d92ddb5d40e3ee17cfbf38e080a5a7",
+      "new_sha256": "4e388cfb2286ac7871fb0bb278033d85d6fa42f4fd0aa78b228529120a054fbb",
+      "crlf_before": 32,
+      "crlf_after": 32,
+      "git_mode_preserved": "100755"
+    },
+    {
+      "path": "Problems/03-Higher-Order-Systems/002-structure-higher/structure-higher.tex",
+      "exact_approved_transform": true,
+      "approved_span_count": 1,
+      "old_sha256": "4ae8923b15e21163b653a4d09035f08bfd3e66dea0f8237043e03ca073e5fe2f",
+      "new_sha256": "c164d9b19e3707e6d1e95762676badb23c8b5f928bfae604a2b9daf6925a2e53",
+      "crlf_before": 26,
+      "crlf_after": 26,
+      "git_mode_preserved": "100755"
+    },
+    {
+      "path": "Problems/10-Differential-Equations/002-diff-eq-2/diff2sol.m",
+      "exact_approved_transform": true,
+      "approved_span_count": 2,
+      "old_sha256": "5be9cc28301aeeb74d8a8e53e8aebc73316823b481fe8903cccd1effd46f84ed",
+      "new_sha256": "3f527dfac1c0792238c32274135de55b6213d498233d9a4c6f4a4adf39d629e2",
+      "crlf_before": 34,
+      "crlf_after": 34,
+      "git_mode_preserved": "100755"
+    },
+    {
+      "path": "Problems/10-Differential-Equations/003-diff-eq-3/diff3sol.m",
+      "exact_approved_transform": true,
+      "approved_span_count": 1,
+      "old_sha256": "c12fec1869e79f72e156a294baee7c038d18429e1495d2ed8a9e261d63762d1b",
+      "new_sha256": "a562567cf0ddebae843baf6ba2738c0c8c66e4f2b500587c1efe925258103e20",
+      "crlf_before": 24,
+      "crlf_after": 24,
+      "git_mode_preserved": "100755"
+    },
+    {
+      "path": "Problems/10-Differential-Equations/002-diff-eq-2/diff-eq-2.tex",
+      "exact_approved_transform": true,
+      "approved_span_count": 2,
+      "old_sha256": "0cb197809fc464ad7adc9379c205987f86385cdae668c270dfc173d4b094d67a",
+      "new_sha256": "00986cc396cea6e511294f73a1f5096c10d3fa393bcc56e296bb55a3241896ce",
+      "crlf_before": 16,
+      "crlf_after": 16,
+      "git_mode_preserved": "100755"
+    },
+    {
+      "path": "Problems/10-Differential-Equations/002-diff-eq-2/diff-eq-2-solution.tex",
+      "exact_approved_transform": true,
+      "approved_span_count": 2,
+      "old_sha256": "94d41274ad30deaeeebfdc66ccb1431dcc05403e165fea168d8e4b0de8b1158a",
+      "new_sha256": "fd669f3875fc3416cd0b9d5c54c019035a5ab684a979d7a19baeeea9b0e6869a",
+      "crlf_before": 42,
+      "crlf_after": 44,
+      "git_mode_preserved": "100755"
+    },
+    {
+      "path": "archive/Auxfiles/diff2sol.m",
+      "exact_approved_transform": true,
+      "approved_span_count": 2,
+      "old_sha256": "5be9cc28301aeeb74d8a8e53e8aebc73316823b481fe8903cccd1effd46f84ed",
+      "new_sha256": "3f527dfac1c0792238c32274135de55b6213d498233d9a4c6f4a4adf39d629e2",
+      "crlf_before": 34,
+      "crlf_after": 34,
+      "git_mode_preserved": "100755"
+    },
+    {
+      "path": "archive/Auxfiles/diff3sol.m",
+      "exact_approved_transform": true,
+      "approved_span_count": 1,
+      "old_sha256": "c12fec1869e79f72e156a294baee7c038d18429e1495d2ed8a9e261d63762d1b",
+      "new_sha256": "a562567cf0ddebae843baf6ba2738c0c8c66e4f2b500587c1efe925258103e20",
+      "crlf_before": 24,
+      "crlf_after": 24,
+      "git_mode_preserved": "100755"
+    }
+  ],
+  "canonical_aux_byte_identity": true,
+  "held_diff_eq1_unchanged": true
+}

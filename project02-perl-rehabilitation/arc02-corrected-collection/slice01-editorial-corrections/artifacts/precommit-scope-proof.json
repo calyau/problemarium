@@ -1,0 +1,26 @@
+{
+  "base_head": "b4cb930cf5adc44502db263fc4a874da07f08ec9",
+  "changed_paths": [
+    "Problems/03-Higher-Order-Systems/001-structure-higher/structure-higher.tex",
+    "Problems/03-Higher-Order-Systems/002-structure-higher/structure-higher.tex",
+    "Problems/10-Differential-Equations/002-diff-eq-2/diff-eq-2-solution.tex",
+    "Problems/10-Differential-Equations/002-diff-eq-2/diff-eq-2.tex",
+    "Problems/10-Differential-Equations/002-diff-eq-2/diff2fig1.pdf",
+    "Problems/10-Differential-Equations/002-diff-eq-2/diff2fig2.pdf",
+    "Problems/10-Differential-Equations/002-diff-eq-2/diff2sol.m",
+    "Problems/10-Differential-Equations/003-diff-eq-3/diff3plots.pdf",
+    "Problems/10-Differential-Equations/003-diff-eq-3/diff3sol.m",
+    "archive/Auxfiles/diff2sol.m",
+    "archive/Auxfiles/diff3sol.m"
+  ],
+  "changed_path_count": 11,
+  "text_expected_blobs_match": true,
+  "canonical_aux_identity": true,
+  "pdf_artifact_sha_matches_source": true,
+  "main": "24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0",
+  "tag_1.0.0": "24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0",
+  "manifest_blob": "7eab28c7375264e1dece03d8ee24873e887ba614",
+  "mailmap_blob": "8b41c514cbac9ff6935f650c36f20ecc1f9d5655",
+  "git_diff_check": "PASS (core.whitespace=cr-at-eol; required by preserved CRLF inputs)",
+  "result": "PASS"
+}

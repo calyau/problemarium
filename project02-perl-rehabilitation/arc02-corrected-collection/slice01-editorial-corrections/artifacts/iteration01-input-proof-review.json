@@ -1,0 +1,47 @@
+{
+  "baseline_statement": "b4cb930cf5adc44502db263fc4a874da07f08ec9",
+  "corrected_statement_commit": "e00afcb05ccf7e99cb60af0c48e9a27cf13543d4",
+  "original_item_sequence": [
+    "a",
+    "b",
+    "c",
+    "c",
+    "d"
+  ],
+  "corrected_item_sequence": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+  ],
+  "polynomial_coefficients_descending": [
+    1,
+    10,
+    35,
+    50,
+    24
+  ],
+  "expanded_coefficients_ascending": [
+    24,
+    50,
+    35,
+    10,
+    1
+  ],
+  "identity": "s^4 + 10s^3 + 35s^2 + 50s + 24 = (s+1)(s+2)(s+3)(s+4)",
+  "cdc_proof_path": "artifacts/cdc-e00afcb/build-input-commit-proof.json",
+  "cdc_check_rows_read_and_joined": 1865,
+  "cdc_rows_unique": true,
+  "git_tree_payload_paths": 1865,
+  "all_cdc_rows_match_snapshot_and_e00_git_blob": true,
+  "snapshot_files": 1866,
+  "git_payload_files": 1865,
+  "additional_snapshot_file": ".git (worktree pointer file)",
+  "snapshot_directories": 309,
+  "snapshot_symlinks": 0,
+  "build_time_head": "b4cb930cf5adc44502db263fc4a874da07f08ec9",
+  "committed_build_input_identity": "e00afcb05ccf7e99cb60af0c48e9a27cf13543d4",
+  "interpretation": "Preview ran before content commit on HEADb4 with11working-tree content changes; every actual snapshotted source payload equals e00 commit. Report doc was added later; no rebuild needed for documentation-only corrections.",
+  "result": "PASS"
+}

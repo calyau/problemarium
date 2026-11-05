@@ -1,0 +1,372 @@
+{
+  "reviewer": "/root/project02_arc01_review",
+  "created_utc": "2026-11-05T07:12:32.710445+00:00",
+  "pypdf": "6.10.0",
+  "results": [
+    {
+      "path": "Problems/10-Differential-Equations/002-diff-eq-2/diff2fig1.pdf",
+      "before_pin": "b4cb930cf5adc44502db263fc4a874da07f08ec9",
+      "after_pin": "e00afcb05ccf7e99cb60af0c48e9a27cf13543d4",
+      "before_sha256": "ea1199223dbe31b58a1e1f501b90ef6d06c928f834896bf3aaf48c1f35ee5f93",
+      "after_sha256": "a706facdf6af7268abea08fba8db225b2a60fe8c80e3abcbfc4877a477e6c347",
+      "page_count": 1,
+      "boxes": {
+        "/MediaBox": {
+          "before": [
+            {
+              "number": "0"
+            },
+            {
+              "number": "0"
+            },
+            {
+              "number": "612"
+            },
+            {
+              "number": "792"
+            }
+          ],
+          "after": [
+            {
+              "number": "0"
+            },
+            {
+              "number": "0"
+            },
+            {
+              "number": "612"
+            },
+            {
+              "number": "792"
+            }
+          ]
+        },
+        "/CropBox": {
+          "before": [
+            {
+              "number": "58"
+            },
+            {
+              "number": "198"
+            },
+            {
+              "number": "545"
+            },
+            {
+              "number": "599.75999"
+            }
+          ],
+          "after": [
+            {
+              "number": "58"
+            },
+            {
+              "number": "198"
+            },
+            {
+              "number": "545"
+            },
+            {
+              "number": "599.75999"
+            }
+          ]
+        }
+      },
+      "operation_count": 1352,
+      "changed_operation_indices": [
+        1344
+      ],
+      "title_before": "+10dy/dt+1000y=0 with dy/dt(0.1 s)=0 m/s and y(0.1 s)= -3 m",
+      "title_after": "+10dy/dt+10000y=0 with dy/dt(0.1 s)=0 m/s and y(0.1 s)= -3 m",
+      "all_non_title_operations_identical": true,
+      "complete_decoded_resource_graph_identical": true,
+      "preserved_metadata": {
+        "/Author": {
+          "before": "lhawe2",
+          "after": "lhawe2"
+        },
+        "/Creator": {
+          "before": "PScript5.dll Version 5.2",
+          "after": "PScript5.dll Version 5.2"
+        },
+        "/CreationDate": {
+          "before": "D:20040910143632Z",
+          "after": "D:20040910143632Z"
+        },
+        "/Title": {
+          "before": "MATLAB",
+          "after": "MATLAB"
+        }
+      },
+      "original_producer": "Acrobat Distiller 5.0.5 (Windows)",
+      "retained_original_producer": "Acrobat Distiller 5.0.5 (Windows)",
+      "current_producer": "pypdf 6.10.0 (Problemarium title-only maintenance)",
+      "original_moddate": "D:20040910103653-04'00'",
+      "current_moddate": "D:20261105064040Z",
+      "axis_tick": null,
+      "render_dpi": 144,
+      "render_cropbox": true,
+      "render_size": [
+        974,
+        804
+      ],
+      "diff_bbox_half_open": [
+        410,
+        9,
+        827,
+        29
+      ],
+      "changed_pixel_count": 3994,
+      "predeclared_title_strip_y_pixels": [
+        0,
+        48
+      ],
+      "all_pixels_below_strip_identical": true
+    },
+    {
+      "path": "Problems/10-Differential-Equations/002-diff-eq-2/diff2fig2.pdf",
+      "before_pin": "b4cb930cf5adc44502db263fc4a874da07f08ec9",
+      "after_pin": "e00afcb05ccf7e99cb60af0c48e9a27cf13543d4",
+      "before_sha256": "4aeef5a94d24d35c67f8c2dcf4ed2fd898710f97df0dea412d0ca776e96ab2b3",
+      "after_sha256": "a2490d7641b8625aecd3155997f5520769ac7c107110f94315eafe61d8fbef37",
+      "page_count": 1,
+      "boxes": {
+        "/MediaBox": {
+          "before": [
+            {
+              "number": "0"
+            },
+            {
+              "number": "0"
+            },
+            {
+              "number": "612"
+            },
+            {
+              "number": "792"
+            }
+          ],
+          "after": [
+            {
+              "number": "0"
+            },
+            {
+              "number": "0"
+            },
+            {
+              "number": "612"
+            },
+            {
+              "number": "792"
+            }
+          ]
+        },
+        "/CropBox": {
+          "before": [
+            {
+              "number": "66"
+            },
+            {
+              "number": "2E+2"
+            },
+            {
+              "number": "544.5"
+            },
+            {
+              "number": "600.48"
+            }
+          ],
+          "after": [
+            {
+              "number": "66"
+            },
+            {
+              "number": "2E+2"
+            },
+            {
+              "number": "544.5"
+            },
+            {
+              "number": "600.48"
+            }
+          ]
+        }
+      },
+      "operation_count": 598,
+      "changed_operation_indices": [
+        590
+      ],
+      "title_before": "+10dy/dt+1000y=0 with dy/dt(0.1 s)=0 m/s and y(0.1 s)= -3 m",
+      "title_after": "+10dy/dt+10000y=0 with dy/dt(0.1 s)=0 m/s and y(0.1 s)= -3 m",
+      "all_non_title_operations_identical": true,
+      "complete_decoded_resource_graph_identical": true,
+      "preserved_metadata": {
+        "/Author": {
+          "before": "lhawe2",
+          "after": "lhawe2"
+        },
+        "/Creator": {
+          "before": "PScript5.dll Version 5.2",
+          "after": "PScript5.dll Version 5.2"
+        },
+        "/CreationDate": {
+          "before": "D:20040910143854Z",
+          "after": "D:20040910143854Z"
+        },
+        "/Title": {
+          "before": "MATLAB",
+          "after": "MATLAB"
+        }
+      },
+      "original_producer": "Acrobat Distiller 5.0.5 (Windows)",
+      "retained_original_producer": "Acrobat Distiller 5.0.5 (Windows)",
+      "current_producer": "pypdf 6.10.0 (Problemarium title-only maintenance)",
+      "original_moddate": "D:20040910103910-04'00'",
+      "current_moddate": "D:20261105064040Z",
+      "axis_tick": null,
+      "render_dpi": 144,
+      "render_cropbox": true,
+      "render_size": [
+        957,
+        801
+      ],
+      "diff_bbox_half_open": [
+        394,
+        11,
+        811,
+        31
+      ],
+      "changed_pixel_count": 3994,
+      "predeclared_title_strip_y_pixels": [
+        0,
+        48
+      ],
+      "all_pixels_below_strip_identical": true
+    },
+    {
+      "path": "Problems/10-Differential-Equations/003-diff-eq-3/diff3plots.pdf",
+      "before_pin": "b4cb930cf5adc44502db263fc4a874da07f08ec9",
+      "after_pin": "e00afcb05ccf7e99cb60af0c48e9a27cf13543d4",
+      "before_sha256": "5b3da2a70058ffaa933cb76cb71173f07e9af4bdf2d542244de62a96793c9072",
+      "after_sha256": "f0e2cda4827d907ac3f856dedaffc11cbdad86f0f4df5c0809e84d726e1ef4ac",
+      "page_count": 1,
+      "boxes": {
+        "/MediaBox": {
+          "before": [
+            {
+              "number": "0"
+            },
+            {
+              "number": "0"
+            },
+            {
+              "number": "612"
+            },
+            {
+              "number": "792"
+            }
+          ],
+          "after": [
+            {
+              "number": "0"
+            },
+            {
+              "number": "0"
+            },
+            {
+              "number": "612"
+            },
+            {
+              "number": "792"
+            }
+          ]
+        },
+        "/CropBox": {
+          "before": [
+            {
+              "number": "46"
+            },
+            {
+              "number": "196"
+            },
+            {
+              "number": "547.5"
+            },
+            {
+              "number": "601.2"
+            }
+          ],
+          "after": [
+            {
+              "number": "46"
+            },
+            {
+              "number": "196"
+            },
+            {
+              "number": "547.5"
+            },
+            {
+              "number": "601.2"
+            }
+          ]
+        }
+      },
+      "operation_count": 1009,
+      "changed_operation_indices": [
+        347
+      ],
+      "title_before": "+200dy/dt+1000y=0 with dy/dt(0 s)=1 m/s and y(0 s)= 1 m",
+      "title_after": "+200dy/dt+10000y=0 with dy/dt(0 s)=1 m/s and y(0 s)= 1 m",
+      "all_non_title_operations_identical": true,
+      "complete_decoded_resource_graph_identical": true,
+      "preserved_metadata": {
+        "/Author": {
+          "before": "lhawe2",
+          "after": "lhawe2"
+        },
+        "/Creator": {
+          "before": "PScript5.dll Version 5.2",
+          "after": "PScript5.dll Version 5.2"
+        },
+        "/CreationDate": {
+          "before": "D:20040910173731Z",
+          "after": "D:20040910173731Z"
+        },
+        "/Title": {
+          "before": "MATLAB",
+          "after": "MATLAB"
+        }
+      },
+      "original_producer": "Acrobat Distiller 5.0.5 (Windows)",
+      "retained_original_producer": "Acrobat Distiller 5.0.5 (Windows)",
+      "current_producer": "pypdf 6.10.0 (Problemarium title-only maintenance)",
+      "original_moddate": "D:20040910133755-04'00'",
+      "current_moddate": "D:20261105064040Z",
+      "axis_tick": {
+        "index": 222,
+        "before": "-1000",
+        "after": "-1000",
+        "operator": "Tj"
+      },
+      "render_dpi": 144,
+      "render_cropbox": true,
+      "render_size": [
+        1003,
+        811
+      ],
+      "diff_bbox_half_open": [
+        459,
+        12,
+        837,
+        32
+      ],
+      "changed_pixel_count": 3627,
+      "predeclared_title_strip_y_pixels": [
+        0,
+        48
+      ],
+      "all_pixels_below_strip_identical": true
+    }
+  ]
+}

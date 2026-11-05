@@ -1,0 +1,33 @@
+commit e00afcb05ccf7e99cb60af0c48e9a27cf13543d4
+Author:     David Trumper <trumper@mit.edu>
+AuthorDate: Thu Nov 5 00:54:12 2026 -0600
+Commit:     Duncan McGreggor <oubiwann@gmail.com>
+CommitDate: Thu Nov 5 00:54:12 2026 -0600
+
+    Correct approved Problemarium editorial details
+    
+    Apply the six teaching-material corrections Duncan McGreggor approved on
+    2026-11-04 and propagate the three corrected equation titles to the current
+    MATLAB copies and existing plot PDFs. The plots' data and all unrelated source
+    bytes remain preserved.
+    
+    David Trumper is credited as the mathematical and teaching-material author.
+    Duncan McGreggor is the configured committer and approving coordinator. The
+    maintenance edits were executed by an AI assistant under Duncan's explicit
+    authorization; this commit does not represent personal execution or review by
+    David.
+    
+    First-build comparison baseline: b4cb930cf5adc44502db263fc4a874da07f08ec9.
+
+ .../001-structure-higher/structure-higher.tex       |   2 +-
+ .../002-structure-higher/structure-higher.tex       |   2 +-
+ .../002-diff-eq-2/diff-eq-2-solution.tex            |   4 +++-
+ .../002-diff-eq-2/diff-eq-2.tex                     |   4 ++--
+ .../002-diff-eq-2/diff2fig1.pdf                     | Bin 28555 -> 41721 bytes
+ .../002-diff-eq-2/diff2fig2.pdf                     | Bin 23990 -> 29558 bytes
+ .../002-diff-eq-2/diff2sol.m                        |   4 ++--
+ .../003-diff-eq-3/diff3plots.pdf                    | Bin 27331 -> 35859 bytes
+ .../003-diff-eq-3/diff3sol.m                        |   2 +-
+ archive/Auxfiles/diff2sol.m                         |   4 ++--
+ archive/Auxfiles/diff3sol.m                         |   2 +-
+ 11 files changed, 13 insertions(+), 11 deletions(-)

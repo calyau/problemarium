@@ -1,0 +1,128 @@
+{
+  "baseline": "b4cb930cf5adc44502db263fc4a874da07f08ec9",
+  "text_paths": {
+    "Problems/03-Higher-Order-Systems/001-structure-higher/structure-higher.tex": {
+      "baseline_sha256": "d8333161d7f5f425b1bc54586a5f2b6aa8d92ddb5d40e3ee17cfbf38e080a5a7",
+      "expected_sha256": "4e388cfb2286ac7871fb0bb278033d85d6fa42f4fd0aa78b228529120a054fbb",
+      "replacement_counts": {
+        "first-derivative term": 1
+      },
+      "lf_count_before": 32,
+      "lf_count_after": 32,
+      "crlf_count_before": 32,
+      "crlf_count_after": 32,
+      "bytes_before": 1512,
+      "bytes_after": 1508,
+      "working_tree_sha256": "4e388cfb2286ac7871fb0bb278033d85d6fa42f4fd0aa78b228529120a054fbb",
+      "exact_expected_bytes": true
+    },
+    "Problems/03-Higher-Order-Systems/002-structure-higher/structure-higher.tex": {
+      "baseline_sha256": "4ae8923b15e21163b653a4d09035f08bfd3e66dea0f8237043e03ca073e5fe2f",
+      "expected_sha256": "c164d9b19e3707e6d1e95762676badb23c8b5f928bfae604a2b9daf6925a2e53",
+      "replacement_counts": {
+        "first-derivative term": 1
+      },
+      "lf_count_before": 26,
+      "lf_count_after": 26,
+      "crlf_count_before": 26,
+      "crlf_count_after": 26,
+      "bytes_before": 1576,
+      "bytes_after": 1572,
+      "working_tree_sha256": "c164d9b19e3707e6d1e95762676badb23c8b5f928bfae604a2b9daf6925a2e53",
+      "exact_expected_bytes": true
+    },
+    "Problems/10-Differential-Equations/002-diff-eq-2/diff2sol.m": {
+      "baseline_sha256": "5be9cc28301aeeb74d8a8e53e8aebc73316823b481fe8903cccd1effd46f84ed",
+      "expected_sha256": "3f527dfac1c0792238c32274135de55b6213d498233d9a4c6f4a4adf39d629e2",
+      "replacement_counts": {
+        "title strings": 2
+      },
+      "lf_count_before": 34,
+      "lf_count_after": 34,
+      "crlf_count_before": 34,
+      "crlf_count_after": 34,
+      "bytes_before": 971,
+      "bytes_after": 973,
+      "working_tree_sha256": "3f527dfac1c0792238c32274135de55b6213d498233d9a4c6f4a4adf39d629e2",
+      "exact_expected_bytes": true
+    },
+    "Problems/10-Differential-Equations/003-diff-eq-3/diff3sol.m": {
+      "baseline_sha256": "c12fec1869e79f72e156a294baee7c038d18429e1495d2ed8a9e261d63762d1b",
+      "expected_sha256": "a562567cf0ddebae843baf6ba2738c0c8c66e4f2b500587c1efe925258103e20",
+      "replacement_counts": {
+        "title": 1
+      },
+      "lf_count_before": 24,
+      "lf_count_after": 24,
+      "crlf_count_before": 24,
+      "crlf_count_after": 24,
+      "bytes_before": 617,
+      "bytes_after": 618,
+      "working_tree_sha256": "a562567cf0ddebae843baf6ba2738c0c8c66e4f2b500587c1efe925258103e20",
+      "exact_expected_bytes": true
+    },
+    "archive/Auxfiles/diff2sol.m": {
+      "baseline_sha256": "5be9cc28301aeeb74d8a8e53e8aebc73316823b481fe8903cccd1effd46f84ed",
+      "expected_sha256": "3f527dfac1c0792238c32274135de55b6213d498233d9a4c6f4a4adf39d629e2",
+      "replacement_counts": {
+        "title strings": 2
+      },
+      "lf_count_before": 34,
+      "lf_count_after": 34,
+      "crlf_count_before": 34,
+      "crlf_count_after": 34,
+      "bytes_before": 971,
+      "bytes_after": 973,
+      "working_tree_sha256": "3f527dfac1c0792238c32274135de55b6213d498233d9a4c6f4a4adf39d629e2",
+      "exact_expected_bytes": true
+    },
+    "archive/Auxfiles/diff3sol.m": {
+      "baseline_sha256": "c12fec1869e79f72e156a294baee7c038d18429e1495d2ed8a9e261d63762d1b",
+      "expected_sha256": "a562567cf0ddebae843baf6ba2738c0c8c66e4f2b500587c1efe925258103e20",
+      "replacement_counts": {
+        "title": 1
+      },
+      "lf_count_before": 24,
+      "lf_count_after": 24,
+      "crlf_count_before": 24,
+      "crlf_count_after": 24,
+      "bytes_before": 617,
+      "bytes_after": 618,
+      "working_tree_sha256": "a562567cf0ddebae843baf6ba2738c0c8c66e4f2b500587c1efe925258103e20",
+      "exact_expected_bytes": true
+    },
+    "Problems/10-Differential-Equations/002-diff-eq-2/diff-eq-2.tex": {
+      "baseline_sha256": "0cb197809fc464ad7adc9379c205987f86385cdae668c270dfc173d4b094d67a",
+      "expected_sha256": "00986cc396cea6e511294f73a1f5096c10d3fa393bcc56e296bb55a3241896ce",
+      "replacement_counts": {
+        "envelope part label": 1,
+        "mechanical part label": 1
+      },
+      "lf_count_before": 16,
+      "lf_count_after": 16,
+      "crlf_count_before": 16,
+      "crlf_count_after": 16,
+      "bytes_before": 1096,
+      "bytes_after": 1096,
+      "working_tree_sha256": "00986cc396cea6e511294f73a1f5096c10d3fa393bcc56e296bb55a3241896ce",
+      "exact_expected_bytes": true
+    },
+    "Problems/10-Differential-Equations/002-diff-eq-2/diff-eq-2-solution.tex": {
+      "baseline_sha256": "94d41274ad30deaeeebfdc66ccb1431dcc05403e165fea168d8e4b0de8b1158a",
+      "expected_sha256": "fd669f3875fc3416cd0b9d5c54c019035a5ab684a979d7a19baeeea9b0e6869a",
+      "replacement_counts": {
+        "time annotation": 1,
+        "explicit unavailable part (d)": 1
+      },
+      "lf_count_before": 42,
+      "lf_count_after": 44,
+      "crlf_count_before": 42,
+      "crlf_count_after": 44,
+      "bytes_before": 2157,
+      "bytes_after": 2227,
+      "working_tree_sha256": "fd669f3875fc3416cd0b9d5c54c019035a5ab684a979d7a19baeeea9b0e6869a",
+      "exact_expected_bytes": true
+    }
+  },
+  "canonical_aux_byte_identity": true
+}

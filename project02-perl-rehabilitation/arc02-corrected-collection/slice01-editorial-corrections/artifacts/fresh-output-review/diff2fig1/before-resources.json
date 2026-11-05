@@ -1,0 +1,388 @@
+{
+  "/ColorSpace": {
+    "/Cs6": [
+      {
+        "text": "/ICCBased"
+      },
+      {
+        "stream_dictionary": {
+          "/Alternate": {
+            "text": "/DeviceRGB"
+          },
+          "/N": {
+            "number": "3"
+          }
+        },
+        "decoded_bytes_sha256": "2b3aa1645779a9e634744faf9b01e9102b0c9b88fd6deced7934df86b949af7e",
+        "decoded_bytes_length": 3144
+      }
+    ]
+  },
+  "/ExtGState": {
+    "/GS1": {
+      "/SA": {
+        "boolean": false
+      },
+      "/SM": {
+        "number": "0.02"
+      },
+      "/TR2": {
+        "text": "/Default"
+      },
+      "/Type": {
+        "text": "/ExtGState"
+      }
+    }
+  },
+  "/Font": {
+    "/TT2": {
+      "/BaseFont": {
+        "text": "/HEJAPI+Arial"
+      },
+      "/Encoding": {
+        "text": "/WinAnsiEncoding"
+      },
+      "/FirstChar": {
+        "number": "32"
+      },
+      "/FontDescriptor": {
+        "/Ascent": {
+          "number": "905"
+        },
+        "/CapHeight": {
+          "number": "0"
+        },
+        "/Descent": {
+          "number": "-211"
+        },
+        "/Flags": {
+          "number": "32"
+        },
+        "/FontBBox": [
+          {
+            "number": "-665"
+          },
+          {
+            "number": "-325"
+          },
+          {
+            "number": "2028"
+          },
+          {
+            "number": "1006"
+          }
+        ],
+        "/FontFile2": {
+          "stream_dictionary": {
+            "/Length1": {
+              "number": "2.868E+4"
+            }
+          },
+          "decoded_bytes_sha256": "cc77711fe53ac766e912c215f98f48bdf78ac6d2c84ae17ec7b6a9085752e8e0",
+          "decoded_bytes_length": 28680
+        },
+        "/FontName": {
+          "text": "/HEJAPI+Arial"
+        },
+        "/ItalicAngle": {
+          "number": "0"
+        },
+        "/StemV": {
+          "number": "0"
+        },
+        "/Type": {
+          "text": "/FontDescriptor"
+        }
+      },
+      "/LastChar": {
+        "number": "121"
+      },
+      "/Subtype": {
+        "text": "/TrueType"
+      },
+      "/Type": {
+        "text": "/Font"
+      },
+      "/Widths": [
+        {
+          "number": "278"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "333"
+        },
+        {
+          "number": "333"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "584"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "333"
+        },
+        {
+          "number": "278"
+        },
+        {
+          "number": "278"
+        },
+        {
+          "number": "556"
+        },
+        {
+          "number": "556"
+        },
+        {
+          "number": "556"
+        },
+        {
+          "number": "556"
+        },
+        {
+          "number": "556"
+        },
+        {
+          "number": "556"
+        },
+        {
+          "number": "556"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "584"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "556"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "556"
+        },
+        {
+          "number": "556"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "556"
+        },
+        {
+          "number": "222"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "833"
+        },
+        {
+          "number": "556"
+        },
+        {
+          "number": "556"
+        },
+        {
+          "number": "556"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "5E+2"
+        },
+        {
+          "number": "278"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "722"
+        },
+        {
+          "number": "0"
+        },
+        {
+          "number": "5E+2"
+        }
+      ]
+    }
+  },
+  "/ProcSet": [
+    {
+      "text": "/PDF"
+    },
+    {
+      "text": "/Text"
+    }
+  ]
+}

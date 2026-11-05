@@ -1,0 +1,22 @@
+{
+  "reviewer": "/root/project02_arc01_review",
+  "timestamp_utc": "2026-11-05T07:15:24.884761+00:00",
+  "content_pin": "e00afcb05ccf7e99cb60af0c48e9a27cf13543d4",
+  "parent_pin": "b4cb930cf5adc44502db263fc4a874da07f08ec9",
+  "phase1": "PASS actual E1-03 plot assets",
+  "phase2": "pending explicit root handoff with corrected canonical doc pin and final companion hashes",
+  "source_or_ledger_mutation": false,
+  "content_paths": [
+    "Problems/03-Higher-Order-Systems/001-structure-higher/structure-higher.tex",
+    "Problems/03-Higher-Order-Systems/002-structure-higher/structure-higher.tex",
+    "Problems/10-Differential-Equations/002-diff-eq-2/diff-eq-2-solution.tex",
+    "Problems/10-Differential-Equations/002-diff-eq-2/diff-eq-2.tex",
+    "Problems/10-Differential-Equations/002-diff-eq-2/diff2fig1.pdf",
+    "Problems/10-Differential-Equations/002-diff-eq-2/diff2fig2.pdf",
+    "Problems/10-Differential-Equations/002-diff-eq-2/diff2sol.m",
+    "Problems/10-Differential-Equations/003-diff-eq-3/diff3plots.pdf",
+    "Problems/10-Differential-Equations/003-diff-eq-3/diff3sol.m",
+    "archive/Auxfiles/diff2sol.m",
+    "archive/Auxfiles/diff3sol.m"
+  ]
+}

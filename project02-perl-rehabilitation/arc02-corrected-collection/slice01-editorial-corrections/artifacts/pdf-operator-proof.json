@@ -1,0 +1,120 @@
+{
+  "baseline": "b4cb930cf5adc44502db263fc4a874da07f08ec9",
+  "pypdf_version": "6.10.0",
+  "outputs": [
+    {
+      "path": "Problems/10-Differential-Equations/002-diff-eq-2/diff2fig1.pdf",
+      "artifact_path": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/pdf-title-edits/diff2fig1.pdf",
+      "original_sha256": "ea1199223dbe31b58a1e1f501b90ef6d06c928f834896bf3aaf48c1f35ee5f93",
+      "output_sha256": "a706facdf6af7268abea08fba8db225b2a60fe8c80e3abcbfc4877a477e6c347",
+      "operation_count": 1352,
+      "target_index": 1344,
+      "changed_operation_indices": [
+        1344
+      ],
+      "old_title_hits_after": [],
+      "new_title_hits_after": [
+        1344
+      ],
+      "media_box": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "crop_box": [
+        58.0,
+        198.0,
+        545.0,
+        599.75999
+      ],
+      "decoded_resources_equal": true,
+      "retained_metadata": {
+        "/Author": "lhawe2",
+        "/Creator": "PScript5.dll Version 5.2",
+        "/CreationDate": "D:20040910143632Z",
+        "/Title": "MATLAB"
+      },
+      "original_producer_retained_as": "Acrobat Distiller 5.0.5 (Windows)",
+      "updated_moddate": "D:20261105064040Z",
+      "output_producer": "pypdf 6.10.0 (Problemarium title-only maintenance)",
+      "diff3_axis_control": null
+    },
+    {
+      "path": "Problems/10-Differential-Equations/002-diff-eq-2/diff2fig2.pdf",
+      "artifact_path": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/pdf-title-edits/diff2fig2.pdf",
+      "original_sha256": "4aeef5a94d24d35c67f8c2dcf4ed2fd898710f97df0dea412d0ca776e96ab2b3",
+      "output_sha256": "a2490d7641b8625aecd3155997f5520769ac7c107110f94315eafe61d8fbef37",
+      "operation_count": 598,
+      "target_index": 590,
+      "changed_operation_indices": [
+        590
+      ],
+      "old_title_hits_after": [],
+      "new_title_hits_after": [
+        590
+      ],
+      "media_box": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "crop_box": [
+        66.0,
+        200.0,
+        544.5,
+        600.48
+      ],
+      "decoded_resources_equal": true,
+      "retained_metadata": {
+        "/Author": "lhawe2",
+        "/Creator": "PScript5.dll Version 5.2",
+        "/CreationDate": "D:20040910143854Z",
+        "/Title": "MATLAB"
+      },
+      "original_producer_retained_as": "Acrobat Distiller 5.0.5 (Windows)",
+      "updated_moddate": "D:20261105064040Z",
+      "output_producer": "pypdf 6.10.0 (Problemarium title-only maintenance)",
+      "diff3_axis_control": null
+    },
+    {
+      "path": "Problems/10-Differential-Equations/003-diff-eq-3/diff3plots.pdf",
+      "artifact_path": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/pdf-title-edits/diff3plots.pdf",
+      "original_sha256": "5b3da2a70058ffaa933cb76cb71173f07e9af4bdf2d542244de62a96793c9072",
+      "output_sha256": "f0e2cda4827d907ac3f856dedaffc11cbdad86f0f4df5c0809e84d726e1ef4ac",
+      "operation_count": 1009,
+      "target_index": 347,
+      "changed_operation_indices": [
+        347
+      ],
+      "old_title_hits_after": [],
+      "new_title_hits_after": [
+        347
+      ],
+      "media_box": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "crop_box": [
+        46.0,
+        196.0,
+        547.5,
+        601.2
+      ],
+      "decoded_resources_equal": true,
+      "retained_metadata": {
+        "/Author": "lhawe2",
+        "/Creator": "PScript5.dll Version 5.2",
+        "/CreationDate": "D:20040910173731Z",
+        "/Title": "MATLAB"
+      },
+      "original_producer_retained_as": "Acrobat Distiller 5.0.5 (Windows)",
+      "updated_moddate": "D:20261105064040Z",
+      "output_producer": "pypdf 6.10.0 (Problemarium title-only maintenance)",
+      "diff3_axis_control": "-1000"
+    }
+  ]
+}
