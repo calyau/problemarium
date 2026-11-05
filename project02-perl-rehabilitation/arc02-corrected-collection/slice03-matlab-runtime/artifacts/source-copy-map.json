@@ -1,0 +1,140 @@
+{
+  "pin": "80234b7dbfdb6dcdbe3cd7c6253ac44da43090ab",
+  "rows": [
+    {
+      "path": "Old and Unused Files/Problem-Set-6/xoldprobs/022-spring-mass-system/springmasssol.m",
+      "sha256": "c37312a97d4bda2c22c12c16064926d3cb8776a01b897de3158c8dbf935e97a8",
+      "crlf": 18,
+      "bare_cr": 0,
+      "bare_lf": 0
+    },
+    {
+      "path": "Old and Unused Files/Problem-Set-6/xoldprobs/033-Transfer-Function/tfsol.m",
+      "sha256": "f02847e8b4d1ec5143ab607c3f73f6569f0fe3b5cf383dd299e6073c42596211",
+      "crlf": 8,
+      "bare_cr": 0,
+      "bare_lf": 0
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/005-Blocked-Springs/blockedspringssol.m",
+      "sha256": "2f8fa6f0c8a2085512e59ccc7e4174aa8b000582d153b4d97cc1e1f262be2ba4",
+      "crlf": 23,
+      "bare_cr": 0,
+      "bare_lf": 0
+    },
+    {
+      "path": "Problems/04-Mechanical-Systems/011-Crashworthiness/crashworthinesssol.m",
+      "sha256": "62736361c4f5ae25faf52a2d4ea72643b287b402d04bd92897b574be110efbd7",
+      "crlf": 34,
+      "bare_cr": 0,
+      "bare_lf": 0
+    },
+    {
+      "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/010-spring-mass-system/springmasssol.m",
+      "sha256": "c37312a97d4bda2c22c12c16064926d3cb8776a01b897de3158c8dbf935e97a8",
+      "crlf": 18,
+      "bare_cr": 0,
+      "bare_lf": 0
+    },
+    {
+      "path": "Problems/12-Signals,-Transforms,-and-Transfer-Functions/011-Transfer-Function/tfsol.m",
+      "sha256": "f02847e8b4d1ec5143ab607c3f73f6569f0fe3b5cf383dd299e6073c42596211",
+      "crlf": 8,
+      "bare_cr": 0,
+      "bare_lf": 0
+    },
+    {
+      "path": "Problems/13-Controls/001-Rooftop-Antenna/xp4.m",
+      "sha256": "0eaca96859ae60d494f7c85ca47476de470573bed8e794abcfdb2177e22de2b5",
+      "crlf": 38,
+      "bare_cr": 0,
+      "bare_lf": 0
+    },
+    {
+      "path": "Problems/16-Case-Studies/002-CD-Player-2/velfdbksol.m",
+      "sha256": "994ff9fd7f5ba8f0640f8225c5d0011f09a310c15d45fdb87ededa6ba15268a8",
+      "crlf": 49,
+      "bare_cr": 0,
+      "bare_lf": 0
+    },
+    {
+      "path": "Problems/16-Case-Studies/006-Pinewood-Derby-3/car.m",
+      "sha256": "409c60fb5841c15442758c9dd91da31b89e997a3c7ece9ea3e9e8e73e3a29fdd",
+      "crlf": 3,
+      "bare_cr": 0,
+      "bare_lf": 33
+    },
+    {
+      "path": "Problems/16-Case-Studies/006-Pinewood-Derby-3/carsol.m",
+      "sha256": "fbe87102ca2cbcf21e02df86a70c0eedcae9fb1498e6a50d0385506116b6d9df",
+      "crlf": 2,
+      "bare_cr": 0,
+      "bare_lf": 36
+    },
+    {
+      "path": "Problems/16-Case-Studies/011-Engine-Block-Vibration-3/EqEngStartsol.m",
+      "sha256": "56dcf8d1a146b4646d52625831bdcedd9d944e78057b3379f7ca309687652d60",
+      "crlf": 9,
+      "bare_cr": 0,
+      "bare_lf": 0
+    },
+    {
+      "path": "Problems/16-Case-Studies/011-Engine-Block-Vibration-3/engstartsol.m",
+      "sha256": "90789516cf7d0b5a491f9409084b713620d0fe5106d56fc1c036745532167665",
+      "crlf": 42,
+      "bare_cr": 0,
+      "bare_lf": 0
+    },
+    {
+      "path": "archive/Auxfiles/EqEngStartsol.m",
+      "sha256": "56dcf8d1a146b4646d52625831bdcedd9d944e78057b3379f7ca309687652d60",
+      "crlf": 9,
+      "bare_cr": 0,
+      "bare_lf": 0
+    },
+    {
+      "path": "archive/Auxfiles/blockedspringssol.m",
+      "sha256": "2f8fa6f0c8a2085512e59ccc7e4174aa8b000582d153b4d97cc1e1f262be2ba4",
+      "crlf": 23,
+      "bare_cr": 0,
+      "bare_lf": 0
+    },
+    {
+      "path": "archive/Auxfiles/car.m",
+      "sha256": "409c60fb5841c15442758c9dd91da31b89e997a3c7ece9ea3e9e8e73e3a29fdd",
+      "crlf": 3,
+      "bare_cr": 0,
+      "bare_lf": 33
+    },
+    {
+      "path": "archive/Auxfiles/carsol.m",
+      "sha256": "fbe87102ca2cbcf21e02df86a70c0eedcae9fb1498e6a50d0385506116b6d9df",
+      "crlf": 2,
+      "bare_cr": 0,
+      "bare_lf": 36
+    },
+    {
+      "path": "archive/Auxfiles/crashworthinesssol.m",
+      "sha256": "62736361c4f5ae25faf52a2d4ea72643b287b402d04bd92897b574be110efbd7",
+      "crlf": 34,
+      "bare_cr": 0,
+      "bare_lf": 0
+    },
+    {
+      "path": "archive/Auxfiles/engstartsol.m",
+      "sha256": "90789516cf7d0b5a491f9409084b713620d0fe5106d56fc1c036745532167665",
+      "crlf": 42,
+      "bare_cr": 0,
+      "bare_lf": 0
+    },
+    {
+      "path": "archive/Auxfiles/velfdbksol.m",
+      "sha256": "994ff9fd7f5ba8f0640f8225c5d0011f09a310c15d45fdb87ededa6ba15268a8",
+      "crlf": 49,
+      "bare_cr": 0,
+      "bare_lf": 0
+    }
+  ],
+  "previous_readiness_pin": "0bce0b8e8f104b9e74456ae835530464b9e84959",
+  "purpose": "Exact current intake/copy/newline map, author readiness not independent release acceptance"
+}
