@@ -1,5 +1,13 @@
 # Building the Problemarium books
 
+## Supported platforms
+
+The maintained book builders support macOS and Linux. `Archive.bat` and
+`Autorunperl.bat` have been retired from this branch; their exact original
+bytes remain recoverable from the published `1.0.0` snapshot. Historical
+manuals may describe that earlier Windows environment; those descriptions
+are not current build instructions.
+
 ## Prerequisites
 
 Use Perl 5.44.0 and `pdflatex` from a TeX Live installation. The maintained

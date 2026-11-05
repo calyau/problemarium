@@ -4,12 +4,12 @@ A curated collection of engineering mathematics problems, with tools to
 preserve, organise, and share them.
 
 This repository starts with David Trumper's surviving MIT problem archive.
-The original directory structure and file contents have been retained.
-Version **1.0.0** preserves this legacy archive as a foundation for future work.
-The maintained root generators have since been rehabilitated to rebuild the
-main and staged books safely; historical generator variants remain preserved
-as archive material and are not supported build commands. A downloadable binary
-CLI for maintaining and exploring the collection remains a separate future goal.
+The published **1.0.0** snapshot preserves that archive's original directory
+structure and file contents as a foundation for future work. This maintained
+branch includes reviewed repairs to the root generators and selected book
+content; historical generator variants remain preserved as archive material
+and are not supported build commands. A downloadable binary CLI for maintaining
+and exploring the collection remains a separate future goal.
 
 ## Copyright and credits
 
@@ -29,7 +29,8 @@ The historical archive also credits:
   and contributions to MATLAB teaching material.
 - **Justin Verdirame**, for MATLAB solution material.
 - **David Cuff**, for contributions to the historical archive workflow; the
-  preserved Windows launchers refer to his working environment.
+  Windows launchers preserved in the published `1.0.0` snapshot refer to his
+  working environment.
 - **Rainer Hillebrand**, for the replacement utilities included in the archive.
   Their original notices and usage terms are preserved in the source files.
 
@@ -54,8 +55,10 @@ snapshot from file modification times; it is not recovered original history.
 ## Rebuilding the books
 
 The maintained entrypoints are `Archive.pl` for `Problems/` and `ArchiveNew.pl`
-for the staged `ProblemsNew/` collection. Use Perl 5.44.0 and a TeX installation
-with `pdflatex` available on `PATH`:
+for the staged `ProblemsNew/` collection. The supported build targets are macOS
+and Linux; the Windows launchers from the published 1.0.0 snapshot are retired
+from this branch. Use Perl 5.44.0 and a TeX installation with `pdflatex` available
+on `PATH`:
 
 ```sh
 perl Archive.pl --output /path/to/new-main-build

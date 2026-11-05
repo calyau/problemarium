@@ -87,3 +87,13 @@ manifest. Dropbox's Finder icon file had a newer modification timestamp,
 `1793753840299847110` ns instead of `1793246676134618398` ns, with identical bytes.
 Every other source modification timestamp matched. The source was not changed
 by the release preparation.
+
+## Windows launcher retirement (2026-11-05)
+
+`Archive.bat` and `Autorunperl.bat` were removed from the maintained branch
+when the supported build workflow was limited to macOS and Linux. Their
+exact original bytes remain in the published `1.0.0` snapshot. The neutral
+import identities and historical path associations listed above describe
+that imported snapshot; they do not make the launchers current build tools
+or establish additional file authorship. David Cuff's confirmed historical
+workflow contribution remains credited in the README.
