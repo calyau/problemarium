@@ -1,6 +1,6 @@
-# Arc2 closing report — proposed for fresh composition acceptance
+# Arc2 closing report — independently accepted
 
-Candidate `692659383ed977a87129d379873342c839b4c1fe`; production builders/books were accepted at54596d1and the46saved paths are exact copies. Owning CDC has accepted PhaseA and independently bound PhaseB byte/mode/source scope. Fresh final verdict and canonical ledger closure are the remaining arc-level actions; this report does not prefill them.
+Candidate `692659383ed977a87129d379873342c839b4c1fe`; production builders/books were accepted at54596d1and the46saved paths are exact copies. Owning CDC accepted Phase A and the exact Phase B byte/mode/source scope. The separately approved fresh CDC sealed all six arc criteria PASS; owning ledger closure records that actual verdict. The exact proposed record reviewed before closure remains in planningda9ef3f.
 
 The accepted children are editorial(7rows, e00content/0bcedocs and final five-page editable report), maintenance(8rows,80234b7), MATLAB(8rows,6ea8929), and corrected books(10rows proposed at692). Full source and actual consumer evidence is linked from each owning CDC record. The book root/fresh records bind final683/6page PDFs, all213+1problems, written states134/16/63 +stagedplaceholder,428stable/420uniquealias labels,371source references,446figure rows and40nested downloads. Mac/Linux real public builds and234assertions passed with complete source preservation; final expanded source has140ordinaryM/54contents/154parserinputs and only the declared damaged autosave negative.
 

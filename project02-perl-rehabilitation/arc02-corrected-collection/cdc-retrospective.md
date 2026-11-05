@@ -1,6 +1,6 @@
 # Arc2 retrospective
 
-Prepared for the final6926593composition walk; final status comes from the separate fresh CDC record and owning ledger closure.
+Closed at6926593 after the separate fresh six-row Arc2 PASS and owning ledger closure; the retrospective remains distinct from implementation acceptance.
 
 The four children addressed different authority boundaries. The editorial work required exact Duncan authorization, David's teaching attribution, byte-scoped changes and a report faithful to actual committed plots; script titles alone would have left published figure titles wrong. Maintenance needed native filesystem/path semantics and realistic backpressure, not only toy imports: the normal/optimized1800blob Linux probe exposed a pipe deadlock missed on Mac. MATLAB needed actual model/driver distinction and independently derived references, with the default engine's5.35%peak-scaled velocity limitation retained instead of silently changing solvers. Book integration needed materialized labels, explicit written states, physical PDF-parent bundles and actual renderer/viewer consumers.
 

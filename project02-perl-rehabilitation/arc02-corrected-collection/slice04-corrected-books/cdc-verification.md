@@ -1,6 +1,6 @@
 # Owning CDC verification — corrected books
 
-**Phase A accepted at `54596d103cfd380f2ce935ea4d71162b567d2ef6`; saved-product Phase B and final slice/Arc2 closure remain pending.** Reviewer: owning CDC `/root/project02_cdc`, approved SolHigh. CC is the separate approved LunaHigh contributor. Root performed the attributed actual visual/viewer QA; the separate approved fresh SolHigh context reproduced final code/output behavior. No private author prototype is acceptance evidence.
+**Accepted at `692659383ed977a87129d379873342c839b4c1fe`; production/root-reviewed outputs were built at `54596d103cfd380f2ce935ea4d71162b567d2ef6`.** Reviewer: owning CDC `/root/project02_cdc`, approved SolHigh. CC is the separate approved LunaHigh contributor. Root performed the attributed actual visual/viewer QA; the separate approved fresh SolHigh context reproduced final code/output behavior. No private author prototype is acceptance evidence.
 
 ## Actual source and independent execution
 
@@ -27,3 +27,7 @@ Final accepted active PDFsha: main3a5d5f0c26dc338baeee4cd8933169a358c907abe0f0c4
 ## Gate disposition
 
 B4-01..05,07..09 PhaseA capabilities are supported by the above actual evidence; no ledger row is silently closed ahead of the intended saved products. PhaseB must copy exactly the six saved files and40nested exports, preserve modes/credits/history, actually parse140ordinary/54unique/154inputs with sole declared damagedASV negative, then obtain fresh exact-copy/finalArc2 review and owning close/retrospective. B4-06/B4-10 and parent final-composition rows remain pending. Root's final download package is later bound to the accepted final source pin. P2-05/PUB remain explicitly deferred by Duncan, P2-12open/held, Windows retirement remains Arc3. No release/tag/push/merge/publication or David personal approval is inferred.
+
+## Final owning acceptance
+
+Read the complete sealed fresh final B4/Arc2 verdict and corrected full CC closing proposal. Actual doer and independently authored fresh parse-only projections both derive140ordinary/54contents/154inputs with153successes and sole declared damagedASV negative; six legacyUTF8warnings are disclosed. Own all46Git/worktree byte/mode checks and13cumulative source checks pass at692, and fresh independently reproduces those with all2260source entries unchanged. All ten rows are accepted; no source/model/PDF regeneration was hidden behind copy-only movement. The exact reviewed pre-close records are recoverable at planningda9ef3f. Final report-count clarification separates365selected files from two boilerplate inputs. Slice retrospective and higher-scale six-row Arc2 PASS are read; canonical ledger closure now follows this evidence. P2-12remains open/held, P2-05/PUBdeferred, final Windows/Operator gates separate.

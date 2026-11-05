@@ -1,6 +1,6 @@
 # Corrected-book retrospective
 
-Prepared at the actual6926593exact-copy boundary; final acceptance follows the attributed ledger walk. The implementation, saved bytes and independent expanded census have executed evidence. This retrospective does not replace those gates.
+Closed with actual acceptance at6926593 after the separate fresh ten-row and six-row arc verdict. The implementation, exact saved bytes and both actual expanded censuses have executed evidence; this retrospective does not replace those gates.
 
 The useful quality floor came from checking actual consumers. A resolver table was not equivalent to an emitted legacy label: paired public builds caught lost raw aliases. A diagnostic stream was not a requirement for a nonempty figure population: the same accepted text-only fixture caught the geometry publisher regression. Deliberately different equation numbers made the scoped-reference fixture discriminating; real PDF text then proved1/2/3 forwarding rather than three indistinguishable1values. Actual caption/depth/rotation measurements, full current-corpus accounting, all-page root inspection and real40download clicks supplied distinct evidence rather than redundant success labels.
 

@@ -1,6 +1,6 @@
 # Slice4 — Corrected books and self-contained downloads
 
-status: active
+status: closed
 plan-version: 1.0
 source-baseline: 6ea89292546a5dc8bf4137fcce57c6aba9a8ec47
 current-assignment: cc-prompt-phase-b.md
@@ -23,3 +23,5 @@ Root owns the final actual configured PDF.js click/download probe, complete cont
 - 2026-11-05 — corrective iteration03: whole-source witness proves all17placeholder files are empty/comment-only, contradicting boilerplate claim that they contain a statement. Correct only the rendering message and its actual rendered assertion; preserve old frozen output, regenerate actual Mac books, fresh reviewer owns final Linux verification.
 
 - 2026-11-05 — owning and fresh actual PhaseA/root QA accepted54596d1. Issue PhaseB exact46saved-product copies and actual expanded parser proof; no final ledger/Arc2 closure prefilled.
+
+- 2026-11-05 — all ten rows independently accepted at6926593; final records sealed in planningda9ef3f before ledger closure.

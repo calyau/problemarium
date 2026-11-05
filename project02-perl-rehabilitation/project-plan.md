@@ -3,7 +3,7 @@
 project: project02-perl-rehabilitation
 status: active
 created: 2026-11-04
-plan-version: 1.11
+plan-version: 1.12
 owner: Duncan McGreggor
 content-owner: David Trumper
 source-baseline: 24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0
@@ -414,3 +414,5 @@ CDC read the complete statement, solution and actual script and confirmed the mi
 - 2026-11-05 — Plan1.10: Arc2slice02 all8rows independently accepted at80234b7 (prior3bb retained); safe literal tools/byte-exact optimization-safe streaming throwaway importer and source-facing owner records delivered. Exact11path scope/main/tag/manifest/credits preserved; P2-05/PUBremain deferred, P2-12held. MATLABruntime selected next; corrected books/Windows/finalcomposition remain open.
 
 - 2026-11-05 — Plan1.11: Arc2slice03 all eight rows independently accepted at6ea8929 after exact19teaching/21path source proof and actual fresh bounded Octave runtime/model/plot review. Default-engine peak-scaled velocity error about5.35% stays explicit; no nativeMATLAB certification or physics/tolerance change. Corrected books selected next; P2-05/PUBdeferred and P2-12held remain unchanged.
+
+- 2026-11-05 — Plan1.12: all ten corrected-book and six Arc2 criteria independently accepted6926593, with exact46saved products,683/6books,234assertions/full strictLinux, root689page/40download QA and actual140M/54contents/154parser census. Project ledger30done/6open/2explicitdeferrals. Select five-path Arc3 Windows retirement; retain accepted second PDFs by exact unchanged runtime/product identity. P2-12remains open/held; no model, content or publication authority inferred.

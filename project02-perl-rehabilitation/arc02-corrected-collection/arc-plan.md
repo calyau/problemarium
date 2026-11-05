@@ -1,6 +1,6 @@
 # Arc2 — Corrected collection
 
-status: active
+status: closed
 plan-version: 1.2
 source-baseline: b4cb930cf5adc44502db263fc4a874da07f08ec9
 
@@ -34,3 +34,5 @@ Arc exit walks every non-Windows original finding and new P2-08..11 row, explici
 - 2026-11-05 — 1.1: maintenance child all8rows independently accepted at80234b7. Open exact MATLAB19M+test/doc scope, including2named historical duplicates required by100path parsing/current Octave representative checks; preserve unsupported classification. Separate private pilot from fresh actual numerical-output acceptance. No parent scope/role/user gate change.
 
 - 2026-11-05 — 1.2: MATLAB child all8rows independently closed at6ea8929. Open59path corrected-book scope with explicit stableID/AMSmath/global-local reference policy, written states, PDF-parent bundle layout, source-relative metadata, rendering-only fit and staged actual rootQA/derivedproduct publication. P2-12 remains held; no implicit content disposition or Windows cleanup.
+
+- 2026-11-05 — all six arc criteria independently accepted at6926593, four children7+8+8+10rows done. Actual corrected683/6books, saved46copy and154parser census accepted; Arc3selected next with owner dispositions unchanged.
