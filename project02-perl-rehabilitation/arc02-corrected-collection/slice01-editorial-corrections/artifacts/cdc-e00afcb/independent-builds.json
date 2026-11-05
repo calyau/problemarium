@@ -1,0 +1,49 @@
+{
+  "reviewer": "/root/project02_cdc",
+  "source_commit": "e00afcb05ccf7e99cb60af0c48e9a27cf13543d4",
+  "fresh_source": "/private/tmp/problemarium editorial cdc esiu4xd0/source with spaces",
+  "source_snapshot_unchanged": true,
+  "files": 1865,
+  "directories": 309,
+  "source_snapshot_sha256": "5fb662e9b18850bf5f3d4be678a1948262ebb5332873f8965bb8792c0dc736ab",
+  "builds": [
+    {
+      "label": "main",
+      "command": [
+        "/opt/homebrew/bin/perl",
+        "/private/tmp/problemarium editorial cdc esiu4xd0/source with spaces/Archive.pl",
+        "--output",
+        "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/cdc-e00afcb/main",
+        "--pdflatex",
+        "/Library/TeX/texbin/pdflatex"
+      ],
+      "exit": 0,
+      "topics": 20,
+      "problems": 213,
+      "solutions": 150,
+      "attachments": 40,
+      "pdf": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/cdc-e00afcb/main/archive/Archive.pdf",
+      "sha256": "b9a29fd9c7358a562dd6cfbee7d97c22306ec7f65c7e03be7966128c68e270ca"
+    },
+    {
+      "label": "staged",
+      "command": [
+        "/opt/homebrew/bin/perl",
+        "/private/tmp/problemarium editorial cdc esiu4xd0/source with spaces/ArchiveNew.pl",
+        "--output",
+        "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/cdc-e00afcb/staged",
+        "--pdflatex",
+        "/Library/TeX/texbin/pdflatex"
+      ],
+      "exit": 0,
+      "topics": 1,
+      "problems": 1,
+      "solutions": 1,
+      "attachments": 0,
+      "pdf": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice01-editorial-corrections/artifacts/cdc-e00afcb/staged/archivenew/ArchiveNew.pdf",
+      "sha256": "ae494f73967ea2f29e64ee3b93fd9cc9e7926e756835e12e9960e81b23139ccd"
+    }
+  ],
+  "texmf_casefold_search": "0",
+  "report_documentation_only_descendants": "f87d5e2 and later doc-only correction retain exact code/content inputs"
+}
