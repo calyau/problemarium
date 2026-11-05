@@ -15,6 +15,8 @@ Keep the single combined P+S `_reference_model`, stable heading identities, numb
 
 A source-grounded implementation is to extend unique alias declaration with a per-stable-ID heading-alias registration and a global raw-reference-key registration, then have the existing stable heading writer emit that optional alias under the same explicit bypass as the stable label. A `csname` table keyed by the full stable ID can expand the collection/topic/problem components at lookup; do not hash unexpanded context macro tokens and expect them to equal the literal ID declaration. The raw global-key registry must also recognize eligible aliases so ordinary ref/pageref/nameref forwarding bypasses local scoping. Preserve the existing complete literal key arguments and significant spaces. All current source title strings were independently checked: none contains TeX special characters requiring a new title-escaping policy. No corpus title or mathematical source edit is needed.
 
+The already committed `9940ad8` per-record optional heading-alias argument is an acceptable equivalent strategy; owning CDC read its complete five-path delta. Keep that equivalent repair rather than replacing it merely to follow the illustrative table route. Its actual full-output alias counts and destinations still require proof.
+
 For zero figures, allow a well-formed geometry stream with no PMFIG records and publish the normal TSV header with zero data rows. Keep malformed PMFIG-record failures and all nonzero geometry bounds/reporting. The figureless output must still publish normally; do not disable rendering, invent a dummy figure, skip geometry entirely, or suppress real reference failures.
 
 ## Required proof and return
