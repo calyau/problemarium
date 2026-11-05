@@ -1,0 +1,163 @@
+{
+  "input": "/private/tmp/problemarium-slice04-phasea-staged-54596d1/archivenew/ArchiveNew.pdf",
+  "sha256": "8ceae940854d75f45f90a8921d6287cf57ab15d7477bb6c998c47c467f0f66a7",
+  "page_count": 6,
+  "dpi": 60,
+  "cropbox": true,
+  "metadata": {
+    "/Producer": "pdfTeX-1.40.21",
+    "/Author": "",
+    "/Title": "",
+    "/Subject": "",
+    "/Creator": "LaTeX with hyperref",
+    "/Keywords": "",
+    "/CreationDate": "D:20261105072858-06'00'",
+    "/ModDate": "D:20261105072858-06'00'",
+    "/Trapped": "/False",
+    "/PTEX.Fullbanner": "This is pdfTeX, Version 3.14159265-2.6-1.40.21 (TeX Live 2020) kpathsea version 6.3.2"
+  },
+  "page_geometry": [
+    {
+      "page": 1,
+      "media": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "crop": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ]
+    },
+    {
+      "page": 2,
+      "media": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "crop": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ]
+    },
+    {
+      "page": 3,
+      "media": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "crop": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ]
+    },
+    {
+      "page": 4,
+      "media": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "crop": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ]
+    },
+    {
+      "page": 5,
+      "media": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "crop": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ]
+    },
+    {
+      "page": 6,
+      "media": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "crop": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ]
+    }
+  ],
+  "rendered_pages": [
+    {
+      "page": 1,
+      "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/staged-layout-01/pages/page-1.png",
+      "sha256": "a5b32c3750fb8c7ba2ce8fbed638ab6eb1acf40eafcdf7964f5bf7e3253482db"
+    },
+    {
+      "page": 2,
+      "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/staged-layout-01/pages/page-2.png",
+      "sha256": "0b64e9332dd24238de38af3edcf8329cbd936dd33e314cbba3893cae10fa6cae"
+    },
+    {
+      "page": 3,
+      "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/staged-layout-01/pages/page-3.png",
+      "sha256": "d75d4cb41335af388bfd47a808f7e05414267c0bbed2d69c58823beec12f1384"
+    },
+    {
+      "page": 4,
+      "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/staged-layout-01/pages/page-4.png",
+      "sha256": "07df77244440d108b194a978485592d103aad3a33b679262159a6e7945a7f2ee"
+    },
+    {
+      "page": 5,
+      "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/staged-layout-01/pages/page-5.png",
+      "sha256": "75f9757ea3b143c7d219d12df048f70f92d230dc16cb3efebf9380545cbee7cf"
+    },
+    {
+      "page": 6,
+      "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/staged-layout-01/pages/page-6.png",
+      "sha256": "6450f2da20228cebd9ec0c2754325d4a470d4ee616130c512677d12ff65d06d1"
+    }
+  ],
+  "atlases": [
+    {
+      "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/staged-layout-01/atlas-001-pages-0001-0006.png",
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    }
+  ],
+  "outside_page_words": null,
+  "status": "renders only; human visual review still required",
+  "word_box_diagnostics": {
+    "exit_code": -6,
+    "status": "unavailable; see retained tool error",
+    "log": "/private/tmp/problemarium-book-qa/frozen-54596d1/staged-layout-01/word-boxes.log"
+  }
+}

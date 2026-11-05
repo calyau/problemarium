@@ -1,0 +1,89 @@
+t/book.t .. 
+ok 1 - copy maintained ArchiveHeader.tex
+ok 2 - copy maintained nosolution.tex
+ok 3 - actual PDF fixture asset is available
+ok 4 - copy wide.pdf fixture
+ok 5 - copy rotated.pdf fixture
+Built 3 problems in '/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium book fixture ;7u7Ct1/rendered book'
+ok 6 - real maintained main builder renders the focused reference and fit fixture
+ok 7 - fixture inventory includes all three problems
+ok 8 - inventory preserves nonempty, placeholder, and absent as separate states
+ok 9 - first stable problem id is inventoried
+ok 10 - first stable solution id is inventoried
+ok 11 - duplicate display title has no unqualified problem alias
+ok 12 - duplicate solution display title has no unqualified solution alias
+ok 13 - unique legacy alias remains available
+ok 14 - driver marks ambiguous problem alias for hard failure
+ok 15 - driver marks ambiguous solution alias for hard failure
+ok 16 - ambiguous placeholder alias is suppressed
+ok 17 - absent solution keeps its unique global alias
+ok 18 - unique problem alias is passed to its heading
+ok 19 - placeholder solution retains its solution script listing
+ok 20 - absent solution retains its solution script listing
+ok 21 - PDF action is relative to the PDF parent
+ok 22 - download exists beside the PDF under archive/Auxfiles
+ok 23 - inventory destination is rooted at the exported workspace
+ok 24 - exported attachment bytes match the inventory digest
+ok 25 - unique problem alias is a real global TeX label
+ok 26 - unique solution alias is a real global TeX label
+ok 27 - direct legacy problem alias shares its stable heading destination
+ok 28 - direct unavailable-solution alias shares its stable heading destination
+ok 29 - first P equation aux value is 1
+ok 30 - second P equation aux value is 2
+ok 31 - first S equation aux value is 3
+ok 32 - different P equations have distinct PDF anchors
+ok 33 - P and S equations have distinct PDF anchors
+ok 34 - stable P anchor exists for 001-First
+ok 35 - stable S anchor exists for 001-First
+ok 36 - stable P anchor exists for 002-Second
+ok 37 - stable S anchor exists for 002-Second
+ok 38 - stable P anchor exists for 003-Absent
+ok 39 - stable S anchor exists for 003-Absent
+ok 40 - ordinary AMS equation label is scoped to first P role
+ok 41 - reused equation label is scoped to second P role
+ok 42 - reused equation label is scoped separately to S role
+ok 43 - ordinary label retains TeX-normalized significant space
+ok 44 - Poppler pdftotext successfully reads the rendered reference fixture
+ok 45 - rendered first P reference prints 1
+ok 46 - rendered second P reference prints 2
+ok 47 - rendered first S reference prints 3
+ok 48 - rendered placeholder state uses truthful unfilled wording
+ok 49 - rendered absent state has its distinct message
+ok 50 - rendered book does not claim placeholder text is in source
+ok 51 - caption is typeset once per actual figure call
+ok 52 - third TeX pass has no unresolved refs or duplicate labels/destinations
+ok 53 - geometry TSV has documented complete-box and image dimensions
+ok 54 - geometry TSV accounts for both actual figure calls
+ok 55 - oversized wide image is reduced
+ok 56 - nonzero caller rotation is measured and reduced
+ok 57 - center-origin rotation produces measured nonzero original depth
+ok 58 - rendered rotation retains measured nonzero depth
+ok 59 - rendered image width stays inside line width
+ok 60 - complete image-plus-caption height stays inside page reserve
+ok 61 - fit preserves the rotated graphic aspect ratio
+ok 62 - rendered image width stays inside line width
+ok 63 - complete image-plus-caption height stays inside page reserve
+ok 64 - fit preserves the rotated graphic aspect ratio
+ok 65 - bundle moves to a Unicode and space-containing parent
+ok 66 - PDF remains present after bundle relocation
+ok 67 - PDF-relative Auxfiles target remains beside relocated PDF
+ok 68 - active ambiguous legacy problem reference fails preflight
+ok 69 - ambiguous reference failure publishes no output
+ok 70 - active ambiguous legacy solution reference fails preflight
+ok 71 - ambiguous solution reference failure publishes no output
+ok 72 - active missing legacy problem reference fails preflight
+ok 73 - missing reference failure publishes no output
+ok 74 - ordinary undefined ref after three TeX passes fails publication
+ok 75 - final-pass reference diagnostic publishes no PDF workspace
+ok 76 - copy ArchiveHeader.tex for figureless build
+ok 77 - copy nosolution.tex for figureless build
+Built 1 problems in '/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium book fixture ;7u7Ct1/figureless output'
+ok 78 - public builder publishes a valid figureless book
+ok 79 - figureless build produces its PDF
+ok 80 - figureless geometry TSV contains the exact header and zero data rows
+ok 81 - figureless public build leaves its selected source bytes unchanged
+1..81
+ok
+All tests successful.
+Files=1, Tests=81,  4 wallclock secs ( 0.01 usr  0.00 sys +  3.48 cusr  0.24 csys =  3.73 CPU)
+Result: PASS

@@ -1,0 +1,186 @@
+{
+  "attribution": "Root performed the actual viewer and image review; CDC imported byte-identical compact evidence. Full originals remain in the stated private QA directory.",
+  "files": [
+    {
+      "source": "/private/tmp/problemarium-book-qa/frozen-54596d1/root-output-qa.md",
+      "destination": "project02-perl-rehabilitation/arc02-corrected-collection/slice04-corrected-books/artifacts/root-output-qa-54596d1/root-output-qa.md",
+      "sha256": "fd4cce4e9590a54cd9649fd7e78bf649f28555563c3e1ccb9f17f4a0de573ab8",
+      "bytes": 4341
+    },
+    {
+      "source": "/private/tmp/problemarium-book-qa/frozen-54596d1/root-output-qa.json",
+      "destination": "project02-perl-rehabilitation/arc02-corrected-collection/slice04-corrected-books/artifacts/root-output-qa-54596d1/root-output-qa.json",
+      "sha256": "3ec2e7fa0886ddbeb3503c76ca6eabc63d1287197169e8b9c5c9d054e069a658",
+      "bytes": 56044
+    },
+    {
+      "source": "/private/tmp/problemarium-book-qa/frozen-54596d1/input-and-relocation-proof.json",
+      "destination": "project02-perl-rehabilitation/arc02-corrected-collection/slice04-corrected-books/artifacts/root-output-qa-54596d1/input-and-relocation-proof.json",
+      "sha256": "34ae2a8bf921efec5e7f5e70b53211749148cab562c474abc9930ea53c3f5edb",
+      "bytes": 28806
+    },
+    {
+      "source": "/private/tmp/problemarium-book-qa/frozen-54596d1/exact-page-comparison.json",
+      "destination": "project02-perl-rehabilitation/arc02-corrected-collection/slice04-corrected-books/artifacts/root-output-qa-54596d1/exact-page-comparison.json",
+      "sha256": "f3e8b90fc751171655dad8a0d326ca3bdc5761f382833acd8a8578d4a4ff0f58",
+      "bytes": 177435
+    },
+    {
+      "source": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-rendered-pages.json",
+      "destination": "project02-perl-rehabilitation/arc02-corrected-collection/slice04-corrected-books/artifacts/root-output-qa-54596d1/full-size-rendered-pages.json",
+      "sha256": "e8fa836647baf1ca2aee816fa18b1af0fe18a58d0fe3356bb398d9207bb69aa5",
+      "bytes": 32639
+    },
+    {
+      "source": "/private/tmp/problemarium-book-qa/frozen-54596d1/viewer-config.json",
+      "destination": "project02-perl-rehabilitation/arc02-corrected-collection/slice04-corrected-books/artifacts/root-output-qa-54596d1/viewer-config.json",
+      "sha256": "954e127807674c70c266d4939edcd8b7cdd9eb37780b8b2ea4f5b5397566cb35",
+      "bytes": 21377
+    },
+    {
+      "source": "/private/tmp/problemarium-book-qa/frozen-54596d1/actual-viewer-01/viewer-results.json",
+      "destination": "project02-perl-rehabilitation/arc02-corrected-collection/slice04-corrected-books/artifacts/root-output-qa-54596d1/actual-viewer-01/viewer-results.json",
+      "sha256": "8d3e725a1ba01140c47a92952d511db39afab9f6665ba4de2805adc686238b38",
+      "bytes": 53918
+    },
+    {
+      "source": "/private/tmp/problemarium-book-qa/frozen-54596d1/actual-viewer-01.log",
+      "destination": "project02-perl-rehabilitation/arc02-corrected-collection/slice04-corrected-books/artifacts/root-output-qa-54596d1/actual-viewer-01.log",
+      "sha256": "d21197496a58d8ad651b05cde1972cbd464221cf2ad7ff9271e6fe75755b71e3",
+      "bytes": 3792
+    },
+    {
+      "source": "/private/tmp/problemarium-book-qa/frozen-54596d1/main-layout-01/layout-manifest.json",
+      "destination": "project02-perl-rehabilitation/arc02-corrected-collection/slice04-corrected-books/artifacts/root-output-qa-54596d1/main-layout-01/layout-manifest.json",
+      "sha256": "7371d8af9e77b75ba3ce8f9de1b4cf22b2b9af2b45b43e8b67dbb6487665d1ad",
+      "bytes": 293890
+    },
+    {
+      "source": "/private/tmp/problemarium-book-qa/frozen-54596d1/main-layout-01/pdffonts.txt",
+      "destination": "project02-perl-rehabilitation/arc02-corrected-collection/slice04-corrected-books/artifacts/root-output-qa-54596d1/main-layout-01/pdffonts.txt",
+      "sha256": "f7da2973b163172ff3173069e5657cb5ae3786b9eacff6fb9f82261619dfa3e2",
+      "bytes": 78302
+    },
+    {
+      "source": "/private/tmp/problemarium-book-qa/frozen-54596d1/main-layout-01/render.log",
+      "destination": "project02-perl-rehabilitation/arc02-corrected-collection/slice04-corrected-books/artifacts/root-output-qa-54596d1/main-layout-01/render.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "source": "/private/tmp/problemarium-book-qa/frozen-54596d1/main-layout-01/word-boxes.log",
+      "destination": "project02-perl-rehabilitation/arc02-corrected-collection/slice04-corrected-books/artifacts/root-output-qa-54596d1/main-layout-01/word-boxes.log",
+      "sha256": "906a5c9017adc43e85db0bc0a8aca15a71ce1a22a422c4db18fdd45bf2bcd0f0",
+      "bytes": 89
+    },
+    {
+      "source": "/private/tmp/problemarium-book-qa/frozen-54596d1/main-layout-01/word-boxes.xhtml",
+      "destination": "project02-perl-rehabilitation/arc02-corrected-collection/slice04-corrected-books/artifacts/root-output-qa-54596d1/main-layout-01/word-boxes.xhtml",
+      "sha256": "fc1de9ea4883d4be1b5402238418b45cd3156bad61c6c78f2c5e03659e5fe73f",
+      "bytes": 179
+    },
+    {
+      "source": "/private/tmp/problemarium-book-qa/frozen-54596d1/staged-layout-01/layout-manifest.json",
+      "destination": "project02-perl-rehabilitation/arc02-corrected-collection/slice04-corrected-books/artifacts/root-output-qa-54596d1/staged-layout-01/layout-manifest.json",
+      "sha256": "4892a232e742a6951fcc501dd332f64b14a996973f02eb6c18b3896a3e99d082",
+      "bytes": 3632
+    },
+    {
+      "source": "/private/tmp/problemarium-book-qa/frozen-54596d1/staged-layout-01/pdffonts.txt",
+      "destination": "project02-perl-rehabilitation/arc02-corrected-collection/slice04-corrected-books/artifacts/root-output-qa-54596d1/staged-layout-01/pdffonts.txt",
+      "sha256": "dbfae42b84e9050d68b4dc01011712d35e4e0e3d9908910639922cbee1ecd275",
+      "bytes": 1128
+    },
+    {
+      "source": "/private/tmp/problemarium-book-qa/frozen-54596d1/staged-layout-01/render.log",
+      "destination": "project02-perl-rehabilitation/arc02-corrected-collection/slice04-corrected-books/artifacts/root-output-qa-54596d1/staged-layout-01/render.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "source": "/private/tmp/problemarium-book-qa/frozen-54596d1/staged-layout-01/word-boxes.log",
+      "destination": "project02-perl-rehabilitation/arc02-corrected-collection/slice04-corrected-books/artifacts/root-output-qa-54596d1/staged-layout-01/word-boxes.log",
+      "sha256": "906a5c9017adc43e85db0bc0a8aca15a71ce1a22a422c4db18fdd45bf2bcd0f0",
+      "bytes": 89
+    },
+    {
+      "source": "/private/tmp/problemarium-book-qa/frozen-54596d1/staged-layout-01/word-boxes.xhtml",
+      "destination": "project02-perl-rehabilitation/arc02-corrected-collection/slice04-corrected-books/artifacts/root-output-qa-54596d1/staged-layout-01/word-boxes.xhtml",
+      "sha256": "fc1de9ea4883d4be1b5402238418b45cd3156bad61c6c78f2c5e03659e5fe73f",
+      "bytes": 179
+    },
+    {
+      "source": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0021.png",
+      "destination": "project02-perl-rehabilitation/arc02-corrected-collection/slice04-corrected-books/artifacts/root-output-qa-54596d1/full-size-144/main-page-0021.png",
+      "sha256": "f00b0383fe3ce28babb8fdca8fbf30e57f88923fc950770ba4b4d571130193d6",
+      "bytes": 170194
+    },
+    {
+      "source": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0208.png",
+      "destination": "project02-perl-rehabilitation/arc02-corrected-collection/slice04-corrected-books/artifacts/root-output-qa-54596d1/full-size-144/main-page-0208.png",
+      "sha256": "f396105dab97cfba260dfb1bb31dc2b852db896d3146b0b352222b31652463d4",
+      "bytes": 85190
+    },
+    {
+      "source": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0340.png",
+      "destination": "project02-perl-rehabilitation/arc02-corrected-collection/slice04-corrected-books/artifacts/root-output-qa-54596d1/full-size-144/main-page-0340.png",
+      "sha256": "3077c27fc919a5e2f00e4e1971921b93562bfb75296e296541757275f4442305",
+      "bytes": 487477
+    },
+    {
+      "source": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0464.png",
+      "destination": "project02-perl-rehabilitation/arc02-corrected-collection/slice04-corrected-books/artifacts/root-output-qa-54596d1/full-size-144/main-page-0464.png",
+      "sha256": "ce2e29707a22478ae15d5f503d155d44d75e3118daa2f319a3c1c2e4f18d5d23",
+      "bytes": 124019
+    },
+    {
+      "source": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0647.png",
+      "destination": "project02-perl-rehabilitation/arc02-corrected-collection/slice04-corrected-books/artifacts/root-output-qa-54596d1/full-size-144/main-page-0647.png",
+      "sha256": "50836455d852c5c00cd2deb64a35708a12e40dea2f71bee0f5d1c00b001f7dea",
+      "bytes": 28926
+    },
+    {
+      "source": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/staged-page-0006.png",
+      "destination": "project02-perl-rehabilitation/arc02-corrected-collection/slice04-corrected-books/artifacts/root-output-qa-54596d1/full-size-144/staged-page-0006.png",
+      "sha256": "be3169f08a09a4fea9ffe317e43870e2ee24877b5d48de8ac9a64083d90f4847",
+      "bytes": 24760
+    },
+    {
+      "source": "/private/tmp/problemarium-book-qa/frozen-54596d1/actual-viewer-01/Archive-page-29.png",
+      "destination": "project02-perl-rehabilitation/arc02-corrected-collection/slice04-corrected-books/artifacts/root-output-qa-54596d1/actual-viewer-01/Archive-page-29.png",
+      "sha256": "3b100b74101a15528a9450c03679d2214f54dc7635955198111cbd8b31eab4fc",
+      "bytes": 216700
+    },
+    {
+      "source": "/private/tmp/problemarium-book-qa/frozen-54596d1/actual-viewer-01/Archive-page-601.png",
+      "destination": "project02-perl-rehabilitation/arc02-corrected-collection/slice04-corrected-books/artifacts/root-output-qa-54596d1/actual-viewer-01/Archive-page-601.png",
+      "sha256": "382099a9fc5fe073c28312550c346434158dff7f2a751ea5954df440aea5fd9f",
+      "bytes": 165239
+    },
+    {
+      "source": "/private/tmp/problemarium-book-qa/render_layout.py",
+      "destination": "project02-perl-rehabilitation/arc02-corrected-collection/slice04-corrected-books/artifacts/root-output-qa-54596d1/tools/render_layout.py",
+      "sha256": "b7561669973f1ab46d3a587dc36a7731bb93cd617e92f64c5bcad41382fd1680",
+      "bytes": 4508
+    },
+    {
+      "source": "/private/tmp/problemarium-viewer-check/check_bundle.mjs",
+      "destination": "project02-perl-rehabilitation/arc02-corrected-collection/slice04-corrected-books/artifacts/root-output-qa-54596d1/tools/check_bundle.mjs",
+      "sha256": "76a4ccfbb52baa2bf4d6e83a1d02c0e521d7733deb2870c2bebc612e5896954b",
+      "bytes": 6345
+    },
+    {
+      "source": "/private/tmp/problemarium-viewer-check/pdfjs-release.json",
+      "destination": "project02-perl-rehabilitation/arc02-corrected-collection/slice04-corrected-books/artifacts/root-output-qa-54596d1/tools/pdfjs-release.json",
+      "sha256": "cd354fc2590489cc330061067e3fc44f0250e7d3b12188139f32dd6b6fb1c954",
+      "bytes": 32599
+    },
+    {
+      "source": "/private/tmp/problemarium-viewer-check/package-lock.json",
+      "destination": "project02-perl-rehabilitation/arc02-corrected-collection/slice04-corrected-books/artifacts/root-output-qa-54596d1/tools/package-lock.json",
+      "sha256": "7809819e3dd67048097dd7652414d0cc4725ce2071efcf8f345316a97c06cadb",
+      "bytes": 1084
+    }
+  ],
+  "limits": "Selected images only; complete render coverage is attested by the attributed root report and per-page identity manifests. No blanket mathematics/native MATLAB/universal viewer certification."
+}

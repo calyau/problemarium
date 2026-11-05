@@ -1,0 +1,21 @@
+{
+  "pin": "54596d103cfd380f2ce935ea4d71162b567d2ef6",
+  "command": [
+    "/opt/homebrew/bin/perl",
+    "/opt/homebrew/bin/prove",
+    "--exec",
+    "/opt/homebrew/bin/perl",
+    "-v",
+    "t/book.t"
+  ],
+  "exit": 0,
+  "seconds": 3.9849998746067286,
+  "before_snapshot_digest": "3fb6cd879d760f59e66a32402d719acf6b6c3a96c35176794b1a470119c947e4",
+  "after_snapshot_digest": "3fb6cd879d760f59e66a32402d719acf6b6c3a96c35176794b1a470119c947e4",
+  "complete_source_snapshot_unchanged": true,
+  "source_files": 1875,
+  "source_directories": 310,
+  "source_symlinks": 0,
+  "pass": true,
+  "applicability": "Earlier owning153builder pass applies by exact unchanged builder/headers/test code; this executes the new81focused actual rendering checks. Full corrected Mac corpus is doer-executed, fresh Linux full composition is pending."
+}

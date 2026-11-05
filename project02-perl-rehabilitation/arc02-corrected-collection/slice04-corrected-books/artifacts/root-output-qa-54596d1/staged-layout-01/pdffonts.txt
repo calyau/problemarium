@@ -1,0 +1,12 @@
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+QIQFBF+CMR17                         Type 1            Builtin          yes yes no      32  0
+OMOEII+CMR12                         Type 1            Builtin          yes yes no      33  0
+NNEJJJ+CMBX12                        Type 1            Builtin          yes yes no      46  0
+QZOCNQ+CMBX10                        Type 1            Builtin          yes yes no      47  0
+ODZLFT+CMR10                         Type 1            Builtin          yes yes no      48  0
+HHHGFN+TimesNewRoman,Bold            TrueType          WinAnsi          yes yes no      60  0
+HHHGMN+TimesNewRoman                 TrueType          WinAnsi          yes yes no      61  0
+HHHHAM+Arial                         TrueType          WinAnsi          yes yes no      62  0
+HHHHDF+SymbolMT                      CID TrueType      Identity-H       yes yes yes     63  0
+HHHHFF+TimesNewRoman,Italic          TrueType          WinAnsi          yes yes no      64  0

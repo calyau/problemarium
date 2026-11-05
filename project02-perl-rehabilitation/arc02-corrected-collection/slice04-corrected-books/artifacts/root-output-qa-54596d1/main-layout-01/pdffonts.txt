@@ -1,0 +1,833 @@
+name                                 type              encoding         emb sub uni object ID
+------------------------------------ ----------------- ---------------- --- --- --- ---------
+QIQFBF+CMR17                         Type 1            Builtin          yes yes no    1889  0
+YAFDGO+CMR12                         Type 1            Builtin          yes yes no    1890  0
+XSPOXZ+CMBX12                        Type 1            Builtin          yes yes no    1935  0
+MPJIVU+CMBX10                        Type 1            Builtin          yes yes no    1936  0
+WAGEZJ+CMR10                         Type 1            Builtin          yes yes no    1937  0
+NAGNKD+Helvetica                     Type 1C           WinAnsi          yes yes no    2426  0
+KDVWTJ+CMMI10                        Type 1            Builtin          yes yes no    2436  0
+ZJONGS+CMMI8                         Type 1            Builtin          yes yes no    2437  0
+URDLQH+CMSY10                        Type 1            Builtin          yes yes no    2438  0
+FSLYUN+CMSY8                         Type 1            Builtin          yes yes no    2439  0
+XBZRNM+CMR8                          Type 1            Builtin          yes yes no    2440  0
+PKDCDI+Helvetica                     Type 1C           WinAnsi          yes yes no    2460  0
+PKDMOG+Helvetica                     Type 1C           WinAnsi          yes yes no    2468  0
+YQGZQN+CMTI10                        Type 1            Builtin          yes yes no    2497  0
+GKIEDP+Times-Bold                    TrueType          WinAnsi          yes yes no    2522  0
+GKIEHC+Times-Roman                   TrueType          WinAnsi          yes yes no    2523  0
+HKQINX+Times-BoldItalic*1            Type 1C           Builtin          yes yes no    2542  0
+IJSVRI+Times-Bold*1                  Type 1C           Builtin          yes yes no    2543  0
+NSJGRK+Symbol*1                      Type 1C           Builtin          yes yes no    2544  0
+EQWFUT+Times-Italic*1                Type 1C           Builtin          yes yes no    2545  0
+GLMPHK+Helvetica                     TrueType          WinAnsi          yes yes no    2574  0
+KTERNM+CMTT8                         Type 1            Builtin          yes yes no    2588  0
+GLJABM+Times-Roman                   TrueType          WinAnsi          yes yes no    2606  0
+GLJIJF+Times-Roman                   TrueType          WinAnsi          yes yes no    2614  0
+GMCCCJ+Times-Italic                  TrueType          WinAnsi          yes yes no    2643  0
+GMCBPG+Symbol                        CID TrueType      Identity-H       yes yes yes   2644  0
+Times-Roman                          Type 1            Standard         no  no  no    2666  0
+Helvetica                            Type 1            Standard         no  no  no    2667  0
+WIAAAA+_ArialMT                      Type 1C           WinAnsi          yes yes no    2685  0
+GLPGJK+Times-Roman                   TrueType          WinAnsi          yes yes no    2706  0
+LHGKGC+Helvetica                     Type 1C           WinAnsi          yes yes no    2727  0
+LHGKJF+SymbolMT                      Type 1C           Custom           yes yes yes   2728  0
+WMAAAA+_Helvetica                    Type 1C           WinAnsi          yes yes no    2749  0
+PLLMLN+TimesNewRomanPS-ItalicMT      Type 1C           WinAnsi          yes yes no    2763  0
+KCGDCB+Courier                       TrueType          WinAnsi          yes yes no    2781  0
+KCGFHL+Helvetica                     TrueType          WinAnsi          yes yes no    2782  0
+AFOGNH+TimesNewRomanPS-ItalicMT      Type 1C           WinAnsi          yes yes no    2813  0
+ACNPNK+TimesNewRomanPS-ItalicMT      Type 1C           WinAnsi          yes yes no    2827  0
+EGGMAD+TimesNewRomanPSMT             Type 1C           WinAnsi          yes yes no    2847  0
+EGGMLI+Myriad-Roman                  Type 1C           WinAnsi          yes yes no    2848  0
+GMBJHL+Times-Italic                  TrueType          WinAnsi          yes yes no    2865  0
+GMBJIN+Times-Roman                   TrueType          WinAnsi          yes yes no    2866  0
+VMAAAA+_Helvetica                    Type 1C           WinAnsi          yes yes no    2890  0
+NZJXRV+Times-Italic-Identity-H       CID Type 0C       Identity-H       yes yes no    2913  0
+SRHCQV+SFRM1095                      Type 1            Custom           yes yes no    2927  0
+ALCDMK+TWMCBZ+Times-Italic           Type 1C           WinAnsi          yes yes no    2930  0
+ALCEBB+NPPULE+Times-Roman            Type 1C           WinAnsi          yes yes no    2931  0
+ZRXFPU+CMR6                          Type 1            Builtin          yes yes no    2981  0
+WKCVIF+CMR9                          Type 1            Builtin          yes yes no    2983  0
+BCKBOE+TimesNewRomanPS-ItalicMT      Type 1C           WinAnsi          yes yes no    2993  0
+BCKBOE+TimesNewRomanPS-ItalicMT      Type 1C           WinAnsi          yes yes no    3013  0
+LONEAE+PWZIJH+Helvetica              TrueType          WinAnsi          yes yes no    3030  0
+MBMGAL+PWZIJH+Helvetica              TrueType          WinAnsi          yes yes no    3043  0
+WIAAAA+_Helvetica-Bold               Type 1C           WinAnsi          yes yes no    3094  0
+XIAAAA+_Helvetica-Bold               Type 1C           WinAnsi          yes yes no    3118  0
+XIAAAA+_Helvetica-Bold               Type 1C           WinAnsi          yes yes no    3136  0
+WMAAAA+_Helvetica                    Type 1C           WinAnsi          yes yes no    3165  0
+BDOKKL+TimesNewRomanPS-ItalicMT      Type 1C           WinAnsi          yes yes no    3203  0
+BDOLCF+TimesNewRomanPSMT             Type 1C           WinAnsi          yes yes no    3204  0
+MFUQKF+CMMI6                         Type 1            Builtin          yes yes no    3221  0
+Helvetica                            Type 1            Standard         no  no  no    3225  0
+QSYKHP+Myriad-Roman                  CID Type 0C       Identity-H       yes yes yes   3256  0
+GHPZZC+CMTT10                        Type 1            Builtin          yes yes no    3391  0
+APNDDF+TimesNewRomanPS-ItalicMT      Type 1C           WinAnsi          yes yes no    3393  0
+APNDEK+TimesNewRomanPSMT             Type 1C           WinAnsi          yes yes no    3394  0
+DJMBCG+TimesNewRomanPS-ItalicMT      Type 1C           WinAnsi          yes yes no    3415  0
+DJMBDB+TimesNewRomanPSMT             Type 1C           WinAnsi          yes yes no    3416  0
+HPEAHO+TimesNewRomanPS-ItalicMT      Type 1C           WinAnsi          yes yes no    3432  0
+HPEBNE+Myriad-Roman                  Type 1C           WinAnsi          yes yes no    3433  0
+XMAAAA+_Helvetica-Bold               Type 1C           WinAnsi          yes yes no    3455  0
+XMAAAA+_Helvetica-Bold               Type 1C           WinAnsi          yes yes no    3463  0
+CNDNMJ+TimesNewRomanPS-ItalicMT      Type 1C           WinAnsi          yes yes no    3470  0
+CNDNNE+TimesNewRomanPSMT             Type 1C           WinAnsi          yes yes no    3471  0
+CNDNOK+Arial-BoldMT                  Type 1C           WinAnsi          yes yes no    3472  0
+COEDGD+TimesNewRomanPS-ItalicMT      Type 1C           WinAnsi          yes yes no    3483  0
+COEDGO+TimesNewRomanPSMT             Type 1C           WinAnsi          yes yes no    3484  0
+COEDHJ+Arial-BoldMT                  Type 1C           WinAnsi          yes yes no    3485  0
+YMAAAA+_Helvetica-Bold               Type 1C           WinAnsi          yes yes no    3508  0
+ZMAAAA+_Symbol                       Type 1C           Custom           yes yes no    3509  0
+AJOHKH+TimesNewRomanPS-ItalicMT      Type 1C           WinAnsi          yes yes no    3527  0
+AJOHLC+TimesNewRomanPSMT             Type 1C           WinAnsi          yes yes no    3528  0
+AJOHLN+SymbolMT                      Type 1C           Custom           yes yes yes   3529  0
+YAFDGO+CMR12                         Type 1            Custom           yes yes no    3552  0
+EIKKAK+TimesNewRomanPS-ItalicMT      Type 1C           WinAnsi          yes yes no    3553  0
+TONQRW+Helvetica                     Type 1C           Builtin          yes yes no    3563  0
+TONQRW+Helvetica                     Type 1C           Builtin          yes yes no    3564  0
+TONQRW+Helvetica                     Type 1C           Builtin          yes yes no    3565  0
+GLFOFO+TimesNewRomanPS-ItalicMT      Type 1C           WinAnsi          yes yes no    3610  0
+GLFOIH+TimesNewRomanPSMT             Type 1C           WinAnsi          yes yes no    3611  0
+BNKDLJ+TimesNewRomanPS-ItalicMT      Type 1C           WinAnsi          yes yes no    3628  0
+BNKDMO+TimesNewRomanPSMT             Type 1C           WinAnsi          yes yes no    3629  0
+GGDAQT+Times-Bold*1                  Type 1C           Builtin          yes yes no    3652  0
+XDQZSC+Times-Roman*1                 Type 1C           Builtin          yes yes no    3653  0
+GLFOFO+TimesNewRomanPS-ItalicMT      Type 1C           WinAnsi          yes yes no    3676  0
+GLFOIH+TimesNewRomanPSMT             Type 1C           WinAnsi          yes yes no    3677  0
+BOKDNH+TimesNewRomanPSMT             Type 1C           WinAnsi          yes yes no    3697  0
+BOKEAA+Symbol                        Type 1C           Custom           yes yes yes   3698  0
+BOKEAL+TimesNewRomanPS-ItalicMT      Type 1C           WinAnsi          yes yes no    3699  0
+DDANEJ+TimesNewRomanPSMT             Type 1C           WinAnsi          yes yes no    3712  0
+DDANFE+Symbol                        Type 1C           Custom           yes yes yes   3713  0
+DDANFP+TimesNewRomanPS-ItalicMT      Type 1C           WinAnsi          yes yes no    3714  0
+HRUJHP+CMEX10                        Type 1            Builtin          yes yes no    3753  0
+WMAAAA+_Helvetica                    Type 1C           WinAnsi          yes yes no    3771  0
+WMAAAA+_Helvetica                    Type 1C           WinAnsi          yes yes no    3787  0
+LAFLEB+SymbolMT                      Type 1C           Custom           yes yes yes   3807  0
+LAFLGA+TimesNewRomanPSMT             Type 1C           WinAnsi          yes yes no    3808  0
+LAFLHP+Helvetica                     Type 1C           WinAnsi          yes yes no    3809  0
+YAFDGO+CMR12                         Type 1            Custom           yes yes yes   3835  0
+SCUOXX+CMMI12                        Type 1            Custom           yes yes yes   3843  0
+YAFDGO+CMR12                         Type 1            Custom           yes yes yes   3845  0
+T1                                   Type 3            Custom           yes no  no    3846  0
+T2                                   Type 3            Custom           yes no  no    3847  0
+SCUOXX+CMMI12                        Type 1            Builtin          yes yes no    3886  0
+AMANOI+TimesNewRomanPS-ItalicMT      Type 1C           WinAnsi          yes yes no    3895  0
+AMAOFH+TimesNewRomanPSMT             Type 1C           WinAnsi          yes yes no    3896  0
+APNDDF+TimesNewRomanPS-ItalicMT      Type 1C           WinAnsi          yes yes no    3911  0
+APNDEK+TimesNewRomanPSMT             Type 1C           WinAnsi          yes yes no    3912  0
+FBINBB+TimesNewRomanPS-ItalicMT      Type 1C           WinAnsi          yes yes no    3972  0
+FBINBM+TimesNewRomanPSMT             Type 1C           WinAnsi          yes yes no    3973  0
+FYGEPU+CMR7                          Type 1            Builtin          yes yes no    3987  0
+FGBGNI+CMMI7                         Type 1            Builtin          yes yes no    3988  0
+GIEPPD+Arial                         TrueType          WinAnsi          yes yes no    3995  0
+GIFAAI+TimesNewRoman                 TrueType          WinAnsi          yes yes no    3996  0
+FHVIVK+Times-Italic                  TrueType          MacRoman         yes yes no    4030  0
+BLYKTK+TimesNewRomanMS               TrueType          MacRoman         yes yes no    4031  0
+FJYAPS+Times-Roman                   TrueType          MacRoman         yes yes no    4032  0
+FHVIVK+Times-Italic                  TrueType          MacRoman         yes yes no    4058  0
+BLYKTK+TimesNewRomanMS               TrueType          MacRoman         yes yes no    4059  0
+FJYAPS+Times-Roman                   TrueType          MacRoman         yes yes no    4060  0
+TZSHNB+TimesNewRomanPSMT             Type 1C           WinAnsi          yes yes no    4147  0
+TZSHNB+TimesNewRomanPS-ItalicMT      Type 1C           WinAnsi          yes yes no    4148  0
+YWHQFR+TimesNewRomanPS-BoldMT        Type 1C           WinAnsi          yes yes no    4149  0
+KIDCNN+TimesNewRoman                 TrueType          WinAnsi          yes yes no    4173  0
+OAGOCC+Times-Roman                   TrueType          WinAnsi          yes yes no    4192  0
+LOQZXC+Symbol                        Type 1C           Custom           yes yes no    4221  0
+CMDZAM+Helvetica                     Type 1C           Builtin          yes yes no    4222  0
+LOQZXC+Symbol                        Type 1C           Builtin          yes yes no    4223  0
+CMDZAM+Helvetica                     Type 1C           Builtin          yes yes no    4224  0
+CMDZAM+Helvetica                     Type 1C           Builtin          yes yes no    4225  0
+CMDZAM+Helvetica                     Type 1C           Builtin          yes yes no    4226  0
+CMDZAM+Helvetica                     Type 1C           Builtin          yes yes no    4227  0
+CMDZAM+Helvetica                     Type 1C           Builtin          yes yes no    4228  0
+CMDZAM+Helvetica                     Type 1C           Builtin          yes yes no    4229  0
+MPJIVU+CMBX10                        Type 1            Custom           yes yes no    4261  0
+WAGEZJ+CMR10                         Type 1            Custom           yes yes no    4264  0
+GHPZZC+CMTT10                        Type 1            Custom           yes yes no    4267  0
+KDVWTJ+CMMI10                        Type 1            Custom           yes yes no    4270  0
+XBZRNM+CMR8                          Type 1            Custom           yes yes no    4273  0
+URDLQH+CMSY10                        Type 1            Custom           yes yes no    4276  0
+COLIIO+TimesNewRomanPSMT             Type 1C           WinAnsi          yes yes no    4374  0
+POCLAG+ArialMT                       Type 1C           WinAnsi          yes yes no    4407  0
+AAOGKK+ArialMT                       Type 1C           WinAnsi          yes yes no    4414  0
+AEFKMB+ArialMT                       Type 1C           WinAnsi          yes yes no    4421  0
+AEFMCK+SymbolMT                      Type 1C           Custom           yes yes yes   4422  0
+ANECAA+TimesNewRoman                 TrueType          WinAnsi          yes yes no    4442  0
+BIJIAK+TimesNewRoman                 TrueType          WinAnsi          yes yes no    4457  0
+OAELPB+TimesNewRoman                 TrueType          WinAnsi          yes yes no    4483  0
+OAEMAB+TimesNewRoman,Italic          TrueType          WinAnsi          yes yes no    4484  0
+OAEMAC+Arial                         TrueType          WinAnsi          yes yes no    4485  0
+OBAIEC+TimesNewRoman                 TrueType          WinAnsi          yes yes no    4505  0
+OBAIGC+TimesNewRoman,Italic          TrueType          WinAnsi          yes yes no    4506  0
+OBAIGE+Arial                         TrueType          WinAnsi          yes yes no    4507  0
+SymbolMT-Identity-H                  CID Type 0C       Identity-H       yes no  no    4508  0
+GKIOBH+Times-Roman                   TrueType          WinAnsi          yes yes no    4549  0
+GKLJKI+Times-Roman                   TrueType          WinAnsi          yes yes no    4613  0
+OPPIID+UAAAAA+TimesNewRoman          TrueType          WinAnsi          yes yes no    4685  0
+OPPIJD+TimesNewRoman,Italic          TrueType          WinAnsi          yes yes no    4686  0
+SymbolMT-Identity-H                  CID Type 0C       Identity-H       yes no  no    4687  0
+GKNAKM+Times-Roman                   TrueType          WinAnsi          yes yes no    4713  0
+GKNIFO+Helvetica                     TrueType          WinAnsi          yes yes no    4729  0
+GKNOJA+Helvetica                     TrueType          WinAnsi          yes yes no    4734  0
+GKOFDH+Helvetica                     TrueType          WinAnsi          yes yes no    4747  0
+GKOMEC+Helvetica                     TrueType          WinAnsi          yes yes no    4759  0
+GKPCJG+Helvetica                     TrueType          WinAnsi          yes yes no    4769  0
+GLGPGC+Helvetica                     TrueType          WinAnsi          yes yes no    4795  0
+GLHPCJ+Times-Roman                   TrueType          WinAnsi          yes yes no    4818  0
+OGAPMD+Helvetica                     Type 1C           WinAnsi          yes yes no    4848  0
+OHEFIM+Helvetica                     Type 1C           WinAnsi          yes yes no    4856  0
+SCUOXX+CMMI12                        Type 1            Custom           yes yes no    4876  0
+XBZRNM+CMR8                          Type 1            Custom           yes yes no    4878  0
+ZJONGS+CMMI8                         Type 1            Custom           yes yes no    4881  0
+PHNCPE+Helvetica                     Type 1C           WinAnsi          yes yes no    4986  0
+PHNCPP+Symbol                        Type 1C           Custom           yes yes yes   4987  0
+PILBJG+Helvetica                     Type 1C           WinAnsi          yes yes no    4999  0
+AHEKJJ+Helvetica                     Type 1C           WinAnsi          yes yes no    5017  0
+AHELBC+Symbol                        Type 1C           Custom           yes yes yes   5018  0
+AGMFOH+Helvetica                     Type 1C           WinAnsi          yes yes no    5030  0
+SCUOXX+CMMI12                        Type 1            Custom           yes yes no    5049  0
+ZJONGS+CMMI8                         Type 1            Custom           yes yes no    5051  0
+NPEGAH+Arial-BoldMT                  Type 1C           WinAnsi          yes yes no    5100  0
+NPEGDB+TimesNewRomanPS-ItalicMT      Type 1C           WinAnsi          yes yes no    5101  0
+NPEGDM+TimesNewRomanPSMT             Type 1C           WinAnsi          yes yes no    5102  0
+MBCAKF+Arial-BoldMT                  Type 1C           WinAnsi          yes yes no    5124  0
+MBCAOC+TimesNewRomanPS-ItalicMT      Type 1C           WinAnsi          yes yes no    5125  0
+MBCAON+TimesNewRomanPSMT             Type 1C           WinAnsi          yes yes no    5126  0
+MDLBND+Arial-BoldMT                  Type 1C           WinAnsi          yes yes no    5137  0
+MDLBNO+TimesNewRomanPS-ItalicMT      Type 1C           WinAnsi          yes yes no    5138  0
+MDLBPD+TimesNewRomanPSMT             Type 1C           WinAnsi          yes yes no    5139  0
+COMCHP+TimesNewRomanPSMT             CID TrueType      Identity-H       yes yes no    5156  0
+CGCNDP+Helvetica                     Type 1C           WinAnsi          yes yes no    5168  0
+SCUOXX+CMMI12                        Type 1            Custom           yes yes no    5188  0
+BFAEIG+TimesNewRomanPSMT             Type 1C           WinAnsi          yes yes no    5240  0
+BFAEJB+Symbol                        Type 1C           Custom           yes yes yes   5241  0
+BFAELA+TimesNewRomanPS-ItalicMT      Type 1C           WinAnsi          yes yes no    5242  0
+IHEAML+TimesNewRomanPSMT             Type 1C           WinAnsi          yes yes no    5262  0
+IHEAOA+TimesNewRomanPS-ItalicMT      Type 1C           WinAnsi          yes yes no    5263  0
+TimesNewRomanPSMT                    TrueType          WinAnsi          no  no  no    5280  0
+ZPFKTX+ArialMT                       CID TrueType      Identity-H       yes yes yes   5291  0
+YHVEFZ+Myriad-Roman                  CID Type 0C       Identity-H       yes yes yes   5292  0
+ZPFKTX+Symbol                        CID TrueType      Identity-H       yes yes yes   5293  0
+EWQDLN+CMMI12                        CID Type 0C       Identity-H       yes yes yes   5354  0
+DOGXXP+CMMI8                         CID Type 0C       Identity-H       yes yes yes   5355  0
+DOGXXP+CMR8                          CID Type 0C       Identity-H       yes yes yes   5356  0
+CGWRJR+Myriad-Roman                  CID Type 0C       Identity-H       yes yes yes   5357  0
+TimesNewRomanPS-ItalicMT             TrueType          WinAnsi          no  no  no    5411  0
+MMBEIF+Helvetica                     Type 1C           WinAnsi          yes yes no    5439  0
+MMBENG+Myriad-Roman                  Type 1C           WinAnsi          yes yes no    5440  0
+MMKOIJ+Helvetica                     Type 1C           WinAnsi          yes yes no    5455  0
+MMKPJJ+Myriad-Roman                  Type 1C           WinAnsi          yes yes no    5456  0
+MGOCNF+TimesNewRomanPSMT             Type 1C           WinAnsi          yes yes no    5494  0
+LNMKDN+Helvetica                     Type 1C           Custom           yes yes yes   5508  0
+LNMKEN+TimesNewRomanPSMT             Type 1C           Custom           yes yes yes   5509  0
+LNMKEP+WXUMAY+Myriad-Roman           Type 1C           WinAnsi          yes yes no    5510  0
+LNMKEO+Myriad-Roman                  Type 1C           Custom           yes yes yes   5511  0
+MCFKGE+Helvetica                     Type 1C           Custom           yes yes yes   5538  0
+MCFKJE+TimesNewRomanPSMT             Type 1C           Custom           yes yes yes   5539  0
+YAFDGO+CMR12                         Type 1            Custom           yes yes no    5589  0
+VJFHBA+Myriad-Roman                  CID Type 0C       Identity-H       yes yes yes   5605  0
+Symbol                               Type 1            Custom           no  no  yes   5631  0
+KIELFI+Arial                         TrueType          WinAnsi          yes yes no    5632  0
+TimesNewRomanPSMT                    TrueType          WinAnsi          no  no  no    5649  0
+TimesNewRomanPS-ItalicMT             TrueType          WinAnsi          no  no  no    5650  0
+TimesNewRomanPS-ItalicMT             TrueType          WinAnsi          no  no  no    5656  0
+XQLTJE+TimesNewRomanPS-ItalicMT      TrueType          WinAnsi          yes yes no    5672  0
+YKKTYU+ArialMT                       CID TrueType      Identity-H       yes yes yes   5717  0
+XCANKW+CMMI10                        CID Type 0C       Identity-H       yes yes yes   5718  0
+WUQHWY+CMMI8                         CID Type 0C       Identity-H       yes yes yes   5719  0
+VHGBIA+CMR8                          CID Type 0C       Identity-H       yes yes yes   5720  0
+HKAAMO+TimesNewRomanPS-ItalicMT      Type 1C           WinAnsi          yes yes no    5798  0
+HKAAMP+SymbolMT                      Type 1C           Custom           yes yes yes   5799  0
+HKAANA+TimesNewRomanPSMT             Type 1C           WinAnsi          yes yes no    5800  0
+HICLDC+TimesNewRomanPS-ItalicMT      Type 1C           WinAnsi          yes yes no    5821  0
+HICLDD+TimesNewRomanPSMT             Type 1C           WinAnsi          yes yes no    5822  0
+EFPNOF+Myriad-Roman                  Type 1C           WinAnsi          yes yes no    5842  0
+EFPNOF+SymbolMT                      TrueType          WinAnsi          yes yes no    5843  0
+FILICD+ArialMT                       TrueType          WinAnsi          yes yes no    5844  0
+MPJIVU+CMBX10                        Type 1            Custom           yes yes no    5890  0
+WAGEZJ+CMR10                         Type 1            Custom           yes yes no    5892  0
+KDVWTJ+CMMI10                        Type 1            Custom           yes yes no    5894  0
+URDLQH+CMSY10                        Type 1            Custom           yes yes no    5896  0
+XBZRNM+CMR8                          Type 1            Custom           yes yes no    5898  0
+ZJONGS+CMMI8                         Type 1            Custom           yes yes no    5900  0
+SIOPYD+Myriad-Roman                  Type 1C           WinAnsi          yes yes no    5912  0
+GMBUNT+MSAM10                        Type 1            Builtin          yes yes no    5943  0
+DBOPIL+TimesNewRomanPS-ItalicMT      Type 1C           WinAnsi          yes yes no    5946  0
+DBPAAJ+Georgia                       Type 1C           WinAnsi          yes yes no    5947  0
+DGNADN+TimesNewRomanPS-ItalicMT      Type 1C           WinAnsi          yes yes no    5957  0
+DGNAEO+Georgia                       Type 1C           WinAnsi          yes yes no    5958  0
+IODGID+Arial                         Type 1C           WinAnsi          yes yes no    5986  0
+IODGBD+TimesNewRoman,Bold            TrueType          WinAnsi          yes yes no    5987  0
+IODGDE+TimesNewRoman                 TrueType          WinAnsi          yes yes no    5988  0
+IODGKE+TimesNewRoman,Italic          TrueType          WinAnsi          yes yes no    5989  0
+IODGOF+Arial                         TrueType          WinAnsi          yes yes no    5990  0
+IODGPF+SymbolMT                      CID TrueType      Identity-H       yes yes yes   5991  0
+JLDOPA+AvantGardeBkBT                Type 1C           WinAnsi          yes yes no    6016  0
+JLDPAB+Arial                         Type 1C           WinAnsi          yes yes no    6017  0
+JLDOIA+TimesNewRoman,Bold            TrueType          WinAnsi          yes yes no    6018  0
+JLDOKB+TimesNewRoman                 TrueType          WinAnsi          yes yes no    6019  0
+JLDPFB+TimesNewRoman,Italic          TrueType          WinAnsi          yes yes no    6020  0
+JLDPGB+SymbolMT                      CID TrueType      Identity-H       yes yes yes   6021  0
+JLEAHN+Arial                         TrueType          WinAnsi          yes yes no    6022  0
+JLEAIN+MTExtra                       CID TrueType      Identity-H       yes yes no    6023  0
+AFBOOL+TimesNewRoman,Bold            TrueType          WinAnsi          yes yes no    6055  0
+AFBOPM+TimesNewRoman                 TrueType          WinAnsi          yes yes no    6056  0
+AFBPAO+TimesNewRoman,Italic          TrueType          WinAnsi          yes yes no    6057  0
+SymbolMT-Identity-H                  CID Type 0C       Identity-H       yes no  no    6058  0
+MTExtra-Identity-H                   CID Type 0C       Identity-H       yes no  no    6059  0
+KHNBIO+TimesNewRoman,Bold            TrueType          WinAnsi          yes yes no    6085  0
+KHNBMO+TimesNewRoman                 TrueType          WinAnsi          yes yes no    6086  0
+KHNBNP+SymbolMT                      CID TrueType      Identity-H       yes yes yes   6087  0
+KHNCJM+TimesNewRoman,Italic          TrueType          WinAnsi          yes yes no    6088  0
+KHNCLO+Arial                         TrueType          WinAnsi          yes yes no    6089  0
+MMMODO+TimesNewRoman,Bold            TrueType          WinAnsi          yes yes no    6113  0
+MMMPDK+Arial                         TrueType          WinAnsi          yes yes no    6114  0
+MMMPEL+SymbolMT                      CID TrueType      Identity-H       yes yes yes   6115  0
+MMMPGM+TimesNewRoman                 TrueType          WinAnsi          yes yes no    6116  0
+MMNABK+TimesNewRoman,Italic          TrueType          WinAnsi          yes yes no    6117  0
+DHAHPI+TimesNewRoman,Bold            TrueType          WinAnsi          yes yes no    6144  0
+DHAIEI+Arial                         TrueType          WinAnsi          yes yes no    6145  0
+DHAIFJ+SymbolMT                      CID TrueType      Identity-H       yes yes yes   6146  0
+DHAIKJ+TimesNewRoman                 TrueType          WinAnsi          yes yes no    6147  0
+DHAIMK+TimesNewRoman,Italic          TrueType          WinAnsi          yes yes no    6148  0
+TimesNewRomanPS-ItalicMT             TrueType          WinAnsi          no  no  no    6173  0
+TimesNewRomanPS-BoldMT               TrueType          WinAnsi          no  no  no    6174  0
+ArialMT                              TrueType          WinAnsi          no  no  no    6175  0
+HPGJCO+SymbolMT                      CID TrueType      Identity-H       yes yes yes   6176  0
+TimesNewRomanPSMT                    TrueType          WinAnsi          no  no  no    6177  0
+GEHODH+TimesNewRoman,Bold            TrueType          WinAnsi          yes yes no    6197  0
+GEHPAE+Arial                         TrueType          WinAnsi          yes yes no    6198  0
+GEHPBE+SymbolMT                      CID TrueType      Identity-H       yes yes yes   6199  0
+GEHPDG+TimesNewRoman                 TrueType          WinAnsi          yes yes no    6200  0
+GEHPKE+MTExtra                       CID TrueType      Identity-H       yes yes no    6201  0
+GEIABD+TimesNewRoman,Italic          TrueType          WinAnsi          yes yes no    6202  0
+FBKFMN+TimesNewRoman,Bold            TrueType          WinAnsi          yes yes no    6230  0
+FBKGDM+Arial                         TrueType          WinAnsi          yes yes no    6231  0
+FBKGGN+TimesNewRoman,Italic          TrueType          WinAnsi          yes yes no    6232  0
+FBKGHO+SymbolMT                      CID TrueType      Identity-H       yes yes yes   6233  0
+FBKGJP+TimesNewRoman                 TrueType          WinAnsi          yes yes no    6234  0
+FBKHPI+MTExtra                       CID TrueType      Identity-H       yes yes no    6235  0
+NQLEEW+CMSY6                         Type 1            Builtin          yes yes no    6268  0
+EDCAEG+TimesNewRomanPSMT             Type 1C           WinAnsi          yes yes no    6270  0
+EDCAEH+TimesNewRomanPS-ItalicMT      Type 1C           WinAnsi          yes yes no    6271  0
+BEBFLE+TimesNewRoman,Bold            TrueType          WinAnsi          yes yes no    6291  0
+BEBGJC+TimesNewRoman                 TrueType          WinAnsi          yes yes no    6292  0
+BEBGKI+Arial                         TrueType          WinAnsi          yes yes no    6293  0
+BEBHOL+TimesNewRoman,Italic          TrueType          WinAnsi          yes yes no    6294  0
+BEBIAK+SymbolMT                      CID TrueType      Identity-H       yes yes yes   6295  0
+HHHGFN+TimesNewRoman,Bold            TrueType          WinAnsi          yes yes no    6318  0
+HHHGMN+TimesNewRoman                 TrueType          WinAnsi          yes yes no    6319  0
+HHHHAM+Arial                         TrueType          WinAnsi          yes yes no    6320  0
+HHHHDF+SymbolMT                      CID TrueType      Identity-H       yes yes yes   6321  0
+HHHHFF+TimesNewRoman,Italic          TrueType          WinAnsi          yes yes no    6322  0
+IMNPPO+Arial                         Type 1C           WinAnsi          yes yes no    6346  0
+Symbol                               Type 1            Custom           no  no  no    6347  0
+IMNPDA+TimesNewRoman                 TrueType          WinAnsi          yes yes no    6348  0
+IMNPEC+TimesNewRoman,Bold            TrueType          WinAnsi          yes yes no    6349  0
+IMOACA+TimesNewRoman,Italic          TrueType          WinAnsi          yes yes no    6350  0
+IMOAHO+SymbolMT                      CID TrueType      Identity-H       yes yes yes   6351  0
+IMOAKA+Arial                         TrueType          WinAnsi          yes yes no    6352  0
+JLPIFN+TimesNewRoman                 TrueType          WinAnsi          yes yes no    6379  0
+JLPIIN+TimesNewRoman,Bold            TrueType          WinAnsi          yes yes no    6380  0
+JLPIKP+Arial                         TrueType          WinAnsi          yes yes no    6381  0
+JLPIMP+SymbolMT                      CID TrueType      Identity-H       yes yes yes   6382  0
+JLPJBP+TimesNewRoman,Italic          TrueType          WinAnsi          yes yes no    6383  0
+JLPJCA+MTExtra                       CID TrueType      Identity-H       yes yes no    6384  0
+KNLIEP+TimesNewRoman                 TrueType          WinAnsi          yes yes no    6410  0
+KNLIGA+TimesNewRoman,Bold            TrueType          WinAnsi          yes yes no    6411  0
+KNLJKK+TimesNewRoman,Italic          TrueType          WinAnsi          yes yes no    6412  0
+KNLJLL+SymbolMT                      CID TrueType      Identity-H       yes yes yes   6413  0
+KNLJLM+MTExtra                       CID TrueType      Identity-H       yes yes no    6414  0
+KNLJNN+Arial                         TrueType          WinAnsi          yes yes no    6415  0
+MFOGLN+TimesNewRoman                 TrueType          WinAnsi          yes yes no    6442  0
+MFOGMO+TimesNewRoman,Bold            TrueType          WinAnsi          yes yes no    6443  0
+MFOHHL+SymbolMT                      CID TrueType      Identity-H       yes yes yes   6444  0
+MFOHJM+Arial                         TrueType          WinAnsi          yes yes no    6445  0
+NCKBLF+TimesNewRoman                 TrueType          WinAnsi          yes yes no    6468  0
+NCKBNH+TimesNewRoman,Bold            TrueType          WinAnsi          yes yes no    6469  0
+NCKFMB+Arial                         TrueType          WinAnsi          yes yes no    6470  0
+NCKFNB+SymbolMT                      CID TrueType      Identity-H       yes yes yes   6471  0
+NCKGIP+TimesNewRoman,Italic          TrueType          WinAnsi          yes yes no    6472  0
+OMNFEK+TimesNewRoman                 TrueType          WinAnsi          yes yes no    6495  0
+OMNFGL+TimesNewRoman,Bold            TrueType          WinAnsi          yes yes no    6496  0
+OMNGKG+Arial                         TrueType          WinAnsi          yes yes no    6497  0
+OMNGMG+SymbolMT                      CID TrueType      Identity-H       yes yes yes   6498  0
+OMNHDF+TimesNewRoman,Italic          TrueType          WinAnsi          yes yes no    6499  0
+PMHJLP+TimesNewRoman                 TrueType          WinAnsi          yes yes no    6524  0
+PMHJNA+TimesNewRoman,Bold            TrueType          WinAnsi          yes yes no    6525  0
+PMHKEA+Arial                         TrueType          WinAnsi          yes yes no    6526  0
+PMHKLP+TimesNewRoman,Italic          TrueType          WinAnsi          yes yes no    6527  0
+PMHKNP+SymbolMT                      CID TrueType      Identity-H       yes yes yes   6528  0
+PMHLIM+MTExtra                       CID TrueType      Identity-H       yes yes no    6529  0
+AECPFB+TimesNewRoman                 TrueType          WinAnsi          yes yes no    6555  0
+AECPGD+TimesNewRoman,Bold            TrueType          WinAnsi          yes yes no    6556  0
+AECPLD+Arial                         TrueType          WinAnsi          yes yes no    6557  0
+AEDABD+TimesNewRoman,Italic          TrueType          WinAnsi          yes yes no    6558  0
+AEDAPO+MTExtra                       CID TrueType      Identity-H       yes yes no    6559  0
+AEDAPP+SymbolMT                      CID TrueType      Identity-H       yes yes yes   6560  0
+LKNKPI+TimesNewRoman                 TrueType          WinAnsi          yes yes no    6590  0
+LKNLAJ+TimesNewRoman,Bold            TrueType          WinAnsi          yes yes no    6591  0
+LKNLJI+Arial                         TrueType          WinAnsi          yes yes no    6592  0
+LKNLOI+TimesNewRoman,Italic          TrueType          WinAnsi          yes yes no    6593  0
+LKNMAI+SymbolMT                      CID TrueType      Identity-H       yes yes yes   6594  0
+EBABKK+TimesNewRomanPSMT             Type 1C           WinAnsi          yes yes no    6618  0
+EBABKL+TimesNewRomanPS-ItalicMT      Type 1C           WinAnsi          yes yes no    6619  0
+AHPFBF+TimesNewRoman                 TrueType          WinAnsi          yes yes no    6640  0
+AHPFHB+TimesNewRoman,Bold            TrueType          WinAnsi          yes yes no    6641  0
+AHPFLJ+Arial                         TrueType          WinAnsi          yes yes no    6642  0
+AHPFPH+Arial,Bold                    TrueType          WinAnsi          yes yes no    6643  0
+AHPHDJ+SymbolMT                      CID TrueType      Identity-H       yes yes yes   6644  0
+AHPHHH+TimesNewRoman,Italic          TrueType          WinAnsi          yes yes no    6645  0
+AIJKNP+TimesNewRoman                 TrueType          WinAnsi          yes yes no    6665  0
+AIJLAJ+TimesNewRoman,Bold            TrueType          WinAnsi          yes yes no    6666  0
+AIJLEH+Arial                         TrueType          WinAnsi          yes yes no    6667  0
+AIJLKD+Arial,Bold                    TrueType          WinAnsi          yes yes no    6668  0
+AIJMIL+SymbolMT                      CID TrueType      Identity-H       yes yes yes   6669  0
+AIJMLF+TimesNewRoman,Italic          TrueType          WinAnsi          yes yes no    6670  0
+HGAGGE+TimesNewRoman                 TrueType          WinAnsi          yes yes no    6695  0
+HGAGKM+TimesNewRoman,Bold            TrueType          WinAnsi          yes yes no    6696  0
+HGAGOA+Arial                         TrueType          WinAnsi          yes yes no    6697  0
+BNAAAA+Helvetica*1                   Type 1C           WinAnsi          yes yes no    6828  0
+BNAAAA+Helvetica*1                   Type 1C           WinAnsi          yes yes no    6837  0
+BNAAAA+Helvetica*1                   Type 1C           WinAnsi          yes yes no    6855  0
+Helvetica                            Type 1            Standard         no  no  no    6872  0
+Helvetica                            Type 1            Standard         no  no  no    6877  0
+Helvetica                            Type 1            Custom           no  no  no    6889  0
+Helvetica                            Type 1            Standard         no  no  no    6907  0
+Times-Roman                          Type 1            Standard         no  no  no    6908  0
+Symbol                               Type 1            Symbol           no  no  no    6909  0
+Times-Roman                          Type 1            Standard         no  no  no    6935  0
+Helvetica                            Type 1            Standard         no  no  no    6936  0
+Times-Roman                          Type 1            Standard         no  no  no    6965  0
+Helvetica                            Type 1            Standard         no  no  no    6966  0
+Times-Roman                          Type 1            Standard         no  no  no    6974  0
+Helvetica                            Type 1            Standard         no  no  no    6975  0
+Times-Roman                          Type 1            Standard         no  no  no    6989  0
+Helvetica                            Type 1            Standard         no  no  no    6990  0
+Helvetica                            Type 1            Standard         no  no  no    7030  0
+Times-Roman                          Type 1            Custom           no  no  no    7031  0
+ZFQABU+CMEX8                         Type 1            Builtin          yes yes no    7045  0
+Times-Roman                          Type 1            Standard         no  no  no    7053  0
+Helvetica                            Type 1            Standard         no  no  no    7054  0
+Times-Roman                          Type 1            Standard         no  no  no    7065  0
+Helvetica                            Type 1            Standard         no  no  no    7066  0
+GYTQMV+CMTI8                         Type 1            Builtin          yes yes no    7091  0
+Helvetica                            Type 1            Standard         no  no  no    7095  0
+ZMAAAA+ArialMT*1                     Type 1C           WinAnsi          yes yes no    7111  0
+BNAAAA+Symbol*1                      Type 1C           Custom           yes yes no    7112  0
+DNAAAA+Arial-ItalicMT*1              Type 1C           WinAnsi          yes yes no    7113  0
+ANAAAA+ArialMT*1                     Type 1C           WinAnsi          yes yes no    7138  0
+ENAAAA+Symbol*1                      Type 1C           Custom           yes yes no    7139  0
+ANAAAA+ArialMT*1                     Type 1C           WinAnsi          yes yes no    7151  0
+DNAAAA+Helvetica*1                   Type 1C           WinAnsi          yes yes no    7152  0
+GNAAAA+Symbol*1                      Type 1C           Custom           yes yes no    7153  0
+Times-Roman                          Type 1            Standard         no  no  no    7193  0
+Helvetica                            Type 1            Standard         no  no  no    7194  0
+Times-Roman                          Type 1            Standard         no  no  no    7205  0
+Helvetica                            Type 1            Standard         no  no  no    7206  0
+Times-Roman                          Type 1            Standard         no  no  no    7215  0
+Helvetica                            Type 1            Standard         no  no  no    7216  0
+WMAAAA+_Helvetica                    Type 1C           WinAnsi          yes yes no    7246  0
+WMAAAA+_Helvetica                    Type 1C           WinAnsi          yes yes no    7255  0
+NADCGO+Arial                         TrueType          WinAnsi          yes yes no    7287  0
+MAKDJF+Arial                         TrueType          WinAnsi          yes yes no    7311  0
+IOADNB+Arial                         TrueType          WinAnsi          yes yes no    7328  0
+ECAFCB+Arial                         TrueType          WinAnsi          yes yes no    7343  0
+JCELGH+Arial                         TrueType          WinAnsi          yes yes no    7350  0
+EAFOLB+Arial                         TrueType          WinAnsi          yes yes no    7361  0
+Times-Roman                          Type 1            Standard         no  no  no    7376  0
+Helvetica                            Type 1            Standard         no  no  no    7377  0
+Times-Italic                         Type 1            Standard         no  no  no    7378  0
+Symbol                               Type 1            Symbol           no  no  no    7379  0
+BOEDMA+Helvetica                     Type 1C           WinAnsi          yes yes no    7400  0
+Times-Roman                          Type 1            Standard         no  no  no    7424  0
+Helvetica                            Type 1            Standard         no  no  no    7425  0
+Times-Roman                          Type 1            Standard         no  no  no    7438  0
+Helvetica                            Type 1            Standard         no  no  no    7439  0
+VMAAAA+_Helvetica                    Type 1C           WinAnsi          yes yes no    7450  0
+VMAAAA+_Helvetica                    Type 1C           WinAnsi          yes yes no    7468  0
+WMAAAA+_Helvetica                    Type 1C           WinAnsi          yes yes no    7482  0
+AMMNCG+Arial                         TrueType          WinAnsi          yes yes no    7541  0
+DGBPJJ+TimesNewRomanPS-ItalicMT      Type 1C           WinAnsi          yes yes no    7639  0
+DGCABM+TimesNewRomanPSMT             Type 1C           WinAnsi          yes yes no    7640  0
+DHKEME+TimesNewRomanPS-ItalicMT      Type 1C           WinAnsi          yes yes no    7650  0
+DHKEMP+TimesNewRomanPSMT             Type 1C           WinAnsi          yes yes no    7651  0
+NHGKND+TimesNewRomanPS-ItalicMT      Type 1C           WinAnsi          yes yes no    7691  0
+CAAOKK+Arial                         TrueType          WinAnsi          yes yes no    7709  0
+CNIOLK+Arial                         TrueType          WinAnsi          yes yes no    7723  0
+GGJNIC+Arial                         TrueType          WinAnsi          yes yes no    7743  0
+XIAAAA+_Helvetica-Bold               Type 1C           WinAnsi          yes yes no    7794  0
+Helvetica                            Type 1            Custom           no  no  no    7817  0
+Helvetica                            Type 1            Custom           no  no  no    7824  0
+Helvetica                            Type 1            Custom           no  no  no    7838  0
+Helvetica                            Type 1            Custom           no  no  no    7850  0
+WMAAAA+_Helvetica                    Type 1C           WinAnsi          yes yes no    7868  0
+HIFFGM+TimesNewRomanPS-ItalicMT      Type 1C           WinAnsi          yes yes no    7891  0
+YAFDGO+CMR12                         Type 1            Custom           yes yes no    7893  0
+HCGMGP+Arial                         TrueType          WinAnsi          yes yes no    7912  0
+HBNJMC+Arial                         TrueType          WinAnsi          yes yes no    7919  0
+WIAAAA+_Myriad-Roman                 Type 1C           WinAnsi          yes yes no    7944  0
+DOIPJE+TimesNewRomanPS-ItalicMT      Type 1C           WinAnsi          yes yes no    7973  0
+FADIKE+Arial                         TrueType          WinAnsi          yes yes no    7998  0
+Helvetica                            Type 1            Standard         no  no  no    8013  0
+Symbol                               Type 1            WinAnsi          no  no  no    8014  0
+Helvetica                            Type 1            Standard         no  no  no    8026  0
+Symbol                               Type 1            WinAnsi          no  no  no    8027  0
+EBNFBN+TimesNewRomanPS-ItalicMT      Type 1C           WinAnsi          yes yes no    8049  0
+JLFDDN+Arial                         TrueType          WinAnsi          yes yes no    8074  0
+JLFDIE+SymbolMT                      CID TrueType      Identity-H       yes yes yes   8075  0
+FIHIID+TimesNewRomanPS-ItalicMT      Type 1C           WinAnsi          yes yes no    8101  0
+FLFFJM+TimesNewRomanPS-ItalicMT      Type 1C           WinAnsi          yes yes no    8109  0
+HDJHMB+Arial                         TrueType          WinAnsi          yes yes no    8133  0
+HDJHOB+SymbolMT                      CID TrueType      Identity-H       yes yes yes   8134  0
+PHEBGE+Arial                         TrueType          WinAnsi          yes yes no    8160  0
+CFDIDB+Arial                         TrueType          WinAnsi          yes yes no    8175  0
+DKBBMA+Arial                         TrueType          WinAnsi          yes yes no    8187  0
+Helvetica                            Type 1            Custom           no  no  no    8208  0
+Helvetica                            Type 1            WinAnsi          no  no  no    8220  0
+DDFCFD+Helvetica                     Type 1C           WinAnsi          yes yes no    8236  0
+DDFCKO+Myriad                        Type 1C           WinAnsi          yes yes no    8237  0
+DDFCLJ+Symbol                        Type 1C           Custom           yes yes yes   8238  0
+Helvetica                            Type 1            Custom           no  no  no    8265  0
+Helvetica                            Type 1            Custom           no  no  no    8278  0
+Helvetica                            Type 1            Standard         no  no  no    8292  0
+Helvetica                            Type 1            Standard         no  no  no    8297  0
+AHIOFK+Arial                         TrueType          WinAnsi          yes yes no    8339  0
+AHIOKL+SymbolMT                      CID TrueType      Identity-H       yes yes yes   8340  0
+YAFDGO+CMR12                         Type 1            Custom           yes yes no    8372  0
+EHPLGI+TimesNewRomanPS-ItalicMT      Type 1C           WinAnsi          yes yes no    8373  0
+IKLHJE+Arial                         TrueType          WinAnsi          yes yes no    8387  0
+Helvetica                            Type 1            WinAnsi          no  no  no    8430  0
+Helvetica                            Type 1            Custom           no  no  no    8440  0
+Helvetica                            Type 1            Custom           no  no  no    8455  0
+JOBJML+FLGUHX+CMR10                  Type 1C           Custom           yes yes yes   8456  0
+Helvetica                            Type 1            Custom           no  no  no    8472  0
+JOKIDA+FLGUHX+CMR10                  Type 1C           Custom           yes yes yes   8473  0
+LBAAFI+_Helvetica                    Type 1C           Custom           yes yes yes   8490  0
+LBOKPH+_Helvetica                    Type 1C           Custom           yes yes yes   8517  0
+LDDAHJ+XHAAAA+_Helvetica             Type 1C           WinAnsi          yes yes no    8531  0
+HKAKJJ+TimesNewRomanPS-ItalicMT      Type 1C           WinAnsi          yes yes no    8550  0
+HKAKKO+TimesNewRomanPSMT             Type 1C           WinAnsi          yes yes no    8551  0
+IOAGHG+TimesNewRomanPSMT             Type 1C           WinAnsi          yes yes no    8561  0
+IOAGIB+TimesNewRomanPS-ItalicMT      Type 1C           WinAnsi          yes yes no    8562  0
+JCJHMF+TimesNewRomanPSMT             Type 1C           WinAnsi          yes yes no    8582  0
+JCJHNK+TimesNewRomanPS-ItalicMT      Type 1C           WinAnsi          yes yes no    8583  0
+BGOEOI+TimesNewRomanPSMT             Type 1C           WinAnsi          yes yes no    8593  0
+BGOEPN+TimesNewRomanPS-ItalicMT      Type 1C           WinAnsi          yes yes no    8594  0
+EGKICM+Arial                         TrueType          WinAnsi          yes yes no    8616  0
+MPKIOI+Arial                         TrueType          WinAnsi          yes yes no    8623  0
+NALOOP+Arial                         TrueType          WinAnsi          yes yes no    8637  0
+OMAKDN+Arial                         TrueType          WinAnsi          yes yes no    8649  0
+JOGELM+ArialMT                       Type 1C           WinAnsi          yes yes no    8663  0
+JOOJDO+Helvetica                     Type 1C           WinAnsi          yes yes no    8681  0
+Symbol                               Type 1            Symbol           no  no  no    8703  0
+Times-Italic                         Type 1            Standard         no  no  no    8704  0
+Times-Roman                          Type 1            Custom           no  no  no    8705  0
+PGICCM+Arial                         TrueType          WinAnsi          yes yes no    8720  0
+Times-Roman                          Type 1            WinAnsi          no  no  no    8727  0
+Times-Italic                         Type 1            WinAnsi          no  no  no    8728  0
+HEJAPI+Arial                         TrueType          WinAnsi          yes yes no    8749  0
+HGLLFO+Arial                         TrueType          WinAnsi          yes yes no    8769  0
+Times-Italic                         Type 1            WinAnsi          no  no  no    8776  0
+Times-Roman                          Type 1            WinAnsi          no  no  no    8777  0
+DCHHPO+Arial                         TrueType          WinAnsi          yes yes no    8797  0
+BKEAHE+Arial                         TrueType          WinAnsi          yes yes no    8811  0
+PFCBLI+Arial                         TrueType          WinAnsi          yes yes no    8835  0
+Helvetica                            Type 1            Custom           no  no  no    8861  0
+Helvetica                            Type 1            Standard         no  no  no    8897  0
+Helvetica                            Type 1            Custom           no  no  no    8902  0
+Helvetica                            Type 1            Standard         no  no  no    8920  0
+Helvetica                            Type 1            Custom           no  no  no    8925  0
+CNOONB+Symbol                        Type 1C           Custom           yes yes yes   8952  0
+Helvetica                            Type 1            WinAnsi          no  no  no    8953  0
+CPCABL+Symbol                        Type 1C           Custom           yes yes yes   8976  0
+Helvetica                            Type 1            WinAnsi          no  no  no    8977  0
+Helvetica                            Type 1            Standard         no  no  no    8998  0
+Helvetica                            Type 1            Custom           no  no  no    9016  0
+LMJAGH+ArialMT*1                     Type 1C           Custom           yes yes yes   9032  0
+LMJAHI+UJZLHU+CMR10                  Type 1C           MacRoman         yes yes no    9033  0
+LMJAHJ+SKDSQC+CMMI10                 Type 1C           Custom           yes yes yes   9034  0
+LMJAHK+QDAQJS+CMR8                   Type 1C           WinAnsi          yes yes no    9035  0
+LMJAIK+OEGUYG+CMMI8                  Type 1C           WinAnsi          yes yes no    9036  0
+LMJAIL+RSLPYI+CMEX10                 Type 1C           Custom           yes yes no    9037  0
+LMJAIM+AWDWTR+CMSY8                  Type 1C           Custom           yes yes yes   9038  0
+LMJAIN+ZATTCE+CMSY10                 Type 1C           Custom           yes yes yes   9039  0
+LMJAJO+DTSCRS+CMBX12                 Type 1C           WinAnsi          yes yes no    9040  0
+LMJAJP+WYZYML+CMBX10                 Type 1C           WinAnsi          yes yes no    9041  0
+LMJAKP+PWAMDK+CMR6                   Type 1C           WinAnsi          yes yes no    9042  0
+LNHGEO+VCAAAA+ArialMT*1              Type 1C           WinAnsi          yes yes no    9084  0
+LNHGFO+UJZLHU+CMR10                  Type 1C           WinAnsi          yes yes no    9085  0
+LNHGFP+SKDSQC+CMMI10                 Type 1C           Custom           yes yes yes   9086  0
+LNHGGA+QDAQJS+CMR8                   Type 1C           WinAnsi          yes yes no    9087  0
+LNHGGB+OEGUYG+CMMI8                  Type 1C           WinAnsi          yes yes no    9088  0
+LNHGGC+PWAMDK+CMR6                   Type 1C           WinAnsi          yes yes no    9089  0
+LNHGHD+ArialMT*1                     Type 1C           Custom           yes yes yes   9090  0
+DBOFJL+TimesNewRomanPSMT             Type 1C           WinAnsi          yes yes no    9121  0
+DBOFLA+Symbol                        Type 1C           WinAnsi          yes yes no    9122  0
+GGHDNP+TimesNewRomanPSMT             Type 1C           WinAnsi          yes yes no    9140  0
+GGHDPE+TimesNewRomanPS-ItalicMT      Type 1C           WinAnsi          yes yes no    9141  0
+GGHEFA+Symbol                        Type 1C           Custom           yes yes yes   9142  0
+HGADIF+Helvetica                     Type 1C           WinAnsi          yes yes no    9163  0
+HGADJG+Myriad-Roman                  Type 1C           WinAnsi          yes yes no    9164  0
+GJFAPJ+Symbol                        Type 1C           WinAnsi          yes yes no    9187  0
+GJFBAJ+TimesNewRomanPSMT             Type 1C           WinAnsi          yes yes no    9188  0
+IIANNA+Arial                         TrueType          WinAnsi          yes yes no    9205  0
+AOFOOA+Arial                         TrueType          WinAnsi          yes yes no    9217  0
+Helvetica                            Type 1            Custom           no  no  no    9251  0
+Helvetica                            Type 1            Custom           no  no  no    9257  0
+Symbol                               Type 1            Custom           no  no  no    9270  0
+Helvetica                            Type 1            Custom           no  no  no    9271  0
+Helvetica                            Type 1            Custom           no  no  no    9298  0
+LDKJKD+Arial                         TrueType          WinAnsi          yes yes no    9323  0
+KOAJNC+TimesNewRomanPSMT             Type 1C           WinAnsi          yes yes no    9343  0
+KOAKBJ+Helvetica                     Type 1C           WinAnsi          yes yes no    9344  0
+KOAKEC+Symbol                        Type 1C           Custom           yes yes yes   9345  0
+OJAIEA+Arial                         TrueType          WinAnsi          yes yes no    9367  0
+JAKENC+Helvetica                     Type 1C           WinAnsi          yes yes no    9374  0
+OHOEEK+Arial                         TrueType          WinAnsi          yes yes no    9387  0
+IIFJEI+TimesNewRoman                 TrueType          WinAnsi          yes yes no    9421  0
+Helvetica                            Type 1            Custom           no  no  no    9434  0
+Helvetica                            Type 1            Custom           no  no  no    9447  0
+Helvetica                            Type 1            Custom           no  no  no    9459  0
+Helvetica                            Type 1            Custom           no  no  no    9470  0
+Helvetica                            Type 1            Custom           no  no  no    9481  0
+Helvetica                            Type 1            Custom           no  no  no    9494  0
+Helvetica                            Type 1            Custom           no  no  no    9510  0
+BNAAAA+ArialMT*1                     Type 1C           WinAnsi          yes yes no    9530  0
+ANAAAA+ArialMT*1                     Type 1C           WinAnsi          yes yes no    9548  0
+KCGICG+ArialMT                       Type 1C           WinAnsi          yes yes no    9575  0
+KCGIIL+Symbol                        Type 1C           Custom           yes yes yes   9576  0
+NGKJAP+Helvetica                     Type 1C           WinAnsi          yes yes no    9598  0
+FJPENE+Helvetica                     Type 1C           WinAnsi          yes yes no    9606  0
+KBBJPN+ArialMT                       Type 1C           WinAnsi          yes yes no    9625  0
+KACKAI+Helvetica                     Type 1C           WinAnsi          yes yes no    9640  0
+JPILIE+ArialMT                       Type 1C           WinAnsi          yes yes no    9655  0
+JPIMFH+Symbol                        Type 1C           Custom           yes yes yes   9656  0
+JPABNK+ArialMT                       Type 1C           WinAnsi          yes yes no    9668  0
+JODIOF+Helvetica                     Type 1C           WinAnsi          yes yes no    9687  0
+JNHCMB+ArialMT                       Type 1C           WinAnsi          yes yes no    9702  0
+JLLGPN+ArialMT                       Type 1C           WinAnsi          yes yes no    9710  0
+Helvetica                            Type 1            Standard         no  no  no    9732  0
+Times-Roman                          Type 1            Standard         no  no  no    9733  0
+Symbol                               Type 1            Symbol           no  no  no    9734  0
+PLMJBF+QZCAGK+CMBX10                 Type 1C           WinAnsi          yes yes no    9754  0
+KDVWTJ+CMMI10                        Type 1            Custom           yes yes yes   9756  0
+PLMJBH+VVININ+CMR10                  Type 1C           Custom           yes yes yes   9757  0
+PLMJBI+RCHCHQ+CMSY10                 Type 1C           Custom           yes yes yes   9758  0
+PLMJCI+MBDVEN+CMR8                   Type 1C           WinAnsi          yes yes no    9759  0
+PLMJCJ+XHJPIM+CMMI8                  Type 1C           WinAnsi          yes yes no    9760  0
+PLMJCK+JZSAOG+CMMI6                  Type 1C           WinAnsi          yes yes no    9761  0
+AJGGBE+QZCAGK+CMBX10                 Type 1C           WinAnsi          yes yes no    9789  0
+AJGGBF+VVININ+CMR10                  Type 1C           Custom           yes yes yes   9790  0
+AJGGCG+XHJPIM+CMMI8                  Type 1C           WinAnsi          yes yes no    9791  0
+KDVWTJ+CMMI10                        Type 1            Custom           yes yes yes   9793  0
+AJGGCI+RCHCHQ+CMSY10                 Type 1C           Custom           yes yes yes   9794  0
+Helvetica                            Type 1            Custom           no  no  no    9817  0
+AKGEDA+VVININ+CMR10                  Type 1C           Custom           yes yes yes   9818  0
+Helvetica                            Type 1            Custom           no  no  no    9835  0
+ALPBLH+VVININ+CMR10                  Type 1C           Custom           yes yes yes   9836  0
+ALPBLI+QZCAGK+CMBX10                 Type 1C           WinAnsi          yes yes no    9837  0
+KDVWTJ+CMMI10                        Type 1            Custom           yes yes yes   9839  0
+ALPBLK+RCHCHQ+CMSY10                 Type 1C           Custom           yes yes yes   9840  0
+ALPBML+MBDVEN+CMR8                   Type 1C           WinAnsi          yes yes no    9841  0
+ALPBMM+XHJPIM+CMMI8                  Type 1C           WinAnsi          yes yes no    9842  0
+Helvetica                            Type 1            Custom           no  no  no    9868  0
+ANCELP+VVININ+CMR10                  Type 1C           Custom           yes yes yes   9869  0
+KDVWTJ+CMMI10                        Type 1            Custom           yes yes yes   9871  0
+ANCEMB+XHJPIM+CMMI8                  Type 1C           WinAnsi          yes yes no    9872  0
+ANCENB+RCHCHQ+CMSY10                 Type 1C           Custom           yes yes yes   9873  0
+ANCENC+QZCAGK+CMBX10                 Type 1C           WinAnsi          yes yes no    9874  0
+Helvetica                            Type 1            Custom           no  no  no    9898  0
+AODHLK+VVININ+CMR10                  Type 1C           Custom           yes yes yes   9899  0
+Helvetica                            Type 1            Standard         no  no  no    9944  0
+Times-Roman                          Type 1            Standard         no  no  no    9945  0
+Symbol                               Type 1            Symbol           no  no  no    9946  0
+EFFPAE+Symbol*1                      Type 1C           Custom           yes yes yes   9965  0
+EFFPAP+QDAAAA+ArialMT*1              Type 1C           WinAnsi          yes yes no    9966  0
+Helvetica                            Type 1            WinAnsi          no  no  no    9995  0
+PFGODG+Symbol                        Type 1C           Custom           yes yes yes   9996  0
+ZMAAAA+Symbol*1                      Type 1C           Custom           yes yes no   10023  0
+BNAAAA+ArialMT*1                     Type 1C           WinAnsi          yes yes no   10024  0
+ANAAAA+ArialMT*1                     Type 1C           WinAnsi          yes yes no   10041  0
+ENAAAA+Symbol*1                      Type 1C           Custom           yes yes no   10042  0
+ZMAAAA+ArialMT*1                     Type 1C           WinAnsi          yes yes no   10062  0
+BNAAAA+Symbol*1                      Type 1C           Custom           yes yes no   10063  0
+ZMAAAA+ArialMT*1                     Type 1C           WinAnsi          yes yes no   10089  0
+BNAAAA+Symbol*1                      Type 1C           Custom           yes yes no   10090  0
+AJPKGD+Helvetica                     Type 1C           WinAnsi          yes yes no   10109  0
+ALAMBK+Helvetica                     Type 1C           WinAnsi          yes yes no   10116  0
+ALAMED+SymbolMT                      Type 1C           Custom           yes yes yes  10117  0
+ALPMKH+Helvetica                     Type 1C           WinAnsi          yes yes no   10134  0
+ALPMLC+SymbolMT                      Type 1C           Custom           yes yes yes  10135  0
+Helvetica                            Type 1            WinAnsi          no  no  no   10162  0
+Helvetica                            Type 1            WinAnsi          no  no  no   10175  0
+DCAAHA+Courier                       Type 1C           WinAnsi          yes yes no   10187  0
+Helvetica                            Type 1            Custom           no  no  no   10215  0
+JNIIJO+NHYTKJ+CMR10                  Type 1C           Custom           yes yes yes  10216  0
+JNIIKO+PZOURQ+CMMI10                 Type 1C           Custom           yes yes yes  10217  0
+JNIIKP+SMHDAP+CMSY8                  Type 1C           Custom           yes yes no   10218  0
+JNIILA+TXCMVS+CMMI8                  Type 1C           Custom           yes yes yes  10219  0
+JNIILB+VTTDMA+CMSY10                 Type 1C           Custom           yes yes yes  10220  0
+JNIILC+QRNYHB+CMBX10                 Type 1C           WinAnsi          yes yes no   10221  0
+Helvetica                            Type 1            WinAnsi          no  no  no   10251  0
+KBKOIH+NHYTKJ+CMR10                  Type 1C           Custom           yes yes yes  10252  0
+KBKOII+PZOURQ+CMMI10                 Type 1C           Custom           yes yes yes  10253  0
+KBKOIJ+SMHDAP+CMSY8                  Type 1C           Custom           yes yes no   10254  0
+KBKOIK+SJEZOI+CMR8                   Type 1C           WinAnsi          yes yes no   10255  0
+KBKOJL+TXCMVS+CMMI8                  Type 1C           Custom           yes yes yes  10256  0
+KBKOPK+VTTDMA+CMSY10                 Type 1C           Custom           yes yes yes  10257  0
+Helvetica                            Type 1            Custom           no  no  no   10297  0
+MPALLO+ZKEAVV+CMR17                  Type 1C           WinAnsi          yes yes no   10307  0
+MPALMJ+CVTESN+CMMI12                 Type 1C           Custom           yes yes yes  10308  0
+MPALNO+BDVACD+CMR12                  Type 1C           WinAnsi          yes yes no   10309  0
+Times-Roman                          Type 1            Standard         no  no  no   10400  0
+Helvetica                            Type 1            Standard         no  no  no   10401  0
+Times-Roman                          Type 1            Standard         no  no  no   10422  0
+Helvetica                            Type 1            Standard         no  no  no   10423  0
+Times-Roman                          Type 1            Standard         no  no  no   10434  0
+Helvetica                            Type 1            Standard         no  no  no   10435  0
+Helvetica                            Type 1            Standard         no  no  no   10468  0
+Times-Roman                          Type 1            Standard         no  no  no   10469  0
+Times-Roman                          Type 1            Standard         no  no  no   10472  0
+Helvetica                            Type 1            Standard         no  no  no   10473  0
+Times-Roman                          Type 1            Standard         no  no  no   10485  0
+Helvetica                            Type 1            Standard         no  no  no   10486  0
+Helvetica                            Type 1            Standard         no  no  no   10515  0
+Times-Roman                          Type 1            Standard         no  no  no   10516  0
+Symbol                               Type 1            Symbol           no  no  no   10517  0
+Times-Roman                          Type 1            Standard         no  no  no   10540  0
+Helvetica                            Type 1            Standard         no  no  no   10541  0
+Times-Roman                          Type 1            Standard         no  no  no   10551  0
+Helvetica                            Type 1            Standard         no  no  no   10552  0
+Helvetica                            Type 1            Standard         no  no  no   10573  0
+Times-Italic                         Type 1            Standard         no  no  no   10574  0
+Times-Roman                          Type 1            Standard         no  no  no   10575  0
+Times-Roman                          Type 1            Standard         no  no  no   10585  0
+Helvetica                            Type 1            Standard         no  no  no   10586  0
+Times-Roman                          Type 1            Standard         no  no  no   10596  0
+Helvetica                            Type 1            Standard         no  no  no   10597  0
+Times-Roman                          Type 1            Standard         no  no  no   10613  0
+Helvetica                            Type 1            Standard         no  no  no   10614  0
+Times-Roman                          Type 1            Standard         no  no  no   10628  0
+Helvetica                            Type 1            Standard         no  no  no   10629  0
+Times-Roman                          Type 1            Standard         no  no  no   10640  0
+Helvetica                            Type 1            Standard         no  no  no   10641  0
+Times-Roman                          Type 1            Standard         no  no  no   10651  0
+Helvetica                            Type 1            Standard         no  no  no   10652  0
+Times-Roman                          Type 1            Standard         no  no  no   10664  0
+Helvetica                            Type 1            Standard         no  no  no   10665  0
+Helvetica                            Type 1            WinAnsi          no  no  no   10719  0
+Helvetica                            Type 1            WinAnsi          no  no  no   10731  0
+Helvetica                            Type 1            WinAnsi          no  no  no   10747  0
+Times-Roman                          Type 1            Standard         no  no  no   10783  0
+Helvetica                            Type 1            Standard         no  no  no   10784  0
+Times-Roman                          Type 1            Standard         no  no  no   10798  0
+Helvetica                            Type 1            Standard         no  no  no   10799  0
+Times-Roman                          Type 1            Standard         no  no  no   10808  0
+Helvetica                            Type 1            Standard         no  no  no   10809  0
+Times-Roman                          Type 1            Standard         no  no  no   10820  0
+Helvetica                            Type 1            Standard         no  no  no   10821  0
+Times-Roman                          Type 1            Standard         no  no  no   10829  0
+Helvetica                            Type 1            Standard         no  no  no   10830  0
+Times-Roman                          Type 1            Standard         no  no  no   10844  0
+Helvetica                            Type 1            Standard         no  no  no   10845  0
+Times-Roman                          Type 1            Standard         no  no  no   10856  0
+Helvetica                            Type 1            Standard         no  no  no   10857  0
+Times-Roman                          Type 1            Standard         no  no  no   10860  0
+Helvetica                            Type 1            Standard         no  no  no   10861  0
+Times-Roman                          Type 1            Standard         no  no  no   10876  0
+Helvetica                            Type 1            Standard         no  no  no   10877  0
+Times-Roman                          Type 1            Standard         no  no  no   10906  0
+Helvetica                            Type 1            Standard         no  no  no   10907  0
+Times-Roman                          Type 1            Standard         no  no  no   10910  0
+Helvetica                            Type 1            Standard         no  no  no   10911  0
+Times-Roman                          Type 1            Standard         no  no  no   10924  0
+Helvetica                            Type 1            Standard         no  no  no   10925  0
+Helvetica                            Type 1            Standard         no  no  no   10946  0
+Times-Roman                          Type 1            Standard         no  no  no   10947  0
+BBJCNL+Helvetica                     Type 1C           WinAnsi          yes yes no   10983  0
+BCBDKN+Helvetica                     Type 1C           WinAnsi          yes yes no   10997  0
+NANBGP+Helvetica                     Type 1C           WinAnsi          yes yes no   11014  0
+NBGJOM+Helvetica                     Type 1C           WinAnsi          yes yes no   11027  0
+HEPIGG+NHYTKJ+CMR10                  Type 1C           Custom           yes yes yes  11170  0
+HEPIHH+PZOURQ+CMMI10                 Type 1C           Custom           yes yes yes  11171  0
+HEPIHI+VTTDMA+CMSY10                 Type 1C           Custom           yes yes yes  11172  0
+HEPIHJ+TXCMVS+CMMI8                  Type 1C           Custom           yes yes yes  11173  0
+HEPIHK+SFEIFI+CMEX10                 Type 1C           Custom           yes yes no   11174  0
+HEPIIK+SJEZOI+CMR8                   Type 1C           WinAnsi          yes yes no   11175  0
+HEPIIL+PCSYCX+CMTT10                 Type 1C           WinAnsi          yes yes no   11176  0
+HEPIIM+SMHDAP+CMSY8                  Type 1C           Custom           yes yes no   11177  0
+HEPIIN+QRNYHB+CMBX10                 Type 1C           WinAnsi          yes yes no   11178  0
+KCPHNG+NHYTKJ+CMR10                  Type 1C           Custom           yes yes yes  11215  0
+KCPHOH+VTTDMA+CMSY10                 Type 1C           Custom           yes yes yes  11216  0
+KCPHOI+SFEIFI+CMEX10                 Type 1C           Custom           yes yes yes  11217  0
+KCPHOJ+PZOURQ+CMMI10                 Type 1C           Custom           yes yes yes  11218  0
+KCPIEI+SJEZOI+CMR8                   Type 1C           WinAnsi          yes yes no   11219  0
+OOGDAL+Arial                         TrueType          WinAnsi          yes yes no   11259  0
+OOPLLE+Arial                         TrueType          WinAnsi          yes yes no   11266  0
+OOPMAD+TimesNewRoman                 TrueType          WinAnsi          yes yes no   11267  0
+OPIBHE+Arial                         TrueType          WinAnsi          yes yes no   11283  0
+OPIBHF+TimesNewRoman                 TrueType          WinAnsi          yes yes no   11284  0
+OPIBIG+TimesNewRoman,Bold            TrueType          WinAnsi          yes yes no   11285  0
+OPIBJI+TimesNewRoman,Italic          TrueType          WinAnsi          yes yes no   11286  0
+SymbolMT-Identity-H                  CID Type 0C       Identity-H       yes no  no   11287  0
+POCALI+TimesNewRoman                 TrueType          WinAnsi          yes yes no   11312  0
+POCANI+TimesNewRoman,Bold            TrueType          WinAnsi          yes yes no   11313  0
+POCANJ+Arial                         TrueType          WinAnsi          yes yes no   11314  0
+POCBBJ+TimesNewRoman,Italic          TrueType          WinAnsi          yes yes no   11315  0
+SymbolMT-Identity-H                  CID Type 0C       Identity-H       yes no  no   11316  0
+POIPLG+Arial                         TrueType          WinAnsi          yes yes no   11333  0
+POJAAG+TimesNewRoman                 TrueType          WinAnsi          yes yes no   11334  0
+POJAAH+TimesNewRoman,Italic          TrueType          WinAnsi          yes yes no   11335  0
+SymbolMT-Identity-H                  CID Type 0C       Identity-H       yes no  no   11336  0
+POPBPC+Arial                         TrueType          WinAnsi          yes yes no   11358  0
+POPBPD+TimesNewRoman                 TrueType          WinAnsi          yes yes no   11359  0
+POPCAF+TimesNewRoman,Italic          TrueType          WinAnsi          yes yes no   11360  0
+SymbolMT-Identity-H                  CID Type 0C       Identity-H       yes no  no   11361  0
+PPIHPP+Arial                         TrueType          WinAnsi          yes yes no   11377  0
+PPNMJO+Arial                         TrueType          WinAnsi          yes yes no   11389  0
+PPNMKO+TimesNewRoman                 TrueType          WinAnsi          yes yes no   11390  0
+PPNMKP+TimesNewRoman,Italic          TrueType          WinAnsi          yes yes no   11391  0
+PPNMMB+TimesNewRoman,Bold            TrueType          WinAnsi          yes yes no   11392  0
+SymbolMT-Identity-H                  CID Type 0C       Identity-H       yes no  no   11393  0
+GMGPHH+Arial                         TrueType          WinAnsi          yes yes no   11416  0
+GMGPIJ+TimesNewRoman                 TrueType          WinAnsi          yes yes no   11417  0
+GMGPJK+SymbolMT                      CID TrueType      Identity-H       yes yes yes  11418  0
+GMHAAJ+TimesNewRoman,Italic          TrueType          WinAnsi          yes yes no   11419  0
+CPOCPN+TimesNewRoman                 TrueType          WinAnsi          yes yes no   11454  0
+CPODAP+TimesNewRoman,Italic          TrueType          WinAnsi          yes yes no   11455  0
+CPODBP+SymbolMT                      CID TrueType      Identity-H       yes yes yes  11456  0
+CPODCA+MTExtra                       CID TrueType      Identity-H       yes yes no   11457  0
+CPODDC+Arial                         TrueType          WinAnsi          yes yes no   11458  0
+DNGADM+TimesNewRoman,Bold            TrueType          WinAnsi          yes yes no   11482  0
+DNGBDI+Arial                         TrueType          WinAnsi          yes yes no   11483  0
+DNGBEJ+SymbolMT                      CID TrueType      Identity-H       yes yes yes  11484  0
+DNGBKJ+TimesNewRoman                 TrueType          WinAnsi          yes yes no   11485  0
+DNGBMK+TimesNewRoman,Italic          TrueType          WinAnsi          yes yes no   11486  0
+JPNMEP+TimesNewRoman,Bold            CID TrueType      Identity-H       yes yes yes  11571  0
+JPNMFP+TimesNewRoman,Bold            TrueType          WinAnsi          yes yes no   11572  0
+JPNMJA+TimesNewRoman                 TrueType          WinAnsi          yes yes no   11573  0
+JPNMLB+Arial                         TrueType          WinAnsi          yes yes no   11574  0
+JPNMOB+SymbolMT                      CID TrueType      Identity-H       yes yes yes  11575  0
+JPNNIA+TimesNewRoman,Italic          TrueType          WinAnsi          yes yes no   11576  0
+JPNNJA+MTExtra                       CID TrueType      Identity-H       yes yes no   11577  0
+LAOEGK+TimesNewRoman,Bold            CID TrueType      Identity-H       yes yes yes  11607  0
+LAOEIK+TimesNewRoman,Bold            TrueType          WinAnsi          yes yes no   11608  0
+LAOEJM+TimesNewRoman                 TrueType          WinAnsi          yes yes no   11609  0
+LAOFOG+TimesNewRoman,Italic          TrueType          WinAnsi          yes yes no   11610  0
+LAOFPH+SymbolMT                      CID TrueType      Identity-H       yes yes yes  11611  0
+LAOGAH+MTExtra                       CID TrueType      Identity-H       yes yes no   11612  0
+LAOGHH+Arial                         TrueType          WinAnsi          yes yes no   11613  0
+MJGGIE+TimesNewRoman,Bold            TrueType          WinAnsi          yes yes no   11644  0
+MJGGJG+TimesNewRoman                 TrueType          WinAnsi          yes yes no   11645  0
+MJGHED+SymbolMT                      CID TrueType      Identity-H       yes yes yes  11646  0
+MJGHGE+Arial                         TrueType          WinAnsi          yes yes no   11647  0
+MJGIGP+TimesNewRoman,Italic          TrueType          WinAnsi          yes yes no   11648  0
+MJGIIA+MTExtra                       CID TrueType      Identity-H       yes yes no   11649  0
+NPNGBE+TimesNewRoman,Bold            TrueType          WinAnsi          yes yes no   11676  0
+NPNGDG+TimesNewRoman                 TrueType          WinAnsi          yes yes no   11677  0
+NPNJPB+Arial                         TrueType          WinAnsi          yes yes no   11678  0
+NPNKAB+SymbolMT                      CID TrueType      Identity-H       yes yes yes  11679  0
+NPNKLP+TimesNewRoman,Italic          TrueType          WinAnsi          yes yes no   11680  0

@@ -1,0 +1,1120 @@
+{
+  "status": "PASS within the stated viewer/layout scope; owner acceptance and PhaseB are separate",
+  "built_from": "54596d103cfd380f2ce935ea4d71162b567d2ef6",
+  "reviewer": "root, actual image and configured-reader review",
+  "date_utc": "2026-11-05T13:47:37.632665+00:00",
+  "pdfs": [
+    {
+      "pdf": "archive/Archive.pdf",
+      "pages": 683,
+      "pdf_sha256": "3a5d5f0c26dc338baeee4cd8933169a358c907abe0f0c482bd9a1667f5b64fba"
+    },
+    {
+      "pdf": "archivenew/ArchiveNew.pdf",
+      "pages": 6,
+      "pdf_sha256": "8ceae940854d75f45f90a8921d6287cf57ab15d7477bb6c998c47c467f0f66a7"
+    }
+  ],
+  "inputs_and_zip_proof": {
+    "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/input-and-relocation-proof.json",
+    "sha256": "34ae2a8bf921efec5e7f5e70b53211749148cab562c474abc9930ea53c3f5edb"
+  },
+  "all_page_visual_coverage": {
+    "main": 683,
+    "staged": 6,
+    "method": "actual candidate atlas inspection of every page, retained for 667 main + 5 staged pages by exact final 60dpi PNG hashes; all 16 + 1 changed pages reinspected at 144dpi",
+    "comparison": "/private/tmp/problemarium-book-qa/frozen-54596d1/exact-page-comparison.json",
+    "comparison_sha256": "f3e8b90fc751171655dad8a0d326ca3bdc5761f382833acd8a8578d4a4ff0f58"
+  },
+  "reading_size_144dpi": {
+    "main_pages": [
+      21,
+      22,
+      31,
+      52,
+      62,
+      80,
+      89,
+      91,
+      92,
+      94,
+      96,
+      97,
+      98,
+      99,
+      100,
+      123,
+      132,
+      133,
+      149,
+      150,
+      172,
+      173,
+      182,
+      192,
+      198,
+      206,
+      207,
+      208,
+      210,
+      211,
+      214,
+      217,
+      220,
+      266,
+      268,
+      269,
+      270,
+      271,
+      272,
+      273,
+      277,
+      278,
+      338,
+      339,
+      340,
+      341,
+      342,
+      343,
+      344,
+      345,
+      353,
+      354,
+      355,
+      384,
+      420,
+      427,
+      430,
+      431,
+      433,
+      434,
+      453,
+      454,
+      464,
+      477,
+      478,
+      479,
+      480,
+      481,
+      482,
+      483,
+      484,
+      491,
+      503,
+      504,
+      505,
+      506,
+      507,
+      508,
+      509,
+      532,
+      538,
+      647,
+      661,
+      662,
+      663,
+      664,
+      667,
+      668,
+      669,
+      676,
+      677,
+      678,
+      679,
+      680,
+      681,
+      682,
+      683
+    ],
+    "staged_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "scaled_figure_calls_covered": 52,
+    "intrinsic_rotation_pages": [
+      80,
+      123,
+      198,
+      220,
+      340,
+      420,
+      509
+    ],
+    "longest_caption_pages": [
+      464,
+      217
+    ],
+    "records": [
+      {
+        "book": "main",
+        "page": 21,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0021.png",
+        "sha256": "f00b0383fe3ce28babb8fdca8fbf30e57f88923fc950770ba4b4d571130193d6",
+        "old_render_sha256": "f00b0383fe3ce28babb8fdca8fbf30e57f88923fc950770ba4b4d571130193d6",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 22,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0022.png",
+        "sha256": "26b223ef065785541fd33c408e44235f8ed46e2bd43bf74c4e1f6ef3413189ef",
+        "old_render_sha256": "26b223ef065785541fd33c408e44235f8ed46e2bd43bf74c4e1f6ef3413189ef",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 31,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0031.png",
+        "sha256": "759644d97fd4502068602196dd9f3fe96d79f09e3ffd14958e32307598692ab5",
+        "old_render_sha256": "759644d97fd4502068602196dd9f3fe96d79f09e3ffd14958e32307598692ab5",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 52,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0052.png",
+        "sha256": "9666ec8756163b989c276727a3e303e0b35ce5b8642d7141eb8ee53d62243015",
+        "old_render_sha256": "9666ec8756163b989c276727a3e303e0b35ce5b8642d7141eb8ee53d62243015",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 62,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0062.png",
+        "sha256": "a2aa8093d2d1df09d2b895e7f76e5479d39096821d4b949a4e5b3152096b3fa9",
+        "old_render_sha256": "a2aa8093d2d1df09d2b895e7f76e5479d39096821d4b949a4e5b3152096b3fa9",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 80,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0080.png",
+        "sha256": "960b632258c0b3a98a29c7696e4ba16a68f27a3376f5fae7423109c18282526a",
+        "old_render_sha256": null,
+        "review_method": "actual final 144dpi image review",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 89,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0089.png",
+        "sha256": "2b23b676021704f9021cf60a122ffaa1c1bd7edd890fb1e0e5ff992a72053c37",
+        "old_render_sha256": "2b23b676021704f9021cf60a122ffaa1c1bd7edd890fb1e0e5ff992a72053c37",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 91,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0091.png",
+        "sha256": "cc6fc02f325f04786c38144e93949f5f153a642c03db7ccb706cc0fb6d474ad3",
+        "old_render_sha256": "cc6fc02f325f04786c38144e93949f5f153a642c03db7ccb706cc0fb6d474ad3",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 92,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0092.png",
+        "sha256": "542f4c8cc5da7186151cebe38002aea97d52ef97930809a0060c0d42a141cb43",
+        "old_render_sha256": "542f4c8cc5da7186151cebe38002aea97d52ef97930809a0060c0d42a141cb43",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 94,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0094.png",
+        "sha256": "2b7740fa3df96fde6c0204aed866f819add9f2fc5fbc7cd4fdeea75072939205",
+        "old_render_sha256": "2b7740fa3df96fde6c0204aed866f819add9f2fc5fbc7cd4fdeea75072939205",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 96,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0096.png",
+        "sha256": "1366d1f69e8f3b54ec36971638efeaafe8ba4acc3b83360d052186e418970c02",
+        "old_render_sha256": "1366d1f69e8f3b54ec36971638efeaafe8ba4acc3b83360d052186e418970c02",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 97,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0097.png",
+        "sha256": "3ff0c829f06a018891f6abe934642065da05533beddf1f0d46bd8f8041ea248a",
+        "old_render_sha256": "3ff0c829f06a018891f6abe934642065da05533beddf1f0d46bd8f8041ea248a",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 98,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0098.png",
+        "sha256": "965d611c7462e7a36b2e5874b8546e6798d4df2bf9cccba149ae6f95e4e89fa4",
+        "old_render_sha256": "965d611c7462e7a36b2e5874b8546e6798d4df2bf9cccba149ae6f95e4e89fa4",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 99,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0099.png",
+        "sha256": "241d2e02961979f455937e3d569133de4a7299e1615a334662af75e1ba36ca05",
+        "old_render_sha256": "241d2e02961979f455937e3d569133de4a7299e1615a334662af75e1ba36ca05",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 100,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0100.png",
+        "sha256": "72cb36c1c02a2a72cd800f0c293efc01df6387c66dfad96a4ee2320fb63f3b01",
+        "old_render_sha256": "72cb36c1c02a2a72cd800f0c293efc01df6387c66dfad96a4ee2320fb63f3b01",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 123,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0123.png",
+        "sha256": "3d9c65837cb4aeea3dbd2e059d609e54de75d387688e71c2b2342414d18e17af",
+        "old_render_sha256": null,
+        "review_method": "actual final 144dpi image review",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 132,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0132.png",
+        "sha256": "d55dc8f58ce1157727f8dba3f2206d55dc3219e2e750c400b22e1ed9808dc04f",
+        "old_render_sha256": "d55dc8f58ce1157727f8dba3f2206d55dc3219e2e750c400b22e1ed9808dc04f",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 133,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0133.png",
+        "sha256": "4fc950fae480002bf0018283fb57a67b7c5213074ec42501df551bafd7986bb7",
+        "old_render_sha256": "4fc950fae480002bf0018283fb57a67b7c5213074ec42501df551bafd7986bb7",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 149,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0149.png",
+        "sha256": "43cfdedf3dc8c136bb0c41f977860787feaf64a275752e6f1e252f25358ea370",
+        "old_render_sha256": "43cfdedf3dc8c136bb0c41f977860787feaf64a275752e6f1e252f25358ea370",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 150,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0150.png",
+        "sha256": "af8b0c26c98d7d56a1acc4c7feb8a013ed76bf4a86d4579517e77b679fdbc841",
+        "old_render_sha256": "af8b0c26c98d7d56a1acc4c7feb8a013ed76bf4a86d4579517e77b679fdbc841",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 172,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0172.png",
+        "sha256": "384c4a3f0627399ba9f6670e9f1fc36c9198acb2cb1843fc07e754a521b38a62",
+        "old_render_sha256": "384c4a3f0627399ba9f6670e9f1fc36c9198acb2cb1843fc07e754a521b38a62",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 173,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0173.png",
+        "sha256": "02e26f9b022271e7c3819002c54c7fe5fc6a025ce2bdaadddb14e2dc90485c00",
+        "old_render_sha256": "02e26f9b022271e7c3819002c54c7fe5fc6a025ce2bdaadddb14e2dc90485c00",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 182,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0182.png",
+        "sha256": "378731463c4f5b18ece6e2849e18e28d9ad36b9231e9c73c0e72f6f527b32616",
+        "old_render_sha256": "378731463c4f5b18ece6e2849e18e28d9ad36b9231e9c73c0e72f6f527b32616",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 192,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0192.png",
+        "sha256": "e54fb77fbd8f7a729152c6666925169298a8ae607d69710b5c9701feb1e4e7fc",
+        "old_render_sha256": "e54fb77fbd8f7a729152c6666925169298a8ae607d69710b5c9701feb1e4e7fc",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 198,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0198.png",
+        "sha256": "54b6ffab32b9e62f3f37e25a43fcfba247995de4f29de435666781ed3640d50f",
+        "old_render_sha256": "54b6ffab32b9e62f3f37e25a43fcfba247995de4f29de435666781ed3640d50f",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 206,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0206.png",
+        "sha256": "c0e7d92450cf500b4607752f12a23616e5d34c4a5cbc1df8bb089def63c23864",
+        "old_render_sha256": "c0e7d92450cf500b4607752f12a23616e5d34c4a5cbc1df8bb089def63c23864",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 207,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0207.png",
+        "sha256": "71d3d730a67a1f3052c30de771f792f090226e5af641c4ce0a751a9fe61c11d9",
+        "old_render_sha256": "71d3d730a67a1f3052c30de771f792f090226e5af641c4ce0a751a9fe61c11d9",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 208,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0208.png",
+        "sha256": "f396105dab97cfba260dfb1bb31dc2b852db896d3146b0b352222b31652463d4",
+        "old_render_sha256": "f396105dab97cfba260dfb1bb31dc2b852db896d3146b0b352222b31652463d4",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 210,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0210.png",
+        "sha256": "91a8a195e32beeeee348933d1d9754f27699f49d8ffaed774571afa8008bf06a",
+        "old_render_sha256": "91a8a195e32beeeee348933d1d9754f27699f49d8ffaed774571afa8008bf06a",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 211,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0211.png",
+        "sha256": "db016311c4595f97de27dec3796352cd4166096ba763ea9ae4d897c1c92315fa",
+        "old_render_sha256": "db016311c4595f97de27dec3796352cd4166096ba763ea9ae4d897c1c92315fa",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 214,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0214.png",
+        "sha256": "29dca6215282424bb0aec0f12b8fdf0d59ddfbfd6062166b93aa4f7dfd88ffed",
+        "old_render_sha256": "29dca6215282424bb0aec0f12b8fdf0d59ddfbfd6062166b93aa4f7dfd88ffed",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 217,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0217.png",
+        "sha256": "551dd296504e9c89bbce2936eeb228059b2da4d67f549bb544c9ff283fe8f66c",
+        "old_render_sha256": null,
+        "review_method": "actual final 144dpi image review",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 220,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0220.png",
+        "sha256": "262b75d470c0c227c075e137f4eb93a7ac904ad3afea9814c3200bf33209f4b1",
+        "old_render_sha256": null,
+        "review_method": "actual final 144dpi image review",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 266,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0266.png",
+        "sha256": "c5c34fa3e89260f690042add5835ed35b3699357ca39e76e059bd604ed994287",
+        "old_render_sha256": "c5c34fa3e89260f690042add5835ed35b3699357ca39e76e059bd604ed994287",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 268,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0268.png",
+        "sha256": "6f96488aafdddbd1771574674def6967fdcefed39e652d2c576209c0327c0296",
+        "old_render_sha256": "6f96488aafdddbd1771574674def6967fdcefed39e652d2c576209c0327c0296",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 269,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0269.png",
+        "sha256": "8e3f71e9f422543672a0d4e9d482c1b17822467727a70f9b0ed7edbffef7c242",
+        "old_render_sha256": "8e3f71e9f422543672a0d4e9d482c1b17822467727a70f9b0ed7edbffef7c242",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 270,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0270.png",
+        "sha256": "4bf077cc542bc9f73f6bdd9f2b900b3e164cd4f514890a30541d5d1b89aa9e81",
+        "old_render_sha256": "4bf077cc542bc9f73f6bdd9f2b900b3e164cd4f514890a30541d5d1b89aa9e81",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 271,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0271.png",
+        "sha256": "29f2091350c145d8b6b8e7f1548b9f626d34b53a359255a637bd1f03d16c46a0",
+        "old_render_sha256": "29f2091350c145d8b6b8e7f1548b9f626d34b53a359255a637bd1f03d16c46a0",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 272,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0272.png",
+        "sha256": "d75100939c98bb19ec59fdb462742d1825ae5d403bb9ba906b86ce6bc474e2df",
+        "old_render_sha256": "d75100939c98bb19ec59fdb462742d1825ae5d403bb9ba906b86ce6bc474e2df",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 273,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0273.png",
+        "sha256": "4e804f91125508bb50d4a657adaab71f20d2bca37a0bb3e6ae73ff3edf782a26",
+        "old_render_sha256": "4e804f91125508bb50d4a657adaab71f20d2bca37a0bb3e6ae73ff3edf782a26",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 277,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0277.png",
+        "sha256": "5c732991f52a509ac6dce63f517b7e3879ef28bc0f5eea4dab680e9697e9f353",
+        "old_render_sha256": "5c732991f52a509ac6dce63f517b7e3879ef28bc0f5eea4dab680e9697e9f353",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 278,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0278.png",
+        "sha256": "064e9b6ffe5ec967869154089e83b83704687303ea046fc3d97b8630b934652f",
+        "old_render_sha256": "064e9b6ffe5ec967869154089e83b83704687303ea046fc3d97b8630b934652f",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 338,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0338.png",
+        "sha256": "b4458cbdabd92f959476d8e1b08614c600a9bf31dfe775b8889e494254b7abe3",
+        "old_render_sha256": "b4458cbdabd92f959476d8e1b08614c600a9bf31dfe775b8889e494254b7abe3",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 339,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0339.png",
+        "sha256": "1fc5ace4adedfc2fa88d99d17b73d37671534a86e9afec87515cc8068bb06802",
+        "old_render_sha256": "1fc5ace4adedfc2fa88d99d17b73d37671534a86e9afec87515cc8068bb06802",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 340,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0340.png",
+        "sha256": "3077c27fc919a5e2f00e4e1971921b93562bfb75296e296541757275f4442305",
+        "old_render_sha256": "3077c27fc919a5e2f00e4e1971921b93562bfb75296e296541757275f4442305",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 341,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0341.png",
+        "sha256": "460e44500da8682fc1838030ae0083ca73c874333253824e6ea0cfebccf56596",
+        "old_render_sha256": "460e44500da8682fc1838030ae0083ca73c874333253824e6ea0cfebccf56596",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 342,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0342.png",
+        "sha256": "9c501847ed75116499b10544aca5c1c2b9f18eadb2967930be38a7d1d9728691",
+        "old_render_sha256": "9c501847ed75116499b10544aca5c1c2b9f18eadb2967930be38a7d1d9728691",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 343,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0343.png",
+        "sha256": "7fe51ca70e2796368943bcad1719a8b0af246420febb0abeea61de544ffcf416",
+        "old_render_sha256": "7fe51ca70e2796368943bcad1719a8b0af246420febb0abeea61de544ffcf416",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 344,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0344.png",
+        "sha256": "82b0344eb8ca35f3e931534b6117b6e70161b946bcfebf1f018548e121acd7d1",
+        "old_render_sha256": "82b0344eb8ca35f3e931534b6117b6e70161b946bcfebf1f018548e121acd7d1",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 345,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0345.png",
+        "sha256": "8d13196415316498d3700085a09bb16b1fd2768db7846588ff2eac2c32f4f791",
+        "old_render_sha256": "8d13196415316498d3700085a09bb16b1fd2768db7846588ff2eac2c32f4f791",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 353,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0353.png",
+        "sha256": "863040a0e73931e439c177c355d45af0de0c0d01b271d785cc0eb1cbc5cfdf84",
+        "old_render_sha256": "863040a0e73931e439c177c355d45af0de0c0d01b271d785cc0eb1cbc5cfdf84",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 354,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0354.png",
+        "sha256": "41a99afdaa309303dd213913a49e22c315afaf135e9dfab92fe61ddfc9745975",
+        "old_render_sha256": "41a99afdaa309303dd213913a49e22c315afaf135e9dfab92fe61ddfc9745975",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 355,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0355.png",
+        "sha256": "610835c7318b5a6b41e38272869293da500a808c1e7fb3fc74c7d6f6992d8097",
+        "old_render_sha256": "610835c7318b5a6b41e38272869293da500a808c1e7fb3fc74c7d6f6992d8097",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 384,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0384.png",
+        "sha256": "1b4dfc7fd83671da61c5c8020ce69d878e6a2df3600081dfaf00249a5a9f7fe2",
+        "old_render_sha256": "1b4dfc7fd83671da61c5c8020ce69d878e6a2df3600081dfaf00249a5a9f7fe2",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 420,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0420.png",
+        "sha256": "e596e53ea29105d8ff321ea9e496ac7dbdafe4217b4e59389f06899828b267d9",
+        "old_render_sha256": null,
+        "review_method": "actual final 144dpi image review",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 427,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0427.png",
+        "sha256": "792eeac499e1c50a6ce4302a98b69cc716f1232d73c6fa49f2b9db0cbcffb4d6",
+        "old_render_sha256": "792eeac499e1c50a6ce4302a98b69cc716f1232d73c6fa49f2b9db0cbcffb4d6",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 430,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0430.png",
+        "sha256": "3f7a8a3046ea264d4e83328787fa5a6610ccc04c8ca152950c2b350338bbd5cf",
+        "old_render_sha256": "3f7a8a3046ea264d4e83328787fa5a6610ccc04c8ca152950c2b350338bbd5cf",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 433,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0433.png",
+        "sha256": "74f1214d7d73f2ea34e16ad4dcf4b82ddc3f691f3682555aba97217869c61b81",
+        "old_render_sha256": "74f1214d7d73f2ea34e16ad4dcf4b82ddc3f691f3682555aba97217869c61b81",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 453,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0453.png",
+        "sha256": "e6d651b6b0e5cf383036f419b9ae5ed74de77465ccc493692e5858b5565ffe81",
+        "old_render_sha256": "e6d651b6b0e5cf383036f419b9ae5ed74de77465ccc493692e5858b5565ffe81",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 454,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0454.png",
+        "sha256": "991ff75d445e5fbff368b9970c77d49136ecb4bbad02b4cd04d6f0cc386ec8f2",
+        "old_render_sha256": "991ff75d445e5fbff368b9970c77d49136ecb4bbad02b4cd04d6f0cc386ec8f2",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 464,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0464.png",
+        "sha256": "ce2e29707a22478ae15d5f503d155d44d75e3118daa2f319a3c1c2e4f18d5d23",
+        "old_render_sha256": null,
+        "review_method": "actual final 144dpi image review",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 477,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0477.png",
+        "sha256": "10454a8eba7f4544335fbf626d2b0ee458a24fa7f2c3d699e97299bbdc80702d",
+        "old_render_sha256": "10454a8eba7f4544335fbf626d2b0ee458a24fa7f2c3d699e97299bbdc80702d",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 478,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0478.png",
+        "sha256": "db82487bcab934d8a8faf648bd1a06f99b671685ebd0c872851be0dd110ac798",
+        "old_render_sha256": "db82487bcab934d8a8faf648bd1a06f99b671685ebd0c872851be0dd110ac798",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 479,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0479.png",
+        "sha256": "2b45caf14f5205d9e06edcb2c475d396bacc347bc73312969879a852888d84e0",
+        "old_render_sha256": "2b45caf14f5205d9e06edcb2c475d396bacc347bc73312969879a852888d84e0",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 480,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0480.png",
+        "sha256": "ec161979df12f06c70cf3e9a75f6c017526505339d68d1087ba432a949b27eff",
+        "old_render_sha256": "ec161979df12f06c70cf3e9a75f6c017526505339d68d1087ba432a949b27eff",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 481,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0481.png",
+        "sha256": "248937c96bc45ea531a4bba7327a637b8e999dc21c6557cc054002277c11038a",
+        "old_render_sha256": "248937c96bc45ea531a4bba7327a637b8e999dc21c6557cc054002277c11038a",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 482,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0482.png",
+        "sha256": "82c2ed0ba9f349bd411f9a208e7bb373029c17090133cf327e35ce23bf9a0991",
+        "old_render_sha256": "82c2ed0ba9f349bd411f9a208e7bb373029c17090133cf327e35ce23bf9a0991",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 483,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0483.png",
+        "sha256": "0f68b29f541bf8ee792e6b292ac41c51a5e55117e13e8407bd95bd9858cd7f20",
+        "old_render_sha256": "0f68b29f541bf8ee792e6b292ac41c51a5e55117e13e8407bd95bd9858cd7f20",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 484,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0484.png",
+        "sha256": "a9d3d6ecabb19a7528a595ad8cc4c10e1b2f839bc94a2ce6e287e1780a805442",
+        "old_render_sha256": "a9d3d6ecabb19a7528a595ad8cc4c10e1b2f839bc94a2ce6e287e1780a805442",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 491,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0491.png",
+        "sha256": "10e818051d9e3766d1dc294d758230fa56021840f79770efb1b6eaf32110fc4f",
+        "old_render_sha256": "10e818051d9e3766d1dc294d758230fa56021840f79770efb1b6eaf32110fc4f",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 503,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0503.png",
+        "sha256": "f584e4d7158407868cf8ddc335c2392079effd0452116e078ddc9425ea07fc5c",
+        "old_render_sha256": "f584e4d7158407868cf8ddc335c2392079effd0452116e078ddc9425ea07fc5c",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 504,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0504.png",
+        "sha256": "ed27c7008ec7410cfd9e64245dbc64eb10d548c499e48633e62949a941b9b0c4",
+        "old_render_sha256": "ed27c7008ec7410cfd9e64245dbc64eb10d548c499e48633e62949a941b9b0c4",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 505,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0505.png",
+        "sha256": "423d19174d56ceea1b7363969c1e09d1458d50b4c963818b80a7b5bc795921f5",
+        "old_render_sha256": "423d19174d56ceea1b7363969c1e09d1458d50b4c963818b80a7b5bc795921f5",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 506,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0506.png",
+        "sha256": "41df7bfbb3bde99cd19b51bdffb56df84cba649d784e9741707204be322f9bf8",
+        "old_render_sha256": "41df7bfbb3bde99cd19b51bdffb56df84cba649d784e9741707204be322f9bf8",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 507,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0507.png",
+        "sha256": "85460c0f98d7f1d77227446eafbe71d7ec9c23970411ad32dcd87c212215f777",
+        "old_render_sha256": "85460c0f98d7f1d77227446eafbe71d7ec9c23970411ad32dcd87c212215f777",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 508,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0508.png",
+        "sha256": "c359375921196e27a49e79b1fd906a28a7e6655f32deee86adb1da93758a480d",
+        "old_render_sha256": "c359375921196e27a49e79b1fd906a28a7e6655f32deee86adb1da93758a480d",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 509,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0509.png",
+        "sha256": "60e1e4108127819c3302947352c6527e0b67027fb907900dc7d9e1f5b678ce7b",
+        "old_render_sha256": "60e1e4108127819c3302947352c6527e0b67027fb907900dc7d9e1f5b678ce7b",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 532,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0532.png",
+        "sha256": "f184935e6ad78ffcd691de72de3f8c58392463124a076526b7596c83a92e88bb",
+        "old_render_sha256": "f184935e6ad78ffcd691de72de3f8c58392463124a076526b7596c83a92e88bb",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 538,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0538.png",
+        "sha256": "9c080ea743a9ea02bdd85bd174224c160bab66e73bdd27e83cfb59dcd17bad75",
+        "old_render_sha256": "9c080ea743a9ea02bdd85bd174224c160bab66e73bdd27e83cfb59dcd17bad75",
+        "review_method": "actual old 144dpi image review carried by exact final 144dpi PNG identity",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 647,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0647.png",
+        "sha256": "50836455d852c5c00cd2deb64a35708a12e40dea2f71bee0f5d1c00b001f7dea",
+        "old_render_sha256": null,
+        "review_method": "actual final 144dpi image review",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 661,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0661.png",
+        "sha256": "3ac0b092f5c4b7cb816df0a9b91c0871e2120c3ea1067c8bdef9dd68adaa7da1",
+        "old_render_sha256": null,
+        "review_method": "actual final 144dpi image review",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 662,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0662.png",
+        "sha256": "79890e2177e77b812cf23e4cd79f16380affd5bce629e44588116f2ceecd9079",
+        "old_render_sha256": null,
+        "review_method": "actual final 144dpi image review",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 663,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0663.png",
+        "sha256": "993f1d544d07518d83c7a1db465952e02f2c18189d3db8652ca314215fcdf62a",
+        "old_render_sha256": null,
+        "review_method": "actual final 144dpi image review",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 664,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0664.png",
+        "sha256": "c36accb0158d60e38ea23f39104ee9721b1b9fa764dc116272778e3352c07d18",
+        "old_render_sha256": null,
+        "review_method": "actual final 144dpi image review",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 667,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0667.png",
+        "sha256": "31b57b023c8edae5ad5eddeb31276e48eeb6291575f420eefecb81e5c5aa2ff6",
+        "old_render_sha256": null,
+        "review_method": "actual final 144dpi image review",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 668,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0668.png",
+        "sha256": "cccc174aae24805a4828ee3cbf54dfb15939d1d26856ddd392bf35c4d8b539af",
+        "old_render_sha256": null,
+        "review_method": "actual final 144dpi image review",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 669,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0669.png",
+        "sha256": "160b21fa2354a2d9814f33a3fa832de84b890143b0163247e3aa8791486fcf97",
+        "old_render_sha256": null,
+        "review_method": "actual final 144dpi image review",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 676,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0676.png",
+        "sha256": "94cc826d9ab5e641b46f3209bc2ae291dbc21013d0e1bd80cab6619da9b81845",
+        "old_render_sha256": null,
+        "review_method": "actual final 144dpi image review",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 677,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0677.png",
+        "sha256": "37eddc3c1e0adb7fa9dcf4df73898ee18629e0b1357bde5e1a186e689a952882",
+        "old_render_sha256": null,
+        "review_method": "actual final 144dpi image review",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 678,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0678.png",
+        "sha256": "2537e9bf0964633b59851c82925fdba0d9ecc7caa1ac5c39493f01e31f1e64ad",
+        "old_render_sha256": null,
+        "review_method": "actual final 144dpi image review",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 679,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0679.png",
+        "sha256": "344741942b46f8d4ca7adccfe1b35a29f6f7b49cba49f5a7ebc561d634662c46",
+        "old_render_sha256": null,
+        "review_method": "actual final 144dpi image review",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 680,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0680.png",
+        "sha256": "f5ee5a0e0733d3df668f1664ef68cff10f86368d021c0254fe5ca877eb2a4b6e",
+        "old_render_sha256": null,
+        "review_method": "actual final 144dpi image review",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 681,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0681.png",
+        "sha256": "f3742c0dfd75738cc1969a041d307fb5c344662794e9a93764996428491a37bc",
+        "old_render_sha256": null,
+        "review_method": "actual final 144dpi image review",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 682,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0682.png",
+        "sha256": "df739d8406aeabd6bd61e2fbb9ec07e7c4d5789a5bee28ad5ece11c308f523db",
+        "old_render_sha256": null,
+        "review_method": "actual final 144dpi image review",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 683,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0683.png",
+        "sha256": "731f8a733e57d90a50166e657abd399e778e1de328ff62f080a3d864eb382e64",
+        "old_render_sha256": null,
+        "review_method": "actual final 144dpi image review",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "staged",
+        "page": 1,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/staged-page-0001.png",
+        "sha256": "de9487b3ed32c784f974facc05059917e7713bb9c937879e5e749b927c16d18b",
+        "old_render_sha256": "de9487b3ed32c784f974facc05059917e7713bb9c937879e5e749b927c16d18b",
+        "review_method": "actual final 144dpi image review",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "staged",
+        "page": 2,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/staged-page-0002.png",
+        "sha256": "7ac979ada8c7bcfb94fef5258bfaf7511e054815c07fc4cc6edc068775bba027",
+        "old_render_sha256": "7ac979ada8c7bcfb94fef5258bfaf7511e054815c07fc4cc6edc068775bba027",
+        "review_method": "actual final 144dpi image review",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "staged",
+        "page": 3,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/staged-page-0003.png",
+        "sha256": "d291032f69e78847ce0002bd5b57ddaf2e8cc4b88468d7e90d42cc1f9f397956",
+        "old_render_sha256": "d291032f69e78847ce0002bd5b57ddaf2e8cc4b88468d7e90d42cc1f9f397956",
+        "review_method": "actual final 144dpi image review",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "staged",
+        "page": 4,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/staged-page-0004.png",
+        "sha256": "60d5f7701932997ec25c8d1c54c64fe49a0126a26761585ba5b2cc5b3555659c",
+        "old_render_sha256": "60d5f7701932997ec25c8d1c54c64fe49a0126a26761585ba5b2cc5b3555659c",
+        "review_method": "actual final 144dpi image review",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "staged",
+        "page": 5,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/staged-page-0005.png",
+        "sha256": "383ec1d727282356da3aa8297840d7cec174d761fafa586618d0bcf7124aff80",
+        "old_render_sha256": "383ec1d727282356da3aa8297840d7cec174d761fafa586618d0bcf7124aff80",
+        "review_method": "actual final 144dpi image review",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "staged",
+        "page": 6,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/staged-page-0006.png",
+        "sha256": "be3169f08a09a4fea9ffe317e43870e2ee24877b5d48de8ac9a64083d90f4847",
+        "old_render_sha256": "846752500355c6f4693ff9acf62b8f8fa7f4bc9f9dc782ca51eb303915675f17",
+        "review_method": "actual final 144dpi image review",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 431,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0431.png",
+        "sha256": "9dbc8d0850bab410446ff842bf2b098e936daac94e90b28fb0ea4827e04c35ac",
+        "old_render_sha256": null,
+        "review_method": "actual final 144dpi image review",
+        "visual_result": "PASS; complete content and clear page furniture"
+      },
+      {
+        "book": "main",
+        "page": 434,
+        "path": "/private/tmp/problemarium-book-qa/frozen-54596d1/full-size-144/main-page-0434.png",
+        "sha256": "a52e60302603851fe91f1b2f828484c2464379ceb1beac6ff46e02578556e14b",
+        "old_render_sha256": null,
+        "review_method": "actual final 144dpi image review",
+        "visual_result": "PASS; complete content and clear page furniture"
+      }
+    ]
+  },
+  "viewer": {
+    "result": "40/40 actual UI clicks/downloads PASS; staged opened with 0 attachment actions",
+    "record": "/private/tmp/problemarium-book-qa/frozen-54596d1/actual-viewer-01/viewer-results.json",
+    "sha256": "8d3e725a1ba01140c47a92952d511db39afab9f6665ba4de2805adc686238b38",
+    "configuration": "Official PDF.js generic viewer; explicit docBaseUrl equals loaded PDF URL; loopback HTTP only; intended targets served with attachment Content-Disposition; external requests blocked.",
+    "limits": "No native Preview, file://, Firefox GUI or universal-viewer claim."
+  },
+  "font_diagnostics": {
+    "main": {
+      "file": "/private/tmp/problemarium-book-qa/frozen-54596d1/main-layout-01/pdffonts.txt",
+      "sha256": "f7da2973b163172ff3173069e5657cb5ae3786b9eacff6fb9f82261619dfa3e2",
+      "font_resource_rows": 831,
+      "unembedded_resource_rows": 176,
+      "unembedded_names": [
+        "ArialMT",
+        "Helvetica",
+        "Symbol",
+        "Times-Italic",
+        "Times-Roman",
+        "TimesNewRomanPS-BoldMT",
+        "TimesNewRomanPS-ItalicMT",
+        "TimesNewRomanPSMT"
+      ]
+    },
+    "staged": {
+      "file": "/private/tmp/problemarium-book-qa/frozen-54596d1/staged-layout-01/pdffonts.txt",
+      "sha256": "dbfae42b84e9050d68b4dc01011712d35e4e0e3d9908910639922cbee1ecd275",
+      "font_resource_rows": 10,
+      "unembedded_resource_rows": 0,
+      "unembedded_names": []
+    }
+  },
+  "limits": [
+    "Poppler 26.04 pdftotext bbox/layout aborts on both the controlled fixture and books; unavailable is not a zero-error result. Retained logs, strict TeX geometry checks and actual visual inspection are the available evidence.",
+    "Legacy scans, embedded source-page typography, and font substitution remain; no asset replot/retyping or universal-viewer claim.",
+    "Main page21 has inherited plain-text parameter-array typography; complete and unclipped.",
+    "P2-12 missing plus and script-name mismatch remain held pending the separate owner decision. This layout result does not certify all mathematics or native MATLAB/Simulink."
+  ],
+  "preserved_failed_preparation": "/private/tmp/problemarium-book-qa/frozen-54596d1-failed-schema-preparation"
+}

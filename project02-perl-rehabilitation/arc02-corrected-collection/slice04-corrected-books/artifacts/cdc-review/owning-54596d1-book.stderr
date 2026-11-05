@@ -1,0 +1,7 @@
+# Poppler extracted reference proof: FIRST-P-REFERENCE-BEGIN (1) FIRST-P-REFERENCE-END
+# Poppler extracted reference proof: SECOND-P-REFERENCE-BEGIN (2) SECOND-P-REFERENCE-END
+# Poppler extracted reference proof: FIRST-S-REFERENCE-BEGIN (3) FIRST-S-REFERENCE-END
+Problemarium build: ambiguous legacy \probref 'Repeated title' in '/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium book fixture ;7u7Ct1/source with spaces/Problems/01-Topic/001-First/First.tex'; use an id:Problems/.../P or /S reference
+Problemarium build: ambiguous legacy \probref 'Repeated title Solution' in '/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium book fixture ;7u7Ct1/source with spaces/Problems/01-Topic/001-First/First.tex'; use an id:Problems/.../P or /S reference
+Problemarium build: unresolved \probref 'Not a selected title' in '/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium book fixture ;7u7Ct1/source with spaces/Problems/01-Topic/001-First/First.tex'
+Problemarium build: final TeX pass has undefined reference; see retained log '/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium book fixture ;7u7Ct1/.problemarium-build-vpF4YT/archive/pdflatex-pass-3.log'
