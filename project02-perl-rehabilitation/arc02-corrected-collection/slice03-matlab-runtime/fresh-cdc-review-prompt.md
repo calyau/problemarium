@@ -1,6 +1,6 @@
 # Fresh CDC review — actual frozen MATLAB runtime
 
-**Phased dispatch:** Phase 1 read-only readiness is now authorized below. Final candidate execution and acceptance remain on HOLD until root explicitly supplies the corrected frozen pin; d8c633c has known iteration01 changes required. Earlier candidate details remain historical.
+**Phase 2 handoff READY:** corrected clean source6ea89292546a5dc8bf4137fcce57c6aba9a8ec47 is verified below. Root may explicitly relay this immutable pin to start final execution. Phase1 derivations and superseded d8 findings remain attributed history; no acceptance is pre-filled.
 
 ISSUED2026-11-05 against independently inspected clean frozen source. Existing approved `/root/project02_arc01_review`, fork-none gpt-6.1-sol high, is a fresh CDC context for this gate, not a new role/model. Owning CDC `/root/project02_cdc` retains source judgment/ledger acceptance; root transports and packages. Same user-approved Autonomous Mode/local verification, no new permission, no push/tag/merge/publication/external messaging.
 
@@ -10,8 +10,8 @@ Owning CDC's private six-driver pilot and analytical recipe informed author read
 
 Source worktree: /Users/oubiwann/lab/calyau/problemarium/.worktrees/release-1.1.x, release/1.1.x.
 Accepted predecessor: 80234b7dbfdb6dcdbe3cd7c6253ac44da43090ab.
-Actual teaching content pin: 63230ff7facf42b03d7043b3fcbf0a674f67740c.
-Actual final software/docs/candidate pin: d8c633c404e0c8afeeea88787246f6d29c8d36ac.
+Initial teaching content pin: 63230ff7facf42b03d7043b3fcbf0a674f67740c; corrected6ea completes the six assigned handle calls.
+Actual FINAL candidate pin: 6ea89292546a5dc8bf4137fcce57c6aba9a8ec47 (parent d8c633c404e0c8afeeea88787246f6d29c8d36ac).
 Planning home: /Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice03-matlab-runtime/.
 
 Read completely the current project-plan.md and ledger.md, Arc2 arc-plan/ledger, owning slice slice-plan/ledger/full issued cc-prompt.md with clarifications, source-copy-map, full doer execution/closing report, actual source diffs and complete changed source/test/docs. Reuse already loaded governing framework/engineering/project-management/testing/work-verification/review contracts; recover any actual truncation. Original MATLAB audit/followup and three actual retained probes are under planning/project01-legacy-assessment/slice01-full-audit/artifacts/ (octave-followup/ for code). Read actual nine original callbacks plus EqEngStartsol, including plate-on-springs eqpossol and cardragsol; do not infer ten from a nine-name list.
@@ -50,3 +50,13 @@ CC is finishing only closing-report.md in planning at this dispatch; source/runt
 Owning CDC explicitly authorizes root to resume the existing approved fresh SolHigh reviewer for bounded read-only readiness while CC seals iteration01. Read immutable802/d8 callback bodies and physical statements through Git objects or isolated copies, current plans/ledgers, initial/corrective prompts and actual failure proofs. Derive your own analytical references and measures; prepare your own review scripts under artifacts/fresh-review/. No old-candidate full harness, no numerical/output acceptance, and no source/ledger/root-report writes. Underlying equations/constants are unchanged by the pending six handle calls, name correction and harness workspace guards. If you write a readiness record, label it clearly as Phase1-only and final verification pending.
 
 Final actual candidate runtime/verdict MUSTwait root's explicit corrected-pin handoff. Then read complete final deltas/guide/harness/doer records/source identities, rebind your immutable copy, run/review the actual corrected source and complete every final gate. Phase1 derives models; it does not accept superseded source or replace the actual-output gate. Source/runtime mutation remains serialized with CC; your readiness must not read mutable working-tree payloads or take source/container ownership. This is the same approved role/model and existing writable review scope, not a new approval gate.
+
+## Explicit corrected Phase 2 handoff — 2026-11-05
+
+OwningCDC directly verified clean source HEAD6ea89292546a5dc8bf4137fcce57c6aba9a8ec47, eight-path corrective commit parentd8, Duncan author/committer, peeled1.0.0 unchanged24d5096e. Independently executed counted-byte/mode checker now passes ALL19teaching paths exactly from baseline802; prior d8 failed precisely six omitted-handle paths. Own byte-proof scripts/results are artifacts/cdc-review/check_matlab_byte_spans.py and matlab-byte-spans-6ea8929.json (byte-only evidence, not numerical acceptance).
+
+Final source includes three canonical interval @handles plus three matched flat copies, correct Duncan McGreggor guide attribution, native physical output ancestry guard and all scratch snapshots explicitly under validated external output; no TMPDIR source writes. Harness adds stdlib boundary unit tests. Earlier case-alias skip was a bad fixture using whole-path swapcase; actual basename-only alias exists/samefile and corrected five tests execute/pass, no skip. Read actual helper/unit code and test boundary yourselves, not just messages.
+
+Doer final corrected full output is artifacts/iteration01-final-sealed-run/, actual run at /private/tmp/problemarium matlab iteration01 final sealed run BEFOREcommit6ea on exact working-tree bytes. Reported1,874source hashes/modes match finaltree; full114parse(100ordinary/13alternates/1zip),33eligible,34driver/10callback/plots pass. Postcommit `python3 -B -m unittest -v t.test_matlab_runtime` reportedly5/5. Doer complete execution/closing addendum and295file2.4MB finalbundle committed separately in planning2b24bb5. Read full actual addendum/identities. Preserve source/postcommit chronology; do not call precommit output a cleanpostcommitrun.
+
+Root's relay of this section is the explicit Phase2trigger. Rebind immutable source copy to6ea, read complete final delta and all governing/source/doer records (including cc-prompt-iteration01 and its real before-proofs), run actual boundary suite and full final harness into a fresh external path with spaces, perform your own model/reference checks and inspect actual final plots. OwnCDC concurrently completes code/workspace/preservation review, with no source edits. No ledger acceptance until both source and genuine fresh numerical/output checks pass. Same original write scope and no source/container ownership for reviewer.
