@@ -1,0 +1,24 @@
+{
+  "reviewer": "/root/project02_cdc",
+  "fixture": "/private/tmp/problemarium-cdc-recovery-\u03b4-5uhbd5ai",
+  "copied_module_sha256": "cee1a39326d7b22e6100b7b8bc9e9da0f491aa9d0698d66d845bad4239125d23",
+  "command": [
+    "/opt/homebrew/bin/perl",
+    "/private/tmp/problemarium-cdc-recovery-\u03b4-5uhbd5ai/tool/larryreplace.pl",
+    "--apply",
+    "--backup-dir",
+    "/private/tmp/problemarium-cdc-recovery-\u03b4-5uhbd5ai/recovery",
+    "/private/tmp/problemarium-cdc-recovery-\u03b4-5uhbd5ai/source-\u0394",
+    "old",
+    "new"
+  ],
+  "exit": 0,
+  "actual_source": "/private/tmp/problemarium-cdc-recovery-\u03b4-5uhbd5ai/source-\u0394",
+  "manifest_source": "/private/tmp/problemarium-cdc-recovery-\u00ce\u00b4-5uhbd5ai/source-\u00ce\u0094",
+  "actual_relative": "caf\u00e9-\u03c0.tex",
+  "manifest_relative": "caf\u00c3\u00a9-\u00cf\u0080.tex",
+  "source_roundtrip": false,
+  "relative_roundtrip": false,
+  "backup_bytes_correct": true,
+  "applied_bytes_correct": true
+}
