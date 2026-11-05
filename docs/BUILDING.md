@@ -5,6 +5,8 @@
 Use Perl 5.44.0 and `pdflatex` from a TeX Live installation. The maintained
 headers decode the preserved teaching-source bytes as Windows-1252 (`cp1252`);
 no source recoding is performed.
+The focused rendered-reference test uses Poppler's `pdftotext` as a verification
+tool; it is not a production builder dependency.
 
 ## Commands
 
