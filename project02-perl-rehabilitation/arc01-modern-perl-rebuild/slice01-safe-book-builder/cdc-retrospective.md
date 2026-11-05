@@ -13,3 +13,5 @@ The initial positive source-preservation assertion and normalized-path oracle we
 Four corrective assignment documents follow the initial prompt; iteration01 fixed author instructions, subsequent passes repaired actual defects. Original failures and successful runs remain retained. No budget reset or context replacement occurred. Repeated full corpus builds were justified by changed integration semantics; the final documentation-only change retains applicable84aec0a evidence and uses a fresh narrow doc review instead of rerunning unrelated144tests.
 
 No framework edit is adopted here. Apply these scoped recommendations to Arc2 prompts and inspect whether they reduce avoidable reader/byte-boundary rework. Content-owner approvals and deferrals stayed explicit; accepted software execution does not become mathematical or licensing certification.
+
+Closure follow-through: fresh independent CDC accepted the docs amendment and actual composition atb4 on2026-11-05. Recommendation to retain unchanged functional evidence was followed explicitly, with new fresh assembled runs replacing neither historical streams nor their source pin. All child rows now closed.

@@ -1,0 +1,238 @@
+{
+  "source_pin": "b4cb930cf5adc44502db263fc4a874da07f08ec9",
+  "source_clean": true,
+  "main": "24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0",
+  "tag_1_0_0_peeled": "24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0",
+  "preserved_objects": {
+    "Problems": {
+      "baseline": "ecf1c599495ad9590c0691410f39b5e7b8f4edf2",
+      "candidate": "ecf1c599495ad9590c0691410f39b5e7b8f4edf2"
+    },
+    "ProblemsNew": {
+      "baseline": "824695c4244539123d67394d5c391e0d18b0b2c9",
+      "candidate": "824695c4244539123d67394d5c391e0d18b0b2c9"
+    },
+    "archive/Auxfiles": {
+      "baseline": "dc3b86d030f76cfb41360d21b412200f3b559f31",
+      "candidate": "dc3b86d030f76cfb41360d21b412200f3b559f31"
+    },
+    "docs/provenance/archive-manifest.json": {
+      "baseline": "7eab28c7375264e1dece03d8ee24873e887ba614",
+      "candidate": "7eab28c7375264e1dece03d8ee24873e887ba614"
+    },
+    ".mailmap": {
+      "baseline": "8b41c514cbac9ff6935f650c36f20ecc1f9d5655",
+      "candidate": "8b41c514cbac9ff6935f650c36f20ecc1f9d5655"
+    },
+    "archive/ArchiveWithSolutions.tex": {
+      "baseline": "940637201a7b7ddc771c752d5ebbff33fd2662a3",
+      "candidate": "940637201a7b7ddc771c752d5ebbff33fd2662a3"
+    },
+    "archive/ArchiveWithSolutions.pdf": {
+      "baseline": "1cd216147a12bb4b1ee8fb854e46a8cda5d4b7ca",
+      "candidate": "1cd216147a12bb4b1ee8fb854e46a8cda5d4b7ca"
+    }
+  },
+  "all_audit_ids": [
+    "PERL-001",
+    "PERL-002",
+    "PERL-003",
+    "PERL-004",
+    "PERL-005",
+    "PERL-006",
+    "TEX-001",
+    "TEX-002",
+    "TEX-003",
+    "TEX-004",
+    "TEX-005",
+    "TEX-006",
+    "TEX-007",
+    "TEX-008",
+    "MATLAB-001",
+    "MATLAB-002",
+    "MATLAB-003",
+    "MATLAB-004",
+    "PY-001",
+    "PY-002",
+    "BAT-001",
+    "PUB-001"
+  ],
+  "audit_count": 22,
+  "project_row_count": 38,
+  "project_row_ids": [
+    "ID",
+    "PERL-001",
+    "PERL-002",
+    "PERL-003",
+    "PERL-004",
+    "PERL-005",
+    "PERL-006",
+    "TEX-001",
+    "TEX-002",
+    "TEX-003",
+    "TEX-004",
+    "TEX-005",
+    "TEX-006",
+    "TEX-007",
+    "TEX-008",
+    "MATLAB-001",
+    "MATLAB-002",
+    "MATLAB-003",
+    "MATLAB-004",
+    "PY-001",
+    "PY-002",
+    "BAT-001",
+    "PUB-001",
+    "P2-01",
+    "P2-02",
+    "P2-03",
+    "P2-04",
+    "P2-05",
+    "P2-06",
+    "P2-07",
+    "P2-A1",
+    "P2-A2",
+    "P2-A3",
+    "P2-DOD",
+    "P2-08",
+    "P2-09",
+    "P2-10",
+    "P2-11"
+  ],
+  "missing_audit_ids": [],
+  "exported_source_files_match_candidate": 1865,
+  "version_named_candidates": [],
+  "version_text_candidates": [
+    {
+      "path": "README.md",
+      "line": 8,
+      "text": "Version **1.0.0** preserves this legacy archive as a foundation for future work."
+    },
+    {
+      "path": "README.md",
+      "line": 71,
+      "text": "limitations. The scripts in `Old and Unused Files/` and EPS conversion helpers"
+    },
+    {
+      "path": "docs/BUILDING.md",
+      "line": 51,
+      "text": "files under `Old and Unused Files/` and EPS conversion helpers are historical;"
+    },
+    {
+      "path": "docs/BUILDING.md",
+      "line": 58,
+      "text": "This initial regenerated PDF preserves the published 1.0.0 teaching content for"
+    },
+    {
+      "path": "larryreplace.pl",
+      "line": 20,
+      "text": "# Version 0.82,  14/03/2003"
+    },
+    {
+      "path": "larryreplace.pl",
+      "line": 23,
+      "text": "# Version 0.81,  12/03/2003"
+    },
+    {
+      "path": "larryreplace.pl",
+      "line": 26,
+      "text": "# Version 0.8,  07/03/2003"
+    },
+    {
+      "path": "larryreplace.pl",
+      "line": 30,
+      "text": "# Version 0.7,  27/02/2003"
+    },
+    {
+      "path": "larryreplace.pl",
+      "line": 33,
+      "text": "# Version 0.6"
+    },
+    {
+      "path": "larryreplace.pl",
+      "line": 36,
+      "text": "# Version 0.5"
+    },
+    {
+      "path": "larryreplace.pl",
+      "line": 39,
+      "text": "# Version 0.4,  12/02/2000"
+    },
+    {
+      "path": "larryreplace.pl",
+      "line": 42,
+      "text": "# Version 0.3,  30/07/1999"
+    },
+    {
+      "path": "larryreplace.pl",
+      "line": 44,
+      "text": "# Version 0.2,  15/03/1999"
+    },
+    {
+      "path": "larryreplace.pl",
+      "line": 46,
+      "text": "# Version 0.1,  15/01/1999"
+    },
+    {
+      "path": "larryreplace.pl",
+      "line": 47,
+      "text": "#  first rough version"
+    },
+    {
+      "path": "replace.pl",
+      "line": 20,
+      "text": "# Version 0.82,  14/03/2003"
+    },
+    {
+      "path": "replace.pl",
+      "line": 23,
+      "text": "# Version 0.81,  12/03/2003"
+    },
+    {
+      "path": "replace.pl",
+      "line": 26,
+      "text": "# Version 0.8,  07/03/2003"
+    },
+    {
+      "path": "replace.pl",
+      "line": 30,
+      "text": "# Version 0.7,  27/02/2003"
+    },
+    {
+      "path": "replace.pl",
+      "line": 33,
+      "text": "# Version 0.6"
+    },
+    {
+      "path": "replace.pl",
+      "line": 36,
+      "text": "# Version 0.5"
+    },
+    {
+      "path": "replace.pl",
+      "line": 39,
+      "text": "# Version 0.4,  12/02/2000"
+    },
+    {
+      "path": "replace.pl",
+      "line": 42,
+      "text": "# Version 0.3,  30/07/1999"
+    },
+    {
+      "path": "replace.pl",
+      "line": 44,
+      "text": "# Version 0.2,  15/03/1999"
+    },
+    {
+      "path": "replace.pl",
+      "line": 46,
+      "text": "# Version 0.1,  15/01/1999"
+    },
+    {
+      "path": "replace.pl",
+      "line": 47,
+      "text": "#  first rough version"
+    }
+  ],
+  "version_step": "no-op: no authoritative current Problemarium marker; historical release/third-party utility versions remain"
+}

@@ -1,0 +1,7 @@
+{
+  "image_id": "sha256:b86e43726a89bf33c706aefbc872686964f82c0b3dc90d088941e399ceb567d0",
+  "network_mode": "none",
+  "mounts": [],
+  "fresh_source_transport": "git archive exact candidate, docker cp tar, extract in container-owned /workspace; no macOS source bind mount",
+  "build_uid": 65534
+}

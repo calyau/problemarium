@@ -11,3 +11,9 @@ Arc-plan has no capability/slice scope drift. Discovery/consumer/source-boundary
 Silent-drop check: all Arc1 promises represented by S1-01..08 and A1-01..04. Fresh independent doc/composition verdict is the remaining gate, not an omitted capability. First-stage duplicate labels, placeholder/absent state, historical links and math errors are intentionally baseline observations and remain parent obligations. No source release/tag/main merge/push/publication authorized.
 
 [Child verification](slice01-safe-book-builder/cdc-verification.md), [child retrospective](slice01-safe-book-builder/cdc-retrospective.md), [arc ledger](ledger.md), [composition assignment](cdc-composition-prompt.md).
+
+## Accepted arc closure — 2026-11-05
+
+Read complete [fresh independent verdict](cdc-verification.md): PASS atb4cb930cf5adc44502db263fc4a874da07f08ec9, narrow docs gate plus fresh nonroot strict-case Linux main/staged execution. All A1-01..04 done; sole child delivered/accepted, no dropped slice. Arc capability delivered. Main691/staged6 actual populations and known remaining defects are evidenced, not inferred from child attestations. Source/container ownership returned. Parent P2-A1 and satisfied Arc1 finding rows updated; remaining obligations, explicit owner deferrals and P2-11 documentation remain. No project-scope change required before selecting the approved correction arc.
+
+[Arc retrospective](cdc-retrospective.md) and [child retrospective](slice01-safe-book-builder/cdc-retrospective.md) complete the closing analysis. Next selected work prioritizes the exact approved editorial patch/report; no release action implied.

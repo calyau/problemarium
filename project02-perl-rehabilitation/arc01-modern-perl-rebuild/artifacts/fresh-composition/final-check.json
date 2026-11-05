@@ -1,0 +1,11 @@
+{
+  "completed_utc": "2026-11-05T06:26:09.490788+00:00",
+  "source_pin": "b4cb930cf5adc44502db263fc4a874da07f08ec9",
+  "source_status": "",
+  "relative_evidence_links_checked": 29,
+  "missing_links": [],
+  "copied_pdf_hashes_match": true,
+  "verdict": "PASS S1-07 and A1-01..04; no final project Operator acceptance implied",
+  "protected_source_mutated": false,
+  "container_ownership_returned_to": "/root/project02_cdc"
+}

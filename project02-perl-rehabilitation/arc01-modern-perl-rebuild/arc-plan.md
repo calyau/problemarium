@@ -1,6 +1,6 @@
 # Arc 1 — Modern Perl rebuild
 
-status: active
+status: closed
 plan-version: 1.0
 source-baseline: 24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0
 
@@ -22,3 +22,5 @@ All eight historical Perl sources plus added modules parse on selected Perl. Beh
 ## Version history
 
 - 2026-11-04 — 1.0: open the authorized first usable increment, retaining the complete project acceptance contract.
+
+- 2026-11-05 — closed atb4cb930 after fresh independent CDC PASS; one planned child delivered, no scope change. Known/new corrections retain Arc2/3 homes.

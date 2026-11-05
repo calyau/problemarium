@@ -1,0 +1,10 @@
+M	Archive.pl
+M	ArchiveNew.pl
+M	Old and Unused Files/Errors in Problems/ArchiveWithSolutions2.pl
+M	Old and Unused Files/Errors in Problems/Archivenosolutions.pl
+M	README.md
+M	archive/ArchiveHeader.tex
+M	archivenew/ArchiveNewHeader.tex
+A	docs/BUILDING.md
+A	lib/Problemarium/Builder.pm
+A	t/build.t

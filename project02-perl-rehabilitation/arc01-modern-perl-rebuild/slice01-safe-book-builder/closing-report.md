@@ -152,3 +152,7 @@ The defect was between discovery and actual TeX consumption: carrying an exact b
 ## CDC handoff supplement — 2026-11-05
 
 Independent functional acceptance and complete row walk are in `cdc-verification.md`; CC's earlier reports above remain their actual doer attestations. CDC subsequently authored only the BUILDING historical-book/strict-case clarification in source b4cb930cf5adc44502db263fc4a874da07f08ec9. It is not a CC-authored repair and is self-attested pending fresh independent review. No functional/test/teaching bytes differ from independently reproduced84aec0a. Slice closure is pending that narrow S1-07 gate; fresh Arc1 composition follows. See `cdc-retrospective.md` for actual author/implementation lessons.
+
+## Accepted closure — 2026-11-05
+
+Fresh independent CDC review atb4cb930 accepted S1-07 and actual Arc1 composition; see parent cdc-verification.md. All eight slice rows done; owning CDC closes this slice. Final functional implementation84, docs-only descendantb4, actual baseline PDFs/diagnostics and both contributor attestations remain distinctly attributed.

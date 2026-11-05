@@ -1,0 +1,115 @@
+%This file was created by the perlscript Archive.pl and any changes made by hand will be overwritten the next time the script is run unless the file is moved / renamed% 
+
+%ArchiveHeader.tex and variants created by Ross Hatten.
+%Modified by Larry Hawe.
+%Last Modified by Larry Hawe.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+ 
+\documentclass[11pt]{report}
+\usepackage[cp1252]{inputenc}
+\usepackage[margin=1.0in,nohead, foot=.5in]{geometry}	%Sets 1 inch margins
+\usepackage{graphicx}				%Allows graphic usage
+\DeclareGraphicsRule{.pdf}{pdf}{.pdf}{}
+\DeclareGraphicsRule{.pdF}{pdf}{.pdF}{}
+\DeclareGraphicsRule{.pDf}{pdf}{.pDf}{}
+\DeclareGraphicsRule{.pDF}{pdf}{.pDF}{}
+\DeclareGraphicsRule{.Pdf}{pdf}{.Pdf}{}
+\DeclareGraphicsRule{.PdF}{pdf}{.PdF}{}
+\DeclareGraphicsRule{.PDf}{pdf}{.PDf}{}
+\DeclareGraphicsRule{.PDF}{pdf}{.PDF}{}
+\usepackage{amssymb}				%AMS Math Library
+\usepackage{verbatim}				%Package for verbatim input for script inclusion
+\usepackage{float}					%Advanced Package for floating figures ([H] produces better results than [htbp])
+\usepackage{amsmath}				%AMS Math Library
+\usepackage[bookmarksopen, bookmarksopenlevel=1, bookmarksnumbered, colorlinks, linkcolor=black,
+  					pdfstartview=FitH, hypertexnames=false]{hyperref}
+  						 							%Hyperlinking in the PDF document, see hyperref documentation
+  						 							%bookmarksopen					PDF opens with bookmarks open
+  						 							%bookmarksopenlevel=1   PDF opens with bookmarks open to first level
+  						 							%bookmarksnumbered			Problem Numbering Scheme
+  						 							%colorlinks							Color hyperlinks. Prevents red box around links.
+  						 							%linkcolor=black				PDF hyperlink color black (default was red)
+  						 							%pdfstartview=FitH			PDF starting view fits to page height
+  						 							%hypertexnames=false		Prevents hyperref from trying to automatically name links. Do not remove! 
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%Define numbering scheme for document.
+\def\thesection{\arabic{section}}
+\def\theequation{\arabic{equation}}
+\def\thefigure{\arabic{section}.\arabic{subsection}.\arabic{figure}}
+\def\thechapter{}
+\renewcommand{\labelenumi}{(\alph{enumi})}
+\renewcommand{\labelenumii}{(\roman{enumii})}
+
+
+%Paragraph formatting standard with no indentation.
+\parindent=0in
+
+%Gmode. Defines extension to use for graphics. Set to either pdf or eps.
+\def\gmode{pdf}
+
+%Hyperbaseurl, location where archive folder is stored. Needed for proper linking to files.
+\hyperbaseurl{http://web.mit.edu/2.003/www/archive/}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%Define new commands used to create Archive. These commands are not used in individual tex files.
+
+%Topic, command provide tree structure. Topics correspond to directories in ``ProblemsNew'' folder.
+\newcommand{\topic}[2]{\clearpage \newpage \section{#1} \def\topicdir{../ProblemsNew/#2/}}
+
+%Inputproblem, command to input single tex file into document. Used for Problems.
+\newcommand{\inputproblem}[3]{\subsection{#1} \def\problemdir{\topicdir #2/} \def\problempath{\problemdir #3} \def\problemfiglabel{\problemdir Prob} \problabel{#1} \input{\problempath} \def\problem{#2} \setcounter{figure}{0} \setcounter{equation}{0}}
+
+%Inputsolution, command to input single tex file into document. Used for Solutions.
+\newcommand{\inputsolution}[3]{\subsection{#1} \def\problemdir{\topicdir #2/} \def\problempath{\problemdir #3} \def\problemfiglabel{\problemdir Sol}\problabel{#1 Solution} \input{\problempath} \def\problem{#2} \setcounter{figure}{0} \setcounter{equation}{0}}
+
+%Inputnosolution, command to input default tex file when solution not present.  
+\newcommand{\inputnosolution}[2]{\subsection{#1} \def\problemdir{} \def\problempath{nosolution} \problabel{#1 Solution} \input{\problempath} \def\problem{#2} \setcounter{figure}{0} \setcounter{equation}{0}}
+
+%Inputscript, command to input MATLAB m-file into document at end of a problem.
+\newcommand{\inputscript}[3]{ \subsubsection{#1} \href{Auxfiles/#3}{Download} \def\problemdir{\topicdir #2/} \fontsize{8}{10} \verbatiminput{\problemdir/#1} \normalsize }
+
+%Inputfile, command for a video or other downloadable attachment.
+\newcommand{\inputfile}[1]{\subsubsection{Attachment} \href{Auxfiles/#1}{Download}}
+
+%Problabel, command to label problems. Used by Inputproblem and	Inputnosolution.
+\newcommand{\problabel}[1]{\label{prob:#1}}
+%Figlable, command to label figures. Used by Fig.
+\newcommand{\figlabel}[1]{\label{fig:#1 \problemfiglabel}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%User Commands. These commands are used in individual tex files. Editing command names will require editing all tex source files.
+
+%Fig, command to place figures. First input is file name (no extension), second is size parameters (width, height, scale, rotation etc), and third is caption. 
+\newcommand{\pmfigresolve}[1]{\ifcsname pmfig:#1\endcsname\csname pmfig:#1\endcsname\else #1.\gmode\fi}
+\newcommand{\fig}[3]{\def\figpath{\problemdir \pmfigresolve{#1}} \begin{figure}[H] \begin{center}\includegraphics[#2]{\figpath} \caption{#3}\figlabel{#1}\end{center}\end{figure}}
+
+%Figref, command used to refer to figures. Single argument is figure file name (no extension).
+\newcommand{\figref}[1]{\ref{fig:#1 \problemfiglabel}}
+
+%Probref, used to refer to another problem in archive. Single argument is the problem name (as written on first line of problem tex file, or as seen in archive table of contents). If refering to the solution, add ``Solution'' to the problem name (with spaces). \probref{Pinewood Derby 4}, \probref{Pinewood Derby 5 Solution}
+\newcommand{\probref}[1]{\ref{prob:#1}}
+
+%Fileref, command to add hyperlink in document to a file in the ``Auxfiles'' Directory. First input is file name with extension, second is text to be displayed. 
+\newcommand{\fileref}[2]{\href{Auxfiles/#1}{#2}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+ 
+ \begin{document}
+ 
+ \title{2.003 Problem Archive}
+ \author{David Trumper}
+ \date{Last Updated \today}
+ \maketitle
+ 
+ %Start next page, start numbering from title page (easier to print pages).
+ \newpage
+ \setcounter{page}{2}
+ \tableofcontents
+ 
+ %End of Header
+ %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%

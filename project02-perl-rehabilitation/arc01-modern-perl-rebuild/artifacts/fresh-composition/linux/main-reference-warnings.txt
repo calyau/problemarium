@@ -1,0 +1,18 @@
+prob:Structure of Higher Order System Solutions
+prob:Recitation 12
+prob:Structure of Higher Order System Solutions Solution
+eqn_prob1_sys
+underdamped solution 
+critically damped solution
+eq:9
+eq:first
+eq:1
+eq:2
+eq:3
+eq:4
+eq:5
+eq:6
+eq:7
+eq:9
+eq:first
+prob:Recitation 12 Solution

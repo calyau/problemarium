@@ -1,6 +1,6 @@
 # Slice 1 — Safe book builder
 
-status: active
+status: closed
 plan-version: 1.0
 source-baseline: 24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0
 current-assignment: cc-prompt-iteration04.md
@@ -33,3 +33,5 @@ CDC inspected both root generators completely, both headers, README and complete
 - 2026-11-04 — `cc-prompt-iteration03.md`, active, predecessor iteration02; finish same R3 across preserved CR/CRLF/LF line endings and fix disclosed positive-snapshot/normalized-outside oracles; document implemented output restriction and retain future binary goal. Source e7f52fb; earlier causal source-boundary/exact-primary repairs retained, no scope/gate/budget reset.
 
 - 2026-11-04 — `cc-prompt-iteration04.md`, active, predecessor iteration03; complete selected filename/extensions through input/graphicx and finite PDFcase reader rules, real8variant builder integration. Source775672c; CDC acknowledges original stem-only design contribution. Existing exact-path acceptance/source scope unchanged; no budget reset. All prior other causal fixes retained.
+
+- 2026-11-05 — closed at accepted source b4cb930 after independent functional reproduction and fresh independent documentation/arc gate; all eight child rows done. No scope change.

@@ -1,0 +1,11 @@
+{
+  "reviewer": "/root/project02_arc01_review",
+  "role": "fresh independent CDC",
+  "approved_model": "OpenAI gpt-6.1-sol high",
+  "started_utc": "2026-11-05T06:16:03.182561+00:00",
+  "candidate": "b4cb930cf5adc44502db263fc4a874da07f08ec9",
+  "retained_functional_pin": "84aec0a3cd6c25ac172d2d37bbd3bf2d561b7e67",
+  "container": "problemarium-project02-linux",
+  "container_root": "/workspace/fresh-composition-b4cb930-independent",
+  "host_evidence": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc01-modern-perl-rebuild/artifacts/fresh-composition"
+}

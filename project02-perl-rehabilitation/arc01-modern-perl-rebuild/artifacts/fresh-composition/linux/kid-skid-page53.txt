@@ -1,0 +1,38 @@
+4.25    Kid-Skid
+You have a great new business idea! Sick and tired of seeing kids injured when their friends jump off
+the see-saw (teeter-totter, etc), you invent the “Kid-Skid®”. The Kid-Skid® is simply a spring
+– damper mechanism that insures a soft landing if the “friend” on the other end jumps off. A
+schematic is shown in Figure 4.25.1:
+
+
+
+
+                                                                           h
+                                                                               b           k
+
+
+                                                               Kid-Skid®
+
+
+                               Figure 4.25.1: Kid-Skid® Schematic
+
+
+Assuming that the see-saw has an length L, and a mass ms , and that the kid on the right hand
+side is of mass mk :
+
+ (a) How would you model this system, for the case where the nasty kid on the left jumps off while
+     the poor kid on the right is at the full height h above the ground. Since we do not know how
+     to model impact(wait until 2.004 for that), assume that the Kid-Skid® is massless.
+
+ (b) If you want to write the equation of motion for the kid—seesaw–Kid-Skid® system once
+     contact has been made, what would the equation be, and what would be the initial conditions.
+     (Be specific about the initial conditions, and express them in terms of the system parameters
+     given.)
+
+ (c) If the Kid-Skid® has a full range of motion = ymax , how would you ensure that it was not
+     exceeded given the parameters above?
+
+
+
+
+                                                 53

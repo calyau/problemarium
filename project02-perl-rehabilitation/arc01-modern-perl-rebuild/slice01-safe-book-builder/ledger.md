@@ -1,6 +1,6 @@
 # Safe book builder ledger
 
-Functional rows independently verified at84aec0a; b4cb930 adds only CDC-authored documentation. S1-07 narrow independent documentation check remains open; see CDC verification.
+Functional rows independently verified at84aec0a; b4cb930 adds only CDC-authored documentation. S1-07 independently accepted by fresh CDC atb4cb930; see child and arc verification.
 
 | ID | Criterion | Verify | Significance | Origin | Status | Evidence | Notes |
 |---|---|---|---|---|---|---|---|
@@ -10,5 +10,5 @@ Functional rows independently verified at84aec0a; b4cb930 adds only CDC-authored
 | S1-04 | Fresh isolated outputs and checked failures preserve source and prior success | Public CLI controls missing/unreadable input, missing/failed TeX, blocked copy/write and existing output | correctness-grade | PERL-003/004 | done | [CDC verification](cdc-verification.md), artifacts/cdc-84aec0a/ | Independent CDC reproduction; see row walk. |
 | S1-05 | Shared script roles prevent solution leakage and attachment collisions | main/staged fixture with car.m, sol.m, carsol.m, xdebug.m, duplicate basename across IDs | correctness-grade | PERL-006 | done | [CDC verification](cdc-verification.md), artifacts/cdc-84aec0a/ | Independent CDC reproduction; see row walk. |
 | S1-06 | Real main/staged generator-to-PDF builds cover all current problems with explicit encoding | Actual TeX; inventory213/20 and1; driver exact paths; Kid-Skid text/render and known warnings | correctness-grade | TEX-001/002/003, P2-02 | done | [CDC verification](cdc-verification.md), artifacts/cdc-84aec0a/ | Independent CDC reproduction; see row walk. |
-| S1-07 | Build commands, maintained/historical surfaces and first-PDF comparison evidence are usable | README/build guide; PDF drivers, mappings, input pin/tool versions, warnings and sampled pages | correctness-grade | P2-02 | open | [CDC verification](cdc-verification.md), artifacts/cdc-84aec0a/ | Fresh reviewer must check CDC-authored BUILDING delta b4cb930. |
+| S1-07 | Build commands, maintained/historical surfaces and first-PDF comparison evidence are usable | README/build guide; PDF drivers, mappings, input pin/tool versions, warnings and sampled pages | correctness-grade | P2-02 | done | [Fresh independent CDC](../cdc-verification.md#s1-07--narrow-independent-documentation-gate-accepted) | CDC-authored docs independently checked atb4cb930; functional84 evidence retained. |
 | S1-08 | Preservation and independent acceptance are evidenced | Scoped source diff, unchanged original manifest/tag/main and CDC reproduced checks | correctness-grade | P2-07 | done | [CDC verification](cdc-verification.md), artifacts/cdc-84aec0a/ | Independent CDC reproduction; see row walk. |

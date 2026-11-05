@@ -1,0 +1,57 @@
+{
+  "planning_head": "8d427e9d613ef9bfc8a54d35088bc68fa5279b2e",
+  "read_inputs": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "3b05f66db2efc4354b0e67bbd80f6bb0771570fcb811d148c1f3264bc09b9a4c"
+    },
+    {
+      "path": "project02-perl-rehabilitation/project-plan.md",
+      "sha256": "f89cdf862938e586162fbc1172595327e7bca07636d7db8f2c5f11bbffb8abaf"
+    },
+    {
+      "path": "project02-perl-rehabilitation/ledger.md",
+      "sha256": "848c48c3d9449ae9d45e55e807a576d530b39309848c19f38347fdaccf33106d"
+    },
+    {
+      "path": "project02-perl-rehabilitation/arc01-modern-perl-rebuild/arc-plan.md",
+      "sha256": "01b650daf576a3c2ce181756cd47748282ab21413a2ac5a5c6ef79097799b922"
+    },
+    {
+      "path": "project02-perl-rehabilitation/arc01-modern-perl-rebuild/ledger.md",
+      "sha256": "2470af4b4e6e3b47eab7c2d4077112f9e7f62214c501f04c4ff94e3dffe9067a"
+    },
+    {
+      "path": "project02-perl-rehabilitation/arc01-modern-perl-rebuild/closing-report.md",
+      "sha256": "7c1a6c5c04889cc86080bff1e5850cf99915272e24f5b513bb7ac9dcf48385f1"
+    },
+    {
+      "path": "project02-perl-rehabilitation/arc01-modern-perl-rebuild/cdc-retrospective.md",
+      "sha256": "7c78c38a4d0c4bb2a20d62fbe1413bf6ed8aeb755cea1f7453066419eb2a058d"
+    },
+    {
+      "path": "project02-perl-rehabilitation/arc01-modern-perl-rebuild/cdc-composition-prompt.md",
+      "sha256": "1b101d93393009c8e2cde50827f3c47c59f791c0c978c005265b119215a08b5c"
+    },
+    {
+      "path": "project02-perl-rehabilitation/arc01-modern-perl-rebuild/slice01-safe-book-builder/slice-plan.md",
+      "sha256": "32fa66fda2c4343ae54c6863a2caec7a5673a7203ee351eeff5c8ebf2e01aee7"
+    },
+    {
+      "path": "project02-perl-rehabilitation/arc01-modern-perl-rebuild/slice01-safe-book-builder/ledger.md",
+      "sha256": "758fb4f1760f4d58b90d2353614635c905f9bdbea6704f530129856b78979163"
+    },
+    {
+      "path": "project02-perl-rehabilitation/arc01-modern-perl-rebuild/slice01-safe-book-builder/closing-report.md",
+      "sha256": "55a530002eeb81513a2a9c60c3bf2953817cc9985b9cb80a00e09061769c62b6"
+    },
+    {
+      "path": "project02-perl-rehabilitation/arc01-modern-perl-rebuild/slice01-safe-book-builder/cdc-retrospective.md",
+      "sha256": "5e1b50965c49a87af349cff8eee52b670d23da4491383681298741cb74f21062"
+    },
+    {
+      "path": "project02-perl-rehabilitation/arc01-modern-perl-rebuild/slice01-safe-book-builder/cdc-verification.md",
+      "sha256": "d90683840718d0ad7665cac4c82908e3ff244bca0699733f02f2c9248e4d348f"
+    }
+  ]
+}

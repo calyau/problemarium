@@ -1,0 +1,22 @@
+[
+  {
+    "path": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc01-modern-perl-rebuild/slice01-safe-book-builder/artifacts/cdc-84aec0a/prove-macos.log",
+    "sha256": "3dce951aa92c7cb57b6b4edbc7998b53a5dac9abab7d733e7db4e7c72d1b593f",
+    "result_lines": [
+      "1..144",
+      "All tests successful.",
+      "Files=1, Tests=144,  4 wallclock secs ( 0.01 usr  0.01 sys +  3.14 cusr  0.44 csys =  3.60 CPU)",
+      "Result: PASS"
+    ]
+  },
+  {
+    "path": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc01-modern-perl-rebuild/slice01-safe-book-builder/artifacts/cdc-84aec0a/linux/prove-linux.log",
+    "sha256": "05613078781db1a5e130d345c807e8eb22ef7ceabb61b328245499c6daccc401",
+    "result_lines": [
+      "1..144",
+      "All tests successful.",
+      "Files=1, Tests=144,  2 wallclock secs ( 0.01 usr  0.00 sys +  1.72 cusr  0.18 csys =  1.91 CPU)",
+      "Result: PASS"
+    ]
+  }
+]

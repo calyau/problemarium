@@ -1,0 +1,17 @@
+{
+  "unchanged": true,
+  "before": {
+    "sha256": "3b31db7d4c15500e2733ad2a0d5bb14d547a51d970a55050fac4b8fb07e6dbb9",
+    "paths": 2174,
+    "files": 1865,
+    "directories": 309,
+    "symlinks": 0
+  },
+  "after": {
+    "sha256": "3b31db7d4c15500e2733ad2a0d5bb14d547a51d970a55050fac4b8fb07e6dbb9",
+    "paths": 2174,
+    "files": 1865,
+    "directories": 309,
+    "symlinks": 0
+  }
+}

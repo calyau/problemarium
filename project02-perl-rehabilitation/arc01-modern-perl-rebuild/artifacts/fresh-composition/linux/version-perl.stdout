@@ -1,0 +1,97 @@
+Summary of my perl5 (revision 5 version 44 subversion 0) configuration:
+   
+  Platform:
+    osname=linux
+    osvers=6.12.113+deb13-cloud-arm64
+    archname=aarch64-linux-gnu
+    uname='linux buildkitsandbox 6.12.113+deb13-cloud-arm64 #1 smp debian 6.12.113-1 (2026-10-15) aarch64 gnulinux '
+    config_args='-Darchname=aarch64-linux-gnu -Duse64bitall -Duseshrplib -Dvendorprefix=/usr/local -des'
+    hint=recommended
+    useposix=true
+    d_sigaction=define
+    useithreads=undef
+    usemultiplicity=undef
+    use64bitint=define
+    use64bitall=define
+    uselongdouble=undef
+    usemymalloc=n
+    default_inc_excludes_dot=define
+  Compiler:
+    cc='cc'
+    ccflags ='-fwrapv -fno-strict-aliasing -pipe -fstack-protector-strong -I/usr/local/include -D_LARGEFILE_SOURCE -D_FILE_OFFSET_BITS=64 -D_FORTIFY_SOURCE=2'
+    optimize='-O2'
+    cppflags='-fwrapv -fno-strict-aliasing -pipe -fstack-protector-strong -I/usr/local/include'
+    ccversion=''
+    gccversion='14.2.0'
+    gccosandvers=''
+    intsize=4
+    longsize=8
+    ptrsize=8
+    doublesize=8
+    byteorder=12345678
+    doublekind=3
+    d_longlong=define
+    longlongsize=8
+    d_longdbl=define
+    longdblsize=16
+    longdblkind=1
+    ivtype='long'
+    ivsize=8
+    nvtype='double'
+    nvsize=8
+    Off_t='off_t'
+    lseeksize=8
+    alignbytes=8
+    prototype=define
+  Linker and Libraries:
+    ld='cc'
+    ldflags =' -fstack-protector-strong -L/usr/local/lib'
+    libpth=/usr/local/lib /usr/lib/aarch64-linux-gnu /usr/lib
+    libs=-lpthread -lgdbm -ldb -ldl -lm -lcrypt -lutil -lc
+    perllibs=-lpthread -ldl -lm -lcrypt -lutil -lc
+    libc=/lib/aarch64-linux-gnu/libc.so.6
+    so=so
+    useshrplib=true
+    libperl=libperl.so
+    gnulibc_version='2.41'
+  Dynamic Linking:
+    dlsrc=dl_dlopen.xs
+    dlext=so
+    d_dlsymun=undef
+    ccdlflags='-Wl,-E -Wl,-rpath,/usr/local/lib/perl5/5.44.0/aarch64-linux-gnu/CORE'
+    cccdlflags='-fPIC'
+    lddlflags='-shared -O2 -L/usr/local/lib -fstack-protector-strong'
+
+
+Characteristics of this binary (from libperl): 
+  Compile-time options:
+    HAS_LONG_DOUBLE
+    HAS_STRTOLD
+    HAS_TIMES
+    PERLIO_LAYERS
+    PERL_COPY_ON_WRITE
+    PERL_HASH_FUNC_SIPHASH13
+    PERL_HASH_USE_SBOX32
+    PERL_MALLOC_WRAP
+    PERL_OP_PARENT
+    PERL_PRESERVE_IVUV
+    PERL_USE_SAFE_PUTENV
+    USE_64_BIT_ALL
+    USE_64_BIT_INT
+    USE_LARGE_FILES
+    USE_LOCALE
+    USE_LOCALE_COLLATE
+    USE_LOCALE_CTYPE
+    USE_LOCALE_NUMERIC
+    USE_LOCALE_TIME
+    USE_PERLIO
+    USE_PERL_ATOF
+  Built under linux
+  Compiled at Oct 28 2026 04:17:49
+  @INC:
+    /usr/local/lib/perl5/site_perl/5.44.0/aarch64-linux-gnu
+    /usr/local/lib/perl5/site_perl/5.44.0
+    /usr/local/lib/perl5/vendor_perl/5.44.0/aarch64-linux-gnu
+    /usr/local/lib/perl5/vendor_perl/5.44.0
+    /usr/local/lib/perl5/5.44.0/aarch64-linux-gnu
+    /usr/local/lib/perl5/5.44.0

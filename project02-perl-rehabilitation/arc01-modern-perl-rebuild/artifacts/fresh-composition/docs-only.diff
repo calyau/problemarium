@@ -1,0 +1,32 @@
+diff --git a/docs/BUILDING.md b/docs/BUILDING.md
+index 89a2f6e..b140241 100644
+--- a/docs/BUILDING.md
++++ b/docs/BUILDING.md
+@@ -33,6 +33,18 @@ use the established relative paths. Inventory paths identify the exact selected
+ source and solution files; figure mapping values are complete selected PDF
+ filenames, including their actual extension spelling.
+ 
++## Maintained and historical books
++
++A fresh main build contains both Problems and Solutions chapters from the
++current `Problems/` collection. The retained `archive/ArchiveWithSolutions.tex`
++and `archive/ArchiveWithSolutions.pdf` are earlier collection snapshots,
++superseded by this maintained main build. They remain for provenance and are
++not supported build entrypoints or current-population oracles.
++
++The staged workflow regenerates from `ProblemsNew/` through `ArchiveNew.pl`;
++the saved staged driver is not an input to generation. Use the maintained
++commands above to create current drivers in a fresh output workspace.
++
+ ## Supported and historical tools
+ 
+ `Archive.pl` and `ArchiveNew.pl` are the maintained public entrypoints. Perl
+@@ -49,5 +61,6 @@ placeholder or absent solutions remain recorded work for the next correction
+ arc. A successful TeX run does not verify mathematics, close old links, or
+ certify MATLAB/Simulink execution. The builder resolves case-only figure names
+ in generated input scope and records the actual filename; it does not rename
+-teaching files. Use a case-sensitive Linux filesystem to verify exact-case
+-portability; macOS alone cannot expose every filename collision.
++teaching files. For strict exact-case verification, use a case-sensitive Linux filesystem and
++set `texmf_casefold_search=0` for the build; TeX may otherwise perform its own
++case-folded fallback lookup. macOS alone cannot expose every filename collision.

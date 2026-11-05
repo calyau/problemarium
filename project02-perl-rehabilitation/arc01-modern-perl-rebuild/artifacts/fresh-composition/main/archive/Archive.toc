@@ -1,0 +1,508 @@
+\contentsline {chapter}{\numberline {}Problems}{12}{chapter.2}%
+\contentsline {section}{\numberline {1}1st Order Systems}{13}{section.3}%
+\contentsline {subsection}{\numberline {1.1}First Order Time Constant}{13}{subsection.4}%
+\contentsline {subsection}{\numberline {1.2}Rise and Settling Times}{14}{subsection.8}%
+\contentsline {subsection}{\numberline {1.3}First Order System Response}{15}{subsection.9}%
+\contentsline {section}{\numberline {2}2nd Order Systems}{16}{section.10}%
+\contentsline {subsection}{\numberline {2.1}Second-Order System Response}{16}{subsection.11}%
+\contentsline {subsection}{\numberline {2.2}Second Order Responses}{17}{subsection.12}%
+\contentsline {subsection}{\numberline {2.3}Second Order Derivation}{19}{subsection.15}%
+\contentsline {subsection}{\numberline {2.4}Second Order Derivation Continued}{20}{subsection.16}%
+\contentsline {section}{\numberline {3}Higher Order Systems}{21}{section.17}%
+\contentsline {subsection}{\numberline {3.1}Structure of Higher Order System Solutions}{21}{subsection.18}%
+\contentsline {subsection}{\numberline {3.2}Structure of Higher Order System Solutions}{22}{subsection.19}%
+\contentsline {section}{\numberline {4}Mechanical Systems}{23}{section.20}%
+\contentsline {subsection}{\numberline {4.1}Balloon}{23}{subsection.21}%
+\contentsline {subsection}{\numberline {4.2}Bungee Jumper}{25}{subsection.23}%
+\contentsline {subsection}{\numberline {4.3}Elevator Model}{26}{subsection.24}%
+\contentsline {subsection}{\numberline {4.4}Hoisting for Engineers}{27}{subsection.26}%
+\contentsline {subsection}{\numberline {4.5}Blocked Springs}{29}{subsection.29}%
+\contentsline {subsubsection}{eqpos.m}{30}{section*.35}%
+\contentsline {subsubsection}{pos.m}{30}{section*.36}%
+\contentsline {subsection}{\numberline {4.6}Engine Vibration}{31}{subsection.37}%
+\contentsline {subsection}{\numberline {4.7}Garage Door}{32}{subsection.38}%
+\contentsline {subsection}{\numberline {4.8}Rotating Damped}{34}{subsection.41}%
+\contentsline {subsection}{\numberline {4.9}Car Suspension 1}{35}{subsection.43}%
+\contentsline {subsection}{\numberline {4.10}Disk Drive}{36}{subsection.45}%
+\contentsline {subsection}{\numberline {4.11}Crashworthiness}{38}{subsection.52}%
+\contentsline {subsubsection}{eqpos2.m}{39}{section*.54}%
+\contentsline {subsubsection}{pos2.m}{39}{section*.55}%
+\contentsline {subsection}{\numberline {4.12}Nonlinear Rotational System}{40}{subsection.56}%
+\contentsline {subsection}{\numberline {4.13}Developing Differential Equations}{41}{subsection.58}%
+\contentsline {subsection}{\numberline {4.14}Mass Spring System Frequency Response}{42}{subsection.60}%
+\contentsline {subsection}{\numberline {4.15}Modeling Practice}{43}{subsection.62}%
+\contentsline {subsection}{\numberline {4.16}Small Motion Transfer Function}{44}{subsection.66}%
+\contentsline {subsection}{\numberline {4.17}Mass Spring Damper System Frequency Response 1}{45}{subsection.68}%
+\contentsline {subsection}{\numberline {4.18}Mass Spring Damper System Frequency Response 2}{46}{subsection.70}%
+\contentsline {subsection}{\numberline {4.19}Propeller Shaft Vibration}{47}{subsection.72}%
+\contentsline {subsection}{\numberline {4.20}Safe Packaging}{48}{subsection.73}%
+\contentsline {subsection}{\numberline {4.21}Sliding Damped}{49}{subsection.75}%
+\contentsline {subsection}{\numberline {4.22}Toy Flywheel}{50}{subsection.77}%
+\contentsline {subsection}{\numberline {4.23}Truck Shocks}{51}{subsection.79}%
+\contentsline {subsection}{\numberline {4.24}Car Suspension 2}{52}{subsection.80}%
+\contentsline {subsection}{\numberline {4.25}Kid-Skid}{53}{subsection.86}%
+\contentsline {subsection}{\numberline {4.26}Rolling Machine}{54}{subsection.88}%
+\contentsline {subsection}{\numberline {4.27}Sunday Bike Ride}{56}{subsection.91}%
+\contentsline {subsection}{\numberline {4.28}Compound Mass Spring Damper System 1}{57}{subsection.93}%
+\contentsline {subsection}{\numberline {4.29}Compound Mass Spring Damper System 2}{59}{subsection.95}%
+\contentsline {subsection}{\numberline {4.30}Wind Induced Building Vibrations}{60}{subsection.97}%
+\contentsline {section}{\numberline {5}Electrical Systems}{62}{section.100}%
+\contentsline {subsection}{\numberline {5.1}Camera Flash Circuit}{62}{subsection.101}%
+\contentsline {subsection}{\numberline {5.2}Batteries and Capacitors}{63}{subsection.102}%
+\contentsline {subsection}{\numberline {5.3}Loaded Motor}{67}{subsection.116}%
+\contentsline {section}{\numberline {6}Fluid Systems}{68}{section.118}%
+\contentsline {subsection}{\numberline {6.1}Rotational Fluid System}{68}{subsection.119}%
+\contentsline {subsection}{\numberline {6.2}Fluid Leak}{69}{subsection.121}%
+\contentsline {subsection}{\numberline {6.3}Where'd the water go?}{70}{subsection.123}%
+\contentsline {section}{\numberline {7}Thermal Systems}{72}{section.126}%
+\contentsline {subsection}{\numberline {7.1}Thermal Block Question}{72}{subsection.127}%
+\contentsline {subsection}{\numberline {7.2}The Hot Copper Block 1}{73}{subsection.129}%
+\contentsline {subsection}{\numberline {7.3}The Hot Copper Block 2}{75}{subsection.131}%
+\contentsline {subsection}{\numberline {7.4}Transistor on heat sink}{76}{subsection.133}%
+\contentsline {section}{\numberline {8}Circuits}{78}{section.135}%
+\contentsline {subsection}{\numberline {8.1}RC Transfer Function}{78}{subsection.136}%
+\contentsline {subsection}{\numberline {8.2}RLC Transfer Function}{79}{subsection.138}%
+\contentsline {subsection}{\numberline {8.3}Bandpass Filter}{80}{subsection.140}%
+\contentsline {subsection}{\numberline {8.4}LC Circuit Differential Equations}{82}{subsection.142}%
+\contentsline {subsection}{\numberline {8.5}Equivalent Impedance}{83}{subsection.144}%
+\contentsline {subsection}{\numberline {8.6}Circuit Response}{84}{subsection.146}%
+\contentsline {subsection}{\numberline {8.7}LRC Circuit 1}{86}{subsection.151}%
+\contentsline {subsection}{\numberline {8.8}LRC Circuit 2}{87}{subsection.153}%
+\contentsline {subsection}{\numberline {8.9}LR Circuit Step}{88}{subsection.155}%
+\contentsline {section}{\numberline {9}Op Amps}{90}{section.158}%
+\contentsline {subsection}{\numberline {9.1}Opamp Arithmetic}{90}{subsection.159}%
+\contentsline {subsection}{\numberline {9.2}Inverting Op-Amp}{91}{subsection.160}%
+\contentsline {subsection}{\numberline {9.3}Opamp Transfer Function}{92}{subsection.162}%
+\contentsline {subsection}{\numberline {9.4}Op-Amp Differentiator 1}{93}{subsection.163}%
+\contentsline {subsection}{\numberline {9.5}Op-Amp Proportional plus Integral Controller}{94}{subsection.165}%
+\contentsline {subsection}{\numberline {9.6}Op-Amp Circuit Design 1}{95}{subsection.167}%
+\contentsline {subsection}{\numberline {9.7}Op-Amp Block Diagram}{96}{subsection.168}%
+\contentsline {subsection}{\numberline {9.8}Op-Amp Circuit Design 2}{97}{subsection.170}%
+\contentsline {subsection}{\numberline {9.9}Op-Amp Differentiator 2}{98}{subsection.172}%
+\contentsline {subsection}{\numberline {9.10}RC Op-Amp Frequency Response}{99}{subsection.174}%
+\contentsline {section}{\numberline {10}Differential Equations}{100}{section.177}%
+\contentsline {subsection}{\numberline {10.1}Differential Equations 1}{100}{subsection.178}%
+\contentsline {subsection}{\numberline {10.2}Differential Equations 2}{101}{subsection.179}%
+\contentsline {subsection}{\numberline {10.3}Differential Equations 3}{102}{subsection.180}%
+\contentsline {subsection}{\numberline {10.4}Euler's Theorem 1}{103}{subsection.181}%
+\contentsline {subsection}{\numberline {10.5}Euler's Theorem 2}{104}{subsection.182}%
+\contentsline {subsection}{\numberline {10.6}Force Steps}{105}{subsection.183}%
+\contentsline {subsection}{\numberline {10.7}Input for Zero Output}{106}{subsection.184}%
+\contentsline {subsection}{\numberline {10.8}Zero Input Response}{107}{subsection.186}%
+\contentsline {subsection}{\numberline {10.9}Zero Step Response 1}{108}{subsection.188}%
+\contentsline {subsection}{\numberline {10.10}Zero Step Response 2}{109}{subsection.190}%
+\contentsline {subsection}{\numberline {10.11}Nonlinear String System}{110}{subsection.191}%
+\contentsline {subsection}{\numberline {10.12}Homogenous and Particular Solutions}{111}{subsection.193}%
+\contentsline {section}{\numberline {11}Frequency Response}{113}{section.196}%
+\contentsline {subsection}{\numberline {11.1}Circuit Bode Plots}{113}{subsection.197}%
+\contentsline {subsection}{\numberline {11.2}Sketch Bode Plots}{114}{subsection.199}%
+\contentsline {subsection}{\numberline {11.3}LC Circuit Frequency Response}{115}{subsection.200}%
+\contentsline {subsection}{\numberline {11.4}LRC Circuit Frequency Response}{116}{subsection.202}%
+\contentsline {subsection}{\numberline {11.5}Pole-Zero Plots}{117}{subsection.204}%
+\contentsline {section}{\numberline {12}Signals, Transforms, and Transfer Functions}{118}{section.206}%
+\contentsline {subsection}{\numberline {12.1}First Order Zeros}{118}{subsection.207}%
+\contentsline {subsection}{\numberline {12.2}Laplace Practice}{119}{subsection.208}%
+\contentsline {subsection}{\numberline {12.3}Step-Zero}{120}{subsection.209}%
+\contentsline {subsection}{\numberline {12.4}Laplace to Time}{121}{subsection.210}%
+\contentsline {subsection}{\numberline {12.5}Time to Laplace}{122}{subsection.211}%
+\contentsline {subsection}{\numberline {12.6}Laplace Transform}{123}{subsection.212}%
+\contentsline {subsection}{\numberline {12.7}Signal in Time and Frequency Domain}{124}{subsection.213}%
+\contentsline {subsection}{\numberline {12.8}Transfer Function and Time Constants}{125}{subsection.214}%
+\contentsline {subsection}{\numberline {12.9}Fourier Series Input}{126}{subsection.216}%
+\contentsline {subsection}{\numberline {12.10}Spring Mass System}{128}{subsection.218}%
+\contentsline {subsection}{\numberline {12.11}Transfer Function}{129}{subsection.226}%
+\contentsline {section}{\numberline {13}Controls}{130}{section.228}%
+\contentsline {subsection}{\numberline {13.1}Rooftop Antenna}{130}{subsection.229}%
+\contentsline {subsection}{\numberline {13.2}Lead Controller}{132}{subsection.231}%
+\contentsline {subsection}{\numberline {13.3}Third Order}{133}{subsection.233}%
+\contentsline {subsection}{\numberline {13.4}Error Constants}{134}{subsection.234}%
+\contentsline {subsection}{\numberline {13.5}System Type}{135}{subsection.236}%
+\contentsline {subsection}{\numberline {13.6}Unity Feedback}{136}{subsection.238}%
+\contentsline {subsection}{\numberline {13.7}P and PI Controllers}{137}{subsection.240}%
+\contentsline {section}{\numberline {14}Motors and Transformers}{138}{section.241}%
+\contentsline {subsection}{\numberline {14.1}Locked Load}{138}{subsection.242}%
+\contentsline {subsection}{\numberline {14.2}Motoring with a Capacitor}{140}{subsection.246}%
+\contentsline {subsection}{\numberline {14.3}Leadscrew with Translating Stage}{141}{subsection.248}%
+\contentsline {subsection}{\numberline {14.4}Mass Pulley System}{142}{subsection.250}%
+\contentsline {subsection}{\numberline {14.5}DC Motors}{143}{subsection.252}%
+\contentsline {subsection}{\numberline {14.6}Gear Train}{144}{subsection.255}%
+\contentsline {subsection}{\numberline {14.7}Non-Ideal Transformer}{145}{subsection.257}%
+\contentsline {subsection}{\numberline {14.8}Equivalent Mass and Inertia}{146}{subsection.259}%
+\contentsline {subsection}{\numberline {14.9}Inertia in Geartrain}{147}{subsection.263}%
+\contentsline {subsection}{\numberline {14.10}Motor Driving Inertia Through Gear Train}{148}{subsection.265}%
+\contentsline {section}{\numberline {15}MATLAB and Simulink}{149}{section.267}%
+\contentsline {subsection}{\numberline {15.1}Matlab Spirograph}{149}{subsection.268}%
+\contentsline {subsubsection}{spirograph.m}{149}{section*.269}%
+\contentsline {subsection}{\numberline {15.2}MATLAB Plotting}{150}{subsection.270}%
+\contentsline {subsection}{\numberline {15.3}Simulink Introduction}{151}{subsection.271}%
+\contentsline {subsection}{\numberline {15.4}Wackygraph}{153}{subsection.274}%
+\contentsline {section}{\numberline {16}Case Studies}{154}{section.275}%
+\contentsline {subsection}{\numberline {16.1}CD Player 1}{154}{subsection.276}%
+\contentsline {subsection}{\numberline {16.2}CD Player 2}{155}{subsection.277}%
+\contentsline {subsection}{\numberline {16.3}CD Player 3}{156}{subsection.278}%
+\contentsline {subsection}{\numberline {16.4}Pinewood Derby 1}{157}{subsection.279}%
+\contentsline {subsection}{\numberline {16.5}Pinewood Derby 2}{158}{subsection.281}%
+\contentsline {subsection}{\numberline {16.6}Pinewood Derby 3}{159}{subsection.282}%
+\contentsline {subsubsection}{car.m}{159}{section*.285}%
+\contentsline {subsubsection}{carvisc.m}{159}{section*.286}%
+\contentsline {subsection}{\numberline {16.7}Pinewood Derby 4}{161}{subsection.287}%
+\contentsline {subsection}{\numberline {16.8}Pinewood Derby 5}{162}{subsection.288}%
+\contentsline {subsection}{\numberline {16.9}Engine Block Vibration 1}{163}{subsection.289}%
+\contentsline {subsection}{\numberline {16.10}Engine Block Vibration 2}{164}{subsection.290}%
+\contentsline {subsection}{\numberline {16.11}Engine Block Vibration 3}{165}{subsection.291}%
+\contentsline {subsection}{\numberline {16.12}Plate On Springs 1}{166}{subsection.292}%
+\contentsline {subsection}{\numberline {16.13}Plate On Springs 2}{167}{subsection.294}%
+\contentsline {subsection}{\numberline {16.14}Mousetrap Dynamics 1}{168}{subsection.295}%
+\contentsline {subsection}{\numberline {16.15}Mousetrap Dynamics 2}{170}{subsection.296}%
+\contentsline {subsection}{\numberline {16.16}Mousetrap Dynamics 3}{171}{subsection.297}%
+\contentsline {subsection}{\numberline {16.17}Mousetrap Dynamics 4}{172}{subsection.298}%
+\contentsline {subsection}{\numberline {16.18}Hydraulic Elevator Design}{173}{subsection.299}%
+\contentsline {subsection}{\numberline {16.19}Servo Position Control}{174}{subsection.305}%
+\contentsline {subsection}{\numberline {16.20}Servo Frequency Compensation}{175}{subsection.307}%
+\contentsline {subsection}{\numberline {16.21}Servo Torque Disturbance}{176}{subsection.309}%
+\contentsline {subsection}{\numberline {16.22}Plate On Springs Damped 1}{177}{subsection.311}%
+\contentsline {subsection}{\numberline {16.23}Plate On Springs Damped 2}{183}{subsection.321}%
+\contentsline {subsection}{\numberline {16.24}Plate On Springs Damped 3}{184}{subsection.322}%
+\contentsline {subsection}{\numberline {16.25}Plate On Springs Damped 4}{185}{subsection.323}%
+\contentsline {subsection}{\numberline {16.26}Plate On Springs Damped 5}{186}{subsection.325}%
+\contentsline {subsection}{\numberline {16.27}Plate On Springs Damped 6}{187}{subsection.326}%
+\contentsline {subsection}{\numberline {16.28}Shipping Crate 1}{188}{subsection.327}%
+\contentsline {subsection}{\numberline {16.29}Shipping Crate 2}{189}{subsection.329}%
+\contentsline {section}{\numberline {17}Quiz Problems}{190}{section.330}%
+\contentsline {subsection}{\numberline {17.1}Fun with Block Diagrams}{190}{subsection.331}%
+\contentsline {subsection}{\numberline {17.2}Complex Translation}{191}{subsection.334}%
+\contentsline {subsection}{\numberline {17.3}Cylinder Step Response}{192}{subsection.336}%
+\contentsline {subsection}{\numberline {17.4}JKC Frequency Response 1}{193}{subsection.339}%
+\contentsline {subsection}{\numberline {17.5}Mass Spring Damper Dynamics}{194}{subsection.342}%
+\contentsline {subsection}{\numberline {17.6}Op-Amp Analysis}{195}{subsection.344}%
+\contentsline {subsection}{\numberline {17.7}RLC Circuit Analysis}{196}{subsection.346}%
+\contentsline {subsection}{\numberline {17.8}Sailing for Engineers}{197}{subsection.349}%
+\contentsline {subsection}{\numberline {17.9}Second Order Step Response}{198}{subsection.351}%
+\contentsline {subsection}{\numberline {17.10}Spring Damper Dynamics}{199}{subsection.353}%
+\contentsline {subsection}{\numberline {17.11}Derive Blocks for Op-amp Circuit}{200}{subsection.355}%
+\contentsline {subsection}{\numberline {17.12}Automobile Fender Spring/Damper System}{202}{subsection.358}%
+\contentsline {subsection}{\numberline {17.13}Cu Flywheel with Eddy Current Damper}{203}{subsection.360}%
+\contentsline {subsection}{\numberline {17.14}Current Driven RC Circuit}{204}{subsection.362}%
+\contentsline {subsection}{\numberline {17.15}Driven Mass Spring System}{205}{subsection.364}%
+\contentsline {subsection}{\numberline {17.16}Flywheel Driven by Hanging Mass}{206}{subsection.366}%
+\contentsline {subsection}{\numberline {17.17}Homogeneous Second Order DE}{207}{subsection.368}%
+\contentsline {subsection}{\numberline {17.18}Match Pole/Zero Plots with Step Response}{208}{subsection.369}%
+\contentsline {subsection}{\numberline {17.19}Opamp Block Transfer Functions}{210}{subsection.372}%
+\contentsline {subsection}{\numberline {17.20}Piston with 2nd Order Translation}{212}{subsection.375}%
+\contentsline {subsection}{\numberline {17.21}Pole Zero Bode Matching}{213}{subsection.377}%
+\contentsline {subsection}{\numberline {17.22}Power Semiconductor Thermal Problem}{215}{subsection.380}%
+\contentsline {subsection}{\numberline {17.23}Submersible Capsule Hoist System}{216}{subsection.382}%
+\contentsline {subsection}{\numberline {17.24}Transfer Function from Pole Zero Plot}{218}{subsection.385}%
+\contentsline {subsection}{\numberline {17.25}Vaccine Cooler}{219}{subsection.387}%
+\contentsline {subsection}{\numberline {17.26}Voltage Driven RRC Circuit}{221}{subsection.390}%
+\contentsline {subsection}{\numberline {17.27}Linear Mechanical System with Position Input}{222}{subsection.393}%
+\contentsline {subsection}{\numberline {17.28}Tank with Pump Inlet Lower than Outlet}{223}{subsection.395}%
+\contentsline {subsection}{\numberline {17.29}Thermal Power Chip Analysis}{225}{subsection.398}%
+\contentsline {subsection}{\numberline {17.30}Current Divider in Simple Network}{226}{subsection.400}%
+\contentsline {subsection}{\numberline {17.31}Voltage and Current Source Driving network}{227}{subsection.402}%
+\contentsline {subsection}{\numberline {17.32}Rotary Motor with Damper}{228}{subsection.404}%
+\contentsline {subsection}{\numberline {17.33}Patient Rehabilitation}{229}{subsection.406}%
+\contentsline {subsection}{\numberline {17.34}Delay Transfer Function}{230}{subsection.408}%
+\contentsline {subsection}{\numberline {17.35}Laplace and Complex Numbers}{231}{subsection.410}%
+\contentsline {subsection}{\numberline {17.36}Mechanical Stiffness}{232}{subsection.413}%
+\contentsline {section}{\numberline {18}Math Techniques}{233}{section.416}%
+\contentsline {subsection}{\numberline {18.1}Complex Expression Reduction}{233}{subsection.417}%
+\contentsline {subsection}{\numberline {18.2}Complex Expressions}{234}{subsection.418}%
+\contentsline {subsection}{\numberline {18.3}Matrix Operation Practice}{235}{subsection.419}%
+\contentsline {section}{\numberline {19}Recitation Problems}{236}{section.420}%
+\contentsline {subsection}{\numberline {19.1}Recitation 1 Problem}{236}{subsection.421}%
+\contentsline {subsection}{\numberline {19.2}Recitation 2 Problem}{237}{subsection.423}%
+\contentsline {subsection}{\numberline {19.3}Recitation 3 Problem}{238}{subsection.425}%
+\contentsline {subsection}{\numberline {19.4}Recitation 4 Problem}{239}{subsection.427}%
+\contentsline {subsection}{\numberline {19.5}Recitation 5 Problem}{240}{subsection.429}%
+\contentsline {subsection}{\numberline {19.6}Recitation 6 Problem}{242}{subsection.431}%
+\contentsline {subsection}{\numberline {19.7}Recitation 7 Problem}{243}{subsection.433}%
+\contentsline {subsection}{\numberline {19.8}Recitation 8 Problem}{244}{subsection.435}%
+\contentsline {subsection}{\numberline {19.9}Recitation 9 Problem}{245}{subsection.437}%
+\contentsline {subsection}{\numberline {19.10}Recitation 10 Problem}{247}{subsection.439}%
+\contentsline {subsection}{\numberline {19.11}Recitation 10A Problem}{248}{subsection.440}%
+\contentsline {subsection}{\numberline {19.12}Recitation 11 Problem}{249}{subsection.442}%
+\contentsline {subsection}{\numberline {19.13}Recitation 12 Problem}{250}{subsection.443}%
+\contentsline {subsection}{\numberline {19.14}Recitation 13 Problem}{251}{subsection.445}%
+\contentsline {section}{\numberline {20}Recitation Quizzes}{252}{section.447}%
+\contentsline {subsection}{\numberline {20.1}Recitation 1 Quiz}{252}{subsection.448}%
+\contentsline {subsection}{\numberline {20.2}Recitation 2 Quiz}{253}{subsection.450}%
+\contentsline {subsection}{\numberline {20.3}Recitation 3 Quiz}{254}{subsection.452}%
+\contentsline {subsection}{\numberline {20.4}Recitation 4 Quiz}{255}{subsection.454}%
+\contentsline {subsection}{\numberline {20.5}Recitation 5 Quiz}{256}{subsection.456}%
+\contentsline {subsection}{\numberline {20.6}Recitation 6 Quiz}{257}{subsection.458}%
+\contentsline {subsection}{\numberline {20.7}Recitation 7 Quiz}{258}{subsection.460}%
+\contentsline {subsection}{\numberline {20.8}Recitation 8 Quiz}{259}{subsection.462}%
+\contentsline {subsection}{\numberline {20.9}Recitation 9 Quiz}{260}{subsection.464}%
+\contentsline {subsection}{\numberline {20.10}Recitation 10 Quiz}{261}{subsection.465}%
+\contentsline {subsection}{\numberline {20.11}Recitation 10A Quiz}{262}{subsection.467}%
+\contentsline {subsection}{\numberline {20.12}Recitation 11 Quiz}{263}{subsection.469}%
+\contentsline {subsection}{\numberline {20.13}Recitation 12}{264}{subsection.470}%
+\contentsline {subsection}{\numberline {20.14}Recitation 12}{265}{subsection.473}%
+\contentsline {chapter}{\numberline {}Solutions}{266}{chapter.475}%
+\contentsline {section}{\numberline {1}1st Order Systems}{267}{section.476}%
+\contentsline {subsection}{\numberline {1.1}First Order Time Constant}{267}{subsection.477}%
+\contentsline {subsection}{\numberline {1.2}Rise and Settling Times}{268}{subsection.478}%
+\contentsline {subsection}{\numberline {1.3}First Order System Response}{269}{subsection.483}%
+\contentsline {section}{\numberline {2}2nd Order Systems}{271}{section.486}%
+\contentsline {subsection}{\numberline {2.1}Second-Order System Response}{271}{subsection.487}%
+\contentsline {subsection}{\numberline {2.2}Second Order Responses}{277}{subsection.494}%
+\contentsline {subsection}{\numberline {2.3}Second Order Derivation}{278}{subsection.496}%
+\contentsline {subsection}{\numberline {2.4}Second Order Derivation Continued}{279}{subsection.497}%
+\contentsline {section}{\numberline {3}Higher Order Systems}{280}{section.498}%
+\contentsline {subsection}{\numberline {3.1}Structure of Higher Order System Solutions}{280}{subsection.499}%
+\contentsline {subsection}{\numberline {3.2}Structure of Higher Order System Solutions}{281}{subsection.500}%
+\contentsline {subsubsection}{structurehighersol.m}{284}{section*.507}%
+\contentsline {section}{\numberline {4}Mechanical Systems}{285}{section.508}%
+\contentsline {subsection}{\numberline {4.1}Balloon}{285}{subsection.509}%
+\contentsline {subsection}{\numberline {4.2}Bungee Jumper}{288}{subsection.513}%
+\contentsline {subsection}{\numberline {4.3}Elevator Model}{290}{subsection.515}%
+\contentsline {subsection}{\numberline {4.4}Hoisting for Engineers}{292}{subsection.517}%
+\contentsline {subsection}{\numberline {4.5}Blocked Springs}{293}{subsection.518}%
+\contentsline {subsubsection}{Eqblockedspringssol.m}{296}{section*.522}%
+\contentsline {subsubsection}{blockedspringssol.m}{297}{section*.523}%
+\contentsline {subsection}{\numberline {4.6}Engine Vibration}{298}{subsection.524}%
+\contentsline {subsection}{\numberline {4.7}Garage Door}{299}{subsection.525}%
+\contentsline {subsection}{\numberline {4.8}Rotating Damped}{301}{subsection.527}%
+\contentsline {subsection}{\numberline {4.9}Car Suspension 1}{304}{subsection.531}%
+\contentsline {subsection}{\numberline {4.10}Disk Drive}{306}{subsection.543}%
+\contentsline {subsection}{\numberline {4.11}Crashworthiness}{309}{subsection.552}%
+\contentsline {subsubsection}{Eqcrashworthinesssol.m}{314}{section*.557}%
+\contentsline {subsubsection}{crashworthinesssol.m}{314}{section*.558}%
+\contentsline {subsection}{\numberline {4.12}Nonlinear Rotational System}{315}{subsection.559}%
+\contentsline {subsection}{\numberline {4.13}Developing Differential Equations}{316}{subsection.560}%
+\contentsline {subsection}{\numberline {4.14}Mass Spring System Frequency Response}{319}{subsection.565}%
+\contentsline {subsection}{\numberline {4.15}Modeling Practice}{320}{subsection.567}%
+\contentsline {subsection}{\numberline {4.16}Small Motion Transfer Function}{321}{subsection.568}%
+\contentsline {subsection}{\numberline {4.17}Mass Spring Damper System Frequency Response 1}{322}{subsection.569}%
+\contentsline {subsection}{\numberline {4.18}Mass Spring Damper System Frequency Response 2}{324}{subsection.571}%
+\contentsline {subsection}{\numberline {4.19}Propeller Shaft Vibration}{327}{subsection.576}%
+\contentsline {subsection}{\numberline {4.20}Safe Packaging}{330}{subsection.578}%
+\contentsline {subsection}{\numberline {4.21}Sliding Damped}{332}{subsection.580}%
+\contentsline {subsubsection}{slidingsol.m}{334}{section*.584}%
+\contentsline {subsection}{\numberline {4.22}Toy Flywheel}{335}{subsection.585}%
+\contentsline {subsection}{\numberline {4.23}Truck Shocks}{338}{subsection.589}%
+\contentsline {subsection}{\numberline {4.24}Car Suspension 2}{339}{subsection.591}%
+\contentsline {subsubsection}{carsuspension2sol.m}{341}{section*.626}%
+\contentsline {subsection}{\numberline {4.25}Kid-Skid}{342}{subsection.627}%
+\contentsline {subsection}{\numberline {4.26}Rolling Machine}{345}{subsection.631}%
+\contentsline {subsection}{\numberline {4.27}Sunday Bike Ride}{347}{subsection.634}%
+\contentsline {subsection}{\numberline {4.28}Compound Mass Spring Damper System 1}{350}{subsection.638}%
+\contentsline {subsubsection}{msdsol.m}{354}{section*.657}%
+\contentsline {subsection}{\numberline {4.29}Compound Mass Spring Damper System 2}{355}{subsection.658}%
+\contentsline {subsection}{\numberline {4.30}Wind Induced Building Vibrations}{357}{subsection.660}%
+\contentsline {section}{\numberline {5}Electrical Systems}{360}{section.664}%
+\contentsline {subsection}{\numberline {5.1}Camera Flash Circuit}{360}{subsection.665}%
+\contentsline {subsection}{\numberline {5.2}Batteries and Capacitors}{361}{subsection.666}%
+\contentsline {subsection}{\numberline {5.3}Loaded Motor}{366}{subsection.679}%
+\contentsline {section}{\numberline {6}Fluid Systems}{367}{section.680}%
+\contentsline {subsection}{\numberline {6.1}Rotational Fluid System}{367}{subsection.681}%
+\contentsline {subsection}{\numberline {6.2}Fluid Leak}{369}{subsection.683}%
+\contentsline {subsection}{\numberline {6.3}Where'd the water go?}{370}{subsection.684}%
+\contentsline {subsubsection}{showersol.m}{372}{section*.688}%
+\contentsline {section}{\numberline {7}Thermal Systems}{373}{section.689}%
+\contentsline {subsection}{\numberline {7.1}Thermal Block Question}{373}{subsection.690}%
+\contentsline {subsection}{\numberline {7.2}The Hot Copper Block 1}{375}{subsection.699}%
+\contentsline {subsubsection}{thermalblocksol.m}{379}{section*.714}%
+\contentsline {subsection}{\numberline {7.3}The Hot Copper Block 2}{381}{subsection.715}%
+\contentsline {subsubsection}{thermalblock2sol.m}{383}{section*.728}%
+\contentsline {subsection}{\numberline {7.4}Transistor on heat sink}{385}{subsection.729}%
+\contentsline {subsubsection}{transistorsol.m}{388}{section*.733}%
+\contentsline {section}{\numberline {8}Circuits}{390}{section.734}%
+\contentsline {subsection}{\numberline {8.1}RC Transfer Function}{390}{subsection.735}%
+\contentsline {subsection}{\numberline {8.2}RLC Transfer Function}{392}{subsection.737}%
+\contentsline {subsection}{\numberline {8.3}Bandpass Filter}{394}{subsection.740}%
+\contentsline {subsection}{\numberline {8.4}LC Circuit Differential Equations}{397}{subsection.743}%
+\contentsline {subsection}{\numberline {8.5}Equivalent Impedance}{398}{subsection.747}%
+\contentsline {subsection}{\numberline {8.6}Circuit Response}{399}{subsection.749}%
+\contentsline {subsection}{\numberline {8.7}LRC Circuit 1}{403}{subsection.754}%
+\contentsline {subsection}{\numberline {8.8}LRC Circuit 2}{404}{subsection.756}%
+\contentsline {subsection}{\numberline {8.9}LR Circuit Step}{407}{subsection.767}%
+\contentsline {section}{\numberline {9}Op Amps}{411}{section.778}%
+\contentsline {subsection}{\numberline {9.1}Opamp Arithmetic}{411}{subsection.779}%
+\contentsline {subsection}{\numberline {9.2}Inverting Op-Amp}{412}{subsection.780}%
+\contentsline {subsection}{\numberline {9.3}Opamp Transfer Function}{413}{subsection.781}%
+\contentsline {subsection}{\numberline {9.4}Op-Amp Differentiator 1}{414}{subsection.782}%
+\contentsline {subsection}{\numberline {9.5}Op-Amp Proportional plus Integral Controller}{416}{subsection.785}%
+\contentsline {subsection}{\numberline {9.6}Op-Amp Circuit Design 1}{418}{subsection.788}%
+\contentsline {subsection}{\numberline {9.7}Op-Amp Block Diagram}{420}{subsection.790}%
+\contentsline {subsection}{\numberline {9.8}Op-Amp Circuit Design 2}{421}{subsection.791}%
+\contentsline {subsection}{\numberline {9.9}Op-Amp Differentiator 2}{423}{subsection.794}%
+\contentsline {subsection}{\numberline {9.10}RC Op-Amp Frequency Response}{428}{subsection.803}%
+\contentsline {section}{\numberline {10}Differential Equations}{431}{section.806}%
+\contentsline {subsection}{\numberline {10.1}Differential Equations 1}{431}{subsection.807}%
+\contentsline {subsubsection}{diffplot1sol.m}{432}{section*.816}%
+\contentsline {subsection}{\numberline {10.2}Differential Equations 2}{434}{subsection.817}%
+\contentsline {subsubsection}{diff2sol.m}{436}{section*.825}%
+\contentsline {subsection}{\numberline {10.3}Differential Equations 3}{437}{subsection.826}%
+\contentsline {subsubsection}{diff3sol.m}{438}{section*.831}%
+\contentsline {subsection}{\numberline {10.4}Euler's Theorem 1}{440}{subsection.832}%
+\contentsline {subsubsection}{euler1sol.m}{441}{section*.834}%
+\contentsline {subsection}{\numberline {10.5}Euler's Theorem 2}{442}{subsection.835}%
+\contentsline {subsection}{\numberline {10.6}Force Steps}{443}{subsection.838}%
+\contentsline {subsection}{\numberline {10.7}Input for Zero Output}{444}{subsection.843}%
+\contentsline {subsection}{\numberline {10.8}Zero Input Response}{445}{subsection.844}%
+\contentsline {subsection}{\numberline {10.9}Zero Step Response 1}{447}{subsection.845}%
+\contentsline {subsection}{\numberline {10.10}Zero Step Response 2}{448}{subsection.846}%
+\contentsline {subsubsection}{zsrsol.m}{450}{section*.853}%
+\contentsline {subsection}{\numberline {10.11}Nonlinear String System}{451}{subsection.854}%
+\contentsline {subsection}{\numberline {10.12}Homogenous and Particular Solutions}{452}{subsection.855}%
+\contentsline {section}{\numberline {11}Frequency Response}{456}{section.875}%
+\contentsline {subsection}{\numberline {11.1}Circuit Bode Plots}{456}{subsection.876}%
+\contentsline {subsection}{\numberline {11.2}Sketch Bode Plots}{457}{subsection.877}%
+\contentsline {subsection}{\numberline {11.3}LC Circuit Frequency Response}{459}{subsection.880}%
+\contentsline {subsection}{\numberline {11.4}LRC Circuit Frequency Response}{462}{subsection.884}%
+\contentsline {subsection}{\numberline {11.5}Pole-Zero Plots}{466}{subsection.888}%
+\contentsline {section}{\numberline {12}Signals, Transforms, and Transfer Functions}{467}{section.889}%
+\contentsline {subsection}{\numberline {12.1}First Order Zeros}{467}{subsection.890}%
+\contentsline {subsection}{\numberline {12.2}Laplace Practice}{471}{subsection.901}%
+\contentsline {subsection}{\numberline {12.3}Step-Zero}{472}{subsection.902}%
+\contentsline {subsection}{\numberline {12.4}Laplace to Time}{474}{subsection.910}%
+\contentsline {subsection}{\numberline {12.5}Time to Laplace}{475}{subsection.911}%
+\contentsline {subsection}{\numberline {12.6}Laplace Transform}{476}{subsection.912}%
+\contentsline {subsection}{\numberline {12.7}Signal in Time and Frequency Domain}{477}{subsection.913}%
+\contentsline {subsection}{\numberline {12.8}Transfer Function and Time Constants}{478}{subsection.916}%
+\contentsline {subsection}{\numberline {12.9}Fourier Series Input}{482}{subsection.921}%
+\contentsline {subsection}{\numberline {12.10}Spring Mass System}{490}{subsection.930}%
+\contentsline {subsubsection}{springmasssol.m}{491}{section*.933}%
+\contentsline {subsection}{\numberline {12.11}Transfer Function}{493}{subsection.934}%
+\contentsline {subsubsection}{tfsol.m}{494}{section*.937}%
+\contentsline {section}{\numberline {13}Controls}{495}{section.938}%
+\contentsline {subsection}{\numberline {13.1}Rooftop Antenna}{495}{subsection.939}%
+\contentsline {subsection}{\numberline {13.2}Lead Controller}{504}{subsection.950}%
+\contentsline {subsection}{\numberline {13.3}Third Order}{505}{subsection.951}%
+\contentsline {subsection}{\numberline {13.4}Error Constants}{508}{subsection.957}%
+\contentsline {subsection}{\numberline {13.5}System Type}{509}{subsection.959}%
+\contentsline {subsection}{\numberline {13.6}Unity Feedback}{514}{subsection.965}%
+\contentsline {subsection}{\numberline {13.7}P and PI Controllers}{516}{subsection.968}%
+\contentsline {section}{\numberline {14}Motors and Transformers}{517}{section.969}%
+\contentsline {subsection}{\numberline {14.1}Locked Load}{517}{subsection.970}%
+\contentsline {subsection}{\numberline {14.2}Motoring with a Capacitor}{520}{subsection.973}%
+\contentsline {subsection}{\numberline {14.3}Leadscrew with Translating Stage}{522}{subsection.975}%
+\contentsline {subsection}{\numberline {14.4}Mass Pulley System}{523}{subsection.982}%
+\contentsline {subsection}{\numberline {14.5}DC Motors}{525}{subsection.984}%
+\contentsline {subsection}{\numberline {14.6}Gear Train}{526}{subsection.985}%
+\contentsline {subsection}{\numberline {14.7}Non-Ideal Transformer}{528}{subsection.988}%
+\contentsline {subsection}{\numberline {14.8}Equivalent Mass and Inertia}{531}{subsection.991}%
+\contentsline {subsection}{\numberline {14.9}Inertia in Geartrain}{533}{subsection.995}%
+\contentsline {subsection}{\numberline {14.10}Motor Driving Inertia Through Gear Train}{534}{subsection.996}%
+\contentsline {section}{\numberline {15}MATLAB and Simulink}{535}{section.997}%
+\contentsline {subsection}{\numberline {15.1}Matlab Spirograph}{535}{subsection.998}%
+\contentsline {subsubsection}{spirographsol.m}{537}{section*.1002}%
+\contentsline {subsubsection}{spisol.m}{538}{section*.1003}%
+\contentsline {subsection}{\numberline {15.2}MATLAB Plotting}{539}{subsection.1004}%
+\contentsline {subsection}{\numberline {15.3}Simulink Introduction}{541}{subsection.1007}%
+\contentsline {subsection}{\numberline {15.4}Wackygraph}{542}{subsection.1008}%
+\contentsline {section}{\numberline {16}Case Studies}{546}{section.1013}%
+\contentsline {subsection}{\numberline {16.1}CD Player 1}{546}{subsection.1014}%
+\contentsline {subsection}{\numberline {16.2}CD Player 2}{548}{subsection.1015}%
+\contentsline {subsubsection}{EqVelFdbksol.m}{549}{section*.1017}%
+\contentsline {subsubsection}{velfdbksol.m}{550}{section*.1018}%
+\contentsline {subsection}{\numberline {16.3}CD Player 3}{551}{subsection.1019}%
+\contentsline {subsection}{\numberline {16.4}Pinewood Derby 1}{554}{subsection.1022}%
+\contentsline {subsection}{\numberline {16.5}Pinewood Derby 2}{556}{subsection.1024}%
+\contentsline {subsection}{\numberline {16.6}Pinewood Derby 3}{557}{subsection.1025}%
+\contentsline {subsubsection}{carsol.m}{559}{section*.1031}%
+\contentsline {subsubsection}{carviscsol.m}{560}{section*.1032}%
+\contentsline {subsection}{\numberline {16.7}Pinewood Derby 4}{561}{subsection.1033}%
+\contentsline {subsection}{\numberline {16.8}Pinewood Derby 5}{563}{subsection.1035}%
+\contentsline {subsubsection}{car2sol.m}{565}{section*.1038}%
+\contentsline {subsubsection}{cardragsol.m}{566}{section*.1039}%
+\contentsline {subsection}{\numberline {16.9}Engine Block Vibration 1}{567}{subsection.1040}%
+\contentsline {subsubsection}{enginebodesol.m}{570}{section*.1044}%
+\contentsline {subsection}{\numberline {16.10}Engine Block Vibration 2}{571}{subsection.1045}%
+\contentsline {subsubsection}{enginevibration2sol.m}{573}{section*.1048}%
+\contentsline {subsection}{\numberline {16.11}Engine Block Vibration 3}{574}{subsection.1049}%
+\contentsline {subsubsection}{EqEngStartsol.m}{576}{section*.1053}%
+\contentsline {subsubsection}{engstartsol.m}{576}{section*.1054}%
+\contentsline {subsection}{\numberline {16.12}Plate On Springs 1}{578}{subsection.1055}%
+\contentsline {subsection}{\numberline {16.13}Plate On Springs 2}{580}{subsection.1057}%
+\contentsline {subsection}{\numberline {16.14}Mousetrap Dynamics 1}{581}{subsection.1058}%
+\contentsline {subsection}{\numberline {16.15}Mousetrap Dynamics 2}{582}{subsection.1059}%
+\contentsline {subsection}{\numberline {16.16}Mousetrap Dynamics 3}{583}{subsection.1060}%
+\contentsline {subsection}{\numberline {16.17}Mousetrap Dynamics 4}{584}{subsection.1061}%
+\contentsline {subsection}{\numberline {16.18}Hydraulic Elevator Design}{585}{subsection.1062}%
+\contentsline {subsection}{\numberline {16.19}Servo Position Control}{591}{subsection.1066}%
+\contentsline {subsection}{\numberline {16.20}Servo Frequency Compensation}{592}{subsection.1067}%
+\contentsline {subsection}{\numberline {16.21}Servo Torque Disturbance}{593}{subsection.1068}%
+\contentsline {subsection}{\numberline {16.22}Plate On Springs Damped 1}{594}{subsection.1069}%
+\contentsline {subsection}{\numberline {16.23}Plate On Springs Damped 2}{601}{subsection.1076}%
+\contentsline {subsection}{\numberline {16.24}Plate On Springs Damped 3}{603}{subsection.1080}%
+\contentsline {subsection}{\numberline {16.25}Plate On Springs Damped 4}{605}{subsection.1082}%
+\contentsline {subsection}{\numberline {16.26}Plate On Springs Damped 5}{606}{subsection.1083}%
+\contentsline {subsection}{\numberline {16.27}Plate On Springs Damped 6}{607}{subsection.1084}%
+\contentsline {subsubsection}{eqpossol.m}{609}{section*.1088}%
+\contentsline {subsubsection}{possol.m}{610}{section*.1089}%
+\contentsline {subsection}{\numberline {16.28}Shipping Crate 1}{611}{subsection.1090}%
+\contentsline {subsection}{\numberline {16.29}Shipping Crate 2}{612}{subsection.1091}%
+\contentsline {section}{\numberline {17}Quiz Problems}{614}{section.1093}%
+\contentsline {subsection}{\numberline {17.1}Fun with Block Diagrams}{614}{subsection.1094}%
+\contentsline {subsection}{\numberline {17.2}Complex Translation}{615}{subsection.1095}%
+\contentsline {subsection}{\numberline {17.3}Cylinder Step Response}{616}{subsection.1096}%
+\contentsline {subsection}{\numberline {17.4}JKC Frequency Response 1}{617}{subsection.1097}%
+\contentsline {subsection}{\numberline {17.5}Mass Spring Damper Dynamics}{618}{subsection.1098}%
+\contentsline {subsection}{\numberline {17.6}Op-Amp Analysis}{619}{subsection.1099}%
+\contentsline {subsection}{\numberline {17.7}RLC Circuit Analysis}{621}{subsection.1102}%
+\contentsline {subsection}{\numberline {17.8}Sailing for Engineers}{623}{subsection.1105}%
+\contentsline {subsection}{\numberline {17.9}Second Order Step Response}{624}{subsection.1106}%
+\contentsline {subsection}{\numberline {17.10}Spring Damper Dynamics}{625}{subsection.1107}%
+\contentsline {subsection}{\numberline {17.11}Derive Blocks for Op-amp Circuit}{626}{subsection.1108}%
+\contentsline {subsection}{\numberline {17.12}Automobile Fender Spring/Damper System}{627}{subsection.1109}%
+\contentsline {subsection}{\numberline {17.13}Cu Flywheel with Eddy Current Damper}{628}{subsection.1110}%
+\contentsline {subsection}{\numberline {17.14}Current Driven RC Circuit}{629}{subsection.1111}%
+\contentsline {subsection}{\numberline {17.15}Driven Mass Spring System}{630}{subsection.1112}%
+\contentsline {subsection}{\numberline {17.16}Flywheel Driven by Hanging Mass}{631}{subsection.1113}%
+\contentsline {subsection}{\numberline {17.17}Homogeneous Second Order DE}{632}{subsection.1114}%
+\contentsline {subsection}{\numberline {17.18}Match Pole/Zero Plots with Step Response}{633}{subsection.1115}%
+\contentsline {subsection}{\numberline {17.19}Opamp Block Transfer Functions}{634}{subsection.1116}%
+\contentsline {subsection}{\numberline {17.20}Piston with 2nd Order Translation}{635}{subsection.1117}%
+\contentsline {subsection}{\numberline {17.21}Pole Zero Bode Matching}{636}{subsection.1118}%
+\contentsline {subsection}{\numberline {17.22}Power Semiconductor Thermal Problem}{637}{subsection.1119}%
+\contentsline {subsection}{\numberline {17.23}Submersible Capsule Hoist System}{638}{subsection.1120}%
+\contentsline {subsection}{\numberline {17.24}Transfer Function from Pole Zero Plot}{639}{subsection.1121}%
+\contentsline {subsection}{\numberline {17.25}Vaccine Cooler}{640}{subsection.1122}%
+\contentsline {subsection}{\numberline {17.26}Voltage Driven RRC Circuit}{641}{subsection.1123}%
+\contentsline {subsection}{\numberline {17.27}Linear Mechanical System with Position Input}{642}{subsection.1124}%
+\contentsline {subsection}{\numberline {17.28}Tank with Pump Inlet Lower than Outlet}{643}{subsection.1125}%
+\contentsline {subsection}{\numberline {17.29}Thermal Power Chip Analysis}{644}{subsection.1126}%
+\contentsline {subsection}{\numberline {17.30}Current Divider in Simple Network}{645}{subsection.1127}%
+\contentsline {subsection}{\numberline {17.31}Voltage and Current Source Driving network}{646}{subsection.1128}%
+\contentsline {subsection}{\numberline {17.32}Rotary Motor with Damper}{647}{subsection.1129}%
+\contentsline {subsection}{\numberline {17.33}Patient Rehabilitation}{648}{subsection.1130}%
+\contentsline {subsection}{\numberline {17.34}Delay Transfer Function}{649}{subsection.1131}%
+\contentsline {subsection}{\numberline {17.35}Laplace and Complex Numbers}{650}{subsection.1132}%
+\contentsline {subsection}{\numberline {17.36}Mechanical Stiffness}{651}{subsection.1133}%
+\contentsline {section}{\numberline {18}Math Techniques}{652}{section.1134}%
+\contentsline {subsection}{\numberline {18.1}Complex Expression Reduction}{652}{subsection.1135}%
+\contentsline {subsection}{\numberline {18.2}Complex Expressions}{653}{subsection.1139}%
+\contentsline {subsection}{\numberline {18.3}Matrix Operation Practice}{654}{subsection.1141}%
+\contentsline {section}{\numberline {19}Recitation Problems}{655}{section.1143}%
+\contentsline {subsection}{\numberline {19.1}Recitation 1 Problem}{655}{subsection.1144}%
+\contentsline {subsection}{\numberline {19.2}Recitation 2 Problem}{656}{subsection.1145}%
+\contentsline {subsection}{\numberline {19.3}Recitation 3 Problem}{662}{subsection.1154}%
+\contentsline {subsection}{\numberline {19.4}Recitation 4 Problem}{664}{subsection.1156}%
+\contentsline {subsection}{\numberline {19.5}Recitation 5 Problem}{665}{subsection.1157}%
+\contentsline {subsection}{\numberline {19.6}Recitation 6 Problem}{667}{subsection.1159}%
+\contentsline {subsection}{\numberline {19.7}Recitation 7 Problem}{669}{subsection.1161}%
+\contentsline {subsection}{\numberline {19.8}Recitation 8 Problem}{670}{subsection.1162}%
+\contentsline {subsection}{\numberline {19.9}Recitation 9 Problem}{671}{subsection.1163}%
+\contentsline {subsection}{\numberline {19.10}Recitation 10 Problem}{672}{subsection.1164}%
+\contentsline {subsection}{\numberline {19.11}Recitation 10A Problem}{673}{subsection.1165}%
+\contentsline {subsection}{\numberline {19.12}Recitation 11 Problem}{675}{subsection.1169}%
+\contentsline {subsection}{\numberline {19.13}Recitation 12 Problem}{676}{subsection.1170}%
+\contentsline {subsection}{\numberline {19.14}Recitation 13 Problem}{677}{subsection.1171}%
+\contentsline {section}{\numberline {20}Recitation Quizzes}{678}{section.1172}%
+\contentsline {subsection}{\numberline {20.1}Recitation 1 Quiz}{678}{subsection.1173}%
+\contentsline {subsection}{\numberline {20.2}Recitation 2 Quiz}{679}{subsection.1174}%
+\contentsline {subsection}{\numberline {20.3}Recitation 3 Quiz}{680}{subsection.1176}%
+\contentsline {subsection}{\numberline {20.4}Recitation 4 Quiz}{681}{subsection.1178}%
+\contentsline {subsection}{\numberline {20.5}Recitation 5 Quiz}{682}{subsection.1180}%
+\contentsline {subsection}{\numberline {20.6}Recitation 6 Quiz}{683}{subsection.1182}%
+\contentsline {subsection}{\numberline {20.7}Recitation 7 Quiz}{684}{subsection.1183}%
+\contentsline {subsection}{\numberline {20.8}Recitation 8 Quiz}{685}{subsection.1184}%
+\contentsline {subsection}{\numberline {20.9}Recitation 9 Quiz}{686}{subsection.1185}%
+\contentsline {subsection}{\numberline {20.10}Recitation 10 Quiz}{687}{subsection.1186}%
+\contentsline {subsection}{\numberline {20.11}Recitation 10A Quiz}{688}{subsection.1187}%
+\contentsline {subsection}{\numberline {20.12}Recitation 11 Quiz}{689}{subsection.1188}%
+\contentsline {subsection}{\numberline {20.13}Recitation 12}{690}{subsection.1189}%
+\contentsline {subsection}{\numberline {20.14}Recitation 12}{691}{subsection.1190}%

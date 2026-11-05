@@ -1,0 +1,14 @@
+{
+  "uid": 65534,
+  "source": "/workspace/fresh-composition-b4cb930-independent/source copy",
+  "snapshot": {
+    "sha256": "3b31db7d4c15500e2733ad2a0d5bb14d547a51d970a55050fac4b8fb07e6dbb9",
+    "paths": 2174,
+    "files": 1865,
+    "directories": 309,
+    "symlinks": 0
+  },
+  "case_sensitive_proof": true,
+  "texmf_casefold_search": "0",
+  "actual_main_and_staged": true
+}

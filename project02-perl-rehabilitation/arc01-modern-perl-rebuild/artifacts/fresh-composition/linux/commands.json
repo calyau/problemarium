@@ -1,0 +1,107 @@
+[
+  {
+    "argv": [
+      "id"
+    ],
+    "cwd": "/workspace/fresh-composition-b4cb930-independent",
+    "env_overrides": {
+      "texmf_casefold_search": "0"
+    },
+    "exit": 0,
+    "seconds": 0.0010919570922851562,
+    "stdout": "version-identity.stdout",
+    "stderr": "version-identity.stderr"
+  },
+  {
+    "argv": [
+      "/usr/local/bin/perl",
+      "-V"
+    ],
+    "cwd": "/workspace/fresh-composition-b4cb930-independent",
+    "env_overrides": {
+      "texmf_casefold_search": "0"
+    },
+    "exit": 0,
+    "seconds": 0.003995656967163086,
+    "stdout": "version-perl.stdout",
+    "stderr": "version-perl.stderr"
+  },
+  {
+    "argv": [
+      "/usr/bin/pdflatex",
+      "--version"
+    ],
+    "cwd": "/workspace/fresh-composition-b4cb930-independent",
+    "env_overrides": {
+      "texmf_casefold_search": "0"
+    },
+    "exit": 0,
+    "seconds": 0.0014216899871826172,
+    "stdout": "version-pdflatex.stdout",
+    "stderr": "version-pdflatex.stderr"
+  },
+  {
+    "argv": [
+      "kpsewhich",
+      "-var-value=texmf_casefold_search"
+    ],
+    "cwd": "/workspace/fresh-composition-b4cb930-independent",
+    "env_overrides": {
+      "texmf_casefold_search": "0"
+    },
+    "exit": 0,
+    "seconds": 0.000675201416015625,
+    "stdout": "version-casefold.stdout",
+    "stderr": "version-casefold.stderr"
+  },
+  {
+    "argv": [
+      "cat",
+      "/etc/os-release"
+    ],
+    "cwd": "/workspace/fresh-composition-b4cb930-independent",
+    "env_overrides": {
+      "texmf_casefold_search": "0"
+    },
+    "exit": 0,
+    "seconds": 0.0004949569702148438,
+    "stdout": "version-os.stdout",
+    "stderr": "version-os.stderr"
+  },
+  {
+    "argv": [
+      "/usr/local/bin/perl",
+      "/workspace/fresh-composition-b4cb930-independent/source copy/Archive.pl",
+      "--output",
+      "/workspace/fresh-composition-b4cb930-independent/main output",
+      "--pdflatex",
+      "/usr/bin/pdflatex"
+    ],
+    "cwd": "/workspace/fresh-composition-b4cb930-independent",
+    "env_overrides": {
+      "texmf_casefold_search": "0"
+    },
+    "exit": 0,
+    "seconds": 6.697549819946289,
+    "stdout": "compose-main.stdout",
+    "stderr": "compose-main.stderr"
+  },
+  {
+    "argv": [
+      "/usr/local/bin/perl",
+      "/workspace/fresh-composition-b4cb930-independent/source copy/ArchiveNew.pl",
+      "--output",
+      "/workspace/fresh-composition-b4cb930-independent/staged output",
+      "--pdflatex",
+      "/usr/bin/pdflatex"
+    ],
+    "cwd": "/workspace/fresh-composition-b4cb930-independent",
+    "env_overrides": {
+      "texmf_casefold_search": "0"
+    },
+    "exit": 0,
+    "seconds": 0.5198769569396973,
+    "stdout": "compose-staged.stdout",
+    "stderr": "compose-staged.stderr"
+  }
+]

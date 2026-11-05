@@ -1,0 +1,14 @@
+[
+  {
+    "book": "main",
+    "groups": 426,
+    "figure_definitions": 876,
+    "all_scoped_figure_maps_match_inventory": true
+  },
+  {
+    "book": "staged",
+    "groups": 2,
+    "figure_definitions": 2,
+    "all_scoped_figure_maps_match_inventory": true
+  }
+]

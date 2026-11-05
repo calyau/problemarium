@@ -1,0 +1,105 @@
+[
+  {
+    "label": "main",
+    "problems": 213,
+    "topics": 20,
+    "selected_solutions": 150,
+    "absent_solutions": 63,
+    "solution_source_states": {
+      "absent": 63,
+      "nonempty": 134,
+      "placeholder": 16
+    },
+    "attachments": 40,
+    "attachment_roles": {
+      "solution": 33,
+      "problem": 7
+    },
+    "figure_map_entries": 438,
+    "complete_primary_projection": 213,
+    "complete_solution_projection": 150,
+    "exact_path_errors": [],
+    "chapters": {
+      "Problems": 1,
+      "Solutions": 1
+    },
+    "pages_observed": 691,
+    "pdf_sha256": "61626296412fa2c364dae90eb0cad790cc259c77b24145f1abd297840c3a7416",
+    "driver_sha256": "3e296e6ddb2d26d0f7d852b25a7257f9f02fea112aaffaef8256083b845046a0",
+    "inventory_sha256": "5c87c3e38fccb5978e73d7b8e5fd84e1516b36cc23a651a38ac973e8603ccfd6",
+    "undefined_diagnostic_lines": [],
+    "duplicate_label_count": 18,
+    "duplicate_labels": [
+      "prob:Structure of Higher Order System Solutions",
+      "prob:Recitation 12",
+      "prob:Structure of Higher Order System Solutions Solution",
+      "eqn_prob1_sys",
+      "underdamped solution ",
+      "critically damped solution",
+      "eq:9",
+      "eq:first",
+      "eq:1",
+      "eq:2",
+      "eq:3",
+      "eq:4",
+      "eq:5",
+      "eq:6",
+      "eq:7",
+      "eq:9",
+      "eq:first",
+      "prob:Recitation 12 Solution"
+    ],
+    "sampled_pages": [
+      1,
+      2,
+      3,
+      53,
+      211,
+      342,
+      436,
+      691
+    ],
+    "full_pdf_text_chars": 1088899,
+    "uri_action_count": 42,
+    "kid_skid_cp1252": {
+      "\u201c": true,
+      "\u201d": true,
+      "\u00ae": true,
+      "\u2013": true
+    }
+  },
+  {
+    "label": "staged",
+    "problems": 1,
+    "topics": 1,
+    "selected_solutions": 1,
+    "absent_solutions": 0,
+    "solution_source_states": {
+      "placeholder": 1
+    },
+    "attachments": 0,
+    "attachment_roles": {},
+    "figure_map_entries": 1,
+    "complete_primary_projection": 1,
+    "complete_solution_projection": 1,
+    "exact_path_errors": [],
+    "chapters": {
+      "Problems": 1,
+      "Solutions": 1
+    },
+    "pages_observed": 6,
+    "pdf_sha256": "e85fef18b1a4ace5b2e9cf2882fa42c6149358a61245c538f7a334960f22a3c9",
+    "driver_sha256": "4d262d0f460fad749c24293678d3042a4a24dec3e498b4c8e783d4a40de0650d",
+    "inventory_sha256": "0f9e22bd837280e76c084e6466bfa7854f227c0800a8a2a1e64731fabb59f2d5",
+    "undefined_diagnostic_lines": [],
+    "duplicate_label_count": 0,
+    "duplicate_labels": [],
+    "sampled_pages": [
+      1,
+      4,
+      6
+    ],
+    "full_pdf_text_chars": 1585,
+    "uri_action_count": 0
+  }
+]

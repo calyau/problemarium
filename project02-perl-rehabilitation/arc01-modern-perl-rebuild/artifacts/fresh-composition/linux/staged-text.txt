@@ -1,0 +1,65 @@
+2.003 Problem Archive
+
+       David Trumper
+
+Last Updated November 5, 2026
+Contents
+
+ Problems                                                                                            3
+ 1   New . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   4
+     1.1  Recitation 13 Problem . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        4
+
+ Solutions                                                                                           5
+ 1   New . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   6
+     1.1   Recitation 13 Problem . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .       6
+
+
+
+
+                                                 2
+Chapter
+
+Problems
+
+
+
+
+           3
+  Discussion Problem
+  Recitation 13 – May 06, 2005
+1 2.003
+    NewModeling, Dynamics, and Control I
+  Massachusetts
+1.1                Institute of Technology
+     Recitation 13 Problem
+
+
+                        +                               1
+           X(s)                          K                               Y(s)
+                                                      τ s +1
+                            -
+
+                     Figure 1.1.1: System Block Diagram
+ Sketch the open and closed-loop      Bode plots for the system given above.
+Sketch the open and closed-loop Bode plots for the system given above.
+
+
+
+
+                                               4
+Chapter
+
+Solutions
+
+
+
+
+            5
+1     New
+1.1   Recitation 13 Problem
+
+
+
+
+                              6
+
