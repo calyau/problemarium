@@ -3,7 +3,7 @@
 project: project02-perl-rehabilitation
 status: active
 created: 2026-11-04
-plan-version: 1.5
+plan-version: 1.6
 owner: Duncan McGreggor
 content-owner: David Trumper
 source-baseline: 24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0
@@ -343,7 +343,22 @@ Prepared by CDC on 2026-11-04 against source baseline `24d5096e31ab63f68f4b5f9d7
 
 Duncan additionally requested a clear shareable record/report of these edits on 2026-11-04. Arc 2 will deliver `docs/changes/2026-11-04-editorial-corrections.md`, covering these six canonical files with before/after changes, rationale, baseline1.0.0, Duncan approval (not personal David approval), actual applied commit, validation and propagated current copies/generated outputs. Root will produce an editable LaTeX/PDF companion under `/Users/oubiwann/Documents/ChatGPT/David Trumper` from the reviewed applied record; proposed and applied states must remain explicit.
 
-Other held decisions remain separate: PUB-001's source acknowledgements/terms, and historical register D31/D41/D46 reconciliation. Software syntax and interface corrections may continue without changing these mathematical statements. This proposal does not certify the rest of the mathematics.
+Other held decisions remain separate: PUB-001's source acknowledgements/terms, and historical register D31/D41/D46 reconciliation.
+
+### Remaining owner decisions — concrete evidence and options
+
+The register is the preserved `Old and Unused Files/Errors in Problems/Problem List.xls`, already extracted to Project1's `2026.11.02-historical-register.json`. Its Sheet1 B/C/D columns identify Crandall problem number, old archive number and status. Candidate mappings below use the surviving old-layout `archive/ArchiveWithSolutions.tex`, not current numbers with the same digits:
+
+| Register row | Original note | Old-driver witness | Candidate current source | Remaining uncertainty |
+|---|---|---|---|---|
+| D31 | B31=6.3; C31=2.4; Errors | line121: Crashworthiness, old02/004 | `Problems/04-Mechanical-Systems/011-Crashworthiness/` | What error was intended; whether it survives. Current ODE interface bug is separately known, not assumed to explain this note. |
+| D41 | B41=8.4; C41=12.2; No Solution | line239: Engine Vibration, old12/002 | `Problems/04-Mechanical-Systems/006-Engine-Vibration/` | No solution file is currently present. Confirm historical identity; do not invent an answer. |
+| D46 | B46=9.4; C46=12.10; Errors | line255: Propeller Shaft Vibration, old12/010 | `Problems/04-Mechanical-Systems/019-Propeller-Shaft-Vibration/` | What error was intended; whether it survives. Surviving .bak differs only in three cross-problem title references, not an identified mathematical repair. |
+
+These are source-grounded candidate identities, not David's confirmation or proof that an old error persists. Duncan/David may confirm the mappings and provide the intended errors, or explicitly defer the unresolved content notes with reason, owner and re-entry condition (for example David's recollection or a concrete reproduction). P2-05 stays open without that disposition; no blanket re-derivation is authorized.
+
+PUB-001's remaining source evidence is similarly concrete. Both replacement tools retain Rainer Hillebrand's original notice at lines8–17, which combines a public-domain statement with separately stated commercial-use, resale and derivative-source conditions. Preserve that notice; the repository MIT file is not evidence that the separate conditions vanished. Historical Sheet1 labels include From Crandall, Marty2.003/F03/spring04 and Ogata Problems. Those labels establish source-register provenance, not a complete ownership/permission determination. The proposed technical treatment is a source-notice record retaining exact witness paths, these historical labels and the scope limits, with third-party notices kept separate from the repository's software-license statement. Duncan/David must approve that treatment and resolve or explicitly defer remaining applicability/acknowledgement questions; PUB-001 remains open until then. No legal conclusion or external message is being made.
+ Software syntax and interface corrections may continue without changing these mathematical statements. This proposal does not certify the rest of the mathematics.
 
 ## Version history
 
@@ -363,3 +378,5 @@ Other held decisions remain separate: PUB-001's source acknowledgements/terms, a
 - 2026-11-04 — Plan 1.4: Duncan requested a clear shareable report of the exact approved corrections. Add canonical Markdown change record with applied provenance in Arc 2, plus root-produced editable LaTeX/PDF companion; no change to first-PDF ordering or content gates.
 
 - 2026-11-04 — Plan 1.5: first-build visual review exposed tall-figure/caption overflow (P2-10). Add rendering-only fit correction and affected-page checks in Arc2; keep it separate from the six approved content edits/report.
+
+- 2026-11-04 — Plan 1.6: prepare concrete remaining owner-decision witnesses during Arc1 review: candidate old-register mappings and retained source-notice treatment, preserving uncertainty and P2-05/PUB-001 gates. No content/terms disposition inferred.
