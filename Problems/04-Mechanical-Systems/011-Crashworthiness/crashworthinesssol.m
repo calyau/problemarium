@@ -18,10 +18,16 @@ b = 2*zeta*29.33*907.2;
 %	Input initial conditions.
 x0= 0;
 v0= 4.470;
-tspan = input('Enter the duration "T" of the desired time history, in seconds ');
+T = input('Enter the duration "T" of the desired time history, in seconds ');
+if ~(isnumeric(T) && isreal(T) && isscalar(T) && ...
+        ~isnan(T) && ~isinf(T) && T > 0)
+    error('Problemarium:InvalidDuration', ...
+        'T must be a positive finite real numeric scalar.');
+end
+tspan = [0 double(T)];
 X0 = [ x0 ; v0 ];
 % Integrate equations of motion
-[t,X] = ode45('Eqcrashworthinesssol.m', tspan, X0);
+[t,X] = ode45(@Eqcrashworthinesssol, tspan, X0);
 % Obtain outputs
 disp = X(:,1);
 decel = (k/m)*X(:,1) + (b/m)*X(:,2);

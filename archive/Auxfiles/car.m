@@ -26,9 +26,9 @@ tspan = input('Enter time interval of integration in seconds: ');
 
 %	Plot the results.
 plot(t,v)
-xlabel('Time [seconds]'
-ylabel('Speed, [meters/second]'
-title('Speed of car on incline'
+xlabel('Time [seconds]')
+ylabel('Speed, [meters/second]')
+title('Speed of car on incline')
 grid
 
 %	Print out speed at final instant.

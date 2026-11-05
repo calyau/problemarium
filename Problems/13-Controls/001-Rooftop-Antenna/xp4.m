@@ -7,7 +7,7 @@ xt=1+1.01*exp(-5*t).*sin(31.22*t-1.73);
 figure(1)
 subplot(211)
 
-plot(real(s),imag(s),'X')
+plot(real(s),imag(s),'x')
 axis([-10 0 -35 35]); axis square; 
 xlabel('Re')
 ylabel('Im')

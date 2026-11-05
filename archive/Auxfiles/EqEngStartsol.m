@@ -7,4 +7,3 @@ global m k b fa Om
 
 Xdot = [ 0  1 ; -k/m -b/m ]*X + [ 0 ; fa/m*sin(Om*t)];
 
-\end{verbatim}

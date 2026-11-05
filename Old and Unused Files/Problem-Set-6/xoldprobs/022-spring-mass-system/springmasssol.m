@@ -15,4 +15,5 @@ else
         -(1-C*exp(-0.5*(t(i)-10))*sin(wd*(t(i)-10)+phi));
 end
 X=[X,x]; %Adds new x(t_i) to matrix x(t)
-end plot(t,X)
+end
+plot(t,X)

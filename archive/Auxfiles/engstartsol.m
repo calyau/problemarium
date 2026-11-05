@@ -20,10 +20,16 @@ Om= input('Enter the frequency OMEGA of the suddenly applied force in rad/sec ')
 %	Input initial conditions.
 y0= 0;
 v0= 0;
-tspan = input('Enter the duration "T" of the desired time history, in seconds ');
+T = input('Enter the duration "T" of the desired time history, in seconds ');
+if ~(isnumeric(T) && isreal(T) && isscalar(T) && ...
+        ~isnan(T) && ~isinf(T) && T > 0)
+    error('Problemarium:InvalidDuration', ...
+        'T must be a positive finite real numeric scalar.');
+end
+tspan = [0 double(T)];
 X0 = [ y0 ; v0 ];
 % Integrate equations of motion
-[t,X] = ode45('EqEngStartsol', tspan, X0);
+[t,X] = ode45(@EqEngStartsol, tspan, X0);
 % Construct power variables
 Pin = fa * sin(Om*t) .* X(:,2);
 Pdiss = b*X(:,2).^2;
@@ -40,4 +46,3 @@ xlabel('Time [Seconds]'), ylabel('Power Dissipated [Watts]'), pause
 
 subplot(224),plot(t, Pstored), title('History of Power Stored'),
 xlabel('Time [Seconds]'), ylabel('Power Flow into Storage [Watts]')
-\end{verbatim}

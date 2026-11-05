@@ -46,4 +46,4 @@ plot(t,Tm)
 xlabel('Time [seconds]')
 ylabel('Motor Torque [Newton meters]')
 title('Time History of Motor Torque')
-grid\\
+grid

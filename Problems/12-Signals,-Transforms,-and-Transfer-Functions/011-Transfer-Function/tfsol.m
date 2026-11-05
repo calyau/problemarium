@@ -6,4 +6,4 @@ plot(Ar,Ai,'o',Br,Bi,'x')
 
 grid on;
 figure(2)
-step(num,den)
+step(tf(num,den))
