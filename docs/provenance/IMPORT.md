@@ -73,3 +73,15 @@ the captured manifest, checks every imported Git blob against its SHA-256,
 rechecks the source for content or modification-time changes, runs `git fsck --full`,
 and checks repository status. This validates preservation, not mathematical
 correctness or executable behavior. See `import_archive.py` for the procedure.
+
+## Maintained helper — 2026-11-05
+
+The original 2026-11-02 import run, its 1,854-file/305-directory counts, captured
+manifest, initial helper, and later attribution-history correction remain
+historical records. The current `import_archive.py` has a separate explicit
+`--source ROOT --destination NEW_DIR` maintenance interface and a read-only
+`--verify-only --source ROOT --destination EXISTING_DIR` mode. It is repaired
+code; it does not revise or re-attest the original import run or rewrite the
+published `1.0.0` history. Its exercised imports and tamper checks use
+throwaway fixtures only. See [maintenance commands](../MAINTENANCE.md) for the
+current interface and its boundaries.

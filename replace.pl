@@ -58,89 +58,11 @@
 #      second_oldpattern#%#second_newpattern
 #
 
-# Shall all occurences of the pattern be replaced? If yes, then set the following
-# variable to 1.
-$replaceall = 1;
+# Maintained interface: default dry-run; use --apply --backup-dir NEW_DIR to write.
+use strict;
+use warnings;
+use FindBin qw($RealBin);
+use lib "$RealBin/lib";
+use Problemarium::Replace;
 
-# Shall all leading whitespaces be replaced? If yes, then set the following
-# variable to 1.
-$replacespace = 1;
-
-#----------There is nothing to change for you below this line------
-$directory = $ARGV[0];
-$patternfile = $ARGV[1];
-
-if (($directory || $patternfile) eq '') {
-die("usage: perl replace.pl <directory> <pattern_file>\n")
-}
-
-&readpatternfile;
-
-&scan_files($directory);
-
-&replacepattern;
-
-#--------------------------------------------------------------------------
-sub  readpatternfile {
-@patterns = ();
-if (-f $patternfile) {
-open(PATTERN,"<$patternfile") || return;
-while ($line = <PATTERN>) {
-chomp $line;
-if ($line =~ /\Q#%#\E/) {
-push (@patterns, $line);
-}
-}
-close (PATTERN);
-}
-}
-#--------------------------------------------------------------------------
-sub  scan_files {
-my ($scandir) = shift;
-my (@scandirs,@files,$newdir,$list);
-opendir(DIR,$scandir) || warn "can't opendir $scandir: $!\n";
-@scandirs = grep {!(/^\./) && -d "$scandir/$_"} readdir(DIR);
-rewinddir(DIR);
-@files = grep {(/\.tex$/) && -T "$scandir/$_"} readdir(DIR); # only adds .tex files
-closedir (DIR);
-for $list(0..$#scandirs) {
-$newdir = "$scandir/$scandirs[$list]";
-&scan_files ($newdir); # scans recursively
-}
-for $list(0..$#files) {
-if (-z $files[$list] or $files[$list] =~ /(\.\$\$\$|\.bak)$/) {
-next # if has zero size, or is a backup file
-}
-push (@filesfound, "$scandir/$files[$list]");
-}
-return 1;
-}
-#--------------------------------------------------------------------------
-sub replacepattern{
-foreach $source (@filesfound){
-@newfile = ();
-print $source, ":\n";
-open (FILE, "<$source") || die "Can't open $source: $!.";
-@file = <FILE>;
-close (FILE);
-$found = 0;
-foreach $line (@file){
-$line =~ s|^[ \t]+|| if $replacespace;
-if (not $found or $replaceall) {
-foreach $string (@patterns){
-($old, $new) = split('#%#', $string, 2);
-if ($line =~ s|\Q$old\E|$new|g){
-print '   ', $line;
-$found = 1;
-}
-}
-}
-push (@newfile, $line);
-}
-if ($found or $replacespace) {
-open (FILE, ">$source") || die "Can't open $source: $!.";
-print FILE @newfile;
-close FILE;
-}
-}
-}
+exit Problemarium::Replace::run_file(@ARGV);

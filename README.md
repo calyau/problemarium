@@ -70,3 +70,15 @@ creates the driver and attachments without claiming a PDF build. See
 [`docs/BUILDING.md`](docs/BUILDING.md) for details and known first-build
 limitations. The scripts in `Old and Unused Files/` and EPS conversion helpers
 are historical and are not supported build commands.
+
+## Maintenance and source records
+
+The literal replacement utilities default to a diff-only dry run and require an
+explicit recovery directory to apply changes. The archive import helper has an
+explicit source/destination interface and a read-only verification mode; this
+project exercised it only on throwaway snapshots. See
+[`docs/MAINTENANCE.md`](docs/MAINTENANCE.md) for commands and safety boundaries,
+[`docs/provenance/HISTORICAL-ISSUES.md`](docs/provenance/HISTORICAL-ISSUES.md)
+for deferred David-owned questions, and
+[`docs/provenance/SOURCE-NOTICES.md`](docs/provenance/SOURCE-NOTICES.md) for
+retained source labels and notices.
