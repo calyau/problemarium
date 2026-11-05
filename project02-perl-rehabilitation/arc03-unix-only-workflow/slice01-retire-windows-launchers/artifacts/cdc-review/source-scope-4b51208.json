@@ -1,0 +1,22 @@
+{
+  "pin": "4b51208eea7a47f1772775b5aab9b857270cac08",
+  "baseline": "692659383ed977a87129d379873342c839b4c1fe",
+  "pass": true,
+  "exact_changed_paths": [
+    "Archive.bat",
+    "Autorunperl.bat",
+    "README.md",
+    "docs/BUILDING.md",
+    "docs/provenance/CONTRIBUTORS.md"
+  ],
+  "source_payloads": 1915,
+  "all46products_and_all_other_non_docs_inputs_unchanged": true,
+  "existing_modes_preserved": true,
+  "deleted_bats_equal_tag_bytes": true,
+  "protected_refs": {
+    "main": "24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0",
+    "origin/main": "24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0",
+    "1.0.0^{}": "24d5096e31ab63f68f4b5f9d7fd19aee98c3f4a0",
+    "refs/tags/1.0.0": "5fd3b0b2cfb4c0b86d70edfa8a284c0acce23b01"
+  }
+}
