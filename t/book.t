@@ -117,6 +117,9 @@ $pdf_text =~ s/\s+/ /g;
 like($pdf_text,qr/FIRST-P-REFERENCE-BEGIN \(1\) FIRST-P-REFERENCE-END/,'rendered first P reference prints 1');
 like($pdf_text,qr/SECOND-P-REFERENCE-BEGIN \(2\) SECOND-P-REFERENCE-END/,'rendered second P reference prints 2');
 like($pdf_text,qr/FIRST-S-REFERENCE-BEGIN \(3\) FIRST-S-REFERENCE-END/,'rendered first S reference prints 3');
+like($pdf_text,qr/No written solution is available in the selected archive file; it is an unfilled placeholder\./,'rendered placeholder state uses truthful unfilled wording');
+like($pdf_text,qr/No written solution is included in this archive\./,'rendered absent state has its distinct message');
+unlike($pdf_text,qr/the source contains the placeholder statement/,'rendered book does not claim placeholder text is in source');
 for my $pattern (qr/FIRST-P-REFERENCE-BEGIN \(1\) FIRST-P-REFERENCE-END/,qr/SECOND-P-REFERENCE-BEGIN \(2\) SECOND-P-REFERENCE-END/,qr/FIRST-S-REFERENCE-BEGIN \(3\) FIRST-S-REFERENCE-END/) {
   my ($excerpt)=$pdf_text =~ /($pattern)/; diag("Poppler extracted reference proof: $excerpt");
 }
