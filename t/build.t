@@ -81,6 +81,32 @@ for my $row (@{$inv->{inputs}}) {
   like($driver,qr/\\inputproblem\{[^}]*\}\{\Q$row->{problem}\E\}\{\Q$filename\E\}\{[^}]*\}/,"driver consumes exact inventory primary filename for $row->{problem}");
   if ($row->{solution}) { my ($solution)= $row->{solution}=~m{([^/]+)\z}; like($driver,qr/\\inputsolution\{[^}]*\}\{\Q$row->{problem}\E\}\{\Q$solution\E\}\{[^}]*\}/,"driver consumes exact inventory solution filename for $row->{problem}") }
 }
+my $external_script = File::Spec->catfile($tmp, 'external fixture.m');
+open my $external, '>', $external_script or die $!;
+print {$external} "% attachment outside selected source\n";
+close $external or die $!;
+my $attachment_link = File::Spec->catfile($root, 'Problems', '01-Topic', '001-Zebra', 'linked.m');
+my $topic_link = File::Spec->catfile($root, 'Problems', '03-Linked');
+my $topic_target = File::Spec->catdir($root, 'Problems', '01-Topic');
+my $template = File::Spec->catfile($root, 'archive', 'nosolution.tex');
+my $external_template = File::Spec->catfile($tmp, 'external template.tex');
+
+for my $case (
+  ['attachment', $attachment_link, $external_script],
+  ['topic', $topic_link, $topic_target],
+  ['template', $template, $external_template],
+) {
+  my ($kind, $link, $target) = @$case;
+  rename($link, $target) or die $! if $kind eq 'template';
+  symlink($target, $link) or die $!;
+  my $link_output = File::Spec->catdir($tmp, "linked $kind output");
+  is(invoke('Archive.pl', '--source-root', $root, '--output', $link_output, '--generate-only'),
+    1, "source $kind symlink is rejected");
+  ok(!-e $link_output, "source $kind symlink publishes no output or attachments");
+  unlink($link) or die $!;
+  rename($target, $link) or die $! if $kind eq 'template';
+}
+
 my $source_before_rejections=tree_digest($root);
 my $inside=File::Spec->catdir($root,'Problems','01-Topic','004-Direct');
 is(invoke('Archive.pl','--source-root',$root,'--output',$inside,'--generate-only'),1,'direct output beneath source is rejected');

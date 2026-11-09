@@ -40,7 +40,10 @@ the PDF after a rendered build, a workspace-root `inventory.json`, per-pass TeX
 logs, and
 `archive/Auxfiles/<topic>/<problem>/<filename>` (or the staged equivalent)
 attachment copies. A `Problems` or `ProblemsNew` symlink points back to the
-read-only source for the driver and script listings. Download actions use
+read-only source for the driver and script listings. Source symlinks in the
+selected collection or in the paths to the book templates below the checkout
+root are rejected before staging. This prevents links in the source tree from
+silently supplying external files. Download actions use
 `Auxfiles/...` relative to the PDF's directory, so the PDF and its attachment
 tree remain together when the workspace is moved.
 

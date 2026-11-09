@@ -5,6 +5,7 @@ use Cwd qw(abs_path);
 use Encode qw(decode encode FB_CROAK);
 use File::Copy qw(copy);
 use File::Basename qw(dirname);
+use File::Find qw(find);
 use File::Path qw(make_path);
 use File::Spec;
 use File::Temp qw(tempdir);
@@ -44,6 +45,19 @@ sub _figmaps {
  return \%map;
 }
 sub _figtex { my ($m)=@_; return join '',map { "\\expandafter\\def\\csname pmfig:$_\\endcsname{".$m->{$_}."}\n" } sort keys %$m }
+sub _reject_source_symlink {
+ my ($path)=@_;
+ _fail("source symlink is not supported: '$path'") if -l $path;
+}
+sub _check_source_symlinks {
+ my ($collection,$templates,$header)=@_;
+ _reject_source_symlink($collection);
+ _reject_source_symlink($templates);
+ _reject_source_symlink(File::Spec->catfile($templates,$header));
+ _reject_source_symlink(File::Spec->catfile($templates,'nosolution.tex'));
+ return unless -d $collection;
+ find({ no_chdir=>1, wanted=>sub { _reject_source_symlink($File::Find::name) } }, $collection);
+}
 sub _scan_collection {
  my ($root,$base,$main)=@_; my $collection=File::Spec->catdir($root,$base); _fail("missing source collection '$collection'") unless -d $collection;
  my @topics=_dirs($collection); _fail("no topics found in '$collection'") unless @topics; _idcheck(\@topics,'topic',$main);
@@ -130,12 +144,14 @@ sub run {
  eval {
   $root=abs_path($root) or _fail("source root does not exist");
   my $out=_canonical_output($output,$root);
+  my $source_dir=File::Spec->catdir($root,$coll);
+  _check_source_symlinks($source_dir,File::Spec->catdir($root,$archive),$header);
   _preflight_probrefs($root,$coll,$main);
   my ($topics,$records,$inventory)=_scan_collection($root,$coll,$main);
   my $parent=dirname($out); _mkdir($parent);
   my $stage=tempdir('.problemarium-build-XXXXXX',DIR=>$parent,CLEANUP=>0);
   my $book=File::Spec->catdir($stage,$archive); _mkdir($book);
-  my $source_dir=File::Spec->catdir($root,$coll); my $link=File::Spec->catfile($stage,$coll); symlink($source_dir,$link) or _fail("cannot link read-only source '$source_dir' to '$link': $!");
+  my $link=File::Spec->catfile($stage,$coll); symlink($source_dir,$link) or _fail("cannot link read-only source '$source_dir' to '$link': $!");
   _copy(File::Spec->catfile($root,$archive,$header),File::Spec->catfile($book,$header)); _copy(File::Spec->catfile($root,$archive,'nosolution.tex'),File::Spec->catfile($book,'nosolution.tex'));
   my $attachments=_attachments($root,$stage,$coll,$archive,$records);
   my $header_text=decode('cp1252',_slurp(File::Spec->catfile($book,$header)),FB_CROAK);
