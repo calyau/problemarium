@@ -1,0 +1,55 @@
+# Project 3 acceptance ledger
+
+status: draft
+created: 2026-11-30
+project: project03-rust-builder
+
+The [project plan](project-plan.md) defines scope and authority.
+The [design](design.md) defines proposed behavior. All rows are open.
+These criteria define future implementation acceptance. Drafting this ledger
+does not attest execution or independent verification.
+
+Rows retain their IDs when amended. Each completion needs concrete revision-pinned
+evidence and independent reproduction. Deferrals need Duncan's explicit
+decision, an owner, a reason, and re-entry conditions. Arc and project closure
+require composition checks in addition to child acceptance.
+
+| ID | Criterion | Verify | Significance | Origin | Status | Evidence | Owner |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| P3-01 | The main collection builds through the public Rust CLI to a checked PDF. | Run the released-mode executable against the selected full reference corpus and compare selection, ordering, headings, references, figures, and solution states with a fresh Perl build. | serious | Current main builder and PDF requirement | open | Pending | arc01-main-book |
+| P3-02 | The staged collection builds through the same pipeline. | Run full staged PDF generation and compare source roles, placeholder handling, inventory, rendered content, and output paths with Perl. | serious | Current staged builder | open | Pending | arc02-configured-collections |
+| P3-03 | Generate-only produces complete build inputs and truthful result state. | Invoke the public command with TeX absent, verify driver/inventory/downloads and rendered=false or equivalent, and verify no PDF is claimed. | correctness-grade | Current generate-only feature | open | Pending | arc01-main-book |
+| P3-04 | Default TOML codifies existing discovery and file-role conventions. | Compare default Rust and Perl inventories including exact selected case, titles, order, IDs, aliases, script roles, and absent/placeholder/nonempty state. | serious | Current builder and configurable defaults | open | Pending | arc01-main-book |
+| P3-05 | The entire document path pipeline is configurable. | Build equivalent fixtures with renamed collections, changed nesting/prefixes/stems, separately located assets, and different output names/paths. Compare logical content, refs, and resolved downloads without changing teaching files or Rust code. | serious | Duncan configurable-layout requirement | open | Pending | arc02-configured-collections |
+| P3-06 | Configuration precedence and failure behavior are predictable. | Exercise embedded/file/explicit-file/env/CLI collisions, omitted flags, nested overrides, collection add/disable, unknown fields, malformed input, relative anchors, and a missing explicit config. | correctness-grade | confyg and CLI design | open | Pending | arc01-main-book; arc02-configured-collections |
+| P3-07 | Legacy text, paths, and filename ambiguity preserve intended behavior. | Fixtures cover Windows-1252, LF/CRLF/CR, Unicode/space/metacharacter paths, case-only candidates, and unsupported path/encoding diagnostics. Run strict case-sensitive Linux checks. | serious | Existing source compatibility | open | Pending | arc01-main-book; arc02-configured-collections |
+| P3-08 | References and written solution states remain accurate. | Compare P/S scoped IDs, unique/ambiguous aliases, cross-topic references and final TeX warnings. Inspect distinct absent and placeholder messages, with no invented solutions. | serious | Existing reference and solution behavior | open | Pending | arc01-main-book |
+| P3-09 | Figure fitting and geometry reporting compose with rendered output. | Validate geometry framing, exact figure choice, aspect ratio, captions, and known tall/wide/rotated/scan examples with full-book visual difference review. | correctness-grade | Current figure-fit behavior | open | Pending | arc01-main-book; arc02-configured-collections |
+| P3-10 | Downloads retain exact canonical bytes, roles, and relative actions. | Compare every selected attachment hash and filename. Relocate the consumer bundle and follow actual PDF download actions under the documented viewer configuration. | serious | Current downloadable exports | open | Pending | arc01-main-book; arc02-configured-collections |
+| P3-11 | pdflatex execution and final checks detect real failures. | Use real TeX plus fixtures for missing/relative executable, nonzero/signal exit, empty/missing PDF, undefined/multiply-defined references and duplicate destinations. Verify logs and argument-list execution. | serious | Duncan PDF requirement and Perl process behavior | open | Pending | arc01-main-book |
+| P3-12 | Sources and existing products survive successful and failed builds. | Compare paths/bytes/modes/mtime before and after runs. Inject input/copy/write/TeX failures and inside-source or aliased output paths. Verify existing outputs remain intact and failure evidence is locatable. | serious | Current preservation contract | open | Pending | arc01-main-book |
+| P3-13 | Symlink inputs are rejected and input reads are coherent. | Test linked collection/topic/file/template paths, declared asset boundaries, concurrent source modification during discovery and TeX reads, and no published mixed output. | serious | Perl guard and Rust consistency design | open | Pending | arc01-main-book; arc02-configured-collections |
+| P3-14 | Publication atomically refuses destinations created during a build. | Reproduce all cases in the linked Project 2 acceptance spec with barriers on macOS/Linux, including empty/sentinel destinations and exactly one winner for two valid builds. | serious | Explicit Rust publication-race carryover | open | Pending | arc01-main-book |
+| P3-15 | Agent results and diagnostics have a stable documented contract. | Parse JSON from real success/error/config/argument cases, test format bootstrap failures, meaningful codes and paths, versioned schema, deterministic ordering, and zero log/TeX contamination of stdout. | correctness-grade | LLM-first use and twyg | open | Pending | arc01-main-book |
+| P3-16 | Inventory and validation are reusable for future list/status commands. | Call library discovery/validation without rendering, assert collection membership/file roles/solution states/findings, and confirm the generator consumes that same model. | correctness-grade | Duncan extension requirement | open | Pending | arc01-main-book; arc02-configured-collections |
+| P3-17 | Rust implementation meets the selected craftsmanship checks. | Run the documented Cargo fmt/check/Clippy/test/rustdoc/doctest gates on supported stable/MSRV. Review typed boundaries/errors, ownership, dependencies, API docs, and unused abstractions. | correctness-grade | Rust Guidelines | open | Pending | all arcs |
+| P3-18 | Cancellation cleans up owned processes and reports failure. | Interrupt a real or synchronized fixture render, verify child reaping, intact sources/old outputs, usable logs, and no completed output. | serious | Robust CLI rendering | open | Pending | arc01-main-book |
+| P3-19 | Locally distributable binaries work for macOS and Linux consumers. | Build chosen targets with the locked dependency set, run from clean consumer locations without Perl, generate both PDFs with documented external TeX prerequisites, and verify bundled usage instructions and checksums. | serious | Downloadable CLI goal | open | Pending | arc03-distributable-builder |
+| P3-20 | Attribution, existing history, and David-owned decisions remain explicit. | Review scoped diffs and frozen refs, credit teaching and tooling contributors, preserve source notices, and reconcile David feedback or selected reference changes with rerun comparisons. | serious | Attribution and pending content assessment | open | Pending | all arcs |
+| P3-A1 | Arc 1 is independently accepted as a usable main PDF builder. | Read child ledgers and independently run the full main workflow through the public executable at the accepted source pin. | serious | Arc roadmap | open | Pending | arc01-main-book |
+| P3-A2 | Arc 2 composes staged and alternate-layout builds with the same pipeline. | Read child ledgers and independently reproduce both collections and alternate-layout builds at the integrated pin. | serious | Arc roadmap | open | Pending | arc02-configured-collections |
+| P3-A3 | Arc 3 delivers and independently verifies the complete binary workflow. | Read child ledgers and repeat clean-consumer builds with locally packaged binaries on the selected supported targets. | serious | Arc roadmap | open | Pending | arc03-distributable-builder |
+| P3-DOD | The selected teaching corpus and complete Rust builder are accepted by Duncan. | Perform a complete row walk, independent integrated main/staged/configured-layout and consumer verification, resolve or explicitly disposition findings, and record Operator acceptance. | serious | Project outcome | open | Pending | project |
+
+## Publication-race witness
+
+P3-14 incorporates the existing
+[acceptance specification](../project02-perl-rehabilitation/rust-port-acceptance.md).
+Its prior reproduction is evidence of the Perl defect and a Rust test input.
+It is not evidence that Rust has resolved the defect.
+
+## Initial disposition
+
+24 rows are open. No arc is active and no implementation assignment is issued.
+The detailed arc/slice ledgers will map their criteria to these project rows
+without silently dropping obligations.

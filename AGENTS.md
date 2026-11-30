@@ -28,3 +28,11 @@ Duncan enabled Autonomous Mode for Project 2 on 2026-11-04: CDC OpenAI
 Local implementation/review/commits are authorized. Main merges, release tags,
 pushes and publication remain separately gated. The prior planning-only status
 is superseded by project-plan version 1.1; existing audit evidence remains unchanged.
+
+## Project 3 planning
+
+Duncan authorized drafting the Rust builder plan on 2026-11-30, including actual
+pdflatex PDF generation. Reuse the established orphan planning branch/worktree
+under project03-rust-builder, with project-plan.md, design.md, and ledger.md.
+This follows the repository's existing projectNN convention. Project 3 is a
+draft for review. Project 2 execution/model selections are scoped to Project 2.
