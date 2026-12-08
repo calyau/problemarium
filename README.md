@@ -41,10 +41,8 @@ times to produce the book. Build results go in a separate directory.
    cd "$HOME/problemarium"
    ```
 
-   Run each command after the preceding one succeeds. This checkout command
-   requires Duncan to publish `release/1.1.x` to GitHub first. If Git reports
-   that the branch is missing, ask Duncan for that branch before continuing.
-   If you already have this checkout, use it instead of cloning again.
+   Run each command after the preceding one succeeds. If you already have
+   this checkout, use it instead of cloning again.
 
 3. Generate the main book and open it.
 

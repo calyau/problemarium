@@ -48,8 +48,8 @@ Keep the selected perlbrew interpreter ahead of Homebrew Perl for this session.
 
 ## Get the correct checkout
 
-For a fresh checkout, after the maintainer has published the branch, run the
-following from a directory where you want to keep the repository.
+For a fresh checkout, run the following from a directory where you want to
+keep the repository.
 
 ```sh
 git clone --branch release/1.1.x --single-branch https://github.com/calyau/problemarium.git "$HOME/problemarium"
@@ -59,10 +59,8 @@ git rev-parse HEAD
 git status --short
 ```
 
-HTTPS cloning avoids requiring David to configure an SSH key. As checked on
-2026-12-08, the maintained branch was local to Duncan's repository and had yet
-to be published to GitHub. A missing-branch error requires that handoff before
-a fresh remote clone can proceed.
+HTTPS cloning avoids requiring David to configure an SSH key. The maintained
+`release/1.1.x` branch is available on GitHub.
 
 If an existing checkout contains user edits, inspect its branch, HEAD, and
 status before switching or updating. Obtain the requested source version while
