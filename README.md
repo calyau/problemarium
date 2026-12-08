@@ -75,7 +75,7 @@ To rebuild later, open Terminal, repeat the `export PATH=...` command from
 step 2, `cd "$HOME/problemarium"`, and repeat step 3:
 
 ``` sh
-export PATH="$(brew --prefix perl)/bin:/Library/TeX/texbin:$PATH
+export PATH="$(brew --prefix perl)/bin:/Library/TeX/texbin:$PATH"
 cd "$HOME/problemarium"
 
 PROB_OUTPUT="$HOME/problemarium-builds/main-$(date +%Y%m%d-%H%M%S)"
