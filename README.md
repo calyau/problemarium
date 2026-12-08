@@ -76,8 +76,10 @@ perl Archive.pl --output "$problemarium_output" && \
 
 ## SKILL.md
 
-To ask an LLM for help, give it the repository and say
-“Read `docs/skills/generate-pdf/SKILL.md` and regenerate the main PDF.”
+To ask an LLM for help, give it the repository and say:
+
+> Read `docs/skills/generate-pdf/SKILL.md` and regenerate the main PDF.
+
 The [LLM generation skill](docs/skills/generate-pdf/SKILL.md) includes the staged
 book, verification, and troubleshooting.
 
