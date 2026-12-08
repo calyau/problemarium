@@ -1,0 +1,160 @@
+---
+name: generate-pdf
+description: Regenerate and verify Problemarium's main or staged PDF with the maintained Perl builders on release/1.1.x. Use for local book generation, setup checks, and build failure diagnosis.
+---
+
+# Generate a Problemarium PDF
+
+Use this skill when David or another maintainer asks you to regenerate a book.
+Resolve paths relative to the checkout containing this file. The public scripts
+find their shared builder through `FindBin` and can run from any working directory.
+
+Read [the build contract](../../BUILDING.md) before generation. Use
+[setup.md](setup.md) for a new machine or missing dependencies and
+[troubleshooting.md](troubleshooting.md) when a command fails.
+
+## Establish the source and tools
+
+Run from the intended checkout and retain the results for the final report.
+
+```sh
+git branch --show-current
+git rev-parse HEAD
+git status --short
+perl -e 'print "$^V\n"'
+pdflatex --version
+```
+
+Use the maintained `release/1.1.x` checkout with Perl 5.44.0. If working from an
+explicitly supplied snapshot or different branch, record its identity and check
+that it contains these maintained entrypoints before proceeding. The published
+`1.0.0` snapshot contains historical generators. A missing remote branch is a
+handoff problem; see [setup.md](setup.md).
+
+Retain existing source edits and report that they are part of the build.
+An output directory must be new and outside the selected source checkout.
+Run one build at a time per destination. The Perl builder still has a known
+publication race if another process creates that destination during a build.
+
+Use `Archive.pl` for the main `Problems/` collection or `ArchiveNew.pl` for the
+staged `ProblemsNew/` collection. A request for “the PDF” normally means the main
+book. Both builders include Problems and Solutions chapters. Whole-collection
+generation is the maintained interface.
+
+## Generate
+
+After setup, run these commands from the checkout. `set -e` in the subshell
+stops this sequence if a prerequisite or the builder fails.
+
+```sh
+(
+  set -e
+  problemarium_output="$HOME/problemarium-builds/main-$(date +%Y%m%d-%H%M%S)"
+  test ! -e "$problemarium_output" && test ! -L "$problemarium_output"
+  perl Archive.pl --output "$problemarium_output"
+  test -s "$problemarium_output/archive/Archive.pdf"
+  printf '%s\n' "$problemarium_output/archive/Archive.pdf"
+)
+```
+
+For the staged book, use the corresponding sequence.
+
+```sh
+(
+  set -e
+  problemarium_output="$HOME/problemarium-builds/staged-$(date +%Y%m%d-%H%M%S)"
+  test ! -e "$problemarium_output" && test ! -L "$problemarium_output"
+  perl ArchiveNew.pl --output "$problemarium_output"
+  test -s "$problemarium_output/archivenew/ArchiveNew.pdf"
+  printf '%s\n' "$problemarium_output/archivenew/ArchiveNew.pdf"
+)
+```
+
+The builder makes missing output parents, creates a sibling staging directory,
+writes the driver/inventory/downloads, and invokes `pdflatex` three times with
+`-no-shell-escape -halt-on-error -interaction=nonstopmode`. After final reference
+checks, it publishes the completed workspace. Existing output paths are rejected
+at startup. Source symlinks in the selected collection or template paths are
+rejected before staging.
+
+Use the exact output path printed by the sequence for verification. The variable
+above is scoped to its subshell. To use the examples below, set
+`problemarium_output` to that printed path's workspace directory in your shell.
+
+| Option | Use |
+| --- | --- |
+| `--output NEW_DIR` | Required fresh workspace outside the source checkout. |
+| `--source-root ROOT` | Read a different source checkout. Record that checkout's Git identity and edits as well. |
+| `--pdflatex EXECUTABLE` | Select TeX explicitly, including an absolute path containing spaces. |
+| `--generate-only` | Produce driver, inventory, and downloads without rendering a PDF. Label this result as generation only. |
+| `--help` | Inspect the public command syntax. |
+
+## Verify the result
+
+The public command must exit zero and the expected PDF must be nonempty.
+For the main book, the paths below resolve from the output workspace.
+
+| Artifact | Main | Staged |
+| --- | --- | --- |
+| PDF | `archive/Archive.pdf` | `archivenew/ArchiveNew.pdf` |
+| Generated driver | `archive/Archive.tex` | `archivenew/ArchiveNew.tex` |
+| Inventory | `inventory.json` | `inventory.json` |
+| Fit geometry | `archive/figure-geometry.tsv` | `archivenew/figure-geometry.tsv` |
+| TeX pass logs | `archive/pdflatex-pass-{1,2,3}.log` | `archivenew/pdflatex-pass-{1,2,3}.log` |
+| Downloads | `archive/Auxfiles/<topic>/<problem>/` | `archivenew/Auxfiles/<topic>/<problem>/` |
+
+Parse the inventory with Perl's bundled JSON module to check the population.
+
+```sh
+perl -MJSON::PP -e '
+  local $/;
+  open my $fh, "<:raw", $ARGV[0] or die "$ARGV[0]: $!";
+  my $inventory = decode_json(<$fh>);
+  printf "%s: %d topics, %d problems, %d attachments\n",
+    $inventory->{collection}, $inventory->{topics}, $inventory->{problems},
+    scalar @{$inventory->{attachments}};
+' "$problemarium_output/inventory.json"
+```
+
+The reviewed baseline at `3eb0f94` has 213 main problems in 20 topics and 40
+downloads, plus one staged problem in one topic with zero downloads. Its main
+book has 683 pages and its staged book has six. Check discrepancies against
+the selected source and TeX version, including authorized additions or edits.
+
+For attachment verification, parse `inventory.json` and hash each
+`attachments[].destination` with SHA-256. Resolve destinations from the workspace
+root and compare against `attachments[].sha256`. Each corresponding
+`attachments[].source` resolves from the selected source checkout.
+For filenames, solution states, reference IDs, and saved-inventory path bases,
+use [BUILDING.md](../../BUILDING.md).
+
+Review the final TeX pass log. The builder rejects undefined references,
+multiply defined labels, and duplicate PDF destinations, but a successful
+build can retain other TeX warnings. On a new TeX installation, inspect page
+layout and affected figures. If Poppler is available, use `pdfinfo` for page
+count and `pdftotext -layout` for content checks. Open or render the PDF when
+visual inspection is available, and state any visual check you could not do.
+
+Compare Git status with the initial status. Report the source commit/edits,
+Perl and TeX versions, command and exit status, PDF path, inventory totals,
+warnings, and the verification actually performed. PDF hashes can differ with
+TeX versions, timestamps, and platforms. Complete mathematical review and
+MATLAB execution are separate assessments.
+
+## Handoff
+
+Share the PDF and its adjacent nested `Auxfiles/` tree together. Include
+`inventory.json` at the workspace root if sharing verification metadata. The
+workspace's `Problems` or `ProblemsNew` symlink still points to the original
+checkout and is used for rebuilding. Rebuild from the repository on a new
+machine rather than relying on that symlink in a moved workspace.
+
+PDF download actions are relative to the PDF. Use the tested PDF.js setup in
+[BUILDING.md](../../BUILDING.md#reader-configuration-and-verification-limits)
+when checking downloads. Opening the PDF in Preview establishes readability;
+check download behavior separately in a supported viewer.
+
+Ordinary regeneration writes fresh external output. Replacing the checked-in
+books, changing teaching sources, committing, and publishing require the scope
+of the maintainer's actual request. Preserve credits and deferred David-owned
+questions in [the source records](../../provenance/HISTORICAL-ISSUES.md).

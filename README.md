@@ -11,6 +11,60 @@ content; historical generator variants remain preserved as archive material
 and are not supported build commands. A downloadable binary CLI for maintaining
 and exploring the collection remains a separate future goal.
 
+## Quick start for David on macOS
+
+The maintained Perl script reads the problem collection, assembles the Problems
+and Solutions chapters, copies the downloadable scripts, and runs LaTeX three
+times to produce the book. Build results go in a separate directory.
+
+1. Install [Homebrew](https://brew.sh/) if needed, following its displayed
+   **Next steps** to enable `brew` in Terminal. Then install Git, Perl, and the
+   full TeX distribution. Skip the MacTeX install if you already have a full
+   working MacTeX installation.
+
+   ```sh
+   brew install git perl
+   brew install --cask mactex-no-gui
+   ```
+
+   Perl **5.44.0** is the tested version and the Homebrew version checked on
+   2026-12-08. [Setup details](docs/skills/generate-pdf/setup.md) cover version
+   checks and an exact-version alternative.
+
+2. In Terminal, enable the tools for this session and get the Perl branch.
+
+   ```sh
+   export PATH="$(brew --prefix perl)/bin:/Library/TeX/texbin:$PATH"
+   perl -e 'die "Expected Perl 5.44.0, got $^V\n" unless $^V eq v5.44.0; print "Perl $^V ready\n"'
+   pdflatex --version
+   git clone --branch release/1.1.x --single-branch https://github.com/calyau/problemarium.git "$HOME/problemarium"
+   cd "$HOME/problemarium"
+   ```
+
+   Run each command after the preceding one succeeds. This checkout command
+   requires Duncan to publish `release/1.1.x` to GitHub first. If Git reports
+   that the branch is missing, ask Duncan for that branch before continuing.
+   If you already have this checkout, use it instead of cloning again.
+
+3. Generate the main book and open it.
+
+   ```sh
+   problemarium_output="$HOME/problemarium-builds/main-$(date +%Y%m%d-%H%M%S)"
+   perl Archive.pl --output "$problemarium_output" &&
+     open "$problemarium_output/archive/Archive.pdf"
+   ```
+
+   Each run needs a new output path outside the checkout. Keep `Archive.pdf`
+   with its adjacent `Auxfiles/` directory when sharing the book and downloads.
+
+To rebuild later, open Terminal, repeat the `export PATH=...` command from
+step 2, `cd "$HOME/problemarium"`, and repeat step 3.
+
+To ask an LLM for help, give it the repository and say
+“Read `docs/skills/generate-pdf/SKILL.md` and regenerate the main PDF.”
+The [LLM generation skill](docs/skills/generate-pdf/SKILL.md) includes the staged
+book, verification, and troubleshooting.
+
 ## Copyright and credits
 
 Copyright © David Trumper and the respective contributors.
