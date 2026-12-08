@@ -25,6 +25,8 @@ available worked solutions in separate chapters. Diagrams, response plots,
 and downloadable MATLAB scripts accompany relevant examples, supporting both
 analytical reasoning and numerical exploration.
 
+For more details on the project and its history, see [Project history](docs/PROJECT-HISTORY.md).
+
 ## Quick start for macOS
 
 The maintained Perl script reads the problem collection, assembles the Problems
@@ -166,24 +168,6 @@ and the scope of the reconstructed Git credits.
 The repository includes an [MIT License](LICENSE). Imported material also retains
 its original copyright notices, source acknowledgements and any separately stated
 terms, including those in `replace.pl` and `larryreplace.pl`.
-
-## Archive provenance
-
-See [import provenance](docs/provenance/IMPORT.md) for the timestamp reconstruction,
-file manifest and preservation checks. The Git history reconstructs the surviving
-snapshot from file modification times; it is not recovered original history.
-
-## Maintenance and source records
-
-The literal replacement utilities default to a diff-only dry run and require an
-explicit recovery directory to apply changes. The archive import helper has an
-explicit source/destination interface and a read-only verification mode; this
-project exercised it only on throwaway snapshots. See
-[`docs/MAINTENANCE.md`](docs/MAINTENANCE.md) for commands and safety boundaries,
-[`docs/provenance/HISTORICAL-ISSUES.md`](docs/provenance/HISTORICAL-ISSUES.md)
-for deferred David-owned questions, and
-[`docs/provenance/SOURCE-NOTICES.md`](docs/provenance/SOURCE-NOTICES.md) for
-retained source labels and notices.
 
 [//]: ---Named-Links---
 
