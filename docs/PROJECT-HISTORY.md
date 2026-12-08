@@ -5,25 +5,6 @@ engineering mathematics problems with students and educators, wherever they
 are. This page follows the collection from its MIT teaching roots to the
 maintained problem book and the planned Rust tools.
 
-## A teaching collection, and a friendship
-
-David accumulated the problems over decades of teaching at MIT. The collection
-includes mathematical exercises, physical-system models, diagrams, worked
-solutions, and MATLAB examples. His students, fellow MIT mechanical engineering
-faculty, and successive teaching assistants contributed problems, corrections,
-and improvements.
-
-Duncan McGreggor and David came to know each other through music, including
-Berklee and bass, and found a shared enthusiasm for curiosity, teaching, and
-mentoring. In 2026, Duncan began helping David preserve the collection and
-make its software easier to use and maintain. The long-term aim was a
-downloadable command-line tool that David, or an LLM working with him, could
-use to look after the material.
-
-Problemarium became the project's working name. With David's blessing,
-`calyau/problemarium` became its initial GitHub home, with the possibility of
-a later transfer to an organization for David's teaching efforts.
-
 ## The original archive and book generator
 
 The surviving archive already contained a substantial publishing system.
