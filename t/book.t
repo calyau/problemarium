@@ -15,7 +15,7 @@ my $root=File::Spec->catdir($tmp,'source with spaces');
 my $output=File::Spec->catdir($tmp,'rendered book');
 for my $name ('ArchiveHeader.tex','nosolution.tex') {
   make_path(File::Spec->catdir($root,'archive'));
-  ok(copy(File::Spec->catfile($repo,'archive',$name),File::Spec->catfile($root,'archive',$name)),"copy maintained $name");
+  ok(copy(File::Spec->catfile($repo,'books','main',$name),File::Spec->catfile($root,'archive',$name)),"copy maintained $name");
 }
 my $figure_source=File::Spec->catfile($repo,'Problems','04-Mechanical-Systems','018-MKB2-Freq-Response','bode.pdf');
 ok(-s $figure_source,'actual PDF fixture asset is available');
@@ -173,7 +173,7 @@ my $no_fig_root=File::Spec->catdir($tmp,'figureless source');
 my $no_fig_problem=File::Spec->catdir($no_fig_root,'Problems','01-Text','001-Text');
 make_path(File::Spec->catdir($no_fig_root,'archive'),$no_fig_problem);
 for my $name ('ArchiveHeader.tex','nosolution.tex') {
-  ok(copy(File::Spec->catfile($repo,'archive',$name),File::Spec->catfile($no_fig_root,'archive',$name)),"copy $name for figureless build");
+  ok(copy(File::Spec->catfile($repo,'books','main',$name),File::Spec->catfile($no_fig_root,'archive',$name)),"copy $name for figureless build");
 }
 my $text_only=File::Spec->catfile($no_fig_problem,'Text.tex');
 write_file($text_only,"% Text only\nA valid problem without any figures.\n");

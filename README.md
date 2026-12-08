@@ -8,13 +8,22 @@
 *A curated collection of engineering mathematics problems, with tools to
 preserve, organise, and share them*
 
-This repository starts with David Trumper's surviving MIT problem archive.
-The published **1.0.0** snapshot preserves that archive's original directory
-structure and file contents as a foundation for future work. This maintained
-branch includes reviewed repairs to the root generators and selected book
-content; historical generator variants remain preserved as archive material
-and are not supported build commands. A downloadable binary CLI for maintaining
-and exploring the collection remains a separate future goal.
+## About
+
+Problemarium brings together decades of engineering mathematics problems used
+and developed by David Trumper for his courses at MIT. The collection connects
+mathematical methods with the modelling and analysis of physical systems,
+offering exercises for students and examples for educators.
+
+Topics range from first- and second-order systems and differential equations
+to signals, transforms, frequency response, and control. Problems explore
+mechanical, electrical, fluid, and thermal systems, alongside circuits, motors,
+and engineering case studies.
+
+The generated PDF organises the collection by topic, with problems and
+available worked solutions in separate chapters. Diagrams, response plots,
+and downloadable MATLAB scripts accompany relevant examples, supporting both
+analytical reasoning and numerical exploration.
 
 ## Quick start for macOS
 
@@ -66,7 +75,7 @@ To rebuild later, open Terminal, repeat the `export PATH=...` command from
 step 2, `cd "$HOME/problemarium"`, and repeat step 3:
 
 ``` sh
-export PATH="$(brew --prefix perl)/bin:/Library/TeX/texbin:$PATH
+export PATH="$(brew --prefix perl)/bin:/Library/TeX/texbin:$PATH"
 cd "$HOME/problemarium"
 
 problemarium_output="$HOME/problemarium-builds/main-$(date +%Y%m%d-%H%M%S)"
@@ -103,9 +112,25 @@ book, verification, and troubleshooting.
   first-run books and audits remain comparison evidence. This describes generated
   outputs, not byte-for-byte preservation of every published page or certification
   of all mathematics.
-- The scripts in `Old and Unused Files/` and EPS conversion helpers are historical
+- The scripts in `old/Old and Unused Files/` and EPS conversion helpers are historical
   and are not supported build commands.
 
+
+## Repository layout
+
+| Location | Contents |
+| --- | --- |
+| `Problems/` | Main collection of problem statements, solutions, figures and scripts. |
+| `ProblemsNew/` | Staged collection of candidate additions. |
+| [books/main](books/main/) | Main templates, saved PDF/driver/inventory and current downloads. |
+| [books/staged](books/staged/) | Staged templates and saved PDF/driver/inventory. |
+| [docs](docs/) | Current project documentation and LLM instructions. |
+| [old](old/README.md) | Historical manuals, unused material, superseded book and build files. |
+
+Both books are maintained. The old directory names `archive/` and
+`archivenew/` referred to the main and staged book workspaces. Fresh Perl
+builds still use those output paths, as shown above. In this checkout their
+templates and saved products now live under `books/`.
 
 ## Copyright and credits
 

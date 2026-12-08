@@ -24,7 +24,7 @@ presented independently from those credits and from the root software license.
 
 ## Source-register labels
 
-The preserved `Old and Unused Files/Errors in Problems/Problem List.xls`,
+The preserved `old/Old and Unused Files/Errors in Problems/Problem List.xls`,
 Sheet1, contains these exact labels:
 
 - B3: `From Crandall`

@@ -1,5 +1,9 @@
 # Approved editorial corrections to the Problemarium archive
 
+Current file locations after the December 8 cleanup are listed in the
+[move record](../../old/README.md). Paths and hashes in this correction
+record identify the revisions at which the work was verified.
+
 - **Prepared for David Trumper to review**
 - **Authorization:** Duncan McGreggor, 2026-11-04
 - **Applied:** 2026-11-05; content commit `e00afcb05ccf7e99cb60af0c48e9a27cf13543d4`

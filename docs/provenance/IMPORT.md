@@ -1,5 +1,13 @@
 # Archive import provenance
 
+## Current locations
+
+The path witnesses below describe their named historical revisions.
+The December 8 cleanup moved historical manuals to `old/Documentation/`,
+unused material to `old/Old and Unused Files/`, and maintained books to
+`books/main/` and `books/staged/`. The original import manifest retains
+its recorded paths. See the [move record](../../old/README.md).
+
 Imported on 2026-11-02 from:
 
 `/Users/oubiwann/Dropbox/Friends/David Trumper/MIT/ProblemArchiveWorking2026`

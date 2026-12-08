@@ -1,5 +1,9 @@
 # Differential Equations 1 — authorized correction addendum
 
+Current file locations after the December 8 cleanup are listed in the
+[move record](../../old/README.md). Paths and hashes in this correction
+record identify the revisions at which the work was verified.
+
 **Status:** The authorized source edit and checked main PDF are applied. The main PDF product was saved in commit `e91cebd0feb4504b55b1622f2eca928f01f034b1`: 683 pages, 13,153,930 bytes, SHA-256 `1d7046fd7c9c3a7f241cb2588c72bd8acf157285440b8db1321e7fa9f38fc7af`, Git blob `ade466fa99ed98368b741d72954e4a14c06632ac`, mode `100755`. Root's visual/configured-reader QA and fresh Mac/Linux main technical checks pass within their stated scope. This source record establishes teaching-source and main-product validation. Companion/report/bundle identities and final arc/project dispositions are recorded separately in supplemental planning verification; final Operator acceptance remains separate.
 
 ## Authority and attribution

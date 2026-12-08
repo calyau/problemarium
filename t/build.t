@@ -107,6 +107,31 @@ for my $case (
   rename($target, $link) or die $! if $kind eq 'template';
 }
 
+my $books = File::Spec->catdir($root, 'books');
+my $legacy_templates = File::Spec->catdir($root, 'archive');
+my $main_templates = File::Spec->catdir($books, 'main');
+make_path($books);
+rename($legacy_templates, $main_templates) or die $!;
+my $named_output = File::Spec->catdir($tmp, 'named books output');
+is(invoke('Archive.pl', '--source-root', $root, '--output', $named_output, '--generate-only'),
+  0, 'main templates are read from books/main');
+my $named_driver = do {
+  open my $fh, '<:raw', File::Spec->catfile($named_output, 'archive', 'Archive.tex') or die $!;
+  local $/; <$fh>;
+};
+is($named_driver, $driver, 'renamed template location preserves the generated driver');
+my $detached_books = File::Spec->catdir($tmp, 'detached books');
+rename($books, $detached_books) or die $!;
+symlink($detached_books, $books) or die $!;
+my $linked_books_output = File::Spec->catdir($tmp, 'linked books output');
+is(invoke('Archive.pl', '--source-root', $root, '--output', $linked_books_output, '--generate-only'),
+  1, 'a symlinked books parent is rejected');
+ok(!-e $linked_books_output, 'symlinked books parent publishes no output');
+unlink($books) or die $!;
+rename($detached_books, $books) or die $!;
+rename($main_templates, $legacy_templates) or die $!;
+rmdir($books) or die $!;
+
 my $source_before_rejections=tree_digest($root);
 my $inside=File::Spec->catdir($root,'Problems','01-Topic','004-Direct');
 is(invoke('Archive.pl','--source-root',$root,'--output',$inside,'--generate-only'),1,'direct output beneath source is rejected');
@@ -257,7 +282,7 @@ for my $kind (qw(main staged)) {
   my $header=$kind eq 'main' ? 'ArchiveHeader.tex' : 'ArchiveNewHeader.tex';
   my $wrapper=$kind eq 'main' ? 'Archive.pl' : 'ArchiveNew.pl';
   make_path(File::Spec->catdir($matrix_root,$archive));
-  for my $file ($header,'nosolution.tex') { ok(copy(File::Spec->catfile($repo,$archive,$file),File::Spec->catfile($matrix_root,$archive,$file)),"copied maintained $kind $file") }
+  for my $file ($header,'nosolution.tex') { ok(copy(File::Spec->catfile($repo,'books',$kind,$file),File::Spec->catfile($matrix_root,$archive,$file)),"copied maintained $kind $file") }
   my $topic=$kind eq 'main' ? '01-Format-Matrix' : 'Format-Matrix';
   for my $i (0..7) {
     my $n=$i+1; my $stem=sprintf('Case%02d',$n); my $problem=$kind eq 'main' ? sprintf('%03d-%s',$n,$stem) : $stem;
@@ -270,6 +295,9 @@ for my $kind (qw(main staged)) {
     }
     ok(copy($figure_fixture,File::Spec->catfile($dir,$figure)),"copied valid matrix PDF $figure");
   }
+  my $named_templates=File::Spec->catdir($matrix_root,'books',$kind);
+  make_path(File::Spec->catdir($matrix_root,'books'));
+  rename(File::Spec->catdir($matrix_root,$archive),$named_templates) or die $!;
   my $matrix_output=File::Spec->catdir($tmp,"reader matrix $kind output");
   is(invoke($wrapper,'--source-root',$matrix_root,'--output',$matrix_output),0,"real $kind builder and TeX render all extension-case variants");
   my $pdf=$kind eq 'main' ? File::Spec->catfile($matrix_output,'archive','Archive.pdf') : File::Spec->catfile($matrix_output,'archivenew','ArchiveNew.pdf');

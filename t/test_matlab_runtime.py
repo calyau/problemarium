@@ -616,12 +616,19 @@ def main() -> int:
             raise AssertionError("no tracked ordinary .m inputs were selected")
         if not inv["alternate_paths"] or not inv["zip_m_members"]:
             raise AssertionError(f"alternate/zip source population was not discovered: {inv}")
-        if "Old and Unused Files/Working Files/hw2_prob1.asv" not in inv["asv_paths"]:
-            raise AssertionError("damaged historical hw2_prob1.asv path was not discovered")
+        damaged_candidates = [
+            path for path in inv["asv_paths"]
+            if path in {
+                "Old and Unused Files/Working Files/hw2_prob1.asv",
+                "old/Old and Unused Files/Working Files/hw2_prob1.asv",
+            }
+        ]
+        if len(damaged_candidates) != 1:
+            raise AssertionError("expected one damaged historical hw2_prob1.asv path")
+        damaged_asv = damaged_candidates[0]
         parser_inputs = ordinary_records + alternate_records + zip_records
         parsed = octave_parse(args.octave, parser_inputs, out)
         failures = [item for item in parsed if not item["ok"]]
-        damaged_asv = "Old and Unused Files/Working Files/hw2_prob1.asv"
         ordinary_failures = [item for item in failures if Path(item["path"].split("::", 1)[0]).suffix.lower() == ".m"]
         unexpected_alternate_failures = [item for item in failures if item not in ordinary_failures and item["path"] != damaged_asv]
         if ordinary_failures or unexpected_alternate_failures:

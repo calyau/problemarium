@@ -1,5 +1,13 @@
 # Confirmed contributors and reconstructed Git credits
 
+## Current locations
+
+The path witnesses below describe their named historical revisions.
+The December 8 cleanup moved historical manuals to `old/Documentation/`,
+unused material to `old/Old and Unused Files/`, and maintained books to
+`books/main/` and `books/staged/`. The original import manifest retains
+its recorded paths. See the [move record](../../old/README.md).
+
 ## Confirmation
 
 On 2026-11-04 Duncan McGreggor relayed David Trumper's confirmation of the

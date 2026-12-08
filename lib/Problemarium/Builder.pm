@@ -58,6 +58,13 @@ sub _check_source_symlinks {
  return unless -d $collection;
  find({ no_chdir=>1, wanted=>sub { _reject_source_symlink($File::Find::name) } }, $collection);
 }
+sub _template_dir {
+ my ($root,$main,$legacy)=@_;
+ my $books=File::Spec->catdir($root,'books'); _reject_source_symlink($books);
+ my $current=File::Spec->catdir($books,$main?'main':'staged');
+ return $current if -e $current || -l $current;
+ return File::Spec->catdir($root,$legacy);
+}
 sub _scan_collection {
  my ($root,$base,$main)=@_; my $collection=File::Spec->catdir($root,$base); _fail("missing source collection '$collection'") unless -d $collection;
  my @topics=_dirs($collection); _fail("no topics found in '$collection'") unless @topics; _idcheck(\@topics,'topic',$main);
@@ -145,14 +152,15 @@ sub run {
   $root=abs_path($root) or _fail("source root does not exist");
   my $out=_canonical_output($output,$root);
   my $source_dir=File::Spec->catdir($root,$coll);
-  _check_source_symlinks($source_dir,File::Spec->catdir($root,$archive),$header);
+  my $templates=_template_dir($root,$main,$archive);
+  _check_source_symlinks($source_dir,$templates,$header);
   _preflight_probrefs($root,$coll,$main);
   my ($topics,$records,$inventory)=_scan_collection($root,$coll,$main);
   my $parent=dirname($out); _mkdir($parent);
   my $stage=tempdir('.problemarium-build-XXXXXX',DIR=>$parent,CLEANUP=>0);
   my $book=File::Spec->catdir($stage,$archive); _mkdir($book);
   my $link=File::Spec->catfile($stage,$coll); symlink($source_dir,$link) or _fail("cannot link read-only source '$source_dir' to '$link': $!");
-  _copy(File::Spec->catfile($root,$archive,$header),File::Spec->catfile($book,$header)); _copy(File::Spec->catfile($root,$archive,'nosolution.tex'),File::Spec->catfile($book,'nosolution.tex'));
+  _copy(File::Spec->catfile($templates,$header),File::Spec->catfile($book,$header)); _copy(File::Spec->catfile($templates,'nosolution.tex'),File::Spec->catfile($book,'nosolution.tex'));
   my $attachments=_attachments($root,$stage,$coll,$archive,$records);
   my $header_text=decode('cp1252',_slurp(File::Spec->catfile($book,$header)),FB_CROAK);
   _write(File::Spec->catfile($book,$driver),encode('cp1252',$header_text._driver($coll,$records),FB_CROAK));

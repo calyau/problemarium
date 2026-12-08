@@ -27,7 +27,7 @@ mathematical error remains in the current problem.
    `.bak` differs in three problem-title cross-references only; this is not
    evidence of a mathematical correction.
 
-These row values come from the preserved `Old and Unused Files/Errors in
+These row values come from the preserved `old/Old and Unused Files/Errors in
 Problems/Problem List.xls`, Sheet1, as captured in the Project 1 historical
 register. The old driver and current paths establish candidate correspondences,
 not David's confirmation of what either “Errors” note meant.

@@ -36,7 +36,7 @@ fix. TeX diagnostics and filenames may wrap across lines.
 
 The historical `ArchiveHeader.tex` comment says it is overwritten, but the
 maintained generator actually reads and copies this file as an input. Treat
-the headers under `archive/` and `archivenew/` as source templates. A successful
+the headers under `books/main/` and `books/staged/` as source templates. A successful
 build writes its generated driver and outputs into the new workspace.
 
 ## Compare a regenerated book
