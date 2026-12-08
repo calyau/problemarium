@@ -123,7 +123,7 @@ book, verification, and troubleshooting.
 | `Problems/` | Main collection of problem statements, solutions, figures and scripts. |
 | `ProblemsNew/` | Staged collection of candidate additions. |
 | [books/main](books/main/) | Main templates, saved PDF/driver/inventory and current downloads. |
-| [books/staged](books/staged/) | Staged templates and saved PDF/driver/inventory. |
+| [books/staged](books/staged/) | Templates and saved PDF/driver/inventory for candidate additions to the main collection. |
 | [docs](docs/) | Current project documentation and LLM instructions. |
 | [old](old/README.md) | Historical manuals, unused material, superseded book and build files. |
 
