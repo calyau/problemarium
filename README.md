@@ -61,9 +61,9 @@ times to produce the book. Build results go in a separate directory.
 3. Generate the main book and open it.
 
    ```sh
-   problemarium_output="$HOME/problemarium-builds/main-$(date +%Y%m%d-%H%M%S)"
-   perl Archive.pl --output "$problemarium_output" && \
-     open "$problemarium_output/archive/Archive.pdf"
+   PROB_OUTPUT="$HOME/problemarium-builds/main-$(date +%Y%m%d-%H%M%S)"
+   perl Archive.pl --output "$PROB_OUTPUT" && \
+     open "$PROB_OUTPUT/archive/Archive.pdf"
    ```
 
    Each run needs a new output path outside the checkout. Keep `Archive.pdf`
@@ -78,9 +78,9 @@ step 2, `cd "$HOME/problemarium"`, and repeat step 3:
 export PATH="$(brew --prefix perl)/bin:/Library/TeX/texbin:$PATH"
 cd "$HOME/problemarium"
 
-problemarium_output="$HOME/problemarium-builds/main-$(date +%Y%m%d-%H%M%S)"
-perl Archive.pl --output "$problemarium_output" && \
-  open "$problemarium_output/archive/Archive.pdf"
+PROB_OUTPUT="$HOME/problemarium-builds/main-$(date +%Y%m%d-%H%M%S)"
+perl Archive.pl --output "$PROB_OUTPUT" && \
+  open "$PROB_OUTPUT/archive/Archive.pdf"
 ```
 
 ## SKILL.md
