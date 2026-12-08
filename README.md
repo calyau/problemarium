@@ -1,7 +1,12 @@
 # Problemarium
 
-A curated collection of engineering mathematics problems, with tools to
-preserve, organise, and share them.
+[![][build-badge]][build]
+[![][tag-badge]][tag]
+
+[![][logo]][logo-large]
+
+*A curated collection of engineering mathematics problems, with tools to
+preserve, organise, and share them*
 
 This repository starts with David Trumper's surviving MIT problem archive.
 The published **1.0.0** snapshot preserves that archive's original directory
@@ -152,3 +157,16 @@ project exercised it only on throwaway snapshots. See
 for deferred David-owned questions, and
 [`docs/provenance/SOURCE-NOTICES.md`](docs/provenance/SOURCE-NOTICES.md) for
 retained source labels and notices.
+
+[//]: ---Named-Links---
+
+[logo]: assets/images/problemarium-y250.png
+[logo-large]: assets/images/problemarium.png
+[build]: https://github.com/calyau/problemarium/actions/workflows/ci.yml
+[build-badge]: https://github.com/calyau/problemarium/actions/workflows/ci.yml/badge.svg
+[crate]: https://crates.io/crates/tbd
+[crate-badge]: https://img.shields.io/crates/v/tbd.svg
+[docs]: https://docs.rs/tbd/
+[docs-badge]: https://img.shields.io/badge/rust-documentation-blue.svg
+[tag-badge]: https://img.shields.io/github/tag/calyau/problemarium.svg
+[tag]: https://github.com/calyau/problemarium/tags
