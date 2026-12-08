@@ -4,20 +4,25 @@ name: Rust book builder
 project: project03-rust-builder
 status: draft
 created: 2026-11-30
-plan-version: 1.0
+revised: 2026-12-08
+plan-version: 1.2
 owner: Duncan McGreggor
 content-owner: David Trumper
 target-version: 2.0.0
-source-reference: 3eb0f94f2d207ebc06c48daa6dccd09af14ee9cd
+source-reference: 408492de7f60b028e7458277dab1f5f833931f45
+integration-base: 408492de7f60b028e7458277dab1f5f833931f45
+historical-reference: 3eb0f94f2d207ebc06c48daa6dccd09af14ee9cd
 planning-branch: planning
 planning-worktree: /Users/oubiwann/lab/calyau/problemarium/.worktrees/planning
-related: project02-perl-rehabilitation
+depends-on: [selected 1.1.x source snapshot, external TeX installation]
+blocks: [acceptance of the Rust 2.0 builder]
+related: [project02-perl-rehabilitation]
 
 ## Outcome
 
 David or his LLM can run a downloadable Rust CLI against the existing archive
-and generate the complete main or staged book, through actual pdflatex
-execution to a checked PDF with usable downloads. TOML describes the document
+and generate the complete main book or the book of candidate additions, through
+actual pdflatex execution to a checked PDF with usable downloads. TOML describes the document
 layout, with the current organization supplied as the default configuration.
 The same library inventory can later serve list and status commands.
 
@@ -51,18 +56,46 @@ remain with their established owners.
 
 ## Reference inputs and scope of comparison
 
-The live release/1.1.x worktree was clean at the source-reference pin.
-Use that pin as the engineering reference, including its source-symlink guard.
-Saved products predate that guard but generation was previously checked to
-preserve their drivers and inventories. Reproduce comparisons during this
-project before claiming Rust compatibility.
+The selected engineering reference and proposed integration base are main at
+`408492de7f60b028e7458277dab1f5f833931f45`. Main and release/1.1.x are
+clean and aligned at this revision, as checked on December 8. Create the eventual
+Rust source worktree from this lineage. The earlier `3eb0f94` pin remains a
+historical symlink-regression/compatibility witness, not the starting checkout.
+
+The teaching trees Problems/ and ProblemsNew/ have no changes between those
+pins. The four maintained header/placeholder files and both saved inventories
+are byte-identical after relocation. Current `_template_dir` selection and its
+`books` ancestor guard are additional builder behavior to port.
+
+### Source layout and generated workspace
+
+| Role | Main | Candidate additions (`staged` key) |
+| --- | --- | --- |
+| Teaching source / logical reference namespace | `Problems/` / `Problems` | `ProblemsNew/` / `ProblemsNew` |
+| Preferred maintained templates and saved products | `books/main/` | `books/staged/` |
+| Earlier source-template fallback | `archive/` | `archivenew/` |
+| Fresh output PDF, relative to output workspace | `archive/Archive.pdf` | `archivenew/ArchiveNew.pdf` |
+| Fresh downloads, relative to output workspace | `archive/Auxfiles/<topic>/<problem>/<filename>` | `archivenew/Auxfiles/<topic>/<problem>/<filename>` |
+| Saved inventory, relative to source checkout | `books/main/inventory.json` | `books/staged/inventory.json` |
+
+Fresh inventory remains `inventory.json` at the output workspace root. Saved
+inventories retain their historical workspace-relative destination fields;
+never resolve those fields from books/main or books/staged. The new source
+locations do not rename generated paths or reference namespaces. Select one
+complete template directory, preferring the current layout and falling back
+only when it is absent, as specified in the design.
+
+Historical manuals, unused inputs, superseded products and flat downloads
+are under old/. They are not discovery roots or maintained templates. Use
+old/README.md for the move map; preserve revision-qualified historical paths.
+No deletion of old/ is part of this Rust plan.
 
 Observed at planning time, rather than imposed as permanent collection limits:
 
 | Collection | Topics | Problems | Nonempty solutions | Placeholders | Absent solutions | Downloads |
 | --- | --- | --- | --- | --- | --- | --- |
 | Main | 20 | 213 | 134 | 16 | 63 | 40 |
-| Staged | 1 | 1 | 0 | 1 | 0 | 0 |
+| Candidate additions (`staged`) | 1 | 1 | 0 | 1 | 0 | 0 |
 
 The saved main PDF SHA-256 is
 `1d7046fd7c9c3a7f241cb2588c72bd8acf157285440b8db1321e7fa9f38fc7af`.
@@ -71,10 +104,39 @@ The staged SHA-256 is
 They identify existing products. They are not required hashes for new PDFs
 produced by another toolchain.
 
-Main inputs are `Archive.pl`, `ArchiveNew.pl`,
-`lib/Problemarium/Builder.pm`, both maintained TeX headers, saved inventories,
-`docs/BUILDING.md`, and `t/build.t` and `t/book.t` at the source-reference pin.
-Source paths in those records are relative to the selected release checkout.
+Main inputs are `Archive.pl`, `ArchiveNew.pl`, `lib/Problemarium/Builder.pm`,
+the maintained headers/placeholders and saved inventories under books/, and
+`t/build.t` and `t/book.t` at the source-reference pin. Source paths are
+relative to the selected checkout. Also consume `docs/BUILDING.md`,
+`docs/skills/generate-pdf/` (including setup and troubleshooting), README.md,
+`docs/PROJECT-HISTORY.md`, old/README.md, .gitignore and .github/workflows/ci.yml.
+These define the current user workflow, path bases, preservation boundaries,
+and inherited CI; do not recreate them from the November plan.
+
+### Existing post-cleanup PDF evidence
+
+The December 8 Perl verification built both books from
+`b27d41d7008ed6997f4667c408a0970cbd1c9366`, through three real pdflatex
+passes. The only subsequent change through the current reference is the removal
+of a personal section from docs/PROJECT-HISTORY.md. Builder and teaching inputs
+therefore match this evidence. The local
+[verification record](</Users/oubiwann/Documents/ChatGPT/David Trumper/Problemarium Verification 2026-12-08/verification.json>)
+and its adjacent PDFs/logs are existing baseline evidence, not portable project
+fixtures. Their availability and both PDF hashes were rechecked for this refresh.
+
+| Fresh Perl product | Pages | Problems / downloads | SHA-256 |
+| --- | --- | --- | --- |
+| Main | 683 | 213 / 40 | `448883ce36e2dd5e6219f2ef0ccee2d269ca62a078e930cd466bab5f194f0d65` |
+| Candidate additions | 6 | 1 / 0 | `a42d1b4db87c8ce92d4ddf2fc4d35c8099a66759e99bd7481cc21e3cce412eb5` |
+
+Drivers matched saved bytes; inventories matched semantically; all 40 download
+hashes matched. Text, destinations/actions and page geometry were compared;
+all 689 pages were raster-compared at 60 dpi. Only each cover's date changed.
+Selected pages were visually reviewed at 144 dpi. All 1,925 tracked source
+files retained bytes/modes/mtimes through those builds. These are recorded Perl
+results, not independent Rust acceptance or a fresh viewer-click/MATLAB check.
+Rust still needs fresh Perl/Rust comparisons at its selected source revision.
+Date differences require an explicit comparison rule, not arbitrary snapshots.
 
 Carry forward these existing records without duplicating their evidence:
 
@@ -109,8 +171,10 @@ focused tests, and independent review.
 
 ## Arc roadmap
 
-Arcs are planned at capability level. Detailed slice plans and assignments
-will be prepared as each arc approaches execution.
+[Arc 1's draft plan](arc01-main-book/arc-plan.md) and its
+[first slice](arc01-main-book/slice01-first-pdf/slice-plan.md) are prepared for
+review. The first slice includes an unissued draft implementation prompt.
+All implementation rows remain open. Later arcs retain roadmap-level detail.
 
 | Arc | Usable capability and intended destination | Required inputs |
 | --- | --- | --- |
@@ -160,7 +224,8 @@ is authorized. The default future arrangement is the framework's
 Two-Contributor Workflow with independent acceptance.
 
 Proposed future source branch/worktree names are release/2.0.x and
-release-2.0.x, starting from the selected 1.1.x reference. These are proposals
+release-2.0.x, starting from the selected main integration base. The earlier
+`3eb0f94` source pin remains a historical compatibility witness. These are proposals
 for review. Plan approval, source worktree creation, implementation execution,
 final acceptance, and publication are distinct decisions.
 
@@ -175,19 +240,55 @@ authorization, including inspection of automatic pipeline effects.
 
 1. Review the proposed command spellings, source/config path resolution,
    reference compatibility, JSON/error contract, and layout grammar.
-2. Select and record Rust toolchain, MSRV, locked dependency versions, target
-   architectures, and tested no-replace publication mechanism. Verify confyg's
-   actual merge/error behavior and twyg's selected API against those versions.
-3. Select the content/reference pin. If David's assessment is pending, record
-   exactly which engineering comparisons can proceed and which content claims
-   remain pending.
+2. Review Arc 1's proposed Rust 1.95.0 toolchain, pinned direct dependency
+   sources, target choices, config adapter, and rustix no-replace mechanism.
+   Resolve the actual Cargo.lock at setup and prove the backend on the required
+   platforms before acceptance.
+3. Confirm the refreshed engineering pin `408492d` for implementation intake.
+   If David's assessment is pending, retain that named deferral; engineering
+   comparison does not accept the mathematics. Reconcile any later source drift
+   explicitly before dispatch or comparison.
 4. Confirm the source branch/worktree and implementation/reviewer arrangement.
    Prepare the first arc and slice open sets before assignment.
 
 These are named implementation-entry decisions. The draft can be reviewed
 and refined without resolving every later slice.
 
+## Documentation and repository integration
+
+Retain README's collection-focused About and its one-line project-history link.
+History/provenance belongs in docs/PROJECT-HISTORY.md and docs/provenance/;
+preserve copyright and credits exactly unless Duncan authorizes a change.
+Do not restore the removed personal friendship section. Rust usage should
+extend the existing build docs and LLM generation skill, with setup and
+troubleshooting kept consistent and Perl reference instructions still usable.
+Use `PROB_OUTPUT` in new shell examples; it is a shell variable, not a Rust
+configuration environment key.
+
+The inherited .gitignore already excludes /.worktrees/ and /target/. Keep it
+and keep planning/evidence artifacts off the source branch. Existing CI checks
+Perl syntax/replacement tests and generate-only main/candidate builds on Linux;
+it does not certify rendering. Slice 1 will add locked Rust checks and required
+real-TeX specimen coverage on macOS/Linux, retaining Perl checks while Perl
+remains a reference. Later slices extend this to the complete corpora; Arc 3
+owns distribution checks. Local preparation does not authorize publication.
+
 ## Version History
+
+### 1.2 — 2026-12-08
+
+Reconciled current main/release integration at `408492d`, the books/ and old/
+moves, complete-directory legacy template fallback and symlink guards, unchanged
+workspace/reference paths, current docs/skill/CI/ignore rules, and the existing
+post-cleanup Perl PDF verification. Refreshed Arc 1, Slice 1, the unissued prompt
+and all acceptance mappings. All 24 implementation rows remain open.
+
+### 1.1 — 2026-11-30
+
+After Duncan requested the initial planning commit, eb8f4bf preserved version
+1.0. Added the Arc 1 roadmap/ledger and first-slice implementation packet for
+review, with concrete source specimens and configuration/publication decisions.
+The original 24 project criteria remain open and keep their owners.
 
 ### 1.0 — 2026-11-30
 

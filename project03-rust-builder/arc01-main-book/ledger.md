@@ -1,0 +1,26 @@
+# Arc 1 acceptance ledger
+
+status: draft-for-review
+
+All rows are open. See [arc plan](arc-plan.md) and the
+[project ledger](../ledger.md). Future evidence must name its source revision,
+runtime and scope, and distinguish implementation attestation from independent
+reproduction.
+
+| ID | Criterion | Verify | Significance | Origin | Status | Evidence | Owner |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| A1-01 | The first useful Rust PDF increment is independently accepted. | S1 open-set criteria and fresh reviewer run of the actual executable. | serious | P3-03/11/12/14/15/17/18 | open | Pending | slice01-first-pdf |
+| A1-02 | The full main inventory and rendered collection match the selected reference. | Fresh Perl/Rust main builds and whole-population inventory, title/order/reference/solution-state comparison. | serious | P3-01/04/07/08 | open | Pending | slice02-complete-main |
+| A1-03 | Configuration, default layout, and future inventory reuse compose. | Actual layered/default configuration runs, current/earlier complete-directory template selection and books ancestor guard; unchanged output/namespace bases; direct library inventory/validation without TeX. | serious | P3-06/16 | open | Pending | slice01-first-pdf; slice02-complete-main |
+| A1-04 | All main figures and downloads remain correct. | Whole-main figure geometry/render review and every attachment path/role/hash; relocated reader actions. | serious | P3-09/10 | open | Pending | slice02-complete-main; slice03-portable-main |
+| A1-05 | All supported build failures and competing publications preserve inputs and outputs. | Failure injections, snapshots, source-change checks, cancellation and the inherited concurrent-publication cases on macOS/Linux. | serious | P3-11/12/13/14/18 | open | Pending | slice01-first-pdf; slice03-portable-main |
+| A1-06 | The complete main book works on both supported operating systems. | Independent actual macOS and strict case-sensitive Linux runs with exact-case TeX behavior and documented tool versions. | serious | P3-07/11/17 | open | Pending | slice03-portable-main |
+| A1-07 | Machine output and source-facing documentation describe the delivered implementation. | CLI success/failure/format/help examples, JSON parsing, log isolation, inventories, Cargo/rustdoc gates, Rust/real-TeX CI alongside Perl, current build docs/LLM skill and docs readback. | serious | P3-15/17 | open | Pending | all slices |
+| A1-08 | Credits, content pin, and pending owner decisions remain accurate. | Scoped source diff, retained original refs/notices, exact README credits and About/history boundary, selected pin and any content-change rerun record. | serious | P3-20 | open | Pending | all slices |
+| A1-DOD | The slices compose into the full main Rust builder. | Independent integration-pin full run, all arc/project-row reconciliation, and Duncan review. | serious | P3-A1 | open | Pending | arc composition |
+
+## Repository refresh — 2026-12-08
+
+A1-03/07/08 reflect the `408492d` template layout, inherited docs/CI and public
+history/credit boundaries. Existing Perl evidence is linked from the project
+plan; it is not Rust acceptance. All nine rows remain open with the same owners.

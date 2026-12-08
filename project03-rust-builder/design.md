@@ -2,6 +2,7 @@
 
 status: proposed
 created: 2026-11-30
+revised: 2026-12-08
 project: project03-rust-builder
 related: [project-plan.md, ledger.md]
 
@@ -72,8 +73,8 @@ editing design can add stable authored identities and migration rules separately
 ## Configuration contract
 
 Use confyg with a typed serde configuration. Use clap derive for typed arguments
-and closed choices. Selected versions and API details are recorded during
-Arc 1 preparation. User-selected twyg supplies logging through the log facade.
+and closed choices. Arc 1's first-slice plan records proposed
+published versions and source-checked API details. User-selected twyg supplies logging through the log facade.
 
 The default TOML codifies all current document structure and conventions:
 
@@ -83,7 +84,9 @@ The default TOML codifies all current document structure and conventions:
 - File rules describe primary and optional solution candidates, case-insensitive
   matching with ambiguity errors, figure matching, attachment extensions,
   exclusions, and problem/solution script role conventions.
-- Template settings locate maintained headers and placeholder text. Source
+- Template settings name an ordered list of source directories plus header and
+  placeholder paths within the selected directory. Current books/ paths and
+  earlier archive/archivenew fallbacks are data in the shipped TOML. Source
   encoding and reference compatibility namespaces are explicit.
 - Output settings describe book directory, driver/PDF names, download paths,
   inventory and geometry locations, and relative-link bases.
@@ -107,9 +110,10 @@ build record. Reject unknown fields, invalid templates, ambiguous matches,
 duplicate destinations, and input/output overlap.
 
 Keep collection definitions keyed by name where practical, making override
-intent clear. Test confyg's actual deep-merge and collection replacement
-semantics, including adding and disabling collections. Use documented typed
-composition where needed. The environment mapping must have a declared supported
+intent clear. Confyg 0.3.0 source inspection found that its merger skips false/zero/empty
+scalars and merges arrays by index. Load each source separately through Confyg,
+then recursively overlay tables in Problemarium, replacing any present scalar
+or array. Test collection addition/disabling and explicit empty/false values. The environment mapping must have a declared supported
 key set with tests for nested fields and underscores.
 
 The schema must support changing nesting depth and filenames, including a layout
@@ -129,6 +133,39 @@ Default headers currently embed Problems, ProblemsNew, and Auxfiles. Adapt
 maintained rendering templates so these paths are supplied from resolved
 configuration. Teaching-source bytes remain unchanged. Enforce this using
 alternate-layout fixtures with preserved logical keys and equivalent content.
+
+### Current defaults and earlier source layouts
+
+At source pin `408492d`, main uses root/namespace Problems, preferred template
+directory books/main, then archive as its earlier-layout fallback. The staged
+collection uses ProblemsNew, preferred books/staged, then archivenew. The
+`staged` key and directory name stay; describe its contents to readers as
+candidate additions to the main collection.
+
+In each collection, `template_dirs` is an ordered list relative to source-root;
+`header` and `placeholder` are relative to the one selected directory. Main
+defaults are `["books/main", "archive"]`, `ArchiveHeader.tex`, `nosolution.tex`;
+staged defaults are `["books/staged", "archivenew"]`, `ArchiveNewHeader.tex`,
+`nosolution.tex`. Inspect path components without following symlinks. Check
+existing ancestors of the configured candidates, including books, before
+selection. Choose the first existing candidate and require it to be a real
+directory with both required files. Only absence allows fallback: a malformed,
+incomplete, unreadable or symlinked preferred directory fails. Never mix a
+header from one candidate with placeholder text from another. Resolve once,
+record the selected directory and consume that same choice in the snapshot.
+
+Only the selected header/placeholder are runtime template inputs. Saved PDFs,
+drivers, inventories and saved download copies under books/ are comparison
+artifacts; do not discover problems from them or copy the whole books/ tree
+into a build snapshot.
+
+Output defaults remain archive/Archive.tex and archive/Archive.pdf for main,
+archivenew/ArchiveNew.tex and archivenew/ArchiveNew.pdf for staged, each with
+its own nested Auxfiles tree and workspace-root inventory.json. These are
+workspace-relative paths, not paths below books/. Saved inventories under
+books/ retain those original output bases. old/ is historical material outside
+default discovery/template selection. The project plan's layout table is the
+source-to-output mapping; alternate-layout acceptance must exercise both sides.
 
 ## Initial CLI and output proposal
 
@@ -160,7 +197,7 @@ projection for comparing Perl inventories, ignoring new provenance fields and
 JSON object key order.
 
 Proposed exits are 0 for success, 2 for CLI misuse, and 1 for operational
-failure, with precise machine error codes for config, inputs, rendering, and
+failure, with cancellation exits 130/143 and precise machine error codes for config, inputs, rendering, and
 destination conflicts. Normal Rust control flow returns ExitCode so buffers
 and guards run. Handle expected filesystem and configuration failures with
 Result and context. Keep typed library errors and map them to CLI diagnostics.
@@ -200,7 +237,8 @@ install system dependencies as a side effect.
 ## Filesystem and publication guarantees
 
 Reads preserve source paths, bytes, modes, and timestamps. Reject symlinks in
-selected source collections and template paths as the Perl guard does. Include
+selected source collections and template paths, including configured template
+ancestors such as books, as the current Perl guard does. Include
 configured external assets in the declared input boundaries and preservation
 checks. Reject ambiguous or colliding output paths and paths escaping their
 declared roots. Resolve source/output aliases before making output directories.
@@ -208,13 +246,13 @@ declared roots. Resolve source/output aliases before making output directories.
 Use private staging outside source roots and require an absent final destination.
 Render from a coherent input population. Validate input identities through
 generation so concurrent source changes cause a diagnostic instead of a mixed
-book. Choose a snapshot or checked-read strategy during Arc 1 preparation and
-include TeX's figure/listing reads in that strategy.
+book. Arc 1 proposes a private byte-preserving input snapshot, including
+TeX's figure/listing reads, with original-input census checks before publication.
 
 Publish with an operation that atomically refuses an existing destination.
-The startup check plus ordinary directory rename is insufficient. Choose and
-test the supported macOS/Linux no-replace implementation before its slice is
-assigned. Keep any platform-specific operations behind a small, documented
+The startup check plus ordinary directory rename is insufficient. Arc 1 proposes rustix::fs::renameat_with and RenameFlags::NOREPLACE,
+verified in published source for Apple/Linux. Actual backend and race tests on
+both platforms are required for first-slice acceptance. Keep any platform-specific operations behind a small, documented
 boundary and prefer maintained safe interfaces.
 
 Carry the existing [publication acceptance specification](../project02-perl-rehabilitation/rust-port-acceptance.md)
@@ -269,6 +307,23 @@ Repeat actual download actions under the documented reader configuration and
 verify downloaded bytes. Record viewer limits and inherited warnings. Successful
 rendering does not certify mathematics or native MATLAB/Simulink execution.
 
+## Repository and documentation integration
+
+Start from the selected cleaned main lineage, with its README, docs/ and LLM
+build skill, source notices, historical move map, CI and .gitignore. Extend
+existing instructions with Rust usage and configure examples with PROB_OUTPUT.
+Retain the reader-focused About, project-history link and exact README credits.
+Keep personal material deliberately removed from public history out of new docs.
+Do not restore old paths in user instructions or reinterpret paths within
+revision-pinned provenance/correction records as current physical locations.
+
+Extend .github/workflows/ci.yml with locked Rust fmt/check/Clippy/test/doc checks
+and real-TeX specimen runs on macOS and strict case-sensitive Linux in Slice 1.
+Keep existing Perl checks while it is the comparison tool. Required TeX tests
+must execute in those jobs; a generate-only pass is not rendering evidence.
+Whole-book and packaged-binary coverage grows with the owning later slices/arcs.
+Keep /.worktrees/ and /target/ ignored and the orphan planning tree separate.
+
 ## Design review decisions
 
 The architecture and initial command/schema choices above are proposals.
@@ -276,11 +331,20 @@ Duncan's confirmed requirements are Rust/clap, confyg/twyg, configurable documen
 layout with current defaults, eventual inventory-based list/status room, and
 initial complete builder parity through PDF generation.
 
-Before an implementation prompt is issued, settle the configuration grammar,
-schema/error fields, input consistency strategy, no-replace publication backend,
-supported target architectures, and exact tool/dependency versions in the
-responsible arc/slice plan. Distinguish the read-only content reference from
+The first-slice plan now proposes the configuration grammar, schema/error fields,
+input consistency strategy, publication backend, tool/dependency versions and
+initial target architecture choices. Review these proposals before issuing the
+prompt, and resolve its exact dependency lockfile during setup. Distinguish the read-only content reference from
 David's pending assessment when accepting final outputs.
+
+## Arc 1 design refinement
+
+The [first-slice contract](arc01-main-book/slice01-first-pdf/slice-plan.md)
+supplies the proposed command/envelope, configuration grammar/overlays,
+Rust 1.95.0 and dependency selection, snapshots, process cancellation, and
+safe publication sequence. These refine the draft for Duncan's review.
+The [arc ledger](arc01-main-book/ledger.md) keeps full-main and later-platform
+obligations distinct from the first specimen's acceptance.
 
 ## Reading references
 
@@ -293,3 +357,11 @@ The Rust practice source is the local
 [Rust Guidelines skill](</Users/oubiwann/Library/Application Support/ChatGPT-Profiles/personal/codex-home/skills/rust-guidelines/SKILL.md>).
 Its project structure, API/type/error, CLI configuration/output/testing,
 and Cargo lint/documentation guides inform the concrete choices above.
+
+## Revision history
+
+### 2026-12-08
+
+Reconciled the current source pin, books/ template preference and earlier-layout
+fallback, ancestor guards, unchanged generated paths, and inherited docs/CI.
+The existing Rust package/pipeline and later-command boundaries are retained.

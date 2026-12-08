@@ -1,0 +1,137 @@
+# Arc 1 — Main book through the Rust CLI
+
+arc: arc01-main-book
+project: project03-rust-builder
+status: draft-for-review
+created: 2026-11-30
+revised: 2026-12-08
+plan-version: 1.1
+source-reference: 408492de7f60b028e7458277dab1f5f833931f45
+planning-base: eb8f4bf
+
+## Capability
+
+Run problemarium build on the maintained main collection and obtain the full
+PDF, its generated inputs, inventory, geometry, and canonical downloads. The
+CLI reads TOML, reports machine results, preserves input, and publishes only
+a complete output to a destination it can atomically claim.
+
+The integration destination is the proposed release/2.0.x source branch.
+Its branch/worktree and execution authority await Duncan's review. Planning
+and local inspection are the current authorized work.
+
+## Inputs and applicability
+
+Consume the Project 3 [plan](../project-plan.md), [design](../design.md), and
+[project ledger](../ledger.md). Source observations below refer to the exact
+reference commit `408492d`. Main and release/1.1.x are clean and aligned
+at that commit; it is also the proposed integration base. The original
+planning-base identifies earlier draft provenance, not current source.
+
+Builder.pm is the compatibility implementation. Its discovery and reference
+model, driver, attachment exporter, renderer, final checks, and symlink guard
+are relevant. Both t/build.t and t/book.t are behavioral witnesses. Use
+books/main/ArchiveHeader.tex and books/main/nosolution.tex as maintained teaching
+rendering dependencies, preserving their credits. Carry `_template_dir` behavior:
+prefer books/main, accept archive only when the preferred directory is absent,
+and reject a symlinked books ancestor. Both source layouts produce the same
+archive/ output workspace; P/S reference namespaces remain Problems.
+
+The [project baseline record](../project-plan.md#existing-post-cleanup-pdf-evidence)
+links the December 8 Perl builds and explains their applicability to this pin.
+Use them for comparison context; Rust requires fresh execution. The source
+corpus and moved templates are unchanged from the original planning witness.
+
+Project 2 independent acceptance is evidence for its recorded source revision.
+The later symlink commit has its own regression proof. Rust acceptance requires
+fresh Rust execution. David's content assessment remains with David via Duncan.
+Engineering comparisons can use the named reference, and any later accepted
+content revision must be explicitly incorporated.
+
+## Slice roadmap
+
+| Slice | Delivered capability | Dependencies and later consumers |
+| --- | --- | --- |
+| slice01-first-pdf | The actual Rust command renders a small archive made from two existing problems, with one absent solution, four figure assets, one solution script, generate-only, JSON diagnostics, configuration overlays, snapshots, and atomic publication. | Current source and local published crate sources inspected in its plan. Supplies the working pipeline to Slice 2. |
+| slice02-complete-main | The same command processes all 213 current main problems, including every solution state, global alias ambiguity, cross-topic reference, current file-role convention, and figure/geometry case. Compare with a fresh Perl build of the same pin. | Independently accepted Slice 1. Supplies the complete main artifact to Slice 3 and Project Arc 2. |
+| slice03-portable-main | The complete main workflow works on real macOS and strict case-sensitive Linux. Relocated output has usable downloads under the documented viewer configuration, and failures/interruption preserve source and prior products. | Accepted complete-main capability. Delivers portable main generation and acceptance evidence for later configured-collection and packaging arcs. |
+
+Slice 1's archive is a disposable test input with ordinary main-layout paths.
+It does not add a product command for selecting individual problems or topics.
+Discovery stays population-driven. Production code never branches on fixture
+IDs, expected counts, titles, hashes, or a test-mode environment variable.
+
+Each slice includes applicable integration, docs, tests, source preservation,
+review, and its actual artifact. The platform-specific tests start when the
+publication and rendering code land in Slice 1. Slice 3 verifies complete-book
+portability and reader delivery, including remaining platform failures.
+The full main build is the Arc 1 exit, rather than a claim implied by the
+two-problem demonstration.
+
+Slice 1 also extends the existing CI with locked Rust and real-TeX specimen
+jobs on macOS/Linux, preserving current Perl checks. Update existing build docs
+and the LLM generation skill alongside Rust usage; keep README About/history
+boundaries and copyright/credits intact. /.worktrees/ and /target/ are already
+ignored. Historical old/ material is outside default discovery and stays preserved.
+
+## Acceptance and project traceability
+
+[The arc ledger](ledger.md) maps all relevant project rows to owner slices.
+P3-05 remains owned by Arc 2, which proves complete alternate-layout behavior.
+P3-02 and P3-19 remain the staged and packaged-binary obligations in later arcs.
+P3-04/06/07/09/10/13/16/17/20 retain their additional later-arc coverage.
+
+At arc close, independently rebuild main from the accepted integration pin,
+reconcile every applicable project row, compare the complete artifact against
+the selected Perl reference, and inspect scoped source/history/credits.
+A child test pass is not an arc composition verdict.
+
+## Technical decisions proposed for review
+
+The first slice specifies one Cargo package, Rust 1.95.0/2024, the initial
+TOML grammar, JSON envelope, private snapshots, and rustix no-replace rename.
+These are draft recommendations backed by local API/source inspection.
+No Rust implementation or platform backend probe has run.
+
+A concrete Confyg caveat was found. Its published 0.3.0 merger ignores false,
+zero, and empty string overrides and merges array entries by index.
+Use Confyg once per source layer, then apply Problemarium's documented overlay
+contract. This is a local configuration adapter, with regression tests. Do
+not modify Confyg or silently inherit its merge semantics.
+
+The first slice's detailed contracts are authoritative proposals for Arc 1.
+Any implementation-time change to observable behavior returns to Duncan before
+being treated as a new contract.
+
+## Workflow and artifacts
+
+Use the established planning hierarchy and per-scale ledgers. The first slice
+open set is [slice-plan.md](slice01-first-pdf/slice-plan.md),
+[ledger.md](slice01-first-pdf/ledger.md), and the draft
+[cc-prompt.md](slice01-first-pdf/cc-prompt.md).
+
+No contributor is assigned. The prompt is prepared for review and has not been
+issued. Record implementation authority, source worktree, implementer/reviewer,
+and approved plan revision before dispatch. Ordinary private helper choices
+remain implementer discretion within the reviewed contract.
+
+Durable slice evidence defaults to the owning slice's artifacts/ directory.
+Use an existing execution log for intake and command results, plus actual
+comparison outputs needed for reproduction. Preserve independent runs distinctly.
+Do not create closing/verification documents until work exists to close.
+
+## Version History
+
+### 1.1 — 2026-12-08
+
+Updated the integration/reference pin, current template locations, earlier-layout
+fallback and ancestor rejection, output-path distinction, baseline evidence and
+docs/CI integration. Slice 1's fixture now uses books/main, with separate earlier-
+layout regression variants. All nine arc rows remain open.
+
+
+### 1.0 — 2026-11-30
+
+Drafted after Duncan requested Arc 1 and its first slice for review. The first
+slice covers the whole generation path on real specimens. Later slices own
+whole-population and portable consumer acceptance. All rows remain open.
