@@ -1,0 +1,39 @@
+name: CI
+
+on:
+  push:
+    branches: [release/1.1.x]
+  pull_request:
+    branches: [release/1.1.x]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  perl:
+    name: Perl checks
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: shogo82148/actions-setup-perl@v1
+        with:
+          perl-version: '5.44.0'
+          enable-modules-cache: false
+
+      - name: Check Perl syntax
+        run: |
+          for file in Archive.pl ArchiveNew.pl replace.pl larryreplace.pl lib/Problemarium/*.pm t/*.t; do
+            perl -Ilib -c "$file"
+          done
+
+      - name: Run replacement tests
+        # t/build.t and t/book.t require real LaTeX rendering.
+        run: prove -l t/replace.t
+
+      - name: Generate book sources without LaTeX
+        run: |
+          problemarium_ci_output=$(mktemp -d)
+          perl Archive.pl --generate-only --output "$problemarium_ci_output/main"
+          perl ArchiveNew.pl --generate-only --output "$problemarium_ci_output/staged"
