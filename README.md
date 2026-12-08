@@ -8,13 +8,22 @@
 *A curated collection of engineering mathematics problems, with tools to
 preserve, organise, and share them*
 
-This repository starts with David Trumper's surviving MIT problem archive.
-The published **1.0.0** snapshot preserves that archive's original directory
-structure and file contents as a foundation for future work. This maintained
-branch includes reviewed repairs to the root generators and selected book
-content; historical generator variants remain preserved as archive material
-and are not supported build commands. A downloadable binary CLI for maintaining
-and exploring the collection remains a separate future goal.
+## About
+
+Problemarium brings together decades of engineering mathematics problems used
+and developed by David Trumper for his courses at MIT. The collection connects
+mathematical methods with the modelling and analysis of physical systems,
+offering exercises for students and examples for educators.
+
+Topics range from first- and second-order systems and differential equations
+to signals, transforms, frequency response, and control. Problems explore
+mechanical, electrical, fluid, and thermal systems, alongside circuits, motors,
+and engineering case studies.
+
+The generated PDF organises the collection by topic, with problems and
+available worked solutions in separate chapters. Diagrams, response plots,
+and downloadable MATLAB scripts accompany relevant examples, supporting both
+analytical reasoning and numerical exploration.
 
 ## Quick start for macOS
 
