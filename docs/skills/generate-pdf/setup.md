@@ -8,7 +8,7 @@ executable records compiler identity at build time and does not require Rust,
 Cargo, or Git at runtime. The instructions below remain the setup for the
 maintained Perl release builder.
 
-Start with the [README quick start](../../../README.md#quick-start-for-david-on-macos)
+Start with the [README quick start](../../../README.md#quick-start-for-macos)
 for David's macOS route. These details help an LLM diagnose an existing machine
 or prepare another supported environment.
 
@@ -23,22 +23,25 @@ Allow several gigabytes of disk space for MacTeX.
 ```sh
 brew install git perl
 brew install --cask mactex-no-gui
-export PATH="$(brew --prefix perl)/bin:/Library/TeX/texbin:$PATH"
 ```
 
-Reuse a working full MacTeX installation if one exists. The export applies to
-the current Terminal session and works with Homebrew on Apple Silicon or
-Intel. Run it in each new session, or let the user choose a persistent shell
-configuration. The system `/usr/bin/perl` may be older; check the interpreter
-actually selected.
+Reuse a working full MacTeX installation if one exists. Once the repository
+is cloned, run its environment check from the checkout.
 
 ```sh
-command -v git
-command -v perl
-perl -e 'die "Expected Perl 5.44.0, got $^V\n" unless $^V eq v5.44.0; print "Perl $^V ready\n"'
-command -v pdflatex
-pdflatex --version
+perl Archive.pl --check
 ```
+
+The bootstrap finds the standard Apple Silicon and Intel Homebrew Perl
+locations and MacTeX's `/Library/TeX/texbin`. It adds them as fallbacks to the
+script's PATH and restarts under Homebrew Perl 5.44.0 when needed. This happens
+on every invocation, including ordinary builds. The check reports the actual
+interpreter and TeX paths, checks the required LaTeX packages, and validates
+the selected source collection and templates without creating build files.
+
+For a nonstandard installation, activate the selected Perl yourself and use
+`--pdflatex /absolute/path/to/pdflatex`. Check mode expects `kpsewhich` in the
+same directory as that executable.
 
 If Homebrew's Perl version has advanced, an exact-version installation can
 be made with [perlbrew](https://perlbrew.pl/Installation.html). Once perlbrew is
@@ -57,11 +60,11 @@ Keep the selected perlbrew interpreter ahead of Homebrew Perl for this session.
 ## Get the correct checkout
 
 For a fresh checkout, run the following from a directory where you want to
-keep the repository.
+keep the repository. Git creates a new `problemarium` directory there.
 
 ```sh
-git clone --branch release/1.1.x --single-branch https://github.com/calyau/problemarium.git "$HOME/problemarium"
-cd "$HOME/problemarium"
+git clone --branch release/1.1.x --single-branch https://github.com/calyau/problemarium.git
+cd problemarium
 git branch --show-current
 git rev-parse HEAD
 git status --short
@@ -89,8 +92,8 @@ sudo apt-get install git build-essential texlive-full
 
 Use an existing exact-version Perl or install 5.44.0 through perlbrew as above.
 Other distributions should use their corresponding Git, compiler, and TeX Live
-packages. Confirm the interpreter and TeX paths before using the generation
-commands in [SKILL.md](SKILL.md). On a case-sensitive filesystem, setting
+packages. Run `perl Archive.pl --check` before using the generation commands in
+[SKILL.md](SKILL.md). The automatic Homebrew/MacTeX bootstrap is macOS-specific. On a case-sensitive filesystem, setting
 `export texmf_casefold_search=0` exercises exact-case TeX lookup.
 
 ## Dependency check
@@ -100,16 +103,10 @@ The builder loads core Perl modules, including `JSON::PP`, `Digest::SHA`,
 for a complete Perl 5.44.0 installation. PDF generation requires neither Octave
 nor MATLAB. Python and Poppler are optional verification tools.
 
-Check the book's LaTeX package availability before attempting a long build.
-
-```sh
-for package in geometry graphicx amssymb verbatim float amsmath hyperref; do
-  kpsewhich "$package.sty" || break
-done
-```
-
-If any lookup fails, install the missing TeX package through the selected TeX
-distribution. A full MacTeX or TeX Live installation is the simplest setup.
+The built-in `--check` verifies the book's LaTeX packages with `kpsewhich`.
+If a lookup fails, it names the missing package. Install that package through
+the selected TeX distribution and repeat the check. A full MacTeX or TeX Live
+installation supplies the required packages.
 
 The existing Perl regression suite is optional for ordinary regeneration.
 For a tooling change, run it from the repository root with `prove` from the

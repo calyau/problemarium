@@ -12,12 +12,13 @@ This keeps all three TeX passes and the final reference checks in the workflow.
 | Symptom | Action |
 | --- | --- |
 | `brew: command not found` | Follow Homebrew's post-install shell setup, then start a new Terminal session. |
-| Perl reports an older version | Use the Homebrew PATH export in [setup.md](setup.md), or activate Perl 5.44.0 with perlbrew. Check `command -v perl`. |
+| Check reports an older Perl | The bootstrap could not find standard Homebrew Perl 5.44.0. Install it, or activate Perl 5.44.0 with perlbrew as in [setup.md](setup.md), then rerun `perl Archive.pl --check`. |
 | Git reports the remote branch is missing | Ask Duncan for the published `release/1.1.x` branch or the maintained checkout. |
 | Clone destination already exists | Inspect the existing checkout. Select a fresh clone path if another copy is needed. |
-| `cannot find pdflatex` | Add `/Library/TeX/texbin` to PATH on macOS or pass `--pdflatex /absolute/path/to/pdflatex`. |
+| `cannot find pdflatex` | Install MacTeX on macOS or TeX Live on Linux. For a nonstandard installation, pass `--pdflatex /absolute/path/to/pdflatex`. |
+| Check reports missing `kpsewhich` or a LaTeX package | Use a complete TeX installation. Check expects `kpsewhich` beside the selected `pdflatex`. Install any named missing package, then repeat `--check`. |
 | `output already exists` | Select a new output directory. Even an empty directory is already an output. |
-| `output must be outside selected source tree` | Put the build under a sibling directory or `$HOME/problemarium-builds/`. Source symlink aliases are resolved for this check. |
+| `output inside the source checkout must be below .../builds/` | From the checkout root, use `builds/<new-build>/`. External directories also work. Symlink and `..` components are resolved before the destination is checked. |
 | `source symlink is not supported` | Inspect the reported path and obtain the intended real source file or directory from the maintainer. |
 | Missing input, figure, malformed ID, or case ambiguity | Check the selected source and exact filenames. A source correction needs the maintainer's content scope. |
 | `pdflatex pass N ...` | Open the retained pass log named in the diagnostic. Find the first TeX error and its context. |

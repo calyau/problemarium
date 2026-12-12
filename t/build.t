@@ -298,7 +298,7 @@ for my $kind (qw(main staged)) {
   my $named_templates=File::Spec->catdir($matrix_root,'books',$kind);
   make_path(File::Spec->catdir($matrix_root,'books'));
   rename(File::Spec->catdir($matrix_root,$archive),$named_templates) or die $!;
-  my $matrix_output=File::Spec->catdir($tmp,"reader matrix $kind output");
+  my $matrix_output=File::Spec->catdir($matrix_root,'builds',"reader matrix $kind output");
   is(invoke($wrapper,'--source-root',$matrix_root,'--output',$matrix_output),0,"real $kind builder and TeX render all extension-case variants");
   my $pdf=$kind eq 'main' ? File::Spec->catfile($matrix_output,'archive','Archive.pdf') : File::Spec->catfile($matrix_output,'archivenew','ArchiveNew.pdf');
   ok(-s $pdf,"real $kind extension matrix PDF exists");
@@ -316,5 +316,45 @@ for my $kind (qw(main staged)) {
     is($row->{figures}{SomeFigure},'somefigure.'.$pdf_case[$index],"$kind full figure filename is inventoried for $row->{problem}");
   }
 }
+
+my $builds_dir = File::Spec->catdir($root, 'builds');
+make_path($builds_dir);
+my $corpus_before_local_build = tree_digest(File::Spec->catdir($root, 'Problems'));
+my $local_output = File::Spec->catdir($builds_dir, 'local build');
+my $build_start = getcwd();
+chdir $root or die $!;
+is(invoke('Archive.pl', '--source-root', $root, '--output',
+    File::Spec->catdir('builds', 'local build'), '--generate-only'),
+  0, 'relative output under checkout builds directory succeeds');
+chdir $build_start or die $!;
+ok(-f File::Spec->catfile($local_output, 'inventory.json'),
+  'local build publishes its inventory under builds');
+is(tree_digest(File::Spec->catdir($root, 'Problems')), $corpus_before_local_build,
+  'local build preserves all teaching source paths and bytes');
+is(invoke('Archive.pl', '--source-root', $root, '--output', $local_output, '--generate-only'),
+  1, 'existing local build is refused');
+
+my $prefix_output = File::Spec->catdir($root, 'builds-other', 'new output');
+is(invoke('Archive.pl', '--source-root', $root, '--output', $prefix_output, '--generate-only'),
+  1, 'a similarly named directory inside the source tree is rejected');
+ok(!-e File::Spec->catdir($root, 'builds-other'),
+  'rejected output creates no similarly named source directory');
+
+my $escape_output = File::Spec->catdir($builds_dir, '..', 'Problems', '01-Topic', '004-Escape');
+is(invoke('Archive.pl', '--source-root', $root, '--output', $escape_output, '--generate-only'),
+  1, 'dot-dot escape from builds into teaching sources is rejected');
+ok(!-e File::Spec->catdir($root, 'Problems', '01-Topic', '004-Escape'),
+  'dot-dot rejection creates no teaching path');
+
+my $detached_builds = File::Spec->catdir($tmp, 'detached builds');
+rename($builds_dir, $detached_builds) or die $!;
+symlink(File::Spec->catdir($root, 'Problems'), $builds_dir) or die $!;
+my $linked_output = File::Spec->catdir($builds_dir, '01-Topic', '004-Linked-Escape');
+is(invoke('Archive.pl', '--source-root', $root, '--output', $linked_output, '--generate-only'),
+  1, 'builds symlink into teaching sources is rejected');
+ok(!-e File::Spec->catdir($root, 'Problems', '01-Topic', '004-Linked-Escape'),
+  'builds symlink rejection creates no teaching path');
+unlink($builds_dir) or die $!;
+rename($detached_builds, $builds_dir) or die $!;
 
 done_testing();

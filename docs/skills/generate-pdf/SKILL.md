@@ -36,9 +36,15 @@ Run from the intended checkout and retain the results for the final report.
 git branch --show-current
 git rev-parse HEAD
 git status --short
-perl -e 'print "$^V\n"'
-pdflatex --version
+perl Archive.pl --check
 ```
+
+The check reports the Perl and TeX actually used by the builder. On macOS,
+the scripts add the standard Homebrew Perl and MacTeX directories as PATH
+fallbacks for their own process and restart under Homebrew Perl 5.44.0 when
+the initial interpreter is older. This also happens during ordinary builds.
+The invoking shell's PATH stays as it was. For the staged book, use
+`perl ArchiveNew.pl --check`.
 
 Use the maintained `release/1.1.x` checkout with Perl 5.44.0. If working from an
 explicitly supplied snapshot or different branch, record its identity and check
@@ -47,7 +53,9 @@ that it contains these maintained entrypoints before proceeding. The published
 handoff problem; see [setup.md](setup.md).
 
 Retain existing source edits and report that they are part of the build.
-An output directory must be new and outside the selected source checkout.
+An output directory must be new. Use the selected checkout's top-level
+`builds/` directory for local outputs; external output directories also work.
+Other destinations inside the selected source checkout are rejected.
 Run one build at a time per destination. The Perl builder still has a known
 publication race if another process creates that destination during a build.
 
@@ -59,12 +67,15 @@ generation is the maintained interface.
 ## Generate
 
 After setup, run these commands from the checkout. `set -e` in the subshell
-stops this sequence if a prerequisite or the builder fails.
+stops this sequence if a prerequisite or the builder fails. The relative
+output paths create timestamped directories inside the checkout's ignored
+`builds/` directory. For subsequent runs,
+return to the same checkout directory first.
 
 ```sh
 (
   set -e
-  problemarium_output="$HOME/problemarium-builds/main-$(date +%Y%m%d-%H%M%S)"
+  problemarium_output="builds/$(date +%Y%m%d-%H%M%S)"
   test ! -e "$problemarium_output" && test ! -L "$problemarium_output"
   perl Archive.pl --output "$problemarium_output"
   test -s "$problemarium_output/archive/Archive.pdf"
@@ -77,7 +88,7 @@ For the staged book, use the corresponding sequence.
 ```sh
 (
   set -e
-  problemarium_output="$HOME/problemarium-builds/staged-$(date +%Y%m%d-%H%M%S)"
+  problemarium_output="builds/staged/$(date +%Y%m%d-%H%M%S)"
   test ! -e "$problemarium_output" && test ! -L "$problemarium_output"
   perl ArchiveNew.pl --output "$problemarium_output"
   test -s "$problemarium_output/archivenew/ArchiveNew.pdf"
@@ -98,7 +109,8 @@ above is scoped to its subshell. To use the examples below, set
 
 | Option | Use |
 | --- | --- |
-| `--output NEW_DIR` | Required fresh workspace outside the source checkout. |
+| `--check` | Check the selected environment and sources without writing output. Accepts `--source-root` and `--pdflatex`; rejects `--output` and `--generate-only`. |
+| `--output NEW_DIR` | Required fresh workspace. Inside the selected checkout, use a path below `builds/`. External directories also work. |
 | `--source-root ROOT` | Read a different source checkout. Record that checkout's Git identity and edits as well. |
 | `--pdflatex EXECUTABLE` | Select TeX explicitly, including an absolute path containing spaces. |
 | `--generate-only` | Produce driver, inventory, and downloads without rendering a PDF. Label this result as generation only. |
@@ -151,7 +163,7 @@ count and `pdftotext -layout` for content checks. Open or render the PDF when
 visual inspection is available, and state any visual check you could not do.
 
 Compare Git status with the initial status. Report the source commit/edits,
-Perl and TeX versions, command and exit status, PDF path, inventory totals,
+Perl and TeX versions reported by `--check`, command and exit status, PDF path, inventory totals,
 warnings, and the verification actually performed. PDF hashes can differ with
 TeX versions, timestamps, and platforms. Complete mathematical review and
 MATLAB execution are separate assessments.

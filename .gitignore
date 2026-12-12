@@ -10,3 +10,6 @@ __pycache__/
 
 # Rust build output
 /target/
+
+# Local generated books
+/builds/

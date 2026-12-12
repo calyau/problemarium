@@ -18,6 +18,12 @@ remainder of this document describes the maintained Perl release workflow.
 Use Perl 5.44.0 and `pdflatex` from a TeX Live installation. The maintained
 headers decode the preserved teaching-source bytes as Windows-1252 (`cp1252`);
 no source recoding is performed.
+
+On macOS, the root scripts add the standard Homebrew Perl directories and
+`/Library/TeX/texbin` as fallbacks to their own process PATH. An older running
+Perl is automatically restarted under the installed Homebrew `perl5.44.0`.
+Existing PATH entries retain priority for TeX, and `--pdflatex` still selects
+an explicit executable. This bootstrap applies to both checks and builds.
 The focused rendered-reference test uses Poppler's `pdftotext` as a verification
 tool; it is not a production builder dependency.
 
@@ -40,15 +46,36 @@ old TeX auxiliary/log files are under `old/archive/`. See the
 
 ## Commands
 
-Run from any working directory; paths with spaces are supported:
+To check the main or staged build environment and source inputs without
+creating output, run the corresponding command.
 
 ```sh
-perl /path/to/problemarium/Archive.pl --output /path/to/new-main-build
-perl /path/to/problemarium/ArchiveNew.pl --output /path/to/new-staged-build
+perl Archive.pl --check
+perl ArchiveNew.pl --check
 ```
 
-Both commands require a previously nonexistent output path outside the selected
-source checkout; the builder refuses to write anywhere inside that source tree.
+A check requires Perl 5.44.0, runs `pdflatex --version`, uses the adjacent
+`kpsewhich` to find the required LaTeX packages, and validates the selected
+collection and templates. It exits zero on success and nonzero with a
+diagnostic on failure. Use `--source-root` and `--pdflatex` to check explicit
+selections. Check mode cannot be combined with `--output` or
+`--generate-only`. Actual PDF rendering remains the full build's validation.
+
+From the checkout root, generate either book with the following commands.
+Each command creates a timestamped directory under the ignored `builds/` folder.
+
+```sh
+perl Archive.pl --output "builds/$(date +%Y%m%d-%H%M%S)"
+perl ArchiveNew.pl --output "builds/staged/$(date +%Y%m%d-%H%M%S)"
+```
+
+Both commands require a previously nonexistent output path. Outputs inside the
+selected source checkout must be below its top-level `builds/` directory,
+which Git ignores. Paths outside the checkout remain supported. Relative output
+paths resolve from the calling directory. To run from another directory, use
+an absolute path to the script and choose the output path accordingly. Paths
+with spaces are supported. The builder resolves symlink and `..` components
+before checking the destination.
 Optional flags are
 `--source-root ROOT` (defaults to the wrapper's repository),
 `--pdflatex EXECUTABLE` (defaults to `pdflatex` on `PATH`), and

@@ -38,56 +38,76 @@ workflow; the Rust candidate has separate [setup and CLI instructions](docs/CLI.
 
 The maintained Perl script reads the problem collection, assembles the Problems
 and Solutions chapters, copies the downloadable scripts, and runs LaTeX three
-times to produce the book. Build results go in a separate directory.
+times to produce the book. Build results go under `builds/` in your clone.
 
 1. Install [Homebrew](https://brew.sh/) if needed, following its displayed
    **Next steps** to enable `brew` in Terminal. Then install Git, Perl, and the
    full TeX distribution. Skip the MacTeX install if you already have a full
-   working MacTeX installation.
+   working MacTeX installation. In Terminal, go to the folder where you want
+   to keep the project before running these commands. Git creates a new
+   `problemarium` directory there.
 
    ```sh
    brew install git perl
    brew install --cask mactex-no-gui
+   git clone --branch release/1.1.x --single-branch https://github.com/calyau/problemarium.git
+   cd problemarium
    ```
 
    Perl **5.44.0** is the tested version and the Homebrew version checked on
    2026-12-08. [Setup details](docs/skills/generate-pdf/setup.md) cover version
    checks and an exact-version alternative.
 
-2. In Terminal, enable the tools for this session and get the Perl branch.
-
-   ```sh
-   export PATH="$(brew --prefix perl)/bin:/Library/TeX/texbin:$PATH"
-   perl -e 'die "Expected Perl 5.44.0, got $^V\n" unless $^V eq v5.44.0; print "Perl $^V ready\n"'
-   pdflatex --version
-   git clone --branch release/1.1.x --single-branch https://github.com/calyau/problemarium.git "$HOME/problemarium"
-   cd "$HOME/problemarium"
-   ```
-
    Run each command after the preceding one succeeds. If you already have
    this checkout, use it instead of cloning again.
+
+2. Check that everything is ready.
+
+   ```sh
+   perl Archive.pl --check
+   ```
+
+   The script finds Homebrew Perl and MacTeX automatically. It checks Perl,
+   LaTeX, the required packages, and the main collection, then reports whether
+   it is ready to build. A successful check looks like this.
+
+   ```text
+   Perl v5.44.0 (/opt/homebrew/Cellar/perl/5.44.0/bin/perl5.44.0)
+   TeX /Library/TeX/texbin/pdflatex
+   pdfTeX 3.14159265-2.6-1.40.21 (TeX Live 2020)
+   LaTeX packages available
+   Source /path/to/your/problemarium
+   213 problems in Problems
+   Ready to generate the PDF.
+   ```
+
+   Your tool paths, TeX version, and source path may differ. Review the output
+   and continue to step 3 only when it ends with **“Ready to generate the PDF.”**
+   If the check reports an error,
+   stop and resolve it before continuing. The
+   [troubleshooting guide](docs/skills/generate-pdf/troubleshooting.md) explains
+   common failures.
 
 3. Generate the main book and open it.
 
    ```sh
-   PROB_OUTPUT="$HOME/problemarium-builds/main-$(date +%Y%m%d-%H%M%S)"
+   PROB_OUTPUT="builds/$(date +%Y%m%d-%H%M%S)"
    perl Archive.pl --output "$PROB_OUTPUT" && \
      open "$PROB_OUTPUT/archive/Archive.pdf"
    ```
 
-   Each run needs a new output path outside the checkout. Keep `Archive.pdf`
-   with its adjacent `Auxfiles/` directory when sharing the book and downloads.
+   This creates a timestamped output directory under `builds/` in your clone.
+   Each run needs a new output path. Git ignores `builds/`.
+   Keep `Archive.pdf` with its adjacent `Auxfiles/` directory when sharing the
+   book and downloads.
 
 ### Subsequent builds
 
-To rebuild later, open Terminal, repeat the `export PATH=...` command from
-step 2, `cd "$HOME/problemarium"`, and repeat step 3:
+To rebuild later, open Terminal, return to the same clone directory you
+created above, and run:
 
 ``` sh
-export PATH="$(brew --prefix perl)/bin:/Library/TeX/texbin:$PATH"
-cd "$HOME/problemarium"
-
-PROB_OUTPUT="$HOME/problemarium-builds/main-$(date +%Y%m%d-%H%M%S)"
+PROB_OUTPUT="builds/$(date +%Y%m%d-%H%M%S)"
 perl Archive.pl --output "$PROB_OUTPUT" && \
   open "$PROB_OUTPUT/archive/Archive.pdf"
 ```
