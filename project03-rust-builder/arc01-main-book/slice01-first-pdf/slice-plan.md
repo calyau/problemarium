@@ -623,11 +623,12 @@ remain distinct.
 
 ## Assignment history
 
-Current assignment: `cc-prompt.md`, initial implementation, issued 2026-12-12.
+Current assignment: `cc-prompt-iteration01.md`, refinement 01, issued 2026-12-12.
 
 | Prompt | Date | Predecessor | Reason | Disposition |
 | --- | --- | --- | --- | --- |
-| cc-prompt.md | 2026-12-12 | none | Authorized first Rust PDF implementation after CDC baseline/contract review | active |
+| cc-prompt.md | 2026-12-12 | none | Authorized first Rust PDF implementation after CDC baseline/contract review | superseded during initial implementation; obligations retained |
+| cc-prompt-iteration01.md | 2026-12-12 | cc-prompt.md | Restore original CLI envelope, ExitCode, output error and formatter contracts identified in initial source review | active |
 
 CDC readiness: source Builder.pm, full teaching macros/wrappers, current docs,
 selected specimen text and census, existing tests and dependency APIs inspected.

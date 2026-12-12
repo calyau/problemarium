@@ -1,11 +1,15 @@
 # First Rust PDF acceptance ledger
 
-status: draft-for-review
+status: active
 
 Read [slice-plan.md](slice-plan.md) for scope and exact setup/oracles.
 All rows are open. Planned commands and crate source inspection are not
 implementation or runtime evidence. The assigned reviewer independently
 reproduces substantive results before closure.
+
+Execution is active under the project plan's 2026-12-12 Arc 1 authority.
+All acceptance rows remain open; historical draft notes below describe prior
+planning state, not a new execution hold.
 
 | ID | Criterion | Verify | Significance | Origin | Status | Evidence | Test owner |
 | --- | --- | --- | --- | --- | --- | --- | --- |

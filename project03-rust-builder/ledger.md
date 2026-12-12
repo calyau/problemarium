@@ -1,6 +1,6 @@
 # Project 3 acceptance ledger
 
-status: draft
+status: active
 created: 2026-11-30
 revised: 2026-12-12
 project: project03-rust-builder
@@ -14,6 +14,10 @@ Rows retain their IDs when amended. Each completion needs concrete revision-pinn
 evidence and independent reproduction. Deferrals need Duncan's explicit
 decision, an owner, a reason, and re-entry conditions. Arc and project closure
 require composition checks in addition to child acceptance.
+
+Execution is active under the project plan's 2026-12-12 Arc 1 authority.
+All acceptance rows remain open; historical draft notes below describe prior
+planning state, not a new execution hold.
 
 | ID | Criterion | Verify | Significance | Origin | Status | Evidence | Owner |
 | --- | --- | --- | --- | --- | --- | --- | --- |

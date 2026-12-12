@@ -1,11 +1,15 @@
 # Arc 1 acceptance ledger
 
-status: draft-for-review
+status: active
 
 All rows are open. See [arc plan](arc-plan.md) and the
 [project ledger](../ledger.md). Future evidence must name its source revision,
 runtime and scope, and distinguish implementation attestation from independent
 reproduction.
+
+Execution is active under the project plan's 2026-12-12 Arc 1 authority.
+All acceptance rows remain open; historical draft notes below describe prior
+planning state, not a new execution hold.
 
 | ID | Criterion | Verify | Significance | Origin | Status | Evidence | Owner |
 | --- | --- | --- | --- | --- | --- | --- | --- |
