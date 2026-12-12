@@ -259,7 +259,7 @@ fn executable_version(
         })
 }
 
-fn resolve_executable(name: &str) -> Result<PathBuf, ProblemariumError> {
+pub(crate) fn resolve_executable(name: &str) -> Result<PathBuf, ProblemariumError> {
     let requested = Path::new(name);
     if requested.components().count() > 1 || requested.is_absolute() {
         let path = if requested.is_absolute() {
@@ -286,6 +286,13 @@ fn resolve_executable(name: &str) -> Result<PathBuf, ProblemariumError> {
             return validate_executable(candidate);
         }
     }
+    #[cfg(target_os = "macos")]
+    {
+        let candidate = Path::new("/Library/TeX/texbin").join(name);
+        if candidate.is_file() {
+            return validate_executable(candidate);
+        }
+    }
     Err(ProblemariumError::new(
         ErrorCode::Render,
         Stage::Rendering,
@@ -294,7 +301,177 @@ fn resolve_executable(name: &str) -> Result<PathBuf, ProblemariumError> {
     ))
 }
 
-fn validate_executable(path: PathBuf) -> Result<PathBuf, ProblemariumError> {
+pub(crate) fn readiness_query(
+    executable: &Path,
+    arguments: &[&str],
+    working_directory: &Directory,
+    label: &str,
+    cancel: &Cancellation,
+) -> Result<String, ProblemariumError> {
+    if let Some(signal) = cancel.signal() {
+        return Err(cancelled(signal));
+    }
+    let mut command = Command::new(executable);
+    command
+        .args(arguments)
+        .stdin(Stdio::null())
+        .stdout(Stdio::piped())
+        .stderr(Stdio::piped());
+    bind_child_cwd(&mut command, working_directory.file()).map_err(|error| {
+        io_error(
+            ErrorCode::Io,
+            Stage::Rendering,
+            "cannot prepare readiness-query working directory",
+            working_directory.display_path(),
+            error,
+        )
+    })?;
+    #[cfg(unix)]
+    command.process_group(0);
+    let mut child = command.spawn().map_err(|error| {
+        ProblemariumError::new(
+            ErrorCode::Render,
+            Stage::Rendering,
+            format!("cannot start {label}: {error}"),
+            Some(executable.to_path_buf()),
+        )
+        .caused_by(error)
+    })?;
+    let mut stdout = child.stdout.take().expect("piped stdout");
+    let mut stderr = child.stderr.take().expect("piped stderr");
+    let stdout_reader = thread::Builder::new()
+        .name("problemarium-check-stdout".to_owned())
+        .spawn(move || {
+            let mut bytes = Vec::new();
+            stdout.read_to_end(&mut bytes).map(|_| bytes)
+        })
+        .map_err(|error| {
+            let _ = terminate_group(&mut child);
+            query_io_error(label, executable, "start stdout reader", error)
+        })?;
+    let stderr_reader = match thread::Builder::new()
+        .name("problemarium-check-stderr".to_owned())
+        .spawn(move || {
+            let mut bytes = Vec::new();
+            stderr.read_to_end(&mut bytes).map(|_| bytes)
+        }) {
+        Ok(reader) => reader,
+        Err(error) => {
+            let _ = terminate_group(&mut child);
+            let _ = stdout_reader.join();
+            return Err(query_io_error(
+                label,
+                executable,
+                "start stderr reader",
+                error,
+            ));
+        }
+    };
+    let status = loop {
+        if let Some(signal) = cancel.signal() {
+            let stopped = terminate_group(&mut child);
+            let _ = stdout_reader.join();
+            let _ = stderr_reader.join();
+            if !stopped {
+                return Err(ProblemariumError::new(
+                    ErrorCode::Render,
+                    Stage::Rendering,
+                    format!("could not stop {label} process group after cancellation"),
+                    Some(executable.to_path_buf()),
+                ));
+            }
+            return Err(cancelled(signal));
+        }
+        match child.try_wait() {
+            Ok(Some(status)) => break status,
+            Ok(None) => thread::sleep(Duration::from_millis(25)),
+            Err(error) => {
+                let stopped = terminate_group(&mut child);
+                let _ = stdout_reader.join();
+                let _ = stderr_reader.join();
+                let mut failure = ProblemariumError::new(
+                    ErrorCode::Render,
+                    Stage::Rendering,
+                    format!("cannot inspect {label} process: {error}"),
+                    Some(executable.to_path_buf()),
+                )
+                .caused_by(error);
+                if !stopped {
+                    failure.message.push_str("; process-group cleanup failed");
+                }
+                return Err(failure);
+            }
+        }
+    };
+    let stopped = terminate_group(&mut child);
+    let stdout = stdout_reader
+        .join()
+        .map_err(|_| query_error(label, executable, "stdout reader panicked"))?
+        .map_err(|error| query_io_error(label, executable, "read stdout", error))?;
+    let stderr = stderr_reader
+        .join()
+        .map_err(|_| query_error(label, executable, "stderr reader panicked"))?
+        .map_err(|error| query_io_error(label, executable, "read stderr", error))?;
+    let stdout = String::from_utf8(stdout).map_err(|error| {
+        ProblemariumError::new(
+            ErrorCode::Encoding,
+            Stage::Rendering,
+            format!("{label} returned non-UTF-8 stdout: {error}"),
+            Some(executable.to_path_buf()),
+        )
+        .caused_by(error)
+    })?;
+    let stderr = String::from_utf8_lossy(&stderr);
+    if !stopped {
+        return Err(query_error(
+            label,
+            executable,
+            "process group remained active after query exit",
+        ));
+    }
+    if !status.success() {
+        return Err(ProblemariumError::new(
+            ErrorCode::Render,
+            Stage::Rendering,
+            format!("{label} failed with {status}: {}", stderr.trim()),
+            Some(executable.to_path_buf()),
+        ));
+    }
+    if stdout.trim().is_empty() {
+        return Err(query_error(
+            label,
+            executable,
+            "successful query returned empty stdout",
+        ));
+    }
+    Ok(stdout.trim().to_owned())
+}
+
+fn query_error(label: &str, executable: &Path, detail: &str) -> ProblemariumError {
+    ProblemariumError::new(
+        ErrorCode::Render,
+        Stage::Rendering,
+        format!("{label}: {detail}"),
+        Some(executable.to_path_buf()),
+    )
+}
+
+fn query_io_error(
+    label: &str,
+    executable: &Path,
+    detail: &str,
+    error: std::io::Error,
+) -> ProblemariumError {
+    ProblemariumError::new(
+        ErrorCode::Io,
+        Stage::Rendering,
+        format!("{label}: cannot {detail}: {error}"),
+        Some(executable.to_path_buf()),
+    )
+    .caused_by(error)
+}
+
+pub(crate) fn validate_executable(path: PathBuf) -> Result<PathBuf, ProblemariumError> {
     let metadata = fs::metadata(&path).map_err(|e| {
         ProblemariumError::new(
             ErrorCode::Render,

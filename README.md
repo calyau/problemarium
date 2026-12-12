@@ -30,8 +30,9 @@ For more details on the project and its history, see [Project history](docs/PROJ
 ## Rust builder candidate
 
 The `release/2.0.x` branch also contains a Rust command-line builder for the
-main book. It is being checked against the frozen 408492d Perl generator and
-real TeX output. The Perl command below remains the maintained release
+main book. Its first slice preserves the frozen 408492d Perl behavior; the
+current candidate is also checked against a fresh archive of `main` at fc63ef9
+and real TeX output. The Perl command below remains the maintained release
 workflow; the Rust candidate has separate [setup and CLI instructions](docs/CLI.md).
 
 ## Quick start for macOS

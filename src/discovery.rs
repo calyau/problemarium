@@ -965,6 +965,5 @@ pub(crate) fn attachment_records(
             });
         }
     }
-    records.sort_by(|a, b| a.destination.as_bytes().cmp(b.destination.as_bytes()));
     Ok(records)
 }

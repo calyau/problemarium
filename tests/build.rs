@@ -12,8 +12,9 @@ use serde_json::Value;
 use sha2::{Digest, Sha256};
 use std::collections::BTreeMap;
 use std::fs;
+use std::io::Write;
 use std::path::Path;
-use std::process::Command;
+use std::process::{Command, Stdio};
 
 fn pinned_bytes(path: &str) -> Vec<u8> {
     let root = Path::new(env!("CARGO_MANIFEST_DIR"));
@@ -146,18 +147,54 @@ fn page_count(path: &Path) -> String {
         .to_owned()
 }
 
+fn archive_commit_reference(root: &Path, destination: &Path, commit: &str) {
+    let archive = Command::new("git")
+        .current_dir(root)
+        .args(["archive", "--format=tar", commit])
+        .output()
+        .expect("git archive is available for the committed source reference");
+    assert!(
+        archive.status.success(),
+        "git archive: {}",
+        String::from_utf8_lossy(&archive.stderr)
+    );
+    let mut tar = Command::new("tar")
+        .args(["-x", "-C"])
+        .arg(destination)
+        .stdin(Stdio::piped())
+        .spawn()
+        .expect("tar is available to extract the current-main reference");
+    tar.stdin
+        .take()
+        .expect("tar stdin")
+        .write_all(&archive.stdout)
+        .expect("write committed source archive");
+    assert!(tar.wait().expect("wait for archive extraction").success());
+}
+
+fn archive_main_reference(root: &Path, destination: &Path) {
+    archive_commit_reference(
+        root,
+        destination,
+        "fc63ef9fc03a65a6cf740666341f5c5db5be926f",
+    );
+}
+
 #[test]
 fn real_perl_and_rust_builds_match_the_408_two_specimen_pdf() {
     let source_checkout = Path::new(env!("CARGO_MANIFEST_DIR"));
+    let (_fixture_guard, fixture_root) = fixture();
+    let work = tempfile::tempdir().unwrap();
+    let perl_source = work.path().join("perl-408");
+    fs::create_dir(&perl_source).unwrap();
+    archive_commit_reference(source_checkout, &perl_source, PIN);
     for file in ["Archive.pl", "lib/Problemarium/Builder.pm"] {
         assert_eq!(
-            fs::read(source_checkout.join(file)).unwrap(),
+            fs::read(perl_source.join(file)).unwrap(),
             pinned_bytes(file),
             "Perl oracle must remain the 408492d witness"
         );
     }
-    let (_fixture_guard, fixture_root) = fixture();
-    let work = tempfile::tempdir().unwrap();
     let perl_output = work.path().join("perl");
     let rust_output = work.path().join("rust");
     let pdflatex = std::env::var("PROBLEMARIUM_TEST_PDFLATEX").unwrap_or_else(|_| {
@@ -172,7 +209,7 @@ fn real_perl_and_rust_builds_match_the_408_two_specimen_pdf() {
         String::from_utf8(output.stdout).unwrap().trim().to_owned()
     });
     let mut perl = Command::new("perl");
-    perl.current_dir(source_checkout)
+    perl.current_dir(&perl_source)
         .args(["Archive.pl", "--source-root"])
         .arg(&fixture_root)
         .arg("--output")
@@ -282,6 +319,193 @@ fn real_perl_and_rust_builds_match_the_408_two_specimen_pdf() {
         attachments[0]["sha256"],
         "ae7487c83371ec26adf6616cb334c0cd1721d4fcb56885664ec43974ae010ada"
     );
+}
+
+#[test]
+fn fresh_current_main_and_rust_builds_match_full_semantics_and_real_pdf() {
+    const CURRENT_MAIN: &str = "fc63ef9fc03a65a6cf740666341f5c5db5be926f";
+    let source_checkout = Path::new(env!("CARGO_MANIFEST_DIR"));
+    let work = tempfile::tempdir().unwrap();
+    let reference = work.path().join("fc63-main");
+    fs::create_dir(&reference).unwrap();
+    let witness = Command::new("git")
+        .current_dir(source_checkout)
+        .args(["rev-parse", CURRENT_MAIN])
+        .output()
+        .expect("git is available for the current-main witness");
+    assert!(witness.status.success());
+    assert_eq!(
+        String::from_utf8(witness.stdout).unwrap().trim(),
+        CURRENT_MAIN
+    );
+    archive_main_reference(source_checkout, &reference);
+
+    let before = source_census(&reference);
+    assert_eq!(
+        before
+            .values()
+            .filter(|value| value.starts_with("file:"))
+            .count(),
+        1927,
+        "current-main source archive file census"
+    );
+    let perl_output = work.path().join("perl-output");
+    let rust_output = work.path().join("rust-output");
+    let pdflatex = std::env::var("PROBLEMARIUM_TEST_PDFLATEX").unwrap_or_else(|_| {
+        let output = Command::new("sh")
+            .args(["-c", "command -v pdflatex"])
+            .output()
+            .unwrap();
+        assert!(
+            output.status.success(),
+            "pdflatex is installed for full-main real-TeX comparison"
+        );
+        String::from_utf8(output.stdout).unwrap().trim().to_owned()
+    });
+
+    let mut perl = Command::new("perl");
+    perl.current_dir(&reference)
+        .args(["Archive.pl", "--source-root"])
+        .arg(&reference)
+        .arg("--output")
+        .arg(&perl_output)
+        .arg("--pdflatex")
+        .arg(&pdflatex);
+    command_output(&mut perl, "fresh fc63 Perl full-main build");
+
+    let mut rust = cli();
+    rust.args(["--format=json", "build", "--source-root"])
+        .arg(&reference)
+        .arg("--output")
+        .arg(&rust_output)
+        .arg("--pdflatex")
+        .arg(&pdflatex);
+    let rust_result = rust.output().unwrap();
+    assert!(
+        rust_result.status.success(),
+        "Rust current-main build: {}",
+        String::from_utf8_lossy(&rust_result.stderr)
+    );
+    let rust_envelope: Value = serde_json::from_slice(&rust_result.stdout).unwrap();
+    assert_eq!(rust_envelope["operation"], "build");
+    assert_eq!(rust_envelope["outcome"], "success");
+    assert_eq!(rust_envelope["rendered"], true);
+    assert_eq!(
+        rust_envelope["counts"],
+        serde_json::json!({"topics":20,"problems":213,"attachments":40})
+    );
+
+    let perl_pdf = perl_output.join("archive/Archive.pdf");
+    let rust_pdf = rust_output.join("archive/Archive.pdf");
+    let pages = page_count(&perl_pdf);
+    assert!(pages.parse::<usize>().is_ok_and(|count| count > 0));
+    assert_eq!(page_count(&rust_pdf), pages);
+    let mut perl_text = Command::new("pdftotext");
+    perl_text.args(["-layout"]).arg(&perl_pdf).arg("-");
+    let perl_text = command_output(&mut perl_text, "extract full-main Perl PDF text");
+    let mut rust_text = Command::new("pdftotext");
+    rust_text.args(["-layout"]).arg(&rust_pdf).arg("-");
+    assert_eq!(
+        perl_text,
+        command_output(&mut rust_text, "extract full-main Rust PDF text"),
+        "complete ordered PDF text"
+    );
+    assert_eq!(
+        fs::read(perl_output.join("archive/figure-geometry.tsv")).unwrap(),
+        fs::read(rust_output.join("archive/figure-geometry.tsv")).unwrap(),
+        "all figure geometry records"
+    );
+    assert_eq!(
+        fs::read(perl_output.join("archive/Archive.tex")).unwrap(),
+        fs::read(rust_output.join("archive/Archive.tex")).unwrap(),
+        "generated driver bytes and attachment links"
+    );
+
+    let perl_inventory: Value =
+        serde_json::from_slice(&fs::read(perl_output.join("inventory.json")).unwrap()).unwrap();
+    let rust_inventory: Value =
+        serde_json::from_slice(&fs::read(rust_output.join("inventory.json")).unwrap()).unwrap();
+    assert_eq!(perl_inventory["topics"], rust_inventory["topics"]);
+    assert_eq!(perl_inventory["problems"], rust_inventory["problems"]);
+    let perl_inputs = perl_inventory["inputs"].as_array().unwrap();
+    let rust_inputs = rust_inventory["inputs"].as_array().unwrap();
+    assert_eq!(perl_inputs.len(), 213);
+    assert_eq!(rust_inputs.len(), 213);
+    let row_keys = [
+        "topic",
+        "problem",
+        "title",
+        "primary_filename",
+        "solution_filename",
+        "solution_state",
+        "source",
+        "solution",
+        "figures",
+        "references",
+    ];
+    let mut figure_entries = 0;
+    for (index, (perl_row, rust_row)) in perl_inputs.iter().zip(rust_inputs).enumerate() {
+        for key in row_keys {
+            assert_eq!(perl_row[key], rust_row[key], "input[{index}].{key}");
+        }
+        figure_entries += perl_row["figures"].as_object().unwrap().len();
+    }
+    assert_eq!(figure_entries, 438);
+
+    let perl_attachments = perl_inventory["attachments"].as_array().unwrap();
+    let rust_attachments = rust_inventory["attachments"].as_array().unwrap();
+    assert_eq!(perl_attachments.len(), 40);
+    assert_eq!(rust_attachments.len(), 40);
+    for (index, (perl_row, rust_row)) in perl_attachments.iter().zip(rust_attachments).enumerate() {
+        for key in ["source", "destination", "filename", "role", "sha256"] {
+            assert_eq!(perl_row[key], rust_row[key], "attachment[{index}].{key}");
+        }
+        let destination = Path::new(perl_row["destination"].as_str().unwrap());
+        let perl_bytes = fs::read(perl_output.join(destination)).unwrap();
+        let rust_bytes = fs::read(rust_output.join(destination)).unwrap();
+        assert_eq!(perl_bytes, rust_bytes, "copied export {destination:?}");
+        let source = Path::new(perl_row["source"].as_str().unwrap());
+        assert_eq!(perl_bytes, fs::read(reference.join(source)).unwrap());
+    }
+    assert_eq!(
+        before,
+        source_census(&reference),
+        "reference source preservation"
+    );
+}
+
+#[test]
+fn attachment_inventory_keeps_legacy_role_order_when_names_sort_differently() {
+    let (_fixture_guard, root) = fixture();
+    let problem = root.join("Problems/01-1st-Order-Systems/001-First-Order");
+    fs::write(problem.join("eqpos.m"), b"% problem script\n").unwrap();
+    fs::write(
+        problem.join("Eqblockedspringssol.m"),
+        b"% solution script\n",
+    )
+    .unwrap();
+    let work = tempfile::tempdir().unwrap();
+    let output = work.path().join("generated");
+    let result = cli()
+        .args(["--format=json", "build", "--source-root"])
+        .arg(&root)
+        .arg("--output")
+        .arg(&output)
+        .arg("--generate-only")
+        .output()
+        .unwrap();
+    assert!(
+        result.status.success(),
+        "{}",
+        String::from_utf8_lossy(&result.stdout)
+    );
+    let inventory: Value =
+        serde_json::from_slice(&fs::read(output.join("inventory.json")).unwrap()).unwrap();
+    let attachments = inventory["attachments"].as_array().unwrap();
+    assert_eq!(attachments[0]["filename"], "eqpos.m");
+    assert_eq!(attachments[0]["role"], "problem");
+    assert_eq!(attachments[1]["filename"], "Eqblockedspringssol.m");
+    assert_eq!(attachments[1]["role"], "solution");
 }
 
 #[cfg(unix)]
@@ -477,6 +701,10 @@ fn configured_template_selection_prefers_current_and_allows_only_absence_fallbac
 #[test]
 fn current_and_legacy_template_markers_reach_the_generated_driver_and_match_perl() {
     let source_checkout = Path::new(env!("CARGO_MANIFEST_DIR"));
+    let perl_archive = tempfile::tempdir().unwrap();
+    let perl_source = perl_archive.path().join("source-408");
+    fs::create_dir(&perl_source).unwrap();
+    archive_commit_reference(source_checkout, &perl_source, PIN);
     for legacy in [false, true] {
         let (_fixture_guard, root) = fixture();
         if legacy {
@@ -520,7 +748,7 @@ fn current_and_legacy_template_markers_reach_the_generated_driver_and_match_perl
         let perl_output = work.path().join("perl");
         let rust_output = work.path().join("rust");
         let mut perl = Command::new("perl");
-        perl.current_dir(source_checkout)
+        perl.current_dir(&perl_source)
             .args(["Archive.pl", "--generate-only", "--source-root"])
             .arg(&root)
             .arg("--output")
@@ -560,6 +788,10 @@ fn current_and_legacy_template_markers_reach_the_generated_driver_and_match_perl
 #[test]
 fn cross_role_title_aliases_are_ambiguous_in_inventory_driver_and_preflight() {
     let source_checkout = Path::new(env!("CARGO_MANIFEST_DIR"));
+    let perl_archive = tempfile::tempdir().unwrap();
+    let perl_source = perl_archive.path().join("source-408");
+    fs::create_dir(&perl_source).unwrap();
+    archive_commit_reference(source_checkout, &perl_source, PIN);
     let (_fixture_guard, root) = fixture();
     let first_problem = root.join("Problems/01-1st-Order-Systems/001-First-Order/First-Order.tex");
     let original = fs::read_to_string(&first_problem).unwrap();
@@ -575,7 +807,7 @@ fn cross_role_title_aliases_are_ambiguous_in_inventory_driver_and_preflight() {
     let perl_output = work.path().join("perl");
     let rust_output = work.path().join("rust");
     let mut perl = Command::new("perl");
-    perl.current_dir(source_checkout)
+    perl.current_dir(&perl_source)
         .args(["Archive.pl", "--generate-only", "--source-root"])
         .arg(&root)
         .arg("--output")
@@ -623,7 +855,7 @@ fn cross_role_title_aliases_are_ambiguous_in_inventory_driver_and_preflight() {
     assert!(error.message.contains("ambiguous legacy \\probref"));
     let mut perl_reference = Command::new("perl");
     perl_reference
-        .current_dir(source_checkout)
+        .current_dir(&perl_source)
         .args(["Archive.pl", "--generate-only", "--source-root"])
         .arg(&root)
         .arg("--output")
@@ -1015,6 +1247,10 @@ fn undefined_cp1252_bytes_in_title_body_and_header_fail_losslessly_without_publi
 #[test]
 fn valid_cp1252_titles_and_headers_preserve_lf_crlf_and_cr_perl_bytes() {
     let source_checkout = Path::new(env!("CARGO_MANIFEST_DIR"));
+    let perl_archive = tempfile::tempdir().unwrap();
+    let perl_source = perl_archive.path().join("source-408");
+    fs::create_dir(&perl_source).unwrap();
+    archive_commit_reference(source_checkout, &perl_source, PIN);
     for line_ending in [b"\n".as_slice(), b"\r\n".as_slice(), b"\r".as_slice()] {
         let (_fixture_guard, root) = fixture();
         let primary = root.join("Problems/01-1st-Order-Systems/001-First-Order/First-Order.tex");
@@ -1045,7 +1281,7 @@ fn valid_cp1252_titles_and_headers_preserve_lf_crlf_and_cr_perl_bytes() {
         let perl_output = work.path().join("perl");
         let rust_output = work.path().join("rust");
         let mut perl = Command::new("perl");
-        perl.current_dir(source_checkout)
+        perl.current_dir(&perl_source)
             .args(["Archive.pl", "--generate-only", "--source-root"])
             .arg(&root)
             .arg("--output")

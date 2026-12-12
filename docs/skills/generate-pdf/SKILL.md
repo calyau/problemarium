@@ -9,13 +9,16 @@ description: Regenerate and verify Problemarium's main or staged PDF with the ma
 
 If the selected checkout is on `release/2.0.x`, read the
 [Rust CLI guide](../../CLI.md) before building. That branch has a Rust
-candidate for the main book, and its first slice is still being checked against
-the frozen 408492d Perl generator. Use
-`cargo run --locked -- --format json build --source-root ROOT --output NEW_DIR`;
-use `--generate-only` only when a
-PDF is not requested. Report its `rendered` field accurately. Do not describe
-this branch-local candidate as the maintained Perl release workflow or as a
-published release.
+candidate for the main book. S1 preserved the frozen 408492d Perl behavior; S2
+also checks the candidate against current `main` at fc63ef9. Run its
+read-only readiness command with `cargo run --locked -- --format json check
+--source-root ROOT`, then use
+`cargo run --locked -- --format json build --source-root ROOT --output NEW_DIR`
+for a rendered build. Use `--generate-only` only when a PDF is not requested.
+Checkout-local Rust outputs must be new children below `ROOT/builds/` and
+disjoint from selected inputs; external output is also supported. Report its
+`rendered` field accurately. Do not describe this branch-local candidate as the
+maintained Perl release workflow or as a published release.
 
 For the maintained Perl release checkout, continue with the instructions
 below.

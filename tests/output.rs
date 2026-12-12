@@ -91,6 +91,19 @@ fn base_command(root: &Path, output: &Path, executable: &Path) -> Command {
     command
 }
 
+fn readiness_executable(directory: &Path) -> PathBuf {
+    let pdflatex = directory.join("pdflatex");
+    write_executable(
+        &pdflatex,
+        "#!/bin/sh\nif [ \"$1\" = \"--version\" ]; then echo 'pdfTeX output-fixture'; exit 0; fi\nexit 9\n",
+    );
+    write_executable(
+        &directory.join("kpsewhich"),
+        "#!/bin/sh\nprintf '/fixture/%s\\n' \"$1\"\n",
+    );
+    pdflatex
+}
+
 fn wait_for_ready(directory: &Path, count: usize) -> Vec<PathBuf> {
     let deadline = Instant::now() + Duration::from_secs(15);
     loop {
@@ -881,6 +894,48 @@ fn broken_pipe_does_not_change_success_or_failure_status() {
     let mut failed = failed;
     drop(failed.stdout.take());
     assert_eq!(failed.wait().unwrap().code(), Some(1));
+
+    let tools = tempfile::tempdir().unwrap();
+    let pdflatex = readiness_executable(tools.path());
+    let mut check = Command::new(binary);
+    check
+        .args(["--format=json", "check", "--source-root"])
+        .arg(&root)
+        .arg("--pdflatex")
+        .arg(&pdflatex)
+        .stdout(Stdio::piped())
+        .stderr(Stdio::null());
+    for key in [
+        "PROBLEMARIUM_RENDER_PDFLATEX",
+        "PROBLEMARIUM_RENDER_PASSES",
+        "PROBLEMARIUM_LOGGING_LEVEL",
+        "PROBLEMARIUM_LOGGING_COLOURED",
+    ] {
+        check.env_remove(key);
+    }
+    let mut check = check.spawn().unwrap();
+    drop(check.stdout.take());
+    assert_eq!(check.wait().unwrap().code(), Some(0));
+
+    let mut check_failure = Command::new(binary);
+    check_failure
+        .args(["--format=json", "check", "--source-root"])
+        .arg(&root)
+        .arg("--config")
+        .arg(output_parent.path().join("missing-check.toml"))
+        .stdout(Stdio::piped())
+        .stderr(Stdio::null());
+    for key in [
+        "PROBLEMARIUM_RENDER_PDFLATEX",
+        "PROBLEMARIUM_RENDER_PASSES",
+        "PROBLEMARIUM_LOGGING_LEVEL",
+        "PROBLEMARIUM_LOGGING_COLOURED",
+    ] {
+        check_failure.env_remove(key);
+    }
+    let mut check_failure = check_failure.spawn().unwrap();
+    drop(check_failure.stdout.take());
+    assert_eq!(check_failure.wait().unwrap().code(), Some(1));
 }
 
 #[cfg(target_os = "linux")]
@@ -926,4 +981,24 @@ fn non_broken_pipe_stdout_errors_keep_failure_status_and_report_published_output
         .unwrap();
     assert_eq!(failed.status.code(), Some(1));
     assert!(String::from_utf8_lossy(&failed.stderr).contains("cannot write failure result"));
+
+    let tools = tempfile::tempdir().unwrap();
+    let pdflatex = readiness_executable(tools.path());
+    let check = Command::new(env!("CARGO_BIN_EXE_problemarium"))
+        .args(["--format=json", "check", "--source-root"])
+        .arg(&root)
+        .arg("--pdflatex")
+        .arg(&pdflatex)
+        .stdout(Stdio::from(
+            File::options().write(true).open("/dev/full").unwrap(),
+        ))
+        .stderr(Stdio::piped())
+        .spawn()
+        .unwrap()
+        .wait_with_output()
+        .unwrap();
+    assert_eq!(check.status.code(), Some(1));
+    let stderr = String::from_utf8_lossy(&check.stderr);
+    assert!(stderr.contains("cannot write readiness result to stdout"));
+    assert!(!stderr.contains("published output remains"));
 }

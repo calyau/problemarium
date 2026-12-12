@@ -20,7 +20,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
-          # Slice 1's Perl oracle fixture is read from the frozen 408492d commit.
+          # S1 and current-main semantic fixtures are read from committed history.
           fetch-depth: 0
       - name: Install TeX and PDF tools
         run: |

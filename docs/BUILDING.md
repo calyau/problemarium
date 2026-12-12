@@ -46,6 +46,14 @@ old TeX auxiliary/log files are under `old/archive/`. See the
 
 ## Commands
 
+On `release/2.0.x`, the Rust candidate also provides a read-only main-book
+readiness check. It validates the selected inputs and templates, queries the
+selected TeX version, and verifies the seven required packages without making
+an output workspace. See [CLI.md](CLI.md) for its JSON/text result and Rust
+build commands. Rust checkout-local output is limited to a new physical child
+below `source/builds/`, disjoint from the selected collection and template
+inputs; external output remains supported.
+
 To check the main or staged build environment and source inputs without
 creating output, run the corresponding command.
 

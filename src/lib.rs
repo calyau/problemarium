@@ -4,6 +4,7 @@
 #![deny(unsafe_op_in_unsafe_fn)]
 #![deny(clippy::undocumented_unsafe_blocks)]
 
+mod check;
 #[forbid(unsafe_code)]
 mod collection;
 #[forbid(unsafe_code)]
@@ -24,6 +25,7 @@ mod spawn;
 #[forbid(unsafe_code)]
 mod validation;
 
+pub use check::{CheckResult, check};
 pub use collection::{AttachmentRole, Inventory, ProblemId, SolutionState, ValidatedInventory};
 pub use config::{Config, ConfigOverrides, ConfigRequest};
 pub use error::{BuildCounts, ErrorCode, ProblemariumError, Stage};

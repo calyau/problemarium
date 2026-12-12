@@ -76,7 +76,7 @@ impl Cancellation {
 }
 
 #[derive(Debug, Clone, PartialEq, Eq)]
-struct CensusEntry {
+pub(crate) struct CensusEntry {
     kind: &'static str,
     mode: u32,
     size: u64,
@@ -88,7 +88,7 @@ struct CensusEntry {
     inode: u64,
 }
 
-type Census = BTreeMap<String, CensusEntry>;
+pub(crate) type Census = BTreeMap<String, CensusEntry>;
 
 pub(crate) fn build(
     request: &BuildRequest,
@@ -114,14 +114,7 @@ pub(crate) fn build(
             e,
         )
     })?;
-    if final_output.starts_with(&source_root) {
-        return Err(ProblemariumError::new(
-            ErrorCode::Argument,
-            Stage::Arguments,
-            "output must be outside the source tree",
-            Some(final_output),
-        ));
-    }
+    validate_output_location(&final_output, &source_root, &request.config)?;
     let parent = final_output
         .parent()
         .ok_or_else(|| {
@@ -943,7 +936,10 @@ fn write_build_record(
         })
 }
 
-fn census(collection: &Path, templates: &[PathBuf]) -> Result<Census, ProblemariumError> {
+pub(crate) fn census(
+    collection: &Path,
+    templates: &[PathBuf],
+) -> Result<Census, ProblemariumError> {
     let mut result = BTreeMap::new();
     collect_tree(collection, collection, &mut result)?;
     for template in templates {
@@ -1432,6 +1428,94 @@ fn canonical_target(requested: &Path) -> Result<PathBuf, ProblemariumError> {
             "output already exists (including symlink)",
             Some(result),
         ));
+    }
+    Ok(result)
+}
+
+fn validate_output_location(
+    output: &Path,
+    source_root: &Path,
+    config: &Config,
+) -> Result<(), ProblemariumError> {
+    if !output.starts_with(source_root) {
+        return Ok(());
+    }
+    let relative = output.strip_prefix(source_root).expect("prefix checked");
+    let mut components = relative.components();
+    let local_root = matches!(components.next(), Some(Component::Normal(name)) if name == "builds");
+    if !local_root
+        || components.next().is_none()
+        || components.any(|part| !matches!(part, Component::Normal(_)))
+    {
+        return Err(output_location_error(
+            "source-tree output must be a new child below source/builds",
+            output,
+        ));
+    }
+    let collection =
+        resolve_physical_path(&source_root.join(&config.collection().root)).map_err(|error| {
+            io_error(
+                ErrorCode::Io,
+                Stage::Arguments,
+                "cannot resolve selected collection for local output safety check",
+                source_root,
+                error,
+            )
+        })?;
+    let template_root = resolve_physical_path(config.template_root()).map_err(|error| {
+        io_error(
+            ErrorCode::Io,
+            Stage::Arguments,
+            "cannot resolve selected template for local output safety check",
+            config.template_root(),
+            error,
+        )
+    })?;
+    for (label, selected) in [
+        ("selected collection", collection),
+        ("selected template", template_root),
+    ] {
+        if paths_overlap(output, &selected) {
+            return Err(output_location_error(
+                &format!("local output overlaps the {label} input tree"),
+                output,
+            ));
+        }
+    }
+    Ok(())
+}
+
+fn output_location_error(message: &str, output: &Path) -> ProblemariumError {
+    ProblemariumError::new(
+        ErrorCode::Argument,
+        Stage::Arguments,
+        message,
+        Some(output.to_path_buf()),
+    )
+}
+
+fn paths_overlap(left: &Path, right: &Path) -> bool {
+    left.starts_with(right) || right.starts_with(left)
+}
+
+fn resolve_physical_path(path: &Path) -> std::io::Result<PathBuf> {
+    let mut result = PathBuf::new();
+    for component in path.components() {
+        match component {
+            Component::RootDir | Component::Prefix(_) => result.push(component.as_os_str()),
+            Component::CurDir => continue,
+            Component::ParentDir => {
+                result.pop();
+            }
+            Component::Normal(name) => {
+                let candidate = result.join(name);
+                result = match fs::symlink_metadata(&candidate) {
+                    Ok(_) => fs::canonicalize(&candidate)?,
+                    Err(error) if error.kind() == std::io::ErrorKind::NotFound => candidate,
+                    Err(error) => return Err(error),
+                };
+            }
+        }
     }
     Ok(result)
 }
