@@ -1,0 +1,141 @@
+# Slice3 — Portable main consumer and reader acceptance
+
+status: active
+plan-version: 1.0
+source: 2e5ec8302601301f284b063b1b8bdd6da52399bb
+reference: fc63ef9fc03a65a6cf740666341f5c5db5be926f
+source-worktree: /Users/oubiwann/lab/calyau/problemarium/.worktrees/release-2.0.x
+assignment: cc-prompt.md
+
+## Capability and authority
+
+Deliver complete main consumer books generated natively on Mac and strict-case
+Linux, relocate each PDF with its40downloads, and actually click/download every
+local action in the documented supported viewer. Include full real-TeX
+interruption/source/old-output preservation at consumer scale. S1/S2 are accepted;
+S2 source2e5ec83 is the unchanged integration pin. This is an evidence/artifact
+slice; no product code change is planned or authorized opportunistically.
+
+Same CDC6.1Sol High / CC6Luna High, Arc1 Autonomous authority. No new per-slice
+Operator gate. CDC independently accepts S3 after its own reproduction. CDC then
+assembles Arc1 closure; the existing fresh-independent-context OR Operator
+composition gate is fulfilled through Duncan review, not by CDC self-signoff.
+No extra agent is authorized. Do not open Arc2/M2, publish/push/tag/PR, change
+protected refs or silently repin teaching source. Exactly-one approved unsafe
+adapter and all accepted runtime contracts remain.
+
+## Reused source and substrate
+
+S2 independent Mac58/Linux60 plus all fmt/check/Clippy/rustdoc/release, original
+retarget/failure/race/source/cancel cases are accepted at the exact same runtime
+source. Retain these results with scope; no reason to rerun an unchanged whole
+regression matrix merely to package a consumer. New point-of-use checks below
+remain required. S2 already proves full same-engine semantic/geometry/export/
+all683-page raster equality on Mac; native real full corpus comparison is in
+both suites. S3 retains new actual native artifacts and reader delivery.
+
+Use installed Rust/Cargo1.95.0 and real TeX/Poppler. Linux image is immutable
+sha256:d9f8e1e8df6af46453ebb95cb2762dcf45106dd4606b6a2def06c97ad4b219d0
+(tag problemarium/p3-rust-tex:1.95.0-bookworm-gates). Use container-native /tmp
+for checkout, Cargo target, source fixtures and behavioral outputs; UID1000,
+--init, --network none, texmf_casefold_search=0. Git objects/registry may be
+host-mounted read-only; exported evidence is a separate writable mount. Reuse
+S2 native setup shape, not host worktree .git pointers or Mac build artifacts.
+No daemon/image mutation, package pull/install or new browser is needed.
+
+The proven viewer is /private/tmp/problemarium-p3-viewer-2xq_at8_/pdfjs,
+official PDF.js6.5.438 zip SHA256
+fcbe9ba21d9911843e3502adc178a7f549a524a4055f887bedc942e5490c6ba1.
+Helper /private/tmp/problemarium-p3-viewer-2xq_at8_/check_bundle.mjs uses Node,
+Playwright1.62.1 and installed isolated headless Chrome; preparation.json records
+provenance/explicit executablePath. Record actual versions on each run.
+Do not vendor the viewer or add builder runtime dependencies.
+
+## Native consumer recipe and exact oracles
+
+1. Revalidate source2e5 clean and referencefc63 objects; compile locked release
+binary natively before runtime isolation. Extract fc63 via Git archive into a
+new task-owned data source without .git/Cargo metadata. Record binary hash,
+compiler/TeX/tool versions and commands. No production Git lookup is permitted.
+2. Run actual binary `check`, full `build`, and generate-only on each OS with
+PATH=/nonexistent; use absolute selected pdflatex for check/render. Generate-only
+selects a deliberately missing renderer and must succeed rendered=false with
+no PDF claim. The machine still has build/test tools installed; this proves
+no runtime lookup, not that those tools are physically absent.
+3. Exercise supported checkout-local output as source/builds/<new-child> for
+the full rendered book. Source preservation observes all original tracked fc63
+file bytes/modes/mtimes plus selected Problems/books input directories; the
+new derived builds subtree and its parent's expected directory mtime change
+are allowed. Do not call the entire root unchanged when creating builds/.
+External output compatibility is already independently accepted in S2.
+4. Fresh same-engine Perl reference per platform must agree on all ordered213
+semantic input records, states/refs/aliases,40export metadata/bytes, complete
+driver/text/geometry and derived page count. Reuse the S2 comparison method;
+allow only its explicitly documented additive Rust fields. Actual PDF URI map
+must resolve all40local exports; retain the two historical absolute URLs and
+do not visit them. Inputs/existing output sentinels remain intact.
+5. Interrupt separate full real-TeX release builds with SIGINT and SIGTERM on
+each OS. Observe a nonempty actual pdflatex pass log in the owned private stage
+and a running owned renderer, then signal the builder. This is a real-engine
+case, not fake-PDF acceptance. Expect130/143, E_CANCELLED, no requested completed
+output/artifact claims, actual locatable retained stage/log, renderer/group
+stopped/reaped and selected inputs/prior sentinel bytes/inode unchanged. Poll
+owned PID/stage only, use bounded waits, never signal unrelated processes. No
+production hook or source modification is needed. Reuse unchanged S2 race/
+retarget failure evidence rather than rebuilding that machinery.
+
+## Relocation and actual reader check
+
+Copy PDF, nested Auxfiles40files and optional root inventory/build-record from
+each successful native workspace into a new consumer bundle outside original
+workspace/source, e.g. `relocated consumer/{mac,linux}/archive/Archive.pdf`.
+No source symlink/snapshot is required by the consumer. Verify copied bytes,
+roles/names/hashes against fresh frozen source/Perl records; inventories stay
+historical workspace metadata, not source discovery authority.
+
+Derive page/URI records from each actual final PDF using existing pypdf3.4.1 in
+the prepared image. Forty relative actions map bijectively to the40exports;
+two absolute HTTP citations are preserved and excluded from download clicks.
+Build one helper config per platform, each with exactly one book:
+
+- bundleRoot: relocated consumer absolute path; viewerRoot: prepared pdfjs path.
+- books:[{pdf:'mac/archive/Archive.pdf' (or linux), pages:actual count,
+  links:[{page:actual 1-based page,uri:actual PDF URI,
+  target:'mac/archive/Auxfiles/...' (or linux),scope:source problem/P-or-S,
+  role:source role,sha256:expected frozen-source bytes}]}].
+
+Run `node HELPER CONFIG OUT_NEW_DIR` separately for Mac-generated and
+Linux-generated books. OUT_NEW_DIR must not exist. Separate calls avoid the
+existing helper's screenshot basename collisions when two books are both
+Archive.pdf. Inspect the helper, not just its summary: it configures docBaseUrl
+at webviewerloaded to the loaded PDF URL, serves loopback only, blocks external
+requests, locates real DOM annotation links, clicks, and checks downloaded
+filename/bytes/hash. Require40actual successful downloads for each book,
+no unexpected viewer errors, no off-bundle resolution. A URL listing/hash-only
+check cannot replace UI interaction. Retain results plus useful selected views;
+all temporary screenshots need not be committed.
+
+The browser runs on the prepared Mac host and reads BOTH natively generated
+PDFs. This proves configured reader portability of each output, not a native
+Linux GUI/browser claim. No Preview/file:///arbitrary-reader promise, remote
+publication, mathematical review or MATLAB/Octave execution is made.
+
+## Files, evidence and return
+
+No product-source edits. If an actual failure requires a runtime or docs repair,
+report precise witness to CDC before edits; CDC issues a preserved numbered
+correction with concrete scope. Local private runner/config mechanics are
+implementation discretion within these oracles; no new test framework needed.
+
+Append intake/commands/results to existing artifacts/execution-log.md. Actual
+native consumer PDFs/downloads are durable outputs under artifacts/ by default;
+large targets/workspaces/viewer distribution remain temporary. Record hashes,
+paths, copy/relocation boundaries, actual versions and limitations. Do not copy
+all S2 datasets into this slice: link their unchanged evidence. Commit planning
+only through CDC's explicit allowlist, not from CC.
+
+CC closing-report.md maps all8rows, gives artifact inventory and named Bubble-up
+to the arc. CDC independently reproduces fresh native consumer workflows and
+all80reader actions, reviews exact source/evidence and closes S3 with its own
+verification/retrospective. Arc1 then has a separate composition run/walk,
+closure/retro and Duncan gate; no automatic next-arc advancement.

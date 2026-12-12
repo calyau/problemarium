@@ -553,3 +553,14 @@ Mac58/nativeLinux60 plus fresh full semantic/raster/URI proof passed. S3 remains
 the next authorized Arc1 slice for actual native consumer artifacts and all40
 relocated reader downloads per platform, followed by arc composition/Duncan
 review. Prior S2-open checkpoint wording records the earlier assignment state.
+
+## S3 dispatch checkpoint
+
+Accepted runtime2e5ec83/referencefc63; S3 evidence-only consumer plan/ledger and
+cc-prompt.md are issued under arc01-main-book/slice03-portable-main. Same selected
+CDC/CC continue; no source change or additional reviewer context is authorized.
+Native Mac/Linux full workflows and real full-engine interruption plus actual
+40download UI checks for each output use existing substrate. The prepared
+Mac PDF.js/Chrome reader tests both native-generated PDFs; no native LinuxGUI
+claim or universal Preview/file reader promise. Arc1 remains the endpoint,
+with final Operator composition review after concrete complete handoff.
