@@ -1,0 +1,20 @@
+{
+  "bundleRoot": "/Users/oubiwann/Documents/ChatGPT/David Trumper/Problemarium Rust Slice 1 Review f064d56",
+  "viewerRoot": "/private/tmp/problemarium-p3-viewer-2xq_at8_/pdfjs",
+  "books": [
+    {
+      "pdf": "archive/Archive.pdf",
+      "pages": 10,
+      "links": [
+        {
+          "page": 9,
+          "uri": "Auxfiles/10-Differential-Equations/001-diff-eq-1/diffplot1sol.m",
+          "target": "archive/Auxfiles/10-Differential-Equations/001-diff-eq-1/diffplot1sol.m",
+          "scope": "Problems/10-Differential-Equations/001-diff-eq-1/S",
+          "role": "solution",
+          "sha256": "ae7487c83371ec26adf6616cb334c0cd1721d4fcb56885664ec43974ae010ada"
+        }
+      ]
+    }
+  ]
+}

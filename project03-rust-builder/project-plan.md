@@ -5,7 +5,7 @@ project: project03-rust-builder
 status: active
 created: 2026-11-30
 revised: 2026-12-12
-plan-version: 1.8
+plan-version: 1.9
 owner: Duncan McGreggor
 content-owner: David Trumper
 target-version: 2.0.0
@@ -198,10 +198,11 @@ reference compatibility and David-owned decisions unchanged.
 
 ## Arc roadmap
 
-[Arc 1's draft plan](arc01-main-book/arc-plan.md) and its
-[first slice](arc01-main-book/slice01-first-pdf/slice-plan.md) are prepared for
-review. The first slice includes an unissued draft implementation prompt.
-All implementation rows remain open. Later arcs retain roadmap-level detail.
+[Arc 1's active plan](arc01-main-book/arc-plan.md) and its
+[first slice](arc01-main-book/slice01-first-pdf/slice-plan.md) govern the authorized execution.
+The immutable initial prompt and numbered refinements preserve assignment history.
+S1 engineering verification is complete; its Duncan review gate remains open.
+Project/arc composition rows remain open. Later arcs retain roadmap-level detail.
 
 | Arc | Usable capability and intended destination | Required inputs |
 | --- | --- | --- |
@@ -488,3 +489,17 @@ semantic reconciliation occur after S1 acceptance, before S2. Arc1 remains the
 endpoint; remote actions, Arc2 and M2 remain unauthorized.
 
 Version 1.8 records the approved bounded exception; no criterion is closed.
+
+## S1 independent review checkpoint — 2026-12-12
+
+CDC independently verified S1-01 through S1-12 at source f064d56; see the
+slice cdc-verification.md and cdc-retrospective.md. S1-DOD remains open for
+Duncan review. No slice/arc closure, main synchronization or S2 dispatch is
+claimed. Earlier all-open/planning-only/pending-proposal statements are dated
+history superseded by the recorded execution and approval decisions.
+
+The publication destination no-overwrite operation is atomic. Stage identity
+checks before and after it are separate observations; arbitrary same-UID
+namespace mutation is not serialized. The private staging namespace is owned
+by the builder. On observed substitution, return an error without artifact
+claims or unsafe rollback; retained paths must identify the held directory.

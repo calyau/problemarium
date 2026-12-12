@@ -1,0 +1,24 @@
+{
+  "source_pin": "f064d5608baa88d46067a04cf62c7623bdd4c98c",
+  "command": [
+    "docker",
+    "run",
+    "--rm",
+    "--init",
+    "--network",
+    "none",
+    "--mount",
+    "type=bind,source=/Users/oubiwann/lab/calyau/problemarium/.git,target=/original-git,readonly",
+    "--mount",
+    "type=bind,source=/Users/oubiwann/.cargo/registry,target=/registry,readonly",
+    "--mount",
+    "type=bind,source=/private/tmp/problemarium-p3-cdc-f064-qc0bk0ku/linux,target=/control,readonly",
+    "--mount",
+    "type=bind,source=/private/tmp/problemarium-p3-cdc-f064-qc0bk0ku/linux/evidence,target=/evidence",
+    "--mount",
+    "type=bind,source=/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project03-rust-builder/arc01-main-book/slice01-first-pdf/artifacts/cdc-reference/source,target=/fixtures,readonly",
+    "sha256:d9f8e1e8df6af46453ebb95cb2762dcf45106dd4606b6a2def06c97ad4b219d0",
+    "/bin/sh",
+    "/control/setup.sh"
+  ]
+}

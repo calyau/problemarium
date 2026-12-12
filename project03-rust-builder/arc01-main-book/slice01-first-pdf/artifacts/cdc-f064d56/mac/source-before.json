@@ -1,0 +1,97 @@
+{
+  ".": {
+    "mode": 493,
+    "mtime_ns": 1797094805436853699,
+    "sha256": null
+  },
+  "Problems": {
+    "mode": 493,
+    "mtime_ns": 1797094805394620535,
+    "sha256": null
+  },
+  "Problems/01-1st-Order-Systems": {
+    "mode": 493,
+    "mtime_ns": 1797094805370883370,
+    "sha256": null
+  },
+  "Problems/01-1st-Order-Systems/001-First-Order": {
+    "mode": 493,
+    "mtime_ns": 1797094805394428452,
+    "sha256": null
+  },
+  "Problems/01-1st-Order-Systems/001-First-Order/Amp-Time.eps": {
+    "mode": 484,
+    "mtime_ns": 1797094805378616244,
+    "sha256": "4758fccf57b39272883971fe2ba5b2606bb83756849f98b7c876a0f4e7e92c1a"
+  },
+  "Problems/01-1st-Order-Systems/001-First-Order/Amp-Time.pdf": {
+    "mode": 484,
+    "mtime_ns": 1797094805386240910,
+    "sha256": "2ec5ee0ac1d5136edca13b7e7f14b1a0b58c1b860b221131d6d644b78e624dd2"
+  },
+  "Problems/01-1st-Order-Systems/001-First-Order/First-Order.tex": {
+    "mode": 484,
+    "mtime_ns": 1797094805394491368,
+    "sha256": "64a11ca54ce10eaa6cfc6d487a70609772ecd11dfab355551c15a87e86486402"
+  },
+  "Problems/10-Differential-Equations": {
+    "mode": 493,
+    "mtime_ns": 1797094805394658701,
+    "sha256": null
+  },
+  "Problems/10-Differential-Equations/001-diff-eq-1": {
+    "mode": 493,
+    "mtime_ns": 1797094805436624241,
+    "sha256": null
+  },
+  "Problems/10-Differential-Equations/001-diff-eq-1/diff-eq-1-solution.tex": {
+    "mode": 493,
+    "mtime_ns": 1797094805400953284,
+    "sha256": "0ea60028d1592ca9e4f9d17cc1f14520e852bba627b0849e137606edf6ad9e7e"
+  },
+  "Problems/10-Differential-Equations/001-diff-eq-1/diff-eq-1.tex": {
+    "mode": 484,
+    "mtime_ns": 1797094805408943242,
+    "sha256": "9af8e8ea887e66133eb714aef092d945a5513f8bc17b93b56aec8fb87dfd0113"
+  },
+  "Problems/10-Differential-Equations/001-diff-eq-1/diffplot1.pdf": {
+    "mode": 484,
+    "mtime_ns": 1797094805415840950,
+    "sha256": "fb82276a3f7dca82e03ebb88951d7f275ffd2ee453f29fa23889afdf71031d55"
+  },
+  "Problems/10-Differential-Equations/001-diff-eq-1/diffplot1sol.m": {
+    "mode": 484,
+    "mtime_ns": 1797094805423506575,
+    "sha256": "ae7487c83371ec26adf6616cb334c0cd1721d4fcb56885664ec43974ae010ada"
+  },
+  "Problems/10-Differential-Equations/001-diff-eq-1/diffsystem.pdf": {
+    "mode": 484,
+    "mtime_ns": 1797094805430378241,
+    "sha256": "598ae1013f564aa109354d0f9d215af4c844565d21c89643bc67de1bfbd25c7c"
+  },
+  "Problems/10-Differential-Equations/001-diff-eq-1/splane1.pdf": {
+    "mode": 484,
+    "mtime_ns": 1797094805436711491,
+    "sha256": "0cd0b1d6d301a9171e97d31d10beee4e97ee0a9e80690558d56d10104ec411c6"
+  },
+  "books": {
+    "mode": 493,
+    "mtime_ns": 1797094805436894990,
+    "sha256": null
+  },
+  "books/main": {
+    "mode": 493,
+    "mtime_ns": 1797094805448697156,
+    "sha256": null
+  },
+  "books/main/ArchiveHeader.tex": {
+    "mode": 493,
+    "mtime_ns": 1797094805443324282,
+    "sha256": "06e9c870d0f0419f88f4ff65218ad27cb5f47a98d19a7390545ad4d7b06d579d"
+  },
+  "books/main/nosolution.tex": {
+    "mode": 493,
+    "mtime_ns": 1797094805448746740,
+    "sha256": "5541314acaa34ee63f771b96cbe1d49523977e95d746a23520cef24eb0e3cb66"
+  }
+}

@@ -1,0 +1,11 @@
+\contentsline {chapter}{\numberline {}Problems}{3}{chapter.2}%
+\contentsline {section}{\numberline {1}1st Order Systems}{4}{section.3}%
+\contentsline {subsection}{\numberline {1.1}First Order Time Constant}{4}{subsection.4}%
+\contentsline {section}{\numberline {2}Differential Equations}{5}{section.8}%
+\contentsline {subsection}{\numberline {2.1}Differential Equations 1}{5}{subsection.9}%
+\contentsline {chapter}{\numberline {}Solutions}{6}{chapter.10}%
+\contentsline {section}{\numberline {1}1st Order Systems}{7}{section.11}%
+\contentsline {subsection}{\numberline {1.1}First Order Time Constant}{7}{subsection.12}%
+\contentsline {section}{\numberline {2}Differential Equations}{8}{section.13}%
+\contentsline {subsection}{\numberline {2.1}Differential Equations 1}{8}{subsection.14}%
+\contentsline {subsubsection}{diffplot1sol.m}{9}{section*.23}%

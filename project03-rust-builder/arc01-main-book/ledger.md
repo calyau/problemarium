@@ -41,3 +41,10 @@ Operator approved exactly the bounded private Unix child-cwd adapter and closed
 lint boundary in the Slice1 parent-handle amendment. Current Slice1 assignment
 is cc-prompt-iteration02.md. All earlier obligations and all existing criterion
 IDs/statuses remain unchanged and open; API proof is not product acceptance.
+
+## S1 review-ready checkpoint
+
+S1-01 through S1-12 are independently done at f064d56; S1-DOD remains open
+for Duncan review. See slice01-first-pdf/cdc-verification.md under Arc 1.
+All rows at this higher scale remain open; no whole-main or arc composition
+acceptance is inferred from the two-specimen increment.

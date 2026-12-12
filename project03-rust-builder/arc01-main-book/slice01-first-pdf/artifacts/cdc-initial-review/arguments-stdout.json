@@ -1,0 +1,1 @@
+{"error":{"cause":null,"code":"E_ARGUMENT","message":"error: unrecognized subcommand 'bogus'\n\nUsage: problemarium [OPTIONS] <COMMAND>\n\nFor more information, try '--help'.\n","path":null,"path_bytes_hex":null,"retained_stage":null,"stage":"arguments"},"ok":false,"schema_version":1}

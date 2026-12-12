@@ -1,0 +1,14 @@
+{
+  "source": "f064d5608baa88d46067a04cf62c7623bdd4c98c",
+  "results": [
+    {
+      "phase": "baseline",
+      "exit": 0
+    },
+    {
+      "phase": "injected",
+      "exit": 101
+    }
+  ],
+  "productionCheckoutChanged": false
+}

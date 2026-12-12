@@ -1,0 +1,41 @@
+{
+  "purpose": "Independent actual-CLI parent-retarget lifecycle probe; no PDF acceptance.",
+  "phase": "version",
+  "command": [
+    "/private/tmp/problemarium-cdc-stage-name-e8h31ohb/problemarium",
+    "--format=json",
+    "build",
+    "--source-root",
+    "/private/tmp/problemarium-cdc-stage-name-e8h31ohb/case/source",
+    "--output",
+    "/private/tmp/problemarium-cdc-stage-name-e8h31ohb/case/parent/completed",
+    "--pdflatex",
+    "/private/tmp/problemarium-cdc-stage-name-e8h31ohb/case/control/pdflatex"
+  ],
+  "binary_sha256": "1a50ca3dc2c37eb027241fe2cb5f129c8ff93f283b35a098a0b41855f142ddb0",
+  "exit": 0,
+  "stdout": "{\"artifacts\":[{\"path\":\"archive/Archive.tex\",\"role\":\"driver\",\"sha256\":\"833b0fb009dc56e88c1764b5a042187a87961e4b8776e64337ebfb10714c745c\"},{\"path\":\"inventory.json\",\"role\":\"inventory\",\"sha256\":\"f2a606700f68e530453241e2b7be2f9193af5b11ee36c1266a8747ae6e303d6c\"},{\"path\":\"archive/Archive.pdf\",\"role\":\"pdf\",\"sha256\":\"931ae63190953ecd85350cf52ee445665d4f000f2a88cb0ba0152b4ad41d9072\"},{\"path\":\"archive/figure-geometry.tsv\",\"role\":\"geometry\",\"sha256\":\"58abc46b5a254011c839cbd9216341cb2084318cb798d071aedcb5dd2b011f16\"},{\"path\":\"archive/pdflatex-pass-1.log\",\"role\":\"tex_log\",\"sha256\":\"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\"},{\"path\":\"archive/pdflatex-pass-2.log\",\"role\":\"tex_log\",\"sha256\":\"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\"},{\"path\":\"archive/pdflatex-pass-3.log\",\"role\":\"tex_log\",\"sha256\":\"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\"},{\"path\":\"archive/Auxfiles/10-Differential-Equations/001-diff-eq-1/diffplot1sol.m\",\"role\":\"attachment\",\"sha256\":\"ae7487c83371ec26adf6616cb334c0cd1721d4fcb56885664ec43974ae010ada\"},{\"path\":\"build-record.json\",\"role\":\"build_record\",\"sha256\":\"b22683a95ec66c1565e2a031e80c1d0688a92bfd15615a8df2cae71334550f5b\"}],\"collection\":\"main\",\"counts\":{\"attachments\":1,\"problems\":2,\"topics\":2},\"diagnostic\":null,\"operation\":\"build\",\"outcome\":\"success\",\"output\":\"/private/tmp/problemarium-cdc-stage-name-e8h31ohb/case/parent/completed\",\"rendered\":true,\"retained_stage\":null,\"schema_version\":1}\n",
+  "stderr": "",
+  "changed_source_entries": [],
+  "retained_stage": null,
+  "checks": {
+    "replacement_source_unchanged_after_attacker_preparation": true,
+    "nonzero_error": false,
+    "no_destination_published": false,
+    "verified_retained_path_names_real_moved_stage": false,
+    "failure_claims_no_artifacts": false
+  },
+  "pass": false,
+  "limits": "Configured renderer is only a lifecycle oracle; no real-PDF correctness claim.",
+  "probe_variant": "Output parent stays in place; only stage basename moved aside and replaced by symlink to disposable source before version barrier release",
+  "actual_requested_destination_is_symlink": true,
+  "actual_requested_destination_exists": true,
+  "published_symlink_target": "/private/tmp/problemarium-cdc-stage-name-e8h31ohb/case/source",
+  "binary_copy_sha256": "1a50ca3dc2c37eb027241fe2cb5f129c8ff93f283b35a098a0b41855f142ddb0",
+  "prior_helper_observations": {
+    "actual_moved_stage": "/private/tmp/problemarium-cdc-stage-name-e8h31ohb/case/original-parent/.problemarium-build-YqOw0k",
+    "no_destination_published": true,
+    "note": "Inherited parent-retarget helper examined original-parent/completed, irrelevant to this stage-only variant. Original raw case/result.json retained under recorded temp root."
+  },
+  "actual_moved_stage": "/private/tmp/problemarium-cdc-stage-name-e8h31ohb/case/original-parent/.problemarium-build-YqOw0k"
+}

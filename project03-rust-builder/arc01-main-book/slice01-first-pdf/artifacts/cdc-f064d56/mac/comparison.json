@@ -1,0 +1,98 @@
+{
+  "source_commit": "f064d5608baa88d46067a04cf62c7623bdd4c98c",
+  "reference_pin": "408492de7f60b028e7458277dab1f5f833931f45",
+  "binary_sha256": "4f0b0dc59bb51eac0c8375ad660f81b9fa447ab95da6238afdcaf9ce08138e94",
+  "commands": {
+    "perl": {
+      "argv": [
+        "/opt/homebrew/bin/perl",
+        "/private/tmp/problemarium-p3-cdc-f064-qc0bk0ku/mac/real-final/oracle/Archive.pl",
+        "--source-root",
+        "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project03-rust-builder/arc01-main-book/slice01-first-pdf/artifacts/cdc-reference/source",
+        "--output",
+        "/private/tmp/problemarium-p3-cdc-f064-qc0bk0ku/mac/real-final/perl",
+        "--pdflatex",
+        "/Library/TeX/texbin/pdflatex"
+      ],
+      "exit": 0,
+      "PATH": "normal host PATH"
+    },
+    "rust": {
+      "argv": [
+        "/private/tmp/problemarium-p3-cdc-f064-qc0bk0ku/mac/target/release/problemarium",
+        "--format=json",
+        "build",
+        "--source-root",
+        "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project03-rust-builder/arc01-main-book/slice01-first-pdf/artifacts/cdc-reference/source",
+        "--output",
+        "/private/tmp/problemarium-p3-cdc-f064-qc0bk0ku/mac/real-final/rust",
+        "--pdflatex",
+        "/Library/TeX/texbin/pdflatex"
+      ],
+      "exit": 0,
+      "PATH": "/nonexistent"
+    }
+  },
+  "products": {
+    "perl": {
+      "pages": 10,
+      "text_sha256": "603ba78fa0b08ffcf0f75e01dd960675cc8adea85f19f0c2305ef7c6cfcda056",
+      "pdf_sha256": "5852a23c3a61bb286c8bc18b0e9f84f7d83d438e4da01c20bad869bf09b77179",
+      "geometry_sha256": "620ff1d347271dd392c2e03305fc08c1d0ec454357e35fa7c70d77be39318ee5",
+      "page_png_sha256": [
+        "4556d817189e371821bf73aa49b75d6437bc42d211bf6477cb74fd83a2e53921",
+        "22b43967279364909c51710bdcfbd0093901f06ba6cecd328b73550b8dcd21b9",
+        "8092714a9c05fba9a8188f176a1d60f7ceef23bdd4d4203f70bdb232ddfd1c7d",
+        "106d6f0ac4bfa4f433622041bf8662ae63a11d35333ead34f6e6b13d4aeec6b1",
+        "bcd0ece7b17db59cf04de79e8fb4a5397da4cf8530f024a130088c9798c09182",
+        "67cdd0003c75eb395fff400d905ec0c97d1f68735d98631bb95964447909a6e2",
+        "dd6e63401efc21038d9c7171c257e15b01e6d3920ded93e7d890700d600c7c83",
+        "c598e4932ae3337c037e71f651b2f81d9940681763542c844f1718176c14d377",
+        "b37c1715486fd86799451826fdb43604bcb6b003d625f348934b62da6fee412f",
+        "ebf89266a6735fff49da06042d2bc10f063917184721ad39ee96011668c4bb58"
+      ]
+    },
+    "rust": {
+      "pages": 10,
+      "text_sha256": "603ba78fa0b08ffcf0f75e01dd960675cc8adea85f19f0c2305ef7c6cfcda056",
+      "pdf_sha256": "9b49f070f10adedfacf92c91a56d245a3fa4268e0b420395cf11c4b80a4f3f57",
+      "geometry_sha256": "620ff1d347271dd392c2e03305fc08c1d0ec454357e35fa7c70d77be39318ee5",
+      "page_png_sha256": [
+        "4556d817189e371821bf73aa49b75d6437bc42d211bf6477cb74fd83a2e53921",
+        "22b43967279364909c51710bdcfbd0093901f06ba6cecd328b73550b8dcd21b9",
+        "8092714a9c05fba9a8188f176a1d60f7ceef23bdd4d4203f70bdb232ddfd1c7d",
+        "106d6f0ac4bfa4f433622041bf8662ae63a11d35333ead34f6e6b13d4aeec6b1",
+        "bcd0ece7b17db59cf04de79e8fb4a5397da4cf8530f024a130088c9798c09182",
+        "67cdd0003c75eb395fff400d905ec0c97d1f68735d98631bb95964447909a6e2",
+        "dd6e63401efc21038d9c7171c257e15b01e6d3920ded93e7d890700d600c7c83",
+        "c598e4932ae3337c037e71f651b2f81d9940681763542c844f1718176c14d377",
+        "b37c1715486fd86799451826fdb43604bcb6b003d625f348934b62da6fee412f",
+        "ebf89266a6735fff49da06042d2bc10f063917184721ad39ee96011668c4bb58"
+      ]
+    }
+  },
+  "comparison_rule": "Every Perl semantic field must be present and equal; only documented additive Rust fields are allowed. Earlier whole-input-object equality incorrectly rejected additive metadata; original products remain in sibling real/.",
+  "inventory_semantics_equal": true,
+  "additive_input_fields": [
+    [
+      "movies",
+      "problem_scripts",
+      "solution_scripts",
+      "stem",
+      "topic_title"
+    ],
+    [
+      "movies",
+      "problem_scripts",
+      "solution_scripts",
+      "stem",
+      "topic_title"
+    ]
+  ],
+  "driver_bytes_equal": true,
+  "text_equal": true,
+  "geometry_equal": true,
+  "all_page_png_bytes_equal": true,
+  "source_entries": 18,
+  "source_census_unchanged": true
+}

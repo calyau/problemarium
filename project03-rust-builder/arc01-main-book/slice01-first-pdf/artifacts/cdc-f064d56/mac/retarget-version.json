@@ -1,0 +1,31 @@
+{
+  "purpose": "Independent actual-CLI parent-retarget lifecycle probe; no PDF acceptance.",
+  "phase": "version",
+  "command": [
+    "/private/tmp/problemarium-p3-cdc-f064-qc0bk0ku/mac/target/debug/problemarium",
+    "--format=json",
+    "build",
+    "--source-root",
+    "/private/tmp/problemarium-p3-cdc-f064-qc0bk0ku/mac/probes/version/source",
+    "--output",
+    "/private/tmp/problemarium-p3-cdc-f064-qc0bk0ku/mac/probes/version/parent/completed",
+    "--pdflatex",
+    "/private/tmp/problemarium-p3-cdc-f064-qc0bk0ku/mac/probes/version/control/pdflatex"
+  ],
+  "binary_sha256": "d1d8bca819deeaa01114f2c54c57a540c2a7617283030db79c41101331150e11",
+  "exit": 1,
+  "stdout": "{\"artifacts\":[],\"collection\":\"main\",\"counts\":{\"attachments\":1,\"problems\":2,\"topics\":2},\"diagnostic\":{\"cause\":null,\"code\":\"E_IO\",\"message\":\"output parent identity changed during build\",\"path\":\"/private/tmp/problemarium-p3-cdc-f064-qc0bk0ku/mac/probes/version/parent\",\"path_bytes_hex\":null,\"stage\":\"publication\"},\"operation\":\"build\",\"outcome\":\"error\",\"output\":null,\"rendered\":null,\"retained_stage\":\"/private/tmp/problemarium-p3-cdc-f064-qc0bk0ku/mac/probes/version/original-parent/.problemarium-build-Jhc7RQ\",\"schema_version\":1}\n",
+  "stderr": "",
+  "changed_source_entries": [],
+  "actual_moved_stage": "/private/tmp/problemarium-p3-cdc-f064-qc0bk0ku/mac/probes/version/original-parent/.problemarium-build-Jhc7RQ",
+  "retained_stage": "/private/tmp/problemarium-p3-cdc-f064-qc0bk0ku/mac/probes/version/original-parent/.problemarium-build-Jhc7RQ",
+  "checks": {
+    "replacement_source_unchanged_after_attacker_preparation": true,
+    "nonzero_error": true,
+    "no_destination_published": true,
+    "verified_retained_path_names_real_moved_stage": true,
+    "failure_claims_no_artifacts": true
+  },
+  "pass": true,
+  "limits": "Configured renderer is only a lifecycle oracle; no real-PDF correctness claim."
+}

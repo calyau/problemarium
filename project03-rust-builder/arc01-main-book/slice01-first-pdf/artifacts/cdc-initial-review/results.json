@@ -1,0 +1,121 @@
+{
+  "binary_sha256": "573b477f989c87d85a3617fcb123e0ab6a14a1a272f03d0e6848872f8c6cd86f",
+  "source_state": "CC ongoing implementation before refinement01; not an accepted source commit",
+  "results": [
+    {
+      "name": "arguments",
+      "args": [
+        "--format",
+        "json",
+        "bogus"
+      ],
+      "exit": 2,
+      "stdout_keys": [
+        "error",
+        "ok",
+        "schema_version"
+      ],
+      "stdout": {
+        "error": {
+          "cause": null,
+          "code": "E_ARGUMENT",
+          "message": "error: unrecognized subcommand 'bogus'\n\nUsage: problemarium [OPTIONS] <COMMAND>\n\nFor more information, try '--help'.\n",
+          "path": null,
+          "path_bytes_hex": null,
+          "retained_stage": null,
+          "stage": "arguments"
+        },
+        "ok": false,
+        "schema_version": 1
+      },
+      "stderr": ""
+    },
+    {
+      "name": "generate",
+      "args": [
+        "build",
+        "--format",
+        "json",
+        "--source-root",
+        "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project03-rust-builder/arc01-main-book/slice01-first-pdf/artifacts/cdc-reference/source",
+        "--output",
+        "/private/tmp/problemarium-cdc-initial-cli-_h3p2z2r/generate",
+        "--generate-only"
+      ],
+      "exit": 0,
+      "stdout_keys": [
+        "ok",
+        "result",
+        "schema_version"
+      ],
+      "stdout": {
+        "ok": true,
+        "result": {
+          "artifacts": [
+            {
+              "path": "archive/Archive.tex",
+              "role": "driver",
+              "sha256": "4ec2840b9bd6c9132f8aa93697835393bdc3855409dad1037b00fdece189ad81"
+            },
+            {
+              "path": "inventory.json",
+              "role": "inventory",
+              "sha256": "f2a606700f68e530453241e2b7be2f9193af5b11ee36c1266a8747ae6e303d6c"
+            },
+            {
+              "path": "archive/Auxfiles/10-Differential-Equations/001-diff-eq-1/diffplot1sol.m",
+              "role": "attachment",
+              "sha256": "ae7487c83371ec26adf6616cb334c0cd1721d4fcb56885664ec43974ae010ada"
+            },
+            {
+              "path": "build-record.json",
+              "role": "build_record",
+              "sha256": "8311b1a964a7e1d9c3ad420b60b01c61efcc50684f9493c1a4593bde20b9ec8f"
+            }
+          ],
+          "attachments": 1,
+          "output": "/private/tmp/problemarium-cdc-initial-cli-_h3p2z2r/generate",
+          "problems": 2,
+          "rendered": false,
+          "topics": 2
+        },
+        "schema_version": 1
+      },
+      "stderr": ""
+    },
+    {
+      "name": "render",
+      "args": [
+        "build",
+        "--format",
+        "json",
+        "--source-root",
+        "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project03-rust-builder/arc01-main-book/slice01-first-pdf/artifacts/cdc-reference/source",
+        "--output",
+        "/private/tmp/problemarium-cdc-initial-cli-_h3p2z2r/render",
+        "--pdflatex",
+        "/Library/TeX/texbin/pdflatex"
+      ],
+      "exit": 1,
+      "stdout_keys": [
+        "error",
+        "ok",
+        "schema_version"
+      ],
+      "stdout": {
+        "error": {
+          "cause": null,
+          "code": "E_RENDER",
+          "message": "pdflatex pass 1 failed with exit status: 1; see retained log /private/tmp/problemarium-cdc-initial-cli-_h3p2z2r/.problemarium-build-pxUseD/archive/pdflatex-pass-1.log",
+          "path": "/private/tmp/problemarium-cdc-initial-cli-_h3p2z2r/.problemarium-build-pxUseD/archive/pdflatex-pass-1.log",
+          "path_bytes_hex": null,
+          "retained_stage": "/private/tmp/problemarium-cdc-initial-cli-_h3p2z2r/.problemarium-build-pxUseD",
+          "stage": "rendering"
+        },
+        "ok": false,
+        "schema_version": 1
+      },
+      "stderr": ""
+    }
+  ]
+}

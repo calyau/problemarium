@@ -547,3 +547,17 @@ reproduction at the final source commit. All ledger rows stay open. S1 stays
 pinned to408492d; the separately authorized main→Rust synchronization and
 semantic reconciliation occur after S1 acceptance, before S2. Arc1 remains the
 endpoint; remote actions, Arc2 and M2 remain unauthorized.
+
+## S1 independent review checkpoint — 2026-12-12
+
+CDC independently verified S1-01 through S1-12 at source f064d56; see the
+slice cdc-verification.md and cdc-retrospective.md. S1-DOD remains open for
+Duncan review. No slice/arc closure, main synchronization or S2 dispatch is
+claimed. Earlier all-open/planning-only/pending-proposal statements are dated
+history superseded by the recorded execution and approval decisions.
+
+The publication destination no-overwrite operation is atomic. Stage identity
+checks before and after it are separate observations; arbitrary same-UID
+namespace mutation is not serialized. The private staging namespace is owned
+by the builder. On observed substitution, return an error without artifact
+claims or unsafe rollback; retained paths must identify the held directory.

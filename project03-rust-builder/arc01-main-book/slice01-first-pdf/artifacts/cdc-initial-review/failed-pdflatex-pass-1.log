@@ -1,0 +1,10 @@
+This is pdfTeX, Version 3.14159265-2.6-1.40.21 (TeX Live 2020) (preloaded format=pdflatex)
+entering extended mode
+(./Archive.tex
+LaTeX2e <2020-02-02> patch level 5
+L3 programming layer <2020-03-06>
+! Undefined control sequence.
+l.1 \pmDeclareStable
+                    {id:Problems/01-1st-Order-Systems/001-First-Order/P}
+!  ==> Fatal error occurred, no output PDF file produced!
+Transcript written on Archive.log.

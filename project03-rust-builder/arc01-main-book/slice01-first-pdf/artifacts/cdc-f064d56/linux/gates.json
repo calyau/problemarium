@@ -1,0 +1,106 @@
+{
+  "uid": 1000,
+  "gates": [
+    {
+      "gate": "fmt",
+      "command": [
+        "cargo",
+        "fmt",
+        "--all",
+        "--",
+        "--check"
+      ],
+      "exit": 0
+    },
+    {
+      "gate": "check",
+      "command": [
+        "cargo",
+        "check",
+        "--locked",
+        "--offline",
+        "--all-targets"
+      ],
+      "exit": 0
+    },
+    {
+      "gate": "clippy",
+      "command": [
+        "cargo",
+        "clippy",
+        "--locked",
+        "--offline",
+        "--all-targets",
+        "--",
+        "-D",
+        "warnings"
+      ],
+      "exit": 0
+    },
+    {
+      "gate": "tests",
+      "command": [
+        "cargo",
+        "test",
+        "--locked",
+        "--offline"
+      ],
+      "exit": 0
+    },
+    {
+      "gate": "docs",
+      "command": [
+        "cargo",
+        "doc",
+        "--locked",
+        "--offline",
+        "--no-deps"
+      ],
+      "exit": 0
+    },
+    {
+      "gate": "release",
+      "command": [
+        "cargo",
+        "build",
+        "--locked",
+        "--offline",
+        "--release"
+      ],
+      "exit": 0
+    },
+    {
+      "gate": "retarget-version",
+      "command": [
+        "python3",
+        "/control/parent_retarget_probe.py",
+        "--binary",
+        "/tmp/target/debug/problemarium",
+        "--fixture-root",
+        "/fixtures",
+        "--workdir",
+        "/tmp/probes/version",
+        "--phase",
+        "version"
+      ],
+      "exit": 0
+    },
+    {
+      "gate": "retarget-pass",
+      "command": [
+        "python3",
+        "/control/parent_retarget_probe.py",
+        "--binary",
+        "/tmp/target/debug/problemarium",
+        "--fixture-root",
+        "/fixtures",
+        "--workdir",
+        "/tmp/probes/pass",
+        "--phase",
+        "pass"
+      ],
+      "exit": 0
+    }
+  ],
+  "pass": true
+}

@@ -5,7 +5,7 @@ project: project03-rust-builder
 status: active
 created: 2026-11-30
 revised: 2026-12-12
-plan-version: 1.7
+plan-version: 1.8
 source-reference: 408492de7f60b028e7458277dab1f5f833931f45
 planning-base: eb8f4bf
 
@@ -122,10 +122,11 @@ open set is [slice-plan.md](slice01-first-pdf/slice-plan.md),
 [ledger.md](slice01-first-pdf/ledger.md), and the draft
 [cc-prompt.md](slice01-first-pdf/cc-prompt.md).
 
-No contributor is assigned. The prompt is prepared for review and has not been
-issued. Record implementation authority, source worktree, implementer/reviewer,
-and approved plan revision before dispatch. Ordinary private helper choices
-remain implementer discretion within the reviewed contract.
+CDC and CC are assigned under the recorded 2026-12-12 authority. The initial
+prompt and numbered refinements were issued and remain immutable. S1 engineering
+verification is complete at f064d56; Duncan review remains pending before
+next-slice synchronization/dispatch. Ordinary private helper choices remain
+implementer discretion within the reviewed contract.
 
 Durable slice evidence defaults to the owning slice's artifacts/ directory.
 Use an existing execution log for intake and command results, plus actual
@@ -264,3 +265,17 @@ semantic reconciliation occur after S1 acceptance, before S2. Arc1 remains the
 endpoint; remote actions, Arc2 and M2 remain unauthorized.
 
 Version 1.7 records the approved bounded exception; no criterion is closed.
+
+## S1 independent review checkpoint — 2026-12-12
+
+CDC independently verified S1-01 through S1-12 at source f064d56; see the
+slice cdc-verification.md and cdc-retrospective.md. S1-DOD remains open for
+Duncan review. No slice/arc closure, main synchronization or S2 dispatch is
+claimed. Earlier all-open/planning-only/pending-proposal statements are dated
+history superseded by the recorded execution and approval decisions.
+
+The publication destination no-overwrite operation is atomic. Stage identity
+checks before and after it are separate observations; arbitrary same-UID
+namespace mutation is not serialized. The private staging namespace is owned
+by the builder. On observed substitution, return an error without artifact
+claims or unsafe rollback; retained paths must identify the held directory.

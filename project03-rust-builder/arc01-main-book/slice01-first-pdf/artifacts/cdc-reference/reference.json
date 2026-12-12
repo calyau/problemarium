@@ -1,0 +1,17 @@
+{
+  "source_pin": "408492de7f60b028e7458277dab1f5f833931f45",
+  "author": "CDC /root/project03_cdc",
+  "command": [
+    "/opt/homebrew/bin/perl",
+    "/Users/oubiwann/lab/calyau/problemarium/Archive.pl",
+    "--source-root",
+    "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project03-rust-builder/arc01-main-book/slice01-first-pdf/artifacts/cdc-reference/source",
+    "--output",
+    "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project03-rust-builder/arc01-main-book/slice01-first-pdf/artifacts/cdc-reference/perl",
+    "--pdflatex",
+    "/Library/TeX/texbin/pdflatex"
+  ],
+  "exit": 0,
+  "pdf_sha256": "c4913f4c1ef7b2663824f729e507077c4e055c84ad218ac9090bcfe487012f95",
+  "pdfinfo": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.21\nCreationDate:    Sat Dec 12 11:00:06 2026 CST\nModDate:         Sat Dec 12 11:00:06 2026 CST\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           10\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       183048 bytes\nOptimized:       no\nPDF version:     1.5\n"
+}

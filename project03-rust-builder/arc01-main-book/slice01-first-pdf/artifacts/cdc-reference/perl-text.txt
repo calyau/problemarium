@@ -1,0 +1,263 @@
+ 2.003 Problem Archive
+
+        David Trumper
+
+Last Updated December 12, 2026
+Contents
+
+ Problems                                                                                           3
+ 1   1st Order Systems . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .    4
+     1.1     First Order Time Constant . . . . . . . . . . . . . . . . . . . . . . . . . . . .      4
+ 2   Differential Equations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   5
+     2.1     Differential Equations 1 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   5
+
+ Solutions                                                                                          6
+ 1   1st Order Systems . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .    7
+     1.1     First Order Time Constant . . . . . . . . . . . . . . . . . . . . . . . . . . . .      7
+ 2   Differential Equations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   8
+     2.1     Differential Equations 1 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   8
+
+
+
+
+                                                2
+Chapter
+
+Problems
+
+
+
+
+           3
+1     1st Order Systems
+1.1   First Order Time Constant
+This problem concerns the first-order response shown in Figure 1.1.1.
+
+
+
+                            5
+
+
+                           4.5
+
+
+                            4
+
+
+                           3.5
+
+
+                            3
+
+
+               Amplitude   2.5
+
+
+                            2
+
+
+                           1.5
+
+
+                            1
+
+
+                           0.5
+
+
+                            0
+                                 0   0.1       0.2          0.3    0.4   0.5    0.6
+                                                     Time (sec.)
+
+
+                                       Figure 1.1.1: Plot of Response
+
+ (a) What is the time constant of this response? (You can work directly on the given time response
+     plot and turn this in as part of your homework.)
+
+ (b) Show us a mechanical system which will give this response, under the assumption that the
+     indicated response is angle in radians. What are possible numerical values of the system
+     parameters and initial conditions that go with this response? Be sure to show your reasoning.
+
+
+
+
+                                                      4
+2      Differential Equations
+2.1     Differential Equations 1
+Here we consider a system described by the differential equation
+
+                                          500ẏ + 1000y = 0.
+
+ (a) Plot the system pole on the complex plane.
+
+ (b) Suppose that y(−3) = 10. Write an expression for y(t) valid for all time. Show your reasoning.
+     Sketch this response.
+
+    (c) At what time does the response fall below a value of 10−6 ?
+
+ (d) Use Matlab to plot the response in the range −4 ≤ t ≤ 1.
+
+    (e) Design a mechanical system which will have the differential equation given above. Clearly
+        indicate the physical variable that y represents, as well as the numerical values of the me-
+        chanical system parameters. Note that there are many possible systems which will have the
+        same differential equation.
+
+
+
+
+                                                  5
+Chapter
+
+Solutions
+
+
+
+
+            6
+1     1st Order Systems
+1.1   First Order Time Constant
+No written solution is included in this archive.
+
+
+
+
+                                                   7
+         2      Differential Equations
+         2.1     Differential Equations 1
+           (a) 500ẏ + 1000y = 0
+
+                                                                  dyh
+                                                yh (t) = c1 es1 t and    = c1 s1 es1 t
+                                                                   dt
+                                           500c1 s1 es1 t + 1000c1 es1 t = 0
+                                                 (500s1 + 1000)c1 es1 t = 0
+                                                                                                         2.003
+                 therefore s1 = −2                                                                   Fall 2003
+                                                                                                          PS 1
+                                                             Im
+
+
+
+
+                                             x                                       Re
+                                           -2
+
+
+
+
+                                      Figure 2.1.1: Plot of poles for part (a)
+b) y (−3) = 10
+                                                      y h (t ) = c1e s1t
+          (b) y(−3) = 10
+                                                     c1e 6 = 10
+                                                          yh (t) = c1 es1 t
+                                                                10
+                                                        c1c1=e6 =   10
+                                                                e6
+                                                                    10
+                                                              c110= −62t
+                                                    y h (t ) = 6 ee
+                                                                e 10 −2t
+                                                          yh (t) =          e
+c) y h (t ) < 10 −6                                                    e6
+
+             (c) yh (t) < 10−6                  10 − 2t
+                                                  6
+                                                    e < 10 − 6
+                                                e
+                                                      10 −2t
+                                                    e −e26t e< 10<− 7 e
+                                                                     106−6
+
+                                                    − 2te<−2tln(<1010− 7−7e e6 6)
+                                                              −7 6
+                                                 t>
+                                                  −2t
+                                                    5.<06ln(10 e )
+d) Using units of meters for y, we have the followingt >
+                                                       plot:
+                                                         5.06
+
+          (d) Using units of meters for y, we have the following plot shown in Figure 2.1.2, made with the
+              script ‘diffplot1sol.m’ found at the end of the solution.
+
+
+
+                                                                8
+                                                               500dy/dt+1000y=0 with y(-3 s)=10 m
+                                    80
+
+
+
+                                    70
+
+
+
+                                    60
+
+
+
+                                    50
+
+
+
+
+                     position (m)
+                                    40
+
+
+
+                                    30
+
+
+
+                                    20
+
+
+
+                                    10
+
+
+
+                                    0
+                                    -4   -3.5   -3      -2.5         -2       -1.5      -1      -0.5    0   0.5   1
+                                                                            time (s)
+
+
+                                                     Figure 2.1.2: Plot for Part (d)
+
+  (e) One physical system would be a spring-dashpot system like the one modeled in Lab 1. The
+      variable y would represent the displacement in units of meters (m). The dashpot would have
+      a viscous damping constant (b) of 500 Ns/m, and the spring would have a spring constant (k)
+      of 1000 N/m. First order systems are not just limited to springs and dashpots but describe
+      electrical systems, fluid flow, and many other natural behaviors. Figure 2.1.3 is taken from
+      the ActivLab website.
+
+
+
+
+                                                     y(t)
+                                                                                                    b
+
+                                                     Figure 2.1.3: Physical System
+
+diffplot1sol.m
+Download
+t=[-4:.01:1];
+y=10*exp(-6)*exp(-2*t);
+figure(2)
+plot(t,y)
+title(’500dy/dt+1000y=0 with y(-3 s)=10 m’)
+xlabel(’time (s)’)
+
+
+
+                                                                             9
+ylabel(’position (m)’)
+
+
+
+
+                         10
+

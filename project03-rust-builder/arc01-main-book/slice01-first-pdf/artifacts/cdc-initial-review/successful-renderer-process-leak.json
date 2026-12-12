@@ -1,0 +1,29 @@
+{
+  "exit": 0,
+  "stdout": "{\"artifacts\":[{\"path\":\"archive/Archive.tex\",\"role\":\"driver\",\"sha256\":\"833b0fb009dc56e88c1764b5a042187a87961e4b8776e64337ebfb10714c745c\"},{\"path\":\"inventory.json\",\"role\":\"inventory\",\"sha256\":\"f2a606700f68e530453241e2b7be2f9193af5b11ee36c1266a8747ae6e303d6c\"},{\"path\":\"archive/Archive.pdf\",\"role\":\"pdf\",\"sha256\":\"2d493a6e9098eecd863a8db724c11ea76ac481a7487f6e2053a522ec9aa30cc3\"},{\"path\":\"archive/figure-geometry.tsv\",\"role\":\"geometry\",\"sha256\":\"58abc46b5a254011c839cbd9216341cb2084318cb798d071aedcb5dd2b011f16\"},{\"path\":\"archive/pdflatex-pass-1.log\",\"role\":\"tex_log\",\"sha256\":\"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\"},{\"path\":\"archive/pdflatex-pass-2.log\",\"role\":\"tex_log\",\"sha256\":\"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\"},{\"path\":\"archive/pdflatex-pass-3.log\",\"role\":\"tex_log\",\"sha256\":\"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\"},{\"path\":\"archive/Auxfiles/10-Differential-Equations/001-diff-eq-1/diffplot1sol.m\",\"role\":\"attachment\",\"sha256\":\"ae7487c83371ec26adf6616cb334c0cd1721d4fcb56885664ec43974ae010ada\"},{\"path\":\"build-record.json\",\"role\":\"build_record\",\"sha256\":\"ff2159c46180542f3848bd7ca860892427d3a813373b5939b58588b2afecb3e8\"}],\"collection\":\"main\",\"counts\":{\"attachments\":1,\"problems\":2,\"topics\":2},\"diagnostic\":null,\"operation\":\"build\",\"outcome\":\"success\",\"output\":\"/private/tmp/problemarium-cdc-success-cleanup-oe0ly3_i/published\",\"rendered\":true,\"retained_stage\":null,\"schema_version\":1}\n",
+  "stderr": "",
+  "published": true,
+  "observed_descendants": [
+    {
+      "renderer": 97858,
+      "descendant": 97871,
+      "group": 97858,
+      "state_after_cli_return": "S    /opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/Resources/Python.app/Contents/MacOS/Python -c import signal,time;signal.signal(signal.SIGTERM,signal.SIG_IGN);time.sleep(30)"
+    },
+    {
+      "renderer": 97872,
+      "descendant": 97873,
+      "group": 97872,
+      "state_after_cli_return": "S    /opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/Resources/Python.app/Contents/MacOS/Python -c import signal,time;signal.signal(signal.SIGTERM,signal.SIG_IGN);time.sleep(30)"
+    },
+    {
+      "renderer": 97874,
+      "descendant": 97875,
+      "group": 97874,
+      "state_after_cli_return": "S    /opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/Resources/Python.app/Contents/MacOS/Python -c import signal,time;signal.signal(signal.SIGTERM,signal.SIG_IGN);time.sleep(30)"
+    }
+  ],
+  "cleanup": "CDC killed only fixture-owned descendants after observing the result",
+  "limits": "Lifecycle-only configured renderer; fake nonempty PDF is not real-render acceptance",
+  "binary_sha256": "44b675108e9067f25f4e521136bd3a6a930df5f87bd2db5106d0ceb5329eb292"
+}

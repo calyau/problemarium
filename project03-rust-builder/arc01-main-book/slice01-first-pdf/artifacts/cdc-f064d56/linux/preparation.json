@@ -1,0 +1,15 @@
+{
+  "directory": "/private/tmp/problemarium-p3-linux-nx0gm6ac",
+  "base": "rust:1.95.0-bookworm@sha256:8e45ae5b178fa788bbbd818b42a1f93a6e2c03e7144badd5e0a37087537177e1",
+  "architecture": "linux/arm64",
+  "dockerfile_sha256": "c984dd931bb22b6ef7a5d67df178bba5abae72e29ac165eda3e829bd7b733de1",
+  "package_policy": "Base pinned; apt packages resolved at build time and exact versions retained in image; not a bit-reproducibility claim.",
+  "image_id": "sha256:ff18920639cb71d2068d5771161d18699ef68faa579427e90af3aae58618ecaa",
+  "image_tag": "problemarium/p3-rust-tex:1.95.0-bookworm",
+  "tool_versions": "Linux 7.0.14-linuxkit aarch64\nrustc 1.95.0 (59807616e 2026-04-14)\ncargo 1.95.0 (f2d3ce0bd 2026-03-21)\nPerl v5.36.0\npdfTeX 3.141592653-2.6-1.40.24 (TeX Live 2022/Debian)\nkpathsea version 6.3.4\npdfinfo version 22.12.0\nPython PDF/image modules ready\nCase-sensitive Linux filesystem verified\n",
+  "package_manifest_sha256": "ba1cdc53c1a7c3b9b9533682d4f0700749d057a01266f1b20360e4459627d985",
+  "gates_image_tag": "problemarium/p3-rust-tex:1.95.0-bookworm-gates",
+  "gates_image_id": "sha256:d9f8e1e8df6af46453ebb95cb2762dcf45106dd4606b6a2def06c97ad4b219d0",
+  "gates_dockerfile_sha256": "5938a1d319c953e79dd63b95f170a8d3a64ad9d1f0b86ad49707a97e84081687",
+  "gates_tool_versions": "Linux 7.0.14-linuxkit aarch64\nrustc 1.95.0 (59807616e 2026-04-14)\ncargo 1.95.0 (f2d3ce0bd 2026-03-21)\nrustfmt 1.9.0-stable (59807616e1 2026-04-14)\nclippy 0.1.95 (59807616e1 2026-04-14)\npdfTeX 3.141592653-2.6-1.40.24 (TeX Live 2022/Debian)\nCase-sensitive filesystem verified\n"
+}

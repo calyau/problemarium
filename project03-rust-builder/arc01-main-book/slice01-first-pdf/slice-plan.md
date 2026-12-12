@@ -6,7 +6,7 @@ project: project03-rust-builder
 status: active
 created: 2026-11-30
 revised: 2026-12-12
-plan-version: 1.4
+plan-version: 1.5
 source-reference: 408492de7f60b028e7458277dab1f5f833931f45
 planning-base: eb8f4bf
 implementation-authority: Duncan Autonomous Mode 2026-12-12; Arc 1 only
@@ -547,16 +547,17 @@ owners. This slice is a mergeable development increment after acceptance.
 
 ## Evidence, return and authority
 
-Planned source branch/worktree remains release/2.0.x / release-2.0.x pending
-Duncan's review. Only planning has occurred. The prepared cc-prompt.md is
-unissued. Its required-reading manifest and intake record are part of the
-future assignment. Contributor/model assignments remain unselected.
+Execution uses release/2.0.x / .worktrees/release-2.0.x, with CDC gpt-6.1-sol High
+and CC gpt-6-luna High as selected by Duncan. Initial cc-prompt.md and numbered
+refinements were issued and are immutable. Intake and actual execution are in
+artifacts/execution-log.md. Current independent verdict is cdc-verification.md;
+S1-01 through S1-12 are done at f064d56, with S1-DOD awaiting Duncan review.
 
 The default evidence home is this slice's artifacts/. Use execution-log.md
 there for intake/readback, commands, failures and result summaries once
 implementation starts. Save actual source/Perl/Rust hashes and render comparison
 outputs when needed to reproduce the checks. Independent execution has its own
-provenance in the later reviewer record. No evidence/close files exist yet.
+provenance in cdc-verification.md; closing-report.md is the CC return.
 
 The implementation return must name the exact source commit, scoped paths,
 commands with exits, every slice criterion's disposition, actual platform
@@ -565,7 +566,7 @@ Commit explicit source filenames. Retain useful records and unrelated edits.
 Stop for a source-pin change, incompatible dependency behavior, contract
 conflict, scope expansion or unavailable required runtime.
 
-## Author readiness for review
+## Historical author readiness before execution
 
 Source and crate APIs were inspected as named above. This packet contains the
 observable contract, recommended implementation, source mapping, failure
@@ -698,7 +699,10 @@ the existing Operator route; do not silently adopt it. Arc1 remains the endpoint
 with no publication/push/merge/tag or M2/Arc2 authority added. Source ownership,
 model selections, current refinement01 and all open acceptance rows are unchanged.
 
-## Pending parent-handle safety amendment — 2026-12-12
+## Historical pending parent-handle safety amendment — 2026-12-12
+
+This pre-decision entry is superseded by the Operator approval below; it records
+the original hold and does not impose a current implementation hold.
 
 CDC independently reproduced staging writes through a retargeted output-parent
 pathname despite final publication rejection. The current no-unsafe requirement
@@ -737,7 +741,8 @@ cp1252-active-text-census.json. Binary/download payloads were excluded. No
 archive bytes or metadata were changed. Test every undefined byte, including
 header/body/title conversion paths, proving E_ENCODING, no publication,
 source preservation and truthful diagnostics; retain valid profile behavior.
-The held parent/spawn amendment remains separately pending Operator decision.
+At the time of this clarification the parent/spawn amendment was separately
+pending; the subsequent Operator approval below resolved that hold.
 
 ## Operator-approved bounded Unix spawn exception — 2026-12-12
 
@@ -762,3 +767,17 @@ semantic reconciliation occur after S1 acceptance, before S2. Arc1 remains the
 endpoint; remote actions, Arc2 and M2 remain unauthorized.
 
 Version 1.4 records the approved bounded exception; no criterion is closed.
+
+## S1 independent review checkpoint — 2026-12-12
+
+CDC independently verified S1-01 through S1-12 at source f064d56; see the
+slice cdc-verification.md and cdc-retrospective.md. S1-DOD remains open for
+Duncan review. No slice/arc closure, main synchronization or S2 dispatch is
+claimed. Earlier all-open/planning-only/pending-proposal statements are dated
+history superseded by the recorded execution and approval decisions.
+
+The publication destination no-overwrite operation is atomic. Stage identity
+checks before and after it are separate observations; arbitrary same-UID
+namespace mutation is not serialized. The private staging namespace is owned
+by the builder. On observed substitution, return an error without artifact
+claims or unsafe rollback; retained paths must identify the held directory.

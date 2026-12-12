@@ -1,0 +1,107 @@
+{
+  "source_pin": "f064d5608baa88d46067a04cf62c7623bdd4c98c",
+  "uid": 501,
+  "gates": [
+    {
+      "gate": "fmt",
+      "command": [
+        "cargo",
+        "fmt",
+        "--all",
+        "--",
+        "--check"
+      ],
+      "exit": 0
+    },
+    {
+      "gate": "check",
+      "command": [
+        "cargo",
+        "check",
+        "--locked",
+        "--offline",
+        "--all-targets"
+      ],
+      "exit": 0
+    },
+    {
+      "gate": "clippy",
+      "command": [
+        "cargo",
+        "clippy",
+        "--locked",
+        "--offline",
+        "--all-targets",
+        "--",
+        "-D",
+        "warnings"
+      ],
+      "exit": 0
+    },
+    {
+      "gate": "tests",
+      "command": [
+        "cargo",
+        "test",
+        "--locked",
+        "--offline"
+      ],
+      "exit": 0
+    },
+    {
+      "gate": "docs",
+      "command": [
+        "cargo",
+        "doc",
+        "--locked",
+        "--offline",
+        "--no-deps"
+      ],
+      "exit": 0
+    },
+    {
+      "gate": "release",
+      "command": [
+        "cargo",
+        "build",
+        "--locked",
+        "--offline",
+        "--release"
+      ],
+      "exit": 0
+    },
+    {
+      "gate": "retarget-version",
+      "command": [
+        "python3",
+        "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project03-rust-builder/arc01-main-book/slice01-first-pdf/artifacts/cdc-initial-review/parent_retarget_probe.py",
+        "--binary",
+        "/private/tmp/problemarium-p3-cdc-f064-qc0bk0ku/mac/target/debug/problemarium",
+        "--fixture-root",
+        "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project03-rust-builder/arc01-main-book/slice01-first-pdf/artifacts/cdc-reference/source",
+        "--workdir",
+        "/private/tmp/problemarium-p3-cdc-f064-qc0bk0ku/mac/probes/version",
+        "--phase",
+        "version"
+      ],
+      "exit": 0
+    },
+    {
+      "gate": "retarget-pass",
+      "command": [
+        "python3",
+        "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project03-rust-builder/arc01-main-book/slice01-first-pdf/artifacts/cdc-initial-review/parent_retarget_probe.py",
+        "--binary",
+        "/private/tmp/problemarium-p3-cdc-f064-qc0bk0ku/mac/target/debug/problemarium",
+        "--fixture-root",
+        "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project03-rust-builder/arc01-main-book/slice01-first-pdf/artifacts/cdc-reference/source",
+        "--workdir",
+        "/private/tmp/problemarium-p3-cdc-f064-qc0bk0ku/mac/probes/pass",
+        "--phase",
+        "pass"
+      ],
+      "exit": 0
+    }
+  ],
+  "pass": true
+}
