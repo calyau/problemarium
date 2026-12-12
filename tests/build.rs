@@ -658,6 +658,77 @@ fn selected_template_ancestor_symlink_is_rejected() {
 
 #[cfg(unix)]
 #[test]
+fn selected_template_directory_header_and_placeholder_symlinks_are_rejected() {
+    use std::os::unix::fs::symlink;
+
+    for case in [
+        "books-main",
+        "current-header",
+        "current-placeholder",
+        "legacy-header",
+        "legacy-placeholder",
+    ] {
+        let (_fixture_guard, root) = fixture();
+        let outside = tempfile::tempdir().unwrap();
+        match case {
+            "books-main" => {
+                let target = outside.path().join("main");
+                fs::create_dir(&target).unwrap();
+                fs::copy(current_header(&root), target.join("ArchiveHeader.tex")).unwrap();
+                fs::copy(
+                    root.join("books/main/nosolution.tex"),
+                    target.join("nosolution.tex"),
+                )
+                .unwrap();
+                fs::remove_dir_all(root.join("books/main")).unwrap();
+                symlink(target, root.join("books/main")).unwrap();
+            }
+            "current-header" => {
+                let path = current_header(&root);
+                fs::remove_file(&path).unwrap();
+                let external = outside.path().join("header.tex");
+                fs::write(&external, b"% external header\n").unwrap();
+                symlink(external, path).unwrap();
+            }
+            "current-placeholder" => {
+                let path = root.join("books/main/nosolution.tex");
+                fs::remove_file(&path).unwrap();
+                let external = outside.path().join("placeholder.tex");
+                fs::write(&external, b"% external placeholder\n").unwrap();
+                symlink(external, path).unwrap();
+            }
+            "legacy-header" | "legacy-placeholder" => {
+                earlier_template_layout(&root);
+                let path = root.join(if case == "legacy-header" {
+                    "archive/ArchiveHeader.tex"
+                } else {
+                    "archive/nosolution.tex"
+                });
+                fs::remove_file(&path).unwrap();
+                let external = outside.path().join("legacy.tex");
+                fs::write(&external, b"% external legacy template\n").unwrap();
+                symlink(external, path).unwrap();
+            }
+            _ => unreachable!(),
+        }
+        let output = outside.path().join(format!("output-{case}"));
+        let result = cli()
+            .args(["--format=json", "build", "--source-root"])
+            .arg(&root)
+            .arg("--output")
+            .arg(&output)
+            .arg("--generate-only")
+            .output()
+            .unwrap();
+        assert_eq!(result.status.code(), Some(1), "case={case}");
+        let error: Value = serde_json::from_slice(&result.stdout).unwrap();
+        assert_eq!(error["diagnostic"]["code"], "E_INPUT", "case={case}");
+        assert!(!output.exists(), "case={case}");
+    }
+}
+
+#[cfg(unix)]
+#[test]
 fn selected_source_guards_reject_symlinks_missing_primary_and_case_aliases() {
     use std::os::unix::fs::symlink;
 
