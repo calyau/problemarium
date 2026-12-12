@@ -1,0 +1,21 @@
+{
+  "source_pin": "92a60ce0e56bc2dc83810d77f718728c93311602",
+  "command": [
+    "docker",
+    "run",
+    "--rm",
+    "--init",
+    "--network",
+    "none",
+    "--mount",
+    "type=bind,source=/Users/oubiwann/lab/calyau/problemarium/.git,target=/original-git,readonly",
+    "--mount",
+    "type=bind,source=/Users/oubiwann/.cargo/registry,target=/registry,readonly",
+    "--mount",
+    "type=bind,source=/private/tmp/problemarium-p3-cdc-linux-suite-oku9f17a,target=/control,readonly",
+    "problemarium/p3-rust-tex:1.95.0-bookworm-gates",
+    "/bin/sh",
+    "/control/gates.sh"
+  ],
+  "purpose": "Independent pre-repair checkpoint gates; all S1 acceptance remains open"
+}

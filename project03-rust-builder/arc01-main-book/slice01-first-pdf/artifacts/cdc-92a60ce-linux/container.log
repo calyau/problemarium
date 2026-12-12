@@ -1,0 +1,230 @@
+Cloning into '/tmp/source'...
+done.
+HEAD is now at 92a60ce0 Add Slice 1 parity and regression coverage
+Linux 49382d4236a8 7.0.14-linuxkit #1 SMP PREEMPT Mon Nov 16 18:31:34 UTC 2026 aarch64 GNU/Linux
+rustc 1.95.0 (59807616e 2026-04-14)
+binary: rustc
+commit-hash: 59807616e1fa2540724bfbac14d7976d7e4a3860
+commit-date: 2026-04-14
+host: aarch64-unknown-linux-gnu
+release: 1.95.0
+LLVM version: 22.1.2
+   Compiling libc v0.2.191
+   Compiling proc-macro2 v1.0.107
+   Compiling unicode-ident v1.0.27
+   Compiling quote v1.0.47
+   Compiling serde_core v1.0.228
+   Compiling version_check v0.9.5
+    Checking memchr v2.8.4
+    Checking anstyle v1.0.15
+    Checking typenum v1.20.1
+   Compiling autocfg v1.5.1
+    Checking utf8parse v0.2.2
+    Checking regex-syntax v0.8.12
+    Checking is_ci v1.2.0
+   Compiling thiserror v2.0.18
+   Compiling serde v1.0.228
+    Checking cfg-if v1.0.5
+   Compiling zmij v1.0.23
+    Checking anstyle-query v1.1.6
+   Compiling getrandom v0.4.3
+    Checking winnow v1.0.5
+   Compiling rustix v1.1.4
+    Checking is_terminal_polyfill v1.70.2
+    Checking colorchoice v1.0.6
+    Checking linux-raw-sys v0.12.1
+    Checking toml_writer v1.2.0+spec-1.1.0
+    Checking anstyle-parse v1.0.1
+    Checking bitflags v2.13.2
+    Checking supports-color v3.0.2
+    Checking strsim v0.11.1
+    Checking iana-time-zone v0.1.65
+    Checking clap_lex v1.1.2
+   Compiling heck v0.5.0
+    Checking winnow v0.7.15
+   Compiling signal-hook v0.3.18
+   Compiling serde_json v1.0.151
+    Checking log v0.4.29
+    Checking anstream v1.0.1
+   Compiling generic-array v0.14.7
+    Checking itoa v1.0.19
+    Checking once_cell v1.21.4
+   Compiling problemarium v2.0.0-dev (/tmp/source)
+    Checking predicates-core v1.0.10
+    Checking fastrand v2.5.0
+    Checking encoding_rs v0.8.35
+   Compiling num-traits v0.2.19
+    Checking difflib v0.4.0
+   Compiling assert_cmd v2.2.2
+    Checking termtree v0.5.1
+    Checking toml_parser v1.1.7+spec-1.1.0
+    Checking clap_builder v4.6.10
+    Checking predicates-tree v1.0.13
+    Checking aho-corasick v1.1.5
+    Checking predicates v3.1.4
+   Compiling syn v2.0.119
+   Compiling syn v3.0.10
+    Checking block-buffer v0.10.4
+    Checking crypto-common v0.1.7
+    Checking chrono v0.4.45
+    Checking digest v0.10.7
+    Checking is-terminal v0.4.17
+    Checking errno v0.3.15
+    Checking cpufeatures v0.2.17
+    Checking wait-timeout v0.2.1
+    Checking supports-color v2.1.0
+    Checking sha2 v0.10.9
+    Checking regex-automata v0.4.19
+    Checking owo-colors v4.4.0
+    Checking signal-hook-registry v1.4.8
+    Checking serde_spanned v1.1.3
+    Checking toml_datetime v0.7.5+spec-1.1.0
+    Checking toml v0.9.12+spec-1.1.0
+    Checking tempfile v3.26.0
+   Compiling serde_derive v1.0.228
+   Compiling thiserror-impl v2.0.18
+   Compiling clap_derive v4.6.9
+    Checking regex v1.12.3
+    Checking bstr v1.13.1
+    Checking clap v4.6.10
+    Checking twyg v0.6.3
+    Checking confyg v0.3.0
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.04s
+   Compiling memchr v2.8.4
+   Compiling typenum v1.20.1
+   Compiling anstyle v1.0.15
+   Compiling utf8parse v0.2.2
+   Compiling is_ci v1.2.0
+   Compiling regex-syntax v0.8.12
+   Compiling cfg-if v1.0.5
+   Compiling colorchoice v1.0.6
+   Compiling winnow v1.0.5
+   Compiling anstyle-query v1.1.6
+   Compiling is_terminal_polyfill v1.70.2
+   Compiling winnow v0.7.15
+   Compiling libc v0.2.191
+   Compiling serde_core v1.0.228
+   Compiling strsim v0.11.1
+   Compiling bitflags v2.13.2
+   Compiling linux-raw-sys v0.12.1
+   Compiling toml_writer v1.2.0+spec-1.1.0
+   Compiling clap_lex v1.1.2
+   Compiling num-traits v0.2.19
+   Compiling iana-time-zone v0.1.65
+   Compiling zmij v1.0.23
+   Compiling thiserror v2.0.18
+   Compiling predicates-core v1.0.10
+   Compiling anstyle-parse v1.0.1
+   Compiling supports-color v3.0.2
+   Compiling problemarium v2.0.0-dev (/tmp/source)
+   Compiling fastrand v2.5.0
+   Compiling log v0.4.29
+   Compiling once_cell v1.21.4
+   Compiling itoa v1.0.19
+   Compiling encoding_rs v0.8.35
+   Compiling difflib v0.4.0
+   Compiling termtree v0.5.1
+   Compiling anstream v1.0.1
+   Compiling predicates-tree v1.0.13
+   Compiling toml_parser v1.1.7+spec-1.1.0
+   Compiling rustix v1.1.4
+   Compiling predicates v3.1.4
+   Compiling clap_builder v4.6.10
+   Compiling aho-corasick v1.1.5
+   Compiling chrono v0.4.45
+   Compiling generic-array v0.14.7
+   Compiling block-buffer v0.10.4
+   Compiling crypto-common v0.1.7
+   Compiling digest v0.10.7
+   Compiling is-terminal v0.4.17
+   Compiling errno v0.3.15
+   Compiling getrandom v0.4.3
+   Compiling cpufeatures v0.2.17
+   Compiling wait-timeout v0.2.1
+   Compiling supports-color v2.1.0
+   Compiling signal-hook-registry v1.4.8
+   Compiling sha2 v0.10.9
+   Compiling owo-colors v4.4.0
+   Compiling signal-hook v0.3.18
+   Compiling regex-automata v0.4.19
+   Compiling serde v1.0.228
+   Compiling toml_datetime v0.7.5+spec-1.1.0
+   Compiling serde_spanned v1.1.3
+   Compiling serde_json v1.0.151
+   Compiling toml v0.9.12+spec-1.1.0
+   Compiling twyg v0.6.3
+   Compiling clap v4.6.10
+   Compiling tempfile v3.26.0
+   Compiling confyg v0.3.0
+   Compiling regex v1.12.3
+   Compiling bstr v1.13.1
+   Compiling assert_cmd v2.2.2
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 3.94s
+     Running unittests src/lib.rs (/tmp/target/debug/deps/problemarium-f7e5d0d578a464ff)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (/tmp/target/debug/deps/problemarium-5f6f25149da70062)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/build.rs (/tmp/target/debug/deps/build-f6bf99897c79a9a0)
+
+running 12 tests
+test selected_template_ancestor_symlink_is_rejected ... ok
+test configured_template_selection_prefers_current_and_allows_only_absence_fallback ... ok
+test library_inventory_growth_keeps_logical_ids_separate_from_paths_and_never_needs_tex ... ok
+test pdflatex_failure_retains_its_log_and_never_publishes ... ok
+test cross_role_title_aliases_are_ambiguous_in_inventory_driver_and_preflight ... ok
+test relative_executable_is_resolved_from_invocation_directory_and_preserves_name ... ok
+test undefined_cp1252_bytes_in_title_body_and_header_fail_losslessly_without_publication ... ok
+test current_and_legacy_template_markers_reach_the_generated_driver_and_match_perl ... ok
+test valid_cp1252_titles_and_headers_preserve_lf_crlf_and_cr_perl_bytes ... ok
+test renderer_failure_matrix_retains_context_without_publication ... ok
+test real_pdflatex_symlink_name_is_preserved_for_format_selection ... ok
+test real_perl_and_rust_builds_match_the_408_two_specimen_pdf ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.43s
+
+     Running tests/cli.rs (/tmp/target/debug/deps/cli-1701d69e685de001)
+
+running 7 tests
+test output_containment_resolves_symlinks_before_parent_components ... ok
+test missing_explicit_config_and_existing_output_have_structured_failures ... ok
+test clap_errors_keep_bootstrap_format_separate_from_argument_validity ... ok
+test generate_only_returns_the_original_flat_json_envelope ... ok
+test config_overlays_preserve_false_zero_empty_arrays_and_quoted_environment_text ... ok
+test unknown_configuration_names_fail_but_unrelated_non_utf8_environment_is_ignored ... ok
+test config_sources_overlay_in_order_with_cwd_file_and_source_anchored_paths ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.19s
+
+     Running tests/output.rs (/tmp/target/debug/deps/output-2d12c3c6a79c6567)
+
+running 8 tests
+test non_broken_pipe_stdout_errors_keep_failure_status_and_report_published_output ... ok
+test broken_pipe_does_not_change_success_or_failure_status ... ok
+test output_parent_symlink_retarget_does_not_redirect_publication ... ok
+test competing_builds_publish_at_most_one_complete_directory ... ok
+test cancellation_kills_term_ignoring_descendant_and_reaps_direct_renderer ... ok
+test interrupt_cancellation_kills_owned_group_and_returns_interrupt_status ... ok
+test nonzero_renderer_parent_cannot_leave_term_ignoring_descendant ... ok
+test successful_renderer_passes_do_not_leave_owned_descendants ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 6.33s
+
+   Doc-tests problemarium
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+    Checking regex-automata v0.4.19
+    Checking regex v1.12.3
+ Documenting problemarium v2.0.0-dev (/tmp/source)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.95s
+   Generated /tmp/target/doc/problemarium/index.html

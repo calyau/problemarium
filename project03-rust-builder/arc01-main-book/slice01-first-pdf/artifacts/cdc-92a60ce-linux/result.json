@@ -1,0 +1,9 @@
+{
+  "source_pin": "92a60ce0e56bc2dc83810d77f718728c93311602",
+  "exit": 0,
+  "image": "sha256:d9f8e1e8df6af46453ebb95cb2762dcf45106dd4606b6a2def06c97ad4b219d0",
+  "non_root_uid": 1000,
+  "init": true,
+  "network": false,
+  "host_mutation": false
+}
