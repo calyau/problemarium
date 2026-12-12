@@ -694,3 +694,14 @@ before Slice2 is opened. Surface any material unresolved design decision through
 the existing Operator route; do not silently adopt it. Arc1 remains the endpoint,
 with no publication/push/merge/tag or M2/Arc2 authority added. Source ownership,
 model selections, current refinement01 and all open acceptance rows are unchanged.
+
+## Pending parent-handle safety amendment — 2026-12-12
+
+CDC independently reproduced staging writes through a retargeted output-parent
+pathname despite final publication rejection. The current no-unsafe requirement
+and all acceptance rows remain unchanged and open; staging/spawn edits are held.
+The concrete proposed exception, exact private adapter/lint scope, actual
+Mac/Linux API proof, retained-path handling and mandatory production return are
+in [the scoped review](artifacts/cdc-initial-review/parent-handle-amendment.md).
+Status: pending Operator decision, not issued to CC. This is a proposed narrow
+policy change, not an accepted implementation or a new runtime dependency.

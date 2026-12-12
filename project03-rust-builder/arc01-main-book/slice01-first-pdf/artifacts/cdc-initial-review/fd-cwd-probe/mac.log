@@ -1,0 +1,13 @@
+   Compiling problemarium-cdc-fd-cwd-probe v0.0.0 (/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-cdc-fd-cwd-1997b3ti)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.19s
+     Running `/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-cdc-fd-cwd-1997b3ti/target/debug/problemarium-cdc-fd-cwd-probe /var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-cdc-fd-cwd-1997b3ti/fixture-reporting`
+PASS: resolved held directory path and verified identity: /private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-cdc-fd-cwd-1997b3ti/fixture-reporting/normal/parent/stage/book
+/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-cdc-fd-cwd-1997b3ti/fixture-reporting/normal/parent/stage/book
+PASS: normal child uses held directory; replacement and caller cwd unchanged
+PASS: signal 2 on normal child terminates/reaps; caller cwd unchanged
+PASS: signal 15 on normal child terminates/reaps; caller cwd unchanged
+PASS: resolved held directory path and verified identity: /private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-cdc-fd-cwd-1997b3ti/fixture-reporting/retarget/moved-parent/stage/book
+/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-cdc-fd-cwd-1997b3ti/fixture-reporting/retarget/moved-parent/stage/book
+PASS: retargeted child uses held directory; replacement and caller cwd unchanged
+PASS: signal 2 on retargeted child terminates/reaps; caller cwd unchanged
+PASS: signal 15 on retargeted child terminates/reaps; caller cwd unchanged

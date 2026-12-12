@@ -1,0 +1,16 @@
+   Compiling rustix v1.1.4
+   Compiling linux-raw-sys v0.12.1
+   Compiling bitflags v2.13.2
+   Compiling problemarium-cdc-fd-cwd-probe v0.0.0 (/tmp/probe)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1.10s
+     Running `/tmp/probe-target/debug/problemarium-cdc-fd-cwd-probe /tmp/probe/fixture-reporting`
+PASS: resolved held directory path and verified identity: /tmp/probe/fixture-reporting/normal/parent/stage/book
+/tmp/probe/fixture-reporting/normal/parent/stage/book
+PASS: normal child uses held directory; replacement and caller cwd unchanged
+PASS: signal 2 on normal child terminates/reaps; caller cwd unchanged
+PASS: signal 15 on normal child terminates/reaps; caller cwd unchanged
+PASS: resolved held directory path and verified identity: /tmp/probe/fixture-reporting/retarget/moved-parent/stage/book
+/tmp/probe/fixture-reporting/retarget/moved-parent/stage/book
+PASS: retargeted child uses held directory; replacement and caller cwd unchanged
+PASS: signal 2 on retargeted child terminates/reaps; caller cwd unchanged
+PASS: signal 15 on retargeted child terminates/reaps; caller cwd unchanged

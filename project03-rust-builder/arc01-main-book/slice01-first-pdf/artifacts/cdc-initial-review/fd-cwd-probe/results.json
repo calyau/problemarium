@@ -1,0 +1,63 @@
+{
+  "purpose": "Isolated CDC design/API proof; no production implementation or acceptance claim",
+  "product_mutation": false,
+  "rustix": "1.1.4",
+  "cases": [
+    "normal held cwd",
+    "parent renamed/replaced by symlink",
+    "SIGINT normal/retargeted",
+    "SIGTERM normal/retargeted",
+    "child reaped",
+    "caller cwd unchanged",
+    "replacement untouched",
+    "resolved held directory path verified by device/inode"
+  ],
+  "platforms": {
+    "mac": {
+      "command": [
+        "cargo",
+        "run",
+        "--locked",
+        "--offline",
+        "--manifest-path",
+        "/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-cdc-fd-cwd-1997b3ti/Cargo.toml",
+        "--",
+        "/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-cdc-fd-cwd-1997b3ti/fixture-reporting"
+      ],
+      "exit": 0,
+      "pass_lines": 8,
+      "log": "mac.log"
+    },
+    "linux": {
+      "command": [
+        "docker",
+        "run",
+        "--rm",
+        "--network",
+        "none",
+        "--mount",
+        "type=bind,source=/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-cdc-fd-cwd-1997b3ti,target=/probe,readonly",
+        "--mount",
+        "type=bind,source=/Users/oubiwann/.cargo/registry,target=/cargo/registry,readonly",
+        "-e",
+        "CARGO_HOME=/cargo",
+        "-e",
+        "CARGO_TARGET_DIR=/tmp/probe-target",
+        "problemarium/p3-rust-tex:1.95.0-bookworm-gates",
+        "/bin/sh",
+        "-c",
+        "mkdir /tmp/probe\ncp /probe/Cargo.toml /probe/Cargo.lock /tmp/probe/\ncp -R /probe/src /tmp/probe/src\ncargo run --locked --offline --manifest-path /tmp/probe/Cargo.toml -- /tmp/probe/fixture-reporting"
+      ],
+      "exit": 0,
+      "pass_lines": 8,
+      "log": "linux.log"
+    }
+  },
+  "rustc": "rustc 1.95.0 (59807616e 2026-04-14)\nbinary: rustc\ncommit-hash: 59807616e1fa2540724bfbac14d7976d7e4a3860\ncommit-date: 2026-04-14\nhost: aarch64-apple-darwin\nrelease: 1.95.0\nLLVM version: 22.1.2\n",
+  "linux_image": "sha256:d9f8e1e8df6af46453ebb95cb2762dcf45106dd4606b6a2def06c97ad4b219d0",
+  "files_sha256": {
+    "Cargo.toml": "2b61a6f861f4d185ea464dfc0cdcc816341e5d5dd246e009045b69e8bdc9f8b8",
+    "Cargo.lock": "fcc854b0015c1cd5b1c256de42cc087ea3897985056e7e665c34e7c3741446be",
+    "src/main.rs": "a39cc3fe231d777cc39ab3603b4b7af6cfb874368ca00f6e0165a8fa878f6f53"
+  }
+}

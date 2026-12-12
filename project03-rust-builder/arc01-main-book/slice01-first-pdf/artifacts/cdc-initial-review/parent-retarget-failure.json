@@ -1,0 +1,22 @@
+{
+  "binary_sha256": "05b17686a9272bbe8300329ca766a59c2c2ecbc0ee6a48c3f88354932511e076",
+  "source_state": "ongoing CC refinement01; not accepted commit",
+  "exit": 1,
+  "stdout": "{\"artifacts\":[],\"collection\":\"main\",\"counts\":{\"attachments\":1,\"problems\":2,\"topics\":2},\"diagnostic\":{\"cause\":null,\"code\":\"E_IO\",\"message\":\"output parent identity changed during build\",\"path\":\"/private/tmp/problemarium-cdc-parent-race-sllvyde7/parent\",\"path_bytes_hex\":null,\"stage\":\"publication\"},\"operation\":\"build\",\"outcome\":\"error\",\"output\":null,\"rendered\":null,\"retained_stage\":\"/private/tmp/problemarium-cdc-parent-race-sllvyde7/parent/.problemarium-build-2QbrSt\",\"schema_version\":1}\n",
+  "stderr": "",
+  "validated_parent_moved_to": "/private/tmp/problemarium-cdc-parent-race-sllvyde7/original-parent",
+  "path_replacement": "original parent pathname changed to symlink to disposable source root after owned handle/stage creation",
+  "changed_or_created_inside_source_after_attacker_preparation": [
+    "archive/Archive.pdf",
+    "archive/builder-wrote-here.txt",
+    "archive/figure-geometry.tsv",
+    "archive/pdflatex-pass-1.log",
+    "archive/pdflatex-pass-2.log",
+    "archive/pdflatex-pass-3.log",
+    "build-record.json"
+  ],
+  "rust_created_build_record_inside_source": true,
+  "renderer_cwd_witness": "/private/tmp/problemarium-cdc-parent-race-sllvyde7/source/.problemarium-build-2QbrSt/archive",
+  "original_validated_parent_published": false,
+  "limits": "Actual Rust CLI parent-anchor/lifecycle check with configured renderer fixture; no real-PDF acceptance claim"
+}
