@@ -638,3 +638,21 @@ coherence/sizing issue before any scope reduction. Rust guideline examples that
 use truthiness/default comparison do not override exact presence-based merging.
 A supported output parent moving during a build must not redirect publication;
 use the same verified handle and test path/alias replacement explicitly.
+
+## CDC intake clarification — Confyg environment source
+
+Published Confyg0.3 env::scan calls std::env::vars() and serializes values into
+unescaped single-quoted TOML. CC confirmed that unrelated non-UTF8 variables
+can panic and apostrophes/newlines can make otherwise valid supported values
+unparseable. Preserve the exact declared environment names/types/precedence;
+these dependency mechanics do not authorize weakening those observable rules.
+The recommended scanner call is private implementation guidance, not a mandate
+to expose its panic/escaping defects. A narrow adapter may enumerate vars_os,
+select exact PROBLEMARIUM_ names, diagnose supported non-UTF8 values losslessly,
+build the render/logging table with safe TOML serialization, and load that
+complete source through one fresh Confygery.add_str/build. Recursive overlay
+stays presence-based. No process environment mutation or subprocess loader.
+Test supported quoted/newline text, false/zero, unknown names and an unrelated
+non-UTF8 variable. Record this private deviation in CC's return. This clarification
+changes no user-visible contract, acceptance row, crate selection or slice scope;
+issued cc-prompt.md remains preserved.
