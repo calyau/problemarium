@@ -1,0 +1,65 @@
+{
+  "source_pin": "2e5ec8302601301f284b063b1b8bdd6da52399bb",
+  "reference_pin": "fc63ef9fc03a65a6cf740666341f5c5db5be926f",
+  "uid": 501,
+  "commands": [
+    {
+      "name": "check",
+      "command": [
+        "/private/tmp/problemarium-p3-cdc-s2-ek26kqr6/mac/target/release/problemarium",
+        "--format=json",
+        "check",
+        "--source-root",
+        "/private/tmp/problemarium-p3-cdc-s3-ju6a5yxj/mac/input",
+        "--pdflatex",
+        "/Library/TeX/texbin/pdflatex"
+      ],
+      "exit": 0,
+      "PATH": "/nonexistent"
+    },
+    {
+      "name": "generate",
+      "command": [
+        "/private/tmp/problemarium-p3-cdc-s2-ek26kqr6/mac/target/release/problemarium",
+        "--format=json",
+        "build",
+        "--source-root",
+        "/private/tmp/problemarium-p3-cdc-s3-ju6a5yxj/mac/input",
+        "--output",
+        "/private/tmp/problemarium-p3-cdc-s3-ju6a5yxj/mac/input/builds/arc-composition-generate",
+        "--generate-only",
+        "--pdflatex",
+        "/missing/renderer"
+      ],
+      "exit": 0,
+      "PATH": "/nonexistent"
+    },
+    {
+      "name": "render",
+      "command": [
+        "/private/tmp/problemarium-p3-cdc-s2-ek26kqr6/mac/target/release/problemarium",
+        "--format=json",
+        "build",
+        "--source-root",
+        "/private/tmp/problemarium-p3-cdc-s3-ju6a5yxj/mac/input",
+        "--output",
+        "/private/tmp/problemarium-p3-cdc-s3-ju6a5yxj/mac/input/builds/arc-composition-full",
+        "--pdflatex",
+        "/Library/TeX/texbin/pdflatex"
+      ],
+      "exit": 0,
+      "PATH": "/nonexistent"
+    }
+  ],
+  "counts": {
+    "attachments": 40,
+    "problems": 213,
+    "topics": 20
+  },
+  "source_entries_unchanged": 2280,
+  "semantic_inventory_equal_to_native_S3": true,
+  "full_text_geometry_equal_to_native_S3": true,
+  "all40export_hashes_equal": true,
+  "real_rendered_pdf_sha256": "17af98bb4e23254a5fe5590789411c31c08caf384bb15fa38d334a9041e02605",
+  "final_delivery_remains_frozen_UI_tested_S3_consumer": true
+}

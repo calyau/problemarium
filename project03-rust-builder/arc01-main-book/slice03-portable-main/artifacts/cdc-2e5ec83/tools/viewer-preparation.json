@@ -1,0 +1,19 @@
+{
+  "directory": "/private/tmp/problemarium-p3-viewer-2xq_at8_",
+  "helper": "/private/tmp/problemarium-p3-viewer-2xq_at8_/check_bundle.mjs",
+  "original_helper": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project02-perl-rehabilitation/arc02-corrected-collection/slice04-corrected-books/artifacts/root-output-qa-54596d1/tools/check_bundle.mjs",
+  "original_helper_sha256": "76a4ccfbb52baa2bf4d6e83a1d02c0e521d7733deb2870c2bebc612e5896954b",
+  "helper_sha256": "4c55654b8c99f6576d87c85c7f0f389e792e2540201ead4859ff15c8a173c15f",
+  "helper_change": "Explicit executablePath for installed Chrome; all other logic unchanged.",
+  "playwright_module": "/Users/oubiwann/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright",
+  "playwright_version": "1.62.1",
+  "chrome_executable": "/Users/oubiwann/Applications/Web/Google Chrome.app/Contents/MacOS/Google Chrome",
+  "pdfjs_url": "https://github.com/mozilla/pdf.js/releases/download/v6.5.438/pdfjs-6.5.438-dist.zip",
+  "pdfjs_expected_sha256": "fcbe9ba21d9911843e3502adc178a7f549a524a4055f887bedc942e5490c6ba1",
+  "node_version": "v26.3.0",
+  "browser_version": "159.0.8154.58",
+  "browser_smoke": "Isolated headless launch/about:blank/close only; no PDF interaction performed.",
+  "pdfjs_sha256": "fcbe9ba21d9911843e3502adc178a7f549a524a4055f887bedc942e5490c6ba1",
+  "viewer_root": "/private/tmp/problemarium-p3-viewer-2xq_at8_/pdfjs",
+  "pdfjs_verified": true
+}

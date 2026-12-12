@@ -1,0 +1,28 @@
+{
+  "mac": {
+    "cc_ui_tested_pdf_path": "/private/tmp/problemarium-p3-s3-cc-jAmLNy/ui-tested-bundles/mac/archive/Archive.pdf",
+    "cc_ui_tested_pdf_sha256": "2bd6668d8cb9d5fce170aebcf3f5dd250f315d8cfe2af6a56094bcfef7b1a3bd",
+    "canonical_cdc_pdf_path": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project03-rust-builder/arc01-main-book/slice03-portable-main/artifacts/cdc-2e5ec83/consumer/mac/archive/Archive.pdf",
+    "canonical_cdc_pdf_sha256": "317648829bc775dada0035e6032c354a8754d2e190796cdd71ebdb95c6c22655",
+    "pdf_sha256_equal": false,
+    "attachment_count": 40,
+    "all_attachment_bytes_equal_to_canonical": true,
+    "all_41_archive_file_paths_equal": true,
+    "ui_result": "artifacts/cc-results/mac/viewer/viewer-results.json",
+    "as_run_config": "artifacts/cc-results/mac/evidence/viewer-config-as-run.json",
+    "current_reproduction_config": "artifacts/cc-results/mac/viewer-config.json"
+  },
+  "linux": {
+    "cc_ui_tested_pdf_path": "/private/tmp/problemarium-p3-s3-cc-jAmLNy/ui-tested-bundles/linux/archive/Archive.pdf",
+    "cc_ui_tested_pdf_sha256": "98591c465e4b1acffc731f7d1c74da3f56cc579a55457101fdfcff0d74615cb3",
+    "canonical_cdc_pdf_path": "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project03-rust-builder/arc01-main-book/slice03-portable-main/artifacts/cdc-2e5ec83/consumer/linux/archive/Archive.pdf",
+    "canonical_cdc_pdf_sha256": "4ab7780041e9b5b993a9bd47eeb978d54c02d16333f73f7fd97f0053b03a6814",
+    "pdf_sha256_equal": false,
+    "attachment_count": 40,
+    "all_attachment_bytes_equal_to_canonical": true,
+    "all_41_archive_file_paths_equal": true,
+    "ui_result": "artifacts/cc-results/linux/viewer/viewer-results.json",
+    "as_run_config": "artifacts/cc-results/linux/evidence/viewer-config-as-run.json",
+    "current_reproduction_config": "artifacts/cc-results/linux/viewer-config.json"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "perl-reference",
+  "argv": [
+    "/usr/bin/perl",
+    "Archive.pl",
+    "--source-root",
+    "/tmp/data-source",
+    "--output",
+    "/tmp/perl-output",
+    "--pdflatex",
+    "/usr/bin/pdflatex"
+  ],
+  "cwd": "/tmp/data-source",
+  "PATH": "/usr/local/cargo/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+  "exit": 0,
+  "seconds": 6.855,
+  "stdout": "Built 213 problems in '/tmp/perl-output'\n",
+  "stderr": ""
+}

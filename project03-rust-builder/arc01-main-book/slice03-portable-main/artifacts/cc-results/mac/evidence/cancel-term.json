@@ -1,0 +1,61 @@
+{
+  "case": "term",
+  "signal": "SIGTERM",
+  "expected_exit": 143,
+  "observed_before_signal": {
+    "renderer": {
+      "pid": 38307,
+      "ppid": 38289,
+      "pgid": 38307,
+      "stat": "R",
+      "command": "/usr/local/texlive/2020/bin/x86_64-darwin/pdflatex -no-shell-escape -halt-on-error -interaction=nonstopmode Archive.tex"
+    },
+    "stage": "/private/tmp/problemarium-p3-s3-cc-jAmLNy/mac/data-source/builds/.problemarium-build-0CurDv",
+    "pass_log_bytes": 91
+  },
+  "exit": 143,
+  "stdout": "{\"artifacts\":[],\"collection\":\"main\",\"counts\":{\"attachments\":40,\"problems\":213,\"topics\":20},\"diagnostic\":{\"cause\":null,\"code\":\"E_CANCELLED\",\"message\":\"build cancelled by signal 15\",\"path\":null,\"path_bytes_hex\":null,\"stage\":\"rendering\"},\"operation\":\"build\",\"outcome\":\"error\",\"output\":null,\"rendered\":null,\"retained_stage\":\"/private/tmp/problemarium-p3-s3-cc-jAmLNy/mac/data-source/builds/.problemarium-build-0CurDv\",\"schema_version\":1}\n",
+  "stderr": "",
+  "envelope": {
+    "artifacts": [],
+    "collection": "main",
+    "counts": {
+      "attachments": 40,
+      "problems": 213,
+      "topics": 20
+    },
+    "diagnostic": {
+      "cause": null,
+      "code": "E_CANCELLED",
+      "message": "build cancelled by signal 15",
+      "path": null,
+      "path_bytes_hex": null,
+      "stage": "rendering"
+    },
+    "operation": "build",
+    "outcome": "error",
+    "output": null,
+    "rendered": null,
+    "retained_stage": "/private/tmp/problemarium-p3-s3-cc-jAmLNy/mac/data-source/builds/.problemarium-build-0CurDv",
+    "schema_version": 1
+  },
+  "output_exists": false,
+  "retained_stage": "/private/tmp/problemarium-p3-s3-cc-jAmLNy/mac/data-source/builds/.problemarium-build-0CurDv",
+  "retained_stage_exists": true,
+  "retained_stage_matches_observed": true,
+  "retained_pass_log_bytes": 259,
+  "owned_process_group_remaining": [],
+  "sentinel_before": {
+    "inode": 463166439,
+    "mode": 420,
+    "bytes": 33,
+    "sha256": "b7c799892e48d0d1c032c79810c7889ebb55a2c350220cd37b9eb3cccefe7afb"
+  },
+  "sentinel_after": {
+    "inode": 463166439,
+    "mode": 420,
+    "bytes": 33,
+    "sha256": "b7c799892e48d0d1c032c79810c7889ebb55a2c350220cd37b9eb3cccefe7afb"
+  },
+  "pass": true
+}

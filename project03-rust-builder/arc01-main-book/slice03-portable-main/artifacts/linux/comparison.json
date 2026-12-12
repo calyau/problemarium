@@ -1,0 +1,291 @@
+{
+  "source_pin": "2e5ec8302601301f284b063b1b8bdd6da52399bb",
+  "reference": "fc63ef9fc03a65a6cf740666341f5c5db5be926f",
+  "binary": "/tmp/target/release/problemarium",
+  "binary_sha256": "120c082d35581a3cd267477b67e86057c7d0eb9e904735130c11e89862816475",
+  "data_source": "/tmp/data-source",
+  "source_file_count": 1927,
+  "source_census_before_after_equal": true,
+  "counts": {
+    "topics": 20,
+    "problems": 213,
+    "figures": 438,
+    "attachments": 40
+  },
+  "semantic_order_exports_driver_text_geometry_equal": true,
+  "pages_perl": 683,
+  "pages_rust": 683,
+  "pypdf_version": "3.4.1",
+  "mac_uri_actions": {
+    "total": 42,
+    "local": 40,
+    "historical_external": 2,
+    "pages": 683,
+    "local_target_bijection": true,
+    "external": [
+      {
+        "page": 428,
+        "uri": "http://web.mit.edu/2.003/www/activlab/activlab.html"
+      },
+      {
+        "page": 431,
+        "uri": "http://web.mit.edu/2.003/www/ActivLab/activlab.html"
+      }
+    ]
+  },
+  "linux_uri_actions": {
+    "total": 42,
+    "local": 40,
+    "historical_external": 2,
+    "pages": 683,
+    "local_target_bijection": true,
+    "external": [
+      {
+        "page": 428,
+        "uri": "http://web.mit.edu/2.003/www/activlab/activlab.html"
+      },
+      {
+        "page": 431,
+        "uri": "http://web.mit.edu/2.003/www/ActivLab/activlab.html"
+      }
+    ]
+  },
+  "runtime_path_isolation": true,
+  "check_no_output": true,
+  "generate_only_no_pdf": true,
+  "consumer_pdf_sha256": "98591c465e4b1acffc731f7d1c74da3f56cc579a55457101fdfcff0d74615cb3",
+  "consumer_export_count": 73,
+  "previous_product_sentinel_unchanged": true,
+  "cancellation": [
+    {
+      "case": "int",
+      "signal": "SIGINT",
+      "exit": 130,
+      "expected_exit": 130,
+      "observed_before_signal": {
+        "renderer": {
+          "pid": 1582,
+          "ppid": 1580,
+          "pgid": 1582,
+          "state": "R",
+          "command": "/usr/bin/pdflatex -no-shell-escape -halt-on-error -interaction=nonstopmode Archive.tex "
+        },
+        "stage": "/tmp/data-source/builds/.problemarium-build-uM432r",
+        "pass_log_bytes": 99
+      },
+      "stdout": "{\"artifacts\":[],\"collection\":\"main\",\"counts\":{\"attachments\":40,\"problems\":213,\"topics\":20},\"diagnostic\":{\"cause\":null,\"code\":\"E_CANCELLED\",\"message\":\"build cancelled by signal 2\",\"path\":null,\"path_bytes_hex\":null,\"stage\":\"rendering\"},\"operation\":\"build\",\"outcome\":\"error\",\"output\":null,\"rendered\":null,\"retained_stage\":\"/tmp/data-source/builds/.problemarium-build-uM432r\",\"schema_version\":1}\n",
+      "stderr": "",
+      "envelope": {
+        "artifacts": [],
+        "collection": "main",
+        "counts": {
+          "attachments": 40,
+          "problems": 213,
+          "topics": 20
+        },
+        "diagnostic": {
+          "cause": null,
+          "code": "E_CANCELLED",
+          "message": "build cancelled by signal 2",
+          "path": null,
+          "path_bytes_hex": null,
+          "stage": "rendering"
+        },
+        "operation": "build",
+        "outcome": "error",
+        "output": null,
+        "rendered": null,
+        "retained_stage": "/tmp/data-source/builds/.problemarium-build-uM432r",
+        "schema_version": 1
+      },
+      "requested_output_exists": false,
+      "retained_stage": "/tmp/data-source/builds/.problemarium-build-uM432r",
+      "retained_stage_exists": true,
+      "retained_stage_matches_observed": true,
+      "retained_pass_log": "/tmp/data-source/builds/.problemarium-build-uM432r/archive/pdflatex-pass-1.log",
+      "retained_pass_log_bytes": 99,
+      "owned_process_group_remaining": [],
+      "sentinel": {
+        "path": "/tmp/previous-product/sentinel.bin",
+        "inode": 2360834,
+        "sha256": "31bdf71454c0381be98baa72bd88685468e54bbe6aa19b37827746a564d59b9d",
+        "bytes": 34
+      },
+      "retained_stage_copy": "/tmp/results/cancel-int-retained-stage",
+      "retained_pass_log_copy": "/tmp/results/cancel-int-retained-stage/archive/pdflatex-pass-1.log",
+      "pass": true
+    },
+    {
+      "case": "term",
+      "signal": "SIGTERM",
+      "exit": 143,
+      "expected_exit": 143,
+      "observed_before_signal": {
+        "renderer": {
+          "pid": 1585,
+          "ppid": 1583,
+          "pgid": 1585,
+          "state": "R",
+          "command": "/usr/bin/pdflatex -no-shell-escape -halt-on-error -interaction=nonstopmode Archive.tex "
+        },
+        "stage": "/tmp/data-source/builds/.problemarium-build-dItgrO",
+        "pass_log_bytes": 99
+      },
+      "stdout": "{\"artifacts\":[],\"collection\":\"main\",\"counts\":{\"attachments\":40,\"problems\":213,\"topics\":20},\"diagnostic\":{\"cause\":null,\"code\":\"E_CANCELLED\",\"message\":\"build cancelled by signal 15\",\"path\":null,\"path_bytes_hex\":null,\"stage\":\"rendering\"},\"operation\":\"build\",\"outcome\":\"error\",\"output\":null,\"rendered\":null,\"retained_stage\":\"/tmp/data-source/builds/.problemarium-build-dItgrO\",\"schema_version\":1}\n",
+      "stderr": "",
+      "envelope": {
+        "artifacts": [],
+        "collection": "main",
+        "counts": {
+          "attachments": 40,
+          "problems": 213,
+          "topics": 20
+        },
+        "diagnostic": {
+          "cause": null,
+          "code": "E_CANCELLED",
+          "message": "build cancelled by signal 15",
+          "path": null,
+          "path_bytes_hex": null,
+          "stage": "rendering"
+        },
+        "operation": "build",
+        "outcome": "error",
+        "output": null,
+        "rendered": null,
+        "retained_stage": "/tmp/data-source/builds/.problemarium-build-dItgrO",
+        "schema_version": 1
+      },
+      "requested_output_exists": false,
+      "retained_stage": "/tmp/data-source/builds/.problemarium-build-dItgrO",
+      "retained_stage_exists": true,
+      "retained_stage_matches_observed": true,
+      "retained_pass_log": "/tmp/data-source/builds/.problemarium-build-dItgrO/archive/pdflatex-pass-1.log",
+      "retained_pass_log_bytes": 99,
+      "owned_process_group_remaining": [],
+      "sentinel": {
+        "path": "/tmp/previous-product/sentinel.bin",
+        "inode": 2360834,
+        "sha256": "31bdf71454c0381be98baa72bd88685468e54bbe6aa19b37827746a564d59b9d",
+        "bytes": 34
+      },
+      "retained_stage_copy": "/tmp/results/cancel-term-retained-stage",
+      "retained_pass_log_copy": "/tmp/results/cancel-term-retained-stage/archive/pdflatex-pass-1.log",
+      "pass": true
+    }
+  ],
+  "commands": [
+    {
+      "name": "cargo-release",
+      "argv": [
+        "cargo",
+        "build",
+        "--locked",
+        "--offline",
+        "--release"
+      ],
+      "cwd": "/tmp/source",
+      "PATH": "/usr/local/cargo/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+      "exit": 0,
+      "seconds": 5.602
+    },
+    {
+      "name": "check",
+      "argv": [
+        "/usr/bin/env",
+        "PATH=/nonexistent",
+        "/tmp/target/release/problemarium",
+        "--format=json",
+        "check",
+        "--source-root",
+        "/tmp/data-source",
+        "--pdflatex",
+        "/usr/bin/pdflatex"
+      ],
+      "cwd": null,
+      "PATH": "/nonexistent",
+      "exit": 0,
+      "seconds": 0.966
+    },
+    {
+      "name": "generate-only",
+      "argv": [
+        "/usr/bin/env",
+        "PATH=/nonexistent",
+        "/tmp/target/release/problemarium",
+        "--format=json",
+        "build",
+        "--source-root",
+        "/tmp/data-source",
+        "--output",
+        "/tmp/data-source/builds/s3-cc-linux-generate-only",
+        "--pdflatex",
+        "/nonexistent/s3-missing-pdflatex",
+        "--generate-only"
+      ],
+      "cwd": null,
+      "PATH": "/nonexistent",
+      "exit": 0,
+      "seconds": 1.183
+    },
+    {
+      "name": "rust-build",
+      "argv": [
+        "/usr/bin/env",
+        "PATH=/nonexistent",
+        "/tmp/target/release/problemarium",
+        "--format=json",
+        "build",
+        "--source-root",
+        "/tmp/data-source",
+        "--output",
+        "/tmp/data-source/builds/s3-cc-linux-full",
+        "--pdflatex",
+        "/usr/bin/pdflatex"
+      ],
+      "cwd": null,
+      "PATH": "/nonexistent",
+      "exit": 0,
+      "seconds": 7.627
+    },
+    {
+      "name": "perl-reference",
+      "argv": [
+        "/usr/bin/perl",
+        "Archive.pl",
+        "--source-root",
+        "/tmp/data-source",
+        "--output",
+        "/tmp/perl-output",
+        "--pdflatex",
+        "/usr/bin/pdflatex"
+      ],
+      "cwd": "/tmp/data-source",
+      "PATH": "/usr/local/cargo/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+      "exit": 0,
+      "seconds": 6.855
+    },
+    {
+      "name": "pdfinfo-perl-output",
+      "argv": [
+        "pdfinfo",
+        "/tmp/perl-output/archive/Archive.pdf"
+      ],
+      "cwd": null,
+      "PATH": "/usr/local/cargo/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+      "exit": 0,
+      "seconds": 0.005
+    },
+    {
+      "name": "pdfinfo-s3-cc-linux-full",
+      "argv": [
+        "pdfinfo",
+        "/tmp/data-source/builds/s3-cc-linux-full/archive/Archive.pdf"
+      ],
+      "cwd": null,
+      "PATH": "/usr/local/cargo/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+      "exit": 0,
+      "seconds": 0.005
+    }
+  ]
+}

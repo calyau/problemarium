@@ -1,0 +1,204 @@
+{
+  "source_pin": "2e5ec8302601301f284b063b1b8bdd6da52399bb",
+  "reference_pin": "fc63ef9fc03a65a6cf740666341f5c5db5be926f",
+  "platform": "Darwin-arm64",
+  "uid": 501,
+  "binary_sha256": "57b352675de3b5756ad4619010860ed1aa2ff4679ace902c45392b1e5e6453ab",
+  "commands": [
+    {
+      "label": "check",
+      "command": [
+        "/private/tmp/problemarium-p3-cdc-s2-ek26kqr6/mac/target/release/problemarium",
+        "--format=json",
+        "check",
+        "--source-root",
+        "/private/tmp/problemarium-p3-cdc-s3-ju6a5yxj/mac/input",
+        "--pdflatex",
+        "/Library/TeX/texbin/pdflatex"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "seconds": 1.6459100842475891,
+      "PATH": "/nonexistent"
+    },
+    {
+      "label": "render",
+      "command": [
+        "/private/tmp/problemarium-p3-cdc-s2-ek26kqr6/mac/target/release/problemarium",
+        "--format=json",
+        "build",
+        "--source-root",
+        "/private/tmp/problemarium-p3-cdc-s3-ju6a5yxj/mac/input",
+        "--output",
+        "/private/tmp/problemarium-p3-cdc-s3-ju6a5yxj/mac/input/builds/rendered",
+        "--pdflatex",
+        "/Library/TeX/texbin/pdflatex"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "seconds": 9.15082841552794,
+      "PATH": "/nonexistent"
+    },
+    {
+      "label": "generate-only",
+      "command": [
+        "/private/tmp/problemarium-p3-cdc-s2-ek26kqr6/mac/target/release/problemarium",
+        "--format=json",
+        "build",
+        "--source-root",
+        "/private/tmp/problemarium-p3-cdc-s3-ju6a5yxj/mac/input",
+        "--output",
+        "/private/tmp/problemarium-p3-cdc-s3-ju6a5yxj/mac/input/builds/generated-only",
+        "--pdflatex",
+        "/definitely/missing/renderer",
+        "--generate-only"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "seconds": 1.6082773730158806,
+      "PATH": "/nonexistent"
+    },
+    {
+      "label": "existing-output",
+      "command": [
+        "/private/tmp/problemarium-p3-cdc-s2-ek26kqr6/mac/target/release/problemarium",
+        "--format=json",
+        "build",
+        "--source-root",
+        "/private/tmp/problemarium-p3-cdc-s3-ju6a5yxj/mac/input",
+        "--output",
+        "/private/tmp/problemarium-p3-cdc-s3-ju6a5yxj/mac/input/builds/prior",
+        "--pdflatex",
+        "/Library/TeX/texbin/pdflatex"
+      ],
+      "exit": 1,
+      "expected": 1,
+      "seconds": 0.006227539852261543,
+      "PATH": "/nonexistent"
+    },
+    {
+      "label": "fresh-perl",
+      "command": [
+        "/opt/homebrew/bin/perl",
+        "/private/tmp/problemarium-p3-cdc-s3-ju6a5yxj/mac/input/Archive.pl",
+        "--source-root",
+        "/private/tmp/problemarium-p3-cdc-s3-ju6a5yxj/mac/input",
+        "--output",
+        "/private/tmp/problemarium-p3-cdc-s3-ju6a5yxj/mac/input/builds/perl-reference",
+        "--pdflatex",
+        "/Library/TeX/texbin/pdflatex"
+      ],
+      "exit": 0,
+      "PATH": "normal tool PATH"
+    }
+  ],
+  "check": {
+    "artifacts": [],
+    "collection": "main",
+    "counts": {
+      "attachments": 40,
+      "problems": 213,
+      "topics": 20
+    },
+    "diagnostic": null,
+    "environment": {
+      "builder_version": "2.0.0-dev",
+      "compiler": "rustc 1.95.0 (59807616e 2026-04-14)",
+      "packages": [
+        "geometry.sty",
+        "graphicx.sty",
+        "amssymb.sty",
+        "verbatim.sty",
+        "float.sty",
+        "amsmath.sty",
+        "hyperref.sty"
+      ],
+      "pdflatex": "/usr/local/texlive/2020/bin/x86_64-darwin/pdflatex",
+      "tex_version": "pdfTeX 3.14159265-2.6-1.40.21 (TeX Live 2020)"
+    },
+    "operation": "check",
+    "outcome": "success",
+    "output": null,
+    "ready": true,
+    "rendered": false,
+    "retained_stage": null,
+    "schema_version": 1
+  },
+  "topics": 20,
+  "problems": 213,
+  "attachments": 40,
+  "pages": 683,
+  "all_perl_semantics_order_equal": true,
+  "driver_geometry_text_bytes_equal": true,
+  "all_exports_match_source": true,
+  "source_original_entries": 2280,
+  "source_original_files": 1927,
+  "source_unchanged": true,
+  "permitted_derived_subtree": "/private/tmp/problemarium-p3-cdc-s3-ju6a5yxj/mac/input/builds",
+  "source_root_directory_mtime_excluded": true,
+  "prior_sentinel_identity_bytes_unchanged": true,
+  "data_source_has_no_git_or_Cargo": true,
+  "runtime_PATH": "/nonexistent",
+  "interruptions": [
+    {
+      "signal": 2,
+      "command": [
+        "/private/tmp/problemarium-p3-cdc-s2-ek26kqr6/mac/target/release/problemarium",
+        "--format=json",
+        "build",
+        "--source-root",
+        "/private/tmp/problemarium-p3-cdc-s3-ju6a5yxj/mac/input",
+        "--output",
+        "/private/tmp/problemarium-p3-cdc-s3-ju6a5yxj/mac/input/builds/interrupt-2",
+        "--pdflatex",
+        "/Library/TeX/texbin/pdflatex"
+      ],
+      "exit": 130,
+      "renderer_pids": [
+        35706
+      ],
+      "process_groups": [
+        35706
+      ],
+      "nonempty_actual_log": "/private/tmp/problemarium-p3-cdc-s3-ju6a5yxj/mac/input/builds/.problemarium-build-usmmTp/archive/pdflatex-pass-1.log",
+      "retained_stage": "/private/tmp/problemarium-p3-cdc-s3-ju6a5yxj/mac/input/builds/.problemarium-build-usmmTp",
+      "retained_dev": 16777229,
+      "retained_ino": 463157270,
+      "owned_processes_stopped": true,
+      "group_absent": true,
+      "no_publication": true,
+      "no_artifact_claims": true
+    },
+    {
+      "signal": 15,
+      "command": [
+        "/private/tmp/problemarium-p3-cdc-s2-ek26kqr6/mac/target/release/problemarium",
+        "--format=json",
+        "build",
+        "--source-root",
+        "/private/tmp/problemarium-p3-cdc-s3-ju6a5yxj/mac/input",
+        "--output",
+        "/private/tmp/problemarium-p3-cdc-s3-ju6a5yxj/mac/input/builds/interrupt-15",
+        "--pdflatex",
+        "/Library/TeX/texbin/pdflatex"
+      ],
+      "exit": 143,
+      "renderer_pids": [
+        35740
+      ],
+      "process_groups": [
+        35740
+      ],
+      "nonempty_actual_log": "/private/tmp/problemarium-p3-cdc-s3-ju6a5yxj/mac/input/builds/.problemarium-build-70Evs8/archive/pdflatex-pass-1.log",
+      "retained_stage": "/private/tmp/problemarium-p3-cdc-s3-ju6a5yxj/mac/input/builds/.problemarium-build-70Evs8",
+      "retained_dev": 16777229,
+      "retained_ino": 463158894,
+      "owned_processes_stopped": true,
+      "group_absent": true,
+      "no_publication": true,
+      "no_artifact_claims": true
+    }
+  ],
+  "consumer_pdf_sha256": "317648829bc775dada0035e6032c354a8754d2e190796cdd71ebdb95c6c22655",
+  "perl_pdf_sha256": "fba012489a4659616e7ae8d097b14a65d33214d134a33555f6638b5beba5ba87"
+}

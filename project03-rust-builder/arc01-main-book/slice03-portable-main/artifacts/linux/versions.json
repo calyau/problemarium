@@ -1,0 +1,22 @@
+{
+  "uid": 1000,
+  "uname": "Linux 3570b87869e9 7.0.14-linuxkit #1 SMP PREEMPT Mon Nov 16 18:31:34 UTC 2026 aarch64 GNU/Linux",
+  "rustc": "rustc 1.95.0 (59807616e 2026-04-14)\nbinary: rustc\ncommit-hash: 59807616e1fa2540724bfbac14d7976d7e4a3860\ncommit-date: 2026-04-14\nhost: aarch64-unknown-linux-gnu\nrelease: 1.95.0\nLLVM version: 22.1.2\n",
+  "cargo": "cargo 1.95.0 (f2d3ce0bd 2026-03-21)",
+  "pdflatex_path": "/usr/bin/pdflatex",
+  "pdflatex": "pdfTeX 3.141592653-2.6-1.40.24 (TeX Live 2022/Debian)",
+  "perl_path": "/usr/bin/perl",
+  "perl": [
+    "This is perl 5, version 36, subversion 0 (v5.36.0) built for aarch64-linux-gnu-thread-multi",
+    "(with 83 registered patches, see perl -V for more detail)"
+  ],
+  "pdfinfo": "pdfinfo version 22.12.0",
+  "pdftotext": "pdftotext version 22.12.0",
+  "pypdf": "3.4.1",
+  "texmf_casefold_search": "0",
+  "tmp_case_sensitive": true,
+  "source_pin": "2e5ec8302601301f284b063b1b8bdd6da52399bb",
+  "reference": "fc63ef9fc03a65a6cf740666341f5c5db5be926f",
+  "source_has_git": false,
+  "source_has_cargo": false
+}

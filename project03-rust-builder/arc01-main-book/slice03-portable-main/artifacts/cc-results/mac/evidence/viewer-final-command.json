@@ -1,0 +1,17 @@
+{
+  "argv": [
+    "node",
+    "/private/tmp/problemarium-p3-viewer-2xq_at8_/check_bundle.mjs",
+    "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project03-rust-builder/arc01-main-book/slice03-portable-main/artifacts/consumer/mac/viewer-config.json",
+    "/private/tmp/problemarium-p3-s3-cc-jAmLNy/mac/viewer-results-pypdf-final"
+  ],
+  "exit": 0,
+  "seconds": 7.338,
+  "result": "/private/tmp/problemarium-p3-s3-cc-jAmLNy/mac/viewer-results-pypdf-final/viewer-results.json",
+  "status": "PASS",
+  "downloads": 40,
+  "passed": 40,
+  "errors": [],
+  "external_requests": [],
+  "browser": "159.0.8154.58"
+}

@@ -1,0 +1,18 @@
+{
+  "platform": "macOS aarch64",
+  "source_pin": "2e5ec8302601301f284b063b1b8bdd6da52399bb",
+  "reference": "fc63ef9fc03a65a6cf740666341f5c5db5be926f",
+  "binary_sha256": "57b352675de3b5756ad4619010860ed1aa2ff4679ace902c45392b1e5e6453ab",
+  "rustc": "rustc 1.95.0 (59807616e 2026-04-14), host aarch64-apple-darwin",
+  "cargo": "cargo 1.95.0 (f2d3ce0bd 2026-03-21)",
+  "perl": "Perl 5.44.0",
+  "pdflatex_path": "/Library/TeX/texbin/pdflatex",
+  "pdflatex": "pdfTeX 3.14159265-2.6-1.40.21 (TeX Live 2020)",
+  "pdfinfo": "Poppler 26.04.0",
+  "pdftotext": "Poppler 26.04.0",
+  "source_has_git": false,
+  "source_has_cargo": false,
+  "census_before_after_equal_excluding_builds": true,
+  "census_entries": 2280,
+  "census_files": 1927
+}

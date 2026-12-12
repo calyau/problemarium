@@ -1,0 +1,40 @@
+{
+  "mac": {
+    "status": "PASS",
+    "book": "mac/archive/Archive.pdf",
+    "pages": 683,
+    "expected_downloads": 40,
+    "actual_clicks": 40,
+    "passed": 40,
+    "errors": [],
+    "request_count": 80,
+    "request_paths_all_relative_loopback": true,
+    "browser": "159.0.8154.58",
+    "viewer": "PDF.js 6.5.438, prepared official distribution",
+    "limits": "No native Preview, file://, Firefox GUI or universal-viewer claim.",
+    "cc_ui_tested_pdf_sha256": "2bd6668d8cb9d5fce170aebcf3f5dd250f315d8cfe2af6a56094bcfef7b1a3bd",
+    "ui_result": "artifacts/cc-results/mac/viewer/viewer-results.json",
+    "cc_pdf_path": "/private/tmp/problemarium-p3-s3-cc-jAmLNy/ui-tested-bundles/mac/archive/Archive.pdf",
+    "canonical_pdf_sha256": "317648829bc775dada0035e6032c354a8754d2e190796cdd71ebdb95c6c22655",
+    "canonical_exports_match": true
+  },
+  "linux": {
+    "status": "PASS",
+    "book": "linux/archive/Archive.pdf",
+    "pages": 683,
+    "expected_downloads": 40,
+    "actual_clicks": 40,
+    "passed": 40,
+    "errors": [],
+    "request_count": 80,
+    "request_paths_all_relative_loopback": true,
+    "browser": "159.0.8154.58",
+    "viewer": "PDF.js 6.5.438, prepared official distribution",
+    "limits": "No native Preview, file://, Firefox GUI or universal-viewer claim.",
+    "cc_ui_tested_pdf_sha256": "98591c465e4b1acffc731f7d1c74da3f56cc579a55457101fdfcff0d74615cb3",
+    "ui_result": "artifacts/cc-results/linux/viewer/viewer-results.json",
+    "cc_pdf_path": "/private/tmp/problemarium-p3-s3-cc-jAmLNy/ui-tested-bundles/linux/archive/Archive.pdf",
+    "canonical_pdf_sha256": "4ab7780041e9b5b993a9bd47eeb978d54c02d16333f73f7fd97f0053b03a6814",
+    "canonical_exports_match": true
+  }
+}

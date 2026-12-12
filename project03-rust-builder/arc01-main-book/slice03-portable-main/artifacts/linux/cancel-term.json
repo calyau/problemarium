@@ -1,0 +1,58 @@
+{
+  "case": "term",
+  "signal": "SIGTERM",
+  "exit": 143,
+  "expected_exit": 143,
+  "observed_before_signal": {
+    "renderer": {
+      "pid": 1585,
+      "ppid": 1583,
+      "pgid": 1585,
+      "state": "R",
+      "command": "/usr/bin/pdflatex -no-shell-escape -halt-on-error -interaction=nonstopmode Archive.tex "
+    },
+    "stage": "/tmp/data-source/builds/.problemarium-build-dItgrO",
+    "pass_log_bytes": 99
+  },
+  "stdout": "{\"artifacts\":[],\"collection\":\"main\",\"counts\":{\"attachments\":40,\"problems\":213,\"topics\":20},\"diagnostic\":{\"cause\":null,\"code\":\"E_CANCELLED\",\"message\":\"build cancelled by signal 15\",\"path\":null,\"path_bytes_hex\":null,\"stage\":\"rendering\"},\"operation\":\"build\",\"outcome\":\"error\",\"output\":null,\"rendered\":null,\"retained_stage\":\"/tmp/data-source/builds/.problemarium-build-dItgrO\",\"schema_version\":1}\n",
+  "stderr": "",
+  "envelope": {
+    "artifacts": [],
+    "collection": "main",
+    "counts": {
+      "attachments": 40,
+      "problems": 213,
+      "topics": 20
+    },
+    "diagnostic": {
+      "cause": null,
+      "code": "E_CANCELLED",
+      "message": "build cancelled by signal 15",
+      "path": null,
+      "path_bytes_hex": null,
+      "stage": "rendering"
+    },
+    "operation": "build",
+    "outcome": "error",
+    "output": null,
+    "rendered": null,
+    "retained_stage": "/tmp/data-source/builds/.problemarium-build-dItgrO",
+    "schema_version": 1
+  },
+  "requested_output_exists": false,
+  "retained_stage": "/tmp/data-source/builds/.problemarium-build-dItgrO",
+  "retained_stage_exists": true,
+  "retained_stage_matches_observed": true,
+  "retained_pass_log": "/tmp/data-source/builds/.problemarium-build-dItgrO/archive/pdflatex-pass-1.log",
+  "retained_pass_log_bytes": 99,
+  "owned_process_group_remaining": [],
+  "sentinel": {
+    "path": "/tmp/previous-product/sentinel.bin",
+    "inode": 2360834,
+    "sha256": "31bdf71454c0381be98baa72bd88685468e54bbe6aa19b37827746a564d59b9d",
+    "bytes": 34
+  },
+  "retained_stage_copy": "/tmp/results/cancel-term-retained-stage",
+  "retained_pass_log_copy": "/tmp/results/cancel-term-retained-stage/archive/pdflatex-pass-1.log",
+  "pass": true
+}

@@ -1,0 +1,17 @@
+{
+  "argv": [
+    "/opt/homebrew/bin/perl",
+    "Archive.pl",
+    "--source-root",
+    "/private/tmp/problemarium-p3-s3-cc-jAmLNy/mac/data-source",
+    "--output",
+    "/private/tmp/problemarium-p3-s3-cc-jAmLNy/mac/perl-output",
+    "--pdflatex",
+    "/Library/TeX/texbin/pdflatex"
+  ],
+  "cwd": "/private/tmp/problemarium-p3-s3-cc-jAmLNy/mac/data-source",
+  "exit": 0,
+  "seconds": 6.616,
+  "stdout": "Built 213 problems in '/private/tmp/problemarium-p3-s3-cc-jAmLNy/mac/perl-output'\n",
+  "stderr": ""
+}

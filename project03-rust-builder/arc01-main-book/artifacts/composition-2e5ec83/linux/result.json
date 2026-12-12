@@ -1,0 +1,65 @@
+{
+  "source_pin": "2e5ec8302601301f284b063b1b8bdd6da52399bb",
+  "reference_pin": "fc63ef9fc03a65a6cf740666341f5c5db5be926f",
+  "uid": 1000,
+  "commands": [
+    {
+      "name": "check",
+      "command": [
+        "/tmp/target/release/problemarium",
+        "--format=json",
+        "check",
+        "--source-root",
+        "/tmp/input",
+        "--pdflatex",
+        "/usr/bin/pdflatex"
+      ],
+      "exit": 0,
+      "PATH": "/nonexistent"
+    },
+    {
+      "name": "generate",
+      "command": [
+        "/tmp/target/release/problemarium",
+        "--format=json",
+        "build",
+        "--source-root",
+        "/tmp/input",
+        "--output",
+        "/tmp/input/builds/arc-composition-generate",
+        "--generate-only",
+        "--pdflatex",
+        "/missing/renderer"
+      ],
+      "exit": 0,
+      "PATH": "/nonexistent"
+    },
+    {
+      "name": "render",
+      "command": [
+        "/tmp/target/release/problemarium",
+        "--format=json",
+        "build",
+        "--source-root",
+        "/tmp/input",
+        "--output",
+        "/tmp/input/builds/arc-composition-full",
+        "--pdflatex",
+        "/usr/bin/pdflatex"
+      ],
+      "exit": 0,
+      "PATH": "/nonexistent"
+    }
+  ],
+  "counts": {
+    "attachments": 40,
+    "problems": 213,
+    "topics": 20
+  },
+  "source_entries_unchanged": 2280,
+  "semantic_inventory_equal_to_native_S3": true,
+  "full_text_geometry_equal_to_native_S3": true,
+  "all40export_hashes_equal": true,
+  "real_rendered_pdf_sha256": "f7df54cb65550fcfe98f47e8fe1aad5c6c3c8b3ae490f5d1fca0074989bb5d0e",
+  "final_delivery_remains_frozen_UI_tested_S3_consumer": true
+}

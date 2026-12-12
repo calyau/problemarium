@@ -2,10 +2,10 @@
 
 arc: arc01-main-book
 project: project03-rust-builder
-status: active
+status: engineering complete; proposed-done pending Duncan composition review
 created: 2026-11-30
 revised: 2026-12-12
-plan-version: 1.10
+plan-version: 1.11
 source-reference: fc63ef9fc03a65a6cf740666341f5c5db5be926f
 planning-base: eb8f4bf
 
@@ -16,8 +16,8 @@ PDF, its generated inputs, inventory, geometry, and canonical downloads. The
 CLI reads TOML, reports machine results, preserves input, and publishes only
 a complete output to a destination it can atomically claim.
 
-The integration destination is active release/2.0.x. S1 is accepted; S2 is
-authorized under the recorded Arc1 Autonomous arrangement.
+The integration destination is release/2.0.x at2e5ec83. All three slices are
+independently accepted; final Arc composition/Duncan review remains pending.
 
 ## Inputs and applicability
 
@@ -335,9 +335,25 @@ attachment ordering and immutable oracle correction; S3 boundary unchanged.
 
 Accepted runtime2e5ec83/referencefc63; S3 evidence-only consumer plan/ledger and
 cc-prompt.md are issued under arc01-main-book/slice03-portable-main. Same selected
-CDC/CC continue; no source change or additional reviewer context is authorized.
+CDC/CC continue; no source change is assigned; no additional reviewer context was commissioned.
 Native Mac/Linux full workflows and real full-engine interruption plus actual
 40download UI checks for each output use existing substrate. The prepared
 Mac PDF.js/Chrome reader tests both native-generated PDFs; no native LinuxGUI
 claim or universal Preview/file reader promise. Arc1 remains the endpoint,
 with final Operator composition review after concrete complete handoff.
+
+## Arc 1 engineering endpoint — 2026-12-12
+
+S1/S2/S3 are independently closed (13/10/8 rows). Runtime remains clean
+2e5ec8302601301f284b063b1b8bdd6da52399bb against current referencefc63ef9;
+frozen408 S1 evidence is preserved. Native full-book consumer proof,80actual
+reader downloads and separate actual integrated check/generate-only/render
+composition passed on Mac/Linux. Final closure/retrospective and reconciled
+ledgers are in arc01-main-book (relative to the Project3 root).
+
+Arc1 is engineering complete/proposed-done. A1-DOD and P3-A1 remain open solely
+for the existing Duncan composition review, attributed in closing-report.md.
+No additional reviewer context was commissioned; Duncan owns that recorded
+gate. No Arc2/M2, push/tag/publication or Rust-to-protected merge is authorized.
+Prior assignment/open-row paragraphs are historical checkpoints; current tables
+and this endpoint disposition govern.

@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "node",
+    "/private/tmp/problemarium-p3-viewer-2xq_at8_/check_bundle.mjs",
+    "/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project03-rust-builder/arc01-main-book/slice03-portable-main/artifacts/cc-results/linux/viewer-config.json",
+    "/private/tmp/problemarium-p3-s3-cc-jAmLNy/linux/viewer-results-pypdf-final"
+  ],
+  "exit": 0,
+  "status": "PASS",
+  "clicks": 40,
+  "passed": 40,
+  "errors": [],
+  "browser": "159.0.8154.58",
+  "initial_setup_retry": "First invocation could not create a result directory because its parent did not exist. Parent was created before the successful run; no product behavior was exercised by the failed setup attempt."
+}

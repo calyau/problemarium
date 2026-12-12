@@ -1,6 +1,6 @@
 # Slice3 — Portable main consumer and reader acceptance
 
-status: active
+status: closed
 plan-version: 1.0
 source: 2e5ec8302601301f284b063b1b8bdd6da52399bb
 reference: fc63ef9fc03a65a6cf740666341f5c5db5be926f
@@ -139,3 +139,10 @@ to the arc. CDC independently reproduces fresh native consumer workflows and
 all80reader actions, reviews exact source/evidence and closes S3 with its own
 verification/retrospective. Arc1 then has a separate composition run/walk,
 closure/retro and Duncan gate; no automatic next-arc advancement.
+
+## Closure checkpoint — 2026-12-12
+
+All eight rows independently accepted at2e5ec83 after native consumer, full
+real-engine interruption and80actual reader downloads; CC return/bubble-up and
+CDC retrospective reviewed. See cdc-verification.md. No source change or
+deferral. Existing Arc composition/Duncan gate remains separately pending.

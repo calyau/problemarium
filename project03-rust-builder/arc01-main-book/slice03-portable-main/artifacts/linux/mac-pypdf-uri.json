@@ -1,0 +1,174 @@
+{
+  "pdf": "/tmp/mac-reference/Archive.pdf",
+  "pages": 683,
+  "uri_actions": [
+    {
+      "page": 29,
+      "uri": "Auxfiles/04-Mechanical-Systems/005-Blocked-Springs/eqpos.m"
+    },
+    {
+      "page": 29,
+      "uri": "Auxfiles/04-Mechanical-Systems/005-Blocked-Springs/pos.m"
+    },
+    {
+      "page": 38,
+      "uri": "Auxfiles/04-Mechanical-Systems/011-Crashworthiness/eqpos2.m"
+    },
+    {
+      "page": 38,
+      "uri": "Auxfiles/04-Mechanical-Systems/011-Crashworthiness/pos2.m"
+    },
+    {
+      "page": 147,
+      "uri": "Auxfiles/15-MATLAB-and-Simulink/001-Spirograph/spirograph.m"
+    },
+    {
+      "page": 157,
+      "uri": "Auxfiles/16-Case-Studies/006-Pinewood-Derby-3/car.m"
+    },
+    {
+      "page": 157,
+      "uri": "Auxfiles/16-Case-Studies/006-Pinewood-Derby-3/carvisc.m"
+    },
+    {
+      "page": 281,
+      "uri": "Auxfiles/03-Higher-Order-Systems/002-structure-higher/structurehighersol.m"
+    },
+    {
+      "page": 293,
+      "uri": "Auxfiles/04-Mechanical-Systems/005-Blocked-Springs/Eqblockedspringssol.m"
+    },
+    {
+      "page": 294,
+      "uri": "Auxfiles/04-Mechanical-Systems/005-Blocked-Springs/blockedspringssol.m"
+    },
+    {
+      "page": 311,
+      "uri": "Auxfiles/04-Mechanical-Systems/011-Crashworthiness/Eqcrashworthinesssol.m"
+    },
+    {
+      "page": 311,
+      "uri": "Auxfiles/04-Mechanical-Systems/011-Crashworthiness/crashworthinesssol.m"
+    },
+    {
+      "page": 330,
+      "uri": "Auxfiles/04-Mechanical-Systems/021-Sliding-Damped/slidingsol.m"
+    },
+    {
+      "page": 337,
+      "uri": "Auxfiles/04-Mechanical-Systems/024-Car-Suspension-2/carsuspension2sol.m"
+    },
+    {
+      "page": 350,
+      "uri": "Auxfiles/04-Mechanical-Systems/028-massspringdampers-1/msdsol.m"
+    },
+    {
+      "page": 367,
+      "uri": "Auxfiles/06-Fluid-Systems/003-shower/showersol.m"
+    },
+    {
+      "page": 375,
+      "uri": "Auxfiles/07-Thermal-Systems/002-thermalblock1/thermalblocksol.m"
+    },
+    {
+      "page": 379,
+      "uri": "Auxfiles/07-Thermal-Systems/003-thermalblock2/thermalblock2sol.m"
+    },
+    {
+      "page": 384,
+      "uri": "Auxfiles/07-Thermal-Systems/004-transistor/transistorsol.m"
+    },
+    {
+      "page": 428,
+      "uri": "http://web.mit.edu/2.003/www/activlab/activlab.html"
+    },
+    {
+      "page": 428,
+      "uri": "Auxfiles/10-Differential-Equations/001-diff-eq-1/diffplot1sol.m"
+    },
+    {
+      "page": 431,
+      "uri": "http://web.mit.edu/2.003/www/ActivLab/activlab.html"
+    },
+    {
+      "page": 432,
+      "uri": "Auxfiles/10-Differential-Equations/002-diff-eq-2/diff2sol.m"
+    },
+    {
+      "page": 434,
+      "uri": "Auxfiles/10-Differential-Equations/003-diff-eq-3/diff3sol.m"
+    },
+    {
+      "page": 437,
+      "uri": "Auxfiles/10-Differential-Equations/004-euler-theorem-1/euler1sol.m"
+    },
+    {
+      "page": 445,
+      "uri": "Auxfiles/10-Differential-Equations/010-zsr-2/zsrsol.m"
+    },
+    {
+      "page": 486,
+      "uri": "Auxfiles/12-Signals,-Transforms,-and-Transfer-Functions/010-spring-mass-system/springmasssol.m"
+    },
+    {
+      "page": 489,
+      "uri": "Auxfiles/12-Signals,-Transforms,-and-Transfer-Functions/011-Transfer-Function/tfsol.m"
+    },
+    {
+      "page": 530,
+      "uri": "Auxfiles/15-MATLAB-and-Simulink/001-Spirograph/spirographsol.m"
+    },
+    {
+      "page": 531,
+      "uri": "Auxfiles/15-MATLAB-and-Simulink/001-Spirograph/spisol.m"
+    },
+    {
+      "page": 542,
+      "uri": "Auxfiles/16-Case-Studies/002-CD-Player-2/EqVelFdbksol.m"
+    },
+    {
+      "page": 543,
+      "uri": "Auxfiles/16-Case-Studies/002-CD-Player-2/velfdbksol.m"
+    },
+    {
+      "page": 552,
+      "uri": "Auxfiles/16-Case-Studies/006-Pinewood-Derby-3/carsol.m"
+    },
+    {
+      "page": 552,
+      "uri": "Auxfiles/16-Case-Studies/006-Pinewood-Derby-3/carviscsol.m"
+    },
+    {
+      "page": 558,
+      "uri": "Auxfiles/16-Case-Studies/008-Pinewood-Derby-5/car2sol.m"
+    },
+    {
+      "page": 559,
+      "uri": "Auxfiles/16-Case-Studies/008-Pinewood-Derby-5/cardragsol.m"
+    },
+    {
+      "page": 562,
+      "uri": "Auxfiles/16-Case-Studies/009-Engine-Block-Vibration-1/enginebodesol.m"
+    },
+    {
+      "page": 565,
+      "uri": "Auxfiles/16-Case-Studies/010-Engine-Block-Vibration-2/enginevibration2sol.m"
+    },
+    {
+      "page": 568,
+      "uri": "Auxfiles/16-Case-Studies/011-Engine-Block-Vibration-3/EqEngStartsol.m"
+    },
+    {
+      "page": 568,
+      "uri": "Auxfiles/16-Case-Studies/011-Engine-Block-Vibration-3/engstartsol.m"
+    },
+    {
+      "page": 601,
+      "uri": "Auxfiles/16-Case-Studies/027-Plate-On-Springs-Damped-6/eqpossol.m"
+    },
+    {
+      "page": 601,
+      "uri": "Auxfiles/16-Case-Studies/027-Plate-On-Springs-Damped-6/possol.m"
+    }
+  ]
+}

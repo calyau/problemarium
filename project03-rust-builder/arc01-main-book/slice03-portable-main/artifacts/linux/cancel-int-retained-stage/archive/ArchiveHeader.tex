@@ -1,0 +1,189 @@
+%This file was created by the perlscript Archive.pl and any changes made by hand will be overwritten the next time the script is run unless the file is moved / renamed% 
+
+%ArchiveHeader.tex and variants created by Ross Hatten.
+%Modified by Larry Hawe.
+%Last Modified by Larry Hawe.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+ 
+\documentclass[11pt]{report}
+\usepackage[cp1252]{inputenc}
+\usepackage[margin=1.0in,nohead, foot=.5in]{geometry}	%Sets 1 inch margins
+\usepackage{graphicx}				%Allows graphic usage
+\DeclareGraphicsRule{.pdf}{pdf}{.pdf}{}
+\DeclareGraphicsRule{.pdF}{pdf}{.pdF}{}
+\DeclareGraphicsRule{.pDf}{pdf}{.pDf}{}
+\DeclareGraphicsRule{.pDF}{pdf}{.pDF}{}
+\DeclareGraphicsRule{.Pdf}{pdf}{.Pdf}{}
+\DeclareGraphicsRule{.PdF}{pdf}{.PdF}{}
+\DeclareGraphicsRule{.PDf}{pdf}{.PDf}{}
+\DeclareGraphicsRule{.PDF}{pdf}{.PDF}{}
+\usepackage{amssymb}				%AMS Math Library
+\usepackage{verbatim}				%Package for verbatim input for script inclusion
+\usepackage{float}					%Advanced Package for floating figures ([H] produces better results than [htbp])
+\usepackage{amsmath}				%AMS Math Library
+\usepackage[bookmarksopen, bookmarksopenlevel=1, bookmarksnumbered, colorlinks, linkcolor=black,
+  					pdfstartview=FitH, hypertexnames=false]{hyperref}
+  						 							%Hyperlinking in the PDF document, see hyperref documentation
+  						 							%bookmarksopen					PDF opens with bookmarks open
+  						 							%bookmarksopenlevel=1   PDF opens with bookmarks open to first level
+  						 							%bookmarksnumbered			Problem Numbering Scheme
+  						 							%colorlinks							Color hyperlinks. Prevents red box around links.
+  						 							%linkcolor=black				PDF hyperlink color black (default was red)
+  						 							%pdfstartview=FitH			PDF starting view fits to page height
+  						 							%hypertexnames=false		Prevents hyperref from trying to automatically name links. Do not remove! 
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%Define numbering scheme for document.
+\def\thesection{\arabic{section}}
+\def\theequation{\arabic{equation}}
+\def\thefigure{\arabic{section}.\arabic{subsection}.\arabic{figure}}
+\def\thechapter{}
+\renewcommand{\labelenumi}{(\alph{enumi})}
+\renewcommand{\labelenumii}{(\roman{enumii})}
+
+
+%Paragraph formatting standard with no indentation.
+\parindent=0in
+
+%Gmode. Defines extension to use for graphics. Set to either pdf or eps.
+\def\gmode{pdf}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%Define new commands used to create Archive. These commands are not used in individual tex files.
+
+%Topic, command provide tree structure. Topics correspond to directories in ``Problems'' folder.
+\newcommand{\topic}[2]{\clearpage \newpage \section{#1} \def\topicdir{../Problems/#2/} \def\pmTopic{#2}}
+
+%Inputproblem, command to input single tex file into document. Used for Problems.
+\newcommand{\inputproblem}[4]{\subsection{#1} \def\problemdir{\topicdir #2/} \def\problempath{\problemdir #3} \def\problemfiglabel{\problemdir Prob} \def\pmProblem{#2}\def\pmRole{P}\def\pmActive{1}\pmStableLabel{\pmCollection/\pmTopic/#2/P}\pmAliasLabel{#4} \input{\problempath} \def\problem{#2} \setcounter{figure}{0} \setcounter{equation}{0}}
+
+%Inputsolution, command to input single tex file into document. Used for Solutions.
+\newcommand{\inputsolution}[4]{\subsection{#1} \def\problemdir{\topicdir #2/} \def\problempath{\problemdir #3} \def\problemfiglabel{\problemdir Sol}\def\pmProblem{#2}\def\pmRole{S}\def\pmActive{1}\pmStableLabel{\pmCollection/\pmTopic/#2/S}\pmAliasLabel{#4} \input{\problempath} \def\problem{#2} \setcounter{figure}{0} \setcounter{equation}{0}}
+
+%Inputnosolution, command to input default tex file when solution not present.  
+\newcommand{\inputnosolution}[4]{\subsection{#1} \def\problemdir{} \def\problempath{nosolution} \def\pmProblem{#2}\def\pmRole{S}\def\pmActive{1}\def\pmSolutionState{#3}\pmStableLabel{\pmCollection/\pmTopic/#2/S}\pmAliasLabel{#4} \input{\problempath} \def\problem{#2} \setcounter{figure}{0} \setcounter{equation}{0}}
+
+%Inputscript, command to input MATLAB m-file into document at end of a problem.
+\newcommand{\inputscript}[3]{ \subsubsection{#1} \href{Auxfiles/#3}{Download} \def\problemdir{\topicdir #2/} \fontsize{8}{10} \verbatiminput{\problemdir/#1} \normalsize }
+
+%Inputfile, command for a video or other downloadable attachment.
+\newcommand{\inputfile}[1]{\subsubsection{Attachment} \href{Auxfiles/#1}{Download}}
+
+%Problabel, command to label problems. Used by Inputproblem and	Inputnosolution.
+\newcommand{\problabel}[1]{\label{prob:#1}}
+%Figlable, command to label figures. Used by Fig.
+\newcommand{\figlabel}[1]{\label{fig:#1 \problemfiglabel}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%Reference declarations are emitted by the Perl builder before either book phase.
+\def\pmCollection{Problems}
+\def\pmPlaceholderState{placeholder}
+\def\pmDeclareStable#1{\edef\pmHash{\pdfmdfivesum{\detokenize{#1}}}\expandafter\gdef\csname pm:reference:\pmHash\endcsname{#1}\edef\pmHash{\pdfmdfivesum{\detokenize{prob:#1}}}\expandafter\gdef\csname pm:global:\pmHash\endcsname{1}}
+\def\pmDeclareAlias#1#2{\edef\pmHash{\pdfmdfivesum{\detokenize{#1}}}\expandafter\gdef\csname pm:reference:\pmHash\endcsname{#2}\edef\pmHash{\pdfmdfivesum{\detokenize{prob:#1}}}\expandafter\gdef\csname pm:global:\pmHash\endcsname{1}}
+\def\pmDeclareAmbiguous#1{\edef\pmHash{\pdfmdfivesum{\detokenize{#1}}}\expandafter\gdef\csname pm:reference:\pmHash\endcsname{!ambiguous!}}
+\def\pmAmbiguousValue{!ambiguous!}
+\def\pmResolveProbref#1{\edef\pmHash{\pdfmdfivesum{\detokenize{#1}}}\ifcsname pm:reference:\pmHash\endcsname\edef\pmResolved{\csname pm:reference:\pmHash\endcsname}\ifx\pmResolved\pmAmbiguousValue\PackageError{Problemarium}{Ambiguous problem reference `#1'}{Use a stable id:Problems/.../P or /S reference.}\else\begingroup\pmBypassScopetrue\ref{prob:\pmResolved}\endgroup\fi\else\PackageError{Problemarium}{Unknown problem reference `#1'}{Use a stable id:Problems/.../P or /S reference.}\fi}
+\newcommand{\probref}[1]{\pmResolveProbref{#1}}
+\def\pmStableLabel#1{\begingroup\pmBypassScopetrue\label{prob:id:#1}\endgroup}
+\def\pmAliasLabel#1{\if\relax\detokenize{#1}\relax\else\begingroup\pmBypassScopetrue\label{prob:#1}\endgroup\fi}
+\newif\ifpmBypassScope
+\makeatletter
+\def\pmScopedKey#1{\ifpmBypassScope#1\else\ifx\pmActive\undefined#1\else\ifcsname pm:global:\pdfmdfivesum{\detokenize{#1}}\endcsname#1\else pm:\pmCollection/\pmTopic/\pmProblem/\pmRole:#1\fi\fi\fi}
+\AtBeginDocument{%
+  \global\let\pmOriginalLabel\label
+  \global\let\pmOriginalLtxLabel\ltx@label
+  \gdef\label#1{\edef\pmLabelKey{\pmScopedKey{#1}}\begingroup\pmBypassScopetrue\pmOriginalLabel{\pmLabelKey}\endgroup}%
+  \gdef\ltx@label#1{\pmOriginalLtxLabel{\pmScopedKey{#1}}}%
+  \global\let\pmOriginalRef\ref
+  \gdef\ref{\@ifstar{\pmRefStar}{\pmRefPlain}}%
+  \gdef\pmRefPlain#1{\pmOriginalRef{\pmScopedKey{#1}}}%
+  \gdef\pmRefStar#1{\pmOriginalRef*{\pmScopedKey{#1}}}%
+  \global\let\pmOriginalPageRef\pageref
+  \gdef\pageref{\@ifstar{\pmPageRefStar}{\pmPageRefPlain}}%
+  \gdef\pmPageRefPlain#1{\pmOriginalPageRef{\pmScopedKey{#1}}}%
+  \gdef\pmPageRefStar#1{\pmOriginalPageRef*{\pmScopedKey{#1}}}%
+  \global\let\pmOriginalEqref\eqref
+  \gdef\eqref#1{\begingroup\edef\pmEqKey{\pmScopedKey{#1}}\pmBypassScopetrue\pmOriginalEqref{\pmEqKey}\endgroup}%
+  \global\let\pmOriginalNameref\nameref
+  \gdef\nameref#1{\pmOriginalNameref{\pmScopedKey{#1}}}%
+}
+\makeatother
+
+%User Commands. These commands are used in individual tex files. Editing command names will require editing all tex source files.
+
+%Fig, command to place figures. First input is file name (no extension), second is size parameters (width, height, scale, rotation etc), and third is caption. 
+\newcommand{\pmfigresolve}[1]{\ifcsname pmfig:#1\endcsname\csname pmfig:#1\endcsname\else #1.\gmode\fi}
+\newsavebox{\pmOriginalFigureBox}
+\newsavebox{\pmFittedFigureBox}
+\newsavebox{\pmFigureCaptionBox}
+\newsavebox{\pmCompleteFigureBox}
+\newdimen\pmFigureWidthLimit
+\newdimen\pmFigureHeightLimit
+\newdimen\pmFigureCaptionHeight
+\newdimen\pmFigureOriginalHeight
+\newdimen\pmFigureFittedHeight
+\newdimen\pmFigureNominalLimit
+\newdimen\pmFigureRenderImageHeight
+\newdimen\pmFigureOriginalTotalHeight
+\newwrite\pmFigureGeometry
+\immediate\openout\pmFigureGeometry=figure-geometry.raw
+\AtEndDocument{\immediate\closeout\pmFigureGeometry}
+\newcommand{\fig}[3]{%
+  \def\figpath{\problemdir \pmfigresolve{#1}}%
+  \begin{figure}[H]%
+    \sbox{\pmOriginalFigureBox}{\includegraphics[#2]{\figpath}}%
+    \setbox\pmFigureCaptionBox=\vbox{\hsize=\linewidth\linewidth=\hsize\caption{#3}\figlabel{#1}}%
+    \pmFigureWidthLimit=\dimexpr\linewidth-.5pt\relax
+    \pmFigureNominalLimit=.8\textheight
+    \pmFigureHeightLimit=\dimexpr\pmFigureNominalLimit-.5pt\relax
+    \pmFigureCaptionHeight=\dimexpr\ht\pmFigureCaptionBox+\dp\pmFigureCaptionBox\relax
+    \advance\pmFigureHeightLimit by -\pmFigureCaptionHeight
+    \ifdim\pmFigureHeightLimit<1pt\PackageError{Problemarium}{Caption leaves no room for figure `#1'}{The figure and caption cannot fit within the page bound.}\fi
+    \sbox{\pmFittedFigureBox}{\usebox{\pmOriginalFigureBox}}%
+    \ifdim\wd\pmOriginalFigureBox>\pmFigureWidthLimit
+      \sbox{\pmFittedFigureBox}{\resizebox{\pmFigureWidthLimit}{!}{\usebox{\pmOriginalFigureBox}}}%
+    \fi
+    \pmFigureFittedHeight=\dimexpr\ht\pmFittedFigureBox+\dp\pmFittedFigureBox\relax
+    \ifdim\pmFigureFittedHeight>\pmFigureHeightLimit
+      \sbox{\pmFittedFigureBox}{\resizebox*{!}{\pmFigureHeightLimit}{\usebox{\pmOriginalFigureBox}}}%
+    \fi
+    \setbox\pmCompleteFigureBox=\vbox{\hbox to\linewidth{\hfil\usebox{\pmFittedFigureBox}\hfil}\nointerlineskip\usebox{\pmFigureCaptionBox}}%
+    \pmFigureOriginalHeight=\dimexpr\ht\pmOriginalFigureBox+\dp\pmOriginalFigureBox\relax
+    \pmFigureRenderImageHeight=\dimexpr\ht\pmFittedFigureBox+\dp\pmFittedFigureBox\relax
+    \pmFigureOriginalTotalHeight=\dimexpr\pmFigureOriginalHeight+\pmFigureCaptionHeight\relax
+    \pmFigureFittedHeight=\dimexpr\pmFigureRenderImageHeight+\pmFigureCaptionHeight\relax
+    \def\pmFigureScaled{no}%
+    \ifdim\wd\pmOriginalFigureBox>\wd\pmFittedFigureBox\def\pmFigureScaled{yes}\else\ifdim\pmFigureOriginalHeight>\pmFigureRenderImageHeight\def\pmFigureScaled{yes}\fi\fi%
+    \immediate\write\pmFigureGeometry{PMFIG|\pmCollection/\pmTopic/\pmProblem/\pmRole|#1|\pmfigresolve{#1}|\the\wd\pmOriginalFigureBox|\the\pmFigureOriginalTotalHeight|\the\wd\pmFittedFigureBox|\the\pmFigureFittedHeight|\the\linewidth|\the\pmFigureNominalLimit|\pmFigureScaled|\the\pmFigureOriginalHeight|\the\pmFigureRenderImageHeight|\the\pmFigureCaptionHeight|\the\dp\pmOriginalFigureBox|\the\dp\pmFittedFigureBox|END}%
+    \box\pmCompleteFigureBox
+  \end{figure}%
+}
+
+%Figref, command used to refer to figures. Single argument is figure file name (no extension).
+\newcommand{\figref}[1]{\ref{fig:#1 \problemfiglabel}}
+
+%Probref, used to refer to another problem in archive. Single argument is the problem name (as written on first line of problem tex file, or as seen in archive table of contents). If refering to the solution, add ``Solution'' to the problem name (with spaces). \probref{Pinewood Derby 4}, \probref{Pinewood Derby 5 Solution}
+\renewcommand{\probref}[1]{\pmResolveProbref{#1}}
+
+%Fileref, command to add hyperlink in document to a file in the ``Auxfiles'' Directory. First input is file name with extension, second is text to be displayed. 
+\newcommand{\fileref}[2]{\href{Auxfiles/#1}{#2}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% 
+ \begin{document}
+ 
+ \title{2.003 Problem Archive}
+ \author{David Trumper}
+ \date{Last Updated \today}
+ \maketitle
+ 
+ %Start next page, start numbering from title page (easier to print pages).
+ \newpage
+ \setcounter{page}{2}
+ \tableofcontents
+ 
+ %End of Header
+ %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%

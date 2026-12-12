@@ -1,0 +1,204 @@
+{
+  "source_pin": "2e5ec8302601301f284b063b1b8bdd6da52399bb",
+  "reference_pin": "fc63ef9fc03a65a6cf740666341f5c5db5be926f",
+  "platform": "Linux-aarch64",
+  "uid": 1000,
+  "binary_sha256": "120c082d35581a3cd267477b67e86057c7d0eb9e904735130c11e89862816475",
+  "commands": [
+    {
+      "label": "check",
+      "command": [
+        "/tmp/target/release/problemarium",
+        "--format=json",
+        "check",
+        "--source-root",
+        "/tmp/input",
+        "--pdflatex",
+        "/usr/bin/pdflatex"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "seconds": 1.0067759170015051,
+      "PATH": "/nonexistent"
+    },
+    {
+      "label": "render",
+      "command": [
+        "/tmp/target/release/problemarium",
+        "--format=json",
+        "build",
+        "--source-root",
+        "/tmp/input",
+        "--output",
+        "/tmp/input/builds/rendered",
+        "--pdflatex",
+        "/usr/bin/pdflatex"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "seconds": 8.000765252998463,
+      "PATH": "/nonexistent"
+    },
+    {
+      "label": "generate-only",
+      "command": [
+        "/tmp/target/release/problemarium",
+        "--format=json",
+        "build",
+        "--source-root",
+        "/tmp/input",
+        "--output",
+        "/tmp/input/builds/generated-only",
+        "--pdflatex",
+        "/definitely/missing/renderer",
+        "--generate-only"
+      ],
+      "exit": 0,
+      "expected": 0,
+      "seconds": 1.4147432509998907,
+      "PATH": "/nonexistent"
+    },
+    {
+      "label": "existing-output",
+      "command": [
+        "/tmp/target/release/problemarium",
+        "--format=json",
+        "build",
+        "--source-root",
+        "/tmp/input",
+        "--output",
+        "/tmp/input/builds/prior",
+        "--pdflatex",
+        "/usr/bin/pdflatex"
+      ],
+      "exit": 1,
+      "expected": 1,
+      "seconds": 0.0014846249996480765,
+      "PATH": "/nonexistent"
+    },
+    {
+      "label": "fresh-perl",
+      "command": [
+        "/usr/bin/perl",
+        "/tmp/input/Archive.pl",
+        "--source-root",
+        "/tmp/input",
+        "--output",
+        "/tmp/input/builds/perl-reference",
+        "--pdflatex",
+        "/usr/bin/pdflatex"
+      ],
+      "exit": 0,
+      "PATH": "normal tool PATH"
+    }
+  ],
+  "check": {
+    "artifacts": [],
+    "collection": "main",
+    "counts": {
+      "attachments": 40,
+      "problems": 213,
+      "topics": 20
+    },
+    "diagnostic": null,
+    "environment": {
+      "builder_version": "2.0.0-dev",
+      "compiler": "rustc 1.95.0 (59807616e 2026-04-14)",
+      "packages": [
+        "geometry.sty",
+        "graphicx.sty",
+        "amssymb.sty",
+        "verbatim.sty",
+        "float.sty",
+        "amsmath.sty",
+        "hyperref.sty"
+      ],
+      "pdflatex": "/usr/bin/pdflatex",
+      "tex_version": "pdfTeX 3.141592653-2.6-1.40.24 (TeX Live 2022/Debian)"
+    },
+    "operation": "check",
+    "outcome": "success",
+    "output": null,
+    "ready": true,
+    "rendered": false,
+    "retained_stage": null,
+    "schema_version": 1
+  },
+  "topics": 20,
+  "problems": 213,
+  "attachments": 40,
+  "pages": 683,
+  "all_perl_semantics_order_equal": true,
+  "driver_geometry_text_bytes_equal": true,
+  "all_exports_match_source": true,
+  "source_original_entries": 2280,
+  "source_original_files": 1927,
+  "source_unchanged": true,
+  "permitted_derived_subtree": "/tmp/input/builds",
+  "source_root_directory_mtime_excluded": true,
+  "prior_sentinel_identity_bytes_unchanged": true,
+  "data_source_has_no_git_or_Cargo": true,
+  "runtime_PATH": "/nonexistent",
+  "interruptions": [
+    {
+      "signal": 2,
+      "command": [
+        "/tmp/target/release/problemarium",
+        "--format=json",
+        "build",
+        "--source-root",
+        "/tmp/input",
+        "--output",
+        "/tmp/input/builds/interrupt-2",
+        "--pdflatex",
+        "/usr/bin/pdflatex"
+      ],
+      "exit": 130,
+      "renderer_pids": [
+        1559
+      ],
+      "process_groups": [
+        1559
+      ],
+      "nonempty_actual_log": "/tmp/input/builds/.problemarium-build-tfN8se/archive/pdflatex-pass-1.log",
+      "retained_stage": "/tmp/input/builds/.problemarium-build-tfN8se",
+      "retained_dev": 69,
+      "retained_ino": 2261657,
+      "owned_processes_stopped": true,
+      "group_absent": true,
+      "no_publication": true,
+      "no_artifact_claims": true
+    },
+    {
+      "signal": 15,
+      "command": [
+        "/tmp/target/release/problemarium",
+        "--format=json",
+        "build",
+        "--source-root",
+        "/tmp/input",
+        "--output",
+        "/tmp/input/builds/interrupt-15",
+        "--pdflatex",
+        "/usr/bin/pdflatex"
+      ],
+      "exit": 143,
+      "renderer_pids": [
+        1562
+      ],
+      "process_groups": [
+        1562
+      ],
+      "nonempty_actual_log": "/tmp/input/builds/.problemarium-build-kGfPD5/archive/pdflatex-pass-1.log",
+      "retained_stage": "/tmp/input/builds/.problemarium-build-kGfPD5",
+      "retained_dev": 69,
+      "retained_ino": 2263278,
+      "owned_processes_stopped": true,
+      "group_absent": true,
+      "no_publication": true,
+      "no_artifact_claims": true
+    }
+  ],
+  "consumer_pdf_sha256": "4ab7780041e9b5b993a9bd47eeb978d54c02d16333f73f7fd97f0053b03a6814",
+  "perl_pdf_sha256": "c954d416cd2f26bc790490bb96c50929c7d2277a3f46c05dc3ab1e49ff3e4867"
+}

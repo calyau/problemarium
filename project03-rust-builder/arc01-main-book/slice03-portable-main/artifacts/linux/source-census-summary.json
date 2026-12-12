@@ -1,0 +1,8 @@
+{
+  "before_entries": 2280,
+  "after_entries": 2280,
+  "before_files": 1927,
+  "after_files": 1927,
+  "equal_excluding_builds": true,
+  "allowed_derived_subtree": "/tmp/data-source/builds"
+}
