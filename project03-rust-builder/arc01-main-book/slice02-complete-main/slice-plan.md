@@ -1,6 +1,6 @@
 # Slice2 — Complete main and reconciled local workflow
 
-status: active
+status: closed
 plan-version: 1.0
 source-reference: fc63ef9fc03a65a6cf740666341f5c5db5be926f
 integration-base: 699c8cdb4fd57a9b829095736d9660a6b177dca1
@@ -190,3 +190,10 @@ task-owned temp with hashes/limits recorded. No new artifact bureaucracy.
 
 Version1.0: follows accepted S1 and explicitly authorized current-main sync;
 adds semantic readiness and local builds requirements before fullmain acceptance.
+
+## Accepted result
+
+All10 rows independently done at2e5ec83; see cdc-verification.md and
+cdc-retrospective.md. No deferrals/no-ops or new Operator gate. Full-main
+artifact is artifacts/cdc-2e5ec83/mac/consumer. S3 reader/native artifact
+composition and existing Arc1/Duncan review remain their named owners.

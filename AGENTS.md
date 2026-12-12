@@ -176,3 +176,13 @@ S2 ledger10 rows are open; current assignment is its cc-prompt.md. No new
 Operator gate is added for S2; independent CDC review closes it. Existing Arc1
 Duncan/composition gates remain. Full-main portability/reader composition is S3;
 Arc2/M2 and publication/protected-branch changes remain unauthorized.
+
+## Current execution checkpoint — S2 accepted
+
+S2 is independently closed at2e5ec8302601301f284b063b1b8bdd6da52399bb, all10
+rows done, no deferrals or new Operator gate. Canonical verification/retrospective
+and full683-page PDF+40downloads are under arc01-main-book/slice02-complete-main.
+Mac58/nativeLinux60 plus fresh full semantic/raster/URI proof passed. S3 remains
+the next authorized Arc1 slice for actual native consumer artifacts and all40
+relocated reader downloads per platform, followed by arc composition/Duncan
+review. Prior S2-open checkpoint wording records the earlier assignment state.

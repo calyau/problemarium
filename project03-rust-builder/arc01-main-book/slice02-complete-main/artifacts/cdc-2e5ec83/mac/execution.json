@@ -1,0 +1,52 @@
+{
+  "source_pin": "2e5ec8302601301f284b063b1b8bdd6da52399bb",
+  "reference": "fc63ef9fc03a65a6cf740666341f5c5db5be926f",
+  "binary_sha256": "57b352675de3b5756ad4619010860ed1aa2ff4679ace902c45392b1e5e6453ab",
+  "builds": {
+    "perl": {
+      "command": [
+        "/opt/homebrew/bin/perl",
+        "/private/tmp/problemarium-p3-s2-reference-c_y23etv/source/Archive.pl",
+        "--source-root",
+        "/private/tmp/problemarium-p3-s2-reference-c_y23etv/source",
+        "--output",
+        "/private/tmp/problemarium-p3-cdc-s2-ek26kqr6/mac/full-final/perl",
+        "--pdflatex",
+        "/Library/TeX/texbin/pdflatex"
+      ],
+      "exit": 0,
+      "seconds": 6.998377375304699,
+      "PATH": "normal host PATH"
+    },
+    "rust": {
+      "command": [
+        "/private/tmp/problemarium-p3-cdc-s2-ek26kqr6/mac/target/release/problemarium",
+        "--format=json",
+        "build",
+        "--source-root",
+        "/private/tmp/problemarium-p3-s2-reference-c_y23etv/source",
+        "--output",
+        "/private/tmp/problemarium-p3-cdc-s2-ek26kqr6/mac/full-final/rust",
+        "--pdflatex",
+        "/Library/TeX/texbin/pdflatex"
+      ],
+      "exit": 0,
+      "seconds": 8.22045704163611,
+      "PATH": "/nonexistent"
+    }
+  },
+  "check_command": [
+    "/private/tmp/problemarium-p3-cdc-s2-ek26kqr6/mac/target/release/problemarium",
+    "--format=json",
+    "check",
+    "--source-root",
+    "/private/tmp/problemarium-p3-s2-reference-c_y23etv/source",
+    "--pdflatex",
+    "/Library/TeX/texbin/pdflatex"
+  ],
+  "check_exit": 0,
+  "check_PATH": "/nonexistent",
+  "source_entries": 2281,
+  "source_files": 1927,
+  "source_census_unchanged": true
+}

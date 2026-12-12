@@ -1,0 +1,41 @@
+{
+  "reference_pin": "fc63ef9fc03a65a6cf740666341f5c5db5be926f",
+  "rust_source": "committed candidate",
+  "perl": "/private/tmp/problemarium-p3-cdc-s2-ek26kqr6/mac/full-final/perl",
+  "rust": "/private/tmp/problemarium-p3-cdc-s2-ek26kqr6/mac/full-final/rust",
+  "topics": 20,
+  "problems": 213,
+  "attachments": 40,
+  "pages": 683,
+  "pass": true,
+  "every_perl_semantic_field_equal": true,
+  "semantic_mismatches": [],
+  "allowed_additive_top_fields": [
+    "schema_version",
+    "build"
+  ],
+  "allowed_additive_input_fields": [
+    "movies",
+    "problem_scripts",
+    "solution_scripts",
+    "stem",
+    "topic_title"
+  ],
+  "full_driver_geometry_bytes_equal": true,
+  "text_bytes_equal": true,
+  "text_sha256": "0af1aae0681d659a4d8bd2fc19933a1623c8dde09e8292f65d68a7047145fd69",
+  "digests": {
+    "archive/Archive.tex": "be3481bfeda96da316256ca446f072acd9b47d825aab19c5a3f245c4bbd18d2c",
+    "archive/figure-geometry.tsv": "57a78740da6a5a2cad4dcb3d222538d704e8045449631efe2439fd0a2f302cf4"
+  },
+  "solution_states": {
+    "absent": 63,
+    "nonempty": 134,
+    "placeholder": 16
+  },
+  "figure_records": 438,
+  "every_export_matches_source_bytes": true,
+  "source_pin": "2e5ec8302601301f284b063b1b8bdd6da52399bb",
+  "geometry_records": 445,
+  "scaled_figures": 52
+}

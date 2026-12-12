@@ -45,7 +45,7 @@ lint boundary in the Slice1 parent-handle amendment. Current Slice1 assignment
 is cc-prompt-iteration02.md. All earlier obligations and all existing criterion
 IDs/statuses remain unchanged and open; API proof is not product acceptance.
 
-## Current disposition
+## Historical review-ready disposition before Duncan acceptance
 
 12 engineering rows done; S1-DOD open solely for the explicit Duncan review gate.
 No deferrals or no-ops; no S2/arc acceptance inferred.

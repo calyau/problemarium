@@ -5,7 +5,7 @@ project: project03-rust-builder
 status: active
 created: 2026-11-30
 revised: 2026-12-12
-plan-version: 1.9
+plan-version: 1.10
 source-reference: fc63ef9fc03a65a6cf740666341f5c5db5be926f
 planning-base: eb8f4bf
 
@@ -318,3 +318,15 @@ Arc2/M2 and publication/protected-branch changes remain unauthorized.
 Version1.9: S1 closure exposed the promised source-sync boundary; incorporate
 Duncan-authorizedfc63 local builds/check workflow and current source pin before
 S2. Preserve S1 acceptance and S3/full-arc gates.
+
+## S2 accepted and S3 entry
+
+S2 independently accepted at2e5ec8302601301f284b063b1b8bdd6da52399bb: all10rows,
+Mac58/Linux60, full213/40/683-page parity, safe local builds and read-only check.
+No additional slice or structural roadmap change is required. S3 retains actual
+full native consumer bundles, all40relocated reader actions per platform and
+arc composition. Reuse unchanged safety/gate evidence; do not infer browser or
+complete portability acceptance from structural URI equality alone.
+
+Version1.10: S2 bubble-up accepts complete-main/current-workflow scope, records
+attachment ordering and immutable oracle correction; S3 boundary unchanged.

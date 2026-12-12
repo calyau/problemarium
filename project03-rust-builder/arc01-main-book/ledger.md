@@ -2,19 +2,19 @@
 
 status: active
 
-All rows are open. See [arc plan](arc-plan.md) and the
+A1-01 and A1-02 are done; the remaining rows are open. See [arc plan](arc-plan.md) and the
 [project ledger](../ledger.md). Future evidence must name its source revision,
 runtime and scope, and distinguish implementation attestation from independent
 reproduction.
 
 Execution is active under the project plan's 2026-12-12 Arc 1 authority.
-All acceptance rows remain open; historical draft notes below describe prior
-planning state, not a new execution hold.
+Historical all-open notes below describe prior checkpoints; the current table
+and accepted slice records govern.
 
 | ID | Criterion | Verify | Significance | Origin | Status | Evidence | Owner |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | A1-01 | The first useful Rust PDF increment is independently accepted. | S1 open-set criteria and fresh reviewer run of the actual executable. | serious | P3-03/11/12/14/15/17/18 | done | [Accepted S1](slice01-first-pdf/cdc-verification.md#operator-acceptance-and-formal-closure--2026-12-12) | slice01-first-pdf |
-| A1-02 | The full main inventory and rendered collection match the selected reference. | Fresh Perl/Rust main builds and whole-population inventory, title/order/reference/solution-state comparison. | serious | P3-01/04/07/08 | open | Pending | slice02-complete-main |
+| A1-02 | The full main inventory and rendered collection match the selected reference. | Fresh Perl/Rust main builds and whole-population inventory, title/order/reference/solution-state comparison. | serious | P3-01/04/07/08 | done | [Accepted S2](slice02-complete-main/cdc-verification.md) | slice02-complete-main |
 | A1-03 | Configuration, default layout, and future inventory reuse compose. | Actual layered/default configuration runs, current/earlier complete-directory template selection and books ancestor guard; unchanged output/namespace bases; direct read-only library inventory/validation without TeX on added-problem/new-populated-topic fixtures, with logical identities distinct from physical paths and no hard-coded population. | serious | P3-06/16 | open | Pending | slice01-first-pdf; slice02-complete-main |
 | A1-04 | All main figures and downloads remain correct. | Whole-main figure geometry/render review and every attachment path/role/hash; relocated reader actions. | serious | P3-09/10 | open | Pending | slice02-complete-main; slice03-portable-main |
 | A1-05 | All supported build failures and competing publications preserve inputs and outputs. | Failure injections, snapshots, source-change checks, cancellation and the inherited concurrent-publication cases on macOS/Linux. | serious | P3-11/12/13/14/18 | open | Pending | slice01-first-pdf; slice03-portable-main |
@@ -60,3 +60,6 @@ Before S2, synchronize verified current main into release/2.0.x locally and
 reconcile checkout-local builds output plus environment-readiness/bootstrap
 semantics. No Perl runtime/bootstrap requirement is imposed on the Rust binary.
 No push, tag, publication, Rust→main, Arc2 or M2 is authorized.
+
+S2 all10 rows accepted at2e5ec83. A1-02 done; shared configuration/safety/docs
+and all-download/native composition rows remain open through S3/arc review.
