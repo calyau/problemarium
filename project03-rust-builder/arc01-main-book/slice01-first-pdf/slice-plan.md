@@ -679,3 +679,18 @@ Slice2, or amend the plan/baseline now. Until answered, useful old-contract
 Slice1 fixes/review continue; advancement into Slice2 and any current-main-parity
 claim are held. Prior408 records remain applicable only with their original
 source/hash/census provenance, not relabelled as new-main evidence.
+
+## Operator baseline sequencing decision — 2026-12-12
+
+Duncan explicitly selected: **finish Slice1 at408492d, then reconcile before
+opening/dispatching Slice2**. This resolves the earlier pending sequencing
+question. No repeat confirmation is required for that choice. Slice1 keeps its
+frozen408 source/generator comparison and outside-source-output contract;
+new-main behavior is not retroactively applied to its evidence or criteria.
+
+After Slice1 acceptance, CDC must inspect the then-current main delta and prepare
+concrete reconciliation of docs, behavior, acceptance and source integration
+before Slice2 is opened. Surface any material unresolved design decision through
+the existing Operator route; do not silently adopt it. Arc1 remains the endpoint,
+with no publication/push/merge/tag or M2/Arc2 authority added. Source ownership,
+model selections, current refinement01 and all open acceptance rows are unchanged.

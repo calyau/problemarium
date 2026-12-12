@@ -5,7 +5,7 @@ project: project03-rust-builder
 status: active
 created: 2026-11-30
 revised: 2026-12-12
-plan-version: 1.5
+plan-version: 1.6
 owner: Duncan McGreggor
 content-owner: David Trumper
 target-version: 2.0.0
@@ -421,3 +421,23 @@ source/hash/census provenance, not relabelled as new-main evidence.
 Slice1 observed independently advanced main/release1.1 behavior. Retained the
 selected408 execution pin, isolated an immutable oracle, and held affected
 next-slice/current-main claims pending Duncan's explicit baseline decision.
+
+## Operator baseline sequencing decision — 2026-12-12
+
+Duncan explicitly selected: **finish Slice1 at408492d, then reconcile before
+opening/dispatching Slice2**. This resolves the earlier pending sequencing
+question. No repeat confirmation is required for that choice. Slice1 keeps its
+frozen408 source/generator comparison and outside-source-output contract;
+new-main behavior is not retroactively applied to its evidence or criteria.
+
+After Slice1 acceptance, CDC must inspect the then-current main delta and prepare
+concrete reconciliation of docs, behavior, acceptance and source integration
+before Slice2 is opened. Surface any material unresolved design decision through
+the existing Operator route; do not silently adopt it. Arc1 remains the endpoint,
+with no publication/push/merge/tag or M2/Arc2 authority added. Source ownership,
+model selections, current refinement01 and all open acceptance rows are unchanged.
+
+### 1.6 — 2026-12-12 sequencing resolved
+
+Recorded Duncan's explicit finish-Slice1-at408 choice and mandatory concrete
+reconciliation before Slice2. Preserved old-pin evidence and unchanged S1 scope.

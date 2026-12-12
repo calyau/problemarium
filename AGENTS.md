@@ -79,3 +79,11 @@ The compact current preflight and reading record are in
 `arc01-main-book/slice01-first-pdf/artifacts/execution-log.md`. Issued prompts
 are immutable; corrections use numbered sibling prompts. No budgets or model
 selections need to be requested again within this unchanged authority.
+
+## Project 3 live reference drift
+
+On2026-12-12 separately owned main/release1.1 advanced tofc63ef9. Duncan then
+explicitly selected finishing Project3 Slice1 against frozen408492d before
+reconciling current main and source integration ahead of Slice2. Follow the
+project plan's Operator baseline sequencing decision; do not use live wrappers
+as408 oracles or silently repin the dedicated Rust worktree.
