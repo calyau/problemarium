@@ -1,17 +1,21 @@
-# Draft implementation prompt — First Rust PDF
+# Implementation prompt — First Rust PDF
 
-status: draft-for-review
-issued: false
+status: issued
+issued: true
 revised: 2026-12-12
 source-reference: 408492de7f60b028e7458277dab1f5f833931f45
 assignment: project03-rust-builder/arc01-main-book/slice01-first-pdf
 
 ## Authority and entry
 
-This prompt is prepared for Duncan's implementation-plan review. It has not
-been issued. Execution starts only after Duncan approves the plan, source
-branch/worktree, and contributor arrangement. Record the approved planning
-revision and source checkout before changing source.
+Duncan authorized Arc 1 Autonomous Mode execution on 2026-12-12 after any
+needed first-slice review. CDC reviewed the packet and issues this assignment.
+CDC is OpenAI gpt-6.1-sol High; CC is OpenAI gpt-6-luna High. No substitutions.
+This authority supersedes older draft-only gates in the referenced documents.
+Use the planning commit containing this issued prompt as the approved packet;
+record its actual hash during intake. Source worktree is now
+/Users/oubiwann/lab/calyau/problemarium/.worktrees/release-2.0.x on release/2.0.x,
+starting at 408492de7f60b028e7458277dab1f5f833931f45. Verify before edits.
 
 The eventual delivery is a source commit on the approved release/2.0.x
 development branch. Scope is the first usable PDF build through Rust/clap,
@@ -137,3 +141,45 @@ Updated for the cleaned `408492d` baseline and matching Arc 1/Slice 1 version
 Aligned the reading manifest, domain terms and population-growth proof with
 Arc 1/Slice 1 version 1.2. Builder parity stays first; M2's preview/apply APIs
 remain unimplemented proposals. This prompt is still unissued.
+
+## Issued execution and file ownership
+
+Implement and self-review this initial assignment; return to CDC for independent
+acceptance. Do not stop at intake/readiness. Read collaboration-framework and
+its CC intake contract plus the required manifest completely, using bounded
+reads and recovering truncation. Record source-cited readback in the existing
+artifacts/execution-log.md before dependent source edits. Prior draft footers
+are historical refresh notes, not current execution holds.
+
+CC is sole source mutation/index owner. Explicit source commit allowlist:
+Cargo.toml, Cargo.lock, rust-toolchain.toml, config/default.toml;
+src/main.rs, src/lib.rs, src/config.rs, src/collection.rs, src/discovery.rs,
+src/validation.rs, src/output.rs, src/latex.rs, src/render.rs;
+tests/common/mod.rs, tests/cli.rs, tests/build.rs, tests/output.rs;
+README.md, docs/BUILDING.md, docs/CLI.md (only if needed),
+docs/skills/generate-pdf/SKILL.md, docs/skills/generate-pdf/setup.md,
+docs/skills/generate-pdf/troubleshooting.md, .github/workflows/ci.yml.
+Private module/test-helper factoring preserving the contract may add paths,
+but report exact filenames to CDC before staging. Commit only explicit filenames,
+never git add -A or git commit -a. No source/planning mixed commits.
+Teaching trees, templates, saved books, Perl witnesses, provenance, history,
+old/, main and release/1.1.x are read-only. Inherit .gitignore unchanged.
+CDC owns plans/ledgers and planning index; CC writes only slice evidence there.
+
+Run cargo through ~/.cargo/bin if PATH needs it, with /Library/TeX/texbin for
+host TeX. Default exec currently fails on an inherited symlinked writable-root
+configuration; require_escalated is the working authorized-task route. Do not
+change Codex config to work around it. Linux image preparation is owned by root;
+coordinate through CDC before runtime tests. Linux availability does not block
+coherent implementation/host tests; acceptance cannot skip the real Linux gate.
+
+Use source-checked Confyg/Twyg/clap/rustix/signal-hook APIs, not remembered ones.
+Confyg add_file silently ignores missing files; explicitly validate requested
+file presence so E_CONFIG is preserved. Its one-source environment TOML scalar
+mapping needs observed tests for false/zero/quoted text/underscores. Keep guides'
+illustrative truthiness merges subordinate to this exact overlay contract.
+
+Follow the full Cargo and behavioral gates. CC evidence must not pretend remote
+CI ran. Keep real-TeX tests required. Missing substrate or defects are pending,
+never accepted skips. Return source commit, full row evidence and any unresolved
+limits; CDC will review and issue preserved corrections when necessary.

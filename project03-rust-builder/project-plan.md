@@ -2,10 +2,10 @@
 
 name: Rust book builder
 project: project03-rust-builder
-status: draft
+status: active
 created: 2026-11-30
 revised: 2026-12-12
-plan-version: 1.3
+plan-version: 1.4
 owner: Duncan McGreggor
 content-owner: David Trumper
 target-version: 2.0.0
@@ -343,3 +343,53 @@ Initial draft after Duncan narrowed the first Rust delivery to current builder
 functionality and confirmed PDF production through pdflatex. Records configurable
 layout, future list/status reuse, the selected crates, and the previously
 deferred publication-race acceptance. No implementation criteria are closed.
+
+## Arc 1 execution authority — 2026-12-12
+
+Duncan instructed review of the first-slice plan followed by implementation in
+Autonomous Mode, and explicitly selected OpenAI `gpt-6.1-sol` High for CDC
+and OpenAI `gpt-6-luna` High for CC. No substitutions are authorized. This
+execution instruction supersedes the earlier Project 3 planning-only/draft
+entry gates. The reviewed M1 contracts and all ledger obligations govern.
+
+The authorized endpoint is **Arc 1 main-book builder**, including its slices,
+corrections, independent verification, scoped local commits, closure and CDC
+retrospectives. Arc 2, M2, teaching-source changes, pushes, merges, tags and
+publication remain outside this execution authority. David's content assessment
+and Duncan's final acceptance remain separate pending owner judgments.
+
+Source: `release/2.0.x` at
+`/Users/oubiwann/lab/calyau/problemarium/.worktrees/release-2.0.x`, created from
+`408492de7f60b028e7458277dab1f5f833931f45` after live worktree/branch checks.
+The create_worktree tool is unavailable; Git worktree add was used explicitly.
+Main and release/1.1.x remain read-only references. Planning stays on the orphan
+`planning` branch in its established worktree. Unrelated Project 1/2 artifacts
+and the dirty Project 2 phase-status.json are protected and excluded from commits.
+
+Two contributors: CDC context `/root/project03_cdc` owns design, planning/index
+and independent source/evidence review; the separately selected CC context owns
+implementation/source index, self-checks and proposed-done evidence. CDC does
+not author implementation repairs. Slice verification uses `cdc-verification.md`;
+independent higher-scale composition and Operator gates remain binding. CC may
+append its intake/results under the named slice artifacts/execution-log.md;
+CDC serializes planning commits around completed log writes.
+
+Initial reviewed versions: project 1.3, design 2026-12-12, Arc 1/Slice 1 1.2.
+CDC accepts their routine technical choices for execution: Rust 1.95.0/2024,
+selected published direct dependencies with committed lockfile, explicit Confyg
+single-layer adaptation, private snapshots and safe rustix NOREPLACE. The actual
+lockfile/check and Mac/Linux backend runs remain required implementation evidence.
+Observable contract changes return to Duncan through CDC before dependent work.
+No remote CI is triggered; existing CI push effects are not authorized here.
+
+The compact current preflight and reading record are in
+`arc01-main-book/slice01-first-pdf/artifacts/execution-log.md`. Issued prompts
+are immutable; corrections use numbered sibling prompts. No budgets or model
+selections need to be requested again within this unchanged authority.
+
+### 1.4 — 2026-12-12 execution entry
+
+Recorded Duncan's selected Autonomous Mode roles, dedicated source worktree,
+Arc 1 endpoint and CDC review of the first-slice packet. Earlier proposals now
+govern this authorized execution; recorded engineering/content acceptance gates
+remain distinct.

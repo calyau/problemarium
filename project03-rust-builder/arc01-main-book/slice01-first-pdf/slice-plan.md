@@ -3,13 +3,13 @@
 slice: slice01-first-pdf
 arc: arc01-main-book
 project: project03-rust-builder
-status: draft-for-review
+status: active
 created: 2026-11-30
 revised: 2026-12-12
-plan-version: 1.2
+plan-version: 1.3
 source-reference: 408492de7f60b028e7458277dab1f5f833931f45
 planning-base: eb8f4bf
-implementation-authority: pending Duncan review
+implementation-authority: Duncan Autonomous Mode 2026-12-12; Arc 1 only
 
 ## Outcome and scope
 
@@ -606,3 +606,35 @@ slice rows. The prompt is still unissued; no Rust execution is attested.
 Drafted for review with concrete source specimens, dependency/API observations,
 configuration overlay semantics, safe publication, coherent snapshots and
 observable test oracles. This is planning, not an issued implementation task.
+
+## Execution entry — 2026-12-12
+
+The project plan's Arc 1 execution authority supersedes this document's older
+draft-only entry wording. Source branch/worktree and exact role/model selections
+are now established there. All existing acceptance rows remain open pending
+actual implementation and independent verification. No behavior/scope is weakened.
+
+### 1.3 — 2026-12-12 execution entry
+
+Recorded Duncan's selected Autonomous Mode roles, dedicated source worktree,
+Arc 1 endpoint and CDC review of the first-slice packet. Earlier proposals now
+govern this authorized execution; recorded engineering/content acceptance gates
+remain distinct.
+
+## Assignment history
+
+Current assignment: `cc-prompt.md`, initial implementation, issued 2026-12-12.
+
+| Prompt | Date | Predecessor | Reason | Disposition |
+| --- | --- | --- | --- | --- |
+| cc-prompt.md | 2026-12-12 | none | Authorized first Rust PDF implementation after CDC baseline/contract review | active |
+
+CDC readiness: source Builder.pm, full teaching macros/wrappers, current docs,
+selected specimen text and census, existing tests and dependency APIs inspected.
+The plan supplies a viable synchronous implementation spine and discriminating
+CLI/config/template/source-change/race/cancellation oracles. Context packet size
+is substantial but bounded; preserve correction headroom and report a real
+coherence/sizing issue before any scope reduction. Rust guideline examples that
+use truthiness/default comparison do not override exact presence-based merging.
+A supported output parent moving during a build must not redirect publication;
+use the same verified handle and test path/alias replacement explicitly.

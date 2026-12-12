@@ -2,10 +2,10 @@
 
 arc: arc01-main-book
 project: project03-rust-builder
-status: draft-for-review
+status: active
 created: 2026-11-30
 revised: 2026-12-12
-plan-version: 1.2
+plan-version: 1.3
 source-reference: 408492de7f60b028e7458277dab1f5f833931f45
 planning-base: eb8f4bf
 
@@ -155,3 +155,17 @@ layout regression variants. All nine arc rows remain open.
 Drafted after Duncan requested Arc 1 and its first slice for review. The first
 slice covers the whole generation path on real specimens. Later slices own
 whole-population and portable consumer acceptance. All rows remain open.
+
+## Execution entry — 2026-12-12
+
+The project plan's Arc 1 execution authority supersedes this document's older
+draft-only entry wording. Source branch/worktree and exact role/model selections
+are now established there. All existing acceptance rows remain open pending
+actual implementation and independent verification. No behavior/scope is weakened.
+
+### 1.3 — 2026-12-12 execution entry
+
+Recorded Duncan's selected Autonomous Mode roles, dedicated source worktree,
+Arc 1 endpoint and CDC review of the first-slice packet. Earlier proposals now
+govern this authorized execution; recorded engineering/content acceptance gates
+remain distinct.
