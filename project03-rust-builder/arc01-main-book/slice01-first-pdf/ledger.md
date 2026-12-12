@@ -1,10 +1,10 @@
 # First Rust PDF acceptance ledger
 
-status: active
+status: closed
 
 Read [slice-plan.md](slice-plan.md) for scope and exact setup/oracles.
 S1-01 through S1-12 are independently verified and done at f064d56.
-S1-DOD remains open for Duncan review. The slice is review-ready, not closed.
+S1-DOD is done following Duncan’s explicit acceptance; the slice is closed.
 
 Execution is active under the project plan's 2026-12-12 Arc 1 authority.
 Historical all-open notes below describe prior checkpoints, not current row status.
@@ -23,7 +23,7 @@ Historical all-open notes below describe prior checkpoints, not current row stat
 | S1-10 | JSON and exit behavior is deterministic and isolated from logs. | Success/error/config/argument/format/bootstrap cases and -- delimiter; JSON parses with logging and child failure enabled. | serious | P3-15; A1-07 | done | [CDC verified f064d56](cdc-verification.md#s1-10) | cli_help_and_format |
 | S1-11 | Cancellation terminates owned processes and prevents publication. | Actual CLI SIGINT/SIGTERM during a process-group fixture; expected exit, child/descendant stop, retained logs and intact source. | serious | P3-18; A1-05 | done | [CDC verified f064d56](cdc-verification.md#s1-11) | interrupt_render |
 | S1-12 | Cargo checks and documentation describe the usable increment. | Pinned toolchain/lockfile, fmt/check/Clippy/test/doctest/rustdoc, required Rust/real-TeX CI retaining Perl, exact CLI example, current build/LLM-skill docs, inherited ignores and exact README credits/history-boundary review. | serious | P3-17/20; A1-07/08 | done | [CDC verified f064d56](cdc-verification.md#s1-12) | Cargo gates and docs review |
-| S1-DOD | A fresh reviewer reproduces this increment at its source commit. | Complete row walk and fresh actual fixture build plus applicable failure/platform tests, then Duncan review. | serious | A1-01 | open | CDC reproduction complete; Duncan review pending — [verdict](cdc-verification.md) | independent review |
+| S1-DOD | A fresh reviewer reproduces this increment at its source commit. | Complete row walk and fresh actual fixture build plus applicable failure/platform tests, then Duncan review. | serious | A1-01 | done | CDC reproduction plus explicit Duncan acceptance — [verdict](cdc-verification.md#operator-acceptance-and-formal-closure--2026-12-12) | independent review |
 
 ## Repository refresh — 2026-12-08
 
@@ -49,3 +49,15 @@ IDs/statuses remain unchanged and open; API proof is not product acceptance.
 
 12 engineering rows done; S1-DOD open solely for the explicit Duncan review gate.
 No deferrals or no-ops; no S2/arc acceptance inferred.
+
+## Operator acceptance and formal closure — 2026-12-12
+
+Duncan reviewed the delivered S1 result and explicitly accepted it: “This looks
+great! Let's keep going!” This satisfies S1-DOD's Duncan review. All13 slice
+rows are done at f064d5608baa88d46067a04cf62c7623bdd4c98c against frozen408492d.
+S1 is closed; its original evidence and prior pending-review checkpoint remain
+historical records. The authorized Arc1 CDC/CC arrangement continues unchanged.
+Before S2, synchronize verified current main into release/2.0.x locally and
+reconcile checkout-local builds output plus environment-readiness/bootstrap
+semantics. No Perl runtime/bootstrap requirement is imposed on the Rust binary.
+No push, tag, publication, Rust→main, Arc2 or M2 is authorized.

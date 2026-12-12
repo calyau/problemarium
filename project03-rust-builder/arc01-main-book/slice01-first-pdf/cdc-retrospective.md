@@ -56,3 +56,11 @@ benefit is unmeasured. Before S2, honor the existing Duncan gate, then reconcile
 the explicitly authorized current-main behavior/docs sync. Full-book population
 and reader acceptance remain untried Rust obligations, not extrapolations from
 this small fixture. CDC owns these next-slice preparation/watch items.
+
+## Closure follow-through
+
+Duncan explicitly accepted S1 after reviewing the concrete deliverable. The
+existing gate is satisfied; all13 rows are done. The proposed early compile,
+source-census and native-platform checks carry into S2 preparation. The new
+main behavior is being reconciled at the promised boundary, preserving all
+frozen408 S1 evidence. No further retrospective finding changes S1 acceptance.

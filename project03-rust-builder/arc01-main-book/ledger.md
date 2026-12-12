@@ -13,7 +13,7 @@ planning state, not a new execution hold.
 
 | ID | Criterion | Verify | Significance | Origin | Status | Evidence | Owner |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| A1-01 | The first useful Rust PDF increment is independently accepted. | S1 open-set criteria and fresh reviewer run of the actual executable. | serious | P3-03/11/12/14/15/17/18 | open | Pending | slice01-first-pdf |
+| A1-01 | The first useful Rust PDF increment is independently accepted. | S1 open-set criteria and fresh reviewer run of the actual executable. | serious | P3-03/11/12/14/15/17/18 | done | [Accepted S1](slice01-first-pdf/cdc-verification.md#operator-acceptance-and-formal-closure--2026-12-12) | slice01-first-pdf |
 | A1-02 | The full main inventory and rendered collection match the selected reference. | Fresh Perl/Rust main builds and whole-population inventory, title/order/reference/solution-state comparison. | serious | P3-01/04/07/08 | open | Pending | slice02-complete-main |
 | A1-03 | Configuration, default layout, and future inventory reuse compose. | Actual layered/default configuration runs, current/earlier complete-directory template selection and books ancestor guard; unchanged output/namespace bases; direct read-only library inventory/validation without TeX on added-problem/new-populated-topic fixtures, with logical identities distinct from physical paths and no hard-coded population. | serious | P3-06/16 | open | Pending | slice01-first-pdf; slice02-complete-main |
 | A1-04 | All main figures and downloads remain correct. | Whole-main figure geometry/render review and every attachment path/role/hash; relocated reader actions. | serious | P3-09/10 | open | Pending | slice02-complete-main; slice03-portable-main |
@@ -48,3 +48,15 @@ S1-01 through S1-12 are independently done at f064d56; S1-DOD remains open
 for Duncan review. See slice01-first-pdf/cdc-verification.md under Arc 1.
 All rows at this higher scale remain open; no whole-main or arc composition
 acceptance is inferred from the two-specimen increment.
+
+## Operator acceptance and formal closure — 2026-12-12
+
+Duncan reviewed the delivered S1 result and explicitly accepted it: “This looks
+great! Let's keep going!” This satisfies S1-DOD's Duncan review. All13 slice
+rows are done at f064d5608baa88d46067a04cf62c7623bdd4c98c against frozen408492d.
+S1 is closed; its original evidence and prior pending-review checkpoint remain
+historical records. The authorized Arc1 CDC/CC arrangement continues unchanged.
+Before S2, synchronize verified current main into release/2.0.x locally and
+reconcile checkout-local builds output plus environment-readiness/bootstrap
+semantics. No Perl runtime/bootstrap requirement is imposed on the Rust binary.
+No push, tag, publication, Rust→main, Arc2 or M2 is authorized.

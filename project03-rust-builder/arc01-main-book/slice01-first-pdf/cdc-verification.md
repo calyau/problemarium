@@ -1,6 +1,6 @@
 # S1 independent CDC verification
 
-status: engineering verified; S1-DOD pending Duncan review
+status: accepted and closed after explicit Duncan review
 reviewer: /root/project03_cdc — selected OpenAI gpt-6.1-sol High
 implementer: /root/project03_cdc/cc_slice01 — selected OpenAI gpt-6-luna High
 source: f064d5608baa88d46067a04cf62c7623bdd4c98c, release/2.0.x
@@ -196,3 +196,28 @@ before S2. Current main/release1.1 fc63ef9 are not frozen408 oracles. Full213-ma
 whole-main figure/download interaction, portable-reader composition and final
 Arc1 review remain their later-slice owners. Project and Arc ledgers stay open.
 No push, tag, publication, protected-branch merge or M2 work occurred.
+
+## Operator acceptance and formal closure — 2026-12-12
+
+Duncan reviewed the delivered S1 result and explicitly accepted it: “This looks
+great! Let's keep going!” This satisfies S1-DOD's Duncan review. All13 slice
+rows are done at f064d5608baa88d46067a04cf62c7623bdd4c98c against frozen408492d.
+S1 is closed; its original evidence and prior pending-review checkpoint remain
+historical records. The authorized Arc1 CDC/CC arrangement continues unchanged.
+Before S2, synchronize verified current main into release/2.0.x locally and
+reconcile checkout-local builds output plus environment-readiness/bootstrap
+semantics. No Perl runtime/bootstrap requirement is imposed on the Rust binary.
+No push, tag, publication, Rust→main, Arc2 or M2 is authorized.
+
+## Bubble-up to the arc
+
+S1 delivered the small real-PDF pipeline assigned by the arc roadmap; all13
+rows closed without deferral or silent drop. The CC return is preserved, all
+issued prompts remain immutable, and the artifact inventory is the existing
+artifacts/cdc-reference, cdc-reference-linux, cdc-initial-review,
+cdc-92a60ce-linux, cdc-f064d56 directories plus execution-log.md; the durable
+review PDF/script override is recorded in the plan/log. The approved adapter,
+descriptor-relative pipeline and identity postchecks are incorporated into the
+arc contract. The explicit post-S1 current-main sync requires updating the arc
+body/reference before S2; full-main and portable-reader obligations retain
+S2/S3 owners. No whole-main acceptance is inferred.

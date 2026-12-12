@@ -3,7 +3,7 @@
 slice: slice01-first-pdf
 arc: arc01-main-book
 project: project03-rust-builder
-status: active
+status: closed
 created: 2026-11-30
 revised: 2026-12-12
 plan-version: 1.5
@@ -781,3 +781,15 @@ checks before and after it are separate observations; arbitrary same-UID
 namespace mutation is not serialized. The private staging namespace is owned
 by the builder. On observed substitution, return an error without artifact
 claims or unsafe rollback; retained paths must identify the held directory.
+
+## Operator acceptance and formal closure — 2026-12-12
+
+Duncan reviewed the delivered S1 result and explicitly accepted it: “This looks
+great! Let's keep going!” This satisfies S1-DOD's Duncan review. All13 slice
+rows are done at f064d5608baa88d46067a04cf62c7623bdd4c98c against frozen408492d.
+S1 is closed; its original evidence and prior pending-review checkpoint remain
+historical records. The authorized Arc1 CDC/CC arrangement continues unchanged.
+Before S2, synchronize verified current main into release/2.0.x locally and
+reconcile checkout-local builds output plus environment-readiness/bootstrap
+semantics. No Perl runtime/bootstrap requirement is imposed on the Rust binary.
+No push, tag, publication, Rust→main, Arc2 or M2 is authorized.
