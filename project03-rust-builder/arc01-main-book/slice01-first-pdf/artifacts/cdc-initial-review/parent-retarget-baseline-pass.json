@@ -1,0 +1,40 @@
+{
+  "purpose": "Independent actual-CLI parent-retarget lifecycle probe; no PDF acceptance.",
+  "phase": "pass",
+  "command": [
+    "/private/tmp/problemarium-cdc-parent-race-sllvyde7/problemarium",
+    "--format=json",
+    "build",
+    "--source-root",
+    "/private/tmp/problemarium-cdc-retarget-baseline-l13yov0y/pass/source",
+    "--output",
+    "/private/tmp/problemarium-cdc-retarget-baseline-l13yov0y/pass/parent/completed",
+    "--pdflatex",
+    "/private/tmp/problemarium-cdc-retarget-baseline-l13yov0y/pass/control/pdflatex"
+  ],
+  "binary_sha256": "05b17686a9272bbe8300329ca766a59c2c2ecbc0ee6a48c3f88354932511e076",
+  "exit": 1,
+  "stdout": "{\"artifacts\":[],\"collection\":\"main\",\"counts\":{\"attachments\":1,\"problems\":2,\"topics\":2},\"diagnostic\":{\"cause\":null,\"code\":\"E_IO\",\"message\":\"output parent identity changed during build\",\"path\":\"/private/tmp/problemarium-cdc-retarget-baseline-l13yov0y/pass/parent\",\"path_bytes_hex\":null,\"stage\":\"publication\"},\"operation\":\"build\",\"outcome\":\"error\",\"output\":null,\"rendered\":null,\"retained_stage\":\"/private/tmp/problemarium-cdc-retarget-baseline-l13yov0y/pass/parent/.problemarium-build-Dsm3wz\",\"schema_version\":1}\n",
+  "stderr": "",
+  "changed_source_entries": [
+    ".problemarium-build-Dsm3wz",
+    ".problemarium-build-Dsm3wz/archive",
+    ".problemarium-build-Dsm3wz/archive/Archive.pdf",
+    ".problemarium-build-Dsm3wz/archive/builder-wrote-here.txt",
+    ".problemarium-build-Dsm3wz/archive/figure-geometry.tsv",
+    ".problemarium-build-Dsm3wz/archive/pdflatex-pass-2.log",
+    ".problemarium-build-Dsm3wz/archive/pdflatex-pass-3.log",
+    ".problemarium-build-Dsm3wz/build-record.json"
+  ],
+  "actual_moved_stage": "/private/tmp/problemarium-cdc-retarget-baseline-l13yov0y/pass/original-parent/.problemarium-build-Dsm3wz",
+  "retained_stage": "/private/tmp/problemarium-cdc-retarget-baseline-l13yov0y/pass/parent/.problemarium-build-Dsm3wz",
+  "checks": {
+    "replacement_source_unchanged_after_attacker_preparation": false,
+    "nonzero_error": true,
+    "no_destination_published": true,
+    "verified_retained_path_names_real_moved_stage": false,
+    "failure_claims_no_artifacts": true
+  },
+  "pass": false,
+  "limits": "Configured renderer is only a lifecycle oracle; no real-PDF correctness claim."
+}
