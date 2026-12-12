@@ -34,3 +34,10 @@ plan; it is not Rust acceptance. All nine rows remain open with the same owners.
 A1-03 carries M1's reusable read-only population/identity checks from P3-16.
 All nine criterion IDs stay open with unchanged owners. MNT source-writing
 scenarios are future M2 obligations, not implied by these builder checks.
+
+## Execution refinement02 — 2026-12-12
+
+Operator approved exactly the bounded private Unix child-cwd adapter and closed
+lint boundary in the Slice1 parent-handle amendment. Current Slice1 assignment
+is cc-prompt-iteration02.md. All earlier obligations and all existing criterion
+IDs/statuses remain unchanged and open; API proof is not product acceptance.

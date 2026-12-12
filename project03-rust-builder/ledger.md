@@ -85,3 +85,10 @@ open with unchanged owners; they gate M1 builder parity. The design's
 are pending acceptance seeds for follow-on M2, not implementation rows closed
 by this project's builder checks. Before M2 dispatch, Duncan and the planning
 contributor must open its implementation ledger and retain all eight scenarios.
+
+## Execution refinement02 — 2026-12-12
+
+Operator approved exactly the bounded private Unix child-cwd adapter and closed
+lint boundary in the Slice1 parent-handle amendment. Current Slice1 assignment
+is cc-prompt-iteration02.md. All earlier obligations and all existing criterion
+IDs/statuses remain unchanged and open; API proof is not product acceptance.

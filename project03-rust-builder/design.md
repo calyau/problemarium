@@ -525,3 +525,25 @@ persistent-ID migration, extra grouping concept or speculative API stubs added.
 Reconciled the current source pin, books/ template preference and earlier-layout
 fallback, ancestor guards, unchanged generated paths, and inherited docs/CI.
 The existing Rust package/pipeline and later-command boundaries are retained.
+
+## Operator-approved bounded Unix spawn exception — 2026-12-12
+
+Duncan explicitly selected “Allow the one audited adapter” after reviewing the
+original no-unsafe recipe and the concrete parent-handle amendment/proof. This
+approves exactly one private pre_exec registration whose child closure only
+calls rustix::process::fchdir on a captured owned directory fd and converts raw
+errno without allocation. The proposal's one-function lint allowance and
+mandatory descriptor-relative filesystem correction are approved together.
+Every other module/binary/build-script/test remains forbidden to use unsafe;
+no broader unsafe, dependency, helper executable, public API or runtime change
+is authorized. The exact scope and proof remain in Slice1 artifacts/
+cdc-initial-review/parent-handle-amendment.md. Numbered refinement02 governs
+implementation. Earlier pending-only notes describe the pre-decision state.
+
+All original acceptance obligations remain, including actual Mac/Linux retarget,
+retained-path identity, success/failure/cancellation/descendant/publication and
+source-census cases, real TeX and fresh pinned Perl comparison, and independent
+reproduction at the final source commit. All ledger rows stay open. S1 stays
+pinned to408492d; the separately authorized main→Rust synchronization and
+semantic reconciliation occur after S1 acceptance, before S2. Arc1 remains the
+endpoint; remote actions, Arc2 and M2 remain unauthorized.

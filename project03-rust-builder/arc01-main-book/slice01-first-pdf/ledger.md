@@ -39,3 +39,10 @@ S1-04 strengthens generic read-only inventory reuse and population growth;
 its library coverage includes the named library_population_growth oracle.
 All 13 criterion IDs stay open with unchanged owners. M2's proposed source-writing
 APIs and MNT scenarios are outside this slice; no placeholder API is required.
+
+## Execution refinement02 — 2026-12-12
+
+Operator approved exactly the bounded private Unix child-cwd adapter and closed
+lint boundary in the Slice1 parent-handle amendment. Current Slice1 assignment
+is cc-prompt-iteration02.md. All earlier obligations and all existing criterion
+IDs/statuses remain unchanged and open; API proof is not product acceptance.

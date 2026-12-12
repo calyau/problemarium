@@ -6,7 +6,7 @@ project: project03-rust-builder
 status: active
 created: 2026-11-30
 revised: 2026-12-12
-plan-version: 1.3
+plan-version: 1.4
 source-reference: 408492de7f60b028e7458277dab1f5f833931f45
 planning-base: eb8f4bf
 implementation-authority: Duncan Autonomous Mode 2026-12-12; Arc 1 only
@@ -404,7 +404,9 @@ files are read-only witnesses in this slice.
    Wire clap BuildArgs/OutputFormat, config initialization, twyg stderr output,
    cancellation registration, one library build call and one result writer.
    Use rust-version 1.95 and source package version 2.0.0-dev. Forbid unsafe
-   code in the application/library and configure selected named lints.
+   code except the one Operator-approved private child-cwd adapter described
+   in the bounded Unix spawn exception below; configure its closed lint scope
+   and the other selected named lints.
 2. Add config/default.toml and src/config.rs. Implement independent Confyg layer
    reads, replacement overlays, typed validation, regex/template compilation,
    complete-directory template selection/ancestor guards, explicit anchors
@@ -623,12 +625,13 @@ remain distinct.
 
 ## Assignment history
 
-Current assignment: `cc-prompt-iteration01.md`, refinement 01, issued 2026-12-12.
+Current assignment: `cc-prompt-iteration02.md`, refinement 02, issued 2026-12-12.
 
 | Prompt | Date | Predecessor | Reason | Disposition |
 | --- | --- | --- | --- | --- |
 | cc-prompt.md | 2026-12-12 | none | Authorized first Rust PDF implementation after CDC baseline/contract review | superseded during initial implementation; obligations retained |
-| cc-prompt-iteration01.md | 2026-12-12 | cc-prompt.md | Restore original CLI envelope, ExitCode, output error and formatter contracts identified in initial source review | active |
+| cc-prompt-iteration01.md | 2026-12-12 | cc-prompt.md | Restore original CLI envelope, ExitCode, output error and formatter contracts identified in initial source review | superseded during ongoing refinement; obligations retained |
+| cc-prompt-iteration02.md | 2026-12-12 | cc-prompt-iteration01.md | Implement Operator-approved one-adapter exception and complete descriptor-bound staging/retained-evidence correction | active |
 
 CDC readiness: source Builder.pm, full teaching macros/wrappers, current docs,
 selected specimen text and census, existing tests and dependency APIs inspected.
@@ -735,3 +738,27 @@ archive bytes or metadata were changed. Test every undefined byte, including
 header/body/title conversion paths, proving E_ENCODING, no publication,
 source preservation and truthful diagnostics; retain valid profile behavior.
 The held parent/spawn amendment remains separately pending Operator decision.
+
+## Operator-approved bounded Unix spawn exception — 2026-12-12
+
+Duncan explicitly selected “Allow the one audited adapter” after reviewing the
+original no-unsafe recipe and the concrete parent-handle amendment/proof. This
+approves exactly one private pre_exec registration whose child closure only
+calls rustix::process::fchdir on a captured owned directory fd and converts raw
+errno without allocation. The proposal's one-function lint allowance and
+mandatory descriptor-relative filesystem correction are approved together.
+Every other module/binary/build-script/test remains forbidden to use unsafe;
+no broader unsafe, dependency, helper executable, public API or runtime change
+is authorized. The exact scope and proof remain in Slice1 artifacts/
+cdc-initial-review/parent-handle-amendment.md. Numbered refinement02 governs
+implementation. Earlier pending-only notes describe the pre-decision state.
+
+All original acceptance obligations remain, including actual Mac/Linux retarget,
+retained-path identity, success/failure/cancellation/descendant/publication and
+source-census cases, real TeX and fresh pinned Perl comparison, and independent
+reproduction at the final source commit. All ledger rows stay open. S1 stays
+pinned to408492d; the separately authorized main→Rust synchronization and
+semantic reconciliation occur after S1 acceptance, before S2. Arc1 remains the
+endpoint; remote actions, Arc2 and M2 remain unauthorized.
+
+Version 1.4 records the approved bounded exception; no criterion is closed.
