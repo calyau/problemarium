@@ -657,3 +657,25 @@ Test supported quoted/newline text, false/zero, unknown names and an unrelated
 non-UTF8 variable. Record this private deviation in CC's return. This clarification
 changes no user-visible contract, acceptance row, crate selection or slice scope;
 issued cc-prompt.md remains preserved.
+
+## Observed external reference drift — 2026-12-12
+
+During Slice1 implementation, separately owned main and release/1.1.x advanced
+cleanly to fc63ef9fc03a65a6cf740666341f5c5db5be926f. The intervening commits
+add Bootstrap/check/setup behavior, location-independent build instructions and
+an inside-checkout builds/ output policy. Teaching trees and books are unchanged.
+Neither CDC nor CC authored these commits. Preserve that owner work.
+
+The selected execution/reference/integration pin remains408492d; release/2.0.x
+still starts there. No repin/merge or observable policy adoption is authorized.
+Stop using live main/release1.1 wrappers as408 oracles; new Bootstrap can have
+host setup effects. A complete read-only git archive408 source oracle is at
+/private/tmp/problemarium-p3-408492d-reference-rr6zt81x/source, with adjacent
+reference.json and selected wrapper/library/template hashes. It serves old-pin
+comparisons; no runtime Git or source-writing API is added to the product.
+
+Root has asked Duncan whether to finish Slice1 at408 then reconcile before
+Slice2, or amend the plan/baseline now. Until answered, useful old-contract
+Slice1 fixes/review continue; advancement into Slice2 and any current-main-parity
+claim are held. Prior408 records remain applicable only with their original
+source/hash/census provenance, not relabelled as new-main evidence.

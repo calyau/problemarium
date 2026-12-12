@@ -5,7 +5,7 @@ project: project03-rust-builder
 status: active
 created: 2026-11-30
 revised: 2026-12-12
-plan-version: 1.4
+plan-version: 1.5
 owner: Duncan McGreggor
 content-owner: David Trumper
 target-version: 2.0.0
@@ -393,3 +393,31 @@ Recorded Duncan's selected Autonomous Mode roles, dedicated source worktree,
 Arc 1 endpoint and CDC review of the first-slice packet. Earlier proposals now
 govern this authorized execution; recorded engineering/content acceptance gates
 remain distinct.
+
+## Observed external reference drift — 2026-12-12
+
+During Slice1 implementation, separately owned main and release/1.1.x advanced
+cleanly to fc63ef9fc03a65a6cf740666341f5c5db5be926f. The intervening commits
+add Bootstrap/check/setup behavior, location-independent build instructions and
+an inside-checkout builds/ output policy. Teaching trees and books are unchanged.
+Neither CDC nor CC authored these commits. Preserve that owner work.
+
+The selected execution/reference/integration pin remains408492d; release/2.0.x
+still starts there. No repin/merge or observable policy adoption is authorized.
+Stop using live main/release1.1 wrappers as408 oracles; new Bootstrap can have
+host setup effects. A complete read-only git archive408 source oracle is at
+/private/tmp/problemarium-p3-408492d-reference-rr6zt81x/source, with adjacent
+reference.json and selected wrapper/library/template hashes. It serves old-pin
+comparisons; no runtime Git or source-writing API is added to the product.
+
+Root has asked Duncan whether to finish Slice1 at408 then reconcile before
+Slice2, or amend the plan/baseline now. Until answered, useful old-contract
+Slice1 fixes/review continue; advancement into Slice2 and any current-main-parity
+claim are held. Prior408 records remain applicable only with their original
+source/hash/census provenance, not relabelled as new-main evidence.
+
+### 1.5 — 2026-12-12 external drift
+
+Slice1 observed independently advanced main/release1.1 behavior. Retained the
+selected408 execution pin, isolated an immutable oracle, and held affected
+next-slice/current-main claims pending Duncan's explicit baseline decision.
