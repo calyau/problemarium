@@ -5,8 +5,8 @@ arc: arc01-main-book
 project: project03-rust-builder
 status: draft-for-review
 created: 2026-11-30
-revised: 2026-12-08
-plan-version: 1.1
+revised: 2026-12-12
+plan-version: 1.2
 source-reference: 408492de7f60b028e7458277dab1f5f833931f45
 planning-base: eb8f4bf
 implementation-authority: pending Duncan review
@@ -47,7 +47,10 @@ No teaching-source edits are included. Additional synthetic fixture variants
 exercise placeholder/ambiguity, malformed input, precedence, and failure paths.
 Current full-main/staged, non-default discovery layouts and downloadable binary
 packaging retain their later owners. General discovery must not special-case
-the two examples.
+the two examples. The canonical hierarchy is Collection -> Topic -> Problem.
+The [maintenance contract](../../design.md#maintenance-api-refinements) is
+future M2 context: this M1 slice implements no source-writing APIs/commands,
+ChangePlan stubs, new identity store or extra grouping entity.
 
 ## Baseline inspection and compatibility witnesses
 
@@ -211,6 +214,9 @@ Named library errors retain std::error::Error source chains and path/phase
 context. Error-to-envelope conversion lives in the application layer.
 Use private fields where they protect invariants and document the narrow
 public API. Do not expose clap, confyg, or twyg objects in core signatures.
+Keep each logical topic/problem key separate from its resolved physical path;
+legacy reference keys remain unchanged. Reuse this inventory for later
+inspection/change planning, without adding the proposed M2 writer symbols.
 
 ### Configuration grammar and merge
 
@@ -467,6 +473,13 @@ verification framework.
   states, four figures and one solution-role script with matching hash.
   Compare extracted text/heading order/ref targets, geometry rows and PDF
   actions. Inspect rendered pages for caption/figure/solution legibility.
+- library_population_growth constructs disposable variants with an extra problem
+  under an existing topic and a new topic with a problem, then calls the same
+  discovery/validation library without TeX. Assert derived counts/order/keys,
+  asset/solution roles and source-census preservation during those calls. Detect
+  duplicate prefixes using input_guards. Keep fixture creation in test setup;
+  no product writer API or special selector is part of this test. Arc 2 repeats
+  growth coverage with a non-default layout under P3-16.
 - generate_only proves TeX can be absent, the snapshot/driver/inventory/export
   are complete, and rendered=false with no PDF claim.
 - template_layout_compatibility builds the real fixture with current books/main
@@ -570,6 +583,14 @@ selection and Duncan's approval of these proposals are pending.
 | AP-09 AVOID; AP-43 CONSIDER | Expected user failures use Result; use concrete domain modules because this pipeline needs no generic framework. | Clippy, review, and negative fixture tests. |
 
 ## Version History
+
+### 1.2 — 2026-12-12
+
+Clarified the domain hierarchy, read-only reuse and identity/path separation;
+added a focused library population-growth oracle under S1-04. Builder parity
+stays first; maintenance request/preview/apply implementation and all MNT runtime
+scenarios stay in M2. All 13 slice rows remain open and the prompt unissued.
+
 
 ### 1.1 — 2026-12-08
 

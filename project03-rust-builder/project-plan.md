@@ -4,8 +4,8 @@ name: Rust book builder
 project: project03-rust-builder
 status: draft
 created: 2026-11-30
-revised: 2026-12-08
-plan-version: 1.2
+revised: 2026-12-12
+plan-version: 1.3
 owner: Duncan McGreggor
 content-owner: David Trumper
 target-version: 2.0.0
@@ -43,12 +43,18 @@ reference identities and aliases, solution states, figures, script roles,
 download exports, inventories, rendering diagnostics, and output safeguards.
 The deferred concurrent-publication requirement is included.
 
-Later capabilities include list/status commands, problem and batch addition,
-updates, retirement, duplicate review, and standalone topic/selection builds.
-Their extension points belong in the architecture. Their commands, mutation
-protocols, storage, semantic analysis, and subset reference policies belong to
-later scopes. The historical import and literal replacement utilities are
-separate from the maintained builders and are outside this port.
+Duncan clarified on December 12 that a problem is an individual exercise and
+category means topic. The domain hierarchy is Collection -> Topic -> Problem;
+there is no additional problem-set grouping. He authorized focused maintenance
+API planning and this planning commit, with builder parity as the first milestone.
+
+The design now specifies proposed contracts for adding problems and topics,
+updating an existing exercise, replacing it with a different exercise, and
+previewing/validating/applying changes through shared Rust APIs. Their
+implementation follows builder parity. List/status, retirement, moves,
+duplicate review and standalone topic/selection builds retain later delivery
+owners. Semantic duplicate analysis and subset reference policy remain separate
+work. The historical import and literal replacement utilities are outside this port.
 
 Teaching content remains David's, with the confirmed student, faculty, TA,
 and tooling credits retained. Mathematical changes and source-notice questions
@@ -169,6 +175,27 @@ file are generated from or checked against one authoritative configuration.
 Every behavior lands with its public command integration, documentation,
 focused tests, and independent review.
 
+## Milestones and maintenance readiness
+
+| Milestone | Scope and acceptance boundary | Owner and entry |
+| --- | --- | --- |
+| M1 — Builder parity | This project's three arcs deliver complete main/candidate PDFs, configurable layouts, safe output, reusable read-only inventory/validation, and local binaries. Existing project/arc/slice ledgers remain its implementation gates. | Project 3, subject to the existing review/implementation authority gates. |
+| M2 — Maintenance APIs | A follow-on 2.0.x milestone adds topic/problem creation, explicit update/replacement requests, preview/validation/application, batch recovery and shared CLI/library behavior. The design's MNT scenarios are its acceptance seeds, not M1 implementation requirements. | Duncan and the planning contributor select the follow-on scope and open its implementation plan/ledger after M1 acceptance and maintenance-design review. No maintenance implementation assignment is issued here. |
+
+The [maintenance contract](design.md#maintenance-api-refinements) fixes the
+architectural direction now: domain intent is independent of clap and physical
+layout; logical identity is distinct from title/path; preview precedes writes;
+application rechecks its source baseline. It also names decisions held for M2,
+including creation templates, retirement/identity storage and recoverable source
+transactions. These do not block M1's read-only builder work.
+
+M1 must demonstrate discovery/validation of added problems and a new populated
+topic in disposable fixtures without production hard-coded populations, source
+mutation or TeX dependence. This proves useful inventory reuse, not an editing
+API. Do not add maintenance commands, source-writing methods or placeholder
+implementations to the first slice. Keep the existing source/content pin,
+reference compatibility and David-owned decisions unchanged.
+
 ## Arc roadmap
 
 [Arc 1's draft plan](arc01-main-book/arc-plan.md) and its
@@ -194,6 +221,10 @@ For example, main builds already require source preservation and race-safe
 publication in Arc 1.
 
 ## Definition of done
+
+This is M1's definition of done. M2 remains a separately planned follow-on;
+its runtime MNT scenarios cannot be marked passed by an M1 builder test.
+
 
 The Rust executable produces complete main and staged PDFs from the selected
 source pin on macOS and strict case-sensitive Linux. Comparison covers source
@@ -251,6 +282,12 @@ authorization, including inspection of automatic pipeline effects.
 4. Confirm the source branch/worktree and implementation/reviewer arrangement.
    Prepare the first arc and slice open sets before assignment.
 
+The maintenance contract is also proposed for review. Before M2 dispatch,
+Duncan and the planning contributor must resolve its listed source-transaction,
+identity/retirement, creation-layout and serialized-preview decisions and map
+MNT-01 through MNT-08 into the follow-on ledger. M1 does not select or implement
+those mechanisms incidentally.
+
 These are named implementation-entry decisions. The draft can be reviewed
 and refined without resolving every later slice.
 
@@ -274,6 +311,16 @@ remains a reference. Later slices extend this to the complete corpora; Arc 3
 owns distribution checks. Local preparation does not authorize publication.
 
 ## Version History
+
+### 1.3 — 2026-12-12
+
+Recorded Duncan's topic/problem terminology and focused maintenance contracts,
+identity/update/replacement rules, proposed shared library lifecycle and MNT
+acceptance scenarios. Preserved builder parity as M1 across the existing three
+arcs; source-writing APIs belong to follow-on M2. All 24 project rows remain
+open; P3-16 now explicitly verifies read-only population growth and reusable
+identity/path boundaries. Updated Arc 1 and the unissued first-slice packet.
+
 
 ### 1.2 — 2026-12-08
 

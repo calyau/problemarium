@@ -12,7 +12,7 @@ reproduces substantive results before closure.
 | S1-01 | The actual CLI renders the two-problem archive through pdflatex. | Fresh pinned specimen with two topics/two problems, four figures, absent/nonempty solutions and one solution script. Compare actual Perl/Rust content/order/refs/geometry. | serious | P3-01/04/08/09; A1-01 | open | Pending | real_two_problem_pdf |
 | S1-02 | Generate-only produces complete inputs without requiring TeX. | Missing TeX fixture, rendered=false, expected driver/inventory/snapshot/export, no PDF claim. | serious | P3-03; A1-01 | open | Pending | generate_only |
 | S1-03 | Config layers implement exact presence-based overrides and anchors. | Default/file/env/CLI collisions; false, zero, empty scalar/list overrides; unknown fields and explicit missing file; unrelated cwd; configurable complete-directory template preference/fallback and incomplete preferred-directory failure. | serious | P3-06; A1-03 | open | Pending | config_overlay_values and template_layout_compatibility |
-| S1-04 | Discovery is generic and retains identities, states and roles. | Inspect reusable library inventory with no TeX; exact specimen keys, no fixture IDs in production; synthetic placeholder and ambiguity cases. | serious | P3-04/07/08/16; A1-03 | open | Pending | library and input_guards |
+| S1-04 | Discovery is generic and retains identities, states and roles. | Inspect read-only library inventory without TeX; exact keys distinct from paths; added-problem/new-populated-topic variants with derived counts and unchanged source census; no fixture IDs in production; placeholder/ambiguity cases. No M2 writer API required. | serious | P3-04/07/08/16; A1-03 | open | Pending | library and input_guards |
 | S1-05 | Source and template symlinks are rejected before use. | Linked file/topic/books ancestor/template directory/header/placeholder under current and earlier layouts; no output publication or source changes. | serious | P3-12/13; A1-05 | open | Pending | input_guards |
 | S1-06 | Source snapshot is coherent and original inputs are preserved. | Hash/path/mode/mtime snapshots and controlled source change during copy/TeX, error E_SOURCE_CHANGED, no mixed output. | serious | P3-12/13; A1-05 | open | Pending | input_guards |
 | S1-07 | Driver and canonical export retain the intended bytes and references. | Fresh same-engine Perl comparison for books/main and archive template variants, unchanged archive/ output/Problems namespace, solution script hash/role and URI, stable P/S keys and direct figure fit observations. | serious | P3-08/09/10; A1-04 | open | Pending | real_two_problem_pdf and template_layout_compatibility |
@@ -28,3 +28,10 @@ reproduces substantive results before closure.
 S1-03/05/07/12 explicitly include current/earlier template layouts, the books
 ancestor guard, unchanged output/reference bases and inherited docs/CI. Use the
 refreshed `408492d` specimen. All 13 rows remain open; no Rust run is claimed.
+
+## Maintenance refinement — 2026-12-12
+
+S1-04 strengthens generic read-only inventory reuse and population growth;
+its library coverage includes the named library_population_growth oracle.
+All 13 criterion IDs stay open with unchanged owners. M2's proposed source-writing
+APIs and MNT scenarios are outside this slice; no placeholder API is required.

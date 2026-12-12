@@ -2,7 +2,7 @@
 
 status: draft
 created: 2026-11-30
-revised: 2026-12-08
+revised: 2026-12-12
 project: project03-rust-builder
 
 The [project plan](project-plan.md) defines scope and authority.
@@ -32,7 +32,7 @@ require composition checks in addition to child acceptance.
 | P3-13 | Symlink inputs are rejected and input reads are coherent. | Test linked collection/topic/file/template paths and template ancestors including books, declared asset boundaries, concurrent source modification during discovery and TeX reads, and no published mixed output. | serious | Perl guard and Rust consistency design | open | Pending | arc01-main-book; arc02-configured-collections |
 | P3-14 | Publication atomically refuses destinations created during a build. | Reproduce all cases in the linked Project 2 acceptance spec with barriers on macOS/Linux, including empty/sentinel destinations and exactly one winner for two valid builds. | serious | Explicit Rust publication-race carryover | open | Pending | arc01-main-book |
 | P3-15 | Agent results and diagnostics have a stable documented contract. | Parse JSON from real success/error/config/argument cases, test format bootstrap failures, meaningful codes and paths, versioned schema, deterministic ordering, and zero log/TeX contamination of stdout. | correctness-grade | LLM-first use and twyg | open | Pending | arc01-main-book |
-| P3-16 | Inventory and validation are reusable for future list/status commands. | Call library discovery/validation without rendering, assert collection membership/file roles/solution states/findings, and confirm the generator consumes that same model. | correctness-grade | Duncan extension requirement | open | Pending | arc01-main-book; arc02-configured-collections |
+| P3-16 | Inventory and validation are reusable for later inspection and maintenance planning. | Call read-only library discovery/validation without TeX on a fixture before/after adding problems and a populated topic; assert logical keys separate from paths, correct roles/states/findings and no hard-coded populations; confirm generation consumes that model. No source-writing APIs or stubs required in M1. | correctness-grade | Duncan extension requirement | open | Pending | arc01-main-book; arc02-configured-collections |
 | P3-17 | Rust implementation meets the selected craftsmanship checks. | Run the documented Cargo fmt/check/Clippy/test/rustdoc/doctest gates on supported stable/MSRV. Review typed boundaries/errors, ownership, dependencies, API docs, unused abstractions, and Rust CI extending the existing Perl gates with required real-TeX coverage. | correctness-grade | Rust Guidelines | open | Pending | all arcs |
 | P3-18 | Cancellation cleans up owned processes and reports failure. | Interrupt a real or synchronized fixture render, verify child reaping, intact sources/old outputs, usable logs, and no completed output. | serious | Robust CLI rendering | open | Pending | arc01-main-book |
 | P3-19 | Locally distributable binaries work for macOS and Linux consumers. | Build chosen targets with the locked dependency set, run from clean consumer locations without Perl, generate both PDFs with documented external TeX prerequisites, and verify bundled usage instructions and checksums. | serious | Downloadable CLI goal | open | Pending | arc03-distributable-builder |
@@ -71,3 +71,13 @@ public documentation/credit obligations. The project's recorded fresh Perl
 PDF baseline is context only. All 24 IDs and open statuses are retained.
 P3-04 now also names Arc 2 for candidate-template default/fallback coverage;
 other owners are unchanged.
+
+## Maintenance refinement — 2026-12-12
+
+The domain is Collection -> Topic -> Problem; category means topic. P3-16 now
+makes read-only reuse and population growth explicit. All 24 criterion IDs stay
+open with unchanged owners; they gate M1 builder parity. The design's
+[MNT-01 through MNT-08](design.md#future-maintenance-acceptance-scenarios)
+are pending acceptance seeds for follow-on M2, not implementation rows closed
+by this project's builder checks. Before M2 dispatch, Duncan and the planning
+contributor must open its implementation ledger and retain all eight scenarios.

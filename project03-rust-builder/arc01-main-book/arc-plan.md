@@ -4,8 +4,8 @@ arc: arc01-main-book
 project: project03-rust-builder
 status: draft-for-review
 created: 2026-11-30
-revised: 2026-12-08
-plan-version: 1.1
+revised: 2026-12-12
+plan-version: 1.2
 source-reference: 408492de7f60b028e7458277dab1f5f833931f45
 planning-base: eb8f4bf
 
@@ -74,6 +74,18 @@ and the LLM generation skill alongside Rust usage; keep README About/history
 boundaries and copyright/credits intact. /.worktrees/ and /target/ are already
 ignored. Historical old/ material is outside default discovery and stays preserved.
 
+## Maintenance boundary
+
+The project [maintenance contract](../design.md#maintenance-api-refinements)
+uses Collection -> Topic -> Problem. This arc belongs to M1 builder parity.
+It supplies a read-only reusable inventory with logical keys separate from
+physical paths. Slice 1's library fixtures demonstrate added problems and a
+new populated topic without hard-coded populations or TeX; Arc 2 extends the
+layout coverage. Fixture setup is test code, not a source-editing product API.
+Add/update/replace, validated change plans, source transactions and MNT runtime
+scenarios belong to follow-on M2. Do not implement speculative writer stubs,
+new identity storage or extra commands in this arc.
+
 ## Acceptance and project traceability
 
 [The arc ledger](ledger.md) maps all relevant project rows to owner slices.
@@ -121,6 +133,14 @@ comparison outputs needed for reproduction. Preserve independent runs distinctly
 Do not create closing/verification documents until work exists to close.
 
 ## Version History
+
+### 1.2 — 2026-12-12
+
+Carried the clarified topic/problem model and M1/M2 boundary into Arc 1.
+A1-03 now explicitly requires generic read-only inventory growth and identity/
+path separation; source-writing contracts remain follow-on work. All nine
+arc rows stay open with the same owners.
+
 
 ### 1.1 — 2026-12-08
 

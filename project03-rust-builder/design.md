@@ -2,7 +2,7 @@
 
 status: proposed
 created: 2026-11-30
-revised: 2026-12-08
+revised: 2026-12-12
 project: project03-rust-builder
 related: [project-plan.md, ledger.md]
 
@@ -42,7 +42,10 @@ runtime machinery needs a demonstrated workload.
 
 ## Inventory and domain types
 
-Collection contains ordered topics and problems, exact source paths, figures,
+The domain hierarchy is Collection -> Topic -> Problem. Topic is the canonical
+term for what Duncan previously also called a category; problem means one
+exercise with its statement and associated solution/assets. No extra problem-set
+entity is required. Collection contains ordered topics and problems, exact source paths, figures,
 attachments, and reference mappings. ProblemId identifies a problem within
 a collection independently of its display title. Distinguish filesystem
 locations from reference identifiers.
@@ -67,8 +70,10 @@ Retain the existing reference namespace and unique legacy aliases in the default
 profile. The default derives compatibility keys from existing collection/topic/
 problem names. Configured physical locations map to those logical keys, allowing
 relocation without breaking references. Do not introduce persistent UUIDs,
-a catalog database, or rewrite existing references for this port. A future
-editing design can add stable authored identities and migration rules separately.
+a catalog database, or rewrite existing references for M1. Keep logical identity
+separate from the resolved physical path in the inventory/API. The maintenance
+contract below defines update/replacement semantics; persistent authored-ID and
+move/retirement storage choices are held for M2 review.
 
 ## Configuration contract
 
@@ -203,10 +208,157 @@ and guards run. Handle expected filesystem and configuration failures with
 Result and context. Keep typed library errors and map them to CLI diagnostics.
 
 Future list/status commands attach to the inventory/validation stage.
-Future edits can produce updated source inputs through a separate service.
+The proposed maintenance service below consumes that same inventory, identity,
+path resolution and validation model; clap delegates to its Rust operations.
 Standalone rendering will need an explicit selection and external-reference
 policy. None of those future designs changes the generator's inventory contract
 implicitly.
+
+## Maintenance API refinements
+
+These are December 12 proposals for review, with builder parity remaining M1.
+M2 is a follow-on maintenance milestone. The contracts guide M1 boundaries;
+source-writing APIs, commands and transaction storage are not M1 deliverables.
+Use the existing package/library; introduce a maintenance module when a real
+operation lands, without speculative traits, a database or unused API stubs.
+
+### Operations and logical identity
+
+| Proposed operation | Intent and invariants |
+| --- | --- |
+| AddProblem | Add an exercise under an existing TopicId, including its statement and explicitly supplied solution/assets. Reject identity/path/case collisions; preserve existing problems and ordering keys. |
+| AddTopic | Create a topic together with at least one problem in the same validated batch. The current builder rejects empty active topics; do not publish an intermediate empty topic. |
+| UpdateProblem | Revise the same exercise under its existing ProblemId. The caller selects this intent; the tool does not infer semantic sameness. Unspecified files remain unchanged; removals must be explicit. Preserve scoped reference IDs and account for affected legacy aliases. |
+| ReplaceProblem | Introduce a different exercise with a fresh ProblemId and explicit disposition of the original. Preview incoming references and resolve them deliberately; never reuse an old identity or silently redirect references to different mathematics. Unsupported retirement/reference handling blocks application. |
+
+TopicId is collection-qualified; ProblemId additionally scopes its topic.
+Problem/solution reference roles remain separate from exercise identity.
+Neither a title nor a raw PathBuf is a substitute for these domain keys. Preserve the existing compatibility keys in
+M1. A title change is not automatically a new identity. A physical move must
+not redefine identity implicitly; moves remain disabled until an explicit
+mapping/migration policy is reviewed. No UUID migration is required now.
+
+All operations use effective TOML and the shared path resolver. A discovery
+regex cannot uniquely specify how to create a directory. M2 must define explicit
+creation path/file templates, constrained by discovery rules and checked by
+round-trip discovery. Preview proposes available keys/order slots; an apply-time
+collision fails instead of renumbering existing topics/problems. State/role
+classification stays shared with generation. Imported teaching bytes, encoding,
+asset roles and credits are preserved; no silent recoding or generated solutions.
+
+### Shared Rust API and change lifecycle
+
+Recommended future public shape, deliberately uncompiled and not an assignment
+to add these symbols in M1:
+
+```rust
+pub fn plan_changes(snapshot: &ArchiveSnapshot, request: &MaintenanceRequest)
+    -> Result<ChangePlan, MaintenanceError>;
+pub fn validate_changes(snapshot: &ArchiveSnapshot, plan: ChangePlan)
+    -> Result<ValidatedChangePlan, MaintenanceError>;
+pub fn apply_changes(root: &Path, plan: ValidatedChangePlan)
+    -> Result<ApplyResult, MaintenanceError>;
+```
+
+MaintenanceRequest contains concrete operation requests, including batches.
+ArchiveSnapshot combines the existing inventory/validation model with a source
+fingerprint, effective configuration and exact input/asset hashes. ChangePlan
+owns the declared operations and proposed content; validation alone constructs
+a ValidatedChangePlan with private fields. Constructors enforce domain invariants. Prefer
+concrete request/result/error types and narrow visibility; do not expose clap,
+confyg, twyg or arbitrary JSON values as the domain API.
+
+Planning and validation are read-only against the source. They produce a stable,
+ordered preview of created/updated/removed files, before/after hashes, identities,
+solution/asset states, ordering and reference impacts, plus blocking findings.
+Validate the entire proposed population using shared discovery/reference checks,
+including cross-problem references and case ambiguity. Unresolved reference
+analysis blocks destructive changes rather than treating unknown impact as safe.
+A typed validated plan does not prove that disk state is still current.
+
+Application verifies its root, configuration, original census and imported
+payload hashes against the validated plan before writing. Serialize cooperating
+writers and recheck inside that boundary; stale or conflicting input fails
+without overwriting it. Input/asset snapshots keep application tied to the
+reviewed content. Detect unsupported paths/encodings and reject source symlinks
+using the existing input policy. Do not claim protection against arbitrary
+uncooperative concurrent filesystem writers without a mechanism and proof.
+
+M2 must provide a recoverable whole-batch source transaction: validation failure
+writes nothing to the archive; an apply failure/interruption reports whether
+nothing changed, recovery is required, or the operation already completed.
+Retain the original bytes and recovery evidence until completion is established.
+A retry identifies the same reviewed operation, returns its existing receipt
+when completed, and never duplicates an addition or silently overwrites a
+partial application. Bind retries to the same plan/content fingerprint.
+Retry dispatch consults a matching completion receipt before treating its own
+previous changes as a stale baseline or validating a fresh addition. Report
+later state drift without replaying that completed operation. Incomplete state
+enters recovery rather than starting an unrelated new application.
+
+The builder's no-replace publication of a new output directory does not supply
+this multi-file source transaction. Durable journal/receipt representation,
+commit/recovery protocol, writer coordination, crash guarantees and supported
+filesystem boundaries require design review and failure tests before M2 dispatch.
+That protocol must also define how readers/builders detect an active or incomplete
+source transaction and wait/refuse a snapshot until a coherent state is available.
+Applying a source change and building a PDF are separate results. Rebuild through
+the existing build API afterward; a render failure must not imply sources were
+reverted. No automatic Git commit, saved-book overwrite or publication is implied.
+
+### Human and LLM experience
+
+The CLI is an adapter over these same Rust operations. List/status and preview
+reuse inventory with no TeX requirement. Offer noninteractive batch requests,
+explicit plan selection/application, deterministic JSON with schema version and
+structured diagnostics, and readable text previews. Validation errors identify
+the operation, domain key, file, reason and correction needed. Apply results
+name changed files/identities, before/after fingerprints and a recovery/receipt
+location when applicable. Keep logs off machine stdout and document retryability.
+Command spellings, preview serialization, exact schema/error variants and how a
+serialized plan is revalidated are M2 review items; an LLM-supplied JSON plan is
+never trusted as an already validated Rust value.
+
+### Future maintenance acceptance scenarios
+
+These are pending M2 runtime scenarios, not extra M1 implementation rows or
+claims of execution. The follow-on planner must map every ID to its own ledger.
+Run positive workflows through both direct Rust calls and the CLI, using the
+default layout and a materially different configured layout. Include source
+preservation, exact assets/encoding, stable references and a fresh post-apply PDF.
+
+| ID | Scenario | Required observable result |
+| --- | --- | --- |
+| MNT-01 | Add a problem to an existing topic. | Preview the intended new files/ID; apply once; rediscover it and render its statement, solution state and exact downloads; unrelated bytes/keys remain unchanged. |
+| MNT-02 | Add a populated topic. | Validate topic and initial problems together; complete collection generation includes the new heading/order and problems; no empty active topic or renumbered existing entries. |
+| MNT-03 | Update an exercise. | Scoped ID stays unchanged; only declared content/assets change; incoming references and affected legacy aliases resolve as previewed. |
+| MNT-04 | Replace an exercise with a different one. | Fresh ID, explicit original disposition and reference impacts; unresolved incoming references block apply; the completed plan never silently reuses the old ID. |
+| MNT-05 | Submit a batch with a missing figure, duplicate ID or case collision. | Whole proposed population fails validation with per-operation findings; archive remains byte/mode/mtime unchanged. |
+| MNT-06 | Change source, config or an import asset after preview; compete with another writer. | Apply detects stale/conflicting state, publishes no conflicting edits, and preserves the other writer's files; a new preview is required. |
+| MNT-07 | Fail or interrupt apply, then recover/retry. | Original content remains recoverable; state is truthful; repeated application of the same completed request creates no duplicates and yields the same completion identity. |
+| MNT-08 | Compare direct Rust and LLM CLI workflows. | Same planned effects, validation findings and apply outcome; clean JSON, useful text/docs, no TeX needed for inspection, and apply/render failures reported separately. |
+
+M1 covers only reusable read-only inventory and population-driven discovery:
+P3-16, A1-03 and S1-04. Its disposable fixture growth tests cannot close any
+MNT scenario. Semantic duplicate review, general moves/retirement and standalone
+selection rendering remain later capabilities, with no generic mutation engine
+or plugin system introduced in advance.
+
+### Guideline application and held decisions
+
+| Rust guidance | Application and proof route |
+| --- | --- |
+| API-37 / TD-03 SHOULD | Distinct domain keys and resolved paths; constructor and reference-preservation tests, without freezing a storage representation. |
+| API-39 MUST | Validate complete requests/population at the boundary; MNT-05 proves no partial archive edits. |
+| API-40 / API-46 SHOULD | Concrete library requests/results/errors separate from CLI/config/logging types; direct-Rust/CLI parity in MNT-08 and API review. |
+| AP-09 AVOID / AP-43 CONSIDER | Recoverable failures return context; use concrete modules rather than a speculative generic mutation framework. |
+| DC-05 MUST | Rustdoc names conflict, stale-plan, validation, partial/recovery and retry conditions, exercised by MNT-05/06/07/08. |
+
+Duncan and the planning contributor own M2's held decisions: creation templates
+and key allocation; original/retired identity representation and reference
+migration; durable preview/receipt and source transaction/recovery mechanisms.
+Resolve them in the follow-on implementation plan before assigning source writes.
+M1 may proceed after its own review without implementing those mechanisms.
 
 ## Generation and rendering compatibility
 
@@ -359,6 +511,14 @@ Its project structure, API/type/error, CLI configuration/output/testing,
 and Cargo lint/documentation guides inform the concrete choices above.
 
 ## Revision history
+
+### 2026-12-12
+
+Clarified Collection -> Topic -> Problem and added focused maintenance API,
+identity, preview/apply, batch recovery, UX and acceptance contracts for review.
+Builder parity remains M1; source-writing implementation follows in M2. No
+persistent-ID migration, extra grouping concept or speculative API stubs added.
+
 
 ### 2026-12-08
 

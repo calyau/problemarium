@@ -2,7 +2,7 @@
 
 status: draft-for-review
 issued: false
-revised: 2026-12-08
+revised: 2026-12-12
 source-reference: 408492de7f60b028e7458277dab1f5f833931f45
 assignment: project03-rust-builder/arc01-main-book/slice01-first-pdf
 
@@ -16,7 +16,10 @@ revision and source checkout before changing source.
 The eventual delivery is a source commit on the approved release/2.0.x
 development branch. Scope is the first usable PDF build through Rust/clap,
 Confyg-based layers, twyg logs, generation, real pdflatex, and safe publication.
-The source reference remains read-only evidence.
+The source reference remains read-only evidence. This is an M1 builder slice.
+Use Collection -> Topic -> Problem; category means topic. The design's proposed
+maintenance APIs and MNT scenarios are follow-on M2 contracts, not instructions
+to implement source writers, placeholder APIs or persistent identity storage.
 
 ## Required reading before dependent edits
 
@@ -27,9 +30,9 @@ At issuance, bind this manifest to the approved planning commit.
 | Order and category | Material and extent | Purpose |
 | --- | --- | --- |
 | 1 Required-full | This cc-prompt.md, slice-plan.md and ledger.md. | Active scope, recipe and exact acceptance. |
-| 2 Required-section | ../../project-plan.md, Outcome, Confirmed scope and boundaries, Reference inputs and scope of comparison, Workflow and authority. | Project contract and authority. |
+| 2 Required-section | ../../project-plan.md, Outcome, Confirmed scope and boundaries, Milestones and maintenance readiness, Reference inputs and scope of comparison, Workflow and authority. | Project contract and authority. |
 | 3 Required-full | ../arc-plan.md and ../ledger.md. | Arc scope and future ownership. |
-| 4 Required-section | ../../design.md, Runtime shape, Inventory and domain types, Filesystem and publication guarantees, Rust craftsmanship and verification, Arc 1 design refinement. | Architecture context and narrow first-slice decisions. |
+| 4 Required-section | ../../design.md, Runtime shape, Inventory and domain types, Maintenance API refinements, Filesystem and publication guarantees, Rust craftsmanship and verification, Arc 1 design refinement. | Architecture context and narrow first-slice decisions. |
 | 5 Required-full | Reference source lib/Problemarium/Builder.pm, Archive.pl, books/main/ArchiveHeader.tex and books/main/nosolution.tex at the source-reference pin. | Full current generation path and teaching macros. |
 | 6 Required-section | Reference source t/build.t public discovery/output/symlink/executable cases and t/book.t fixture setup plus reference/geometry/state assertions. | Existing behavioral oracles. |
 | 7 Required-data | Both selected problem directories at the pin, byte/path/mode/hash census; inventory rows for their two keys from books/main/inventory.json (historical output-base fields remain verbatim). Read selected primary/solution text fully. | Verify exact title, figures, export and missing written answer. |
@@ -82,6 +85,9 @@ files and implementation recipe as the detailed implementation route.
    Retain failure stage/log context. Report success only after publication.
 7. Exercise the actual CLI, direct reusable library operations, real fixture
    rendering, failure injections and supported-platform publication cases.
+   Exercise read-only inventory growth with an added problem and a new populated
+   topic using library_population_growth; logical keys stay distinct from paths.
+   This is disposable test setup, not a product maintenance operation.
    Land user docs and tests with this usable increment. Include current/earlier
    template-layout regressions, retain archive/ output and Problems namespace,
    extend existing docs/LLM skill and CI, and keep worktree/target ignores.
@@ -125,3 +131,9 @@ preserve unrelated working changes.
 
 Updated for the cleaned `408492d` baseline and matching Arc 1/Slice 1 version
 1.1. This is an edit to an unissued prompt, not a new execution assignment.
+
+## Maintenance refinement — 2026-12-12
+
+Aligned the reading manifest, domain terms and population-growth proof with
+Arc 1/Slice 1 version 1.2. Builder parity stays first; M2's preview/apply APIs
+remain unimplemented proposals. This prompt is still unissued.

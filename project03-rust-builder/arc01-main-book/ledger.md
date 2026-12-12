@@ -11,7 +11,7 @@ reproduction.
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | A1-01 | The first useful Rust PDF increment is independently accepted. | S1 open-set criteria and fresh reviewer run of the actual executable. | serious | P3-03/11/12/14/15/17/18 | open | Pending | slice01-first-pdf |
 | A1-02 | The full main inventory and rendered collection match the selected reference. | Fresh Perl/Rust main builds and whole-population inventory, title/order/reference/solution-state comparison. | serious | P3-01/04/07/08 | open | Pending | slice02-complete-main |
-| A1-03 | Configuration, default layout, and future inventory reuse compose. | Actual layered/default configuration runs, current/earlier complete-directory template selection and books ancestor guard; unchanged output/namespace bases; direct library inventory/validation without TeX. | serious | P3-06/16 | open | Pending | slice01-first-pdf; slice02-complete-main |
+| A1-03 | Configuration, default layout, and future inventory reuse compose. | Actual layered/default configuration runs, current/earlier complete-directory template selection and books ancestor guard; unchanged output/namespace bases; direct read-only library inventory/validation without TeX on added-problem/new-populated-topic fixtures, with logical identities distinct from physical paths and no hard-coded population. | serious | P3-06/16 | open | Pending | slice01-first-pdf; slice02-complete-main |
 | A1-04 | All main figures and downloads remain correct. | Whole-main figure geometry/render review and every attachment path/role/hash; relocated reader actions. | serious | P3-09/10 | open | Pending | slice02-complete-main; slice03-portable-main |
 | A1-05 | All supported build failures and competing publications preserve inputs and outputs. | Failure injections, snapshots, source-change checks, cancellation and the inherited concurrent-publication cases on macOS/Linux. | serious | P3-11/12/13/14/18 | open | Pending | slice01-first-pdf; slice03-portable-main |
 | A1-06 | The complete main book works on both supported operating systems. | Independent actual macOS and strict case-sensitive Linux runs with exact-case TeX behavior and documented tool versions. | serious | P3-07/11/17 | open | Pending | slice03-portable-main |
@@ -24,3 +24,9 @@ reproduction.
 A1-03/07/08 reflect the `408492d` template layout, inherited docs/CI and public
 history/credit boundaries. Existing Perl evidence is linked from the project
 plan; it is not Rust acceptance. All nine rows remain open with the same owners.
+
+## Maintenance refinement — 2026-12-12
+
+A1-03 carries M1's reusable read-only population/identity checks from P3-16.
+All nine criterion IDs stay open with unchanged owners. MNT source-writing
+scenarios are future M2 obligations, not implied by these builder checks.
