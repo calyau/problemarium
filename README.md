@@ -41,24 +41,30 @@ times to produce the book. Build results go in a separate directory.
    ```sh
    brew install git perl
    brew install --cask mactex-no-gui
+   git clone --branch release/1.1.x --single-branch https://github.com/calyau/problemarium.git "$HOME/problemarium"
+   cd "$HOME/problemarium"
    ```
 
    Perl **5.44.0** is the tested version and the Homebrew version checked on
    2026-12-08. [Setup details](docs/skills/generate-pdf/setup.md) cover version
    checks and an exact-version alternative.
 
-2. In Terminal, enable the tools for this session and get the Perl branch.
-
-   ```sh
-   export PATH="$(brew --prefix perl)/bin:/Library/TeX/texbin:$PATH"
-   perl -e 'die "Expected Perl 5.44.0, got $^V\n" unless $^V eq v5.44.0; print "Perl $^V ready\n"'
-   pdflatex --version
-   git clone --branch release/1.1.x --single-branch https://github.com/calyau/problemarium.git "$HOME/problemarium"
-   cd "$HOME/problemarium"
-   ```
-
    Run each command after the preceding one succeeds. If you already have
    this checkout, use it instead of cloning again.
+
+2. Check that everything is ready.
+
+   ```sh
+   perl Archive.pl --check
+   ```
+
+   The script finds Homebrew Perl and MacTeX automatically. It checks Perl,
+   LaTeX, the required packages, and the main collection, then reports whether
+   it is ready to build. Review the output and continue to step 3 only when it
+   ends with **“Ready to generate the PDF.”** If the check reports an error,
+   stop and resolve it before continuing. The
+   [troubleshooting guide](docs/skills/generate-pdf/troubleshooting.md) explains
+   common failures.
 
 3. Generate the main book and open it.
 
@@ -73,11 +79,9 @@ times to produce the book. Build results go in a separate directory.
 
 ### Subsequent builds
 
-To rebuild later, open Terminal, repeat the `export PATH=...` command from
-step 2, `cd "$HOME/problemarium"`, and repeat step 3:
+To rebuild later, open Terminal and run:
 
 ``` sh
-export PATH="$(brew --prefix perl)/bin:/Library/TeX/texbin:$PATH"
 cd "$HOME/problemarium"
 
 PROB_OUTPUT="$HOME/problemarium-builds/main-$(date +%Y%m%d-%H%M%S)"

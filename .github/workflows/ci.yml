@@ -28,9 +28,9 @@ jobs:
             perl -Ilib -c "$file"
           done
 
-      - name: Run replacement tests
+      - name: Run environment and replacement tests
         # t/build.t and t/book.t require real LaTeX rendering.
-        run: prove -l t/replace.t
+        run: prove -l t/check.t t/replace.t
 
       - name: Generate book sources without LaTeX
         run: |

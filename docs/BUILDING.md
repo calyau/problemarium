@@ -13,6 +13,12 @@ are not current build instructions.
 Use Perl 5.44.0 and `pdflatex` from a TeX Live installation. The maintained
 headers decode the preserved teaching-source bytes as Windows-1252 (`cp1252`);
 no source recoding is performed.
+
+On macOS, the root scripts add the standard Homebrew Perl directories and
+`/Library/TeX/texbin` as fallbacks to their own process PATH. An older running
+Perl is automatically restarted under the installed Homebrew `perl5.44.0`.
+Existing PATH entries retain priority for TeX, and `--pdflatex` still selects
+an explicit executable. This bootstrap applies to both checks and builds.
 The focused rendered-reference test uses Poppler's `pdftotext` as a verification
 tool; it is not a production builder dependency.
 
@@ -34,6 +40,21 @@ old TeX auxiliary/log files are under `old/archive/`. See the
 [historical layout record](../old/README.md).
 
 ## Commands
+
+To check the main or staged build environment and source inputs without
+creating output, run the corresponding command.
+
+```sh
+perl Archive.pl --check
+perl ArchiveNew.pl --check
+```
+
+A check requires Perl 5.44.0, runs `pdflatex --version`, uses the adjacent
+`kpsewhich` to find the required LaTeX packages, and validates the selected
+collection and templates. It exits zero on success and nonzero with a
+diagnostic on failure. Use `--source-root` and `--pdflatex` to check explicit
+selections. Check mode cannot be combined with `--output` or
+`--generate-only`. Actual PDF rendering remains the full build's validation.
 
 Run from any working directory; paths with spaces are supported:
 

@@ -141,33 +141,69 @@ sub _run_latex {
   waitpid($pid,0); my $status=$?; if ($status != 0) { my $reason=($status == -1) ? "could not execute: $!" : (($status & 127) ? "was terminated by signal ".($status & 127) : "exited ".($status >> 8)); _fail("pdflatex pass $i $reason; see retained log '$log'") }
  }
 }
+sub _check_environment {
+    my ($pdflatex) = @_;
+    _fail("expected Perl 5.44.0, got $^V at '$^X'; install Perl 5.44.0 or activate it with perlbrew")
+        unless $^V eq v5.44.0;
+    print "Perl $^V ($^X)\n";
+
+    my $exe = $pdflatex =~ m{/} ? _resolve_exec($pdflatex) : _find_exec($pdflatex);
+    open my $version_fh, '-|', $exe, '--version'
+        or _fail("cannot start '$exe --version': $!");
+    my $version = do { local $/; <$version_fh> };
+    close $version_fh or _fail("pdflatex --version failed for '$exe'");
+    my ($first_line) = split /\r?\n/, $version // '';
+    _fail("pdflatex --version returned no version for '$exe'")
+        unless defined($first_line) && length($first_line);
+    print "TeX $exe\n$first_line\n";
+
+    my $kpsewhich = File::Spec->catfile(dirname($exe), 'kpsewhich');
+    _fail("cannot find executable kpsewhich beside '$exe'; install a complete TeX distribution")
+        unless -f $kpsewhich && -x $kpsewhich;
+    for my $package (qw(geometry graphicx amssymb verbatim float amsmath hyperref)) {
+        open my $package_fh, '-|', $kpsewhich, "$package.sty"
+            or _fail("cannot start '$kpsewhich': $!");
+        my $path = do { local $/; <$package_fh> };
+        my $ok = close $package_fh;
+        _fail("missing LaTeX package '$package.sty'; install it in the selected TeX distribution")
+            unless $ok && defined($path) && $path =~ /\S/;
+    }
+    print "LaTeX packages available\n";
+}
 sub run {
  my (%opt)=@_; my $main=$opt{collection} eq 'main'; my $coll=$main?'Problems':'ProblemsNew'; my $archive=$main?'archive':'archivenew'; my $driver=$main?'Archive.tex':'ArchiveNew.tex'; my $header=$main?'ArchiveHeader.tex':'ArchiveNewHeader.tex'; my $pdf=$main?'Archive.pdf':'ArchiveNew.pdf'; my $argv=$opt{argv};
- my $output; my $root=$opt{default_root}; my $pdflatex='pdflatex'; my $generate=0; my $help;
- Configure(qw(no_auto_abbrev no_ignore_case)); my $ok=GetOptionsFromArray($argv,'output=s'=>\$output,'source-root=s'=>\$root,'pdflatex=s'=>\$pdflatex,'generate-only'=>\$generate,'help'=>\$help);
+ my $output; my $root=$opt{default_root}; my $pdflatex='pdflatex'; my $generate=0; my $help; my $check=0;
+ Configure(qw(no_auto_abbrev no_ignore_case)); my $ok=GetOptionsFromArray($argv,'output=s'=>\$output,'source-root=s'=>\$root,'pdflatex=s'=>\$pdflatex,'generate-only'=>\$generate,'help'=>\$help,'check'=>\$check);
  if (!$ok || @$argv) { print STDERR "Invalid arguments. Use --help.\n"; return 2 }
- if ($help) { my $script=$opt{collection} eq 'main' ? 'Archive.pl' : 'ArchiveNew.pl'; print "Usage: perl $script --output NEW_DIR [--source-root ROOT] [--pdflatex EXECUTABLE] [--generate-only]\n"; return 0 }
- if (!defined $output || !length $output) { print STDERR "--output NEW_DIR is required.\n"; return 2 }
+ if ($help) { my $script=$opt{collection} eq 'main' ? 'Archive.pl' : 'ArchiveNew.pl'; print "Usage: perl $script --output NEW_DIR [--source-root ROOT] [--pdflatex EXECUTABLE] [--generate-only]\n       perl $script --check [--source-root ROOT] [--pdflatex EXECUTABLE]\n"; return 0 }
+ if ($check && (defined($output) || $generate)) { print STDERR "--check cannot be combined with --output or --generate-only.\n"; return 2 }
+ if (!$check && (!defined $output || !length $output)) { print STDERR "--output NEW_DIR is required.\n"; return 2 }
  eval {
   $root=abs_path($root) or _fail("source root does not exist");
-  my $out=_canonical_output($output,$root);
+  my $out=_canonical_output($output,$root) unless $check;
   my $source_dir=File::Spec->catdir($root,$coll);
   my $templates=_template_dir($root,$main,$archive);
   _check_source_symlinks($source_dir,$templates,$header);
   _preflight_probrefs($root,$coll,$main);
   my ($topics,$records,$inventory)=_scan_collection($root,$coll,$main);
-  my $parent=dirname($out); _mkdir($parent);
-  my $stage=tempdir('.problemarium-build-XXXXXX',DIR=>$parent,CLEANUP=>0);
-  my $book=File::Spec->catdir($stage,$archive); _mkdir($book);
-  my $link=File::Spec->catfile($stage,$coll); symlink($source_dir,$link) or _fail("cannot link read-only source '$source_dir' to '$link': $!");
-  _copy(File::Spec->catfile($templates,$header),File::Spec->catfile($book,$header)); _copy(File::Spec->catfile($templates,'nosolution.tex'),File::Spec->catfile($book,'nosolution.tex'));
-  my $attachments=_attachments($root,$stage,$coll,$archive,$records);
-  my $header_text=decode('cp1252',_slurp(File::Spec->catfile($book,$header)),FB_CROAK);
-  _write(File::Spec->catfile($book,$driver),encode('cp1252',$header_text._driver($coll,$records),FB_CROAK));
-  _write(File::Spec->catfile($stage,'inventory.json'),encode_json({collection=>$coll,topics=>scalar(@$topics),problems=>scalar(@$records),inputs=>$inventory,attachments=>$attachments,reference_namespace=>'prob:id:<collection>/<topic>/<problem>/<P-or-S>',alias_policy=>'legacy display-title alias emitted only when unique in this book P+S candidate pool'}));
-  if (!$generate) { my $path=$pdflatex =~ m{/} ? _resolve_exec($pdflatex) : _find_exec($pdflatex); _run_latex($path,$book,3,$driver); _check_final_references($book,3); _publish_geometry($book); my $p=File::Spec->catfile($book,$pdf); _fail("pdflatex reported success but PDF is missing or empty: '$p'") unless -s $p }
-  rename($stage,$out) or _fail("cannot publish completed output '$out' from retained staging '$stage': $!");
-  print "Built ".scalar(@$records)." problems in '$out'".($generate?" (generate-only)":"")."\n";
+  if ($check) {
+   _check_environment($pdflatex);
+   for my $template ($header,'nosolution.tex') { _slurp(File::Spec->catfile($templates,$template)) }
+   print "Source $root\n".scalar(@$records)." problems in $coll\nReady to generate the PDF.\n";
+  } else {
+   my $parent=dirname($out); _mkdir($parent);
+   my $stage=tempdir('.problemarium-build-XXXXXX',DIR=>$parent,CLEANUP=>0);
+   my $book=File::Spec->catdir($stage,$archive); _mkdir($book);
+   my $link=File::Spec->catfile($stage,$coll); symlink($source_dir,$link) or _fail("cannot link read-only source '$source_dir' to '$link': $!");
+   _copy(File::Spec->catfile($templates,$header),File::Spec->catfile($book,$header)); _copy(File::Spec->catfile($templates,'nosolution.tex'),File::Spec->catfile($book,'nosolution.tex'));
+   my $attachments=_attachments($root,$stage,$coll,$archive,$records);
+   my $header_text=decode('cp1252',_slurp(File::Spec->catfile($book,$header)),FB_CROAK);
+   _write(File::Spec->catfile($book,$driver),encode('cp1252',$header_text._driver($coll,$records),FB_CROAK));
+   _write(File::Spec->catfile($stage,'inventory.json'),encode_json({collection=>$coll,topics=>scalar(@$topics),problems=>scalar(@$records),inputs=>$inventory,attachments=>$attachments,reference_namespace=>'prob:id:<collection>/<topic>/<problem>/<P-or-S>',alias_policy=>'legacy display-title alias emitted only when unique in this book P+S candidate pool'}));
+   if (!$generate) { my $path=$pdflatex =~ m{/} ? _resolve_exec($pdflatex) : _find_exec($pdflatex); _run_latex($path,$book,3,$driver); _check_final_references($book,3); _publish_geometry($book); my $p=File::Spec->catfile($book,$pdf); _fail("pdflatex reported success but PDF is missing or empty: '$p'") unless -s $p }
+   rename($stage,$out) or _fail("cannot publish completed output '$out' from retained staging '$stage': $!");
+   print "Built ".scalar(@$records)." problems in '$out'".($generate?" (generate-only)":"")."\n";
+  }
   1;
  } or do { my $e=$@||'unknown error'; print STDERR $e; return 1 };
  return 0;
