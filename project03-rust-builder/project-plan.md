@@ -441,3 +441,19 @@ model selections, current refinement01 and all open acceptance rows are unchange
 
 Recorded Duncan's explicit finish-Slice1-at408 choice and mandatory concrete
 reconciliation before Slice2. Preserved old-pin evidence and unchanged S1 scope.
+
+## Operator next-slice synchronization authority — 2026-12-12
+
+Duncan further directed that the newer behavioral change be synchronized for
+the next slice, with corrected documentation/workflow intent carried forward.
+Commands will differ in Rust; preserve semantic intent instead of mechanically
+copying Perl spellings or interpreter-bootstrap requirements.
+
+After frozen408 Slice1 completes, CDC/CC are authorized to synchronize the
+then-current main **into release/2.0.x locally**, with deliberate plan/criteria
+reconciliation before Slice2. Revalidate latest main at that boundary, preserve
+owner changes and resolve conflicts without overwriting unrelated work. The
+prior no-merge boundary is superseded only for this source-to-dedicated-Rust
+synchronization. Merging Rust into protected branches, pushes, tags and
+publication remain unauthorized. No extra confirmation is needed merely for
+this requested sync; surface material unresolved contract choices.
