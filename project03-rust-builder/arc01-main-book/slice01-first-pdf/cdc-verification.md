@@ -8,8 +8,8 @@ reference: frozen 408492de7f60b028e7458277dab1f5f833931f45
 review date: 2026-12-12
 
 CDC independently checked committed source and ran separate fresh Mac and native
-Linux builds. S1-01 through S1-12 are done; S1-DOD remains open solely for the
-explicit Duncan review. This is the two-specimen first increment, not full-main,
+Linux builds. All13 S1 rows are done following Duncan’s explicit review and
+acceptance recorded below. This is the two-specimen first increment, not full-main,
 Arc1, portable-distribution or teaching-content acceptance. No unresolved
 engineering finding or deferred engineering row remains. CC's closing-report.md
 is its proposed return; its all-open wording describes submission before this
@@ -186,9 +186,9 @@ approved clarification is not retrospective relabeling of malformed Perl behavio
 S1-DOD explicitly says “then Duncan review.” The project-management guide says
 “Pending independent or Operator gates remain pending even at the authorization
 endpoint” (guides/README.md174–175), consistent with engineering methodology's
-Autonomous existing-gate contract. Duncan review is therefore binding. No new
-implementation approval is requested; the completed increment is ready for his
-review. Main synchronization/S2 stay held until that gate resolves.
+Autonomous existing-gate contract. Duncan review is therefore binding. At the initial review-ready checkpoint, no new implementation approval was
+requested and main synchronization/S2 were held. The acceptance section below
+records that Duncan subsequently satisfied this gate.
 
 After acceptance, revalidate latest main and perform the already-authorized local
 main→release/2.0.x sync with deliberate semantic docs/workflow reconciliation

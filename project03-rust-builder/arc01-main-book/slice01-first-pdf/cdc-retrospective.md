@@ -2,7 +2,7 @@
 
 CDC /root/project03_cdc, selected gpt-6.1-sol High; 2026-12-12; source f064d56.
 The promised two-specimen real-PDF increment is engineering verified on Mac and
-native Linux. Duncan review remains pending; Arc1 is unfinished. Evidence scope
+native Linux. Duncan subsequently accepted S1; Arc1 is unfinished. Evidence scope
 is the source, two issued refinements, CC return, independent gate/comparison
 results and retained failures linked by cdc-verification.md. This analysis is
 CDC's own process interpretation, not independent proof of methodology efficacy.

@@ -8,7 +8,7 @@ merge-parent-main: `fc63ef9fc03a65a6cf740666341f5c5db5be926f`
 source-branch: `release/2.0.x`
 source-worktree: `/Users/oubiwann/lab/calyau/problemarium/.worktrees/release-2.0.x`
 
-This report preserves CC’s proposed-return evidence and records final acceptance and local integration below. Duncan explicitly accepted S1; CDC independently completed the f064d56 runtime, real-PDF/Perl, Mac/Linux, retarget, unsafe-boundary, and documentation review. All13 S1 rows are accepted/done. The main merge is local only; no protected ref or remote was changed. S2 has not begun and requires its issued initial prompt. Hosted CI was not triggered.
+This report preserves CC’s proposed-return evidence and records final acceptance and local integration below. Duncan explicitly accepted S1; CDC independently completed the f064d56 runtime, real-PDF/Perl, Mac/Linux, retarget, unsafe-boundary, and documentation review. All13 S1 rows are accepted/done. The main merge is local only; no protected ref or remote was changed. At this integration return, S2 had not begun; its initial prompt was subsequently issued at planning bb27238. Hosted CI was not triggered.
 
 ## Source commits and scope
 
