@@ -1,9 +1,11 @@
+#![forbid(unsafe_code)]
 #![allow(clippy::unwrap_used)]
 
 mod common;
 
 use common::{fixture, write_executable};
 use serde_json::Value;
+use sha2::{Digest, Sha256};
 use std::fs;
 #[cfg(target_os = "linux")]
 use std::fs::File;
@@ -11,6 +13,63 @@ use std::path::{Path, PathBuf};
 use std::process::{Command, Stdio};
 use std::thread;
 use std::time::{Duration, Instant};
+
+#[test]
+fn configured_inventory_collisions_fail_before_publication_but_renamed_paths_work() {
+    let (_fixture_guard, root) = fixture();
+    let temp = tempfile::tempdir().unwrap();
+
+    for (name, inventory_path) in [
+        ("driver", "archive/Archive.tex"),
+        ("record", "build-record.json"),
+    ] {
+        let config = temp.path().join(format!("{name}.toml"));
+        common::write_config(
+            &config,
+            &format!("[output]\ninventory = '{inventory_path}'\n"),
+        );
+        let output_path = temp.path().join(format!("collision-{name}"));
+        let result = common::cli()
+            .args(["--format=json", "build", "--source-root"])
+            .arg(&root)
+            .arg("--config")
+            .arg(&config)
+            .arg("--output")
+            .arg(&output_path)
+            .arg("--generate-only")
+            .output()
+            .unwrap();
+        assert_eq!(result.status.code(), Some(1));
+        let error: Value = serde_json::from_slice(&result.stdout).unwrap();
+        assert_eq!(error["diagnostic"]["code"], "E_CONFIG");
+        assert!(!output_path.exists());
+    }
+
+    let config = temp.path().join("renamed.toml");
+    common::write_config(
+        &config,
+        "[output]\ndriver = 'archive/Generated.tex'\ninventory = 'manifests/collection.json'\n",
+    );
+    let output_path = temp.path().join("renamed");
+    let result = common::cli()
+        .args(["--format=json", "build", "--source-root"])
+        .arg(&root)
+        .arg("--config")
+        .arg(&config)
+        .arg("--output")
+        .arg(&output_path)
+        .arg("--generate-only")
+        .output()
+        .unwrap();
+    assert!(
+        result.status.success(),
+        "{}",
+        String::from_utf8_lossy(&result.stdout)
+    );
+    assert!(output_path.join("archive/Generated.tex").is_file());
+    assert!(output_path.join("manifests/collection.json").is_file());
+    assert!(output_path.join("build-record.json").is_file());
+}
 
 fn base_command(root: &Path, output: &Path, executable: &Path) -> Command {
     let mut command = Command::new(env!("CARGO_BIN_EXE_problemarium"));
@@ -57,6 +116,55 @@ fn wait_for_ready(directory: &Path, count: usize) -> Vec<PathBuf> {
         );
         thread::sleep(Duration::from_millis(20));
     }
+}
+
+fn fixture_census(root: &Path) -> std::collections::BTreeMap<String, String> {
+    fn visit(root: &Path, directory: &Path, rows: &mut std::collections::BTreeMap<String, String>) {
+        let mut children: Vec<_> = fs::read_dir(directory)
+            .unwrap()
+            .map(|entry| entry.unwrap().path())
+            .collect();
+        children.sort();
+        for path in children {
+            let metadata = fs::symlink_metadata(&path).unwrap();
+            let relative = path.strip_prefix(root).unwrap().to_string_lossy();
+            #[cfg(unix)]
+            let mode = {
+                use std::os::unix::fs::PermissionsExt;
+                metadata.permissions().mode()
+            };
+            #[cfg(not(unix))]
+            let mode = 0;
+            let modified = metadata
+                .modified()
+                .unwrap()
+                .duration_since(std::time::UNIX_EPOCH)
+                .unwrap()
+                .as_nanos();
+            if metadata.is_dir() {
+                rows.insert(relative.to_string(), format!("dir:{mode}:{modified}"));
+                visit(root, &path, rows);
+            } else if metadata.is_file() {
+                let bytes = fs::read(&path).unwrap();
+                rows.insert(
+                    relative.to_string(),
+                    format!(
+                        "file:{mode}:{}:{modified}:{:x}",
+                        bytes.len(),
+                        Sha256::digest(bytes)
+                    ),
+                );
+            } else if metadata.file_type().is_symlink() {
+                rows.insert(
+                    relative.to_string(),
+                    format!("symlink:{mode}:{}", fs::read_link(&path).unwrap().display()),
+                );
+            }
+        }
+    }
+    let mut rows = std::collections::BTreeMap::new();
+    visit(root, root, &mut rows);
+    rows
 }
 
 fn fake_waiting_tex(temp: &Path) -> PathBuf {
@@ -114,6 +222,246 @@ fn competing_builds_publish_at_most_one_complete_directory() {
     );
     assert!(output_path.join("archive/Archive.pdf").is_file());
     assert!(output_path.join("build-record.json").is_file());
+}
+
+#[cfg(unix)]
+#[test]
+fn late_empty_and_sentinel_destinations_keep_identity_and_bytes() {
+    use std::os::unix::fs::MetadataExt;
+
+    let (_fixture_guard, root) = fixture();
+    let temp = tempfile::tempdir().unwrap();
+    let executable = fake_waiting_tex(temp.path());
+
+    for kind in ["empty", "sentinel"] {
+        let race_dir = temp.path().join(format!("race-{kind}"));
+        fs::create_dir(&race_dir).unwrap();
+        let output = temp.path().join(format!("late-{kind}"));
+        let mut child = base_command(&root, &output, &executable)
+            .env("RACE_DIR", &race_dir)
+            .stdout(Stdio::piped())
+            .stderr(Stdio::piped())
+            .spawn()
+            .unwrap();
+        wait_for_ready(&race_dir, 1);
+
+        fs::create_dir(&output).unwrap();
+        let sentinel = if kind == "sentinel" {
+            let path = output.join("keep.bin");
+            fs::write(&path, b"pre-existing bytes survive").unwrap();
+            Some((path, fs::read(output.join("keep.bin")).unwrap()))
+        } else {
+            None
+        };
+        let identity = fs::symlink_metadata(&output).unwrap();
+        fs::write(race_dir.join("go"), b"go").unwrap();
+        let result = child.wait_with_output().unwrap();
+        assert_eq!(result.status.code(), Some(1));
+        let error: Value = serde_json::from_slice(&result.stdout).unwrap();
+        assert_eq!(error["diagnostic"]["code"], "E_OUTPUT_EXISTS");
+        assert_eq!(error["artifacts"], serde_json::json!([]));
+        let after = fs::symlink_metadata(&output).unwrap();
+        assert_eq!((identity.dev(), identity.ino()), (after.dev(), after.ino()));
+        if let Some((path, bytes)) = sentinel {
+            assert_eq!(fs::read(path).unwrap(), bytes);
+        } else {
+            assert_eq!(fs::read_dir(&output).unwrap().count(), 0);
+        }
+    }
+}
+
+#[cfg(unix)]
+#[test]
+fn distinct_writers_publish_one_complete_unmixed_winner() {
+    let (_guard_a, root_a) = fixture();
+    let (_guard_b, root_b) = fixture();
+    let temp = tempfile::tempdir().unwrap();
+    let problem_b = root_b.join(common::PROBLEM_REL);
+    let original = fs::read_to_string(&problem_b).unwrap();
+    assert!(original.contains("Differential Equations 1"));
+    fs::write(
+        &problem_b,
+        original.replace("Differential Equations 1", "Distinct Variant B"),
+    )
+    .unwrap();
+    let executable = temp.path().join("pdflatex");
+    write_executable(
+        &executable,
+        r##"#!/bin/sh
+if [ "$1" = "--version" ]; then echo 'pdflatex distinct-writer fixture'; exit 0; fi
+if grep -q 'Distinct Variant B' Archive.tex; then marker=B; else marker=A; fi
+touch "$RACE_DIR/ready-$marker"
+while [ ! -f "$RACE_DIR/go" ]; do sleep 0.02; done
+printf 'pdf from variant %s' "$marker" > Archive.pdf
+"##,
+    );
+    let race_dir = temp.path().join("barrier");
+    fs::create_dir(&race_dir).unwrap();
+    let output = temp.path().join("mixed-race");
+    let first = base_command(&root_a, &output, &executable)
+        .env("RACE_DIR", &race_dir)
+        .stdout(Stdio::piped())
+        .stderr(Stdio::piped())
+        .spawn()
+        .unwrap();
+    let second = base_command(&root_b, &output, &executable)
+        .env("RACE_DIR", &race_dir)
+        .stdout(Stdio::piped())
+        .stderr(Stdio::piped())
+        .spawn()
+        .unwrap();
+    let deadline = Instant::now() + Duration::from_secs(15);
+    while !(race_dir.join("ready-A").exists() && race_dir.join("ready-B").exists()) {
+        assert!(
+            Instant::now() < deadline,
+            "both distinct renderers reach barrier"
+        );
+        thread::sleep(Duration::from_millis(20));
+    }
+    fs::write(race_dir.join("go"), b"go").unwrap();
+    let result_a = first.wait_with_output().unwrap();
+    let result_b = second.wait_with_output().unwrap();
+    assert_ne!(result_a.status.success(), result_b.status.success());
+    let driver = fs::read_to_string(output.join("archive/Archive.tex")).unwrap();
+    let pdf = fs::read_to_string(output.join("archive/Archive.pdf")).unwrap();
+    let record = fs::read_to_string(output.join("build-record.json")).unwrap();
+    let inventory = fs::read_to_string(output.join("inventory.json")).unwrap();
+    let winner = if driver.contains("Distinct Variant B") {
+        "B"
+    } else {
+        "A"
+    };
+    assert!(
+        pdf.contains(&format!("variant {winner}")),
+        "pdf={pdf}, winner={winner}"
+    );
+    if winner == "B" {
+        assert!(inventory.contains("Distinct Variant B"));
+    } else {
+        assert!(!inventory.contains("Distinct Variant B"));
+    }
+    assert!(record.contains("\"rendered\": true"));
+}
+
+#[cfg(unix)]
+#[test]
+fn source_change_during_render_is_reported_without_publication() {
+    let (_fixture_guard, root) = fixture();
+    let temp = tempfile::tempdir().unwrap();
+    let race_dir = temp.path().join("render-barrier");
+    fs::create_dir(&race_dir).unwrap();
+    let executable = temp.path().join("pdflatex");
+    write_executable(
+        &executable,
+        "#!/bin/sh\nif [ \"$1\" = \"--version\" ]; then touch \"$RACE_DIR/ready\"; while [ ! -f \"$RACE_DIR/go\" ]; do sleep 0.02; done; echo 'pdflatex source-change fixture'; exit 0; fi\nprintf 'fake pdf' > Archive.pdf\n",
+    );
+    let output = temp.path().join("source-changed");
+    let mut child = base_command(&root, &output, &executable)
+        .env("RACE_DIR", &race_dir)
+        .stdout(Stdio::piped())
+        .stderr(Stdio::piped())
+        .spawn()
+        .unwrap();
+    let deadline = Instant::now() + Duration::from_secs(15);
+    while !race_dir.join("ready").exists() {
+        assert!(
+            Instant::now() < deadline,
+            "renderer version barrier reached"
+        );
+        assert!(child.try_wait().unwrap().is_none());
+        thread::sleep(Duration::from_millis(10));
+    }
+    let source_file = root.join(common::PROBLEM_REL);
+    let original = fs::read(&source_file).unwrap();
+    let before = fixture_census(&root);
+    fs::write(
+        &source_file,
+        [original.as_slice(), b"\n% changed during render\n"].concat(),
+    )
+    .unwrap();
+    let after = fixture_census(&root);
+    fs::write(race_dir.join("go"), b"go").unwrap();
+    let result = child.wait_with_output().unwrap();
+    assert_eq!(result.status.code(), Some(1));
+    let error: Value = serde_json::from_slice(&result.stdout).unwrap();
+    assert_eq!(error["diagnostic"]["code"], "E_SOURCE_CHANGED");
+    assert_eq!(error["artifacts"], serde_json::json!([]));
+    assert!(!output.exists());
+    assert_ne!(before, after);
+    assert_eq!(after, fixture_census(&root));
+}
+
+#[cfg(unix)]
+#[test]
+fn moved_stage_basename_replacement_never_publishes_or_writes_through_replacement() {
+    let (_fixture_guard, root) = fixture();
+    let temp = tempfile::tempdir().unwrap();
+
+    for replacement in ["symlink", "directory"] {
+        let case = temp.path().join(replacement);
+        fs::create_dir(&case).unwrap();
+        let parent = case.join("parent");
+        fs::create_dir(&parent).unwrap();
+        let race = case.join("race");
+        fs::create_dir(&race).unwrap();
+        let executable = case.join("pdflatex");
+        write_executable(
+            &executable,
+            "#!/bin/sh\nif [ \"$1\" = \"--version\" ]; then\n  echo ready > \"$RACE_DIR/ready\"\n  while [ ! -e \"$RACE_DIR/release\" ]; do sleep 0.01; done\n  echo 'pdflatex stage replacement fixture'\n  exit 0\nfi\nprintf 'nonempty lifecycle pdf' > Archive.pdf\n",
+        );
+        let output = parent.join("completed");
+        let mut child = base_command(&root, &output, &executable)
+            .env("RACE_DIR", &race)
+            .stdout(Stdio::piped())
+            .stderr(Stdio::piped())
+            .spawn()
+            .unwrap();
+        let deadline = Instant::now() + Duration::from_secs(15);
+        while !race.join("ready").exists() {
+            assert!(Instant::now() < deadline, "version barrier was not reached");
+            assert!(
+                child.try_wait().unwrap().is_none(),
+                "CLI exited before version barrier"
+            );
+            thread::sleep(Duration::from_millis(10));
+        }
+        let stages: Vec<_> = fs::read_dir(&parent)
+            .unwrap()
+            .filter_map(Result::ok)
+            .map(|entry| entry.path())
+            .filter(|path| {
+                path.file_name()
+                    .unwrap()
+                    .to_string_lossy()
+                    .starts_with(".problemarium-build-")
+            })
+            .collect();
+        assert_eq!(stages.len(), 1);
+        let stage = &stages[0];
+        let stage_name = stage.file_name().unwrap().to_owned();
+        let moved = case.join("moved-stage");
+        fs::rename(stage, &moved).unwrap();
+        match replacement {
+            "symlink" => std::os::unix::fs::symlink(&root, parent.join(&stage_name)).unwrap(),
+            "directory" => fs::create_dir(parent.join(&stage_name)).unwrap(),
+            _ => unreachable!(),
+        }
+        let before = fixture_census(&root);
+        fs::write(race.join("release"), b"go").unwrap();
+        let result = child.wait_with_output().unwrap();
+        assert_eq!(result.status.code(), Some(1));
+        let error: Value = serde_json::from_slice(&result.stdout).unwrap();
+        assert_eq!(error["outcome"], "error");
+        assert_eq!(error["diagnostic"]["code"], "E_IO");
+        assert_eq!(error["artifacts"], serde_json::json!([]));
+        assert!(!output.exists());
+        let retained = PathBuf::from(error["retained_stage"].as_str().unwrap());
+        assert_eq!(
+            fs::canonicalize(retained).unwrap(),
+            fs::canonicalize(&moved).unwrap()
+        );
+        assert_eq!(before, fixture_census(&root));
+    }
 }
 
 #[cfg(unix)]

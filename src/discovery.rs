@@ -2,19 +2,39 @@ use crate::collection::{
     Attachment, AttachmentRole, Inventory, Problem, ProblemId, SolutionState, Topic,
 };
 use crate::config::{Config, TemplatePart};
+use crate::directory::Directory;
 use crate::error::{ErrorCode, ProblemariumError, Stage, io_error};
 use encoding_rs::WINDOWS_1252;
 use regex::Regex;
+use rustix::fs::FileType;
 use sha2::{Digest, Sha256};
 use std::collections::{BTreeMap, BTreeSet, HashMap};
 use std::fs;
 use std::path::{Path, PathBuf};
 
 pub(crate) fn discover(config: &Config) -> Result<Inventory, ProblemariumError> {
+    discover_inner(config, None)
+}
+
+pub(crate) fn discover_at(
+    config: &Config,
+    anchor: &Directory,
+) -> Result<Inventory, ProblemariumError> {
+    discover_inner(config, Some(anchor))
+}
+
+fn discover_inner(
+    config: &Config,
+    anchor: Option<&Directory>,
+) -> Result<Inventory, ProblemariumError> {
+    let source = SourceAccess {
+        root: config.source_root(),
+        anchor,
+    };
     let collection = config.collection();
     let collection_root = crate::path_from_config(config.source_root(), &collection.root)?;
-    reject_symlinks(&collection_root)?;
-    if !collection_root.is_dir() {
+    source.reject_symlinks(&collection_root)?;
+    if source.entry_type(&collection_root)? != FileType::Directory {
         return Err(ProblemariumError::new(
             ErrorCode::Input,
             Stage::Discovery,
@@ -22,7 +42,7 @@ pub(crate) fn discover(config: &Config) -> Result<Inventory, ProblemariumError> 
             Some(collection_root),
         ));
     }
-    let mut topic_dirs = child_directories(&collection_root)?;
+    let mut topic_dirs = child_directories(&source, &collection_root)?;
     topic_dirs.retain(|(name, _)| !config.exclude_directory_regex().is_match(name));
     topic_dirs.sort_by(|(a, _), (b, _)| a.as_bytes().cmp(b.as_bytes()));
     if topic_dirs.is_empty() {
@@ -37,7 +57,7 @@ pub(crate) fn discover(config: &Config) -> Result<Inventory, ProblemariumError> 
     let mut topics = Vec::new();
     let mut seen_topic_orders = BTreeSet::new();
     for (topic_name, topic_path) in topic_dirs {
-        let mut problem_dirs = child_directories(&topic_path)?;
+        let mut problem_dirs = child_directories(&source, &topic_path)?;
         problem_dirs.retain(|(name, _)| !config.exclude_directory_regex().is_match(name));
         problem_dirs.sort_by(|(a, _), (b, _)| a.as_bytes().cmp(b.as_bytes()));
         let mut problems = Vec::new();
@@ -101,6 +121,7 @@ pub(crate) fn discover(config: &Config) -> Result<Inventory, ProblemariumError> 
                 &topic_display,
                 &captures,
                 problem_path,
+                &source,
             )?;
             problems.push(problem);
         }
@@ -170,9 +191,11 @@ pub(crate) fn discover(config: &Config) -> Result<Inventory, ProblemariumError> 
         template_root: config.template_root().to_path_buf(),
         header_path: config.template_root().join(&collection.header),
         placeholder_path: config.template_root().join(&collection.placeholder),
+        source_anchor: anchor.cloned(),
     })
 }
 
+#[allow(clippy::too_many_arguments)]
 fn discover_problem(
     config: &Config,
     topic: &str,
@@ -181,8 +204,9 @@ fn discover_problem(
     topic_title: &str,
     captures: &regex::Captures<'_>,
     directory: PathBuf,
+    source: &SourceAccess<'_>,
 ) -> Result<Problem, ProblemariumError> {
-    let files = child_files(&directory)?;
+    let files = child_files(source, &directory)?;
     let capture_values = capture_values(topic, problem, stem, captures);
     let primary_name = interpolate(config.primary_template_parts(), &capture_values)?;
     let solution_name = interpolate(config.solution_template_parts(), &capture_values)?;
@@ -195,16 +219,21 @@ fn discover_problem(
         )
     })?;
     let solution = select_file(&files, &solution_name, true, &directory)?;
-    let title = read_title(&primary)?;
-    let primary_text = read_cp1252(&primary)?;
+    let title = read_title(source, &primary)?;
+    let primary_text = read_cp1252_from(source, &primary, "cannot read TeX source")?;
     let primary_uncommented = tex_uncomment(&primary_text);
-    let mut figures = figure_map(&directory, &primary, &primary_uncommented)?;
+    let mut figures = figure_map(source, &directory, &primary, &primary_uncommented)?;
     let solution_state = match &solution {
         None => SolutionState::Absent,
         Some(path) => {
-            let source = read_cp1252(path)?;
-            figures.extend(figure_map(&directory, path, &tex_uncomment(&source))?);
-            classify_solution(&source)
+            let solution_source = read_cp1252_from(source, path, "cannot read TeX source")?;
+            figures.extend(figure_map(
+                source,
+                &directory,
+                path,
+                &tex_uncomment(&solution_source),
+            )?);
+            classify_solution(&solution_source)
         }
     };
 
@@ -420,83 +449,27 @@ fn select_file(
     }
 }
 
-fn child_directories(directory: &Path) -> Result<Vec<(String, PathBuf)>, ProblemariumError> {
-    let entries = fs::read_dir(directory).map_err(|e| {
-        io_error(
-            ErrorCode::Io,
-            Stage::Discovery,
-            "cannot list source directory",
-            directory,
-            e,
-        )
-    })?;
+fn child_directories(
+    source: &SourceAccess<'_>,
+    directory: &Path,
+) -> Result<Vec<(String, PathBuf)>, ProblemariumError> {
     let mut result = Vec::new();
-    for entry in entries {
-        let entry = entry.map_err(|e| {
-            ProblemariumError::new(
-                ErrorCode::Io,
-                Stage::Discovery,
-                "cannot read source directory entry",
-                Some(directory.to_path_buf()),
-            )
-            .caused_by(e)
-        })?;
-        let path = entry.path();
-        if entry
-            .file_type()
-            .map_err(|e| {
-                ProblemariumError::new(
-                    ErrorCode::Io,
-                    Stage::Discovery,
-                    "cannot inspect source entry",
-                    Some(path.clone()),
-                )
-                .caused_by(e)
-            })?
-            .is_dir()
-        {
-            result.push((entry_name(&entry.file_name(), &path)?, path));
+    for (name, path, kind) in source.entries(directory)? {
+        if kind == FileType::Directory {
+            result.push((entry_name(&name, &path)?, path));
         }
     }
     Ok(result)
 }
 
-fn child_files(directory: &Path) -> Result<Vec<(String, PathBuf)>, ProblemariumError> {
-    let entries = fs::read_dir(directory).map_err(|e| {
-        io_error(
-            ErrorCode::Io,
-            Stage::Discovery,
-            "cannot list problem directory",
-            directory,
-            e,
-        )
-    })?;
+fn child_files(
+    source: &SourceAccess<'_>,
+    directory: &Path,
+) -> Result<Vec<(String, PathBuf)>, ProblemariumError> {
     let mut result = Vec::new();
-    for entry in entries {
-        let entry = entry.map_err(|e| {
-            ProblemariumError::new(
-                ErrorCode::Io,
-                Stage::Discovery,
-                "cannot read problem entry",
-                Some(directory.to_path_buf()),
-            )
-            .caused_by(e)
-        })?;
-        let path = entry.path();
-        if entry
-            .file_type()
-            .map_err(|e| {
-                ProblemariumError::new(
-                    ErrorCode::Io,
-                    Stage::Discovery,
-                    "cannot inspect problem entry",
-                    Some(path.clone()),
-                )
-                .caused_by(e)
-            })?
-            .is_file()
-        {
-            result.push((entry_name(&entry.file_name(), &path)?, path));
+    for (name, path, kind) in source.entries(directory)? {
+        if kind == FileType::RegularFile {
+            result.push((entry_name(&name, &path)?, path));
         }
     }
     result.sort_by(|a, b| a.0.as_bytes().cmp(b.0.as_bytes()));
@@ -509,96 +482,210 @@ fn entry_name(name: &std::ffi::OsStr, path: &Path) -> Result<String, Problemariu
         .ok_or_else(|| encoding_error(path))
 }
 
-fn reject_symlinks(root: &Path) -> Result<(), ProblemariumError> {
-    let metadata = fs::symlink_metadata(root).map_err(|e| {
-        io_error(
-            ErrorCode::Io,
-            Stage::Discovery,
-            "cannot inspect collection root",
-            root,
-            e,
-        )
-    })?;
-    if metadata.file_type().is_symlink() {
-        return Err(ProblemariumError::new(
-            ErrorCode::Input,
-            Stage::Discovery,
-            "source symlink is not supported",
-            Some(root.to_path_buf()),
-        ));
+impl SourceAccess<'_> {
+    fn entry_type(&self, path: &Path) -> Result<FileType, ProblemariumError> {
+        if let Some(anchor) = self.anchor {
+            let relative = path.strip_prefix(self.root).map_err(|_| {
+                ProblemariumError::new(
+                    ErrorCode::Input,
+                    Stage::Discovery,
+                    "snapshot entry escaped held root",
+                    Some(path.to_path_buf()),
+                )
+            })?;
+            anchor.entry_type(relative).map_err(|error| {
+                io_error(
+                    ErrorCode::Io,
+                    Stage::Discovery,
+                    "cannot inspect source entry",
+                    path,
+                    error,
+                )
+            })
+        } else {
+            let metadata = fs::symlink_metadata(path).map_err(|error| {
+                io_error(
+                    ErrorCode::Io,
+                    Stage::Discovery,
+                    "cannot inspect source entry",
+                    path,
+                    error,
+                )
+            })?;
+            Ok(if metadata.file_type().is_symlink() {
+                FileType::Symlink
+            } else if metadata.is_dir() {
+                FileType::Directory
+            } else if metadata.is_file() {
+                FileType::RegularFile
+            } else {
+                FileType::Unknown
+            })
+        }
     }
-    if !metadata.is_dir() {
-        return Ok(());
+
+    fn entries(
+        &self,
+        directory: &Path,
+    ) -> Result<Vec<(std::ffi::OsString, PathBuf, FileType)>, ProblemariumError> {
+        if let Some(anchor) = self.anchor {
+            let relative = directory.strip_prefix(self.root).map_err(|_| {
+                ProblemariumError::new(
+                    ErrorCode::Input,
+                    Stage::Discovery,
+                    "snapshot directory escaped held root",
+                    Some(directory.to_path_buf()),
+                )
+            })?;
+            let names = anchor.list_dir(relative).map_err(|error| {
+                io_error(
+                    ErrorCode::Io,
+                    Stage::Discovery,
+                    "cannot list held source directory",
+                    directory,
+                    error,
+                )
+            })?;
+            names
+                .into_iter()
+                .map(|name| {
+                    let path = directory.join(&name);
+                    let relative_entry = relative.join(&name);
+                    let kind = anchor.entry_type(&relative_entry).map_err(|error| {
+                        io_error(
+                            ErrorCode::Io,
+                            Stage::Discovery,
+                            "cannot inspect held source entry",
+                            &path,
+                            error,
+                        )
+                    })?;
+                    Ok((name, path, kind))
+                })
+                .collect()
+        } else {
+            let entries = fs::read_dir(directory).map_err(|error| {
+                io_error(
+                    ErrorCode::Io,
+                    Stage::Discovery,
+                    "cannot list source directory",
+                    directory,
+                    error,
+                )
+            })?;
+            entries
+                .map(|entry| {
+                    let entry = entry.map_err(|error| {
+                        io_error(
+                            ErrorCode::Io,
+                            Stage::Discovery,
+                            "cannot read source directory entry",
+                            directory,
+                            error,
+                        )
+                    })?;
+                    let path = entry.path();
+                    let kind = entry.file_type().map_err(|error| {
+                        io_error(
+                            ErrorCode::Io,
+                            Stage::Discovery,
+                            "cannot inspect source entry",
+                            &path,
+                            error,
+                        )
+                    })?;
+                    let kind = if kind.is_symlink() {
+                        FileType::Symlink
+                    } else if kind.is_dir() {
+                        FileType::Directory
+                    } else if kind.is_file() {
+                        FileType::RegularFile
+                    } else {
+                        FileType::Unknown
+                    };
+                    Ok((entry.file_name(), path, kind))
+                })
+                .collect()
+        }
     }
-    for entry in fs::read_dir(root).map_err(|e| {
-        io_error(
-            ErrorCode::Io,
-            Stage::Discovery,
-            "cannot list collection root",
-            root,
-            e,
-        )
-    })? {
-        let entry = entry.map_err(|e| {
-            ProblemariumError::new(
-                ErrorCode::Io,
-                Stage::Discovery,
-                "cannot read collection entry",
-                Some(root.to_path_buf()),
-            )
-            .caused_by(e)
-        })?;
-        let path = entry.path();
-        let metadata = fs::symlink_metadata(&path).map_err(|e| {
-            io_error(
-                ErrorCode::Io,
-                Stage::Discovery,
-                "cannot inspect selected source",
-                &path,
-                e,
-            )
-        })?;
-        if metadata.file_type().is_symlink() {
+
+    fn read_file(&self, path: &Path, action: &str) -> Result<Vec<u8>, ProblemariumError> {
+        if let Some(anchor) = self.anchor {
+            let relative = path.strip_prefix(self.root).map_err(|_| {
+                ProblemariumError::new(
+                    ErrorCode::Input,
+                    Stage::Discovery,
+                    "snapshot file escaped held root",
+                    Some(path.to_path_buf()),
+                )
+            })?;
+            anchor
+                .read_file(relative)
+                .map_err(|error| io_error(ErrorCode::Io, Stage::Discovery, action, path, error))
+        } else {
+            fs::read(path)
+                .map_err(|error| io_error(ErrorCode::Io, Stage::Discovery, action, path, error))
+        }
+    }
+
+    fn reject_symlinks(&self, root: &Path) -> Result<(), ProblemariumError> {
+        let kind = self.entry_type(root)?;
+        if kind == FileType::Symlink {
             return Err(ProblemariumError::new(
                 ErrorCode::Input,
                 Stage::Discovery,
                 "source symlink is not supported",
-                Some(path),
+                Some(root.to_path_buf()),
             ));
         }
-        if metadata.is_dir() {
-            reject_symlinks(&path)?;
+        if kind != FileType::Directory {
+            return Ok(());
         }
+        for (_, path, kind) in self.entries(root)? {
+            if kind == FileType::Symlink {
+                return Err(ProblemariumError::new(
+                    ErrorCode::Input,
+                    Stage::Discovery,
+                    "source symlink is not supported",
+                    Some(path),
+                ));
+            }
+            if kind == FileType::Directory {
+                self.reject_symlinks(&path)?;
+            }
+        }
+        Ok(())
     }
-    Ok(())
 }
 
-fn read_title(path: &Path) -> Result<String, ProblemariumError> {
-    let bytes = fs::read(path).map_err(|e| {
-        io_error(
-            ErrorCode::Io,
-            Stage::Discovery,
-            "cannot read primary source",
-            path,
-            e,
-        )
-    })?;
+struct SourceAccess<'a> {
+    root: &'a Path,
+    anchor: Option<&'a Directory>,
+}
+
+fn read_title(source: &SourceAccess<'_>, path: &Path) -> Result<String, ProblemariumError> {
+    let bytes = source.read_file(path, "cannot read primary source")?;
     let decoded = decode_cp1252(&bytes, path, Stage::Discovery)?;
     let first = decoded.split(['\n', '\r']).next().unwrap_or_default();
     Ok(first.replace('%', "").trim().to_owned())
 }
 
-pub(crate) fn read_cp1252(path: &Path) -> Result<String, ProblemariumError> {
-    let bytes = fs::read(path).map_err(|e| {
-        io_error(
-            ErrorCode::Io,
-            Stage::Discovery,
-            "cannot read TeX source",
-            path,
-            e,
-        )
-    })?;
+fn read_cp1252_from(
+    source: &SourceAccess<'_>,
+    path: &Path,
+    action: &str,
+) -> Result<String, ProblemariumError> {
+    let bytes = source.read_file(path, action)?;
     decode_cp1252(&bytes, path, Stage::Discovery)
+}
+
+pub(crate) fn read_cp1252_at(
+    path: &Path,
+    root: &Path,
+    anchor: Option<&Directory>,
+) -> Result<String, ProblemariumError> {
+    let source = SourceAccess { root, anchor };
+    read_cp1252_from(&source, path, "cannot read TeX source")
 }
 
 pub(crate) fn decode_cp1252(
@@ -666,9 +753,10 @@ pub(crate) fn tex_uncomment(source: &str) -> String {
 }
 
 fn figure_map(
+    source_access: &SourceAccess<'_>,
     directory: &Path,
     tex_path: &Path,
-    source: &str,
+    source_text: &str,
 ) -> Result<BTreeMap<String, String>, ProblemariumError> {
     let expression = Regex::new(r"\\fig\s*\{([^{}]+)\}").map_err(|e| {
         ProblemariumError::new(
@@ -680,12 +768,12 @@ fn figure_map(
         .caused_by(e)
     })?;
     let mut requested = BTreeSet::new();
-    for captures in expression.captures_iter(source) {
+    for captures in expression.captures_iter(source_text) {
         if let Some(token) = captures.get(1) {
             requested.insert(token.as_str().to_owned());
         }
     }
-    let files = child_files(directory)?;
+    let files = child_files(source_access, directory)?;
     let pdfs: Vec<_> = files
         .into_iter()
         .filter(|(name, _)| name.to_ascii_lowercase().ends_with(".pdf"))
@@ -836,15 +924,37 @@ pub(crate) fn attachment_records(
                     Some(path),
                 ));
             }
-            let bytes = fs::read(&source_path).map_err(|e| {
-                io_error(
-                    ErrorCode::Io,
-                    Stage::Generation,
-                    "cannot read attachment",
-                    &source_path,
-                    e,
-                )
-            })?;
+            let bytes = if let Some(anchor) = &inventory.source_anchor {
+                let relative = source_path
+                    .strip_prefix(&inventory.source_root)
+                    .map_err(|_| {
+                        ProblemariumError::new(
+                            ErrorCode::Input,
+                            Stage::Generation,
+                            "attachment escaped held snapshot root",
+                            Some(source_path.clone()),
+                        )
+                    })?;
+                anchor.read_file(relative).map_err(|e| {
+                    io_error(
+                        ErrorCode::Io,
+                        Stage::Generation,
+                        "cannot read attachment from held snapshot",
+                        &source_path,
+                        e,
+                    )
+                })?
+            } else {
+                fs::read(&source_path).map_err(|e| {
+                    io_error(
+                        ErrorCode::Io,
+                        Stage::Generation,
+                        "cannot read attachment",
+                        &source_path,
+                        e,
+                    )
+                })?
+            };
             let sha256 = format!("{:x}", Sha256::digest(&bytes));
             records.push(Attachment {
                 source,

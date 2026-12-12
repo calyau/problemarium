@@ -1,13 +1,15 @@
 use crate::collection::{Attachment, Inventory, Problem, SolutionState};
+use crate::directory::Directory;
 use crate::error::{ErrorCode, ProblemariumError, Stage};
 use encoding_rs::WINDOWS_1252;
 use serde_json::json;
 use std::collections::BTreeMap;
-use std::fs;
 use std::path::Path;
 
 pub(crate) fn write_driver(
     inventory: &Inventory,
+    header: &[u8],
+    destination_root: &Directory,
     destination: &Path,
 ) -> Result<(), ProblemariumError> {
     let mut text = String::new();
@@ -141,17 +143,8 @@ pub(crate) fn write_driver(
         }
     }
     text.push_str("\\end{document}\n");
-    let header = fs::read(&inventory.header_path).map_err(|e| {
-        crate::error::io_error(
-            ErrorCode::Io,
-            Stage::Generation,
-            "cannot read selected TeX header",
-            &inventory.header_path,
-            e,
-        )
-    })?;
     let header_text =
-        crate::discovery::decode_cp1252(&header, &inventory.header_path, Stage::Generation)?;
+        crate::discovery::decode_cp1252(header, &inventory.header_path, Stage::Generation)?;
     text.insert_str(0, &header_text);
     let (bytes, _, had_errors) = WINDOWS_1252.encode(&text);
     if had_errors {
@@ -162,15 +155,17 @@ pub(crate) fn write_driver(
             Some(destination.to_path_buf()),
         ));
     }
-    fs::write(destination, bytes.as_ref()).map_err(|e| {
-        crate::error::io_error(
-            ErrorCode::Io,
-            Stage::Generation,
-            "cannot write generated TeX driver",
-            destination,
-            e,
-        )
-    })
+    destination_root
+        .write_file_exclusive(destination, bytes.as_ref(), 0o644)
+        .map_err(|e| {
+            crate::error::io_error(
+                ErrorCode::Io,
+                Stage::Generation,
+                "cannot write generated TeX driver",
+                &destination_root.display_path().join(destination),
+                e,
+            )
+        })
 }
 
 fn write_figure_definitions(output: &mut String, problem: &Problem) {
@@ -196,6 +191,7 @@ fn tex_escape_arg(value: &str) -> String {
 pub(crate) fn write_inventory(
     inventory: &Inventory,
     attachments: &[Attachment],
+    destination_root: &Directory,
     destination: &Path,
     source_digest: &str,
 ) -> Result<(), ProblemariumError> {
@@ -249,43 +245,40 @@ pub(crate) fn write_inventory(
         )
         .caused_by(e)
     })?;
-    fs::write(destination, bytes).map_err(|e| {
-        crate::error::io_error(
-            ErrorCode::Io,
-            Stage::Generation,
-            "cannot write inventory",
-            destination,
-            e,
-        )
-    })
+    destination_root
+        .write_file_exclusive(destination, &bytes, 0o644)
+        .map_err(|e| {
+            crate::error::io_error(
+                ErrorCode::Io,
+                Stage::Generation,
+                "cannot write inventory",
+                &destination_root.display_path().join(destination),
+                e,
+            )
+        })
 }
 
-pub(crate) fn normalize_geometry(book: &Path, output: &Path) -> Result<(), ProblemariumError> {
-    let raw = book.join("figure-geometry.raw");
+pub(crate) fn normalize_geometry(
+    book: &Directory,
+    output_root: &Directory,
+    output: &Path,
+) -> Result<(), ProblemariumError> {
+    let raw = book.display_path().join("figure-geometry.raw");
     let header = "scope\ttoken\tactual_filename\toriginal_width\toriginal_totalheight\trender_width\trender_totalheight\tlinewidth\theightlimit\tscaled\toriginal_image_totalheight\trender_image_totalheight\tcaption_totalheight\toriginal_depth\trender_depth\n";
-    let bytes = match fs::read(&raw) {
+    let bytes = match book.read_file(Path::new("figure-geometry.raw")) {
         Ok(bytes) => bytes,
         Err(error) if error.kind() == std::io::ErrorKind::NotFound => {
-            if let Some(parent) = output.parent() {
-                fs::create_dir_all(parent).map_err(|e| {
+            return output_root
+                .write_file_exclusive(output, header.as_bytes(), 0o644)
+                .map_err(|e| {
                     crate::error::io_error(
                         ErrorCode::Io,
                         Stage::Generation,
-                        "cannot create geometry directory",
-                        parent,
+                        "cannot write empty figure geometry",
+                        &output_root.display_path().join(output),
                         e,
                     )
-                })?;
-            }
-            return fs::write(output, header).map_err(|e| {
-                crate::error::io_error(
-                    ErrorCode::Io,
-                    Stage::Generation,
-                    "cannot write empty figure geometry",
-                    output,
-                    e,
-                )
-            });
+                });
         }
         Err(error) => {
             return Err(crate::error::io_error(
@@ -323,33 +316,25 @@ pub(crate) fn normalize_geometry(book: &Path, output: &Path) -> Result<(), Probl
         result.push_str(&fields[1..16].join("\t"));
         result.push('\n');
     }
-    if let Some(parent) = output.parent() {
-        fs::create_dir_all(parent).map_err(|e| {
+    output_root
+        .write_file_exclusive(output, result.as_bytes(), 0o644)
+        .map_err(|e| {
             crate::error::io_error(
                 ErrorCode::Io,
                 Stage::Generation,
-                "cannot create geometry directory",
-                parent,
+                "cannot write figure geometry",
+                &output_root.display_path().join(output),
                 e,
             )
         })?;
-    }
-    fs::write(output, result).map_err(|e| {
-        crate::error::io_error(
-            ErrorCode::Io,
-            Stage::Generation,
-            "cannot write figure geometry",
-            output,
-            e,
-        )
-    })?;
-    fs::remove_file(&raw).map_err(|e| {
-        crate::error::io_error(
-            ErrorCode::Io,
-            Stage::Generation,
-            "cannot remove raw figure geometry",
-            &raw,
-            e,
-        )
-    })
+    book.remove_file(Path::new("figure-geometry.raw"))
+        .map_err(|e| {
+            crate::error::io_error(
+                ErrorCode::Io,
+                Stage::Generation,
+                "cannot remove raw figure geometry",
+                &raw,
+                e,
+            )
+        })
 }

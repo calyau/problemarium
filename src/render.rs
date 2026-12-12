@@ -1,8 +1,10 @@
 use crate::config::Config;
+use crate::directory::Directory;
 use crate::error::{ErrorCode, ProblemariumError, Stage, io_error};
 use crate::output::Cancellation;
+use crate::spawn::bind_child_cwd;
 use rustix::process::{Pid, Signal, kill_process_group};
-use std::fs::{self, File};
+use std::fs;
 use std::io::Read;
 use std::path::{Path, PathBuf};
 use std::process::{Command, Stdio};
@@ -14,26 +16,29 @@ use std::os::unix::process::CommandExt;
 
 pub(crate) fn render(
     config: &Config,
-    book: &Path,
+    book: &Directory,
     driver: &str,
     cancel: &Cancellation,
 ) -> Result<TeXInfo, ProblemariumError> {
     let executable = resolve_executable(&config.render().pdflatex)?;
-    let version = executable_version(&executable, cancel)?;
+    let version = executable_version(&executable, book, cancel)?;
     for pass in 1..=config.render().passes {
         if let Some(signal) = cancel.signal() {
             return Err(cancelled(signal));
         }
-        let log = book.join(format!("pdflatex-pass-{pass}.log"));
-        let output = File::create(&log).map_err(|e| {
-            io_error(
-                ErrorCode::Io,
-                Stage::Rendering,
-                "cannot create TeX pass log",
-                &log,
-                e,
-            )
-        })?;
+        let log_name = format!("pdflatex-pass-{pass}.log");
+        let log = book.display_path().join(&log_name);
+        let output = book
+            .create_file_exclusive(std::ffi::OsStr::new(&log_name), 0o644)
+            .map_err(|e| {
+                io_error(
+                    ErrorCode::Io,
+                    Stage::Rendering,
+                    "cannot create TeX pass log",
+                    &log,
+                    e,
+                )
+            })?;
         let stderr = output.try_clone().map_err(|e| {
             io_error(
                 ErrorCode::Io,
@@ -49,10 +54,18 @@ pub(crate) fn render(
             .arg("-halt-on-error")
             .arg("-interaction=nonstopmode")
             .arg(driver)
-            .current_dir(book)
             .stdin(Stdio::null())
             .stdout(Stdio::from(output))
             .stderr(Stdio::from(stderr));
+        bind_child_cwd(&mut command, book.file()).map_err(|error| {
+            io_error(
+                ErrorCode::Io,
+                Stage::Rendering,
+                "cannot prepare renderer working directory",
+                book.display_path(),
+                error,
+            )
+        })?;
         #[cfg(unix)]
         command.process_group(0);
         let mut child = command.spawn().map_err(|e| {
@@ -138,6 +151,7 @@ pub(crate) struct TeXInfo {
 
 fn executable_version(
     executable: &Path,
+    book: &Directory,
     cancel: &Cancellation,
 ) -> Result<String, ProblemariumError> {
     if let Some(signal) = cancel.signal() {
@@ -149,6 +163,15 @@ fn executable_version(
         .stdin(Stdio::null())
         .stdout(Stdio::piped())
         .stderr(Stdio::piped());
+    bind_child_cwd(&mut command, book.file()).map_err(|error| {
+        io_error(
+            ErrorCode::Io,
+            Stage::Rendering,
+            "cannot prepare renderer working directory",
+            book.display_path(),
+            error,
+        )
+    })?;
     #[cfg(unix)]
     command.process_group(0);
     let mut child = command.spawn().map_err(|error| {
@@ -360,17 +383,31 @@ fn process_group_exists(pid: Pid) -> bool {
     }
 }
 
-fn check_final_references(book: &Path, passes: usize) -> Result<(), ProblemariumError> {
-    let log = book.join(format!("pdflatex-pass-{passes}.log"));
-    let text = fs::read_to_string(&log).map_err(|e| {
-        io_error(
-            ErrorCode::Io,
-            Stage::Rendering,
-            "cannot read final TeX log",
-            &log,
-            e,
-        )
-    })?;
+fn check_final_references(book: &Directory, passes: usize) -> Result<(), ProblemariumError> {
+    let log_name = format!("pdflatex-pass-{passes}.log");
+    let log = book.display_path().join(&log_name);
+    let text = book
+        .read_file(Path::new(&log_name))
+        .map_err(|e| {
+            io_error(
+                ErrorCode::Io,
+                Stage::Rendering,
+                "cannot read final TeX log",
+                &log,
+                e,
+            )
+        })
+        .and_then(|bytes| {
+            String::from_utf8(bytes).map_err(|error| {
+                ProblemariumError::new(
+                    ErrorCode::Encoding,
+                    Stage::Rendering,
+                    "final TeX log is not UTF-8",
+                    Some(log.clone()),
+                )
+                .caused_by(error)
+            })
+        })?;
     let normalized = text.replace("\r\n", "\n").replace('\r', "\n");
     let mut findings = Vec::new();
     if normalized.contains("There were undefined references")

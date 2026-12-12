@@ -1,5 +1,5 @@
 use crate::collection::{Inventory, ValidatedInventory};
-use crate::discovery::{read_cp1252, tex_uncomment};
+use crate::discovery::{read_cp1252_at, tex_uncomment};
 use crate::error::{ErrorCode, ProblemariumError, Stage};
 use regex::Regex;
 use std::collections::{BTreeSet, HashMap};
@@ -43,7 +43,11 @@ pub(crate) fn validate(inventory: Inventory) -> Result<ValidatedInventory, Probl
             paths.push(solution);
         }
         for path in paths {
-            let source = read_cp1252(path)?;
+            let source = read_cp1252_at(
+                path,
+                &inventory.source_root,
+                inventory.source_anchor.as_ref(),
+            )?;
             let uncommented = tex_uncomment(&source);
             for captures in expression.captures_iter(&uncommented) {
                 let raw = captures.get(1).map_or("", |value| value.as_str());

@@ -1,12 +1,27 @@
 //! Reusable, read-only Problemarium inventory and PDF build operations.
 
+#![deny(unsafe_code)]
+#![deny(unsafe_op_in_unsafe_fn)]
+#![deny(clippy::undocumented_unsafe_blocks)]
+
+#[forbid(unsafe_code)]
 mod collection;
+#[forbid(unsafe_code)]
 mod config;
+#[forbid(unsafe_code)]
+mod directory;
+#[forbid(unsafe_code)]
 mod discovery;
+#[forbid(unsafe_code)]
 mod error;
+#[forbid(unsafe_code)]
 mod latex;
+#[forbid(unsafe_code)]
 mod output;
+#[forbid(unsafe_code)]
 mod render;
+mod spawn;
+#[forbid(unsafe_code)]
 mod validation;
 
 pub use collection::{AttachmentRole, Inventory, ProblemId, SolutionState, ValidatedInventory};

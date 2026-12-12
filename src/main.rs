@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 use clap::{ArgAction, Parser, Subcommand, ValueEnum, error::ErrorKind};
 use problemarium::{
     BuildRequest, Cancellation, ConfigOverrides, ConfigRequest, ErrorCode, ProblemariumError, Stage,

@@ -92,6 +92,8 @@ pub struct Inventory {
     pub(crate) template_root: PathBuf,
     pub(crate) header_path: PathBuf,
     pub(crate) placeholder_path: PathBuf,
+    #[serde(skip)]
+    pub(crate) source_anchor: Option<crate::directory::Directory>,
 }
 
 impl Inventory {
@@ -111,7 +113,7 @@ impl Inventory {
     }
 }
 
-#[derive(Debug, Clone, Serialize)]
+#[derive(Debug, Clone, PartialEq, Eq, Serialize)]
 pub struct Attachment {
     pub(crate) source: String,
     pub(crate) destination: String,
