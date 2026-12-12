@@ -1,0 +1,39 @@
+schema_version = 1
+
+[collections.main]
+enabled = true
+root = "Problems"
+identity_namespace = "Problems"
+directory_pattern = "^(?P<topic>(?P<topic_order>[0-9]{2})-(?P<topic_name>[^/]+))/(?P<problem>(?P<problem_order>[0-9]{3})-(?P<stem>[^/]+))$"
+exclude_directory_pattern = '(^|/)(\.[^/]*|x[^/]*)(/|$)'
+primary_template = "{stem}.tex"
+solution_template = "{stem}-Solution.tex"
+encoding = "windows-1252"
+script_extensions = ["m"]
+movie_extensions = ["mov"]
+exclude_attachment_pattern = "(?i)^x"
+solution_script_pattern = '(?i)sol\.m$'
+template_dirs = ["books/main", "archive"]
+header = "ArchiveHeader.tex"
+placeholder = "nosolution.tex"
+
+[collections.main.topic_display]
+remove_order_prefix = true
+hyphens_to_spaces = true
+
+[render]
+pdflatex = "pdflatex"
+passes = 3
+
+[output]
+book_dir = "archive"
+driver = "archive/Archive.tex"
+pdf = "archive/Archive.pdf"
+inventory = "inventory.json"
+downloads = "archive/Auxfiles/{topic}/{problem}/{filename}"
+geometry = "archive/figure-geometry.tsv"
+snapshot_root = "Problems"
+
+[logging]
+level = "info"
+coloured = false
