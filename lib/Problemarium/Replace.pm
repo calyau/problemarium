@@ -237,7 +237,7 @@ sub _collect_files {
         my @names = sort grep { $_ ne '.' && $_ ne '..' } readdir $dh;
         closedir $dh or _fail("cannot close directory '$dir': $!");
         for my $name (@names) {
-            next if $dir eq $root && $name eq '';
+            next if $dir eq $root && $name eq 'builds';
             next if $name =~ /^\./ && -d File::Spec->catfile($dir, $name) && !-l File::Spec->catfile($dir, $name);
             my $path = File::Spec->catfile($dir, $name);
             my @st = lstat($path);

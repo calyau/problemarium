@@ -48,7 +48,8 @@ reconstructing a path. A later write failure attempts checked rollback from
 those retained originals.
 Successful rollback and rollback failure are reported separately. No-match
 apply does not create a recovery directory or rewrite files. Symlinks are
-reported and skipped, and hidden directories are pruned.
+reported and skipped, and hidden directories are pruned. A `builds/` directory
+at the selected scan root is also excluded so generated books are left alone.
 
 ## Throwaway archive import and read-only verification
 

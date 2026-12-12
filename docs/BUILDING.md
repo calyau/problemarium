@@ -63,8 +63,12 @@ perl /path/to/problemarium/Archive.pl --output /path/to/new-main-build
 perl /path/to/problemarium/ArchiveNew.pl --output /path/to/new-staged-build
 ```
 
-Both commands require a previously nonexistent output path outside the selected
-source checkout; the builder refuses to write anywhere inside that source tree.
+Both commands require a previously nonexistent output path. Outputs inside the
+selected source checkout must be below its top-level `builds/` directory,
+which Git ignores. Paths outside the checkout remain supported. Relative output
+paths resolve from the calling directory. From the checkout root, use
+`--output "builds/$(date +%Y%m%d-%H%M%S)"`. The builder resolves symlink and
+`..` components before checking the destination.
 Optional flags are
 `--source-root ROOT` (defaults to the wrapper's repository),
 `--pdflatex EXECUTABLE` (defaults to `pdflatex` on `PATH`), and

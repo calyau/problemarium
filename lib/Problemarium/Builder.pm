@@ -218,9 +218,11 @@ sub _canonical_output {
   elsif (-e $path) { my $resolved=abs_path($path); _fail("cannot resolve output path ancestor '$path'") unless defined $resolved; $path=$resolved }
  }
  my $target=$path; _fail("output already exists (including symlink): '$target'") if -e $target || -l $target;
+ my @relative = File::Spec->splitdir(File::Spec->abs2rel($target, $source));
+ return $target if @relative > 1 && $relative[0] eq 'builds';
  my $ancestor=$target; $ancestor=dirname($ancestor) while !-d $ancestor;
  my @source_stat=stat($source); _fail("cannot stat source root '$source'") unless @source_stat;
- while (1) { my @st=stat($ancestor); _fail("cannot stat output parent '$ancestor'") unless @st; _fail("output must be outside selected source tree '$source'") if $st[0]==$source_stat[0] && $st[1]==$source_stat[1]; my $parent=dirname($ancestor); last if $parent eq $ancestor; $ancestor=$parent }
+ while (1) { my @st=stat($ancestor); _fail("cannot stat output parent '$ancestor'") unless @st; _fail("output inside the source checkout must be below '$source/builds/'") if $st[0]==$source_stat[0] && $st[1]==$source_stat[1]; my $parent=dirname($ancestor); last if $parent eq $ancestor; $ancestor=$parent }
  return $target;
 }
 1;

@@ -355,6 +355,16 @@ like($out, qr/visible\.tex/, 'visible TeX file appears in dry-run');
 unlike($out, qr/ignored\.tex|link\.tex/, 'hidden directory and symlink are not traversed');
 is(get_file($target), "needle\n", 'symlink target outside selected tree remains unchanged');
 
+put_file("$hidden_root/builds/run/Archive.tex", "needle\n", 0644);
+my $build_backup = File::Spec->catdir($tmp, 'recovery-with-builds');
+($code, $out, $err) = invoke($^X, "$repo/larryreplace.pl", '--apply', '--backup-dir', $build_backup,
+    $hidden_root, 'needle', 'changed');
+is($code, 0, 'replacement succeeds with a generated builds directory present');
+is(get_file("$hidden_root/visible.tex"), "changed\n", 'replacement updates the selected source');
+is(get_file("$hidden_root/builds/run/Archive.tex"), "needle\n",
+    'replacement leaves generated book files unchanged');
+unlike($out, qr{builds/run/Archive\.tex}, 'generated book is excluded from the replacement plan');
+
 if ($> != 0) {
     my $locked_root = make_root('unwritable-stage');
     put_file("$locked_root/locked.tex", "before\n", 0644);

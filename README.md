@@ -31,7 +31,7 @@ For more details on the project and its history, see [Project history](docs/PROJ
 
 The maintained Perl script reads the problem collection, assembles the Problems
 and Solutions chapters, copies the downloadable scripts, and runs LaTeX three
-times to produce the book. Build results go in a separate directory.
+times to produce the book. Build results go under `builds/` in your clone.
 
 1. Install [Homebrew](https://brew.sh/) if needed, following its displayed
    **Next steps** to enable `brew` in Terminal. Then install Git, Perl, and the
@@ -84,13 +84,13 @@ times to produce the book. Build results go in a separate directory.
 3. Generate the main book and open it.
 
    ```sh
-   PROB_OUTPUT="../problemarium-builds/$(date +%Y%m%d-%H%M%S)"
+   PROB_OUTPUT="builds/$(date +%Y%m%d-%H%M%S)"
    perl Archive.pl --output "$PROB_OUTPUT" && \
      open "$PROB_OUTPUT/archive/Archive.pdf"
    ```
 
-   This creates a timestamped output directory under `problemarium-builds`,
-   next to your clone. Each run needs a new output path outside the checkout.
+   This creates a timestamped output directory under `builds/` in your clone.
+   Each run needs a new output path. Git ignores `builds/`.
    Keep `Archive.pdf` with its adjacent `Auxfiles/` directory when sharing the
    book and downloads.
 
@@ -100,7 +100,7 @@ To rebuild later, open Terminal, return to the same clone directory you
 created above, and run:
 
 ``` sh
-PROB_OUTPUT="../problemarium-builds/$(date +%Y%m%d-%H%M%S)"
+PROB_OUTPUT="builds/$(date +%Y%m%d-%H%M%S)"
 perl Archive.pl --output "$PROB_OUTPUT" && \
   open "$PROB_OUTPUT/archive/Archive.pdf"
 ```
