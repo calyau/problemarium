@@ -56,19 +56,21 @@ diagnostic on failure. Use `--source-root` and `--pdflatex` to check explicit
 selections. Check mode cannot be combined with `--output` or
 `--generate-only`. Actual PDF rendering remains the full build's validation.
 
-Run from any working directory; paths with spaces are supported:
+From the checkout root, generate either book with the following commands.
+Each command creates a timestamped directory under the ignored `builds/` folder.
 
 ```sh
-perl /path/to/problemarium/Archive.pl --output /path/to/new-main-build
-perl /path/to/problemarium/ArchiveNew.pl --output /path/to/new-staged-build
+perl Archive.pl --output "builds/$(date +%Y%m%d-%H%M%S)"
+perl ArchiveNew.pl --output "builds/staged/$(date +%Y%m%d-%H%M%S)"
 ```
 
 Both commands require a previously nonexistent output path. Outputs inside the
 selected source checkout must be below its top-level `builds/` directory,
 which Git ignores. Paths outside the checkout remain supported. Relative output
-paths resolve from the calling directory. From the checkout root, use
-`--output "builds/$(date +%Y%m%d-%H%M%S)"`. The builder resolves symlink and
-`..` components before checking the destination.
+paths resolve from the calling directory. To run from another directory, use
+an absolute path to the script and choose the output path accordingly. Paths
+with spaces are supported. The builder resolves symlink and `..` components
+before checking the destination.
 Optional flags are
 `--source-root ROOT` (defaults to the wrapper's repository),
 `--pdflatex EXECUTABLE` (defaults to `pdflatex` on `PATH`), and
