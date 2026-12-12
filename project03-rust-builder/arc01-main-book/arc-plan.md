@@ -5,7 +5,7 @@ project: project03-rust-builder
 status: active
 created: 2026-11-30
 revised: 2026-12-12
-plan-version: 1.5
+plan-version: 1.6
 source-reference: 408492de7f60b028e7458277dab1f5f833931f45
 planning-base: eb8f4bf
 
@@ -233,3 +233,10 @@ prior no-merge boundary is superseded only for this source-to-dedicated-Rust
 synchronization. Merging Rust into protected branches, pushes, tags and
 publication remain unauthorized. No extra confirmation is needed merely for
 this requested sync; surface material unresolved contract choices.
+
+### 1.6 — 2026-12-12 next-slice sync authority
+
+Duncan explicitly authorized syncing then-current main into the dedicated Rust
+branch after Slice1, carrying corrected behavioral/documentation intent without
+mechanically porting Perl-only commands/bootstrap. Preserved the frozen S1 gate
+and all protected-branch/publication limits.
