@@ -13,7 +13,7 @@ This keeps all three TeX passes and the final reference checks in the workflow.
 | `cannot find pdflatex` | Install MacTeX on macOS or TeX Live on Linux. For a nonstandard installation, pass `--pdflatex /absolute/path/to/pdflatex`. |
 | Check reports missing `kpsewhich` or a LaTeX package | Use a complete TeX installation. Check expects `kpsewhich` beside the selected `pdflatex`. Install any named missing package, then repeat `--check`. |
 | `output already exists` | Select a new output directory. Even an empty directory is already an output. |
-| `output must be outside selected source tree` | Put the build under a sibling directory or `$HOME/problemarium-builds/`. Source symlink aliases are resolved for this check. |
+| `output must be outside selected source tree` | Use a sibling output directory such as `../problemarium-builds/<new-build>/` from the checkout root. Source symlink aliases are resolved for this check. |
 | `source symlink is not supported` | Inspect the reported path and obtain the intended real source file or directory from the maintainer. |
 | Missing input, figure, malformed ID, or case ambiguity | Check the selected source and exact filenames. A source correction needs the maintainer's content scope. |
 | `pdflatex pass N ...` | Open the retained pass log named in the diagnostic. Find the first TeX error and its context. |

@@ -52,11 +52,11 @@ Keep the selected perlbrew interpreter ahead of Homebrew Perl for this session.
 ## Get the correct checkout
 
 For a fresh checkout, run the following from a directory where you want to
-keep the repository.
+keep the repository. Git creates a new `problemarium` directory there.
 
 ```sh
-git clone --branch release/1.1.x --single-branch https://github.com/calyau/problemarium.git "$HOME/problemarium"
-cd "$HOME/problemarium"
+git clone --branch release/1.1.x --single-branch https://github.com/calyau/problemarium.git
+cd problemarium
 git branch --show-current
 git rev-parse HEAD
 git status --short

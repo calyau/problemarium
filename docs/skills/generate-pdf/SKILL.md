@@ -50,12 +50,15 @@ generation is the maintained interface.
 ## Generate
 
 After setup, run these commands from the checkout. `set -e` in the subshell
-stops this sequence if a prerequisite or the builder fails.
+stops this sequence if a prerequisite or the builder fails. The relative
+output paths create timestamped directories beside the checkout, under
+`problemarium-builds/` or `problemarium-staged-builds/`. For subsequent runs,
+return to the same checkout directory first.
 
 ```sh
 (
   set -e
-  problemarium_output="$HOME/problemarium-builds/main-$(date +%Y%m%d-%H%M%S)"
+  problemarium_output="../problemarium-builds/$(date +%Y%m%d-%H%M%S)"
   test ! -e "$problemarium_output" && test ! -L "$problemarium_output"
   perl Archive.pl --output "$problemarium_output"
   test -s "$problemarium_output/archive/Archive.pdf"
@@ -68,7 +71,7 @@ For the staged book, use the corresponding sequence.
 ```sh
 (
   set -e
-  problemarium_output="$HOME/problemarium-builds/staged-$(date +%Y%m%d-%H%M%S)"
+  problemarium_output="../problemarium-staged-builds/$(date +%Y%m%d-%H%M%S)"
   test ! -e "$problemarium_output" && test ! -L "$problemarium_output"
   perl ArchiveNew.pl --output "$problemarium_output"
   test -s "$problemarium_output/archivenew/ArchiveNew.pdf"
