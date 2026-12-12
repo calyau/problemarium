@@ -1,0 +1,56 @@
+{
+  "purpose": "Independent fresh real-TeX comparison for WIP runtime witness, not final Slice1 acceptance",
+  "perl_command": [
+    "/opt/homebrew/bin/perl",
+    "/private/tmp/problemarium-p3-408492d-reference-rr6zt81x/source/Archive.pl",
+    "--source-root",
+    "/private/tmp/problemarium-cdc-runtime-ew5q_ne_/source",
+    "--output",
+    "/private/tmp/problemarium-cdc-runtime-ew5q_ne_/perl-fresh",
+    "--pdflatex",
+    "/Library/TeX/texbin/pdflatex"
+  ],
+  "perl_exit": 0,
+  "perl_stdout": "Built 2 problems in '/private/tmp/problemarium-cdc-runtime-ew5q_ne_/perl-fresh'\n",
+  "perl_stderr": "",
+  "pairs": {
+    "render": {
+      "page_count": "10",
+      "text_sha256": "603ba78fa0b08ffcf0f75e01dd960675cc8adea85f19f0c2305ef7c6cfcda056",
+      "geometry_sha256": "620ff1d347271dd392c2e03305fc08c1d0ec454357e35fa7c70d77be39318ee5",
+      "image_sha256": [
+        "4556d817189e371821bf73aa49b75d6437bc42d211bf6477cb74fd83a2e53921",
+        "22b43967279364909c51710bdcfbd0093901f06ba6cecd328b73550b8dcd21b9",
+        "8092714a9c05fba9a8188f176a1d60f7ceef23bdd4d4203f70bdb232ddfd1c7d",
+        "106d6f0ac4bfa4f433622041bf8662ae63a11d35333ead34f6e6b13d4aeec6b1",
+        "bcd0ece7b17db59cf04de79e8fb4a5397da4cf8530f024a130088c9798c09182",
+        "67cdd0003c75eb395fff400d905ec0c97d1f68735d98631bb95964447909a6e2",
+        "dd6e63401efc21038d9c7171c257e15b01e6d3920ded93e7d890700d600c7c83",
+        "c598e4932ae3337c037e71f651b2f81d9940681763542c844f1718176c14d377",
+        "b37c1715486fd86799451826fdb43604bcb6b003d625f348934b62da6fee412f",
+        "ebf89266a6735fff49da06042d2bc10f063917184721ad39ee96011668c4bb58"
+      ]
+    },
+    "perl-fresh": {
+      "page_count": "10",
+      "text_sha256": "603ba78fa0b08ffcf0f75e01dd960675cc8adea85f19f0c2305ef7c6cfcda056",
+      "geometry_sha256": "620ff1d347271dd392c2e03305fc08c1d0ec454357e35fa7c70d77be39318ee5",
+      "image_sha256": [
+        "4556d817189e371821bf73aa49b75d6437bc42d211bf6477cb74fd83a2e53921",
+        "22b43967279364909c51710bdcfbd0093901f06ba6cecd328b73550b8dcd21b9",
+        "8092714a9c05fba9a8188f176a1d60f7ceef23bdd4d4203f70bdb232ddfd1c7d",
+        "106d6f0ac4bfa4f433622041bf8662ae63a11d35333ead34f6e6b13d4aeec6b1",
+        "bcd0ece7b17db59cf04de79e8fb4a5397da4cf8530f024a130088c9798c09182",
+        "67cdd0003c75eb395fff400d905ec0c97d1f68735d98631bb95964447909a6e2",
+        "dd6e63401efc21038d9c7171c257e15b01e6d3920ded93e7d890700d600c7c83",
+        "c598e4932ae3337c037e71f651b2f81d9940681763542c844f1718176c14d377",
+        "b37c1715486fd86799451826fdb43604bcb6b003d625f348934b62da6fee412f",
+        "ebf89266a6735fff49da06042d2bc10f063917184721ad39ee96011668c4bb58"
+      ]
+    }
+  },
+  "same_text": true,
+  "same_geometry": true,
+  "all_page_png_bytes_identical": true,
+  "same_driver": true
+}

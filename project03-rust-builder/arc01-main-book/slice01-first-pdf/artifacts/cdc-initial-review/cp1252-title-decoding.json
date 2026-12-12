@@ -1,0 +1,42 @@
+{
+  "purpose": "Strict Windows-1252 first-line title decoding parity",
+  "fixture_primary": "/private/tmp/problemarium-cdc-cp1252-cfiodx0i/source/Problems/01-1st-Order-Systems/001-First-Order/First-Order.tex",
+  "fixture_title_hex": "254669727374204f726465722081",
+  "runs": {
+    "rust": {
+      "command": [
+        "/Users/oubiwann/lab/calyau/problemarium/.worktrees/release-2.0.x/target/debug/problemarium",
+        "--format=json",
+        "build",
+        "--source-root",
+        "/private/tmp/problemarium-cdc-cp1252-cfiodx0i/source",
+        "--output",
+        "/private/tmp/problemarium-cdc-cp1252-cfiodx0i/rust",
+        "--generate-only"
+      ],
+      "exit": 0,
+      "stdout": "{\"artifacts\":[{\"path\":\"archive/Archive.tex\",\"role\":\"driver\",\"sha256\":\"f43ed6a0bbf2643f66afadb1d7ff45302e7626df56288a466e465f4762f8a946\"},{\"path\":\"inventory.json\",\"role\":\"inventory\",\"sha256\":\"13e466ed6121c904c3cfdc84fcd43ce460bb585d9e1f5ce21fff6a6138608e3c\"},{\"path\":\"archive/Auxfiles/10-Differential-Equations/001-diff-eq-1/diffplot1sol.m\",\"role\":\"attachment\",\"sha256\":\"ae7487c83371ec26adf6616cb334c0cd1721d4fcb56885664ec43974ae010ada\"},{\"path\":\"build-record.json\",\"role\":\"build_record\",\"sha256\":\"9455323ef8b47bb797c8517a6e9415a60494eb24b9f942af9408ab5d985097e7\"}],\"collection\":\"main\",\"counts\":{\"attachments\":1,\"problems\":2,\"topics\":2},\"diagnostic\":null,\"operation\":\"build\",\"outcome\":\"success\",\"output\":\"/private/tmp/problemarium-cdc-cp1252-cfiodx0i/rust\",\"rendered\":false,\"retained_stage\":null,\"schema_version\":1}\n",
+      "stderr": "",
+      "published": true,
+      "first_title": "First Order \u0081"
+    },
+    "perl": {
+      "command": [
+        "/opt/homebrew/bin/perl",
+        "/private/tmp/problemarium-p3-408492d-reference-rr6zt81x/source/Archive.pl",
+        "--source-root",
+        "/private/tmp/problemarium-cdc-cp1252-cfiodx0i/source",
+        "--output",
+        "/private/tmp/problemarium-cdc-cp1252-cfiodx0i/perl",
+        "--generate-only"
+      ],
+      "exit": 0,
+      "stdout": "Built 2 problems in '/private/tmp/problemarium-cdc-cp1252-cfiodx0i/perl' (generate-only)\n",
+      "stderr": "cp1252 \"\\x81\" does not map to Unicode at /private/tmp/problemarium-p3-408492d-reference-rr6zt81x/source/lib/Problemarium/Builder.pm line 28.\ncp1252 \"\\x81\" does not map to Unicode at /private/tmp/problemarium-p3-408492d-reference-rr6zt81x/source/lib/Problemarium/Builder.pm line 28.\n",
+      "published": true,
+      "first_title": "First Order \\x81"
+    }
+  },
+  "source_state": "ongoing CC refinement01; checkpoint098ac71 plus unrelated work, no accepted-source claim",
+  "limits": "Exact binary hash was not captured for this decoding witness; preserve as WIP actual CLI observation, repeat against final committed candidate."
+}

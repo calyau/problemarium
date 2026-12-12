@@ -705,3 +705,33 @@ Mac/Linux API proof, retained-path handling and mandatory production return are
 in [the scoped review](artifacts/cdc-initial-review/parent-handle-amendment.md).
 Status: pending Operator decision, not issued to CC. This is a proposed narrow
 policy change, not an accepted implementation or a new runtime dependency.
+
+## CDC legacy text-decoding clarification — 2026-12-12
+
+The explicit design requirement to reject unsupported text conversions and never
+replace invalid bytes governs undefined Windows-1252 text bytes. The Microsoft
+[CP1252 mapping hosted by Unicode](https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1252.TXT)
+marks exactly 81, 8D, 8F, 90 and 9D undefined. Reject these only when converting
+a selected text input under the legacy Windows-1252 profile, with E_ENCODING,
+input path and a lossless byte/offset witness in the diagnostic. Preserve the
+existing path_bytes_hex meaning for non-UTF-8 paths; text-byte hex belongs in
+the diagnostic message/cause, not that path field. Do not reject, decode or
+recode raw byte-copy-only PDFs, EPS, movies or downloaded scripts on this basis.
+
+This clarifies the approved unsupported-conversion boundary; it is not an
+assertion that Perl rejects the same malformed title. The independently run
+frozen408 Perl witness publishes with warnings and a literal \x81 escape,
+whereas the current Rust candidate publishes U+0081. The Rust result silently
+accepts an undefined Windows-1252 text byte. Exact observations are preserved
+in artifacts/cdc-initial-review/cp1252-title-decoding.json. Positive valid-byte
+CP1252 and LF/CRLF/CR equivalence must remain tested against fresh pinned Perl.
+
+CDC audited the actual active decoded main text at frozen408: 213 primary
+files, 150 selected existing solutions and the maintained selected header,
+364 files / 559519 bytes in total, contain none of those five undefined bytes.
+The path/hash/offset census is artifacts/cdc-initial-review/
+cp1252-active-text-census.json. Binary/download payloads were excluded. No
+archive bytes or metadata were changed. Test every undefined byte, including
+header/body/title conversion paths, proving E_ENCODING, no publication,
+source preservation and truthful diagnostics; retain valid profile behavior.
+The held parent/spawn amendment remains separately pending Operator decision.

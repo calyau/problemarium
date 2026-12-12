@@ -1,0 +1,51 @@
+{
+  "source_state": "ongoing CC refinement01; checkpoint098ac71 plus unrelated work; no acceptance claim",
+  "binary_sha256": "d4c76b083801c0f620a9399c9bbb4c38333b2014d325092ddb82d8aba43f1696",
+  "PATH": "/nonexistent",
+  "runs": {
+    "generate": {
+      "command": [
+        "/Users/oubiwann/lab/calyau/problemarium/.worktrees/release-2.0.x/target/debug/problemarium",
+        "--format=json",
+        "build",
+        "--source-root",
+        "/private/tmp/problemarium-cdc-runtime-ew5q_ne_/source",
+        "--output",
+        "/private/tmp/problemarium-cdc-runtime-ew5q_ne_/generate",
+        "--generate-only"
+      ],
+      "exit": 0,
+      "stdout": "{\"artifacts\":[{\"path\":\"archive/Archive.tex\",\"role\":\"driver\",\"sha256\":\"833b0fb009dc56e88c1764b5a042187a87961e4b8776e64337ebfb10714c745c\"},{\"path\":\"inventory.json\",\"role\":\"inventory\",\"sha256\":\"f2a606700f68e530453241e2b7be2f9193af5b11ee36c1266a8747ae6e303d6c\"},{\"path\":\"archive/Auxfiles/10-Differential-Equations/001-diff-eq-1/diffplot1sol.m\",\"role\":\"attachment\",\"sha256\":\"ae7487c83371ec26adf6616cb334c0cd1721d4fcb56885664ec43974ae010ada\"},{\"path\":\"build-record.json\",\"role\":\"build_record\",\"sha256\":\"6c89e177c423f2ed8f8212656ed1e978ddb195e23ec3ad82d47ddaacffba01f7\"}],\"collection\":\"main\",\"counts\":{\"attachments\":1,\"problems\":2,\"topics\":2},\"diagnostic\":null,\"operation\":\"build\",\"outcome\":\"success\",\"output\":\"/private/tmp/problemarium-cdc-runtime-ew5q_ne_/generate\",\"rendered\":false,\"retained_stage\":null,\"schema_version\":1}\n",
+      "stderr": "",
+      "tools": {
+        "generator": "problemarium-rust 2.0.0-dev",
+        "pdflatex": null,
+        "rustc": "rustc 1.95.0 (59807616e 2026-04-14)"
+      }
+    },
+    "render": {
+      "command": [
+        "/Users/oubiwann/lab/calyau/problemarium/.worktrees/release-2.0.x/target/debug/problemarium",
+        "--format=json",
+        "build",
+        "--source-root",
+        "/private/tmp/problemarium-cdc-runtime-ew5q_ne_/source",
+        "--output",
+        "/private/tmp/problemarium-cdc-runtime-ew5q_ne_/render",
+        "--pdflatex",
+        "/Library/TeX/texbin/pdflatex"
+      ],
+      "exit": 0,
+      "stdout": "{\"artifacts\":[{\"path\":\"archive/Archive.tex\",\"role\":\"driver\",\"sha256\":\"833b0fb009dc56e88c1764b5a042187a87961e4b8776e64337ebfb10714c745c\"},{\"path\":\"inventory.json\",\"role\":\"inventory\",\"sha256\":\"f2a606700f68e530453241e2b7be2f9193af5b11ee36c1266a8747ae6e303d6c\"},{\"path\":\"archive/Archive.pdf\",\"role\":\"pdf\",\"sha256\":\"f901368ed7ea8cfc2b52a80d9059c6037738b70bd155a6604d47931ee6e92390\"},{\"path\":\"archive/figure-geometry.tsv\",\"role\":\"geometry\",\"sha256\":\"620ff1d347271dd392c2e03305fc08c1d0ec454357e35fa7c70d77be39318ee5\"},{\"path\":\"archive/pdflatex-pass-1.log\",\"role\":\"tex_log\",\"sha256\":\"109119a836a3aeb53cb1dc0e1a700a36ec1f1fa82c0f924d007710e40c0dd551\"},{\"path\":\"archive/pdflatex-pass-2.log\",\"role\":\"tex_log\",\"sha256\":\"5f50d796097a5a106df75cb0aa94117a5a2cebd582a59a6f8d28c23c9fc1e22d\"},{\"path\":\"archive/pdflatex-pass-3.log\",\"role\":\"tex_log\",\"sha256\":\"5f50d796097a5a106df75cb0aa94117a5a2cebd582a59a6f8d28c23c9fc1e22d\"},{\"path\":\"archive/Auxfiles/10-Differential-Equations/001-diff-eq-1/diffplot1sol.m\",\"role\":\"attachment\",\"sha256\":\"ae7487c83371ec26adf6616cb334c0cd1721d4fcb56885664ec43974ae010ada\"},{\"path\":\"build-record.json\",\"role\":\"build_record\",\"sha256\":\"725d940f449b2b3a71e759d56a3fcb4a0b75b9fdefee220c1d4c090a42e9611d\"}],\"collection\":\"main\",\"counts\":{\"attachments\":1,\"problems\":2,\"topics\":2},\"diagnostic\":null,\"operation\":\"build\",\"outcome\":\"success\",\"output\":\"/private/tmp/problemarium-cdc-runtime-ew5q_ne_/render\",\"rendered\":true,\"retained_stage\":null,\"schema_version\":1}\n",
+      "stderr": "",
+      "tools": {
+        "generator": "problemarium-rust 2.0.0-dev",
+        "pdflatex": {
+          "executable": "/usr/local/texlive/2020/bin/x86_64-darwin/pdflatex",
+          "version": "pdfTeX 3.14159265-2.6-1.40.21 (TeX Live 2020)"
+        },
+        "rustc": "rustc 1.95.0 (59807616e 2026-04-14)"
+      }
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "purpose": "Cross-role alias metadata consistency; generate-only comparison, not real-PDF acceptance",
+  "binary_sha256": "d2540cdc1d213528d7e266eeadd0097e31f904ca82ffce50a3cc953b3be7572e",
+  "source_pin": "408492de7f60b028e7458277dab1f5f833931f45",
+  "fixture_change": "Only disposable fixture first primary title set to Differential Equations 1 Solution",
+  "runs": {
+    "rust": {
+      "command": [
+        "/Users/oubiwann/lab/calyau/problemarium/.worktrees/release-2.0.x/target/debug/problemarium",
+        "--format=json",
+        "build",
+        "--source-root",
+        "/private/tmp/problemarium-cdc-cross-role-alias-m3e8yfqu/source",
+        "--output",
+        "/private/tmp/problemarium-cdc-cross-role-alias-m3e8yfqu/rust",
+        "--generate-only"
+      ],
+      "exit": 0,
+      "stdout": "{\"artifacts\":[{\"path\":\"archive/Archive.tex\",\"role\":\"driver\",\"sha256\":\"6eca9742d3e9a7845c05610e1ab8a6c02ab93987600be6cd05991e6c9f37fa27\"},{\"path\":\"inventory.json\",\"role\":\"inventory\",\"sha256\":\"8615765899916954b977c2041243b9279b23cbdbdbe5d0f413f16bc99cc60f1f\"},{\"path\":\"archive/Auxfiles/10-Differential-Equations/001-diff-eq-1/diffplot1sol.m\",\"role\":\"attachment\",\"sha256\":\"ae7487c83371ec26adf6616cb334c0cd1721d4fcb56885664ec43974ae010ada\"},{\"path\":\"build-record.json\",\"role\":\"build_record\",\"sha256\":\"67368bb20a1ded4e509a89a4034f1a00ecc03ecbb303ea898802e8bfb38a1ccf\"}],\"collection\":\"main\",\"counts\":{\"attachments\":1,\"problems\":2,\"topics\":2},\"diagnostic\":null,\"operation\":\"build\",\"outcome\":\"success\",\"output\":\"/private/tmp/problemarium-cdc-cross-role-alias-m3e8yfqu/rust\",\"rendered\":false,\"retained_stage\":null,\"schema_version\":1}\n",
+      "stderr": "",
+      "references": [
+        {
+          "problem": "id:Problems/01-1st-Order-Systems/001-First-Order/P",
+          "problem_aliases": [
+            "Differential Equations 1 Solution"
+          ],
+          "solution": "id:Problems/01-1st-Order-Systems/001-First-Order/S",
+          "solution_aliases": [
+            "Differential Equations 1 Solution Solution"
+          ]
+        },
+        {
+          "problem": "id:Problems/10-Differential-Equations/001-diff-eq-1/P",
+          "problem_aliases": [
+            "Differential Equations 1"
+          ],
+          "solution": "id:Problems/10-Differential-Equations/001-diff-eq-1/S",
+          "solution_aliases": [
+            "Differential Equations 1 Solution"
+          ]
+        }
+      ],
+      "relevant_driver_lines": [
+        "\\pmDeclareAmbiguous{Differential Equations 1 Solution}"
+      ]
+    },
+    "perl": {
+      "command": [
+        "/opt/homebrew/bin/perl",
+        "/private/tmp/problemarium-p3-408492d-reference-rr6zt81x/source/Archive.pl",
+        "--source-root",
+        "/private/tmp/problemarium-cdc-cross-role-alias-m3e8yfqu/source",
+        "--output",
+        "/private/tmp/problemarium-cdc-cross-role-alias-m3e8yfqu/perl",
+        "--generate-only"
+      ],
+      "exit": 0,
+      "stdout": "Built 2 problems in '/private/tmp/problemarium-cdc-cross-role-alias-m3e8yfqu/perl' (generate-only)\n",
+      "stderr": "",
+      "references": [
+        {
+          "problem_aliases": [],
+          "solution_aliases": [
+            "Differential Equations 1 Solution Solution"
+          ],
+          "solution": "id:Problems/01-1st-Order-Systems/001-First-Order/S",
+          "problem": "id:Problems/01-1st-Order-Systems/001-First-Order/P"
+        },
+        {
+          "solution": "id:Problems/10-Differential-Equations/001-diff-eq-1/S",
+          "solution_aliases": [],
+          "problem": "id:Problems/10-Differential-Equations/001-diff-eq-1/P",
+          "problem_aliases": [
+            "Differential Equations 1"
+          ]
+        }
+      ],
+      "relevant_driver_lines": [
+        "\\pmDeclareAmbiguous{Differential Equations 1 Solution}"
+      ]
+    }
+  },
+  "driver_bytes_equal": true
+}
