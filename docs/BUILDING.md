@@ -8,6 +8,11 @@ bytes remain recoverable from the published `1.0.0` snapshot. Historical
 manuals may describe that earlier Windows environment; those descriptions
 are not current build instructions.
 
+The `release/2.0.x` branch includes a Rust builder candidate for the main book.
+Its command syntax, prerequisites, configuration layers, JSON result contract,
+and development checks are described in the [Rust CLI guide](CLI.md). The
+remainder of this document describes the maintained Perl release workflow.
+
 ## Prerequisites
 
 Use Perl 5.44.0 and `pdflatex` from a TeX Live installation. The maintained

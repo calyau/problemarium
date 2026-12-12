@@ -5,6 +5,8 @@ mod common;
 use common::{fixture, write_executable};
 use serde_json::Value;
 use std::fs;
+#[cfg(target_os = "linux")]
+use std::fs::File;
 use std::path::{Path, PathBuf};
 use std::process::{Command, Stdio};
 use std::thread;
@@ -221,6 +223,50 @@ fn cancellation_kills_term_ignoring_descendant_and_reaps_direct_renderer() {
 
 #[cfg(unix)]
 #[test]
+fn interrupt_cancellation_kills_owned_group_and_returns_interrupt_status() {
+    let (_fixture_guard, root) = fixture();
+    let temp = tempfile::tempdir().unwrap();
+    let child_pid_file = temp.path().join("descendant.pid");
+    let executable = temp.path().join("pdflatex");
+    let script = format!(
+        "#!/bin/sh\nif [ \"$1\" = \"--version\" ]; then echo 'pdflatex fixture 1.0'; exit 0; fi\n(trap '' TERM; exec sleep 100) &\nchild=$!\necho $child > '{}'\ntrap 'exit 0' TERM\nwait $child\n",
+        child_pid_file.display()
+    );
+    write_executable(&executable, &script);
+    let output_path = temp.path().join("interrupted");
+    let child = base_command(&root, &output_path, &executable)
+        .stdout(Stdio::piped())
+        .stderr(Stdio::piped())
+        .spawn()
+        .unwrap();
+    let deadline = Instant::now() + Duration::from_secs(15);
+    while !child_pid_file.exists() {
+        assert!(
+            Instant::now() < deadline,
+            "renderer descendant did not start"
+        );
+        thread::sleep(Duration::from_millis(20));
+    }
+    let descendant: i32 = fs::read_to_string(child_pid_file)
+        .unwrap()
+        .trim()
+        .parse()
+        .unwrap();
+    let signal = Command::new("kill")
+        .args(["-INT", &child.id().to_string()])
+        .status()
+        .unwrap();
+    assert!(signal.success());
+    let result = child.wait_with_output().unwrap();
+    assert_eq!(result.status.code(), Some(130));
+    let error: Value = serde_json::from_slice(&result.stdout).unwrap();
+    assert_eq!(error["diagnostic"]["code"], "E_CANCELLED");
+    assert!(!output_path.exists());
+    assert_process_stopped(descendant);
+}
+
+#[cfg(unix)]
+#[test]
 fn successful_renderer_passes_do_not_leave_owned_descendants() {
     let (_fixture_guard, root) = fixture();
     let temp = tempfile::tempdir().unwrap();
@@ -273,7 +319,12 @@ fn nonzero_renderer_parent_cannot_leave_term_ignoring_descendant() {
     let result = base_command(&root, &output_path, &executable)
         .output()
         .unwrap();
-    assert_eq!(result.status.code(), Some(1));
+    assert_eq!(
+        result.status.code(),
+        Some(1),
+        "stderr={}",
+        String::from_utf8_lossy(&result.stderr)
+    );
     let error: Value = serde_json::from_slice(&result.stdout).unwrap();
     assert_eq!(error["diagnostic"]["code"], "E_RENDER");
     let pid: i32 = fs::read_to_string(pid_file)
@@ -324,4 +375,64 @@ fn broken_pipe_does_not_change_success_or_failure_status() {
     drop(child.stdout.take());
     assert_eq!(child.wait().unwrap().code(), Some(0));
     assert!(output_path.join("build-record.json").is_file());
+
+    let failed = Command::new(binary)
+        .args(["--format=json", "build", "--source-root"])
+        .arg(&root)
+        .arg("--output")
+        .arg(output_parent.path().join("failed"))
+        .arg("--config")
+        .arg(output_parent.path().join("missing.toml"))
+        .stdout(Stdio::piped())
+        .stderr(Stdio::null())
+        .spawn()
+        .unwrap();
+    let mut failed = failed;
+    drop(failed.stdout.take());
+    assert_eq!(failed.wait().unwrap().code(), Some(1));
+}
+
+#[cfg(target_os = "linux")]
+#[test]
+fn non_broken_pipe_stdout_errors_keep_failure_status_and_report_published_output() {
+    let (_fixture_guard, root) = fixture();
+    let temp = tempfile::tempdir().unwrap();
+    let output_path = temp.path().join("published");
+    let result = Command::new(env!("CARGO_BIN_EXE_problemarium"))
+        .args(["--format=json", "build", "--source-root"])
+        .arg(&root)
+        .arg("--output")
+        .arg(&output_path)
+        .arg("--generate-only")
+        .stdout(Stdio::from(
+            File::options().write(true).open("/dev/full").unwrap(),
+        ))
+        .stderr(Stdio::piped())
+        .spawn()
+        .unwrap()
+        .wait_with_output()
+        .unwrap();
+    assert_eq!(result.status.code(), Some(1));
+    assert!(output_path.join("build-record.json").is_file());
+    let stderr = String::from_utf8_lossy(&result.stderr);
+    assert!(stderr.contains("cannot write result to stdout"));
+    assert!(stderr.contains(output_path.to_str().unwrap()));
+
+    let failed = Command::new(env!("CARGO_BIN_EXE_problemarium"))
+        .args(["--format=json", "build", "--source-root"])
+        .arg(&root)
+        .arg("--output")
+        .arg(temp.path().join("failed"))
+        .arg("--config")
+        .arg(temp.path().join("missing.toml"))
+        .stdout(Stdio::from(
+            File::options().write(true).open("/dev/full").unwrap(),
+        ))
+        .stderr(Stdio::piped())
+        .spawn()
+        .unwrap()
+        .wait_with_output()
+        .unwrap();
+    assert_eq!(failed.status.code(), Some(1));
+    assert!(String::from_utf8_lossy(&failed.stderr).contains("cannot write failure result"));
 }

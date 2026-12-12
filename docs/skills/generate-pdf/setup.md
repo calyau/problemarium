@@ -1,5 +1,13 @@
 # Set up the Perl PDF builder
 
+For the branch-local Rust builder candidate on `release/2.0.x`, see the
+[Rust CLI guide](../../CLI.md). Building or running it through Cargo uses the
+pinned Rust/Cargo 1.95.0 toolchain and `pdflatex`. Perl and Poppler are needed
+for the frozen-pin comparison and PDF verification suite. A compiled
+executable records compiler identity at build time and does not require Rust,
+Cargo, or Git at runtime. The instructions below remain the setup for the
+maintained Perl release builder.
+
 Start with the [README quick start](../../../README.md#quick-start-for-david-on-macos)
 for David's macOS route. These details help an LLM diagnose an existing machine
 or prepare another supported environment.

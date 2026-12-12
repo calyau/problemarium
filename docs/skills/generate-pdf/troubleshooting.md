@@ -1,5 +1,10 @@
 # Diagnose a PDF build
 
+For the branch-local Rust candidate on `release/2.0.x`, see its
+[CLI and result guide](../../CLI.md). That guide describes structured error
+codes, retained staging evidence, exit statuses, and tool prerequisites. The
+table below applies to the maintained Perl release workflow.
+
 Keep the failing command, exit status, source identity, and relevant log.
 Use the maintained public generator when retrying, with a fresh output path.
 This keeps all three TeX passes and the final reference checks in the workflow.

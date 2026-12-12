@@ -199,6 +199,74 @@ fn config_overlays_preserve_false_zero_empty_arrays_and_quoted_environment_text(
 }
 
 #[test]
+fn config_sources_overlay_in_order_with_cwd_file_and_source_anchored_paths() {
+    let (_temp, root) = fixture();
+    write_config(
+        &root.join("problemarium.toml"),
+        "[render]\npdflatex = 'optional-file-engine'\npasses = 3\n[logging]\nlevel = 'warn'\n",
+    );
+    let working = tempfile::tempdir().unwrap();
+    write_config(
+        &working.path().join("relative.toml"),
+        "[render]\npdflatex = 'explicit-file-engine'\npasses = 1\n[logging]\nlevel = 'debug'\n",
+    );
+    let output_parent = tempfile::tempdir().unwrap();
+    let output_path = output_parent.path().join("layered");
+    let result = isolated()
+        .current_dir(working.path())
+        .args(["--format=json", "build", "--source-root"])
+        .arg(&root)
+        .args([
+            "--config",
+            "relative.toml",
+            "--pdflatex",
+            "cli-engine",
+            "--output",
+        ])
+        .arg(&output_path)
+        .arg("--generate-only")
+        .env("PROBLEMARIUM_RENDER_PDFLATEX", "environment-engine")
+        .env("PROBLEMARIUM_RENDER_PASSES", "2")
+        .env("PROBLEMARIUM_LOGGING_LEVEL", "error")
+        .output()
+        .unwrap();
+    assert!(
+        result.status.success(),
+        "{}",
+        String::from_utf8_lossy(&result.stderr)
+    );
+    let record: Value =
+        serde_json::from_slice(&fs::read(output_path.join("build-record.json")).unwrap()).unwrap();
+    assert_eq!(
+        record["effective_config"]["render"]["pdflatex"],
+        "cli-engine"
+    );
+    assert_eq!(record["effective_config"]["render"]["passes"], 2);
+    assert_eq!(record["effective_config"]["logging"]["level"], "error");
+    assert_eq!(
+        record["effective_config"]["collection_settings"]["root"],
+        "Problems"
+    );
+
+    let empty_parent = tempfile::tempdir().unwrap();
+    let empty = isolated()
+        .args(["--format=json", "build", "--source-root"])
+        .arg(&root)
+        .arg("--output")
+        .arg(empty_parent.path().join("empty-engine"))
+        .arg("--generate-only")
+        .env("PROBLEMARIUM_RENDER_PDFLATEX", "")
+        .output()
+        .unwrap();
+    assert!(empty.status.success());
+    let empty_record: Value = serde_json::from_slice(
+        &fs::read(empty_parent.path().join("empty-engine/build-record.json")).unwrap(),
+    )
+    .unwrap();
+    assert_eq!(empty_record["effective_config"]["render"]["pdflatex"], "");
+}
+
+#[test]
 fn unknown_configuration_names_fail_but_unrelated_non_utf8_environment_is_ignored() {
     let (_temp, root) = fixture();
     let unknown_parent = tempfile::tempdir().unwrap();
@@ -235,6 +303,43 @@ fn unknown_configuration_names_fail_but_unrelated_non_utf8_environment_is_ignore
             result.status.success(),
             "{}",
             String::from_utf8_lossy(&result.stderr)
+        );
+
+        let supported_parent = tempfile::tempdir().unwrap();
+        let supported = isolated()
+            .args(["--format=json", "build", "--source-root"])
+            .arg(&root)
+            .arg("--output")
+            .arg(supported_parent.path().join("book"))
+            .arg("--generate-only")
+            .env(
+                OsStr::new("PROBLEMARIUM_RENDER_PASSES"),
+                OsStr::from_bytes(b"\xff"),
+            )
+            .output()
+            .unwrap();
+        assert_eq!(supported.status.code(), Some(1));
+        assert_eq!(document(&supported)["diagnostic"]["code"], "E_ENCODING");
+
+        let source_parent = tempfile::tempdir().unwrap();
+        let non_utf8_root = source_parent.path().join(OsStr::from_bytes(b"source-\xff"));
+        let non_utf8 = isolated()
+            .args(["--format=json", "build", "--source-root"])
+            .arg(&non_utf8_root)
+            .arg("--output")
+            .arg(source_parent.path().join("book"))
+            .arg("--generate-only")
+            .output()
+            .unwrap();
+        assert_eq!(non_utf8.status.code(), Some(1));
+        let error = document(&non_utf8);
+        assert_eq!(error["diagnostic"]["code"], "E_ENCODING");
+        assert_eq!(error["diagnostic"]["path"], Value::Null);
+        assert!(
+            error["diagnostic"]["path_bytes_hex"]
+                .as_str()
+                .unwrap()
+                .ends_with("736f757263652dff")
         );
     }
 }

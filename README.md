@@ -27,6 +27,13 @@ analytical reasoning and numerical exploration.
 
 For more details on the project and its history, see [Project history](docs/PROJECT-HISTORY.md).
 
+## Rust builder candidate
+
+The `release/2.0.x` branch also contains a Rust command-line builder for the
+main book. It is being checked against the frozen 408492d Perl generator and
+real TeX output. The Perl command below remains the maintained release
+workflow; the Rust candidate has separate [setup and CLI instructions](docs/CLI.md).
+
 ## Quick start for macOS
 
 The maintained Perl script reads the problem collection, assembles the Problems

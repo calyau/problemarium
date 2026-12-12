@@ -150,10 +150,8 @@ pub(crate) fn write_driver(
             e,
         )
     })?;
-    let header_text = WINDOWS_1252
-        .decode_without_bom_handling(&header)
-        .0
-        .into_owned();
+    let header_text =
+        crate::discovery::decode_cp1252(&header, &inventory.header_path, Stage::Generation)?;
     text.insert_str(0, &header_text);
     let (bytes, _, had_errors) = WINDOWS_1252.encode(&text);
     if had_errors {

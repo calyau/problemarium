@@ -138,24 +138,21 @@ pub(crate) fn discover(config: &Config) -> Result<Inventory, ProblemariumError> 
     }
     topics.sort_by(|a, b| a.name.as_bytes().cmp(b.name.as_bytes()));
 
-    let mut problem_alias_targets: HashMap<String, usize> = HashMap::new();
-    let mut solution_alias_targets: HashMap<String, usize> = HashMap::new();
+    let mut alias_targets: HashMap<String, usize> = HashMap::new();
     for problem in topics.iter().flat_map(|topic| &topic.problems) {
-        *problem_alias_targets
-            .entry(problem.title.clone())
-            .or_default() += 1;
-        *solution_alias_targets
+        *alias_targets.entry(problem.title.clone()).or_default() += 1;
+        *alias_targets
             .entry(format!("{} Solution", problem.title))
             .or_default() += 1;
     }
     for problem in topics.iter_mut().flat_map(|topic| &mut topic.problems) {
         let p_alias = problem.title.clone();
         let s_alias = format!("{} Solution", problem.title);
-        problem.problem_aliases = (problem_alias_targets.get(&p_alias) == Some(&1))
+        problem.problem_aliases = (alias_targets.get(&p_alias) == Some(&1))
             .then_some(p_alias)
             .into_iter()
             .collect();
-        problem.solution_aliases = (solution_alias_targets.get(&s_alias) == Some(&1))
+        problem.solution_aliases = (alias_targets.get(&s_alias) == Some(&1))
             .then_some(s_alias)
             .into_iter()
             .collect();
@@ -586,7 +583,7 @@ fn read_title(path: &Path) -> Result<String, ProblemariumError> {
             e,
         )
     })?;
-    let decoded = decode_cp1252(&bytes);
+    let decoded = decode_cp1252(&bytes, path, Stage::Discovery)?;
     let first = decoded.split(['\n', '\r']).next().unwrap_or_default();
     Ok(first.replace('%', "").trim().to_owned())
 }
@@ -601,14 +598,31 @@ pub(crate) fn read_cp1252(path: &Path) -> Result<String, ProblemariumError> {
             e,
         )
     })?;
-    Ok(decode_cp1252(&bytes))
+    decode_cp1252(&bytes, path, Stage::Discovery)
 }
 
-fn decode_cp1252(bytes: &[u8]) -> String {
-    WINDOWS_1252
+pub(crate) fn decode_cp1252(
+    bytes: &[u8],
+    path: &Path,
+    stage: Stage,
+) -> Result<String, ProblemariumError> {
+    if let Some((offset, byte)) = bytes
+        .iter()
+        .copied()
+        .enumerate()
+        .find(|(_, byte)| matches!(*byte, 0x81 | 0x8D | 0x8F | 0x90 | 0x9D))
+    {
+        return Err(ProblemariumError::new(
+            ErrorCode::Encoding,
+            stage,
+            format!("undefined Windows-1252 byte 0x{byte:02X} at byte offset {offset}"),
+            Some(path.to_path_buf()),
+        ));
+    }
+    Ok(WINDOWS_1252
         .decode_without_bom_handling(bytes)
         .0
-        .into_owned()
+        .into_owned())
 }
 
 fn classify_solution(source: &str) -> SolutionState {

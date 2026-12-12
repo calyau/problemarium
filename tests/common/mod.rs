@@ -80,7 +80,17 @@ pub fn fixture() -> (TempDir, PathBuf) {
 }
 
 pub fn cli() -> Command {
-    Command::cargo_bin("problemarium").expect("problemarium binary is built for integration tests")
+    let mut command = Command::cargo_bin("problemarium")
+        .expect("problemarium binary is built for integration tests");
+    for name in [
+        "PROBLEMARIUM_RENDER_PDFLATEX",
+        "PROBLEMARIUM_RENDER_PASSES",
+        "PROBLEMARIUM_LOGGING_LEVEL",
+        "PROBLEMARIUM_LOGGING_COLOURED",
+    ] {
+        command.env_remove(name);
+    }
+    command
 }
 
 pub fn current_header(root: &Path) -> PathBuf {

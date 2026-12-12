@@ -1,9 +1,24 @@
 ---
 name: generate-pdf
-description: Regenerate and verify Problemarium's main or staged PDF with the maintained Perl builders on release/1.1.x. Use for local book generation, setup checks, and build failure diagnosis.
+description: Regenerate and verify Problemarium's main or staged PDF with the maintained Perl release builders or the branch-local Rust CLI. Use for local book generation, setup checks, and build failure diagnosis.
 ---
 
 # Generate a Problemarium PDF
+
+## Rust builder candidate
+
+If the selected checkout is on `release/2.0.x`, read the
+[Rust CLI guide](../../CLI.md) before building. That branch has a Rust
+candidate for the main book, and its first slice is still being checked against
+the frozen 408492d Perl generator. Use
+`cargo run --locked -- --format json build --source-root ROOT --output NEW_DIR`;
+use `--generate-only` only when a
+PDF is not requested. Report its `rendered` field accurately. Do not describe
+this branch-local candidate as the maintained Perl release workflow or as a
+published release.
+
+For the maintained Perl release checkout, continue with the instructions
+below.
 
 Use this skill when David or another maintainer asks you to regenerate a book.
 Resolve paths relative to the checkout containing this file. The public scripts
