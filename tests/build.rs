@@ -4,7 +4,10 @@
 mod common;
 
 use common::{PIN, cli, current_header, earlier_template_layout, fixture, write_executable};
-use problemarium::{ConfigOverrides, ConfigRequest, discover, load_config, validate};
+use problemarium::{
+    BuildRequest, Cancellation, ConfigOverrides, ConfigRequest, build, discover, load_config,
+    validate,
+};
 use serde_json::Value;
 use sha2::{Digest, Sha256};
 use std::collections::BTreeMap;
@@ -405,6 +408,45 @@ fn library_inventory_growth_keeps_logical_ids_separate_from_paths_and_never_need
 }
 
 #[test]
+fn concurrent_library_builds_keep_caller_cwd_and_source_unchanged() {
+    let (_fixture_guard, root) = fixture();
+    let cwd = std::env::current_dir().unwrap();
+    let before = source_census(&root);
+    let config = load_config(&ConfigRequest::new(root.clone(), cwd.clone())).unwrap();
+    let temp = tempfile::tempdir().unwrap();
+    let output_a = temp.path().join("library-a");
+    let output_b = temp.path().join("library-b");
+    let config_a = config.clone();
+    let config_b = config.clone();
+    let a = std::thread::spawn(move || {
+        build(
+            &BuildRequest {
+                config: config_a,
+                output: output_a,
+                generate_only: true,
+            },
+            &Cancellation::new(),
+        )
+    });
+    let b = std::thread::spawn(move || {
+        build(
+            &BuildRequest {
+                config: config_b,
+                output: output_b,
+                generate_only: true,
+            },
+            &Cancellation::new(),
+        )
+    });
+    let result_a = a.join().unwrap().unwrap();
+    let result_b = b.join().unwrap().unwrap();
+    assert!(!result_a.rendered && !result_b.rendered);
+    assert!(result_a.output.is_dir() && result_b.output.is_dir());
+    assert_eq!(cwd, std::env::current_dir().unwrap());
+    assert_eq!(before, source_census(&root));
+}
+
+#[test]
 fn configured_template_selection_prefers_current_and_allows_only_absence_fallback() {
     let (_fixture_guard, root) = fixture();
     let cwd = std::env::current_dir().unwrap();
@@ -614,6 +656,106 @@ fn selected_template_ancestor_symlink_is_rejected() {
     assert_eq!(error.code, problemarium::ErrorCode::Input);
 }
 
+#[cfg(unix)]
+#[test]
+fn selected_source_guards_reject_symlinks_missing_primary_and_case_aliases() {
+    use std::os::unix::fs::symlink;
+
+    let temp = tempfile::tempdir().unwrap();
+    let cases = ["topic-symlink", "attachment-symlink", "missing-primary"];
+    for case in cases {
+        let (_fixture_guard, root) = fixture();
+        let problem_dir = root.join("Problems/10-Differential-Equations/001-diff-eq-1");
+        let primary = problem_dir.join("diff-eq-1.tex");
+        match case {
+            "topic-symlink" => {
+                let target = root.join("Problems/01-1st-Order-Systems");
+                symlink(target, root.join("Problems/99-Symlinked-Topic")).unwrap();
+            }
+            "attachment-symlink" => {
+                let attachment = problem_dir.join("diffplot1sol.m");
+                fs::rename(&attachment, problem_dir.join("diffplot1sol.m.saved")).unwrap();
+                symlink(temp.path().join("outside.m"), attachment).unwrap();
+                fs::write(temp.path().join("outside.m"), b"% outside script").unwrap();
+            }
+            "missing-primary" => {
+                fs::rename(&primary, problem_dir.join("diff-eq-1.tex.hidden")).unwrap();
+            }
+            _ => unreachable!(),
+        }
+        let output = temp.path().join(format!("guard-{case}"));
+        let result = cli()
+            .args(["--format=json", "build", "--source-root"])
+            .arg(&root)
+            .arg("--output")
+            .arg(&output)
+            .arg("--generate-only")
+            .output()
+            .unwrap();
+        assert_eq!(result.status.code(), Some(1), "case={case}");
+        let error: Value = serde_json::from_slice(&result.stdout).unwrap();
+        assert_eq!(error["diagnostic"]["code"], "E_INPUT", "case={case}");
+        assert!(!output.exists(), "case={case}");
+    }
+}
+
+#[cfg(target_os = "linux")]
+#[test]
+fn case_insensitive_primary_aliases_are_rejected_on_case_sensitive_filesystems() {
+    let (_fixture_guard, root) = fixture();
+    let problem_dir = root.join("Problems/10-Differential-Equations/001-diff-eq-1");
+    fs::copy(
+        problem_dir.join("diff-eq-1.tex"),
+        problem_dir.join("DIFF-EQ-1.TEX"),
+    )
+    .unwrap();
+    let temp = tempfile::tempdir().unwrap();
+    let output = temp.path().join("case-alias");
+    let result = cli()
+        .args(["--format=json", "build", "--source-root"])
+        .arg(&root)
+        .arg("--output")
+        .arg(&output)
+        .arg("--generate-only")
+        .output()
+        .unwrap();
+    assert_eq!(result.status.code(), Some(1));
+    let error: Value = serde_json::from_slice(&result.stdout).unwrap();
+    assert_eq!(error["diagnostic"]["code"], "E_INPUT");
+    assert!(
+        error["diagnostic"]["message"]
+            .as_str()
+            .unwrap()
+            .contains("ambiguous case-insensitive match")
+    );
+    assert!(!output.exists());
+}
+
+#[cfg(unix)]
+#[test]
+fn unreadable_selected_primary_is_an_input_failure() {
+    use std::os::unix::fs::PermissionsExt;
+
+    let (_fixture_guard, root) = fixture();
+    let primary = root.join(common::PROBLEM_REL);
+    fs::set_permissions(&primary, fs::Permissions::from_mode(0o000)).unwrap();
+    let temp = tempfile::tempdir().unwrap();
+    let output = temp.path().join("unreadable");
+    let result = cli()
+        .args(["--format=json", "build", "--source-root"])
+        .arg(&root)
+        .arg("--output")
+        .arg(&output)
+        .arg("--generate-only")
+        .output()
+        .unwrap();
+    assert_eq!(result.status.code(), Some(1));
+    let error: Value = serde_json::from_slice(&result.stdout).unwrap();
+    assert_eq!(error["diagnostic"]["code"], "E_IO");
+    assert_eq!(error["diagnostic"]["stage"], "discovery");
+    assert!(!output.exists());
+}
+
 #[test]
 fn pdflatex_failure_retains_its_log_and_never_publishes() {
     let (_fixture_guard, root) = fixture();
@@ -675,8 +817,31 @@ fn renderer_failure_matrix_retains_context_without_publication() {
     assert!(Path::new(missing_doc["retained_stage"].as_str().unwrap()).is_dir());
     assert!(!temp.path().join("missing-output").exists());
 
+    #[cfg(unix)]
+    {
+        use std::os::unix::fs::PermissionsExt;
+        let not_executable = temp.path().join("not-executable");
+        fs::write(&not_executable, "#!/bin/sh\nexit 0\n").unwrap();
+        fs::set_permissions(&not_executable, fs::Permissions::from_mode(0o644)).unwrap();
+        let output = temp.path().join("not-executable-output");
+        let result = cli()
+            .args(["--format=json", "build", "--source-root"])
+            .arg(&root)
+            .arg("--output")
+            .arg(&output)
+            .arg("--pdflatex")
+            .arg(&not_executable)
+            .output()
+            .unwrap();
+        assert_eq!(result.status.code(), Some(1));
+        let error: Value = serde_json::from_slice(&result.stdout).unwrap();
+        assert_eq!(error["diagnostic"]["code"], "E_RENDER");
+        assert!(!output.exists());
+    }
+
     for (mode, message, expected_log) in [
         ("empty", "PDF is empty", "pdflatex-pass-1.log"),
+        ("signal", "signal", "pdflatex-pass-1.log"),
         (
             "geometry",
             "malformed figure geometry record",
@@ -687,7 +852,7 @@ fn renderer_failure_matrix_retains_context_without_publication() {
         let executable = temp.path().join(format!("pdflatex-{mode}"));
         write_executable(
             &executable,
-            "#!/bin/sh\nif [ \"$1\" = \"--version\" ]; then echo 'pdflatex matrix fixture'; exit 0; fi\ncase \"$MODE\" in\n  empty) : > Archive.pdf ;;\n  geometry) printf 'fake pdf' > Archive.pdf; printf 'PMFIG|broken\\n' > figure-geometry.raw ;;\n  references) printf 'fake pdf' > Archive.pdf; printf 'LaTeX Warning: Reference missing undefined.\\n' ;;\n  *) exit 19 ;;\nesac\nexit 0\n",
+            "#!/bin/sh\nif [ \"$1\" = \"--version\" ]; then echo 'pdflatex matrix fixture'; exit 0; fi\ncase \"$MODE\" in\n  empty) : > Archive.pdf ;;\n  signal) kill -TERM $$ ;;\n  geometry) printf 'fake pdf' > Archive.pdf; printf 'PMFIG|broken\\n' > figure-geometry.raw ;;\n  references) printf 'fake pdf' > Archive.pdf; printf 'LaTeX Warning: Reference missing undefined.\\n' ;;\n  *) exit 19 ;;\nesac\nexit 0\n",
         );
         let output = temp.path().join(format!("failed-{mode}"));
         let result = cli()

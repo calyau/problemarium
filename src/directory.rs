@@ -235,7 +235,11 @@ impl Directory {
 
     pub(crate) fn file_mode(&self, path: &Path) -> io::Result<u16> {
         let stat = self.entry_stat(path)?;
-        Ok((stat.st_mode as u32 & 0o7777) as u16)
+        #[cfg(target_os = "macos")]
+        let raw_mode = u32::from(stat.st_mode);
+        #[cfg(not(target_os = "macos"))]
+        let raw_mode = stat.st_mode;
+        Ok((raw_mode & 0o7777) as u16)
     }
 
     fn entry_stat(&self, path: &Path) -> io::Result<rustix::fs::Stat> {

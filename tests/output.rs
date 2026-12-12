@@ -237,7 +237,7 @@ fn late_empty_and_sentinel_destinations_keep_identity_and_bytes() {
         let race_dir = temp.path().join(format!("race-{kind}"));
         fs::create_dir(&race_dir).unwrap();
         let output = temp.path().join(format!("late-{kind}"));
-        let mut child = base_command(&root, &output, &executable)
+        let child = base_command(&root, &output, &executable)
             .env("RACE_DIR", &race_dir)
             .stdout(Stdio::piped())
             .stderr(Stdio::piped())
@@ -393,6 +393,124 @@ fn source_change_during_render_is_reported_without_publication() {
 
 #[cfg(unix)]
 #[test]
+fn source_change_during_snapshot_copy_is_reported_without_publication() {
+    let (_fixture_guard, root) = fixture();
+    let temp = tempfile::tempdir().unwrap();
+    let second_problem = root.join("Problems/10-Differential-Equations/001-diff-eq-1");
+    for index in 0..500 {
+        fs::write(
+            second_problem.join(format!("copy-fill-{index:04}.bin")),
+            b"copy barrier payload",
+        )
+        .unwrap();
+    }
+    let target = second_problem.join("zzz-copy-race.bin");
+    fs::write(&target, b"original snapshot payload").unwrap();
+    let output_parent = temp.path().join("output-parent");
+    fs::create_dir(&output_parent).unwrap();
+    let output = output_parent.join("copy-changed");
+    let before = fixture_census(&root);
+    let unused_renderer = temp.path().join("unused-pdflatex");
+    let mut child = base_command(&root, &output, &unused_renderer)
+        .arg("--generate-only")
+        .stdout(Stdio::piped())
+        .stderr(Stdio::piped())
+        .spawn()
+        .unwrap();
+    let deadline = Instant::now() + Duration::from_secs(15);
+    let copied_first_fill = loop {
+        assert!(
+            Instant::now() < deadline,
+            "snapshot copy reached second problem"
+        );
+        assert!(
+            child.try_wait().unwrap().is_none(),
+            "build remains active during copy"
+        );
+        let stage = fs::read_dir(&output_parent)
+            .unwrap()
+            .filter_map(Result::ok)
+            .map(|entry| entry.path())
+            .find(|path| {
+                path.file_name()
+                    .unwrap()
+                    .to_string_lossy()
+                    .starts_with(".problemarium-build-")
+            });
+        if let Some(stage) = stage {
+            let first_fill =
+                stage.join("Problems/10-Differential-Equations/001-diff-eq-1/copy-fill-0000.bin");
+            if first_fill.exists() {
+                break first_fill;
+            }
+        }
+        thread::sleep(Duration::from_millis(5));
+    };
+    assert_eq!(
+        fs::read(copied_first_fill).unwrap(),
+        b"copy barrier payload"
+    );
+    fs::write(&target, b"source changed after snapshot copying began").unwrap();
+    let after = fixture_census(&root);
+    let result = child.wait_with_output().unwrap();
+    assert_eq!(result.status.code(), Some(1));
+    let error: Value = serde_json::from_slice(&result.stdout).unwrap();
+    assert_eq!(error["diagnostic"]["code"], "E_SOURCE_CHANGED");
+    assert_eq!(error["diagnostic"]["stage"], "snapshot");
+    assert_eq!(error["artifacts"], serde_json::json!([]));
+    assert!(!output.exists());
+    assert_ne!(before, after);
+    assert_eq!(after, fixture_census(&root));
+}
+
+#[cfg(unix)]
+#[test]
+fn sigint_and_sigterm_during_renderer_version_stop_the_owned_group() {
+    for (signal_name, expected_status) in [("INT", 130), ("TERM", 143)] {
+        let (_fixture_guard, root) = fixture();
+        let temp = tempfile::tempdir().unwrap();
+        let race = temp.path().join("version-race");
+        fs::create_dir(&race).unwrap();
+        let pid_file = race.join("descendant.pid");
+        let executable = temp.path().join("pdflatex");
+        let script = format!(
+            "#!/bin/sh\nif [ \"$1\" = \"--version\" ]; then\n  (trap '' TERM; exec sleep 100) &\n  child=$!\n  echo $child > '{}'\n  touch \"$RACE_DIR/ready\"\n  trap 'exit 0' TERM\n  wait $child\nfi\nexit 18\n",
+            pid_file.display()
+        );
+        write_executable(&executable, &script);
+        let output = temp.path().join("cancelled-version");
+        let child = base_command(&root, &output, &executable)
+            .env("RACE_DIR", &race)
+            .stdout(Stdio::piped())
+            .stderr(Stdio::piped())
+            .spawn()
+            .unwrap();
+        let deadline = Instant::now() + Duration::from_secs(15);
+        while !race.join("ready").exists() {
+            assert!(Instant::now() < deadline, "version command reached barrier");
+            thread::sleep(Duration::from_millis(10));
+        }
+        let descendant: i32 = fs::read_to_string(&pid_file)
+            .unwrap()
+            .trim()
+            .parse()
+            .unwrap();
+        let signal = Command::new("kill")
+            .args([&format!("-{signal_name}"), &child.id().to_string()])
+            .status()
+            .unwrap();
+        assert!(signal.success());
+        let result = child.wait_with_output().unwrap();
+        assert_eq!(result.status.code(), Some(expected_status));
+        let error: Value = serde_json::from_slice(&result.stdout).unwrap();
+        assert_eq!(error["diagnostic"]["code"], "E_CANCELLED");
+        assert!(!output.exists());
+        assert_process_stopped(descendant);
+    }
+}
+
+#[cfg(unix)]
+#[test]
 fn moved_stage_basename_replacement_never_publishes_or_writes_through_replacement() {
     let (_fixture_guard, root) = fixture();
     let temp = tempfile::tempdir().unwrap();
@@ -502,6 +620,31 @@ fn output_parent_symlink_retarget_does_not_redirect_publication() {
             .is_file()
     );
     assert!(!replacement_parent.join("published").exists());
+}
+
+#[test]
+fn missing_output_parent_is_created_without_changing_the_caller_directory() {
+    let (_fixture_guard, root) = fixture();
+    let temp = tempfile::tempdir().unwrap();
+    let cwd = std::env::current_dir().unwrap();
+    let parent = temp.path().join("new-parent/nested");
+    let output = parent.join("published");
+    let result = common::cli()
+        .args(["--format=json", "build", "--source-root"])
+        .arg(&root)
+        .arg("--output")
+        .arg(&output)
+        .arg("--generate-only")
+        .output()
+        .unwrap();
+    assert!(
+        result.status.success(),
+        "{}",
+        String::from_utf8_lossy(&result.stdout)
+    );
+    assert!(parent.is_dir());
+    assert!(output.join("build-record.json").is_file());
+    assert_eq!(cwd, std::env::current_dir().unwrap());
 }
 
 #[cfg(unix)]
