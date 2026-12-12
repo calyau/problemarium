@@ -5,12 +5,13 @@ project: project03-rust-builder
 status: active
 created: 2026-11-30
 revised: 2026-12-12
-plan-version: 1.9
+plan-version: 1.10
 owner: Duncan McGreggor
 content-owner: David Trumper
 target-version: 2.0.0
-source-reference: 408492de7f60b028e7458277dab1f5f833931f45
-integration-base: 408492de7f60b028e7458277dab1f5f833931f45
+source-reference: fc63ef9fc03a65a6cf740666341f5c5db5be926f
+integration-base: 699c8cdb4fd57a9b829095736d9660a6b177dca1
+accepted-s1-reference: 408492de7f60b028e7458277dab1f5f833931f45
 historical-reference: 3eb0f94f2d207ebc06c48daa6dccd09af14ee9cd
 planning-branch: planning
 planning-worktree: /Users/oubiwann/lab/calyau/problemarium/.worktrees/planning
@@ -515,3 +516,30 @@ Before S2, synchronize verified current main into release/2.0.x locally and
 reconcile checkout-local builds output plus environment-readiness/bootstrap
 semantics. No Perl runtime/bootstrap requirement is imposed on the Rust binary.
 No push, tag, publication, Rust→main, Arc2 or M2 is authorized.
+
+## Current-main reconciliation — S2 entry
+
+Duncan accepted S1 on2026-12-12 and instructed continuation. Source integration
+699c8cdb4fd57a9b829095736d9660a6b177dca1 merges f064d56 with verified
+mainfc63ef9fc03a65a6cf740666341f5c5db5be926f. S2 reference isfc63ef9; S1
+remains accepted against408. No teaching-content delta. Source branch remains
+release/2.0.x; protected main/release1.1 are untouched.
+
+The revised Rust contract permits fresh physical checkout builds/ child outputs
+disjoint from selected input/template trees, retaining external outputs and all
+held-parent/no-replace/source-preservation obligations. It adapts current-main
+--check/bootstrap essence as read-only `problemarium check`, selected TeX/package
+readiness, same config and macOS TeX fallback. It does not add Perl interpreter
+bootstrap, automatic installation or Rust/Cargo/Git/Perl runtime dependencies.
+Exact API/result/lifecycle/negative-case contract is in
+arc01-main-book/slice02-complete-main/slice-plan.md (relative to project root).
+This is the explicitly authorized semantic reconciliation, not an accidental
+behavior change. The exactly-one approved unsafe adapter remains closed.
+
+S2 ledger10 rows are open; current assignment is its cc-prompt.md. No new
+Operator gate is added for S2; independent CDC review closes it. Existing Arc1
+Duncan/composition gates remain. Full-main portability/reader composition is S3;
+Arc2/M2 and publication/protected-branch changes remain unauthorized.
+
+Version1.10: accepted S1; reconciled verifiedfc63 source/workflow semantics for
+S2 under explicit user sync authority. No new project scope or remote action.

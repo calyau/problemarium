@@ -597,3 +597,33 @@ from the canonical bundle; the read-only specimen and actual output files remain
 Source f064d56 is clean; Problems/ProblemsNew/books diff from408 is empty.
 Protected refs remain fc63ef9. Unrelated Project1/2 artifacts and dirty Project2
 phase-status.json were excluded from staging and preserved.
+
+### Authorized local main-to-release merge — 2026-12-12
+
+After Duncan accepted S1 and planning formalized closure at `fa83a33`, the
+already-authorized merge was in progress on `release/2.0.x`. Pre-merge HEAD was
+`f064d5608baa88d46067a04cf62c7623bdd4c98c`; `main` was
+`fc63ef9fc03a65a6cf740666341f5c5db5be926f`. `git status --short` and
+`git diff --cc -- docs/skills/generate-pdf/setup.md` showed the sole unresolved
+path was `docs/skills/generate-pdf/setup.md`. The resolution retained the full
+Rust candidate/build-versus-runtime paragraph from HEAD and changed only its
+README quick-start anchor to main's current `#quick-start-for-macos`; all other
+merged main content in that file was retained. No conflict markers remain.
+
+Only the resolved setup guide was explicitly staged with
+`git add docs/skills/generate-pdf/setup.md`; the index then contained the
+existing 15 main-owned staged paths plus this resolution (16 paths total).
+`git diff --cached --stat` showed 16 files, 397 insertions, 87 deletions.
+`git commit --no-edit` created merge commit
+`699c8cdb4fd57a9b829095736d9660a6b177dca1` with parent1
+`f064d5608baa88d46067a04cf62c7623bdd4c98c` and parent2
+`fc63ef9fc03a65a6cf740666341f5c5db5be926f`. The source worktree is clean.
+
+Post-merge checks: `git diff --check HEAD^1 HEAD` passed; scanning
+`docs/skills/generate-pdf/setup.md` found no conflict markers; and
+`git diff --exit-code main..HEAD -- Problems ProblemsNew books booksNew archive archiveNew`
+returned exit0 (no teaching-content difference from main). No protected ref,
+remote, tag, publication or push was changed. This merge is the authorized
+local post-S1 main→release synchronization entry point only. Reconcile the
+checkout-local builds output and environment-readiness/bootstrap semantics
+before an S2 prompt; do not implement S2 before that issued prompt.

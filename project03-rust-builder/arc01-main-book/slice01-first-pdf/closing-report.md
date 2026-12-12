@@ -1,12 +1,14 @@
 # CC proposed closing report — Slice 01 first PDF
 
-status: proposed-done evidence submitted; CDC independent proof complete; Duncan S1-DOD review pending
+status: S1 accepted; S1-DOD satisfied; planning closure recorded
 source-reference: frozen `408492de7f60b028e7458277dab1f5f833931f45`
+accepted-source-head: `f064d5608baa88d46067a04cf62c7623bdd4c98c`
+integrated-source-head: `699c8cdb4fd57a9b829095736d9660a6b177dca1`
+merge-parent-main: `fc63ef9fc03a65a6cf740666341f5c5db5be926f`
 source-branch: `release/2.0.x`
-source-head: `f064d5608baa88d46067a04cf62c7623bdd4c98c`
 source-worktree: `/Users/oubiwann/lab/calyau/problemarium/.worktrees/release-2.0.x`
 
-This report hands off CC implementation evidence. It does not close any ledger row or assert final acceptance. CDC’s independent f064d56 gate, runtime, real-PDF, unsafe-boundary, and retarget proof is complete; Duncan’s S1-DOD review remains pending. No S2 work has started. Arc1 completion and the post-S1 main-to-Rust reconciliation/sync remain authorized under the plan, subject to S1 acceptance and the required gate. Hosted CI was not triggered. The source worktree was clean at f064d56. Planning was not staged or committed by CC.
+This report preserves CC’s proposed-return evidence and records final acceptance and local integration below. Duncan explicitly accepted S1; CDC independently completed the f064d56 runtime, real-PDF/Perl, Mac/Linux, retarget, unsafe-boundary, and documentation review. All13 S1 rows are accepted/done. The main merge is local only; no protected ref or remote was changed. S2 has not begun and requires its issued initial prompt. Hosted CI was not triggered.
 
 ## Source commits and scope
 
@@ -58,9 +60,9 @@ The requested actual-source unsafe-boundary compile-fail evidence was run after 
 2. A test-only nested module containing `unsafe {}` was appended to copied `src/directory.rs`, whose production module declaration inherits `#[forbid(unsafe_code)]` from `src/lib.rs`.
 3. The same check exited 101 with `error: usage of an unsafe block` at the injected expression and identified the `#[forbid(unsafe_code)]` module declaration. No source checkout files were changed.
 
-This supplements, but does not replace, CDC's earlier standalone adapter lint proof. The final source unsafe inventory remains: one `unsafe` registration block in `src/spawn.rs`, with the narrowly scoped function/block allowance; root deny and every non-adapter module, binary, build script, and integration-test root forbids unsafe. Unsafe operations in unsafe functions and undocumented unsafe blocks are denied. CDC's final source/lint-boundary review remains pending.
+This supplements, but does not replace, CDC's earlier standalone adapter lint proof. The final source unsafe inventory remains: one `unsafe` registration block in `src/spawn.rs`, with the narrowly scoped function/block allowance; root deny and every non-adapter module, binary, build script, and integration-test root forbids unsafe. Unsafe operations in unsafe functions and undocumented unsafe blocks are denied. At the CC proposed-return timestamp, CDC's final source/lint-boundary review remained pending; CDC later completed that review as recorded below.
 
-## Proposed per-row evidence (all statuses remain open)
+## CC proposed per-row evidence (statuses at initial handoff; superseded below)
 
 | ID | CC proposed evidence | Remaining independent/reviewer gate |
 | --- | --- | --- |
@@ -97,16 +99,68 @@ The implementation history includes these observed issues and repairs; earlier f
 
 An early incorrect full-main fixture attempt and a Linux permission ordering issue were kept separate from acceptance evidence; the decisive 408 fixture is exactly two problems/eighteen source entries. The pre-repair `92a60ce` suite and `71d716e` Linux run are checkpoints only; final evidence is at or independently reproduced from f064d56.
 
-## Explicitly pending
+## CC proposed-return pending gates (historical state at initial handoff)
 
 - CDC’s independent f064d56 runtime, platform, real-PDF/Perl, retarget, and actual-source unsafe-boundary checks are complete; canonical results are listed above. All13 ledger statuses remain open pending authorized row disposition and Duncan’s S1-DOD review.
 - Duncan’s S1-DOD review remains the pending acceptance gate. Operator/CDC should reconcile any retained “then Duncan review” wording with the authorized Autonomous Mode workflow before changing ledger status.
 - Hosted CI was authored and source-checked but not remotely triggered; remote triggering is unauthorized and is not reported as a pass.
 - No S2 has started. Arc1 completion and the post-S1 main-to-Rust reconciliation/sync remain authorized subject to S1 acceptance and the applicable gate. No merge, push, release, or publication was performed.
 
-## Subsequent CDC disposition
+## CDC disposition after CC handoff (historical before Duncan acceptance)
 
 CDC independently completed final source/lint/docs review and marked S1-01..12
-done after this CC return. S1-DOD remains open for Duncan review. The tables
-above preserve the proposed-return state; cdc-verification.md and ledger.md
-are the current independent disposition.
+done after this CC return. At that point S1-DOD remained open for Duncan review.
+The tables above preserve that proposed-return state; cdc-verification.md and
+ledger.md record the independent disposition and later formal acceptance below.
+
+
+## Final accepted disposition — 2026-12-12
+
+Duncan reviewed the delivered S1 result and explicitly accepted it: “This looks
+great! Let’s keep going!” Formal planning closure is recorded at `fa83a33`.
+CDC’s final independent verification is in
+[`cdc-verification.md`](cdc-verification.md); it confirms Mac/Linux gates,
+fresh real-TeX Perl comparison, relocated PDF.js click, actual-source unsafe
+compile-fail, and retarget probes. All13 slice rows are done at frozen-408
+source f064d56. This accepted table supersedes the historical CC proposed
+return disposition above while preserving that record.
+
+| ID | Accepted disposition | Primary evidence |
+| --- | --- | --- |
+| S1-01 | Done — actual two-specimen PDF rendered and compared with frozen-408 Perl. | `real_perl_and_rust_builds_match_the_408_two_specimen_pdf`; `cdc-verification.md` S1-01. |
+| S1-02 | Done — generate-only completes without TeX and reports no PDF. | `generate_only_returns_the_original_flat_json_envelope`; `cdc-verification.md` S1-02. |
+| S1-03 | Done — presence-based config values, source/cwd anchors, and current/legacy template preference/fallback are covered. | `tests/cli.rs`; template selection/marker tests; `cdc-verification.md` S1-03. |
+| S1-04 | Done — generic read-only inventory growth, identities/roles/states, alias consistency, and concurrent library builds are covered. | `library_inventory_growth_keeps_logical_ids_separate_from_paths_and_never_needs_tex`; `cdc-verification.md` S1-04. |
+| S1-05 | Done — source/template symlink, missing-primary, permission, and case-ambiguity guards are independently verified. | `tests/build.rs` source/template guard matrix; `cdc-verification.md` S1-05. |
+| S1-06 | Done — controlled copy/render source changes fail with `E_SOURCE_CHANGED`; full census and no-publication checks pass. | `tests/output.rs` source-change tests; `cdc-verification.md` S1-06. |
+| S1-07 | Done — generated driver, export, references, geometry, solution role/hash, and current/legacy templates match the required observations. | `tests/build.rs` real PDF/template tests; `cdc-verification.md` S1-07 and visual/PDF.js evidence. |
+| S1-08 | Done — renderer availability, execution, signal, PDF, geometry, and reference failures retain actionable evidence without publication. | `renderer_failure_matrix_retains_context_without_publication`; `cdc-verification.md` S1-08. |
+| S1-09 | Done — Mac/Linux NOREPLACE, empty/sentinel races, distinct writers, parent/stage retarget and destination identity checks pass. | `artifacts/cdc-f064d56/{mac,linux}/retarget-*.json`; `cdc-verification.md` S1-09. |
+| S1-10 | Done — CLI schema/status, format/bootstrap/help/argument behavior, log isolation, and writer failures pass. | `tests/cli.rs`, `tests/output.rs`; `cdc-verification.md` S1-10. |
+| S1-11 | Done — SIGINT/SIGTERM version/pass cancellation, direct-child wait, descendant cleanup, and no-publication behavior pass. | `tests/output.rs` cancellation/cleanup tests; `cdc-verification.md` S1-11. |
+| S1-12 | Done — locked Rust gates, docs, authored/source-reviewed Mac/Linux TeX CI, and history/credits review pass. Hosted CI was not remotely triggered. | Host/CDC gate records; `cdc-verification.md` S1-12. |
+| S1-DOD | Done — CDC independently reproduced the increment and Duncan accepted it. | `cdc-verification.md` Operator acceptance; planning closure `fa83a33`. |
+
+## Accepted artifact inventory and Arc1 bubble-up
+
+The S1 evidence inventory is retained under `artifacts/`: CC source history and
+this report; `execution-log.md`; CDC’s frozen Perl reference and Linux reference
+fixtures; initial-review/failing-binary evidence; pre-repair checkpoint records;
+and final `cdc-f064d56/{mac,linux}` gates, real-PDF/Perl artifacts, relocated
+PDF.js consumer/viewer results, unsafe-boundary proof, and version/pass retarget
+results. The independent verifier record is `cdc-verification.md`. The isolated
+CC actual-source unsafe check is `/private/tmp/problemarium-p3-f064-unsafe-boundary/`
+and did not modify the product checkout.
+
+Arc1 bubble-up: S1’s held-directory ownership, no-follow traversal, owned child
+cwd, source-change detection, atomic no-replace publication, and separate
+pre/post identity observations are accepted implementation constraints for
+subsequent Arc1 slices. S1 remains frozen at 408; the locally integrated main
+parent is fc63ef9, and the teaching roots have no diff against it. The merge
+commit is `699c8cdb4fd57a9b829095736d9660a6b177dca1`. Before S2, reconcile the
+merged checkout-local `builds` output and environment-readiness/bootstrap
+semantics with the Rust CLI design and issue the S2 initial prompt. Current main
+changes are now present in the release worktree, but no S2 behavior was authored
+here. Arc1 completion and this post-S1 main-to-Rust synchronization remain
+authorized subject to their recorded gates. S2 has not started; no push, tag,
+publication, Rust-to-main sync, Arc2, or M2 work was performed.

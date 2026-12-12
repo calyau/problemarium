@@ -1,0 +1,21 @@
+{
+  "source_pin": "fc63ef9fc03a65a6cf740666341f5c5db5be926f",
+  "source_copy": "/private/tmp/problemarium-p3-s2-reference-c_y23etv/source",
+  "command": [
+    "/opt/homebrew/bin/perl",
+    "/private/tmp/problemarium-p3-s2-reference-c_y23etv/source/Archive.pl",
+    "--source-root",
+    "/private/tmp/problemarium-p3-s2-reference-c_y23etv/source",
+    "--output",
+    "/private/tmp/problemarium-p3-s2-reference-c_y23etv/perl",
+    "--pdflatex",
+    "/Library/TeX/texbin/pdflatex"
+  ],
+  "exit": 0,
+  "seconds": 6.957219751551747,
+  "source_files": 1927,
+  "source_unchanged": true,
+  "topics": 20,
+  "problems": 213,
+  "attachments": 40
+}

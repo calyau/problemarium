@@ -5,8 +5,8 @@ project: project03-rust-builder
 status: active
 created: 2026-11-30
 revised: 2026-12-12
-plan-version: 1.8
-source-reference: 408492de7f60b028e7458277dab1f5f833931f45
+plan-version: 1.9
+source-reference: fc63ef9fc03a65a6cf740666341f5c5db5be926f
 planning-base: eb8f4bf
 
 ## Capability
@@ -16,16 +16,15 @@ PDF, its generated inputs, inventory, geometry, and canonical downloads. The
 CLI reads TOML, reports machine results, preserves input, and publishes only
 a complete output to a destination it can atomically claim.
 
-The integration destination is the proposed release/2.0.x source branch.
-Its branch/worktree and execution authority await Duncan's review. Planning
-and local inspection are the current authorized work.
+The integration destination is active release/2.0.x. S1 is accepted; S2 is
+authorized under the recorded Arc1 Autonomous arrangement.
 
 ## Inputs and applicability
 
 Consume the Project 3 [plan](../project-plan.md), [design](../design.md), and
 [project ledger](../ledger.md). Source observations below refer to the exact
-reference commit `408492d`. Main and release/1.1.x are clean and aligned
-at that commit; it is also the proposed integration base. The original
+reference commit `fc63ef9` for S2 onward. Main and release/1.1.x are clean and
+aligned there; accepted S1 retains its frozen408 reference. The original
 planning-base identifies earlier draft provenance, not current source.
 
 Builder.pm is the compatibility implementation. Its discovery and reference
@@ -53,7 +52,7 @@ content revision must be explicitly incorporated.
 | Slice | Delivered capability | Dependencies and later consumers |
 | --- | --- | --- |
 | slice01-first-pdf | The actual Rust command renders a small archive made from two existing problems, with one absent solution, four figure assets, one solution script, generate-only, JSON diagnostics, configuration overlays, snapshots, and atomic publication. | Current source and local published crate sources inspected in its plan. Supplies the working pipeline to Slice 2. |
-| slice02-complete-main | The same command processes all 213 current main problems, including every solution state, global alias ambiguity, cross-topic reference, current file-role convention, and figure/geometry case. Compare with a fresh Perl build of the same pin. | Independently accepted Slice 1. Supplies the complete main artifact to Slice 3 and Project Arc 2. |
+| slice02-complete-main | The same command processes all 213 current main problems, including every solution state, global alias ambiguity, cross-topic reference, current file-role convention, and figure/geometry case. Compare with a fresh Perl build of fc63ef9; adapt its safe checkout-local builds output and environment readiness to Rust. | Accepted Slice 1 and authorized main sync699c8cd. Supplies the complete main artifact to Slice 3 and Project Arc 2. |
 | slice03-portable-main | The complete main workflow works on real macOS and strict case-sensitive Linux. Relocated output has usable downloads under the documented viewer configuration, and failures/interruption preserve source and prior products. | Accepted complete-main capability. Delivers portable main generation and acceptance evidence for later configured-collection and packaging arcs. |
 
 Slice 1's archive is a disposable test input with ordinary main-layout paths.
@@ -102,8 +101,8 @@ A child test pass is not an arc composition verdict.
 
 The first slice specifies one Cargo package, Rust 1.95.0/2024, the initial
 TOML grammar, JSON envelope, private snapshots, and rustix no-replace rename.
-These are draft recommendations backed by local API/source inspection.
-No Rust implementation or platform backend probe has run.
+These choices were implemented and independently accepted in S1, including
+actual Mac/Linux backend probes and the bounded approved child-cwd adapter.
 
 A concrete Confyg caveat was found. Its published 0.3.0 merger ignores false,
 zero, and empty string overrides and merges array entries by index.
@@ -291,3 +290,31 @@ Before S2, synchronize verified current main into release/2.0.x locally and
 reconcile checkout-local builds output plus environment-readiness/bootstrap
 semantics. No Perl runtime/bootstrap requirement is imposed on the Rust binary.
 No push, tag, publication, Rust→main, Arc2 or M2 is authorized.
+
+## Current-main reconciliation — S2 entry
+
+Duncan accepted S1 on2026-12-12 and instructed continuation. Source integration
+699c8cdb4fd57a9b829095736d9660a6b177dca1 merges f064d56 with verified
+mainfc63ef9fc03a65a6cf740666341f5c5db5be926f. S2 reference isfc63ef9; S1
+remains accepted against408. No teaching-content delta. Source branch remains
+release/2.0.x; protected main/release1.1 are untouched.
+
+The revised Rust contract permits fresh physical checkout builds/ child outputs
+disjoint from selected input/template trees, retaining external outputs and all
+held-parent/no-replace/source-preservation obligations. It adapts current-main
+--check/bootstrap essence as read-only `problemarium check`, selected TeX/package
+readiness, same config and macOS TeX fallback. It does not add Perl interpreter
+bootstrap, automatic installation or Rust/Cargo/Git/Perl runtime dependencies.
+Exact API/result/lifecycle/negative-case contract is in
+arc01-main-book/slice02-complete-main/slice-plan.md (relative to project root).
+This is the explicitly authorized semantic reconciliation, not an accidental
+behavior change. The exactly-one approved unsafe adapter remains closed.
+
+S2 ledger10 rows are open; current assignment is its cc-prompt.md. No new
+Operator gate is added for S2; independent CDC review closes it. Existing Arc1
+Duncan/composition gates remain. Full-main portability/reader composition is S3;
+Arc2/M2 and publication/protected-branch changes remain unauthorized.
+
+Version1.9: S1 closure exposed the promised source-sync boundary; incorporate
+Duncan-authorizedfc63 local builds/check workflow and current source pin before
+S2. Preserve S1 acceptance and S3/full-arc gates.
