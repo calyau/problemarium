@@ -355,3 +355,13 @@ arc02-configured-collections/slice01-candidate-book. Same canonical evidence/
 iteration/retrospective conventions apply. CDC independently accepts slices;
 CDC assembles fresh native composition, and Duncan retains the framework's
 higher-scale composition review at Arc2 endpoint. No per-slice Operator gate.
+
+## Arc2 C1 independently accepted — 2026-12-13
+
+C1 all8 rows and A2-01/P3-02/04 are done at d65da85. Final independent69/71
+Mac/nativeLinux gates and fresh full both-book comparisons pass. CC source is
+clean; runtime/profile config, docs and original source safeguards compose.
+The snapshot-root mapping failure remains OPEN for C2; current issued prompts
+remain immutable. Same selected CDC/CC continue the already-authorized Arc2
+sequence, with independent slice acceptance and final Duncan composition gate.
+No premature retirement, new contributor/model, Arc3/M2 or remote action.

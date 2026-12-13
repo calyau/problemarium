@@ -1,0 +1,123 @@
+{
+  "source_pin": "d65da858335e402b03553108e2a6286147463ea1",
+  "platform": "Linux-7.0.14-linuxkit-aarch64-with-glibc2.36",
+  "uid": 1000,
+  "case_sensitive_fs": true,
+  "versions": {
+    "rustc": "rustc 1.95.0 (59807616e 2026-04-14)",
+    "cargo": "cargo 1.95.0 (f2d3ce0bd 2026-03-21)",
+    "pdflatex": "pdfTeX 3.141592653-2.6-1.40.24 (TeX Live 2022/Debian)",
+    "pdfinfo": "pdfinfo version 22.12.0"
+  },
+  "gates": [
+    {
+      "gate": "fmt",
+      "command": [
+        "cargo",
+        "fmt",
+        "--all",
+        "--",
+        "--check"
+      ],
+      "exit": 0
+    },
+    {
+      "gate": "check",
+      "command": [
+        "cargo",
+        "check",
+        "--locked",
+        "--offline",
+        "--all-targets"
+      ],
+      "exit": 0
+    },
+    {
+      "gate": "clippy",
+      "command": [
+        "cargo",
+        "clippy",
+        "--locked",
+        "--offline",
+        "--all-targets",
+        "--",
+        "-D",
+        "warnings"
+      ],
+      "exit": 0
+    },
+    {
+      "gate": "tests",
+      "command": [
+        "cargo",
+        "test",
+        "--locked",
+        "--offline"
+      ],
+      "exit": 0
+    },
+    {
+      "gate": "docs",
+      "command": [
+        "cargo",
+        "doc",
+        "--locked",
+        "--offline",
+        "--no-deps"
+      ],
+      "exit": 0
+    },
+    {
+      "gate": "release",
+      "command": [
+        "cargo",
+        "build",
+        "--locked",
+        "--offline",
+        "--release"
+      ],
+      "exit": 0
+    }
+  ],
+  "pass": true,
+  "test_summaries": [
+    {
+      "passed": 8,
+      "failed": 0,
+      "ignored": 0
+    },
+    {
+      "passed": 0,
+      "failed": 0,
+      "ignored": 0
+    },
+    {
+      "passed": 21,
+      "failed": 0,
+      "ignored": 0
+    },
+    {
+      "passed": 6,
+      "failed": 0,
+      "ignored": 0
+    },
+    {
+      "passed": 20,
+      "failed": 0,
+      "ignored": 0
+    },
+    {
+      "passed": 16,
+      "failed": 0,
+      "ignored": 0
+    },
+    {
+      "passed": 0,
+      "failed": 0,
+      "ignored": 0
+    }
+  ],
+  "tests_passed": 71,
+  "source_clean": true,
+  "binary_sha256": "62efc641e67d7dc6269e1d0afcbfb89d1fcba5784bbdb027dc1f7cc1f722622b"
+}

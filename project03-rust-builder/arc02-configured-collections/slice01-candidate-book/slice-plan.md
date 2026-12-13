@@ -1,8 +1,8 @@
 # Slice1 — Candidate book through the shared Rust pipeline
 
-status: open; assigned to CC
+status: accepted and closed at d65da85
 created: 2026-12-13
-plan-version: 1.4
+plan-version: 1.5
 source-entry: 6383dfbe942868a73f33643fa026afe98a95c7bc
 reference: fc63ef9fc03a65a6cf740666341f5c5db5be926f
 assignment: cc-prompt-iteration04.md
@@ -18,13 +18,12 @@ CDC independently accepts on committed Mac/Linux proof. No Operator slice gate.
 
 ## Design and scope
 
-Use embedded common defaults plus a selected embedded candidate overlay in
-config/staged.toml BEFORE archive-root/explicit/env/CLI overlays. Select by the
-configuration key staged, never physical root/identity namespace. This is data-
-driven default selection, not a second pipeline or runtime file dependency.
-Existing main output/config files and precedence remain valid. Candidate overlay
-fully declares ProblemsNew, namespace ProblemsNew, books/staged→archivenew,
-ArchiveNewHeader.tex/nosolution.tex and archivenew output/snapshot/downloads.
+Both complete shipped collection definitions are embedded in config/default.toml.
+Selecting key staged adds ONLY the config/staged.toml output defaults BEFORE
+archive-root/explicit/env/CLI overlays. Physical roots/namespace never select a
+profile. Both definitions remain available to strict whole-map deserialization,
+so partial unused-profile overrides compose; only selected physical inputs are
+opened. Main and candidate values/precedence remain preserved.
 
 Add a named collection configuration boolean validate_order_identifiers, default
 true for backward-compatible external profiles; main explicitly true, staged
@@ -97,6 +96,10 @@ CC discretion. Existing substrate/verifiers suffice; no inquiry assignment.
 | Prompt | Date | Predecessor/reason | State |
 | --- | --- | --- | --- |
 | cc-prompt.md | 2026-12-13 | Initial Arc2 candidate capability after accepted Arc1 | Superseded before source edits by iteration01; no executed refinement |
+| cc-prompt-iteration01.md | 2026-12-13 | cc-prompt.md; author found explicit effective-config record consumer | Initial implementation compiled/default parity passed; superseded by iteration02 |
+| cc-prompt-iteration02.md | 2026-12-13 | iteration01; retain open snapshot-path reproducer and truthful docs scope | Completed at7731faa; independently reproved at d65da85 |
+| cc-prompt-iteration03.md | 2026-12-13 | iteration02; active move-map and diagnostic accuracy | Completed e9d4cab; independently reviewed |
+| cc-prompt-iteration04.md | 2026-12-13 | iteration03; independent inactive-known-profile overlay failure | Completed d65da85; independently accepted |
 
 ## Author consumer correction — 2026-12-13
 
@@ -107,7 +110,6 @@ and assert actual JSON values in the new candidate target. No snapshot/process/
 publication change. Allowlist14paths; version1.1. This is an unstarted prompt
 replacement, not a reset or consumed executed refinement pass.
 
-| cc-prompt-iteration01.md | 2026-12-13 | cc-prompt.md; author found explicit effective-config record consumer | Initial implementation compiled/default parity passed; superseded by iteration02 |
 
 ## Open configured-layout finding — 2026-12-13
 
@@ -137,7 +139,6 @@ Current assignment is cc-prompt-iteration02.md. The initial implementation under
 iteration01 compiled and default candidate PDF comparison passed; this is the
 first corrective assignment, with no reset of findings or refinement limits.
 
-| cc-prompt-iteration02.md | 2026-12-13 | iteration01; retain open snapshot-path reproducer and truthful docs scope | Issued corrective work |
 
 ## Committed candidate doc-consumer correction — 2026-12-13
 
@@ -153,7 +154,6 @@ credits and protected-file exception set after the doc descendant. No broad
 runtime matrix rerun solely for this prose. C1-06/DOD remain open pending review.
 This is the second corrective assignment; findings/refinement count not reset.
 
-| cc-prompt-iteration03.md | 2026-12-13 | iteration02; active move-map and diagnostic accuracy | Issued docs-only correction |
 
 ## Registered-profile correction — 2026-12-13
 
@@ -176,4 +176,16 @@ and committed independent review. Earlier773/default PDF/gate observations
 stay pinned as pre-correction, not final acceptance. This is third corrective
 assignment after initial implementation; no reset of budget/findings.
 
-| cc-prompt-iteration04.md | 2026-12-13 | iteration03; independent inactive-known-profile overlay failure | Issued runtime correction |
+
+## Independent close — 2026-12-13
+
+All8 rows done at d65da85 under iteration04; see cdc-verification.md and
+cdc-retrospective.md. Current status supersedes earlier dated open checkpoints.
+Final independent Mac69/nativeLinux71 and fresh both-book public/reference
+proof pass. Actual canonical artifact inventory is artifacts/execution-log.md,
+original snapshot-root-gap.json/unselected-profile-gap.json and
+artifacts/cdc-d65da85/ (platform gate/workflow logs/results, small candidate PDFs,
+6page raster summaries/selected visuals, actual runners and static review).
+Raw full workspaces/targets remain temporary; no duplicate full-main delivery.
+Version1.5 records acceptance/common-default correction without changing any
+issued prompt. The genuine configured snapshot-root gap remains OPEN for C2.

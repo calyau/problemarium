@@ -1,0 +1,44 @@
+[
+  {
+    "case": "header",
+    "exit": 1,
+    "diagnostic": {
+      "cause": null,
+      "code": "E_INPUT",
+      "message": "symlinked template path is not supported",
+      "path": "/tmp/problemarium-cdc-c1/template-controls/header/source/books/staged/ArchiveNewHeader.tex",
+      "path_bytes_hex": null,
+      "stage": "configuration"
+    },
+    "no_publication": true,
+    "source_preserved": true
+  },
+  {
+    "case": "placeholder",
+    "exit": 1,
+    "diagnostic": {
+      "cause": null,
+      "code": "E_INPUT",
+      "message": "symlinked template path is not supported",
+      "path": "/tmp/problemarium-cdc-c1/template-controls/placeholder/source/books/staged/nosolution.tex",
+      "path_bytes_hex": null,
+      "stage": "configuration"
+    },
+    "no_publication": true,
+    "source_preserved": true
+  },
+  {
+    "case": "selected-directory",
+    "exit": 1,
+    "diagnostic": {
+      "cause": null,
+      "code": "E_INPUT",
+      "message": "symlinked template path is not supported",
+      "path": "/tmp/problemarium-cdc-c1/template-controls/selected-directory/source/books/staged",
+      "path_bytes_hex": null,
+      "stage": "configuration"
+    },
+    "no_publication": true,
+    "source_preserved": true
+  }
+]

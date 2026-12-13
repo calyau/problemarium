@@ -786,3 +786,12 @@ Version1.16 (2026-12-13), Arc1 owner acceptance/Arc2 entry: close A1-DOD/P3-A1,
 activate candidate parity→alternate layouts→fixture/CI replacement→conditional
 retirement, preserving all26project IDs and Arc3/M2 boundaries. The new Arc2
 execution authority supersedes earlier planning-only/no-Arc2 statements.
+
+## Arc2 candidate checkpoint — 2026-12-13
+
+C1 is independently accepted at d65da858335e402b03553108e2a6286147463ea1,
+Mac69/nativeLinux71 and fresh candidate6/main683-page reference proof.
+P3-02/04 and A2-01 close; all8 child rows done. Next configured-layout design
+retains the exact snapshot-root failure/provenance repair and source-current
+fixture migration including tests/candidate.rs. Whole-product retirement awaits
+validated fixtures/CI; Arc3/M2/remote actions remain outside current authority.

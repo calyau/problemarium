@@ -1,0 +1,41 @@
+{
+  "source_pin": "d65da858335e402b03553108e2a6286147463ea1",
+  "reference_pin": "fc63ef9fc03a65a6cf740666341f5c5db5be926f",
+  "binary_sha256": "7ac2f5956d8e3005169494528317896caa4e574280ba2b2f223c1c98aaf33a92",
+  "pdflatex": "/Library/TeX/texbin/pdflatex",
+  "source_has_git": false,
+  "collections": [
+    {
+      "key": "staged",
+      "topics": 1,
+      "problems": 1,
+      "attachments": 0,
+      "pages": 6,
+      "driver_text_geometry_inventory_exports_and_uri_equal": true,
+      "local_actions": 0,
+      "all_uri_actions": 0,
+      "check_no_output": true,
+      "missing_tex_generate_only_no_pdf": true,
+      "pdf_sha256": "ff05523c3e099afd548889f74d790cf444eb0b7e9a255513e90eecb68d372d90",
+      "pdf": "/private/tmp/problemarium-a2-cdc-dqj7kp7x/mac/workflow-d65da85-work/rust-staged/archivenew/ArchiveNew.pdf"
+    },
+    {
+      "key": "main",
+      "topics": 20,
+      "problems": 213,
+      "attachments": 40,
+      "pages": 683,
+      "driver_text_geometry_inventory_exports_and_uri_equal": true,
+      "local_actions": 40,
+      "all_uri_actions": 42,
+      "check_no_output": true,
+      "missing_tex_generate_only_no_pdf": true,
+      "pdf_sha256": "e3b8c88c7a6e5d8acffb04686b75076efed8f8dc0c525fc3461ba4c4997a270f",
+      "pdf": "/private/tmp/problemarium-a2-cdc-dqj7kp7x/mac/workflow-d65da85-work/rust-main/archive/Archive.pdf"
+    }
+  ],
+  "pass": true,
+  "documented_staged_block_pass": true,
+  "source_census_entries": 2280,
+  "source_census_preserved": true
+}

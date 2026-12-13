@@ -1,0 +1,15 @@
+{
+  "source_pin": "d65da858335e402b03553108e2a6286147463ea1",
+  "protected_files": 1935,
+  "protected_exceptions": [
+    "old/README.md",
+    "src/output.rs"
+  ],
+  "protected_changes": [],
+  "active_markdown_files": 14,
+  "retired_reference_hits": [],
+  "copyright_credit_body_unchanged": true,
+  "local_targets": 63,
+  "anchor_targets": 2,
+  "source_status": ""
+}

@@ -1,0 +1,41 @@
+{
+  "source_pin": "d65da858335e402b03553108e2a6286147463ea1",
+  "reference_pin": "fc63ef9fc03a65a6cf740666341f5c5db5be926f",
+  "binary_sha256": "62efc641e67d7dc6269e1d0afcbfb89d1fcba5784bbdb027dc1f7cc1f722622b",
+  "pdflatex": "/usr/bin/pdflatex",
+  "source_has_git": false,
+  "collections": [
+    {
+      "key": "staged",
+      "topics": 1,
+      "problems": 1,
+      "attachments": 0,
+      "pages": 6,
+      "driver_text_geometry_inventory_exports_and_uri_equal": true,
+      "local_actions": 0,
+      "all_uri_actions": 0,
+      "check_no_output": true,
+      "missing_tex_generate_only_no_pdf": true,
+      "pdf_sha256": "acce297dfb322bc82e63e32c05f5475d5cf1cd81aa1215a7d3a73fbd83df9c5e",
+      "pdf": "/tmp/problemarium-cdc-c1/workflow-d65da85-work/rust-staged/archivenew/ArchiveNew.pdf"
+    },
+    {
+      "key": "main",
+      "topics": 20,
+      "problems": 213,
+      "attachments": 40,
+      "pages": 683,
+      "driver_text_geometry_inventory_exports_and_uri_equal": true,
+      "local_actions": 40,
+      "all_uri_actions": 42,
+      "check_no_output": true,
+      "missing_tex_generate_only_no_pdf": true,
+      "pdf_sha256": "49262aeb90f2d3ebb5f0e9e01c2682dc3ea6b7e7b9b0090b44af433c42aeaade",
+      "pdf": "/tmp/problemarium-cdc-c1/workflow-d65da85-work/rust-main/archive/Archive.pdf"
+    }
+  ],
+  "pass": true,
+  "documented_staged_block_pass": true,
+  "source_census_entries": 2280,
+  "source_census_preserved": true
+}

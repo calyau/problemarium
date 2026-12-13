@@ -4,7 +4,7 @@ arc: arc02-configured-collections
 project: project03-rust-builder
 status: active
 created: 2026-12-13
-plan-version: 1.4
+plan-version: 1.5
 source-entry: 6383dfbe942868a73f33643fa026afe98a95c7bc
 reference: fc63ef9fc03a65a6cf740666341f5c5db5be926f
 source-branch: release/2.0.x
@@ -118,3 +118,16 @@ collection definitions are common defaults, selected overlay contains only
 profile output defaults. This repairs inactive candidate partial overrides
 breaking main under strict whole-map deserialization. C1-01 remains open until
 new proof; no scope/quality reduction or migration to the next slice.
+
+## C1 accepted and next-slice refinement — 2026-12-13
+
+Candidate delivery is independently closed at d65da85, all8 child rows and
+A2-01 done. Both full PDF parities now hold; main/defaults remain usable.
+Complete shipped collection definitions live in common defaults; the staged
+overlay supplies only selected output paths. P3-22's source-current migration
+map includes tests/candidate.rs alongside build/common and CI oracle consumers.
+C2 must close the retained snapshot-root mapping failure, preserve original
+source provenance, and carry declared separated asset roots through coherent
+snapshot/census/overlap/TeX/download safety. Sequence remains candidate→full
+configured paths→fixtures/CI→authorized retirement; no criterion dropped or
+new owner gate. Version1.5 records findings from child01 before child02 design.

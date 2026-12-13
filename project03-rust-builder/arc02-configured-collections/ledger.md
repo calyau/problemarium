@@ -3,12 +3,12 @@
 status: open
 created: 2026-12-13
 
-All9rows start open; CC evidence is attested until CDC independently reproduces.
+Nine stable rows: A2-01 independently done at d65da85; eight remain open. CC attestation remains distinct from independent proof.
 Final higher-scale Operator review remains separate from slice acceptance.
 
 | ID | Criterion | Verify | Origin | Status | Evidence | Owner |
 | --- | --- | --- | --- | --- | --- | --- |
-| A2-01 | Candidate collection is a usable parity build | Both OS public check/render/generate-only; exactfc63 ordered content/state/refs/geometry/export/text and paths; no census change. | P3-02/04/08 | open | Pending | slice01-candidate-book |
+| A2-01 | Candidate collection is a usable parity build | Both OS public check/render/generate-only; exactfc63 ordered content/state/refs/geometry/export/text and paths; no census change. | P3-02/04/08 | done | [C1 independent close](slice01-candidate-book/cdc-verification.md) | slice01-candidate-book |
 | A2-02 | Entire path pipeline is configurable | Real materially different nesting/prefix/stem/separate asset/template/output fixtures; logical-key mapping, correct TeX and actual relative downloads, no teaching edits. | P3-05/06/07/16 | open | Pending | slice02-alternate-layouts |
 | A2-03 | Configured inputs retain coherent safety and lifecycle | Input/template/asset symlink and escape negatives, concurrent source change, held-parent retarget, source census, INT/TERM/process cleanup and no-replace publication at changed layouts. | P3-11/12/13/14/18 | open | Pending | slice02-alternate-layouts; slice04-rust-only-product |
 | A2-04 | Preserved fixtures replace every still-promised executable oracle | Independent both-book capture/provenance and explicit test/CI obligation map; meaningful positive/negative/full-TeX tests, no Git-history/interpreter lookup or ignored substitutes. | P3-17/22 | open | Pending | slice03-reference-fixtures |
