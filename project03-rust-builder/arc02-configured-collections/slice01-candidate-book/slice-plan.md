@@ -2,10 +2,10 @@
 
 status: open; assigned to CC
 created: 2026-12-13
-plan-version: 1.2
+plan-version: 1.3
 source-entry: 6383dfbe942868a73f33643fa026afe98a95c7bc
 reference: fc63ef9fc03a65a6cf740666341f5c5db5be926f
-assignment: cc-prompt-iteration02.md
+assignment: cc-prompt-iteration03.md
 
 ## Delivered increment
 
@@ -138,3 +138,19 @@ iteration01 compiled and default candidate PDF comparison passed; this is the
 first corrective assignment, with no reset of findings or refinement limits.
 
 | cc-prompt-iteration02.md | 2026-12-13 | iteration01; retain open snapshot-path reproducer and truthful docs scope | Issued corrective work |
+
+## Committed candidate doc-consumer correction — 2026-12-13
+
+Runtime candidate7731faa passed CC68/70 and independent committed68/70 gates.
+Independent committed readback found that the active old/README.md move-map,
+linked from the main README, still says candidate generation is not delivered.
+That index was omitted from the author's initial allowlist. The troubleshooting
+E_SOURCE_CHANGED row also lacks the confirmed unsupported snapshot-root false-
+positive. Current iteration03 authorizes ONLY those two doc fixes, no runtime
+changes. Total capability delta now covers15source paths; all executable inputs
+and prior exact773proof remain applicable. Recheck full active docs/links/
+credits and protected-file exception set after the doc descendant. No broad
+runtime matrix rerun solely for this prose. C1-06/DOD remain open pending review.
+This is the second corrective assignment; findings/refinement count not reset.
+
+| cc-prompt-iteration03.md | 2026-12-13 | iteration02; active move-map and diagnostic accuracy | Issued docs-only correction |
