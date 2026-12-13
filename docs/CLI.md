@@ -2,8 +2,8 @@
 
 The Rust command builds the current main book from the supplied 2.0 source
 checkout. It is not a published binary or package. The command has two
-subcommands: `build` and `check`. The Rust profile currently supports `main`;
-the maintained staged-book command remains in the separate [Perl guide](PERL.md).
+subcommands: `build` and `check`. It currently supports the `main` collection
+only; candidate additions are not yet supported as a Rust build.
 
 ## Build the command
 

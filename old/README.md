@@ -1,8 +1,8 @@
 # Historical material
 
-This directory holds the historical material moved during the December 8, 2026
-cleanup. Current project documentation is in [docs](../docs/), and maintained
-book templates and saved products are in [books](../books/).
+This directory holds material moved during the December 8, 2026 cleanup.
+Current project documentation is in [docs](../docs/), and maintained book
+templates and saved products are in [books](../books/).
 
 ## Moves from the previous layout
 
@@ -15,7 +15,7 @@ book templates and saved products are in [books](../books/).
 | Finder `Icon` file with a trailing carriage return | Same filename under `old/` |
 | `archive/` maintained templates, book, driver and inventory | `books/main/` |
 | `archive/Auxfiles/<topic>/<problem>/` current downloads | `books/main/Auxfiles/<topic>/<problem>/` |
-| `archivenew/` maintained templates and saved products | `books/staged/` |
+| `archivenew/` candidate templates and saved products | `books/staged/` |
 | `archive/ArchiveWithSolutions.pdf` and `.tex` | `old/archive/` |
 | `archive/Archive.aux`, `.log`, `.out`, `.toc` | `old/archive/` |
 | The 38 flat `archive/Auxfiles/<filename>` copies | `old/archive/Auxfiles/<filename>` |
@@ -26,15 +26,17 @@ The current builder exports canonical scripts into a nested directory tree.
 already includes Problems and Solutions chapters.
 
 Files were moved with their bytes, permission modes, and modification times
-preserved. Historical source credits remain in those files. The original
-import manifest and revision-specific correction records retain their original
-paths and hashes, with this table providing the current locations.
+preserved. Historical source credits remain with those files. Historical path
+and hash details remain available in prior repository history.
 
-Both `books/main/` and `books/staged/` are active. Fresh Perl outputs still use
-`archive/` and `archivenew/` inside the selected output workspace, preserving
-the documented command interface. The source template lookup accepts both the
-current and earlier source layouts. Saved inventories remain verbatim records
-of their original generated workspaces.
+The books are organized by purpose: `books/main/` contains the supported main
+book templates and saved products; `books/staged/` holds templates and saved
+products for candidate additions to the main collection. The latter is not a
+delivered second Rust build workflow. Fresh Rust main-book workspaces use
+`archive/`; earlier saved workspaces for candidate additions use the historical
+`archivenew/` name. The source template lookup also accepts the earlier source
+layout. Saved inventories remain records of their original generated
+workspaces.
 
 The old issue-register questions and source notices remain documented in
 [historical issues](../docs/provenance/HISTORICAL-ISSUES.md) and

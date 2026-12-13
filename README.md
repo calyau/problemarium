@@ -54,7 +54,7 @@ path is new for each run and keeps the PDF beside its downloads.
 
 The source build needs Rust/Cargo 1.95. A built command does not need Cargo,
 Rust, or Git at runtime. Read [setup](docs/skills/generate-pdf/setup.md) for
-the source-build, TeX-runtime, and development-comparison prerequisites. Use
+the source-build, TeX-runtime, and development-test prerequisites. Use
 [`docs/CLI.md`](docs/CLI.md) for commands and results,
 [`docs/CONFIGURATION.md`](docs/CONFIGURATION.md) for supported settings, and
 [`docs/BUILDING.md`](docs/BUILDING.md) for output and inventory details.
@@ -64,8 +64,8 @@ the source-build, TeX-runtime, and development-comparison prerequisites. Use
 The checked-in [main book](books/main/) and
 [candidate-additions book](books/staged/) are saved products. A fresh Rust
 build writes to a new output workspace; it does not replace those saved books.
-For the maintained Perl main and staged workflows, see the separate
-[Perl guide](docs/PERL.md).
+The Rust builder currently supports the main collection only. Candidate
+additions are not yet supported as a Rust build.
 
 ## Ask an LLM to build the main book
 
@@ -92,23 +92,20 @@ to include when handing back a PDF.
   solution-state, relative-link, and figure-fit changes. Retained first-run books
   and audits remain comparison evidence. This does not claim byte-for-byte
   preservation of every published page.
-- The Perl replacement and archive-import tools are separate maintenance tools;
-  they are not subcommands of the Rust book builder.
 
 ## Repository layout
 
 | Location | Contents |
 | --- | --- |
 | `Problems/` | Main collection of problem statements, solutions, figures, and scripts. |
-| `ProblemsNew/` | Candidate additions, used by the maintained Perl staged-book workflow. |
+| `ProblemsNew/` | Source collection for candidate additions; not yet supported by the Rust builder. |
 | [books/main](books/main/) | Main templates and saved PDF/driver/inventory/downloads. |
 | [books/staged](books/staged/) | Templates and saved PDF/driver/inventory for candidate additions to the main collection. |
 | [docs](docs/) | Current project documentation and usage guides. |
 | [old](old/README.md) | Historical manuals, unused material, and superseded products. |
 
-Fresh build workspaces continue to use `archive/` for the main book and
-`archivenew/` for the staged Perl book. In the repository, current templates
-and saved products live under `books/`; see the
+Fresh Rust build workspaces use `archive/` for the main book. In the repository,
+current templates and saved products live under `books/`; see the
 [layout history](old/README.md).
 
 ## Copyright and credits
@@ -144,7 +141,7 @@ and the scope of the reconstructed Git credits.
 
 The repository includes an [MIT License](LICENSE). Imported material also retains
 its original copyright notices, source acknowledgements and any separately stated
-terms, including those in `replace.pl` and `larryreplace.pl`.
+terms.
 
 [//]: ---Named-Links---
 

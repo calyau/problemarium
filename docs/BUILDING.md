@@ -1,10 +1,10 @@
 # Build the main book with Rust
 
 The current Rust builder creates the main Problemarium book on macOS and Linux.
-The Rust command is available from the supplied unreleased 2.0 source checkout;
+The command is available from the supplied unreleased 2.0 source checkout;
 there is no published binary or package. Rust support currently covers the
-`main` collection profile. The staged `ProblemsNew/` workflow remains a separate
-maintained Perl command; see [PERL.md](PERL.md).
+`main` collection profile. Candidate additions under `ProblemsNew/` and the
+saved products under `books/staged/` are not yet supported as Rust builds.
 
 ## Build and check
 
@@ -116,10 +116,3 @@ these relative actions unbound. This is evidence for that configured viewer
 workflow, not a promise about Preview, `file://`, Firefox GUI, or every PDF
 reader. The two historical MIT URLs in the current book are preserved citations,
 not downloadable local attachments.
-
-## The Perl workflow
-
-The maintained Perl wrappers continue to build the main and staged books from
-the 1.1 workflow. They have separate behavior and source/output boundaries;
-see [PERL.md](PERL.md) rather than applying those details to the Rust snapshot
-builder.

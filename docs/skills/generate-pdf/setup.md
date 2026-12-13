@@ -1,9 +1,8 @@
 # Set up the Rust book builder
 
 There are three different tool paths: building the Rust command from source,
-running a compiled command, and running the development comparison suite. They
-have different prerequisites. The maintained 1.1 Perl workflow has its own
-[setup and usage guide](../../PERL.md).
+running a compiled command, and running the selected development tests. They
+have different prerequisites.
 
 ## Build the command from source
 
@@ -24,12 +23,12 @@ The first two commands should report version 1.95.0. The build produces
 
 ## Run a compiled command
 
-The compiled command does not need Rust, Cargo, Git, or Perl at runtime. A
-readiness check and a rendered build need a TeX Live installation that supplies
-`pdflatex`, `kpsewhich` in the same TeX directory, and these seven LaTeX package
-files: `geometry.sty`, `graphicx.sty`, `amssymb.sty`, `verbatim.sty`,
-`float.sty`, `amsmath.sty`, and `hyperref.sty`. Generate-only needs no TeX
-executable or package lookup.
+The compiled command uses Rust and compiler identity embedded at build time and
+does not read Git metadata. A readiness check and a rendered build need a TeX
+Live installation that supplies `pdflatex`, `kpsewhich` in the same TeX
+directory, and these seven LaTeX package files: `geometry.sty`,
+`graphicx.sty`, `amssymb.sty`, `verbatim.sty`, `float.sty`, `amsmath.sty`, and
+`hyperref.sty`. Generate-only needs no TeX executable or package lookup.
 
 Check the selected tools:
 
@@ -76,18 +75,30 @@ If a PDF is not requested and TeX is unavailable, a deliberate generate-only
 build can create the driver and downloads with no PDF claim. Do not use that
 result as a rendered build.
 
-## Run development comparisons
+## Run the selected development tests
 
-`cargo test --locked` runs repository tests that compare current-main behavior
-with frozen Perl references and inspect rendered PDFs. These are development
-checks, not compiled-command runtime dependencies. The reference comparisons
-need Git and `tar`, a checkout containing the committed reference objects
-`408492de7f60b028e7458277dab1f5f833931f45` and
-`fc63ef9fc03a65a6cf740666341f5c5db5be926f`, Perl, and Poppler's `pdfinfo` and
-`pdftotext`, in addition to Cargo and the selected real TeX engine. A shallow
-checkout that lacks those Git objects cannot run all archived-source
-comparisons. The tests do not fetch references from the network.
+The focused library, CLI, and output tests run with:
 
-These comparison tools are not needed for ordinary use of the compiled Rust
-command. See [CLI](../../CLI.md) for supported runtime behavior and
+```sh
+cargo test --locked --lib --test cli --test output
+```
+
+The CLI and output tests materialize the pinned committed source fixture with
+Git and `tar`, so the selected checkout must contain reference object
+`408492de7f60b028e7458277dab1f5f833931f45`. The tests also use standard shell
+and process tools, including `kill` and `ps`, for their controlled fixtures and
+lifecycle checks. On macOS, the selected CLI target additionally tests bare-name
+fallback to `/Library/TeX/texbin`, so that test host needs `pdflatex`, adjacent
+`kpsewhich`, and the seven packages listed above. The Linux selected tests use
+controlled fixture executables instead of querying a host TeX installation. A
+shallow checkout without that Git object cannot run these selected tests. They
+do not fetch references from the network.
+
+This selector covers focused library/CLI/output behavior; it is not full
+migration or PDF-parity acceptance. Additional reference-comparison coverage
+is being converted to preserved fixtures and remains a separately tracked
+acceptance requirement. Do not use this command as proof that all repository
+tests or full-book comparison gates have passed.
+
+See [CLI](../../CLI.md) for supported runtime behavior and
 [CONFIGURATION](../../CONFIGURATION.md) for profile settings.

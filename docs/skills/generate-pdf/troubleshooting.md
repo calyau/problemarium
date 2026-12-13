@@ -51,5 +51,3 @@ URLs are not local downloads.
 A successful TeX run is not a mathematical review or MATLAB/Simulink execution
 check. Report only the rendering, text, geometry, visual, and download checks
 actually performed.
-
-For symptoms in the maintained Perl workflow, see [PERL.md](../../PERL.md).

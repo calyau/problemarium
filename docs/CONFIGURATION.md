@@ -2,9 +2,8 @@
 
 The Rust builder reads TOML for the current `main` collection profile. Its
 schema is version 1 and its embedded defaults are in
-[`config/default.toml`](../config/default.toml). The Rust command does not
-currently promise staged-book or substantially alternate-layout parity; use
-[PERL.md](PERL.md) for the maintained Perl staged workflow.
+[`config/default.toml`](../config/default.toml). Candidate additions and
+substantially alternate layouts are not yet supported as Rust builds.
 
 ## Sources and precedence
 
