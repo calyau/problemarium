@@ -1,62 +1,55 @@
-# Diagnose a PDF build
+# Diagnose a Rust PDF build
 
-For the branch-local Rust candidate on `release/2.0.x`, see its
-[CLI and result guide](../../CLI.md). That guide describes structured error
-codes, retained staging evidence, exit statuses, and tool prerequisites. The
-table below applies to the maintained Perl release workflow.
+The Rust command returns a structured error code and stage. In JSON mode, read
+`diagnostic.code`, `stage`, `message`, `path`, `path_bytes_hex`, and `cause`, as
+well as `retained_stage` when present. For check failures, `ready` is false,
+`environment` is null, and no build workspace was created. For build failures,
+`output` is null and `artifacts` is empty; a retained private stage may contain
+useful logs. A failure before stage creation can have no retained stage.
+Never infer that an output was published just because a path exists after an
+error. See [CLI](../../CLI.md) for the full result envelope and exits, and
+[CONFIGURATION](../../CONFIGURATION.md) for config-layer rules.
 
-Keep the failing command, exit status, source identity, and relevant log.
-Use the maintained public generator when retrying, with a fresh output path.
-This keeps all three TeX passes and the final reference checks in the workflow.
-
-| Symptom | Action |
+| Code | What to check |
 | --- | --- |
-| `brew: command not found` | Follow Homebrew's post-install shell setup, then start a new Terminal session. |
-| Check reports an older Perl | The bootstrap could not find standard Homebrew Perl 5.44.0. Install it, or activate Perl 5.44.0 with perlbrew as in [setup.md](setup.md), then rerun `perl Archive.pl --check`. |
-| Git reports the remote branch is missing | Ask Duncan for the published `release/1.1.x` branch or the maintained checkout. |
-| Clone destination already exists | Inspect the existing checkout. Select a fresh clone path if another copy is needed. |
-| `cannot find pdflatex` | Install MacTeX on macOS or TeX Live on Linux. For a nonstandard installation, pass `--pdflatex /absolute/path/to/pdflatex`. |
-| Check reports missing `kpsewhich` or a LaTeX package | Use a complete TeX installation. Check expects `kpsewhich` beside the selected `pdflatex`. Install any named missing package, then repeat `--check`. |
-| `output already exists` | Select a new output directory. Even an empty directory is already an output. |
-| `output inside the source checkout must be below .../builds/` | From the checkout root, use `builds/<new-build>/`. External directories also work. Symlink and `..` components are resolved before the destination is checked. |
-| `source symlink is not supported` | Inspect the reported path and obtain the intended real source file or directory from the maintainer. |
-| Missing input, figure, malformed ID, or case ambiguity | Check the selected source and exact filenames. A source correction needs the maintainer's content scope. |
-| `pdflatex pass N ...` | Open the retained pass log named in the diagnostic. Find the first TeX error and its context. |
-| Final TeX pass has unresolved or duplicate references | Inspect the retained final log and offending source. Ambiguous title aliases need the stable problem/solution ID described in [BUILDING.md](../../BUILDING.md). |
-| `generate-only` produced no PDF | Run a rendered build to a different fresh output directory, omitting `--generate-only`. |
-| Text such as accented characters looks corrupted | The teaching sources and headers use Windows-1252. Inspect their original bytes and encoding before any edit. |
-| PDF opens but script download does nothing | Keep the nested `Auxfiles/` beside the PDF and check the viewer's relative-action support. Use the documented PDF.js configuration for download verification. |
+| `E_ARGUMENT` | Re-read `problemarium --help` or the relevant subcommand help. `build` requires a new `--output`; `check` does not accept `--output` or `--generate-only`. CLI usage errors exit 2. |
+| `E_CONFIG` | Read the reported message and cause. Check TOML types and field names, `schema_version`, positive `render.passes`, logging level, regular expressions, required captures, relative paths, and only the four supported `PROBLEMARIUM_*` names. The last configuration layer wins; false is a real override. |
+| `E_INPUT` | Check the selected collection and exact filenames. The primary file, selected template pair, and referenced files must be readable with exact case. Source symlinks are rejected. An existing incomplete preferred template directory is an error; fallback is only for a missing candidate. Unknown or disabled profile keys also fail here. |
+| `E_SOURCE_CHANGED` | The selected input or template census changed or became unreadable while it was being checked or copied. Stop edits to those inputs, preserve any retained stage, then retry with a fresh output after the source is stable. |
+| `E_ENCODING` | The selected text must use the supported Windows-1252 conversion. Undefined bytes are reported with their offset. Non-UTF-8 paths or supported environment values report byte details; `path_bytes_hex` is an exact path-byte representation where available. Inspect original bytes before editing or recoding them. |
+| `E_RENDER` | Check the selected `pdflatex`, adjacent `kpsewhich`, and required package queries. For a failed TeX pass or final reference check, open the named retained `archive/pdflatex-pass-N.log` and inspect the first `!` error and surrounding lines. Use an explicit `--pdflatex` path when the selected TeX installation is ambiguous. |
+| `E_OUTPUT_EXISTS` | Choose a different output path. Files, directories, and symlinks count as existing outputs. A competing process may have created the requested name; the builder does not replace it. |
+| `E_PUBLICATION_UNSUPPORTED` | The selected filesystem cannot provide the builder's required safe no-replace publication operation. Choose a supported local filesystem and a new output path. Do not try to replace the destination manually as part of the failed build. |
+| `E_CANCELLED` | SIGINT returns 130 and SIGTERM returns 143. The build reports no completed output/artifacts. Preserve the actual retained stage and logs if present; a request before staging may leave no stage. |
+| `E_IO` | Read the action, path, and underlying cause. Check filesystem access, space, and availability of the requested directory. A check has no output workspace; a build may have retained a stage. |
+| `E_LOGGING` | Check `logging.level`, `logging.coloured`, and the underlying logger setup cause. Valid levels are `trace`, `debug`, `info`, `warn`, `error`, and `off`. |
 
-## Locate retained build evidence
+`stage` identifies where a diagnostic arose: arguments, configuration,
+discovery, snapshot, generation, rendering, publication, or reporting. A path
+may be present in readable form; when a path cannot be represented as UTF-8,
+the JSON diagnostic uses `path_bytes_hex`. `cause` gives the underlying I/O,
+parser, or external-tool error when one was captured. A failed build retains a
+stage path only when the private workspace is available and its location is
+known.
 
-A failed build can leave a sibling `.problemarium-build-XXXXXX/` directory
-beside the requested output path. The error usually names the relevant log,
-such as `archive/pdflatex-pass-1.log`. Failure before staging can leave no
-workspace. Preserve the failed workspace while diagnosing the cause.
+For output errors, use a new physical output path. Checkout-local outputs must
+be below `source/builds/` and disjoint from selected inputs; external outputs
+are also supported. Existing paths are not overwrite targets. Do not remove a
+retained stage until its logs and generated driver have been inspected.
 
-Read the relevant log directly. Find the first error such as a line beginning
-with `!`, `LaTeX Error`, or an emergency stop, then inspect surrounding lines
-and the named source. Missing TeX packages belong to environment setup.
-Unsupported or incorrect source content belongs to a separately scoped source
-fix. TeX diagnostics and filenames may wrap across lines.
+## Generated PDF and download checks
 
-The historical `ArchiveHeader.tex` comment says it is overwritten, but the
-maintained generator actually reads and copies this file as an input. Treat
-the headers under `books/main/` and `books/staged/` as source templates. A successful
-build writes its generated driver and outputs into the new workspace.
+A generated PDF should be kept beside its nested `archive/Auxfiles/` tree. If a
+script download does not work, compare the PDF URI with the inventory's
+attachment destination and confirm the matching bytes were copied. The tested
+PDF.js 6.5.438 workflow requires its configured `docBaseUrl` set to the loaded
+PDF URL at `webviewerloaded` and serves the bundle over loopback HTTP. Generic
+PDF.js, Preview, `file://`, Firefox GUI, and arbitrary readers are not covered
+by that tested configuration. The current book's two historical MIT citation
+URLs are not local downloads.
 
-## Compare a regenerated book
+A successful TeX run is not a mathematical review or MATLAB/Simulink execution
+check. Report only the rendering, text, geometry, visual, and download checks
+actually performed.
 
-Compare inventories as parsed JSON, since JSON object key order can differ.
-PDF metadata, fonts, page layout, and hashes can vary with TeX versions.
-If a rebuild differs unexpectedly, compare source identity, driver, selected
-filenames, population, references, attachment hashes, text, and page layout.
-Use the checked-in inventory as a baseline only when building matching sources.
-
-The last reviewed main product and its exact scope are recorded in
-[the DiffEq1 correction record](../../changes/2026-11-05-diffeq1-corrections.md).
-That record refers to its historical build environment. A current TeX release
-needs its own execution and layout checks.
-
-Use the same source and toolchain when isolating a regression. Report unresolved
-warnings and the exact checks performed with the delivered PDF.
+For symptoms in the maintained Perl workflow, see [PERL.md](../../PERL.md).

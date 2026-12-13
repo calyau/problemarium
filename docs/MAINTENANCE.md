@@ -1,8 +1,10 @@
 # Maintenance tools
 
-These commands maintain a local copy of the archive. They are not the future
-downloadable Problemarium CLI. The replacement tools default to a dry run and
-show unified differences; no source file is written unless `--apply` is given.
+These are separate Perl replacement and Python import tools for maintaining
+or verifying a local archive. They are not commands in the Rust book builder,
+which currently provides `build` and `check` for the main book. The replacement
+tools default to a dry run and show unified differences; no source file is
+written unless `--apply` is given.
 The temporary diff workspace uses the platform temporary-directory setting
 (including `TMPDIR` where supported) and must resolve outside the selected
 source tree. The command rejects an inside-source temporary parent before

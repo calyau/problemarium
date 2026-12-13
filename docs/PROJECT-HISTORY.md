@@ -2,8 +2,8 @@
 
 Problemarium grew out of David Trumper's wish to share a career's worth of
 engineering mathematics problems with students and educators, wherever they
-are. This page follows the collection from its MIT teaching roots to the
-maintained problem book and the planned Rust tools.
+are. This page follows the collection from its MIT teaching roots through the
+maintained problem books and the unreleased Rust main-book builder.
 
 ## The original archive and book generator
 
@@ -107,14 +107,18 @@ content-owner clarification.
 [Historical questions](provenance/HISTORICAL-ISSUES.md),
 [source notices](provenance/SOURCE-NOTICES.md).
 
-## Looking toward 2.0
+## Rust main-book builder in 2.0 development
 
-The planned 2.0 series moves the builder to Rust, using clap for its CLI,
-confyg for TOML configuration, and twyg for logging. Its first goal is the
-current generator's complete workflow, through LaTeX to PDF, with configurable
-document organization and useful machine-readable results.
+The supplied 2.0 development source checkout now includes an unreleased Rust
+command that builds the current main book. Its `build` command supports real
+TeX rendering or explicit generate-only output, and its read-only `check`
+command verifies selected source and TeX readiness. The Rust profile currently
+supports the main collection; there is no published 2.0 binary or install
+package. The command and its result/configuration contracts are documented in
+the [CLI guide](CLI.md) and [BUILDING guide](BUILDING.md).
 
-That foundation is intended to support later commands for inspecting the
-collection and helping David add, update, and organize problems. The 1.1 series
-is the final planned Perl line, with further feedback from David continuing
-to guide the teaching material.
+The maintained Perl 1.1 workflow remains available for the main and staged
+books. Rust support for configured collection profiles and substantially alternate
+layouts, distributable builds, and problem/topic maintenance commands remains
+future work. These boundaries describe software delivery, not a change to the
+teaching material or its ownership.

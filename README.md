@@ -27,140 +27,89 @@ analytical reasoning and numerical exploration.
 
 For more details on the project and its history, see [Project history](docs/PROJECT-HISTORY.md).
 
-## Rust builder candidate
+## Quick start
 
-The `release/2.0.x` branch also contains a Rust command-line builder for the
-main book. Its first slice preserves the frozen 408492d Perl behavior; the
-current candidate is also checked against a fresh archive of `main` at fc63ef9
-and real TeX output. The Perl command below remains the maintained release
-workflow; the Rust candidate has separate [setup and CLI instructions](docs/CLI.md).
+The supplied Rust source checkout includes an unreleased builder for the main
+book on macOS and Linux. There is no published Rust binary or install package.
+The project pins Rust and Cargo; setup instructions explain how to build from
+source and how a compiled command uses TeX.
 
-## Quick start for macOS
+Replace `/path/to/problemarium` with the path to your supplied source checkout.
+The `check` command must succeed before the build step continues. The output
+path is new for each run and keeps the PDF beside its downloads.
 
-The maintained Perl script reads the problem collection, assembles the Problems
-and Solutions chapters, copies the downloadable scripts, and runs LaTeX three
-times to produce the book. Build results go under `builds/` in your clone.
-
-1. Install [Homebrew](https://brew.sh/) if needed, following its displayed
-   **Next steps** to enable `brew` in Terminal. Then install Git, Perl, and the
-   full TeX distribution. Skip the MacTeX install if you already have a full
-   working MacTeX installation. In Terminal, go to the folder where you want
-   to keep the project before running these commands. Git creates a new
-   `problemarium` directory there.
-
-   ```sh
-   brew install git perl
-   brew install --cask mactex-no-gui
-   git clone --branch release/1.1.x --single-branch https://github.com/calyau/problemarium.git
-   cd problemarium
-   ```
-
-   Perl **5.44.0** is the tested version and the Homebrew version checked on
-   2026-12-08. [Setup details](docs/skills/generate-pdf/setup.md) cover version
-   checks and an exact-version alternative.
-
-   Run each command after the preceding one succeeds. If you already have
-   this checkout, use it instead of cloning again.
-
-2. Check that everything is ready.
-
-   ```sh
-   perl Archive.pl --check
-   ```
-
-   The script finds Homebrew Perl and MacTeX automatically. It checks Perl,
-   LaTeX, the required packages, and the main collection, then reports whether
-   it is ready to build. A successful check looks like this.
-
-   ```text
-   Perl v5.44.0 (/opt/homebrew/Cellar/perl/5.44.0/bin/perl5.44.0)
-   TeX /Library/TeX/texbin/pdflatex
-   pdfTeX 3.14159265-2.6-1.40.21 (TeX Live 2020)
-   LaTeX packages available
-   Source /path/to/your/problemarium
-   213 problems in Problems
-   Ready to generate the PDF.
-   ```
-
-   Your tool paths, TeX version, and source path may differ. Review the output
-   and continue to step 3 only when it ends with **“Ready to generate the PDF.”**
-   If the check reports an error,
-   stop and resolve it before continuing. The
-   [troubleshooting guide](docs/skills/generate-pdf/troubleshooting.md) explains
-   common failures.
-
-3. Generate the main book and open it.
-
-   ```sh
-   PROB_OUTPUT="builds/$(date +%Y%m%d-%H%M%S)"
-   perl Archive.pl --output "$PROB_OUTPUT" && \
-     open "$PROB_OUTPUT/archive/Archive.pdf"
-   ```
-
-   This creates a timestamped output directory under `builds/` in your clone.
-   Each run needs a new output path. Git ignores `builds/`.
-   Keep `Archive.pdf` with its adjacent `Auxfiles/` directory when sharing the
-   book and downloads.
-
-### Subsequent builds
-
-To rebuild later, open Terminal, return to the same clone directory you
-created above, and run:
-
-``` sh
-PROB_OUTPUT="builds/$(date +%Y%m%d-%H%M%S)"
-perl Archive.pl --output "$PROB_OUTPUT" && \
-  open "$PROB_OUTPUT/archive/Archive.pdf"
+```sh
+(
+  set -e
+  cd /path/to/problemarium
+  cargo build --locked --release
+  ./target/release/problemarium check --source-root "$PWD"
+  PROB_OUTPUT="$PWD/builds/main-$(date +%Y%m%d-%H%M%S)"
+  ./target/release/problemarium build \
+    --source-root "$PWD" \
+    --output "$PROB_OUTPUT"
+  printf 'PDF: %s\n' "$PROB_OUTPUT/archive/Archive.pdf"
+)
 ```
 
-## SKILL.md
+The source build needs Rust/Cargo 1.95. A built command does not need Cargo,
+Rust, or Git at runtime. Read [setup](docs/skills/generate-pdf/setup.md) for
+the source-build, TeX-runtime, and development-comparison prerequisites. Use
+[`docs/CLI.md`](docs/CLI.md) for commands and results,
+[`docs/CONFIGURATION.md`](docs/CONFIGURATION.md) for supported settings, and
+[`docs/BUILDING.md`](docs/BUILDING.md) for output and inventory details.
+`--generate-only` prepares the driver and downloads without producing a PDF;
+`check` validates readiness without creating a build workspace.
 
-To ask an LLM for help, give it the repository and say:
+The checked-in [main book](books/main/) and
+[candidate-additions book](books/staged/) are saved products. A fresh Rust
+build writes to a new output workspace; it does not replace those saved books.
+For the maintained Perl main and staged workflows, see the separate
+[Perl guide](docs/PERL.md).
 
-> Read `docs/skills/generate-pdf/SKILL.md` and regenerate the main PDF.
+## Ask an LLM to build the main book
 
-The [LLM generation skill](docs/skills/generate-pdf/SKILL.md) includes the staged
-book, verification, and troubleshooting.
+Give the LLM the source checkout and ask it to read
+[`docs/skills/generate-pdf/SKILL.md`](docs/skills/generate-pdf/SKILL.md). The
+skill covers readiness, safe output selection, verification, and the information
+to include when handing back a PDF.
 
 ## Build notes
 
-- The PDF lives at `archive/Archive.pdf` (or `archivenew/ArchiveNew.pdf`) beside
-  that book's nested `Auxfiles/<topic>/<problem>/<filename>` tree. 
-- `inventory.json` uses source paths relative to the source checkout and attachment
-  destinations relative to the output workspace; PDF download actions are relative to 
-  the PDF itself.
-- A rendered build also records per-figure fit geometry beside the PDF.
-- Inventory distinguishes absent, placeholder, and nonempty solution files; nonempty
-  does not certify an answer. `--source-root ROOT` selects another
-  checkout; `--pdflatex EXECUTABLE` selects the TeX executable.
-- `--generate-only` creates the driver, inventory, and attachments without claiming
-  a PDF build.
-- See [`docs/BUILDING.md`](docs/BUILDING.md) for saved-inventory path bases, active
-  nested downloads, and the tested PDF.js relative-action configuration.
-- Corrected generated books incorporate the approved editorial corrections and runtime,
-  reference, solution-state, relative-link, and figure-fit repairs; the retained
-  first-run books and audits remain comparison evidence. This describes generated
-  outputs, not byte-for-byte preservation of every published page or certification
-  of all mathematics.
-- The scripts in `old/Old and Unused Files/` and EPS conversion helpers are historical
-  and are not supported build commands.
-
+- A Rust output workspace contains `archive/Archive.tex`, a rendered
+  `archive/Archive.pdf` when rendering was requested and succeeded, a
+  workspace-root `inventory.json`, `build-record.json`, TeX logs and nested
+  `archive/Auxfiles/<topic>/<problem>/<filename>` downloads.
+- Keep the PDF with its adjacent `Auxfiles/` directory when sharing it. The
+  tested PDF.js relative-link configuration and its limits are described in
+  [`docs/BUILDING.md`](docs/BUILDING.md).
+- Inventory records distinguish absent, placeholder, and nonempty solution
+  files. Nonempty means material is present; it does not certify an answer.
+  Stable problem/solution IDs are separate from unique legacy title aliases.
+- A Rust `--generate-only` result contains no PDF claim. A successful TeX run
+  and figure-fit record do not certify all mathematics or MATLAB execution.
+- Corrected books incorporate the authorized editorial, runtime, reference,
+  solution-state, relative-link, and figure-fit changes. Retained first-run books
+  and audits remain comparison evidence. This does not claim byte-for-byte
+  preservation of every published page.
+- The Perl replacement and archive-import tools are separate maintenance tools;
+  they are not subcommands of the Rust book builder.
 
 ## Repository layout
 
 | Location | Contents |
 | --- | --- |
-| `Problems/` | Main collection of problem statements, solutions, figures and scripts. |
-| `ProblemsNew/` | Staged collection of candidate additions. |
-| [books/main](books/main/) | Main templates, saved PDF/driver/inventory and current downloads. |
-| [books/staged](books/staged/) | Templates and saved PDF/driver/inventory for candidate additions to the main collection. |
-| [docs](docs/) | Current project documentation and LLM instructions. |
-| [old](old/README.md) | Historical manuals, unused material, superseded book and build files. |
+| `Problems/` | Main collection of problem statements, solutions, figures, and scripts. |
+| `ProblemsNew/` | Candidate additions, used by the maintained Perl staged-book workflow. |
+| [books/main](books/main/) | Main templates and saved PDF/driver/inventory/downloads. |
+| [books/staged](books/staged/) | Staged templates and saved PDF/driver/inventory for candidate additions. |
+| [docs](docs/) | Current project documentation and usage guides. |
+| [old](old/README.md) | Historical manuals, unused material, and superseded products. |
 
-Both books are maintained. The old directory names `archive/` and
-`archivenew/` referred to the main and staged book workspaces. Fresh Perl
-builds still use those output paths, as shown above. In this checkout their
-templates and saved products now live under `books/`.
+Fresh build workspaces continue to use `archive/` for the main book and
+`archivenew/` for the staged Perl book. In the repository, current templates
+and saved products live under `books/`; see the
+[layout history](old/README.md).
 
 ## Copyright and credits
 

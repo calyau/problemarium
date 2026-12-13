@@ -1,154 +1,155 @@
-# Rust builder CLI (2.0 candidate)
+# Problemarium command line
 
-This guide describes the Rust `problemarium` command on `release/2.0.x`. The
-S1 builder preserved the frozen 408492d behavior; S2 also checks the Rust main
-book against a fresh archive of current `main` at fc63ef9. The Perl entrypoints
-remain the maintained release workflow while this candidate is being checked.
-This guide is not a publication or release statement.
+The Rust command builds the current main book from the supplied 2.0 source
+checkout. It is not a published binary or package. The command has two
+subcommands: `build` and `check`. The Rust profile currently supports `main`;
+the maintained staged-book command remains in the separate [Perl guide](PERL.md).
 
-## Requirements
+## Build the command
 
-- Rust and Cargo 1.95.0 to build the command or run it through Cargo. The
-  repository pins this toolchain in `rust-toolchain.toml`.
-- A selected `pdflatex` and the `kpsewhich` executable beside it for readiness
-  checks and rendered builds. The selected TeX distribution must include
-  `geometry`, `graphicx`, `amssymb`, `verbatim`, `float`, `amsmath`, and
-  `hyperref`.
-- Git with the committed 408492d and fc63ef9 objects, `tar`, Perl, and Poppler
-  (`pdfinfo`, `pdftotext`) are comparison and verification prerequisites for
-  the development test suite. A shallow checkout without those commits cannot
-  run the archived Perl comparisons. These are not built-command runtime
-  requirements.
-
-A compiled `problemarium` embeds its compiler and builder versions. It does not
-need Rust, Cargo, or Git at runtime. A built command still needs the selected
-TeX tools for `check` and rendered builds. Generate-only builds do not require
-TeX.
-
-On macOS, a bare `pdflatex` name is first searched on `PATH`; when it is absent,
-the builder also checks `/Library/TeX/texbin`. A PATH candidate takes
-precedence. An explicit absolute or relative executable path is authoritative.
-The adjacent `kpsewhich` must come from the same TeX directory. To build the
-candidate from source:
+To build from source, use Rust and Cargo 1.95 in the checkout:
 
 ```sh
 cargo build --locked --release
 ```
 
-On macOS, install TeX and PDF verification tools with Homebrew. Poppler is for
-inspection and the comparison suite.
+This creates `target/release/problemarium`. A compiled command embeds its
+compiler and builder versions and does not need Rust, Cargo, or Git at runtime.
+A readiness check or rendered build needs TeX; generate-only does not. See
+[setup](skills/generate-pdf/setup.md) for prerequisites and
+[configuration](CONFIGURATION.md) for every setting and precedence rule.
+
+## Commands and options
+
+The executable help is the authority for flag spellings. These invocations
+show the installed command's current syntax:
 
 ```sh
-brew install perl poppler
-brew install --cask mactex-no-gui
+./target/release/problemarium --help
+./target/release/problemarium build --help
+./target/release/problemarium check --help
 ```
 
-On Debian or Ubuntu, install TeX and PDF verification tools with:
+`--format <text|json>` is global and defaults to `text`. Both commands accept
+`--collection <KEY>` (default `main`), `--source-root <PATH>` (default `.`),
+optional `--config <FILE>`, and optional `--pdflatex <EXECUTABLE>`. `build`
+also requires `--output <NEW_DIR>` and accepts `--generate-only`. `check` has
+no output or generate-only option.
+
+Build a fresh rendered book from the checkout root:
 
 ```sh
-sudo apt-get update
-sudo apt-get install --no-install-recommends \
-  git perl poppler-utils texlive-fonts-recommended texlive-latex-extra \
-  texlive-pictures texlive-science
+(
+  set -e
+  ./target/release/problemarium check --source-root "$PWD"
+  PROB_OUTPUT="$PWD/builds/main-$(date +%Y%m%d-%H%M%S)"
+  ./target/release/problemarium build \
+    --source-root "$PWD" \
+    --output "$PROB_OUTPUT"
+  test -s "$PROB_OUTPUT/archive/Archive.pdf"
+  printf 'PDF: %s\n' "$PROB_OUTPUT/archive/Archive.pdf"
+)
 ```
 
-## Check readiness
-
-From the selected checkout, `check` validates the chosen collection and
-selected templates, checks the source census, runs `pdflatex --version`, and
-asks adjacent `kpsewhich` to locate the seven required package files. It does
-not render a PDF or create an output directory, snapshot, log, inventory, or
-build record.
+Use a read-only readiness check before a requested PDF build:
 
 ```sh
-cargo run --locked -- --format json check --collection main \
-  --source-root "$PWD"
+./target/release/problemarium check --source-root "$PWD"
 ```
 
-A check accepts `--collection`, `--source-root`, `--config`, and `--pdflatex`.
-It does not accept `--output` or `--generate-only`. `--help` and `--version`
-remain plain Clap text even when `--format json` is set. The check result reports
-the selected collection key, counts, actual TeX executable and version, and
-verified package names. A successful check establishes readiness for a build;
-it does not certify a rendered PDF.
+`check` validates the selected inputs and templates, queries the selected TeX
+version, and verifies seven required packages. It creates no output workspace,
+snapshot, log, inventory, or build record. It is a readiness check, not a PDF
+render.
 
-## Build
-
-For checkout-local results, first change to the repository root and choose a
-new child under its `builds/` directory. These paths are ignored by Git.
-External output directories remain supported.
-
-```sh
-cd /path/to/problemarium
-PROB_OUTPUT="$PWD/builds/main-$(date +%Y%m%d-%H%M%S)"
-cargo run --locked -- --format json build \
-  --source-root "$PWD" \
-  --output "$PROB_OUTPUT"
-```
-
-A local output must resolve physically below `source/builds/<new-child>` and
-must not overlap the selected collection or template input trees. Other
-checkout-local destinations are rejected before parent creation. To store a
-build elsewhere, provide a fresh external path:
-
-```sh
-PROB_OUTPUT="$HOME/problemarium-builds/main-$(date +%Y%m%d-%H%M%S)"
-cargo run --locked -- --format json build \
-  --source-root "$PWD" \
-  --output "$PROB_OUTPUT"
-```
-
-The default command renders `archive/Archive.pdf` using the configured number
-of TeX passes. A generate-only build creates the driver, inventory, and copied
-attachments but does not claim a PDF:
+Use generate-only only when no PDF is being requested:
 
 ```sh
 PROB_OUTPUT="$PWD/builds/main-sources-$(date +%Y%m%d-%H%M%S)"
-cargo run --locked -- --format json build \
+./target/release/problemarium build \
   --source-root "$PWD" \
   --output "$PROB_OUTPUT" \
   --generate-only
 ```
 
-Use `--pdflatex /absolute/path/to/pdflatex` to select an executable. The chosen
-basename is retained when launching it, because TeX uses the invocation name
-to choose its format. `--config FILE`, `--source-root`, and `--output` paths
-resolve from the caller's current directory. Relative collection input and
-template paths resolve from the selected source root; configured artifact paths
-resolve inside the output workspace. The optional `problemarium.toml` in the
-source root is the first configuration layer. An explicit file, supported
-environment values, then command-line overrides overlay it in order. The
-supported environment names are:
+The result has `rendered: false` and no PDF artifact. `PROB_OUTPUT` is a shell
+variable passed to `--output`; it is not a configuration environment variable.
 
-- `PROBLEMARIUM_RENDER_PDFLATEX`
-- `PROBLEMARIUM_RENDER_PASSES`
-- `PROBLEMARIUM_LOGGING_LEVEL`
-- `PROBLEMARIUM_LOGGING_COLOURED`
+`--source-root` selects the input checkout. `--config` and `--source-root`
+relative paths resolve from the caller's current working directory. `--output`
+also resolves from the caller's current directory and must be new. For an output
+inside the source checkout, use a physical child of `source/builds/`, disjoint
+from selected collection and template inputs. External output is supported.
+`--pdflatex` selects the TeX executable; an explicit path is authoritative.
+On macOS a bare executable name is searched on `PATH` first and then in
+`/Library/TeX/texbin`. The `kpsewhich` used for packages must be beside the
+selected engine.
 
-Existing output files, directories, and symlinks are never replaced.
+## Configuration selection
 
-## Results and failure evidence
+The default profile key is `main`. A source-root `problemarium.toml` is optional;
+`--config FILE` adds an explicit overlay. Supported environment values and then
+`--pdflatex` are applied afterward. Tables merge recursively; arrays and scalar
+values from later layers replace earlier values. The only supported
+configuration environment names are `PROBLEMARIUM_RENDER_PDFLATEX`,
+`PROBLEMARIUM_RENDER_PASSES`, `PROBLEMARIUM_LOGGING_LEVEL`, and
+`PROBLEMARIUM_LOGGING_COLOURED`. Unknown names with the `PROBLEMARIUM_` prefix
+are errors. See [CONFIGURATION.md](CONFIGURATION.md) for the exact schema and
+path bases.
 
-Select JSON with `--format json` to receive one result document on stdout. Build
-results contain the operation and outcome, selected collection, rendered
-status, output path, artifact list with SHA-256 hashes, topic/problem/attachment
-counts, diagnostic, and any retained staging path. Check results use the same
-flat envelope with `rendered: false`, `output: null`, no artifacts or retained
-stage, and a `ready` flag plus tool/package details on success. Check failures
-have `ready: false` and `environment: null`. Non-UTF-8 paths are reported in
-`path_bytes_hex` when a path cannot be represented as text.
+## Results
 
-The command returns zero on success. Argument errors return 2; build or check
-errors return 1; handled SIGINT and SIGTERM return 130 and 143. A closed stdout
-pipe does not change the operation result. Other result-output failures return
-1; a build reports the successfully published output location, while a check
-never claims to have published anything.
+Text mode prints a short success or error summary. JSON mode prints one schema
+version 1 document on stdout. Logging and text diagnostics go to stderr; a JSON
+result is not mixed with log lines. `--help` and `--version` always remain plain
+Clap text, even when `--format json` is present.
 
-A failed build can retain a sibling `.problemarium-build-*` directory. Preserve
-it while diagnosing the reported stage and TeX pass log. A check never creates
-a staging directory. Compare the selected input census and effective
-configuration in `build-record.json` when that record was reached.
+A successful build result has this shape:
 
-For the frozen-pin and current-main comparisons and regression gates, run
-`cargo test --locked` with the stated prerequisites. CI runs are authored in
-the workflow but have not been triggered as part of local implementation.
+```json
+{
+  "schema_version": 1,
+  "operation": "build",
+  "outcome": "success",
+  "collection": "main",
+  "rendered": true,
+  "output": "/path/to/new-output",
+  "artifacts": [
+    {"path": "archive/Archive.pdf", "role": "pdf", "sha256": "…"}
+  ],
+  "counts": {"topics": 20, "problems": 213, "attachments": 40},
+  "diagnostic": null,
+  "retained_stage": null
+}
+```
+
+The example counts describe one observed full-main run; they can change as
+selected source content changes. Generate-only has `rendered: false` and omits
+the PDF from `artifacts`.
+
+A successful check uses the same flat result fields, with `rendered: false`,
+`output: null`, `artifacts: []`, and `retained_stage: null`. It adds
+`"ready": true` and an `environment` object containing `builder_version`,
+`compiler`, `pdflatex`, `tex_version`, and the verified `packages`. A failed
+check sets `ready: false` and `environment: null`; it never claims a published
+output.
+
+Errors have `outcome: "error"`, `rendered: null`, `output: null`, and an empty
+artifact list. `diagnostic` contains a stable error `code`, `stage`, `message`,
+optional `path`, `path_bytes_hex`, and `cause`. `counts` can be null if the
+failure occurred before discovery. `retained_stage` is a path when a build had
+created a private stage; it is null when there was no stage or no recoverable
+stage path. A check failure does not create a stage.
+
+The command returns 0 for success, 2 for argument/usage errors, and 1 for a
+build, check, logging, or result-output failure. A handled SIGINT returns 130;
+a handled SIGTERM returns 143. BrokenPipe on stdout does not change the
+operation's result. Other result-output failures return 1; after a successful
+build the diagnostic says that the published output remains, while a check
+never claims publication.
+
+For failed builds, preserve any retained `.problemarium-build-*` directory and
+inspect the path, stage, cause, and TeX pass log before retrying. Failures before
+staging can have no retained stage. Never infer success or publication merely
+because a path exists after an error. See the code-specific
+[troubleshooting guide](skills/generate-pdf/troubleshooting.md).
