@@ -2,10 +2,10 @@
 
 arc: arc01-main-book
 project: project03-rust-builder
-status: engineering complete; proposed-done pending Duncan composition review
+status: closed; explicitly accepted by Duncan 2026-12-13
 created: 2026-11-30
 revised: 2026-12-13
-plan-version: 1.15
+plan-version: 1.16
 source-reference: fc63ef9fc03a65a6cf740666341f5c5db5be926f
 planning-base: eb8f4bf
 
@@ -475,3 +475,12 @@ OPEN for future both-parity fixture/CI replacement and already-authorized
 whole-product retirement. Actual code/oracles/CI remain unchanged now; no new
 deletion gate, Arc2 runtime work or remote action. This acceptance supersedes
 earlier transition-pending checkpoints.
+
+## Formal close — 2026-12-13
+
+Duncan explicitly accepted Arc1 (“Arc 1 looks good!”) and authorized Arc2.
+All9arc rows, all3slices and required retrospectives are complete at source
+6383dfb/runtime9e with original evidence pins retained. No scope-as-delivered
+omission remains in Arc1. See closing-report.md; prior pending notes are history.
+
+Version1.16 (2026-12-13): formal Arc1 composition acceptance by Duncan; all9rows closed and Arc2 handoff authorized.

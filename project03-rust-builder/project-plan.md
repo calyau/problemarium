@@ -5,7 +5,7 @@ project: project03-rust-builder
 status: active
 created: 2026-11-30
 revised: 2026-12-13
-plan-version: 1.15
+plan-version: 1.16
 owner: Duncan McGreggor
 content-owner: David Trumper
 target-version: 2.0.0
@@ -27,8 +27,9 @@ actual pdflatex execution to a checked PDF with usable downloads. TOML describes
 layout, with the current organization supplied as the default configuration.
 The same library inventory can later serve list and status commands.
 
-Arc1 engineering is complete and awaits its recorded Duncan composition
-review; later arcs remain unassigned. [The architecture](design.md) records
+Arc1 is formally accepted/closed by Duncan on December13. Arc2 configured
+collections and conditional retirement is active under the same selected
+Autonomous arrangement; Arc3 remains unassigned. [The architecture](design.md) records
 implementation choices. [The ledger](ledger.md) distinguishes completed main
 criteria from shared/future obligations.
 
@@ -96,7 +97,9 @@ only when it is absent, as specified in the design.
 Historical manuals, unused inputs, superseded products and flat downloads
 are under old/. They are not discovery roots or maintained templates. Use
 old/README.md for the move map; preserve revision-qualified historical paths.
-No deletion of old/ is part of this Rust plan.
+The earlier no-old/-deletion statement is superseded only for precisely
+identified software/manual/reference payloads by the Dec13 conditional
+retirement boundary below; unique teaching material remains preserved.
 
 Observed at planning time, rather than imposed as permanent collection limits:
 
@@ -200,11 +203,11 @@ reference compatibility and David-owned decisions unchanged.
 
 ## Arc roadmap
 
-[Arc 1's active plan](arc01-main-book/arc-plan.md) and its
-[first slice](arc01-main-book/slice01-first-pdf/slice-plan.md) govern the authorized execution.
-The immutable initial prompt and numbered refinements preserve assignment history.
-S1 engineering verification is complete; its Duncan review gate remains open.
-Project/arc composition rows remain open. Later arcs retain roadmap-level detail.
+[Arc1](arc01-main-book/arc-plan.md) is accepted/closed.
+[Arc2](arc02-configured-collections/arc-plan.md) and its
+[first slice](arc02-configured-collections/slice01-candidate-book/slice-plan.md)
+govern current execution. Issued prompts remain immutable. Arc3 stays roadmap-
+level/unassigned; project acceptance remains open.
 
 | Arc | Usable capability and intended destination | Required inputs |
 | --- | --- | --- |
@@ -749,3 +752,37 @@ OPEN for future both-parity fixture/CI replacement and already-authorized
 whole-product retirement. Actual code/oracles/CI remain unchanged now; no new
 deletion gate, Arc2 runtime work or remote action. This acceptance supersedes
 earlier transition-pending checkpoints.
+
+## Operator Arc1 acceptance and Arc2 authority — 2026-12-13
+
+Duncan explicitly accepted the assembled Arc1 result: “Awesome :-D Arc 1 looks
+good! Let's move on to Arc 2 (if we're ready for arc 2 already?): candidate-book
+parity, alternate layouts, then removing all Perl code and dependencies as
+planned. Same Autonomous Mode and models!” This closes A1-DOD/P3-A1 and Arc1
+at docs6383dfb/runtime9e, with original2e native/PDF/reader and frozen408 S1
+proof retained at their original pins. All slice/arc retrospective duties are
+complete. The previous pending-Arc1/no-Arc2 statements are historical and now
+superseded only by this explicit new direction.
+
+Authorized endpoint is Arc2 configured collections plus validated fixture/CI
+migration and whole-product retirement, including implementation/corrections,
+independent verification, scoped local commits, closure and CDC retrospectives.
+Reuse release/2.0.x (baseline6383dfb), orphan planning and the exact selected
+OpenAI CDC gpt-6.1-sol High / CC gpt-6-luna High, with CDC design/planning/index
+and independent acceptance, CC source/index/self-check ownership. No model
+substitution, extra contributor, new deletion-permission gate or David math-
+assessment prerequisite. Retain exactly-one approved private Unix adapter and
+all source/snapshot/cancellation/no-replace guarantees. Preserve people/rights,
+unique teaching material, unresolved content decisions and historical evidence.
+No Arc3 packaging, M2 runtime, push/tag/PR/publication/protected merge.
+
+Arc2 plan/ledger and its first open set live under
+arc02-configured-collections/slice01-candidate-book. Same canonical evidence/
+iteration/retrospective conventions apply. CDC independently accepts slices;
+CDC assembles fresh native composition, and Duncan retains the framework's
+higher-scale composition review at Arc2 endpoint. No per-slice Operator gate.
+
+Version1.16 (2026-12-13), Arc1 owner acceptance/Arc2 entry: close A1-DOD/P3-A1,
+activate candidate parity→alternate layouts→fixture/CI replacement→conditional
+retirement, preserving all26project IDs and Arc3/M2 boundaries. The new Arc2
+execution authority supersedes earlier planning-only/no-Arc2 statements.

@@ -1,0 +1,99 @@
+# Slice1 — Candidate book through the shared Rust pipeline
+
+status: open; assigned to CC
+created: 2026-12-13
+plan-version: 1.0
+source-entry: 6383dfbe942868a73f33643fa026afe98a95c7bc
+reference: fc63ef9fc03a65a6cf740666341f5c5db5be926f
+assignment: cc-prompt.md
+
+## Delivered increment
+
+A user can select staged for check/build/generate-only without writing a config
+or changing teaching data. The candidate book renders with correct placeholder,
+figure, namespace and archivenew/ArchiveNew.pdf output; the main workflow stays
+unchanged. This slice closes A2-01 and candidate portions of shared rows, not
+alternate-layout or fixture/purge claims. Source implementation is CC-owned;
+CDC independently accepts on committed Mac/Linux proof. No Operator slice gate.
+
+## Design and scope
+
+Use embedded common defaults plus a selected embedded candidate overlay in
+config/staged.toml BEFORE archive-root/explicit/env/CLI overlays. Select by the
+configuration key staged, never physical root/identity namespace. This is data-
+driven default selection, not a second pipeline or runtime file dependency.
+Existing main output/config files and precedence remain valid. Candidate overlay
+fully declares ProblemsNew, namespace ProblemsNew, books/staged→archivenew,
+ArchiveNewHeader.tex/nosolution.tex and archivenew output/snapshot/downloads.
+
+Add a named collection configuration boolean validate_order_identifiers, default
+true for backward-compatible external profiles; main explicitly true, staged
+false. Main continues unique numeric-capture validation. Staged preserves lexical
+byte ordering and distinct physical problem identities without enforcing unique
+numeric prefix captures; unprefixed topics/problems are supported. Its matcher
+must capture all six existing names, using present empty order captures where
+no prefix applies; normal three-digit problem prefixes produce the existing
+stem. The historical numeric-leading stem rule removes four characters; preserve
+it in the shipped matcher for supported paths and test the boundary explicitly
+rather than silently treating every staged directory as a main identifier.
+No stage/main hard-coded condition in discovery/render/output beyond selected
+embedded default overlay selection. No new public type/API or dependencies.
+
+No template edits are needed for default candidate parity: current candidate
+header already embeds ProblemsNew/Auxfiles and matches the default snapshot and
+book paths. Complete configurable TeX adaptation belongs to slice02 and remains
+open, not inferred from a successful default render. Do not modify current
+teaching files/saved books, the historical code/oracles/CI, private held-directory
+adapter, publication semantics or source ownership. Keep Rust-only active docs.
+
+## Verification and artifacts
+
+Fresh archivedfc63 candidate comparison on Mac and native strict-case Linux:
+all ordered inventory semantic rows/references/states, driver bytes, figure
+geometry, text/pagecount and actual PDF actions; source paths/bytes/modes/mtimes
+preserved. The observed baseline is1topic/1problem, placeholder,1figure,0downloads
+and historically6pages, but derive current observations and explain disagreement.
+Synthetic staged specimens prove unprefixed/topic display, numeric-leading stems,
+same-prefix distinct paths, absent/placeholder/nonempty states, cross refs,
+script/movie roles and exact export hashes. Positive current/absence-fallback
+and incomplete/symlink/template-ancestor negatives use both collections.
+Check/no-write and TeX-absent generate-only are truthful; config precedence,
+selected-key versus namespace, unknown/disabled collection and invalid flags
+must not regress. Full mandatory Rust gates run on both OS, including unchanged
+real main and408specimen comparisons. No skip/ignored/native-host-bind substitute.
+Actual relocated all-download composition is retained for the final slice;
+zero-action real candidate PDF is checked honestly now. Main regression proof
+is fresh because config/discovery changed. Docs/examples/nav/credits are checked.
+
+Artifacts default to artifacts/ under this slice: use existing execution-log.md
+for intake/commands/results and compact evidence needed for independent review.
+No full duplicate archives or new harness framework. Exact committed candidate
+then independent CDC fresh comparisons/selected visual review, all8row walk,
+closing report/bubble-up and CDC retrospective close this slice.
+
+## Applied guidance and author readiness
+
+Rust CLI-31 MUST: defaults are lower precedence than every explicit source;
+preserve presence-based overlay (Confyg false/empty merger caveat remains).
+AP-09/25 AVOID: config/matcher/input failures use existing typed errors, not
+panic/default fallback. AP-10 is about positional APIs; a named config boolean
+expresses this existing per-profile check without a public bool argument.
+Critical Rust ownership/RAII and validated private state: all original/snapshot
+configs use the same selected profile and guard paths. No new unsafe/FD process
+boundary. Testing discipline: real current candidate and full-main oracles plus
+opposing synthetic names reject accidentally reusing numeric-only main rules.
+
+Author inspected config load/validate/for_snapshot, discovery capture/order and
+file/reference/classifier helpers, full latex emitter and output snapshot/
+render plumbing, full current main comparison/common fixture, actual candidate
+sources/headers and reference Builder rules. regex1.12.3 Captures::name and
+existing overlay/Confyg APIs are source-checked; Rust1.95/hostTeX/Docker gates
+image verified. No new version/API claim. Consequential scope/selection/order/
+paths/failure/evidence decisions above are resolved; helper names are local
+CC discretion. Existing substrate/verifiers suffice; no inquiry assignment.
+
+## Assignment history
+
+| Prompt | Date | Predecessor/reason | State |
+| --- | --- | --- | --- |
+| cc-prompt.md | 2026-12-13 | Initial Arc2 candidate capability after accepted Arc1 | Issued for implementation |

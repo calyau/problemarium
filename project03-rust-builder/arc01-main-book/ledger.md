@@ -1,9 +1,9 @@
 # Arc 1 acceptance ledger
 
-status: engineering complete; pending Duncan composition review
+status: closed; Duncan composition acceptance 2026-12-13
 
 A1-01..08 are done after the independently accepted Rust-only docs correction;
-A1-DOD Duncan review remains open. See [arc plan](arc-plan.md) and the
+A1-DOD is done after Duncan’s explicit composition acceptance. See [arc plan](arc-plan.md) and the
 [project ledger](../ledger.md). Future evidence must name its source revision,
 runtime and scope, and distinguish implementation attestation from independent
 reproduction.
@@ -22,7 +22,7 @@ and accepted slice records govern.
 | A1-06 | The complete main book works on both supported operating systems. | Independent actual macOS and strict case-sensitive Linux runs with exact-case TeX behavior and documented tool versions. | serious | P3-07/11/17 | done | [Independent native Mac/Linux consumer proof](slice03-portable-main/cdc-verification.md) | slice03-portable-main |
 | A1-07 | Machine output and source-facing documentation describe the delivered implementation. | CLI success/failure/format/help examples, JSON parsing, log isolation, inventories, Cargo/rustdoc gates, Rust/real-TeX CI alongside Perl, current build docs/LLM skill and docs readback. | serious | P3-15/17 | done | [Rust-only docs/rights independently accepted](slice03-portable-main/cdc-verification.md#rust-only-docs-correction--2026-12-13); original runtime/consumer proof retained | all slices |
 | A1-08 | Credits, content pin, and pending owner decisions remain accurate. | Scoped source diff, retained original refs/notices, exact README credits and About/history boundary, selected pin and any content-change rerun record. | serious | P3-20 | done | [Rust-only docs/rights independently accepted](slice03-portable-main/cdc-verification.md#rust-only-docs-correction--2026-12-13); original runtime/consumer proof retained | all slices |
-| A1-DOD | The slices compose into the full main Rust builder. | Independent integration-pin full run, all arc/project-row reconciliation, and Duncan review. | serious | P3-A1 | open | [Separate integrated composition passed](closing-report.md); Duncan review pending | arc composition |
+| A1-DOD | The slices compose into the full main Rust builder. | Independent integration-pin full run, all arc/project-row reconciliation, and Duncan review. | serious | P3-A1 | done | Duncan explicitly accepted Arc1 2026-12-13; [formal close](closing-report.md#operator-composition-acceptance-and-formal-close--2026-12-13) | arc composition |
 
 ## Repository refresh — 2026-12-08
 

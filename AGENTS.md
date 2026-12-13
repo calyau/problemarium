@@ -326,3 +326,32 @@ OPEN for future both-parity fixture/CI replacement and already-authorized
 whole-product retirement. Actual code/oracles/CI remain unchanged now; no new
 deletion gate, Arc2 runtime work or remote action. This acceptance supersedes
 earlier transition-pending checkpoints.
+
+## Operator Arc1 acceptance and Arc2 authority — 2026-12-13
+
+Duncan explicitly accepted the assembled Arc1 result: “Awesome :-D Arc 1 looks
+good! Let's move on to Arc 2 (if we're ready for arc 2 already?): candidate-book
+parity, alternate layouts, then removing all Perl code and dependencies as
+planned. Same Autonomous Mode and models!” This closes A1-DOD/P3-A1 and Arc1
+at docs6383dfb/runtime9e, with original2e native/PDF/reader and frozen408 S1
+proof retained at their original pins. All slice/arc retrospective duties are
+complete. The previous pending-Arc1/no-Arc2 statements are historical and now
+superseded only by this explicit new direction.
+
+Authorized endpoint is Arc2 configured collections plus validated fixture/CI
+migration and whole-product retirement, including implementation/corrections,
+independent verification, scoped local commits, closure and CDC retrospectives.
+Reuse release/2.0.x (baseline6383dfb), orphan planning and the exact selected
+OpenAI CDC gpt-6.1-sol High / CC gpt-6-luna High, with CDC design/planning/index
+and independent acceptance, CC source/index/self-check ownership. No model
+substitution, extra contributor, new deletion-permission gate or David math-
+assessment prerequisite. Retain exactly-one approved private Unix adapter and
+all source/snapshot/cancellation/no-replace guarantees. Preserve people/rights,
+unique teaching material, unresolved content decisions and historical evidence.
+No Arc3 packaging, M2 runtime, push/tag/PR/publication/protected merge.
+
+Arc2 plan/ledger and its first open set live under
+arc02-configured-collections/slice01-candidate-book. Same canonical evidence/
+iteration/retrospective conventions apply. CDC independently accepts slices;
+CDC assembles fresh native composition, and Duncan retains the framework's
+higher-scale composition review at Arc2 endpoint. No per-slice Operator gate.

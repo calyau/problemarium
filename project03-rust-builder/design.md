@@ -598,3 +598,20 @@ both reference books, and migrate comparisons without dropping coverage or
 claiming captured historical output was produced by Rust. Preserve original
 provenance outside the product tree. The schema/library/CLI behavior is unchanged
 in this docs-only turn; no writer APIs, ID store or maintenance stub is added.
+
+## Arc2 candidate profile implementation decision — 2026-12-13
+
+Arc1 is accepted; authorized Arc2 now implements the existing both-collection
+contract. Common embedded defaults plus config/staged.toml selected by the
+request key staged precede every user/file/env/CLI layer; source root/namespace
+never selects a profile. No runtime profile-file lookup or second pipeline.
+A named validate_order_identifiers collection bool defaults true for prior
+profiles, maintrue/stagedfalse; lexical ordering, path/ID/reference/source safety
+remain shared. Staged retains nonnumeric topic/problem names and the historical
+numeric-leading four-character stem removal through the declarative matcher.
+The exact matcher/path/output/precedence and discriminating tests are in the
+Arc2 first-slice open set. Current main defaults and explicit overlay behavior
+are preserved; default candidate headers already match ProblemsNew/Auxfiles.
+Full separated-asset/nesting/TeX/output configuration lands in slice02, not
+inferred from default candidate parity. This is an implementation refinement
+of the approved Configuration contract, not M2/new public API/dependency/unsafe.

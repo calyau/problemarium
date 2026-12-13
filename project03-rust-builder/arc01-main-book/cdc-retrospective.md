@@ -69,3 +69,12 @@ source census and selective executable proof kept the correction proportional.
 Future Arc2 owns both-parity fixture/CI replacement and conditional retirement,
 not another permission request or opportunistic feature arc. Current runtime
 and original consumer evidence retain their pins.
+
+## Formal close follow-through — 2026-12-13
+
+Duncan's explicit Arc1 acceptance closes its last owner gate. Earlier watch
+items about truthful current documentation and typed template consumption were
+addressed in the independently reviewed corrections; their actual evidence is
+linked in S3, not retroactively assigned to the original reader bundle. Arc2
+carries complete-path testing and preservation forward. No additional process
+investigation or framework change is justified by this acceptance.

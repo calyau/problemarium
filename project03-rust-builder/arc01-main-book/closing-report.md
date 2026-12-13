@@ -1,6 +1,6 @@
 # Arc1 main-book builder — corrected closing report
 
-status: engineering complete; proposed-done pending Duncan composition review
+status: closed; explicitly accepted by Duncan 2026-12-13
 assembler: CDC /root/project03_cdc, selected gpt-6.1-sol High
 implementer: CC /root/project03_cdc/cc_slice01, selected gpt-6-luna High
 final source: 6383dfbe942868a73f33643fa026afe98a95c7bc on release/2.0.x
@@ -30,7 +30,9 @@ remain deliberately intact pending future both-parity fixture/CI retirement.
 A1-01..08 are done. A1-03 includes the repaired approved literal/{capture}/
 doubled-brace grammar, with inserted values appended once through both original
 and snapshot manifests. A1-07 includes actual CLI/config/examples/navigation/
-credits readback of the Rust-first docs. A1-DOD is open solely for Duncan review.
+credits readback of the Rust-first docs. A1-DOD is done following Duncan’s
+explicit December13 composition acceptance; the dated pending checkpoints below
+remain historical.
 [Arc ledger](ledger.md) and [project ledger](../ledger.md) retain all IDs/owners.
 Eight main-only project technical rows are done; shared configured/staged/all-
 arcs obligations, packaging, P3-A1 and final project judgments remain open as
@@ -124,3 +126,15 @@ parity, captured-fixture/coverage/CI replacement and authorized whole-product
 retirement; code/tests/CI/raw metadata/old payloads were not deleted now. Arc2
 runtime implementation remains outside this turn. A1-DOD/P3-A1 still require
 Duncan's recorded composition review; no new approval gate or remote action.
+
+## Operator composition acceptance and formal close — 2026-12-13
+
+Duncan's explicit “Arc 1 looks good!” accepts the assembled current6383dfb
+main-book result and closes A1-DOD/P3-A1. All9arc rows and all3slices are done;
+CDC's original/current composition/verification and every required retrospective
+remain linked above. Arc1's roadmap capability is delivered without a silent
+scope drop. Rust-only docs and the approved grammar correction are included;
+original2e reader delivery remains byte-identical. Arc2 now owns candidate
+parity, full configured layouts and validated conditional retirement under the
+new explicit authority. This formal close does not accept mathematics, Arc3,
+M2 or publication. Earlier pending-gate paragraphs retain their dated context.
