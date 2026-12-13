@@ -1,0 +1,17 @@
+{
+  "mac_text_script_and_figure_exit": 0,
+  "linux": [
+    {
+      "file": "probe.tex",
+      "exit": 0
+    },
+    {
+      "file": "figure-test.tex",
+      "exit": 0
+    }
+  ],
+  "literal_filename": "text %#{\u00e9} \u03a9.tex",
+  "percent_encoded_uri": "payload%20%25%23%7B%C3%A9%7D%20%CE%A9.m",
+  "actual_linux_uri": "Page  Type          URL\n   1  Annotation    payload%20%25%23%7B%C3%A9%7D%20%CE%A9.m\n",
+  "mechanism": "ASCII hex of UTF-8 path bytes expanded by pdfunescapehex into category-other tokens; display text still separate"
+}

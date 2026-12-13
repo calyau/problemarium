@@ -365,3 +365,13 @@ The snapshot-root mapping failure remains OPEN for C2; current issued prompts
 remain immutable. Same selected CDC/CC continue the already-authorized Arc2
 sequence, with independent slice acceptance and final Duncan composition gate.
 No premature retirement, new contributor/model, Arc3/M2 or remote action.
+
+## Arc2 C2 assignment — 2026-12-13
+
+Current assignment is project03-rust-builder/arc02-configured-collections/
+slice02-alternate-layouts/cc-prompt.md (recipe in sibling slice-plan.md v1.0).
+Entry source d65da85; all11 child rows open. Additive complete configured paths,
+including the exact retained snapshot-root/provenance failure and declared
+separate asset safety, are authorized within Arc2. No fixture-oracle retirement
+yet. Same selected CDC/CC/ownership and exactly-one adapter; no new unsafe/deps/
+public maintenance API/remote action or routine Operator slice gate.

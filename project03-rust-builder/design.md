@@ -627,3 +627,19 @@ config/staged.toml overlay contains only candidate output defaults before all
 user layers. Unselected roots/templates remain uninspected, typed schema stays
 strict, and changing main settings does not mutate staged settings. C1's new
 bidirectional/unknown-field controls and fresh native proof govern acceptance.
+
+## Arc2 complete resolved-path recipe — 2026-12-13
+
+C1 accepted at d65da85. The existing full configurable-path contract is now
+concretized in arc02-configured-collections/slice02-alternate-layouts/slice-plan.md
+v1.0: optional named recursive discovery, logical captures, declared extra
+input roots and source-root-anchored location templates, explicit exceptional
+problem paths, an original/private held input map, resolved TeX filesystem
+tokens and PDF-parent-relative encoded export URIs. Inventory provenance remains
+original; only private access paths rebase. All source/check/snapshot/overlap/
+publication/lifecycle invariants remain. Existing default schema is compatible;
+unknown fields stay strict. No new unsafe/dependency/public maintenance API.
+Generated driver syntax adapts mechanically with explicit ordered call/path
+assertions and unchanged complete same-engine PDF/content/geometry/export/ref
+comparisons. Historical original witnesses remain immutable; their later
+fixture migration is separately reviewed before authorized retirement.

@@ -1,0 +1,43 @@
+{
+  "source_pin": "d65da858335e402b03553108e2a6286147463ea1",
+  "reference_pin": "fc63ef9fc03a65a6cf740666341f5c5db5be926f",
+  "command": [
+    "/private/tmp/problemarium-a2-cdc-dqj7kp7x/mac/source/target/release/problemarium",
+    "--format=json",
+    "build",
+    "--collection",
+    "main",
+    "--source-root",
+    "/private/tmp/problemarium-a2-cdc-dqj7kp7x/mac/workflow-d65da85-work/fc63",
+    "--output",
+    "/private/tmp/problemarium-a2-cdc-dqj7kp7x/c2-baseline-snapshot-output",
+    "--config",
+    "/private/tmp/problemarium-a2-cdc-dqj7kp7x/snapshot-root-gap.toml",
+    "--generate-only"
+  ],
+  "exit": 1,
+  "document": {
+    "artifacts": [],
+    "collection": "main",
+    "counts": {
+      "attachments": 40,
+      "problems": 213,
+      "topics": 20
+    },
+    "diagnostic": {
+      "cause": null,
+      "code": "E_SOURCE_CHANGED",
+      "message": "snapshot attachment bytes or destinations differ from the original census",
+      "path": "/private/tmp/problemarium-a2-cdc-dqj7kp7x/mac/workflow-d65da85-work/fc63/Problems",
+      "path_bytes_hex": null,
+      "stage": "generation"
+    },
+    "operation": "build",
+    "outcome": "error",
+    "output": null,
+    "rendered": null,
+    "retained_stage": "/private/tmp/problemarium-a2-cdc-dqj7kp7x/.problemarium-build-ePYmS1",
+    "schema_version": 1
+  },
+  "output_absent": true
+}

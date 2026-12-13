@@ -4,7 +4,7 @@ arc: arc02-configured-collections
 project: project03-rust-builder
 status: active
 created: 2026-12-13
-plan-version: 1.5
+plan-version: 1.6
 source-entry: 6383dfbe942868a73f33643fa026afe98a95c7bc
 reference: fc63ef9fc03a65a6cf740666341f5c5db5be926f
 source-branch: release/2.0.x
@@ -131,3 +131,17 @@ source provenance, and carry declared separated asset roots through coherent
 snapshot/census/overlap/TeX/download safety. Sequence remains candidate→full
 configured paths→fixtures/CI→authorized retirement; no criterion dropped or
 new owner gate. Version1.5 records findings from child01 before child02 design.
+
+## C2 resolved-path assignment — 2026-12-13
+
+Slice02 v1.0 now specifies additive named recursive discovery, logical capture
+keys, declared extra roots/location templates and explicit exceptional paths,
+a shared original/private held input map, full readiness/census/overlap safety,
+and resolved TeX/URI/output paths. Existing snapshot-root failure is a required
+positive regression; no weakened source comparison. Generated driver syntax
+changes mechanically, so historical byte equality is replaced only by explicit
+structured call/path assertions while complete PDF/semantic/reference/geometry/
+export/action comparisons remain. Both-default behavior and historical oracles
+stay; no fixture/purge shortcut. This is authorized full-path design detail,
+not new project scope or owner gate. Version1.6, source-informed by child01
+and complete consumer trace before issuing child02.
