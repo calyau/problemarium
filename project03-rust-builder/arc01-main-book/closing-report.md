@@ -1,6 +1,6 @@
 # Arc1 main-book builder — assembled closing report
 
-status: engineering complete; proposed-done pending Duncan composition review
+status: correction review active; Duncan composition review pending
 assembler: CDC /root/project03_cdc, selected gpt-6.1-sol High
 implementer: CC /root/project03_cdc/cc_slice01, selected gpt-6-luna High
 source: 2e5ec8302601301f284b063b1b8bdd6da52399bb on release/2.0.x

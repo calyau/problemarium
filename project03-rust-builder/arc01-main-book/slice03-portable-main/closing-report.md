@@ -34,3 +34,51 @@ S3 delivered the bounded cross-platform consumer evidence for the accepted main 
 - Exact CC UI-tested bundle paths and PDF hashes: [`artifacts/cc-results/cc-ui-tested-hashes.json`](artifacts/cc-results/cc-ui-tested-hashes.json)
 
 The separate CC source worktree remains clean at the accepted pin. No planning files were staged or committed by CC.
+
+
+## CC iteration01 — Rust-first documentation correction (proposed return)
+
+The documentation-only candidate is proposed complete at source pin
+`2e5ec8302601301f284b063b1b8bdd6da52399bb`; the exact ten changed paths are
+`README.md`, `docs/BUILDING.md`, `docs/CLI.md`, `docs/CONFIGURATION.md`,
+`docs/PERL.md`, `docs/MAINTENANCE.md`, `docs/PROJECT-HISTORY.md`, and the
+`SKILL.md`, `setup.md`, and `troubleshooting.md` pages under
+`docs/skills/generate-pdf/`. The README copyright/credits/license suffix is
+byte-identical to the parent. No runtime or teaching source, defaults, saved
+books, provenance/history content, dependency, or remote state changed.
+
+| Reopened item | CC proposed evidence | State |
+| --- | --- | --- |
+| S3-07 | Rust-first entry/help/setup, source/build/runtime prerequisites, complete configuration schema and current Perl routes are documented; actual release build, readiness, generate-only, full-main rendering and error examples were exercised. Output and artifact counts are recorded in `artifacts/execution-log.md`. | Proposed done |
+| S3-DOD docs | Local Markdown file/reference/anchor checks pass across all ten changed docs; README legal/credits suffix is byte-identical; source allowlist is exact; examples leave teaching inputs and saved books unchanged. | Awaiting CDC review |
+| A1-07 | Main Rust builder and separate maintained Perl workflows are distinguished; existing dated history and credits are retained. | Proposed done |
+
+### Bubble-up to Arc 1
+
+This iteration makes the supplied Rust main-book workflow the product entry
+path and documents the built command's check, generate-only and rendered-build
+contracts, with Perl presented as the separate maintained path. During
+independent docs review, CDC reproduced that `output.downloads` does not
+currently honor doubled-brace literal expansion even though the accepted
+configuration grammar promises it. The docs describe that limitation truthfully;
+this remains an Arc 1 accepted-contract gap, not a closed row or an Arc 2
+deferral. The authorized corrective iteration is expected to restore the
+approved grammar and align the documentation after its behavior is proven.
+
+Full main real-TeX rendering succeeded at 213 problems, 20 topics and 40
+attachments (PDF SHA-256
+`44cfa67e0c3c5bc1e89de3b4d892a33017a47d35dec105ae512d91bf93b6ce21`). The
+fresh generate-only case with a missing renderer emitted no PDF; check created
+no output; `E_OUTPUT_EXISTS`, `E_CONFIG` and `E_RENDER` cases returned their
+documented diagnostics. The actual release build and all exact commands are
+in the execution log. The docs source candidate is committed as
+`95cdb17118ac2441c904acf238a0635b3c16279f` (`docs: make Rust builder the main
+workflow`) and the source worktree is clean. It is ready for independent review;
+no iteration01 CDC closure is claimed.
+
+### Evidence references
+
+- Exact execution commands and example results: [`artifacts/execution-log.md`](artifacts/execution-log.md)
+- Candidate paths: the ten documentation files listed above
+- Full-main output: `builds/docs-check-1797122536-full/`
+- Generate-only output: `builds/docs-check-1797122536-gen/`

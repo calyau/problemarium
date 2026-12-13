@@ -1,11 +1,11 @@
 # Slice3 — Portable main consumer and reader acceptance
 
-status: reopened for authorized docs correction
-plan-version: 1.1
+status: reopened for authorized docs and approved-grammar correction
+plan-version: 1.2
 source: 2e5ec8302601301f284b063b1b8bdd6da52399bb
 reference: fc63ef9fc03a65a6cf740666341f5c5db5be926f
 source-worktree: /Users/oubiwann/lab/calyau/problemarium/.worktrees/release-2.0.x
-assignment: cc-prompt-iteration01.md
+assignment: cc-prompt-iteration02.md
 
 ## Capability and authority
 
@@ -168,4 +168,32 @@ are separated, with main-only unreleased product scope and no fake downloads.
 | Assignment | Date | Predecessor / reason | Disposition |
 | --- | --- | --- | --- |
 | cc-prompt.md | 2026-12-12 | Initial portable consumer evidence | Accepted at2e5ec83; original evidence retained |
-| cc-prompt-iteration01.md | 2026-12-12 | cc-prompt.md; explicit Duncan Rust-first docs request | Active docs correction; S3-07/DOD reopened |
+| cc-prompt-iteration01.md | 2026-12-12 | cc-prompt.md; explicit Duncan Rust-first docs request | Docs candidate95cdb17 returned; current integration review pending |
+
+## Approved-grammar correction checkpoint — 2026-12-12
+
+Docs-only source candidate95cdb17118ac2441c904acf238a0635b3c16279f is committed
+and clean. Independent CDC static review confirms82local targets across18docs
+(including references and2anchors), exact README legal/credit suffix and an
+unchanged runtime/default/toolchain/CI/teaching Git tree. Executable current
+workflow proof will be finalized at the grammar-repaired integration pin.
+
+Review exposed a concrete accepted-grammar defect: config parses escaped
+download templates but export generation uses chained substitutions. Public
+2e generate-only with {{topic}} emits {03-Higher-Order-Systems} instead of
+literal {topic}. S1 recipe249/258–269 defines the same grammar for those values;
+this is not silently deferred. Standing user Arc1 correction/local-commit
+authority covers restoring that explicit behavior; no new permission or policy
+exception is needed. A1-03 configuration and S3-07/DOD remain open until proof.
+
+Current assignment: arc01-main-book/slice03-portable-main/cc-prompt-iteration02.md,
+predecessor iteration01, source baseline95cdb17/runtime2e. CC retains parsed
+TemplatePart data and expands once through BOTH original/snapshot consumers;
+all path/source/publication/unsafe/dependency/API boundaries remain. Existing
+main TeX macros remain: S1 expressly assigns alternate-layout macro adaptation
+to Arc2, which is not authorized here. Real escaped-export generation and
+default real-TeX/export regression prove their distinct claims. Immutable2e
+consumer/80UI evidence stays pinned and unchanged; current source proof is
+separate. ArcDOD Duncan review remains pending; no remote action or Arc2/M2.
+
+| cc-prompt-iteration02.md | 2026-12-12 | cc-prompt-iteration01.md; restore explicit approved download grammar | Active runtime correction under standing Arc1 authority |

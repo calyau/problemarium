@@ -61,3 +61,72 @@ The first Mac Perl runner invocation exited 1 because its harness had pre-create
 - Prepared viewer provenance: `artifacts/cdc-2e5ec83/tools/`; helper preparation smoke was not counted as link-click evidence.
 - Exact CC viewer-tested PDFs and complete export trees remain at `/private/tmp/problemarium-p3-s3-cc-jAmLNy/ui-tested-bundles/`; their hashes are durable in `artifacts/cc-results/cc-ui-tested-hashes.json`.
 - This inventory intentionally does not list the closing report itself as a produced evidence artifact.
+
+## CC iteration01 intake and source-grounded contract readback
+
+Assignment: `cc-prompt-iteration01.md`, issued 2026-12-12; predecessor `cc-prompt.md`; source `release/2.0.x` at clean `2e5ec8302601301f284b063b1b8bdd6da52399bb`; teaching reference `fc63ef9fc03a65a6cf740666341f5c5db5be926f`. This assignment reopens S3-07/S3-DOD documentation acceptance and Arc A1-07 only. The prior native/PDF/reader evidence remains frozen. No runtime, config-default, lockfile, CI, teaching, saved-book, history/provenance or old/ edits; no remote action. Source edits/index/commit belong to CC; planning edits only this log and the existing closing report, with no planning staging/commit. Existing unrelated Project 1/2 dirty planning artifacts remain protected.
+
+### Required reading coverage
+
+- Required-full assignment `cc-prompt-iteration01.md`, `slice-plan.md` and `ledger.md` were read through their ends. Authority `planning/AGENTS.md` was read for active Arc 1 authority and the specific Rust-first docs correction checkpoint. Required project sections `project-plan.md` Outcome, Documentation and repository integration, and docs-correction checkpoint, plus the final Arc 1 docs correction checkpoint, were read completely.
+- Required-full source text at the clean pin: README (211 lines), BUILDING (189), CLI (154), MAINTENANCE (86), PROJECT-HISTORY (120), generation SKILL (190), setup (124), troubleshooting (62), `config/default.toml` (39), `src/main.rs` (526), `src/config.rs` (915), and `src/error.rs` (125). Each file was loaded in full; there were no omitted/truncated portions. `old/README.md` (41 lines) was also read fully for moved-path/history context. Targeted `rg` queries located source and link witnesses only; they did not substitute for the full reads.
+- The named runtime condition applied because the docs describe actual check/build/input/output behavior. Complete `src/check.rs`, `src/lib.rs`, and `src/collection.rs`, plus the relevant build/snapshot/output-layout and source-input sections of `src/output.rs`/`src/discovery.rs`, were loaded. The executable’s root, build, and check help were run as `cargo run --locked --offline -- --help`, `... build --help`, and `... check --help`; all exited 0. Both maintained Perl wrapper `--help` commands also exited 0 and showed identical `--check`, `--output`, `--source-root`, `--pdflatex`, and `--generate-only` forms.
+- Required Rust guidance was read at named extents: complete DC-08 and DC-14 in `guides/13-documentation.md`; complete CLI-31 in `guides/14-cli-tools/05-configuration.md`; engineering-methods Required reading/CC intake and Corrective iterations; project-management Slice iteration filenames/preservation and Issuing/executing an iteration. Rust-guidelines `SKILL.md` and CLI guide README were consulted. Complete source text was loaded in bounded ranges; no source mismatch or unresolved input remains.
+
+### Contract readback
+
+The product entry path must now describe the unreleased Rust command present in the supplied 2.0 source checkout, without inventing a remote 2.0 clone or downloadable binary. The everyday path is source build, read-only main readiness check, then a fresh real build to `PROB_OUTPUT`; each command is gated by the preceding success. Rust presently supports the `main` profile only. `ArchiveNew.pl` remains a separate, usable Perl path, as do the historical replacement/import tools. README About/history and the complete Copyright/credits/License wording stay exact; no dated history or source notice is rewritten to imply more than the software delivers.
+
+Public CLI options are derived from actual help and `main.rs`: global `--format text|json` defaults to text; `build` requires `--output`, and both subcommands default `--collection main`, `--source-root .`; both accept optional `--config` and `--pdflatex`, while only build accepts `--generate-only`. Help/version stay plain Clap output. JSON is one document on stdout; logs go to stderr. Build and check share schema 1’s flat result envelope, with check-specific `ready`/`environment` fields. Errors preserve their actual ErrorCode, stage, message, optional path or path bytes, cause, optional retained stage and counts. Exit statuses are 0 success, 1 operation/reporting failure, 2 argument failure, 130 SIGINT and 143 SIGTERM; BrokenPipe keeps the operation result, while other result-output errors return 1.
+
+Configuration fields will be documented from the complete default TOML/serde schema and validators, not from a generic settings convention. The sources are embedded defaults, optional `<source-root>/problemarium.toml`, explicit `--config` resolved from caller CWD, exactly four `PROBLEMARIUM_*` variables, and explicit `--pdflatex`, in that order. Tables merge recursively; arrays/scalars replace. False overrides by presence. Unknown config keys/env names, invalid types/regex/captures, zero passes, unsupported encodings and unsafe relative paths fail. `PROB_OUTPUT` is only a shell variable passed as `--output`. Configuration-key `main` is distinct from inventory/reference namespace `Problems`; the default file configures only main, so substantially alternate layouts/staged parity remain future work.
+
+Input paths in a profile resolve from source root; explicit config, source-root, and CLI output paths resolve from caller CWD; configured generated paths resolve beneath the output workspace. Template lookup selects the first existing complete directory; fallback is for absence only. Rust makes and validates a private input/template snapshot and does not create a `Problems` symlink into the original checkout. Check validates selected inputs/template text and census, queries the selected TeX version plus seven packages through adjacent tools, and makes no snapshot/log/workspace. Rendered builds publish only a new output path; checkout-local output is physically below `source/builds/` and disjoint from selected input trees. Snapshot/source-change failures retain diagnostic evidence. These Rust facts must not be conflated with the Perl wrapper’s source-symlink workspace.
+
+The docs change is limited to named source documentation: Rust-first README, BUILDING/CLI, new complete CONFIGURATION, a separate maintained PERL reference, MAINTENANCE/HISTORY wording, and generation SKILL/setup/troubleshooting. Setup separates build-time Rust/Cargo, compiled runtime TeX, and development comparison tools; no automatic installation or fake release is implied. Troubleshooting maps every actual ErrorCode and distinguishes check’s no-output failures from build-stage retention/publication. Example and link claims will be checked against the built executable; full S2 build/test/reader matrices are not repeated for unchanged code. Exact README credit/license bytes, all local inline/reference links and anchors (including old README), config schema/example, build/check/generate-only/error cases, real PDF and source census are the acceptance evidence.
+
+### Documentation-source discrepancy surfaced during iteration01
+
+CDC's independent source review supplied a concrete `output.downloads` brace
+witness: `config.rs::parse_template` accepts doubled-brace syntax, but the
+attachment destination substitution in `discovery.rs` does not preserve the
+intended literal-brace result. A real generate-only witness is retained at
+`/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-p3-cdc-docs-vhs5l4fr/brace-proof*`.
+This conflicts with the broader accepted template-escaping language in the S1
+slice plan/design. The docs state current source behavior accurately and warn
+against relying on literal-brace escaping in `output.downloads`. This is not
+called a resolved runtime fix or an approved Arc2 deferral: no runtime edit is
+authorized by iteration01, and the compatibility gap is surfaced to CDC/owner
+for disposition. The accepted default main layout does not use escaped braces;
+its prior build/reader evidence is unaffected.
+
+
+## CC iteration01 documentation checks and proposed return
+
+Source candidate: `release/2.0.x` at `2e5ec8302601301f284b063b1b8bdd6da52399bb`; edits limited to the exact ten documentation paths in the corrective prompt. The compiled binary was built with `cargo build --locked --release` (exit 0; release artifacts current). `target/release/problemarium --format json check --source-root "$PWD"` exited 0: operation `check`, `ready:true`, no output or artifacts, collection `main`, 213 problems, 20 topics and 40 attachments. A fresh explicit TOML overlay (`[render] passes=3`, `[logging] level="warn"`) passed the same readiness check.
+
+A fresh generate-only invocation with `--pdflatex /does/not/exist/pdflatex` exited 0 and reported `rendered:false`; its driver, inventory and build record exist and its PDF does not. Output: `builds/docs-check-1797122536-gen`. A fresh real-TeX full-main build exited 0 with `rendered:true`, counts 213/20/40, a 13,153,912-byte PDF, inventory and build record. Output: `builds/docs-check-1797122536-full`; PDF SHA-256 `44cfa67e0c3c5bc1e89de3b4d892a33017a47d35dec105ae512d91bf93b6ce21`. The fresh build record contains effective selected collection/template settings and 47 artifact entries. Reusing the rendered output exited 1 with `E_OUTPUT_EXISTS`; invalid TOML key exited 1 with `E_CONFIG`; readiness check with missing `pdflatex` exited 1 with `E_RENDER`. Temporary configs were removed after checks.
+
+`README.md` copyright/credits/license suffix from `## Copyright and credits` to EOF is byte-identical to the source parent. The exact 10-file source allowlist passed; `git diff --check` passed. A local Markdown validation checked inline links, reference definitions, file targets and heading anchors across all changed documents, including README references to `old/README.md`; it passed after excluding the valid `[//]: ---Named-Links---` Markdown comment from URL parsing. `git diff --name-only -- Problems ProblemsNew books` was empty and Git status showed only the ten allowlisted documentation paths; the two output directories are ignored under `builds/`. No saved book or teaching source changed.
+
+CDC's independently reported `output.downloads` doubled-brace source discrepancy remains explicit: this iteration changes docs only, documents the current limitation, and does not claim runtime acceptance or defer it to Arc 2. The approved next corrective iteration is expected to repair the already-accepted template expansion contract; do not conflate that source correction with this docs candidate.
+
+
+The docs-only source commit was created after the exact staged allowlist and staged diff check: `95cdb17118ac2441c904acf238a0635b3c16279f` (`docs: make Rust builder the main workflow`). Post-commit `git status --short --branch` showed only `## release/2.0.x`; `git show --stat` lists exactly the ten authorized docs. No planning files were staged or committed by CC.
+
+## CDC iteration01 static review and iteration02 author readiness
+
+Docs source95cdb17 is clean and scoped to10authorized docs. Independent
+Markdown query covered18files/82local targets/2anchors with0failures; exact
+credits/license bytes and all runtime/default/toolchain/CI/teaching tree entries
+match2e. Official linked Rust/MacTeX/TeXLive/Homebrew pages were fetched read-only
+(HTTP200; Rust install page also follows its documented tools/install target);
+no installation or latest-version claim. Runtime/input tree2e remains frozen.
+
+The real escaped-download generation witness and source show a discarded parsed
+representation at config validation and chained string expansion in discovery.
+Exact approved grammar and original/snapshot consumers were read; standing
+Arc1 correction authority covers the explicit repair. Numbered iteration02
+retains that grammar/path-boundary distinction and is ready; no feature/unsafe/
+publicAPI/dependency expansion. Final executable docs/integration review waits
+for the committed repaired candidate, retaining existing immutable delivery.
