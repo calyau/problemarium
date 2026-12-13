@@ -169,6 +169,7 @@ are separated, with main-only unreleased product scope and no fake downloads.
 | --- | --- | --- | --- |
 | cc-prompt.md | 2026-12-12 | Initial portable consumer evidence | Accepted at2e5ec83; original evidence retained |
 | cc-prompt-iteration01.md | 2026-12-12 | cc-prompt.md; explicit Duncan Rust-first docs request | Docs candidate95cdb17 returned; current integration review pending |
+| cc-prompt-iteration02.md | 2026-12-12 | cc-prompt-iteration01.md; restore explicit approved download grammar | Active runtime correction under standing Arc1 authority |
 
 ## Approved-grammar correction checkpoint — 2026-12-12
 
@@ -196,4 +197,3 @@ default real-TeX/export regression prove their distinct claims. Immutable2e
 consumer/80UI evidence stays pinned and unchanged; current source proof is
 separate. ArcDOD Duncan review remains pending; no remote action or Arc2/M2.
 
-| cc-prompt-iteration02.md | 2026-12-12 | cc-prompt-iteration01.md; restore explicit approved download grammar | Active runtime correction under standing Arc1 authority |
