@@ -449,8 +449,11 @@ fn build_after_discovery(
         original_inventory.header_path.clone(),
         original_inventory.placeholder_path.clone(),
     ];
-    let attachments =
-        attachment_records(&original_inventory, stage_path, &config.output().downloads)?;
+    let attachments = attachment_records(
+        &original_inventory,
+        stage_path,
+        config.download_template_parts(),
+    )?;
     validate_output_layout(config, &attachments)?;
     let before = census(&original_inventory.collection_root, &template_files)?;
     let collection_relative = Path::new(&config.output().snapshot_root);
@@ -512,8 +515,11 @@ fn build_after_discovery(
     let snapshot_config = config.for_snapshot(stage_path.to_path_buf(), book.clone());
     let inventory = validate(discover_at(&snapshot_config, stage)?)?.into_inner();
     let snapshot_digest = digest_census(&before);
-    let snapshot_attachments =
-        attachment_records(&inventory, stage_path, &config.output().downloads)?;
+    let snapshot_attachments = attachment_records(
+        &inventory,
+        stage_path,
+        snapshot_config.download_template_parts(),
+    )?;
     if attachments != snapshot_attachments {
         return Err(ProblemariumError::new(
             ErrorCode::SourceChanged,

@@ -87,13 +87,13 @@ directory_pattern = "^(?P<topic>(?P<topic_order>[0-9]{2})-(?P<topic_name>[^/]+))
 A configured directory pattern must define all six names `topic`,
 `topic_order`, `topic_name`, `problem`, `problem_order`, and `stem`. Primary and
 solution filename templates can use those names. `output.downloads` can use
-those six plus `filename`. Primary and solution filename templates support doubled braces (`{{` and `}}`) for literal
-braces. `output.downloads` uses a separate substitution path: use its documented
-captures for destinations and do not rely on doubled braces to emit literal
-braces there. A single unmatched brace or unknown capture is rejected when
-templates are validated. The `directory_pattern` regex operates on relative
-topic/problem paths; TOML literal strings are useful when regexes contain
-backslashes.
+those six plus `filename`. Primary and solution filename templates and
+`output.downloads` use the same one-pass template grammar. Doubled braces
+(`{{` and `}}`) emit literal braces; captured values are inserted as values
+and are not parsed for more captures. A single unmatched brace or unknown
+capture is rejected when templates are validated. The `directory_pattern`
+regex operates on the relative `topic/problem` path; TOML literal strings are
+useful when regexes contain backslashes.
 
 The default exclusion patterns are:
 
@@ -120,13 +120,18 @@ not mixed across candidate directories. Symlink ancestors in template paths are
 rejected.
 
 All `output.*` paths resolve from the output workspace. `output.downloads`
-interpolates its template for each attachment. The layout check rejects
+expands its template once for each attachment. The layout check rejects
 conflicts with the private snapshot, other generated files, and directory
 boundaries. A generated file may be below `output.book_dir` (the default driver,
 PDF, geometry, and downloads are); it cannot equal or be an ancestor of that
 directory. The command itself requires a new output workspace. Local
 source-checkout output must be a new physical child below `source/builds/` and
 disjoint from selected inputs.
+
+The current main TeX header uses the checked-in book paths. The shared template
+grammar does not adapt that header for alternate download layouts, so a custom
+destination pattern does not by itself promise working relative links in a
+rendered PDF. Alternate-layout TeX macro adaptation remains future work.
 
 ## Small explicit overlay
 

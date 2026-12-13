@@ -44,13 +44,13 @@ command, build it there:
 cargo build --locked --release
 ```
 
-Set `PROBLEMARIUM_BIN` to a supplied compiled command's absolute path when one
+Set `PROB_BIN` to a supplied compiled command's absolute path when one
 is available. Otherwise the following examples use the release executable
 built from the supplied checkout. Run the read-only check before a requested
 rendered build:
 
 ```sh
-problemarium="${PROBLEMARIUM_BIN:-$PWD/target/release/problemarium}"
+problemarium="${PROB_BIN:-$PWD/target/release/problemarium}"
 "$problemarium" check --source-root "$PWD"
 ```
 

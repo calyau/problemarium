@@ -373,7 +373,7 @@ fn capture_values<'a>(
     values
 }
 
-fn interpolate(
+fn expand_template(
     parts: &[TemplatePart],
     values: &BTreeMap<String, String>,
 ) -> Result<String, ProblemariumError> {
@@ -391,6 +391,14 @@ fn interpolate(
             })?),
         }
     }
+    Ok(result)
+}
+
+fn interpolate(
+    parts: &[TemplatePart],
+    values: &BTreeMap<String, String>,
+) -> Result<String, ProblemariumError> {
+    let result = expand_template(parts, values)?;
     if result.is_empty()
         || Path::new(&result).is_absolute()
         || result.contains('/')
@@ -859,7 +867,7 @@ fn encoding_error(path: &Path) -> ProblemariumError {
 pub(crate) fn attachment_records(
     inventory: &Inventory,
     output: &Path,
-    downloads_template: &str,
+    downloads_template: &[TemplatePart],
 ) -> Result<Vec<Attachment>, ProblemariumError> {
     let mut records = Vec::new();
     for problem in inventory.problems() {
@@ -907,14 +915,15 @@ pub(crate) fn attachment_records(
                 })?
                 .to_string_lossy()
                 .replace('\\', "/");
-            let destination = downloads_template
-                .replace("{topic}", &problem.topic)
-                .replace("{problem}", &problem.problem)
-                .replace("{stem}", &problem.stem)
-                .replace("{filename}", &filename)
-                .replace("{topic_name}", &problem.topic_name)
-                .replace("{topic_order}", &problem.topic_order)
-                .replace("{problem_order}", &problem.problem_order);
+            let mut values = BTreeMap::new();
+            values.insert("topic".to_owned(), problem.topic.clone());
+            values.insert("problem".to_owned(), problem.problem.clone());
+            values.insert("stem".to_owned(), problem.stem.clone());
+            values.insert("filename".to_owned(), filename.clone());
+            values.insert("topic_name".to_owned(), problem.topic_name.clone());
+            values.insert("topic_order".to_owned(), problem.topic_order.clone());
+            values.insert("problem_order".to_owned(), problem.problem_order.clone());
+            let destination = expand_template(downloads_template, &values)?;
             let path = output.join(&destination);
             if !path.starts_with(output) {
                 return Err(ProblemariumError::new(
@@ -966,4 +975,45 @@ pub(crate) fn attachment_records(
         }
     }
     Ok(records)
+}
+
+#[cfg(test)]
+mod tests {
+    use super::{TemplatePart, expand_template, interpolate};
+    use std::collections::BTreeMap;
+
+    #[test]
+    fn template_expansion_does_not_reparse_capture_values() {
+        let parts = [
+            TemplatePart::Capture("topic".to_owned()),
+            TemplatePart::Literal("/".to_owned()),
+            TemplatePart::Capture("filename".to_owned()),
+        ];
+        let values = BTreeMap::from([
+            ("topic".to_owned(), "{filename}".to_owned()),
+            ("filename".to_owned(), "actual.m".to_owned()),
+        ]);
+
+        assert_eq!(
+            expand_template(&parts, &values).expect("all captures are supplied"),
+            "{filename}/actual.m"
+        );
+    }
+
+    #[test]
+    fn template_expansion_reports_unavailable_capture() {
+        let parts = [TemplatePart::Capture("filename".to_owned())];
+        let error = expand_template(&parts, &BTreeMap::new())
+            .expect_err("the filename capture is unavailable");
+
+        assert_eq!(error.code, crate::error::ErrorCode::Config);
+        assert_eq!(error.message, "template capture 'filename' is unavailable");
+    }
+
+    #[test]
+    fn filename_interpolation_still_rejects_paths() {
+        let parts = [TemplatePart::Literal("../outside.m".to_owned())];
+
+        assert!(interpolate(&parts, &BTreeMap::new()).is_err());
+    }
 }

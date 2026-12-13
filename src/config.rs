@@ -70,6 +70,8 @@ pub struct Config {
     primary_template_parts: Vec<TemplatePart>,
     #[serde(skip)]
     solution_template_parts: Vec<TemplatePart>,
+    #[serde(skip)]
+    download_template_parts: Vec<TemplatePart>,
 }
 
 #[derive(Debug, Clone, Deserialize)]
@@ -182,6 +184,9 @@ impl Config {
     }
     pub(crate) fn solution_template_parts(&self) -> &[TemplatePart] {
         &self.solution_template_parts
+    }
+    pub(crate) fn download_template_parts(&self) -> &[TemplatePart] {
+        &self.download_template_parts
     }
 
     pub(crate) fn for_snapshot(&self, source_root: PathBuf, template_root: PathBuf) -> Self {
@@ -468,7 +473,7 @@ fn validate_config(config: &mut Config) -> Result<(), ProblemariumError> {
             ));
         }
     }
-    let download_parts = parse_template(&config.output.downloads)?;
+    config.download_template_parts = parse_template(&config.output.downloads)?;
     let allowed_download = [
         "topic",
         "topic_order",
@@ -478,10 +483,14 @@ fn validate_config(config: &mut Config) -> Result<(), ProblemariumError> {
         "stem",
         "filename",
     ];
-    if let Some(name) = download_parts.iter().find_map(|part| match part {
-        TemplatePart::Capture(name) if !allowed_download.contains(&name.as_str()) => Some(name),
-        _ => None,
-    }) {
+    if let Some(name) = config
+        .download_template_parts
+        .iter()
+        .find_map(|part| match part {
+            TemplatePart::Capture(name) if !allowed_download.contains(&name.as_str()) => Some(name),
+            _ => None,
+        })
+    {
         return Err(ProblemariumError::new(
             ErrorCode::Config,
             Stage::Configuration,

@@ -3,7 +3,9 @@
 
 mod common;
 
-use common::{PIN, cli, current_header, earlier_template_layout, fixture, write_executable};
+use common::{
+    PIN, cli, current_header, earlier_template_layout, fixture, write_config, write_executable,
+};
 use problemarium::{
     BuildRequest, Cancellation, ConfigOverrides, ConfigRequest, build, discover, load_config,
     validate,
@@ -506,6 +508,135 @@ fn attachment_inventory_keeps_legacy_role_order_when_names_sort_differently() {
     assert_eq!(attachments[0]["role"], "problem");
     assert_eq!(attachments[1]["filename"], "Eqblockedspringssol.m");
     assert_eq!(attachments[1]["role"], "solution");
+}
+
+#[test]
+fn escaped_download_template_is_expanded_once_for_original_and_snapshot_inventories() {
+    const EXPECTED_SOURCE: &str = "Problems/10-Differential-Equations/001-diff-eq-1/diffplot1sol.m";
+    const SCRIPT_SHA256: &str = "ae7487c83371ec26adf6616cb334c0cd1721d4fcb56885664ec43974ae010ada";
+    let (_fixture_guard, root) = fixture();
+    let before = source_census(&root);
+    let work = tempfile::tempdir().unwrap();
+    let config = work.path().join("escaped-downloads.toml");
+    write_config(
+        &config,
+        "[output]\ndownloads = \"archive/Auxfiles/{{topic}}/{topic}/{problem}/prefix-{{filename}}-{filename}\"\n",
+    );
+    let output = work.path().join("generated");
+    let result = cli()
+        .args(["--format=json", "build", "--source-root"])
+        .arg(&root)
+        .arg("--output")
+        .arg(&output)
+        .arg("--config")
+        .arg(&config)
+        .arg("--generate-only")
+        .output()
+        .unwrap();
+    assert!(
+        result.status.success(),
+        "{}",
+        String::from_utf8_lossy(&result.stdout)
+    );
+    let envelope: Value = serde_json::from_slice(&result.stdout).unwrap();
+    assert_eq!(envelope["operation"], "build");
+    assert_eq!(envelope["outcome"], "success");
+    assert_eq!(envelope["rendered"], false);
+    assert_eq!(
+        envelope["counts"],
+        serde_json::json!({"topics": 2, "problems": 2, "attachments": 1})
+    );
+    assert!(
+        envelope["artifacts"]
+            .as_array()
+            .unwrap()
+            .iter()
+            .all(|artifact| { artifact["role"] != "pdf" })
+    );
+    assert!(!output.join("archive/Archive.pdf").exists());
+
+    let inventory: Value =
+        serde_json::from_slice(&fs::read(output.join("inventory.json")).unwrap()).unwrap();
+    let attachments = inventory["attachments"].as_array().unwrap();
+    assert_eq!(attachments.len(), 1);
+    let attachment = &attachments[0];
+    let expected_destination = "archive/Auxfiles/{topic}/10-Differential-Equations/001-diff-eq-1/prefix-{filename}-diffplot1sol.m";
+    assert_eq!(attachment["destination"], expected_destination);
+    assert_eq!(attachment["source"], EXPECTED_SOURCE);
+    assert_eq!(attachment["filename"], "diffplot1sol.m");
+    assert_eq!(attachment["role"], "solution");
+    assert_eq!(attachment["sha256"], SCRIPT_SHA256);
+    assert_eq!(
+        fs::read(output.join(expected_destination)).unwrap(),
+        pinned_bytes(EXPECTED_SOURCE)
+    );
+    assert_eq!(source_census(&root), before);
+}
+
+#[test]
+fn download_template_rejections_do_not_publish_or_write_outside_stage() {
+    let (_fixture_guard, root) = fixture();
+    let before = source_census(&root);
+    let work = tempfile::tempdir().unwrap();
+    let absolute_target = work
+        .path()
+        .join("absolute-10-Differential-Equations-diffplot1sol.m");
+    let traversal_target = work.path().join("outside-diffplot1sol.m");
+    let cases: [(&str, String, &str); 5] = [
+        (
+            "unknown",
+            "archive/{not_a_capture}/{filename}".to_owned(),
+            "E_CONFIG",
+        ),
+        (
+            "unmatched",
+            "archive/{topic/{filename".to_owned(),
+            "E_CONFIG",
+        ),
+        ("collision", "inventory.json".to_owned(), "E_CONFIG"),
+        (
+            "absolute",
+            format!("{}/absolute-{{topic}}-{{filename}}", work.path().display()),
+            "E_CONFIG",
+        ),
+        (
+            "traversal",
+            "archive/Auxfiles/{topic}/{problem}/{filename}/../../../../../../outside-{filename}"
+                .to_owned(),
+            "E_IO",
+        ),
+    ];
+
+    for (name, downloads, expected_code) in cases {
+        let config = work.path().join(format!("{name}.toml"));
+        write_config(&config, &format!("[output]\ndownloads = {downloads:?}\n"));
+        let output = work.path().join(format!("output-{name}"));
+        let result = cli()
+            .args(["--format=json", "build", "--source-root"])
+            .arg(&root)
+            .arg("--output")
+            .arg(&output)
+            .arg("--config")
+            .arg(&config)
+            .arg("--generate-only")
+            .output()
+            .unwrap();
+        assert_eq!(result.status.code(), Some(1), "case {name}");
+        let envelope: Value = serde_json::from_slice(&result.stdout).unwrap();
+        assert_eq!(envelope["outcome"], "error", "case {name}");
+        assert_eq!(envelope["diagnostic"]["code"], expected_code, "case {name}");
+        assert_eq!(envelope["output"], Value::Null, "case {name}");
+        assert_eq!(envelope["artifacts"], serde_json::json!([]), "case {name}");
+        assert!(!output.exists(), "case {name} published output");
+        assert!(
+            !output.join("archive/Archive.pdf").exists(),
+            "case {name} PDF"
+        );
+    }
+
+    assert!(!absolute_target.exists());
+    assert!(!traversal_target.exists());
+    assert_eq!(source_census(&root), before);
 }
 
 #[cfg(unix)]
