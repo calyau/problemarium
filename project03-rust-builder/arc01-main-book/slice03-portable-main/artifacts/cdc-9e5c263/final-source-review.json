@@ -1,0 +1,12 @@
+{
+  "source_head": "764e3bfdbc92365d9b5ad54727dec7f424436125",
+  "runtime_pin": "9e5c26346af9ec19948403b9d37f0b3ef0e8ad8c",
+  "docs_base": "95cdb17118ac2441c904acf238a0635b3c16279f",
+  "source_clean": true,
+  "README_only_descendant": true,
+  "credits_and_license_exact": true,
+  "protected_teaching_bytes_modes_mtimes_unchanged_entries": 1625,
+  "local_link_targets": 82,
+  "local_anchor_targets": 2,
+  "local_link_failures": []
+}

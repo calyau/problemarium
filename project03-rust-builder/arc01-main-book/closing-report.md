@@ -1,118 +1,109 @@
-# Arc1 main-book builder — assembled closing report
+# Arc1 main-book builder — corrected closing report
 
-status: correction review active; Duncan composition review pending
+status: engineering complete; proposed-done pending Duncan composition review
 assembler: CDC /root/project03_cdc, selected gpt-6.1-sol High
 implementer: CC /root/project03_cdc/cc_slice01, selected gpt-6-luna High
-source: 2e5ec8302601301f284b063b1b8bdd6da52399bb on release/2.0.x
-current teaching/reference: fc63ef9fc03a65a6cf740666341f5c5db5be926f
-S1 historical reference/accepted source:408492d /f064d56
+final source: 764e3bfdbc92365d9b5ad54727dec7f424436125 on release/2.0.x
+runtime implementation/proof: 9e5c26346af9ec19948403b9d37f0b3ef0e8ad8c
+Rust-first docs base: 95cdb17118ac2441c904acf238a0635b3c16279f
+teaching/reference: fc63ef9fc03a65a6cf740666341f5c5db5be926f
+original final consumer/native/UI proof: 2e5ec8302601301f284b063b1b8bdd6da52399bb
+S1 historical reference/accepted source: 408492d / f064d56
 
-## Delivered capability and slice walk
+## Delivered result and row walk
 
-The actual Rust command builds the complete main collection into a checked
-PDF, inventory/private inputs/geometry and40canonical downloads; exposes a
-reusable read-only inventory/validation and readiness API; preserves source,
-prior outputs and failure evidence; reports isolated JSON/text; and works on
-actual Mac/native strict Linux. Actual relocated download interactions pass.
+The Rust command builds the complete main book to a checked PDF with inventory,
+geometry and40canonical downloads. It exposes read-only discovery/validation
+and readiness, isolated machine results, coherent private snapshots and safe
+no-replace publication. Source/old-output preservation and real cancellation
+are independently evidenced on Mac/native Linux. Product docs now lead with
+the actual unreleased main-only Rust workflow and separate the maintained
+Perl main/candidate-additions and maintenance tools.
 
-| Slice | Delivered result | Accepted evidence |
+| Slice | Accepted result | Independent record |
 | --- | --- | --- |
-| S1 first PDF |13rows, exact two-specimen real PDF and lifecycle/config/library/safety foundation; Duncan explicitly accepted. | [S1 verification](slice01-first-pdf/cdc-verification.md) and retrospective. |
-| S2 complete main |10rows at2e5:213ordered records/40exports/683pages, full semantic/raster parity, reconciledfc63 check/local-builds workflow. | [S2 verification](slice02-complete-main/cdc-verification.md) and retrospective. |
-| S3 portable main |8rows: real native consumer workflows and full-engine INT/TERM, relocated exact-byte books,40actualreader downloads each. | [S3 verification](slice03-portable-main/cdc-verification.md) and retrospective; final CC return reviewed before slice closure. |
+| S1 |13rows; two exact real specimens plus lifecycle/config/source/publication foundation; Duncan explicitly accepted. | [S1 verification](slice01-first-pdf/cdc-verification.md) |
+| S2 |10rows;213ordered problems/20topics/40exports/683pages; reconciled current-main readiness/local builds. | [S2 verification](slice02-complete-main/cdc-verification.md) |
+| S3 |8rows; actual native consumer workflows, real full-engine INT/TERM and80actual reader downloads at2e; authorized docs/grammar corrections independently accepted at9e/764e. | [S3 verification](slice03-portable-main/cdc-verification.md) |
 
-Three slices match the three-slice roadmap; none dropped/deferred. No new
-product change was needed in S3. Current source remains clean2e5; main and
-release1.1 remainfc63. Unrelated Project1/2 dirty/untracked planning work is
-preserved/excluded. No push, tag, PR, publication or Rust→protected merge.
+A1-01..08 are done. A1-03 includes the repaired approved literal/{capture}/
+doubled-brace grammar, with inserted values appended once through both original
+and snapshot manifests. A1-07 includes actual CLI/config/examples/navigation/
+credits readback of the Rust-first docs. A1-DOD is open solely for Duncan review.
+[Arc ledger](ledger.md) and [project ledger](../ledger.md) retain all IDs/owners.
+Eight main-only project technical rows are done; shared configured/staged/all-
+arcs obligations, packaging, P3-A1 and final project judgments remain open as
+recorded. No silent drop, new feature arc or approved deferral.
 
-## Separate actual integrated composition demonstration
+## Integrated proof and correction review
 
-CDC separately ran final integrated check, generate-only and full render on
-Mac and a fresh native nonroot Linux checkout/target/data root, exact2e5/fc63,
-PATH=/nonexistent with absoluteTeX, no data .git/Cargo metadata. Both actual
-workflows passed213/20/40, complete semantic inventory/text/geometry/export
-comparisons to each native S3 reference, and source census preservation.
-[Mac result](artifacts/composition-2e5ec83/mac/result.json),
-[Linux result](artifacts/composition-2e5ec83/linux/result.json) and native
-setup/commands/log are retained. This is an actual separate end-to-end run,
-not inference from closed children. It demonstrates the pieces compose.
-CDC is the assembler, so it does not independently sign off its own assembled
-arc; the attributed Operator composition gate below remains pending.
+The original [separate actual integrated composition](artifacts/composition-2e5ec83/)
+ran check/generate-only/full render on Mac and fresh nonroot native Linux at2e.
+The current [correction review](slice03-portable-main/cdc-verification.md#docs-and-approved-grammar-corrections)
+adds exact9e independent fmt/check-all/strictClippy/rustdoc-Dwarnings/release,
+Mac63/nativeLinux65 tests with0failed/ignored, and fresh408/fc63 real-TeX
+comparisons, ordered source/export and safety/race/cancellation cases.
 
-## Arc criterion walk
+CDC executed the literal README shell block at9e, producing683pages; applied
+the actual config overlay; covered all29default fields; checked compiled
+PROB_BIN/PATH isolation, missing-TeX generate-only and documented errors/help.
+All1952tracked clone files remained unchanged. Current default inventory/
+driver/fulltext/geometry/all40export bytes match the frozen native2e proof;
+all42actual page/URI actions and40target hashes match. The original full40-
+export escaped-brace reproducer now emits literal {topic} paths correctly.
+Final764e changes only one README description; no executable input changed.
+Final82local targets/2anchors across18docs resolve; exact legal/credits and
+1625protected teaching entries preserve bytes/modes/mtimes.
 
-A1-01 first increment, A1-02 fullmain, A1-03 configuration/default layout/read-only
-reuse, A1-04 all main figures/downloads, A1-05 failure/no-replace/source safety,
-A1-06 native whole-main portability, A1-07 result/docs/craft, and A1-08 credits/
-reference decisions are engineering verified by the linked slice/native/actual
-composition evidence. A1-DOD remains open solely for Duncan review.
+The correction changes private parsed state and its expansion only; public API,
+CLI/result schema, dependencies/defaults/toolchain, approved single unsafe
+adapter, source guards, process lifecycle and publication implementation remain.
+Unchanged default data/driver/export results plus fresh native full regression
+justify retaining original composition/visual/reader/interruption proof at its
+original pin. It is not relabelled as a new9e80-click or full-engine INT/TERM run.
+Initial test-unwrap lint, CC Linux hash-path wrapper and CDC URI-denominator
+query corrections are recorded as harness issues, not product failures.
 
-S2 independent Mac58/Linux60, zeroignored, all fmt/check/strict Clippy/rustdoc/
-release and original parent-retarget probes pass. That unchanged-source proof
-is retained rather than rerun without cause. Main semantic/render data:
-20topics/213problems,63absent/134nonempty/16placeholder solutions,438input figure
-mappings/445rendered records/52scaled,40exports,683pages per native output.
-All683 same-engine Mac page PNGs equal fresh Perl; selected tall/wide/sideways/
-scan/long-caption cases visually fit. Per-engine complete data/text/geometry/
-action maps match; final UI-tested native books each pass40actualdownloads.
+## Scope, changes and limits
 
-Runtime lookup isolation does not claim Rust/Cargo/Git/Perl are physically
-uninstalled. Reader proof is official PDF.js6.5.438/explicitdocBaseUrl/loopback,
-Playwright1.62.1/Chrome159 on Mac reading both native-generated artifacts,
-not nativeLinuxGUI/Preview/file:// or universal readers. Historical HTTP links
-were preserved, not visited. No mathematics/program-execution certification.
+Duncan approved precisely one private audited pre_exec/fchdir boundary with
+descriptor-relative IO. Atomic NOREPLACE concerns the destination; separate
+stage identity observations do not serialize arbitrary same-UID namespace
+mutation. Unsupported undefined CP1252 text conversions reject with byte
+witnesses; raw-copy downloads stay unchanged. These limits retain their proof.
 
-## Plan changes and project bubble-up
+After accepted frozen408 S1, authorized local merge699c8cd incorporatedfc63
+docs/workflow intent. Rust added safe local builds/read-only check without
+Perl/bootstrap runtime requirements. Ordered attachment-role comparison fixed
+the global-sort discrepancy. Later docs review exposed the discarded parsed
+download grammar; standing Arc1 correction authority covered its repair. Main
+TeX macros still use the current layout; S1 expressly leaves alternate-layout
+macro adaptation to Arc2. This is not an alternative-rendering acceptance claim.
 
-Initial no-unsafe/held-directory assumptions did not have a working child-cwd
-primitive on both selected platforms. Duncan approved precisely one audited
-private pre_exec/fchdir registration plus descriptor-relative IO; every other
-module remains forbidden, no dependency/helper/public spawn API was added.
-Source/authentication observations around atomic NOREPLACE are kept distinct
-from its atomic destination guarantee. Actual retarget failures and repairs
-remain in S1 evidence. Unsupported undefined CP1252 text rejection is explicit;
-raw-copy data stays unchanged. Frozen valid corpus equivalence is positive.
+Native UI delivery evidence uses official PDF.js6.5.438 with explicitdocBaseUrl,
+loopback and Mac Chrome159 reading both native-generated PDFs:40actual exact
+downloads each. No native LinuxGUI, Preview/file://, universal-reader, executed
+teaching-program or mathematical certification is claimed. Installed build
+tools need not be looked up at compiled runtime; they were not uninstalled.
+Source/main/release1.1 are clean at their named pins; unrelated Project1/2
+planning dirt is preserved and excluded. No push/tag/PR/publication or protected
+merge. Arc2/M2 and packaging remain outside authority.
 
-After accepted S1, user-authorized main→Rust merge699c8cd incorporatedfc63 docs
-and behavioral intent. Rust gained safe local builds and read-only check, with
-no Perl interpreter bootstrap/runtime requirement. S1 tests stay immutable408;
-fullmain usesfc63. Strict ordering caught/fixed the globally sorted export map.
-Arc plan history records those changes; S2/S3 findings require no new arc/slice.
+## Reviewable delivery and existing Operator gate
 
-Arc1 delivered its main-book portion of M1. Project evidence is reconciled in
-the project ledger: single-owner main engineering criteria have exact proof;
-mixed/default-staged/configured-layout/packaging/all-arcs criteria retain their
-future owners. Arc2 (staged and alternate layouts), Arc3 packaging, final
-project acceptance and M2 source-writing APIs are not supplied by this arc.
-There is no silent drop or unauthorized next-arc advancement.
+The exact [consumer](slice03-portable-main/artifacts/cdc-2e5ec83/consumer/README.md)
+and source/hash manifests remain unchanged. Shared review folder:
+/Users/oubiwann/Documents/ChatGPT/David Trumper/Problemarium Rust Arc 1 Review 2e5ec83.
+Both683-page PDFs retain their40adjacent downloads; Root verified88copied files.
+New verification targets/workspaces/PDFs are temporary; compact current proof
+is retained under S3 artifacts/cdc-9e5c263.
+See [Arc retrospective](cdc-retrospective.md) for process follow-through.
 
-## Final artifacts and pending Operator gate
-
-Authoritative [consumer README](slice03-portable-main/artifacts/cdc-2e5ec83/consumer/README.md)
-and source/hash manifest accompany Mac/Linux PDFs and40downloads each. Durable
-shared review: /Users/oubiwann/Documents/ChatGPT/David Trumper/Problemarium Rust
-Arc 1 Review 2e5ec83. Root independently verified all88original copied files and
-bothPDF/40export manifests. Final delivery uses exactly the independently
-UI-tested S3 PDF bytes, not later timestamp-varied composition demonstration
-PDFs. [Arc retrospective](cdc-retrospective.md) supplies process synthesis.
-
-A1-DOD explicitly requires “and Duncan review.” The two-contributor engineering
-methodology Closure contract says “CDC assembles arc/project closure; a fresh
-independent context or the Operator checks arc composition.” The canonical
-planning per-scale record table likewise assigns this gate to the Operator or
-fresh context, with attribution in this report. No additional reviewer context
-was commissioned; Duncan owns the recorded A1-DOD review gate. This completed result is ready for his
-composition review. Until that actual review is recorded, Arc1 is engineering
-complete/proposed-done, not formally accepted/closed. Stop at the authorized
-Arc1 endpoint; no new implementation approval/model choice is being requested.
+A1-DOD explicitly requires “and Duncan review.” Engineering-methods Closure
+says “CDC assembles arc/project closure; a fresh independent context or the
+Operator checks arc composition.” The canonical planning per-scale table
+assigns this gate to the Operator or fresh context with attribution here.
+No additional reviewer context was commissioned; Duncan owns the recorded
+A1-DOD review gate. This corrected result is ready for his composition review.
 
 Operator composition review: PENDING (Duncan).
-
-## Subsequent docs correction — 2026-12-12
-
-The above native/runtime/reader proof remains accepted at2e5. Duncan subsequently
-requested Rust-first product documentation. S3-07/DOD documentation and A1-07
-are reopened under cc-prompt-iteration01.md; see current slice plan/ledger.
-No product runtime or durable PDF bytes change is assigned. ArcDOD remains
-pending Duncan review after the corrected docs have independent verification.

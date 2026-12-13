@@ -1,0 +1,22 @@
+{
+  "source_pin": "9e5c26346af9ec19948403b9d37f0b3ef0e8ad8c",
+  "command": [
+    "/usr/local/bin/docker",
+    "run",
+    "--rm",
+    "--init",
+    "--network",
+    "none",
+    "--mount",
+    "type=bind,source=/Users/oubiwann/lab/calyau/problemarium/.git,target=/original-git,readonly",
+    "--mount",
+    "type=bind,source=/Users/oubiwann/.cargo/registry,target=/registry,readonly",
+    "--mount",
+    "type=bind,source=/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-p3-cdc-docs-vhs5l4fr/linux,target=/control,readonly",
+    "--mount",
+    "type=bind,source=/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-p3-cdc-docs-vhs5l4fr/linux/evidence,target=/evidence",
+    "sha256:d9f8e1e8df6af46453ebb95cb2762dcf45106dd4606b6a2def06c97ad4b219d0",
+    "/bin/sh",
+    "/control/setup.sh"
+  ]
+}

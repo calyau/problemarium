@@ -1,0 +1,17 @@
+{
+  "command": [
+    "/usr/local/bin/docker",
+    "run",
+    "--rm",
+    "--init",
+    "--network",
+    "none",
+    "--mount",
+    "type=bind,source=/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-p3-cdc-docs-vhs5l4fr,target=/proof,readonly",
+    "--mount",
+    "type=bind,source=/Users/oubiwann/lab/calyau/problemarium/.worktrees/planning/project03-rust-builder/arc01-main-book/slice03-portable-main/artifacts/cdc-2e5ec83/relocation-and-actions.json,target=/old.json,readonly",
+    "sha256:d9f8e1e8df6af46453ebb95cb2762dcf45106dd4606b6a2def06c97ad4b219d0",
+    "python3",
+    "/proof/actual_uri.py"
+  ]
+}

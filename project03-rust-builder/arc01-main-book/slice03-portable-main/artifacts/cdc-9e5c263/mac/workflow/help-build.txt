@@ -1,0 +1,13 @@
+Discover, snapshot, and build a collection book
+
+Usage: problemarium build [OPTIONS] --output <OUTPUT>
+
+Options:
+      --collection <COLLECTION>    [default: main]
+      --format <FORMAT>            Output format: text or json [possible values: text, json]
+      --source-root <SOURCE_ROOT>  [default: .]
+      --output <OUTPUT>            
+      --config <CONFIG>            
+      --pdflatex <PDFLATEX>        
+      --generate-only              
+  -h, --help                       Print help

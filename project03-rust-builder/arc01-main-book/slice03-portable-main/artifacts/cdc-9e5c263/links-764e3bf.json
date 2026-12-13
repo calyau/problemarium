@@ -1,0 +1,502 @@
+{
+  "files": 18,
+  "local_targets": 82,
+  "anchor_targets": 2,
+  "checks": [
+    {
+      "file": "README.md",
+      "destination": "docs/PROJECT-HISTORY.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "destination": "docs/skills/generate-pdf/setup.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "destination": "docs/CLI.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "destination": "docs/CONFIGURATION.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "destination": "docs/BUILDING.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "destination": "books/main/",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "destination": "books/staged/",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "destination": "docs/PERL.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "destination": "docs/skills/generate-pdf/SKILL.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "destination": "docs/BUILDING.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "destination": "books/main/",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "destination": "books/staged/",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "destination": "docs/",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "destination": "old/README.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "destination": "old/README.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "destination": ".mailmap",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "destination": "docs/provenance/CONTRIBUTORS.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "destination": "LICENSE",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "destination": "assets/images/problemarium-y250.png",
+      "kind": "reference",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "destination": "assets/images/problemarium-y250.png",
+      "kind": "shortcut-reference",
+      "exists": true
+    },
+    {
+      "file": "README.md",
+      "destination": "assets/images/problemarium.png",
+      "kind": "shortcut-reference",
+      "exists": true
+    },
+    {
+      "file": "docs/BUILDING.md",
+      "destination": "PERL.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "docs/BUILDING.md",
+      "destination": "skills/generate-pdf/setup.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "docs/BUILDING.md",
+      "destination": "CLI.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "docs/BUILDING.md",
+      "destination": "CONFIGURATION.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "docs/BUILDING.md",
+      "destination": "PERL.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "docs/CLI.md",
+      "destination": "PERL.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "docs/CLI.md",
+      "destination": "skills/generate-pdf/setup.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "docs/CLI.md",
+      "destination": "CONFIGURATION.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "docs/CLI.md",
+      "destination": "CONFIGURATION.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "docs/CLI.md",
+      "destination": "skills/generate-pdf/troubleshooting.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "docs/CONFIGURATION.md",
+      "destination": "../config/default.toml",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "docs/CONFIGURATION.md",
+      "destination": "PERL.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "docs/CONFIGURATION.md",
+      "destination": "CLI.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "docs/MAINTENANCE.md",
+      "destination": "provenance/IMPORT.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "docs/MAINTENANCE.md",
+      "destination": "provenance/HISTORICAL-ISSUES.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "docs/MAINTENANCE.md",
+      "destination": "provenance/SOURCE-NOTICES.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "docs/PERL.md",
+      "destination": "BUILDING.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "docs/PERL.md",
+      "destination": "CLI.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "docs/PERL.md",
+      "destination": "skills/generate-pdf/setup.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "docs/PERL.md",
+      "destination": "MAINTENANCE.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "docs/PROJECT-HISTORY.md",
+      "destination": "../old/Documentation/ArchiveDocumentation.tex",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "docs/PROJECT-HISTORY.md",
+      "destination": "provenance/CONTRIBUTORS.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "docs/PROJECT-HISTORY.md",
+      "destination": "provenance/IMPORT.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "docs/PROJECT-HISTORY.md",
+      "destination": "provenance/archive-manifest.json",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "docs/PROJECT-HISTORY.md",
+      "destination": "../README.md#copyright-and-credits",
+      "kind": "inline",
+      "exists": true,
+      "anchor_exists": true
+    },
+    {
+      "file": "docs/PROJECT-HISTORY.md",
+      "destination": "provenance/CONTRIBUTORS.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "docs/PROJECT-HISTORY.md",
+      "destination": "BUILDING.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "docs/PROJECT-HISTORY.md",
+      "destination": "MATLAB.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "docs/PROJECT-HISTORY.md",
+      "destination": "changes/2026-11-04-editorial-corrections.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "docs/PROJECT-HISTORY.md",
+      "destination": "changes/2026-11-05-diffeq1-corrections.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "docs/PROJECT-HISTORY.md",
+      "destination": "../old/README.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "docs/PROJECT-HISTORY.md",
+      "destination": "MAINTENANCE.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "docs/PROJECT-HISTORY.md",
+      "destination": "provenance/HISTORICAL-ISSUES.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "docs/PROJECT-HISTORY.md",
+      "destination": "provenance/SOURCE-NOTICES.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "docs/PROJECT-HISTORY.md",
+      "destination": "CLI.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "docs/PROJECT-HISTORY.md",
+      "destination": "BUILDING.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "docs/changes/2026-11-04-editorial-corrections.md",
+      "destination": "../../old/README.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "docs/changes/2026-11-05-diffeq1-corrections.md",
+      "destination": "../../old/README.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "docs/provenance/CONTRIBUTORS.md",
+      "destination": "../../old/README.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "docs/provenance/IMPORT.md",
+      "destination": "../../old/README.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "docs/provenance/IMPORT.md",
+      "destination": "CONTRIBUTORS.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "docs/provenance/IMPORT.md",
+      "destination": "../MAINTENANCE.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "docs/provenance/SOURCE-NOTICES.md",
+      "destination": "../../LICENSE",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "docs/skills/generate-pdf/SKILL.md",
+      "destination": "../../BUILDING.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "docs/skills/generate-pdf/SKILL.md",
+      "destination": "../../CLI.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "docs/skills/generate-pdf/SKILL.md",
+      "destination": "../../CONFIGURATION.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "docs/skills/generate-pdf/SKILL.md",
+      "destination": "setup.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "docs/skills/generate-pdf/SKILL.md",
+      "destination": "troubleshooting.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "docs/skills/generate-pdf/SKILL.md",
+      "destination": "../../PERL.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "docs/skills/generate-pdf/SKILL.md",
+      "destination": "setup.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "docs/skills/generate-pdf/SKILL.md",
+      "destination": "../../BUILDING.md#moving-and-reading-the-pdf",
+      "kind": "inline",
+      "exists": true,
+      "anchor_exists": true
+    },
+    {
+      "file": "docs/skills/generate-pdf/setup.md",
+      "destination": "../../PERL.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "docs/skills/generate-pdf/setup.md",
+      "destination": "../../CLI.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "docs/skills/generate-pdf/setup.md",
+      "destination": "../../CONFIGURATION.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "docs/skills/generate-pdf/troubleshooting.md",
+      "destination": "../../CLI.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "docs/skills/generate-pdf/troubleshooting.md",
+      "destination": "../../CONFIGURATION.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "docs/skills/generate-pdf/troubleshooting.md",
+      "destination": "../../PERL.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "old/README.md",
+      "destination": "../docs/",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "old/README.md",
+      "destination": "../books/",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "old/README.md",
+      "destination": "../docs/provenance/HISTORICAL-ISSUES.md",
+      "kind": "inline",
+      "exists": true
+    },
+    {
+      "file": "old/README.md",
+      "destination": "../docs/provenance/SOURCE-NOTICES.md",
+      "kind": "inline",
+      "exists": true
+    }
+  ],
+  "failures": []
+}

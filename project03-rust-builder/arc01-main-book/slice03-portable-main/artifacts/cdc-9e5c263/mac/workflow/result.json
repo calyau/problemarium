@@ -1,0 +1,148 @@
+{
+  "runtime_source_pin": "9e5c26346af9ec19948403b9d37f0b3ef0e8ad8c",
+  "commands": [
+    {
+      "name": "literal README shell block (only cd placeholder replaced)",
+      "script": "(\n  set -e\n  cd /private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-p3-cdc-docs-vhs5l4fr/mac/source\n  cargo build --locked --release\n  ./target/release/problemarium check --source-root \"$PWD\"\n  PROB_OUTPUT=\"$PWD/builds/main-$(date +%Y%m%d-%H%M%S)\"\n  ./target/release/problemarium build \\\n    --source-root \"$PWD\" \\\n    --output \"$PROB_OUTPUT\"\n  printf 'PDF: %s\\n' \"$PROB_OUTPUT/archive/Archive.pdf\"\n)",
+      "exit": 0,
+      "output": "/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-p3-cdc-docs-vhs5l4fr/mac/source/builds/main-20261212-192152"
+    },
+    {
+      "name": "overlay-check",
+      "command": [
+        "/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-p3-cdc-docs-vhs5l4fr/mac/source/target/release/problemarium",
+        "--format=json",
+        "check",
+        "--source-root",
+        "/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-p3-cdc-docs-vhs5l4fr/mac/source",
+        "--config",
+        "overlay.toml"
+      ],
+      "cwd": "/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-p3-cdc-docs-vhs5l4fr/mac/workflow",
+      "exit": 0,
+      "PATH": "/Library/Java/JavaVirtualMachines/temurin-21.jdk/Contents/Home/bin:/Users/oubiwann/.ghcup/bin:/Users/oubiwann/.local/bin:/Users/oubiwann/.cargo/bin:/usr/local/sbin:/Users/oubiwann/.cabal/bin:/Users/oubiwann/.ghcup/bin:/Library/Frameworks/Python.framework/Versions/3.6/bin:/Library/Frameworks/Python.framework/Versions/3.6/bin:/Library/Frameworks/Python.framework/Versions/3.7/bin:/Users/oubiwann/.local/bin:/opt/homebrew/bin:/usr/local/bin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/opt/X11/bin:/Library/Apple/usr/bin:/usr/local/MacGPG2/bin:/Library/TeX/texbin:/usr/local/share/dotnet:/usr/local/go/bin:/opt/homebrew/bin:/Library/Frameworks/Mono.framework/Versions/Current/Commands:/Users/oubiwann/Applications/Dev/ChatGPT.app/Contents/Resources/codex-cli/codex-path:/Users/oubiwann/.codex/tmp/arg0-macos/codex-arg0U7Ww3Y:/Users/oubiwann/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override:/Users/oubiwann/.sdkman/candidates/maven/current/bin:/Users/oubiwann/.sdkman/candidates/gradle/current/bin:/Library/Java/JavaVirtualMachines/temurin-21.jdk/Contents/Home/bin:/opt/google/cloud/bin:/Users/oubiwann/.ghcup/bin:/Users/oubiwann/.local/bin:/Users/oubiwann/.cargo/bin:/usr/local/sbin:/Users/oubiwann/.cabal/bin:/Library/Frameworks/Python.framework/Versions/3.6/bin:/Library/Frameworks/Python.framework/Versions/3.7/bin:/Users/oubiwann/.docker/bin:/Users/oubiwann/.rvm/bin:/Users/oubiwann/lab/NASA/CMR/cmr/bin:/Users/oubiwann/.radicle/bin:/Users/oubiwann/.lmstudio/bin:/Users/oubiwann/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/fallback:/Users/oubiwann/Applications/Dev/ChatGPT.app/Contents/Resources:/Users/oubiwann/Applications/Dev/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS:/Users/oubiwann/.docker/bin:/Users/oubiwann/.cargo/bin:/Users/oubiwann/.rvm/bin:/Users/oubiwann/lab/NASA/CMR/cmr/bin:/Users/oubiwann/.radicle/bin:/Users/oubiwann/.lmstudio/bin:/Library/TeX/texbin",
+      "PROB_BIN": null
+    },
+    {
+      "name": "compiled-PROB_BIN-check",
+      "command": [
+        "/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-p3-cdc-docs-vhs5l4fr/mac/source/target/release/problemarium",
+        "--format=json",
+        "check",
+        "--source-root",
+        "/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-p3-cdc-docs-vhs5l4fr/mac/source",
+        "--pdflatex",
+        "/Library/TeX/texbin/pdflatex"
+      ],
+      "cwd": "/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-p3-cdc-docs-vhs5l4fr/mac/source",
+      "exit": 0,
+      "PATH": "/nonexistent",
+      "PROB_BIN": "/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-p3-cdc-docs-vhs5l4fr/mac/source/target/release/problemarium"
+    },
+    {
+      "name": "generate-only-missing-TeX",
+      "command": [
+        "/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-p3-cdc-docs-vhs5l4fr/mac/source/target/release/problemarium",
+        "--format=json",
+        "build",
+        "--source-root",
+        "/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-p3-cdc-docs-vhs5l4fr/mac/source",
+        "--output",
+        "/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-p3-cdc-docs-vhs5l4fr/mac/workflow/generate-only",
+        "--config",
+        "/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-p3-cdc-docs-vhs5l4fr/mac/workflow/overlay.toml",
+        "--pdflatex",
+        "/no/such/pdflatex",
+        "--generate-only"
+      ],
+      "cwd": "/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-p3-cdc-docs-vhs5l4fr/mac/source",
+      "exit": 0,
+      "PATH": "/Library/Java/JavaVirtualMachines/temurin-21.jdk/Contents/Home/bin:/Users/oubiwann/.ghcup/bin:/Users/oubiwann/.local/bin:/Users/oubiwann/.cargo/bin:/usr/local/sbin:/Users/oubiwann/.cabal/bin:/Users/oubiwann/.ghcup/bin:/Library/Frameworks/Python.framework/Versions/3.6/bin:/Library/Frameworks/Python.framework/Versions/3.6/bin:/Library/Frameworks/Python.framework/Versions/3.7/bin:/Users/oubiwann/.local/bin:/opt/homebrew/bin:/usr/local/bin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/opt/X11/bin:/Library/Apple/usr/bin:/usr/local/MacGPG2/bin:/Library/TeX/texbin:/usr/local/share/dotnet:/usr/local/go/bin:/opt/homebrew/bin:/Library/Frameworks/Mono.framework/Versions/Current/Commands:/Users/oubiwann/Applications/Dev/ChatGPT.app/Contents/Resources/codex-cli/codex-path:/Users/oubiwann/.codex/tmp/arg0-macos/codex-arg0U7Ww3Y:/Users/oubiwann/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override:/Users/oubiwann/.sdkman/candidates/maven/current/bin:/Users/oubiwann/.sdkman/candidates/gradle/current/bin:/Library/Java/JavaVirtualMachines/temurin-21.jdk/Contents/Home/bin:/opt/google/cloud/bin:/Users/oubiwann/.ghcup/bin:/Users/oubiwann/.local/bin:/Users/oubiwann/.cargo/bin:/usr/local/sbin:/Users/oubiwann/.cabal/bin:/Library/Frameworks/Python.framework/Versions/3.6/bin:/Library/Frameworks/Python.framework/Versions/3.7/bin:/Users/oubiwann/.docker/bin:/Users/oubiwann/.rvm/bin:/Users/oubiwann/lab/NASA/CMR/cmr/bin:/Users/oubiwann/.radicle/bin:/Users/oubiwann/.lmstudio/bin:/Users/oubiwann/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/fallback:/Users/oubiwann/Applications/Dev/ChatGPT.app/Contents/Resources:/Users/oubiwann/Applications/Dev/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS:/Users/oubiwann/.docker/bin:/Users/oubiwann/.cargo/bin:/Users/oubiwann/.rvm/bin:/Users/oubiwann/lab/NASA/CMR/cmr/bin:/Users/oubiwann/.radicle/bin:/Users/oubiwann/.lmstudio/bin:/Library/TeX/texbin",
+      "PROB_BIN": null
+    },
+    {
+      "name": "existing-output",
+      "command": [
+        "/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-p3-cdc-docs-vhs5l4fr/mac/source/target/release/problemarium",
+        "--format=json",
+        "build",
+        "--source-root",
+        "/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-p3-cdc-docs-vhs5l4fr/mac/source",
+        "--output",
+        "/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-p3-cdc-docs-vhs5l4fr/mac/source/builds/main-20261212-192152"
+      ],
+      "cwd": "/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-p3-cdc-docs-vhs5l4fr/mac/source",
+      "exit": 1,
+      "PATH": "/Library/Java/JavaVirtualMachines/temurin-21.jdk/Contents/Home/bin:/Users/oubiwann/.ghcup/bin:/Users/oubiwann/.local/bin:/Users/oubiwann/.cargo/bin:/usr/local/sbin:/Users/oubiwann/.cabal/bin:/Users/oubiwann/.ghcup/bin:/Library/Frameworks/Python.framework/Versions/3.6/bin:/Library/Frameworks/Python.framework/Versions/3.6/bin:/Library/Frameworks/Python.framework/Versions/3.7/bin:/Users/oubiwann/.local/bin:/opt/homebrew/bin:/usr/local/bin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/opt/X11/bin:/Library/Apple/usr/bin:/usr/local/MacGPG2/bin:/Library/TeX/texbin:/usr/local/share/dotnet:/usr/local/go/bin:/opt/homebrew/bin:/Library/Frameworks/Mono.framework/Versions/Current/Commands:/Users/oubiwann/Applications/Dev/ChatGPT.app/Contents/Resources/codex-cli/codex-path:/Users/oubiwann/.codex/tmp/arg0-macos/codex-arg0U7Ww3Y:/Users/oubiwann/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override:/Users/oubiwann/.sdkman/candidates/maven/current/bin:/Users/oubiwann/.sdkman/candidates/gradle/current/bin:/Library/Java/JavaVirtualMachines/temurin-21.jdk/Contents/Home/bin:/opt/google/cloud/bin:/Users/oubiwann/.ghcup/bin:/Users/oubiwann/.local/bin:/Users/oubiwann/.cargo/bin:/usr/local/sbin:/Users/oubiwann/.cabal/bin:/Library/Frameworks/Python.framework/Versions/3.6/bin:/Library/Frameworks/Python.framework/Versions/3.7/bin:/Users/oubiwann/.docker/bin:/Users/oubiwann/.rvm/bin:/Users/oubiwann/lab/NASA/CMR/cmr/bin:/Users/oubiwann/.radicle/bin:/Users/oubiwann/.lmstudio/bin:/Users/oubiwann/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/fallback:/Users/oubiwann/Applications/Dev/ChatGPT.app/Contents/Resources:/Users/oubiwann/Applications/Dev/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS:/Users/oubiwann/.docker/bin:/Users/oubiwann/.cargo/bin:/Users/oubiwann/.rvm/bin:/Users/oubiwann/lab/NASA/CMR/cmr/bin:/Users/oubiwann/.radicle/bin:/Users/oubiwann/.lmstudio/bin:/Library/TeX/texbin",
+      "PROB_BIN": null
+    },
+    {
+      "name": "invalid-config",
+      "command": [
+        "/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-p3-cdc-docs-vhs5l4fr/mac/source/target/release/problemarium",
+        "--format=json",
+        "check",
+        "--source-root",
+        "/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-p3-cdc-docs-vhs5l4fr/mac/source",
+        "--config",
+        "/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-p3-cdc-docs-vhs5l4fr/mac/workflow/invalid.toml"
+      ],
+      "cwd": "/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-p3-cdc-docs-vhs5l4fr/mac/source",
+      "exit": 1,
+      "PATH": "/Library/Java/JavaVirtualMachines/temurin-21.jdk/Contents/Home/bin:/Users/oubiwann/.ghcup/bin:/Users/oubiwann/.local/bin:/Users/oubiwann/.cargo/bin:/usr/local/sbin:/Users/oubiwann/.cabal/bin:/Users/oubiwann/.ghcup/bin:/Library/Frameworks/Python.framework/Versions/3.6/bin:/Library/Frameworks/Python.framework/Versions/3.6/bin:/Library/Frameworks/Python.framework/Versions/3.7/bin:/Users/oubiwann/.local/bin:/opt/homebrew/bin:/usr/local/bin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/opt/X11/bin:/Library/Apple/usr/bin:/usr/local/MacGPG2/bin:/Library/TeX/texbin:/usr/local/share/dotnet:/usr/local/go/bin:/opt/homebrew/bin:/Library/Frameworks/Mono.framework/Versions/Current/Commands:/Users/oubiwann/Applications/Dev/ChatGPT.app/Contents/Resources/codex-cli/codex-path:/Users/oubiwann/.codex/tmp/arg0-macos/codex-arg0U7Ww3Y:/Users/oubiwann/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override:/Users/oubiwann/.sdkman/candidates/maven/current/bin:/Users/oubiwann/.sdkman/candidates/gradle/current/bin:/Library/Java/JavaVirtualMachines/temurin-21.jdk/Contents/Home/bin:/opt/google/cloud/bin:/Users/oubiwann/.ghcup/bin:/Users/oubiwann/.local/bin:/Users/oubiwann/.cargo/bin:/usr/local/sbin:/Users/oubiwann/.cabal/bin:/Library/Frameworks/Python.framework/Versions/3.6/bin:/Library/Frameworks/Python.framework/Versions/3.7/bin:/Users/oubiwann/.docker/bin:/Users/oubiwann/.rvm/bin:/Users/oubiwann/lab/NASA/CMR/cmr/bin:/Users/oubiwann/.radicle/bin:/Users/oubiwann/.lmstudio/bin:/Users/oubiwann/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/fallback:/Users/oubiwann/Applications/Dev/ChatGPT.app/Contents/Resources:/Users/oubiwann/Applications/Dev/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS:/Users/oubiwann/.docker/bin:/Users/oubiwann/.cargo/bin:/Users/oubiwann/.rvm/bin:/Users/oubiwann/lab/NASA/CMR/cmr/bin:/Users/oubiwann/.radicle/bin:/Users/oubiwann/.lmstudio/bin:/Library/TeX/texbin",
+      "PROB_BIN": null
+    },
+    {
+      "name": "missing-TeX-check",
+      "command": [
+        "/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-p3-cdc-docs-vhs5l4fr/mac/source/target/release/problemarium",
+        "--format=json",
+        "check",
+        "--source-root",
+        "/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-p3-cdc-docs-vhs5l4fr/mac/source",
+        "--pdflatex",
+        "/no/such/pdflatex"
+      ],
+      "cwd": "/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-p3-cdc-docs-vhs5l4fr/mac/source",
+      "exit": 1,
+      "PATH": "/Library/Java/JavaVirtualMachines/temurin-21.jdk/Contents/Home/bin:/Users/oubiwann/.ghcup/bin:/Users/oubiwann/.local/bin:/Users/oubiwann/.cargo/bin:/usr/local/sbin:/Users/oubiwann/.cabal/bin:/Users/oubiwann/.ghcup/bin:/Library/Frameworks/Python.framework/Versions/3.6/bin:/Library/Frameworks/Python.framework/Versions/3.6/bin:/Library/Frameworks/Python.framework/Versions/3.7/bin:/Users/oubiwann/.local/bin:/opt/homebrew/bin:/usr/local/bin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/opt/X11/bin:/Library/Apple/usr/bin:/usr/local/MacGPG2/bin:/Library/TeX/texbin:/usr/local/share/dotnet:/usr/local/go/bin:/opt/homebrew/bin:/Library/Frameworks/Mono.framework/Versions/Current/Commands:/Users/oubiwann/Applications/Dev/ChatGPT.app/Contents/Resources/codex-cli/codex-path:/Users/oubiwann/.codex/tmp/arg0-macos/codex-arg0U7Ww3Y:/Users/oubiwann/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override:/Users/oubiwann/.sdkman/candidates/maven/current/bin:/Users/oubiwann/.sdkman/candidates/gradle/current/bin:/Library/Java/JavaVirtualMachines/temurin-21.jdk/Contents/Home/bin:/opt/google/cloud/bin:/Users/oubiwann/.ghcup/bin:/Users/oubiwann/.local/bin:/Users/oubiwann/.cargo/bin:/usr/local/sbin:/Users/oubiwann/.cabal/bin:/Library/Frameworks/Python.framework/Versions/3.6/bin:/Library/Frameworks/Python.framework/Versions/3.7/bin:/Users/oubiwann/.docker/bin:/Users/oubiwann/.rvm/bin:/Users/oubiwann/lab/NASA/CMR/cmr/bin:/Users/oubiwann/.radicle/bin:/Users/oubiwann/.lmstudio/bin:/Users/oubiwann/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/fallback:/Users/oubiwann/Applications/Dev/ChatGPT.app/Contents/Resources:/Users/oubiwann/Applications/Dev/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS:/Users/oubiwann/.docker/bin:/Users/oubiwann/.cargo/bin:/Users/oubiwann/.rvm/bin:/Users/oubiwann/lab/NASA/CMR/cmr/bin:/Users/oubiwann/.radicle/bin:/Users/oubiwann/.lmstudio/bin:/Library/TeX/texbin",
+      "PROB_BIN": null
+    },
+    {
+      "name": "original-brace-reproducer",
+      "command": [
+        "/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-p3-cdc-docs-vhs5l4fr/mac/source/target/release/problemarium",
+        "--format=json",
+        "build",
+        "--source-root",
+        "/private/tmp/problemarium-p3-cdc-s3-ju6a5yxj/mac/input",
+        "--output",
+        "/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-p3-cdc-docs-vhs5l4fr/mac/workflow/brace-repaired",
+        "--config",
+        "/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-p3-cdc-docs-vhs5l4fr/download-brace.toml",
+        "--generate-only"
+      ],
+      "cwd": "/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-p3-cdc-docs-vhs5l4fr/mac/source",
+      "exit": 0,
+      "PATH": "/Library/Java/JavaVirtualMachines/temurin-21.jdk/Contents/Home/bin:/Users/oubiwann/.ghcup/bin:/Users/oubiwann/.local/bin:/Users/oubiwann/.cargo/bin:/usr/local/sbin:/Users/oubiwann/.cabal/bin:/Users/oubiwann/.ghcup/bin:/Library/Frameworks/Python.framework/Versions/3.6/bin:/Library/Frameworks/Python.framework/Versions/3.6/bin:/Library/Frameworks/Python.framework/Versions/3.7/bin:/Users/oubiwann/.local/bin:/opt/homebrew/bin:/usr/local/bin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/opt/X11/bin:/Library/Apple/usr/bin:/usr/local/MacGPG2/bin:/Library/TeX/texbin:/usr/local/share/dotnet:/usr/local/go/bin:/opt/homebrew/bin:/Library/Frameworks/Mono.framework/Versions/Current/Commands:/Users/oubiwann/Applications/Dev/ChatGPT.app/Contents/Resources/codex-cli/codex-path:/Users/oubiwann/.codex/tmp/arg0-macos/codex-arg0U7Ww3Y:/Users/oubiwann/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override:/Users/oubiwann/.sdkman/candidates/maven/current/bin:/Users/oubiwann/.sdkman/candidates/gradle/current/bin:/Library/Java/JavaVirtualMachines/temurin-21.jdk/Contents/Home/bin:/opt/google/cloud/bin:/Users/oubiwann/.ghcup/bin:/Users/oubiwann/.local/bin:/Users/oubiwann/.cargo/bin:/usr/local/sbin:/Users/oubiwann/.cabal/bin:/Library/Frameworks/Python.framework/Versions/3.6/bin:/Library/Frameworks/Python.framework/Versions/3.7/bin:/Users/oubiwann/.docker/bin:/Users/oubiwann/.rvm/bin:/Users/oubiwann/lab/NASA/CMR/cmr/bin:/Users/oubiwann/.radicle/bin:/Users/oubiwann/.lmstudio/bin:/Users/oubiwann/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/fallback:/Users/oubiwann/Applications/Dev/ChatGPT.app/Contents/Resources:/Users/oubiwann/Applications/Dev/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS:/Users/oubiwann/.docker/bin:/Users/oubiwann/.cargo/bin:/Users/oubiwann/.rvm/bin:/Users/oubiwann/lab/NASA/CMR/cmr/bin:/Users/oubiwann/.radicle/bin:/Users/oubiwann/.lmstudio/bin:/Library/TeX/texbin",
+      "PROB_BIN": null
+    }
+  ],
+  "default_schema_fields_covered": 29,
+  "overlay_applied": true,
+  "counts": {
+    "topics": 20,
+    "problems": 213,
+    "attachments": 40
+  },
+  "pages": 683,
+  "pdf": "/private/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-p3-cdc-docs-vhs5l4fr/mac/source/builds/main-20261212-192152/archive/Archive.pdf",
+  "pdf_sha256": "422f581de9b964e8f778b1ee4dffc27589cdf41f1c97fd1b14832ad9135b8796",
+  "binary_sha256": "4e1be164aff8d9d0ea3b9bf11a0933a4d475a61ebea2ccc5947d43b966c897c7",
+  "all40default_exports_match_source": true,
+  "default_inventory_driver_text_geometry_equal_to_frozen_native_S3": true,
+  "original_brace_reproducer_all40_literal_destinations_and_hashes_correct": true,
+  "tracked_sources_unchanged": 1952,
+  "source_clean": true,
+  "final_delivery_remains_immutable_2e5ec83_consumer": true
+}

@@ -82,3 +82,52 @@ no iteration01 CDC closure is claimed.
 - Candidate paths: the ten documentation files listed above
 - Full-main output: `builds/docs-check-1797122536-full/`
 - Generate-only output: `builds/docs-check-1797122536-gen/`
+
+## CC iteration02 — approved download grammar repair (proposed return)
+
+The S3 correction candidate is committed as
+`9e5c26346af9ec19948403b9d37f0b3ef0e8ad8c` (`fix: expand attachment
+templates once`) on `release/2.0.x`, based on docs candidate
+`95cdb17118ac2441c904acf238a0635b3c16279f`. The source worktree is clean and
+the commit contains only the six prompt-allowlisted files. No public API, crate,
+unsafe code, teaching source, default behavior, saved consumer artifact, or
+remote state changed.
+
+| Reopened row | CC proposed evidence | State |
+| --- | --- | --- |
+| A1-03 | The formerly discarded validated download-template parse is retained in private Config state and cloned into `for_snapshot`; one shared one-pass expansion now drives both original and snapshot inventories. A public generate-only fixture asserts the exact literal-brace destination, source path, filename, role, frozen bytes/hash, 2/2/1 counts, no-PDF claims, and unchanged source census. Capture text that itself resembles a placeholder is covered by a focused unit. | Proposed done |
+| S3-07 | The configuration guide now states the repaired grammar and keeps alternate-layout TeX macro adaptation explicitly future work. The generation skill uses `PROB_BIN`; its compiled-command check passed with PATH lacking Git/Cargo on Mac and Linux. Existing default real-TeX and ordered-export comparisons passed on both systems. | Proposed done |
+| S3-DOD | All six changed paths match the issued allowlist; `git diff --check`, Rust formatting, all-target checks, strict Clippy, full tests, rustdoc and release builds pass on Mac and native strict-case Linux. | Awaiting CDC review |
+| A1-07 | The README/docs candidate from iteration01 remains at `95cdb17`; this repair corrects the configuration and skill language without changing credits, history or the Perl-maintenance separation. | Proposed done |
+
+### Bubble-up to Arc 1
+
+The approved `{capture}`/literal/`{{`/`}}` grammar now applies to download
+exports using the same parsed `TemplatePart` fold as filename templates. A
+capture's inserted text is appended once, preventing subsequent placeholder
+substitution. The two manifest calculations use parsed state from their
+respective original/snapshot configs and remain byte/destination-equal before
+copying. Public negative controls preserve existing config/path/collision
+failures without publication or source/outside writes. Mac and native Linux
+full gates are green, including current default real-TeX Perl comparisons.
+
+This correction does not adapt the main TeX header for alternate output layouts,
+and it does not claim the retained `2e5ec83` 80-click consumer was produced by
+this correction. CDC will independently reproduce the candidate, review all
+reopened rows and decide whether prior unchanged default-reader evidence remains
+applicable. No additional Arc2/M2 task or deferral is proposed here; the
+existing Arc 1 completion/owner judgments remain governed by their current
+record.
+
+### Evidence references
+
+- Source-cited intake, exact commands, results, hashes and harness corrections: [`artifacts/execution-log.md`](artifacts/execution-log.md)
+- Exact current correction candidate: source commit `9e5c26346af9ec19948403b9d37f0b3ef0e8ad8c`
+- Final native Linux gate log: `/private/tmp/problemarium-s3-iteration02-linux-final/gates-final.log`
+- Earlier corrected PROB_BIN Linux check: `/private/tmp/problemarium-s3-iteration02-linux/runtime-check.log`
+- Original S3 consumer and 80-click evidence remain under `artifacts/cdc-2e5ec83/consumer/`; they are not attributed to this correction.
+
+
+## CC iteration03 return — README wording
+
+Committed the one-row correction as `764e3bfdbc92365d9b5ad54727dec7f424436125` (`docs: clarify staged book contents`), parent `9e5c26346af9ec19948403b9d37f0b3ef0e8ad8c`. The `books/staged` row now reads “Templates and saved PDF/driver/inventory for candidate additions to the main collection.” The existing link resolves to `books/staged/`; the copyright/credits suffix is byte-identical to the parent. `git diff --check` passed and the source worktree is clean. This is a README-only documentation descendant; runtime gates were not rerun, and CDC's independent runtime verification remains attributed to `9e5c263`.

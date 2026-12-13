@@ -255,3 +255,23 @@ to Arc2, which is not authorized here. Real escaped-export generation and
 default real-TeX/export regression prove their distinct claims. Immutable2e
 consumer/80UI evidence stays pinned and unchanged; current source proof is
 separate. ArcDOD Duncan review remains pending; no remote action or Arc2/M2.
+
+## Corrected final engineering endpoint — 2026-12-12
+
+Final source764e3bfdbc92365d9b5ad54727dec7f424436125; runtime implementation and
+independent executable proof9e5c26346af9ec19948403b9d37f0b3ef0e8ad8c; initial
+Rust-first docs95cdb17118ac2441c904acf238a0635b3c16279f. All S3 rows and A1-03/07
+are independently reclosed after the expressly authorized docs/approved-grammar
+corrections: Mac63/nativeLinux65, all Cargo gates, literal README real683-page
+workflow/config/errors, original40-export brace reproducer, current42URI maps,
+exact credits and complete local navigation. The README-only final descendant
+changes no executable input; current source is clean. Source-referencefc63 and
+frozen408 S1 are unchanged. Canonical proof: S3 cdc-verification.md, section
+Docs and approved grammar corrections. Original2e final consumer/80UI/full-
+engine interruption and visual proof remain immutable and honestly pinned.
+
+All three slices and Arc technical rows are done. A1-DOD/P3-A1 remain open
+solely for the existing Duncan composition review of this assembled corrected
+result. No extra reviewer context was commissioned. Arc2/M2, packaging, remote
+actions and protected-branch changes remain unauthorized. Earlier pending-
+correction paragraphs are historical checkpoints, not current holds.

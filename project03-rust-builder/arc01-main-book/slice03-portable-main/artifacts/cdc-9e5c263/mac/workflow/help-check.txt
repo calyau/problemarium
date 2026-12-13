@@ -1,0 +1,11 @@
+Check whether a collection and its TeX environment are ready to build
+
+Usage: problemarium check [OPTIONS]
+
+Options:
+      --collection <COLLECTION>    [default: main]
+      --format <FORMAT>            Output format: text or json [possible values: text, json]
+      --source-root <SOURCE_ROOT>  [default: .]
+      --config <CONFIG>            
+      --pdflatex <PDFLATEX>        
+  -h, --help                       Print help

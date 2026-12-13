@@ -1,0 +1,2 @@
+[output]
+downloads = "archive/Auxfiles/{{topic}}/{problem}/{filename}"

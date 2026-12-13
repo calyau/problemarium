@@ -1,0 +1,78 @@
+{
+  "source_pin": "9e5c26346af9ec19948403b9d37f0b3ef0e8ad8c",
+  "uid": 501,
+  "platform": "darwin",
+  "gates": [
+    {
+      "gate": "fmt",
+      "command": [
+        "cargo",
+        "fmt",
+        "--all",
+        "--",
+        "--check"
+      ],
+      "exit": 0
+    },
+    {
+      "gate": "check",
+      "command": [
+        "cargo",
+        "check",
+        "--locked",
+        "--offline",
+        "--all-targets"
+      ],
+      "exit": 0
+    },
+    {
+      "gate": "clippy",
+      "command": [
+        "cargo",
+        "clippy",
+        "--locked",
+        "--offline",
+        "--all-targets",
+        "--",
+        "-D",
+        "warnings"
+      ],
+      "exit": 0
+    },
+    {
+      "gate": "tests",
+      "command": [
+        "cargo",
+        "test",
+        "--locked",
+        "--offline"
+      ],
+      "exit": 0
+    },
+    {
+      "gate": "docs",
+      "command": [
+        "cargo",
+        "doc",
+        "--locked",
+        "--offline",
+        "--no-deps"
+      ],
+      "exit": 0
+    },
+    {
+      "gate": "release",
+      "command": [
+        "cargo",
+        "build",
+        "--locked",
+        "--offline",
+        "--release"
+      ],
+      "exit": 0
+    }
+  ],
+  "pass": true,
+  "binary_sha256": "4e1be164aff8d9d0ea3b9bf11a0933a4d475a61ebea2ccc5947d43b966c897c7",
+  "source_clean": true
+}

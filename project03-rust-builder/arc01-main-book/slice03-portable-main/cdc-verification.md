@@ -1,7 +1,9 @@
 # S3 independent verification
 
-status: accepted; closed by independent CDC verification
-source: 2e5ec8302601301f284b063b1b8bdd6da52399bb
+status: accepted and closed; corrected runtime9e / docs764e; original consumer2e retained
+original-consumer-source: 2e5ec8302601301f284b063b1b8bdd6da52399bb
+current-source: 764e3bfdbc92365d9b5ad54727dec7f424436125
+runtime-correction-source: 9e5c26346af9ec19948403b9d37f0b3ef0e8ad8c
 reference: fc63ef9fc03a65a6cf740666341f5c5db5be926f
 reviewer: /root/project03_cdc, selected gpt-6.1-sol High
 assignment: cc-prompt.md at planningfd2e07b
@@ -108,3 +110,70 @@ requested Rust-first product documentation. S3-07/DOD documentation and A1-07
 are reopened under cc-prompt-iteration01.md; see current slice plan/ledger.
 No product runtime or durable PDF bytes change is assigned. ArcDOD remains
 pending Duncan review after the corrected docs have independent verification.
+
+## Docs and approved grammar corrections
+
+Final source is `764e3bfdbc92365d9b5ad54727dec7f424436125`; runtime implementation
+and fresh executable proof are `9e5c26346af9ec19948403b9d37f0b3ef0e8ad8c`.
+The Rust-first docs base is `95cdb17118ac2441c904acf238a0635b3c16279f`. The final
+descendant changes exactly one README description to Duncan's candidate-
+additions-to-the-main-collection wording. It changes no executable input; its
+static review passes without repeating the unchanged runtime gates.
+
+CDC reviewed all ten product docs and the exact three-module/private-test
+grammar delta. Config now keeps its validated parsed download parts; a shared
+fold appends each literal/capture once, and both original/snapshot manifests
+consume their own Config's parts. The filename guard and all source/held-
+directory/publication/unsafe/dependency/public-API boundaries remain intact.
+The accepted grammar defect is repaired, not deferred. Alternate-layout TeX
+macro adaptation remains the expressly planned Arc2 boundary; no such rendering
+claim is inferred from the corrected export generation.
+
+Fresh isolated exact-commit [Mac gates](artifacts/cdc-9e5c263/mac/gates/gates.json)
+and [native Linux gates](artifacts/cdc-9e5c263/linux/gates/gates.json) pass fmt,
+all-target check, strict Clippy, warnings-denied rustdoc, release and complete
+tests: Mac63 (8unit/20build/20CLI/15output), Linux65 (8/21/20/16), zero failed
+or ignored, zero doctests. Linux used the immutable gates image, native/tmp
+source/target/fixtures, UID1000, init/networknone and case-sensitive behavior.
+Both suites actually compare frozen408 two-specimen and fc63 complete-main
+Perl/Rust real-TeX outputs, ordered exports, source and lifecycle/race cases.
+Each independent binary hash is recorded; no cross-build byte identity claim.
+
+The [documented workflow](artifacts/cdc-9e5c263/mac/workflow/result.json) executed
+the literal README shell block (only cd placeholder replaced), producing a
+683-page PDF. All29default fields appear in the reference; its actual overlay
+applies. Check/no-output, exported PROB_BIN with PATH=/nonexistent and absolute
+TeX, missing-TeX generate-only/noPDF, help, and expected E_OUTPUT_EXISTS/
+E_CONFIG/E_RENDER cases pass. All1952tracked clone files remain unchanged.
+The original failing full40-export brace reproducer now produces literal
+{topic} paths and exact source bytes/hashes for every attachment.
+
+Current default inventory/driver/fulltext/geometry/all40export bytes equal
+the frozen native Mac2e proof. [Actual PDF action parsing](artifacts/cdc-9e5c263/actual-uri.json)
+finds the same42page/URI entries, with all40local targets present and correctly
+hashed; the two HTTP citations were not visited. Initial incidental query
+compared40local entries with the retained42all-action list; correcting that
+partition passed. Its failed query stderr is preserved separately. CC's test-
+unwrap lint fix and prefinal Linux hash-path wrapper failure/corrected run
+remain in its existing execution log; they are not product findings.
+
+[Final source review](artifacts/cdc-9e5c263/final-source-review.json) confirms a
+clean764e source, exact README credit/license bytes,1625protected teaching
+entries unchanged in bytes/modes/mtimes, and82local targets/2anchors across18
+docs with zero failures (including reference links). Official linked setup
+pages were fetched read-only; no installer/latest-version assertion.
+
+S3-07/S3-DOD and A1-03/A1-07 are independently done. CC's final three iteration
+returns and bubble-up were reviewed against source and actual proof. Prior
+S3-01..06 and S2 visual/native/reader claims remain pinned to their original2e
+records: final PDF/export bytes, teaching inputs, TeX/driver and relevant
+process/publication code remain unchanged; new default/native regressions and
+actual URI/export checks show this correction does not invalidate them. No80
+UI or full-engine INT/TERM rerun is falsely attributed to9e. The exact2e
+consumer and source-and-hashes manifests remain unchanged. New raw workspaces/
+PDFs/targets are temporary; compact current evidence is retained here, and
+the existing shared2e consumer remains the durable delivery.
+
+S3 is closed after these corrections. Arc1 is engineering complete/proposed-
+done; A1-DOD/P3-A1 remain open solely for the existing Duncan composition
+review. No new gate, deferral, feature arc, remote action or model substitution.

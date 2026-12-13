@@ -39,3 +39,16 @@ reader claims beyond the actual Mac PDF.js/Chrome host reading both native
 outputs. Arc1 composition now has its own native demonstration; CDC assembles
 it, and the existing Operator gate remains. No global skill/memory edits or
 new investigation is proposed.
+
+## Docs/grammar correction follow-through
+
+Duncan's review correctly exposed that short Rust redirects still left the
+ordinary entry path teaching Perl. The correction now verifies the literal
+README path and all29configuration fields, with compiled/runtime/development
+prerequisites and Perl maintenance separated. Creating the reference exposed
+a real grammar gap: validation parsed templates but export generation discarded
+that representation. Retaining typed parts and testing a literal-brace export
+through the public pipeline repaired it without expanding into future TeX
+layout work. Keep source-readback and point-of-use examples together in this
+project; a passing API test does not establish that the primary docs teach it.
+No global methodology change or new investigation is proposed.

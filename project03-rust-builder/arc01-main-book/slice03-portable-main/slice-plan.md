@@ -1,8 +1,10 @@
 # Slice3 — Portable main consumer and reader acceptance
 
-status: reopened for authorized docs and approved-grammar correction
-plan-version: 1.3
-source: 2e5ec8302601301f284b063b1b8bdd6da52399bb
+status: closed
+plan-version: 1.4
+original-consumer-source: 2e5ec8302601301f284b063b1b8bdd6da52399bb
+current-source: 764e3bfdbc92365d9b5ad54727dec7f424436125
+runtime-correction-source: 9e5c26346af9ec19948403b9d37f0b3ef0e8ad8c
 reference: fc63ef9fc03a65a6cf740666341f5c5db5be926f
 source-worktree: /Users/oubiwann/lab/calyau/problemarium/.worktrees/release-2.0.x
 assignment: cc-prompt-iteration03.md
@@ -168,9 +170,9 @@ are separated, with main-only unreleased product scope and no fake downloads.
 | Assignment | Date | Predecessor / reason | Disposition |
 | --- | --- | --- | --- |
 | cc-prompt.md | 2026-12-12 | Initial portable consumer evidence | Accepted at2e5ec83; original evidence retained |
-| cc-prompt-iteration01.md | 2026-12-12 | cc-prompt.md; explicit Duncan Rust-first docs request | Docs candidate95cdb17 returned; current integration review pending |
-| cc-prompt-iteration02.md | 2026-12-12 | cc-prompt-iteration01.md; restore explicit approved download grammar | Candidate9e5c263 returned; independent current-runtime verification active |
-| cc-prompt-iteration03.md | 2026-12-12 | cc-prompt-iteration02.md; preserve Duncan candidate-additions wording | Active one-row README correction only |
+| cc-prompt-iteration01.md | 2026-12-12 | cc-prompt.md; explicit Duncan Rust-first docs request | Accepted docs base95cdb17, incorporated and independently verified in final764e |
+| cc-prompt-iteration02.md | 2026-12-12 | cc-prompt-iteration01.md; restore explicit approved download grammar | Accepted runtime9e5c263 by independent CDC63/65 and public workflow proof |
+| cc-prompt-iteration03.md | 2026-12-12 | cc-prompt-iteration02.md; preserve Duncan candidate-additions wording | Accepted docs764e3bf by independent exact one-row/static review |
 
 ## Approved-grammar correction checkpoint — 2026-12-12
 
@@ -207,3 +209,13 @@ README books/staged description to Duncan's retained candidate-additions-to-
 the-main-collection wording. It gets a separate source commit; runtime proofs
 remain9e and immutable consumer proofs remain2e. No repeated runtime matrix
 for the prose-only descendant; pending independent and Duncan gates remain.
+
+## Corrected final closure — 2026-12-12
+
+All eight rows are closed. Final source764e3bf, runtime9e5c263, docs base95cdb17;
+original consumer/native/UI proof remains2e5ec83. The explicit S3-07 verification
+wording now permits only recorded authorized docs/grammar corrections and
+preserves exact credits/historical records while updating the current milestone.
+It does not prohibit the subsequently authorized corrections or silently drop
+source integrity. See cdc-verification.md#docs-and-approved-grammar-corrections.
+ArcDOD Duncan review remains pending; no next-arc or remote action.

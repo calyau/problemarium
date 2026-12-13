@@ -1,0 +1,26 @@
+[
+  {
+    "url": "https://rust-lang.org/install",
+    "status": 200,
+    "final_url": "https://rust-lang.org/install",
+    "bytes": 223
+  },
+  {
+    "url": "https://www.tug.org/mactex/",
+    "status": 200,
+    "final_url": "https://www.tug.org/mactex/",
+    "bytes": 11439
+  },
+  {
+    "url": "https://www.tug.org/texlive/acquire.html",
+    "status": 200,
+    "final_url": "https://www.tug.org/texlive/acquire.html",
+    "bytes": 7835
+  },
+  {
+    "url": "https://formulae.brew.sh/formula/perl",
+    "status": 200,
+    "final_url": "https://formulae.brew.sh/formula/perl",
+    "bytes": 13676
+  }
+]

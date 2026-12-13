@@ -47,3 +47,16 @@ skill/memory change was introduced. Next work should retain these specific
 source/reader/cancellation constructions, preserve owner mathematical questions,
 and begin another arc only after new authority. The retrospective cannot close
 our own assembled composition gate; Duncan review remains separately required.
+
+## Docs/grammar correction follow-through
+
+Duncan's review correctly exposed that short Rust redirects still left the
+ordinary entry path teaching Perl. The correction now verifies the literal
+README path and all29configuration fields, with compiled/runtime/development
+prerequisites and Perl maintenance separated. Creating the reference exposed
+a real grammar gap: validation parsed templates but export generation discarded
+that representation. Retaining typed parts and testing a literal-brace export
+through the public pipeline repaired it without expanding into future TeX
+layout work. Keep source-readback and point-of-use examples together in this
+project; a passing API test does not establish that the primary docs teach it.
+No global methodology change or new investigation is proposed.

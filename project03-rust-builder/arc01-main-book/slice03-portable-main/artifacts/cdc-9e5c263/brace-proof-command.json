@@ -1,0 +1,15 @@
+{
+  "command": [
+    "/Users/oubiwann/lab/calyau/problemarium/.worktrees/release-2.0.x/target/release/problemarium",
+    "--format=json",
+    "build",
+    "--source-root",
+    "/private/tmp/problemarium-p3-cdc-s3-ju6a5yxj/mac/input",
+    "--output",
+    "/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-p3-cdc-docs-vhs5l4fr/brace-proof",
+    "--config",
+    "/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-p3-cdc-docs-vhs5l4fr/download-brace.toml",
+    "--generate-only"
+  ],
+  "exit": 0
+}

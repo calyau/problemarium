@@ -1,0 +1,5 @@
+[render]
+passes = 3
+
+[logging]
+level = "warn"
