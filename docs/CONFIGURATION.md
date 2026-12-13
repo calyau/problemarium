@@ -1,15 +1,16 @@
-# Configure the Rust main-book builder
+# Configure the Rust book builder
 
-The Rust builder reads TOML for the current `main` collection profile. Its
-schema is version 1 and its embedded defaults are in
-[`config/default.toml`](../config/default.toml). Candidate additions and
-substantially alternate layouts are not yet supported as Rust builds.
+The Rust builder uses one version-1 TOML schema for the `main` and `staged`
+collection profiles. Common embedded defaults are in
+[`config/default.toml`](../config/default.toml); the `staged` profile overlay
+is embedded from [`config/staged.toml`](../config/staged.toml). Select
+`staged` with `--collection staged`.
 
 ## Sources and precedence
 
 Configuration is merged in this order, with later values taking precedence:
 
-1. Embedded defaults.
+1. Embedded common defaults, then the embedded overlay for the selected profile.
 2. Optional `problemarium.toml` in the selected source root.
 3. Optional explicit `--config FILE`.
 4. Supported environment values.
@@ -31,7 +32,11 @@ generic arbitrary-environment import, XDG configuration search, automatic
 installation, or fallback that downloads a TeX engine. `PROB_OUTPUT` is only a
 shell variable; pass it explicitly with `--output "$PROB_OUTPUT"`.
 
-The optional source-root file is `<source-root>/problemarium.toml`. A relative
+The selected key chooses embedded defaults; the identity namespace does not
+select a profile. Each profile overlay is merged over the common embedded
+defaults before user layers are applied. Values later supplied under
+`collections.main` do not become staged-profile overrides. The optional source-root file is
+`<source-root>/problemarium.toml`. A relative
 `--config` path is resolved from the caller's current working directory, as are
 relative `--source-root` and `--output` command-line paths. Relative collection
 and template paths in TOML resolve from the source root. Configured generated
@@ -49,6 +54,7 @@ inventory/reference identity namespace (`Problems`).
 | --- | --- | --- |
 | `schema_version` | `1` | Required schema version; other values are rejected. |
 | `collections.main.enabled` | `true` | Enables this profile. |
+| `collections.main.validate_order_identifiers` | `true` | Rejects duplicate captured topic/problem order identifiers. Defaults to true when omitted from an external profile. |
 | `collections.main.root` | `"Problems"` | Source collection directory, relative to source root. |
 | `collections.main.identity_namespace` | `"Problems"` | Stable-reference namespace, separate from the profile key. |
 | `collections.main.directory_pattern` | See pattern below. | Regex matching topic/problem directories; it must define the six required named captures. |
@@ -67,13 +73,13 @@ inventory/reference identity namespace (`Problems`).
 | `collections.main.topic_display.hyphens_to_spaces` | `true` | Replaces hyphens with spaces in the displayed topic name. |
 | `render.pdflatex` | `"pdflatex"` | TeX executable selector; can be overridden by the supported environment variable or CLI option. |
 | `render.passes` | `3` | Positive number of TeX passes; zero is invalid. |
-| `output.book_dir` | `"archive"` | Output book directory, relative to the workspace. |
+| `output.book_dir` | `"archive"` for main; `"archivenew"` for staged | Output book directory, relative to the workspace. |
 | `output.driver` | `"archive/Archive.tex"` | Generated driver path, relative to the workspace and below `book_dir`. |
 | `output.pdf` | `"archive/Archive.pdf"` | Rendered PDF path, relative to the workspace. |
 | `output.inventory` | `"inventory.json"` | Inventory path, relative to the workspace. |
 | `output.downloads` | `"archive/Auxfiles/{topic}/{problem}/{filename}"` | Attachment destination template, relative to the workspace. |
 | `output.geometry` | `"archive/figure-geometry.tsv"` | Rendered figure-fit record path, relative to the workspace. |
-| `output.snapshot_root` | `"Problems"` | Private source-snapshot root, relative to the workspace. |
+| `output.snapshot_root` | Selected collection root (`"Problems"` or `"ProblemsNew"`) | Private source-snapshot root, relative to the workspace; keep it aligned with the selected collection root. |
 | `logging.level` | `"info"` | One of `trace`, `debug`, `info`, `warn`, `error`, or `off`. |
 | `logging.coloured` | `false` | Enables coloured logger output when true. |
 
@@ -82,6 +88,50 @@ The default discovery pattern is:
 ```toml
 directory_pattern = "^(?P<topic>(?P<topic_order>[0-9]{2})-(?P<topic_name>[^/]+))/(?P<problem>(?P<problem_order>[0-9]{3})-(?P<stem>[^/]+))$"
 ```
+
+## Staged profile
+
+The selected key `staged` has these embedded candidate defaults. Later config
+layers can override supported fields, including `enabled` and the validation
+boolean:
+
+| Field | Default | Meaning |
+| --- | --- | --- |
+| `collections.staged.enabled` | `true` | Enables this profile. |
+| `collections.staged.validate_order_identifiers` | `false` | Disables duplicate-order validation; unprefixed paths are allowed by the matcher independently of this flag. |
+| `collections.staged.root` | `"ProblemsNew"` | Candidate source tree relative to the checkout. |
+| `collections.staged.identity_namespace` | `"ProblemsNew"` | Stable-reference namespace, separate from the `staged` key. |
+| `collections.staged.directory_pattern` | See pattern below. | Captures empty orders for unprefixed paths and up to four leading characters for numeric-leading problem names. |
+| `collections.staged.exclude_directory_pattern` | `(^|/)(\.[^/]*|x[^/]*)(/|$)` | Same shipped hidden and `x` directory exclusions as `main`. |
+| `collections.staged.primary_template` | `"{stem}.tex"` | Same shipped primary filename template as `main`. |
+| `collections.staged.solution_template` | `"{stem}-Solution.tex"` | Same shipped optional solution filename template as `main`. |
+| `collections.staged.template_dirs` | `["books/staged", "archivenew"]` | Current templates first; fallback only when the first directory is absent. |
+| `collections.staged.header` | `"ArchiveNewHeader.tex"` | Header in the selected template directory. |
+| `collections.staged.placeholder` | `"nosolution.tex"` | Placeholder in the selected template directory. |
+| `collections.staged.encoding` | `"windows-1252"` | Same shipped text encoding as `main`. |
+| `collections.staged.script_extensions` | `["m"]` | Same shipped script suffix as `main`. |
+| `collections.staged.movie_extensions` | `["mov"]` | Same shipped movie suffix as `main`. |
+| `collections.staged.exclude_attachment_pattern` | `"(?i)^x"` | Same shipped attachment exclusion as `main`. |
+| `collections.staged.solution_script_pattern` | `(?i)sol\.m$` | Same shipped solution-script role pattern as `main`. |
+| `collections.staged.topic_display.remove_order_prefix` | `false` | Retains the complete topic directory name for display. |
+| `collections.staged.topic_display.hyphens_to_spaces` | `true` | Displays hyphens as spaces. |
+| `output.book_dir` | `"archivenew"` | Candidate output tree. |
+| `output.driver` | `"archivenew/ArchiveNew.tex"` | Generated candidate driver. |
+| `output.pdf` | `"archivenew/ArchiveNew.pdf"` | Rendered book for candidate additions. |
+| `output.downloads` | `"archivenew/Auxfiles/{topic}/{problem}/{filename}"` | Candidate attachment tree. |
+| `output.inventory` | `"inventory.json"` | Workspace-root inventory, same shipped value as `main`. |
+| `output.geometry` | `"archivenew/figure-geometry.tsv"` | Candidate figure-fit record. |
+| `output.snapshot_root` | `"ProblemsNew"` | Shipped private snapshot root for this profile; alternate snapshot-root mapping is not yet supported. |
+
+```toml
+directory_pattern = '^(?P<topic>(?P<topic_order>)(?P<topic_name>[^/]+))/(?P<problem>(?P<problem_order>(?:[0-9][^/]{0,3})?)(?P<stem>[^/]*))$'
+```
+
+Candidate order captures are retained in inventory and sorting remains byte
+lexical. The flag controls only duplicate-order validation; path safety, unique
+logical identities, references, selected inputs, encoding and attachment rules
+remain active. Set `collections.staged.validate_order_identifiers = true` to
+restore the additional uniqueness check.
 
 A configured directory pattern must define all six names `topic`,
 `topic_order`, `topic_name`, `problem`, `problem_order`, and `stem`. Primary and
@@ -121,7 +171,9 @@ rejected.
 All `output.*` paths resolve from the output workspace. `output.downloads`
 expands its template once for each attachment. The layout check rejects
 conflicts with the private snapshot, other generated files, and directory
-boundaries. A generated file may be below `output.book_dir` (the default driver,
+boundaries. Keep the shipped `output.snapshot_root` for the selected profile;
+alternate snapshot-root and source-layout remapping are not supported by the
+current profiles. A generated file may be below `output.book_dir` (the default driver,
 PDF, geometry, and downloads are); it cannot equal or be an ancestor of that
 directory. The command itself requires a new output workspace. Local
 source-checkout output must be a new physical child below `source/builds/` and

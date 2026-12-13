@@ -10,6 +10,7 @@ use std::path::{Component, Path, PathBuf};
 use toml::{Table, Value};
 
 const EMBEDDED_DEFAULT: &str = include_str!("../config/default.toml");
+const EMBEDDED_STAGED: &str = include_str!("../config/staged.toml");
 const ENV_PREFIX: &str = "PROBLEMARIUM_";
 const SUPPORTED_ENV: [&str; 4] = [
     "PROBLEMARIUM_RENDER_PDFLATEX",
@@ -78,6 +79,8 @@ pub struct Config {
 #[serde(deny_unknown_fields)]
 pub(crate) struct CollectionConfig {
     pub enabled: bool,
+    #[serde(default = "default_true")]
+    pub validate_order_identifiers: bool,
     pub root: String,
     pub identity_namespace: String,
     pub directory_pattern: String,
@@ -93,6 +96,10 @@ pub(crate) struct CollectionConfig {
     pub header: String,
     pub placeholder: String,
     pub topic_display: TopicDisplay,
+}
+
+fn default_true() -> bool {
+    true
 }
 
 #[derive(Debug, Clone, Deserialize)]
@@ -224,6 +231,10 @@ pub(crate) fn load(request: &ConfigRequest) -> Result<Config, ProblemariumError>
     }
 
     let mut merged = layer_from_str(EMBEDDED_DEFAULT, "embedded default")?;
+    if request.collection == "staged" {
+        let staged = layer_from_str(EMBEDDED_STAGED, "embedded staged profile")?;
+        overlay(&mut merged, &staged);
+    }
     let optional_file = source_root.join("problemarium.toml");
     if optional_file.exists() {
         overlay(&mut merged, &layer_from_file(&optional_file, true)?);

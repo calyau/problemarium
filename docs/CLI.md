@@ -1,9 +1,9 @@
 # Problemarium command line
 
-The Rust command builds the current main book from the supplied 2.0 source
-checkout. It is not a published binary or package. The command has two
-subcommands: `build` and `check`. It currently supports the `main` collection
-only; candidate additions are not yet supported as a Rust build.
+The Rust command builds the current main book or candidate additions to the
+main collection from the supplied 2.0 source checkout through the same `build`
+and `check` commands. It is not a published binary or package. Select the
+candidate additions with `--collection staged`.
 
 ## Build the command
 
@@ -51,6 +51,20 @@ Build a fresh rendered book from the checkout root:
 )
 ```
 
+For candidate additions to the main collection, select `staged` on both commands:
+
+```sh
+(
+  set -e
+  ./target/release/problemarium check --collection staged --source-root "$PWD"
+  PROB_OUTPUT="$PWD/builds/staged-$(date +%Y%m%d-%H%M%S)"
+  ./target/release/problemarium build --collection staged \
+    --source-root "$PWD" --output "$PROB_OUTPUT"
+  test -s "$PROB_OUTPUT/archivenew/ArchiveNew.pdf"
+  printf 'PDF: %s\n' "$PROB_OUTPUT/archivenew/ArchiveNew.pdf"
+)
+```
+
 Use a read-only readiness check before a requested PDF build:
 
 ```sh
@@ -87,7 +101,11 @@ selected engine.
 
 ## Configuration selection
 
-The default profile key is `main`. A source-root `problemarium.toml` is optional;
+The default profile key is `main`; pass `--collection staged` for candidate
+additions. Only the selected key chooses its embedded defaults. The staged
+profile uses `ProblemsNew` as its source root and reference namespace and
+defaults to `archivenew/ArchiveNew.pdf`. Its embedded settings follow common
+defaults and precede the optional source-root `problemarium.toml` overlay;
 `--config FILE` adds an explicit overlay. Supported environment values and then
 `--pdflatex` are applied afterward. Tables merge recursively; arrays and scalar
 values from later layers replace earlier values. The only supported

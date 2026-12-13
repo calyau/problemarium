@@ -1,10 +1,10 @@
-# Build the main book with Rust
+# Build Problemarium books with Rust
 
-The current Rust builder creates the main Problemarium book on macOS and Linux.
-The command is available from the supplied unreleased 2.0 source checkout;
-there is no published binary or package. Rust support currently covers the
-`main` collection profile. Candidate additions under `ProblemsNew/` and the
-saved products under `books/staged/` are not yet supported as Rust builds.
+The current Rust builder creates the main Problemarium book and candidate
+additions to that collection on macOS and Linux through one pipeline. The
+command is available from the supplied unreleased 2.0 source checkout; there is
+no published binary or package. Select candidate additions with
+`--collection staged`.
 
 ## Build and check
 
@@ -28,6 +28,21 @@ output path. The shell stops after the first unsuccessful step.
     --source-root "$PWD" \
     --output "$PROB_OUTPUT"
   printf 'PDF: %s\n' "$PROB_OUTPUT/archive/Archive.pdf"
+)
+```
+
+For candidate additions, select the staged profile for both readiness and
+build. Its default output is `archivenew/ArchiveNew.pdf` beneath the new
+workspace:
+
+```sh
+(
+  set -e
+  ./target/release/problemarium check --collection staged --source-root "$PWD"
+  PROB_OUTPUT="$PWD/builds/staged-$(date +%Y%m%d-%H%M%S)"
+  ./target/release/problemarium build --collection staged \
+    --source-root "$PWD" --output "$PROB_OUTPUT"
+  printf 'PDF: %s\n' "$PROB_OUTPUT/archivenew/ArchiveNew.pdf"
 )
 ```
 
@@ -59,14 +74,16 @@ inputs and template paths are rejected. If source inputs change while a build
 is being copied or checked, the build reports a source-change error and retains
 available failure evidence.
 
-A full output workspace normally contains:
+A full output workspace normally contains the selected profile's book tree:
+`archive/` for `main`, or `archivenew/` for `staged`. It also contains:
 
-- `archive/Archive.tex` and, after a successful rendered build,
-  `archive/Archive.pdf`;
+- the generated driver and, after a successful rendered build, PDF under the
+  selected book tree (`archive/Archive.tex` and `archive/Archive.pdf` for main;
+  `archivenew/ArchiveNew.tex` and `archivenew/ArchiveNew.pdf` for staged);
 - `inventory.json` and `build-record.json` at the workspace root;
-- `archive/Auxfiles/<topic>/<problem>/<filename>` download files;
-- `archive/figure-geometry.tsv` after rendering; and
-- TeX pass logs under `archive/`.
+- `<book-dir>/Auxfiles/<topic>/<problem>/<filename>` download files;
+- `<book-dir>/figure-geometry.tsv` after rendering; and
+- TeX pass logs under the selected book directory.
 
 The inventory describes the workspace that produced it. Source filenames and
 source-relative paths refer to the selected checkout; generated destinations
@@ -92,6 +109,24 @@ Each problem records whether a solution is `absent`, `placeholder`, or
 a placeholder is identified separately. `nonempty` means only that the file
 contains material, not that the solution is complete or correct. Solution
 headings and associated solution-script listings remain in all three states.
+
+## Candidate additions
+
+The `staged` configuration key selects source root `ProblemsNew` and reference
+namespace `ProblemsNew`; the key and namespace are separate values. The default
+template pair is `books/staged/ArchiveNewHeader.tex` and
+`books/staged/nosolution.tex`, with absence-only fallback to the complete pair
+under `archivenew/`. The output tree is `archivenew/`, with default filename
+`ArchiveNew.pdf`.
+
+Candidate addition paths may have unprefixed topic/problem names and distinct problem
+directories with the same captured leading order text. The staged profile
+keeps byte-lexical ordering and disables only duplicate order-identifier
+validation; path safety, unique logical identities, reference validation,
+solution states, figures, and attachment roles remain checked. An explicit
+`collections.staged.validate_order_identifiers = true` restores that extra
+uniqueness check. These defaults describe the shipped additions book; alternate
+TeX layouts and snapshot-root remapping are not yet supported.
 
 The selected profile controls the source directory pattern, file templates,
 encoding, script and movie extensions, exclusions, and display-name

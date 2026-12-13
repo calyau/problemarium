@@ -1,14 +1,15 @@
 ---
 name: generate-pdf
-description: Build and verify Problemarium's main PDF with the Rust command in the supplied 2.0 source checkout.
+description: Build and verify Problemarium's main or staged PDF with the Rust command in the supplied 2.0 source checkout.
 ---
 
 # Generate a Problemarium PDF
 
 Use this guide when someone asks to generate or verify a Problemarium book.
-The Rust builder currently supports the main book only; candidate additions
-are not yet supported as a Rust build. The command is available in the supplied
-unreleased 2.0 source checkout, not as a published download.
+The Rust builder supports the `main` book and candidate additions to the main
+collection in the supplied unreleased 2.0 source checkout; it is not a published
+download. Use `main` by default or select candidate additions with
+`--collection staged`.
 
 Read [BUILDING](../../BUILDING.md) for the output and inventory contract,
 [CLI](../../CLI.md) for command/result behavior,
@@ -75,6 +76,22 @@ consistently as the shell variable passed to `--output`:
 )
 ```
 
+For candidate additions, use the same pipeline with `--collection staged` and
+its matching output path:
+
+```sh
+(
+  set -e
+  problemarium="${PROB_BIN:-$PWD/target/release/problemarium}"
+  "$problemarium" check --collection staged --source-root "$PWD"
+  PROB_OUTPUT="$PWD/builds/staged-$(date +%Y%m%d-%H%M%S)"
+  "$problemarium" build --collection staged \
+    --source-root "$PWD" --output "$PROB_OUTPUT"
+  test -s "$PROB_OUTPUT/archivenew/ArchiveNew.pdf"
+  printf 'PDF: %s\n' "$PROB_OUTPUT/archivenew/ArchiveNew.pdf"
+)
+```
+
 The compiled command uses Rust and compiler versions embedded at build time.
 A real rendered build needs the selected TeX executable, adjacent `kpsewhich`,
 and the seven packages documented in [setup](setup.md). Use
@@ -97,7 +114,8 @@ Parse the command's result rather than inferring success from an output path.
 For JSON mode, capture stdout as one JSON document and keep stderr separate.
 Report the actual exit status, selected source identity, output path, `rendered`
 value, counts, artifact hashes, and any diagnostic or retained stage. Keep the
-PDF together with `archive/Auxfiles/`; include root `inventory.json` and
+PDF together with the selected profile's `archive/Auxfiles/` or
+`archivenew/Auxfiles/`; include root `inventory.json` and
 `build-record.json` when sharing provenance. Do not replace the saved products
 under `books/` as part of ordinary generation.
 

@@ -94,11 +94,10 @@ controlled fixture executables instead of querying a host TeX installation. A
 shallow checkout without that Git object cannot run these selected tests. They
 do not fetch references from the network.
 
-This selector covers focused library/CLI/output behavior; it is not full
-migration or PDF-parity acceptance. Additional reference-comparison coverage
-is being converted to preserved fixtures and remains a separately tracked
-acceptance requirement. Do not use this command as proof that all repository
-tests or full-book comparison gates have passed.
+This selector covers focused library/CLI/output behavior; it explicitly
+excludes complete candidate coverage, migration validation, and real-PDF parity
+acceptance. It is not proof that all repository tests or full-book comparison
+gates have passed.
 
 See [CLI](../../CLI.md) for supported runtime behavior and
 [CONFIGURATION](../../CONFIGURATION.md) for profile settings.

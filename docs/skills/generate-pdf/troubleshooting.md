@@ -13,7 +13,7 @@ error. See [CLI](../../CLI.md) for the full result envelope and exits, and
 | Code | What to check |
 | --- | --- |
 | `E_ARGUMENT` | Re-read `problemarium --help` or the relevant subcommand help. `build` requires a new `--output`; `check` does not accept `--output` or `--generate-only`. CLI usage errors exit 2. |
-| `E_CONFIG` | Read the reported message and cause. Check TOML types and field names, `schema_version`, positive `render.passes`, logging level, regular expressions, required captures, relative paths, and only the four supported `PROBLEMARIUM_*` names. The last configuration layer wins; false is a real override. |
+| `E_CONFIG` | Read the reported message and cause. Check TOML types and field names, `schema_version`, positive `render.passes`, logging level, regular expressions, required captures, relative paths, and only the four supported `PROBLEMARIUM_*` names. `main` defaults to validating unique order captures; `staged` does not, and `collections.staged.validate_order_identifiers = true` enables that check. The last configuration layer wins; false is a real override. |
 | `E_INPUT` | Check the selected collection and exact filenames. The primary file, selected template pair, and referenced files must be readable with exact case. Source symlinks are rejected. An existing incomplete preferred template directory is an error; fallback is only for a missing candidate. Unknown or disabled profile keys also fail here. |
 | `E_SOURCE_CHANGED` | The selected input or template census changed or became unreadable while it was being checked or copied. Stop edits to those inputs, preserve any retained stage, then retry with a fresh output after the source is stable. |
 | `E_ENCODING` | The selected text must use the supported Windows-1252 conversion. Undefined bytes are reported with their offset. Non-UTF-8 paths or supported environment values report byte details; `path_bytes_hex` is an exact path-byte representation where available. Inspect original bytes before editing or recoding them. |
@@ -39,8 +39,8 @@ retained stage until its logs and generated driver have been inspected.
 
 ## Generated PDF and download checks
 
-A generated PDF should be kept beside its nested `archive/Auxfiles/` tree. If a
-script download does not work, compare the PDF URI with the inventory's
+A generated PDF should be kept beside its nested `archive/Auxfiles/` tree for
+`main` or `archivenew/Auxfiles/` for `staged`. If a script download does not work, compare the PDF URI with the inventory's
 attachment destination and confirm the matching bytes were copied. The tested
 PDF.js 6.5.438 workflow requires its configured `docBaseUrl` set to the loaded
 PDF URL at `webviewerloaded` and serves the bundle over loopback HTTP. Generic

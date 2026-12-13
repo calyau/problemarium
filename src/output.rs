@@ -886,6 +886,7 @@ fn write_build_record(
             "source_root": config.source_root(),
             "collection_settings": {
                 "enabled": config.collection().enabled,
+                "validate_order_identifiers": config.collection().validate_order_identifiers,
                 "root": config.collection().root,
                 "identity_namespace": config.collection().identity_namespace,
                 "directory_pattern": config.collection().directory_pattern,

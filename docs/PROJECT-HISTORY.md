@@ -87,10 +87,9 @@ material, a superseded book, and old build files moved into `old/`, while
 `docs/` became the home for current project documentation.
 
 Historical saved workspaces use the established `archive/` name for the main
-book and `archivenew/` for candidate additions. The current Rust main-book
-builder writes to `archive/`; it does not yet build candidate additions. In the
-repository, current templates and saved products live under `books/`; see the
-[layout and move record](../old/README.md).
+book and `archivenew/` for candidate additions. The Rust builder uses these
+profile-specific output trees. In the repository, current templates and saved
+products live under `books/`; see the [layout and move record](../old/README.md).
 
 ## Maintenance and source records
 
@@ -108,14 +107,16 @@ and [source notices](provenance/SOURCE-NOTICES.md).
 ## Rust main-book builder in 2.0 development
 
 The supplied 2.0 development source checkout includes an unreleased Rust
-command that builds the current main book. Its `build` command supports real
-TeX rendering or explicit generate-only output, and its read-only `check`
-command verifies selected source and TeX readiness. The Rust profile currently
-supports the main collection; there is no published 2.0 binary or install
-package. The command and its result/configuration contracts are documented in
+command that builds the current main book and candidate additions to the main
+collection through one pipeline. Its `build` command supports real TeX rendering or explicit
+generate-only output, and its read-only `check` command verifies selected
+source and TeX readiness. Select candidate additions with `--collection
+staged`; that profile uses `ProblemsNew` and defaults to `archivenew/`. There is
+no published 2.0 binary or install package. The command and its
+result/configuration contracts are documented in
 the [CLI guide](CLI.md) and [BUILDING guide](BUILDING.md).
 
-Candidate-additions generation and substantially alternate layouts remain
-unsupported in the current Rust builder. Distributable builds and problem/topic
-maintenance commands also remain future work. These boundaries describe
-software delivery, not a change to the teaching material or its ownership.
+Substantially alternate TeX and snapshot layouts, distributable builds, and
+problem/topic maintenance commands remain future work. These boundaries
+describe software delivery, not a change to the teaching material or its
+ownership.

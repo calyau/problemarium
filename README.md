@@ -64,10 +64,11 @@ the source-build, TeX-runtime, and development-test prerequisites. Use
 The checked-in [main book](books/main/) and
 [candidate-additions book](books/staged/) are saved products. A fresh Rust
 build writes to a new output workspace; it does not replace those saved books.
-The Rust builder currently supports the main collection only. Candidate
-additions are not yet supported as a Rust build.
+The same Rust pipeline supports the `main` collection and candidate additions
+to that collection. Select those additions explicitly with `--collection staged`;
+it writes by default to `archivenew/ArchiveNew.pdf`.
 
-## Ask an LLM to build the main book
+## Ask an LLM to build a book
 
 Give the LLM the source checkout and ask it to read
 [`docs/skills/generate-pdf/SKILL.md`](docs/skills/generate-pdf/SKILL.md). The
@@ -76,10 +77,10 @@ to include when handing back a PDF.
 
 ## Build notes
 
-- A Rust output workspace contains `archive/Archive.tex`, a rendered
-  `archive/Archive.pdf` when rendering was requested and succeeded, a
-  workspace-root `inventory.json`, `build-record.json`, TeX logs and nested
-  `archive/Auxfiles/<topic>/<problem>/<filename>` downloads.
+- A Rust output workspace contains the selected driver and PDF under
+  `archive/` (`main`) or `archivenew/` (`staged`), a workspace-root
+  `inventory.json` and `build-record.json`, TeX logs, and nested
+  `<book-dir>/Auxfiles/<topic>/<problem>/<filename>` downloads.
 - Keep the PDF with its adjacent `Auxfiles/` directory when sharing it. The
   tested PDF.js relative-link configuration and its limits are described in
   [`docs/BUILDING.md`](docs/BUILDING.md).
@@ -98,15 +99,15 @@ to include when handing back a PDF.
 | Location | Contents |
 | --- | --- |
 | `Problems/` | Main collection of problem statements, solutions, figures, and scripts. |
-| `ProblemsNew/` | Source collection for candidate additions; not yet supported by the Rust builder. |
+| `ProblemsNew/` | Source collection for candidate additions selected with `--collection staged`. |
 | [books/main](books/main/) | Main templates and saved PDF/driver/inventory/downloads. |
 | [books/staged](books/staged/) | Templates and saved PDF/driver/inventory for candidate additions to the main collection. |
 | [docs](docs/) | Current project documentation and usage guides. |
 | [old](old/README.md) | Historical manuals, unused material, and superseded products. |
 
-Fresh Rust build workspaces use `archive/` for the main book. In the repository,
-current templates and saved products live under `books/`; see the
-[layout history](old/README.md).
+Fresh Rust build workspaces use `archive/` for the main book and `archivenew/`
+for candidate additions selected with `--collection staged`. In the repository, current templates and saved
+products live under `books/`; see the [layout history](old/README.md).
 
 ## Copyright and credits
 

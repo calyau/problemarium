@@ -83,7 +83,10 @@ fn discover_inner(
                 ));
             }
             let topic_order = capture(&captures, "topic_order", &problem_path)?;
-            if !seen_topic_orders.insert(topic_order.to_owned()) && topic_captures.is_none() {
+            if collection.validate_order_identifiers
+                && !seen_topic_orders.insert(topic_order.to_owned())
+                && topic_captures.is_none()
+            {
                 return Err(ProblemariumError::new(
                     ErrorCode::Input,
                     Stage::Discovery,
@@ -92,7 +95,9 @@ fn discover_inner(
                 ));
             }
             let problem_order = capture(&captures, "problem_order", &problem_path)?;
-            if !seen_problem_orders.insert(problem_order.to_owned()) {
+            if collection.validate_order_identifiers
+                && !seen_problem_orders.insert(problem_order.to_owned())
+            {
                 return Err(ProblemariumError::new(
                     ErrorCode::Input,
                     Stage::Discovery,
