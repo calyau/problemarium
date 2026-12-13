@@ -1,11 +1,11 @@
 # Slice3 — Portable main consumer and reader acceptance
 
 status: reopened for authorized docs and approved-grammar correction
-plan-version: 1.2
+plan-version: 1.3
 source: 2e5ec8302601301f284b063b1b8bdd6da52399bb
 reference: fc63ef9fc03a65a6cf740666341f5c5db5be926f
 source-worktree: /Users/oubiwann/lab/calyau/problemarium/.worktrees/release-2.0.x
-assignment: cc-prompt-iteration02.md
+assignment: cc-prompt-iteration03.md
 
 ## Capability and authority
 
@@ -169,7 +169,8 @@ are separated, with main-only unreleased product scope and no fake downloads.
 | --- | --- | --- | --- |
 | cc-prompt.md | 2026-12-12 | Initial portable consumer evidence | Accepted at2e5ec83; original evidence retained |
 | cc-prompt-iteration01.md | 2026-12-12 | cc-prompt.md; explicit Duncan Rust-first docs request | Docs candidate95cdb17 returned; current integration review pending |
-| cc-prompt-iteration02.md | 2026-12-12 | cc-prompt-iteration01.md; restore explicit approved download grammar | Active runtime correction under standing Arc1 authority |
+| cc-prompt-iteration02.md | 2026-12-12 | cc-prompt-iteration01.md; restore explicit approved download grammar | Candidate9e5c263 returned; independent current-runtime verification active |
+| cc-prompt-iteration03.md | 2026-12-12 | cc-prompt-iteration02.md; preserve Duncan candidate-additions wording | Active one-row README correction only |
 
 ## Approved-grammar correction checkpoint — 2026-12-12
 
@@ -197,3 +198,12 @@ default real-TeX/export regression prove their distinct claims. Immutable2e
 consumer/80UI evidence stays pinned and unchanged; current source proof is
 separate. ArcDOD Duncan review remains pending; no remote action or Arc2/M2.
 
+
+## Final wording correction checkpoint — 2026-12-12
+
+Runtime candidate9e5c263 is clean, CC Mac63/nativeLinux65 gates passed; CDC
+independent exact-commit reproduction is active. Iteration03 changes only the
+README books/staged description to Duncan's retained candidate-additions-to-
+the-main-collection wording. It gets a separate source commit; runtime proofs
+remain9e and immutable consumer proofs remain2e. No repeated runtime matrix
+for the prose-only descendant; pending independent and Duncan gates remain.
