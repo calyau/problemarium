@@ -2,7 +2,7 @@
 
 status: engineering complete; pending Duncan composition review
 
-A1-01 through A1-08 are done; A1-DOD remains open for Duncan review. See [arc plan](arc-plan.md) and the
+A1-01..06/A1-08 are done; A1-07 docs correction and A1-DOD Duncan review remain open. See [arc plan](arc-plan.md) and the
 [project ledger](../ledger.md). Future evidence must name its source revision,
 runtime and scope, and distinguish implementation attestation from independent
 reproduction.
@@ -19,7 +19,7 @@ and accepted slice records govern.
 | A1-04 | All main figures and downloads remain correct. | Whole-main figure geometry/render review and every attachment path/role/hash; relocated reader actions. | serious | P3-09/10 | done | [Full main geometry/export proof](slice02-complete-main/cdc-verification.md); [80 actual reader downloads](slice03-portable-main/cdc-verification.md) | slice02-complete-main; slice03-portable-main |
 | A1-05 | All supported build failures and competing publications preserve inputs and outputs. | Failure injections, snapshots, source-change checks, cancellation and the inherited concurrent-publication cases on macOS/Linux. | serious | P3-11/12/13/14/18 | done | [S1 safety/failure matrix](slice01-first-pdf/cdc-verification.md); [unchanged 2e5 runtime gates](slice02-complete-main/cdc-verification.md); [real full-engine interruptions](slice03-portable-main/cdc-verification.md) | slice01-first-pdf; slice03-portable-main |
 | A1-06 | The complete main book works on both supported operating systems. | Independent actual macOS and strict case-sensitive Linux runs with exact-case TeX behavior and documented tool versions. | serious | P3-07/11/17 | done | [Independent native Mac/Linux consumer proof](slice03-portable-main/cdc-verification.md) | slice03-portable-main |
-| A1-07 | Machine output and source-facing documentation describe the delivered implementation. | CLI success/failure/format/help examples, JSON parsing, log isolation, inventories, Cargo/rustdoc gates, Rust/real-TeX CI alongside Perl, current build docs/LLM skill and docs readback. | serious | P3-15/17 | done | [CLI/docs/Cargo/CI review](slice02-complete-main/cdc-verification.md); [consumer workflow](slice03-portable-main/cdc-verification.md) | all slices |
+| A1-07 | Machine output and source-facing documentation describe the delivered implementation. | CLI success/failure/format/help examples, JSON parsing, log isolation, inventories, Cargo/rustdoc gates, Rust/real-TeX CI alongside Perl, current build docs/LLM skill and docs readback. | serious | P3-15/17 | open | Rust-first docs iteration01 pending; prior runtime proof retained. [CLI/docs/Cargo/CI review](slice02-complete-main/cdc-verification.md); [consumer workflow](slice03-portable-main/cdc-verification.md) | all slices |
 | A1-08 | Credits, content pin, and pending owner decisions remain accurate. | Scoped source diff, retained original refs/notices, exact README credits and About/history boundary, selected pin and any content-change rerun record. | serious | P3-20 | done | [Source/reference/credit review](slice02-complete-main/cdc-verification.md); [final consumer provenance](slice03-portable-main/cdc-verification.md) | all slices |
 | A1-DOD | The slices compose into the full main Rust builder. | Independent integration-pin full run, all arc/project-row reconciliation, and Duncan review. | serious | P3-A1 | open | [Separate integrated composition passed](closing-report.md); Duncan review pending | arc composition |
 

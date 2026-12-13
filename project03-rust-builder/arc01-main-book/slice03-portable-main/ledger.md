@@ -1,7 +1,9 @@
 # Portable main acceptance ledger
 
-status: closed
-All eight rows independently accepted at2e5ec83; see [CDC verification](cdc-verification.md).
+status: reopened for authorized docs correction
+Original eight-row runtime/consumer proof is independently accepted at2e5ec83.
+S3-07/DOD documentation acceptance is reopened by explicit Duncan request;
+prior proof remains retained in [CDC verification](cdc-verification.md).
 
 | ID | Criterion | Verify | Origin | Status | Evidence |
 | --- | --- | --- | --- | --- | --- |
@@ -11,5 +13,5 @@ All eight rows independently accepted at2e5ec83; see [CDC verification](cdc-veri
 | S3-04 | All local actions actually download in supported viewer. | Two separate official PDF.js configured loopback UI runs:40actualDOMclick/downloads per native-generated PDF, exact filename/bytes/hash, no viewer errors/external visits; limits explicit. | A1-04/06/P3-10 | done | [Independent CDC verification](cdc-verification.md) |
 | S3-05 | Full real-engine interruption preserves source and prior outputs. | INT/TERM both OS after actual nonempty pass log/running renderer;130/143, real retained logs/stage, stopped/reaped owned processes, no publication/artifact claims, unchanged tracked inputs/old sentinel. | A1-05/P3-11/12/14/18 | done | [Independent CDC verification](cdc-verification.md) |
 | S3-06 | Built command works without runtime build/interpreter lookup. | PATH=/nonexistent check/render with absoluteTeX; generate-only with missingrenderer, no source .git/Cargo metadata; retain installed-tools limitation and source audit. | A1-06/07/P3-03/17 | done | [Independent CDC verification](cdc-verification.md) |
-| S3-07 | Handoff and inherited runtime integrity are honest. | Consumer README/reproduce commands, actual versions/source/sha records, credits/history unchanged, retained S2gates scoped, no new unsafe/dependency/source edits or remote action; no universal reader claim. | A1-07/08/P3-15/17/20 | done | [Independent CDC verification](cdc-verification.md) |
-| S3-DOD | Independent reviewer accepts portable consumer increment. | CDC fresh native workflow+80actualdownloads/row walk, CC bubble-up and CDC retrospective; Arc composition/Operator gate retained. | A1-06 | done | [Independent CDC verification](cdc-verification.md) |
+| S3-07 | Handoff and inherited runtime integrity are honest. | Consumer README/reproduce commands, actual versions/source/sha records, credits/history unchanged, retained S2gates scoped, no new unsafe/dependency/source edits or remote action; no universal reader claim. | A1-07/08/P3-15/17/20 | open | Runtime/consumer proof retained; Rust-first docs iteration01 pending independent review |
+| S3-DOD | Independent reviewer accepts portable consumer increment. | CDC fresh native workflow+80actualdownloads/row walk, CC bubble-up and CDC retrospective; Arc composition/Operator gate retained. | A1-06 | open | Runtime/consumer proof retained; Rust-first docs iteration01 pending independent review |

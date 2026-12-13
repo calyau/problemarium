@@ -100,3 +100,11 @@ All eight S3 rows are independently done at2e5ec83, with no deferral or new
 Operator gate. The [CDC retrospective](cdc-retrospective.md) is complete. S3 is
 closed. Main-book portability/reader evidence bubbles up to Arc1; the separate
 Arc composition run and existing Duncan review are not slice self-signoff.
+
+## Subsequent docs correction — 2026-12-12
+
+The above native/runtime/reader proof remains accepted at2e5. Duncan subsequently
+requested Rust-first product documentation. S3-07/DOD documentation and A1-07
+are reopened under cc-prompt-iteration01.md; see current slice plan/ledger.
+No product runtime or durable PDF bytes change is assigned. ArcDOD remains
+pending Duncan review after the corrected docs have independent verification.

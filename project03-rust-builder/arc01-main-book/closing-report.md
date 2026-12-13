@@ -108,3 +108,11 @@ complete/proposed-done, not formally accepted/closed. Stop at the authorized
 Arc1 endpoint; no new implementation approval/model choice is being requested.
 
 Operator composition review: PENDING (Duncan).
+
+## Subsequent docs correction — 2026-12-12
+
+The above native/runtime/reader proof remains accepted at2e5. Duncan subsequently
+requested Rust-first product documentation. S3-07/DOD documentation and A1-07
+are reopened under cc-prompt-iteration01.md; see current slice plan/ledger.
+No product runtime or durable PDF bytes change is assigned. ArcDOD remains
+pending Duncan review after the corrected docs have independent verification.

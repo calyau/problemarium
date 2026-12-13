@@ -5,7 +5,7 @@ project: project03-rust-builder
 status: active
 created: 2026-11-30
 revised: 2026-12-12
-plan-version: 1.11
+plan-version: 1.12
 owner: Duncan McGreggor
 content-owner: David Trumper
 target-version: 2.0.0
@@ -581,3 +581,19 @@ No additional reviewer context was commissioned; Duncan owns that recorded
 gate. No Arc2/M2, push/tag/publication or Rust-to-protected merge is authorized.
 Prior assignment/open-row paragraphs are historical checkpoints; current tables
 and this endpoint disposition govern.
+
+## Rust-first docs correction checkpoint — 2026-12-12
+
+Duncan explicitly requested reworking documentation for the new software. The
+focused correction belongs to S3 consumer handoff (S3-07/DOD) and Arc A1-07,
+not a new feature arc or Arc3 packaging dispatch. Current assignment:
+arc01-main-book/slice03-portable-main/cc-prompt-iteration01.md (Project3-relative),
+predecessor accepted cc-prompt.md. It changes only README/current product docs,
+adds an actual configuration reference and separately labelled Perl guide.
+Same CDC6.1SolHigh/CC6LunaHigh on release/2.0.x; no new model/agent/remote action.
+Runtime2e5/native/UI/consumer evidence is retained unchanged. Source docs get a
+new commit and independent executable-example/link/anchor/content review; docs
+acceptance is open until that correction passes. Exactcredits/teaching/history
+records remain protected. ArcDOD Duncan review remains pending, Arc2/M2 closed
+to execution. Ordinary source-build/compiled-runtime/development prerequisites
+are separated, with main-only unreleased product scope and no fake downloads.

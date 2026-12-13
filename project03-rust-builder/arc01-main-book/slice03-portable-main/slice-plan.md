@@ -1,11 +1,11 @@
 # Slice3 — Portable main consumer and reader acceptance
 
-status: closed
-plan-version: 1.0
+status: reopened for authorized docs correction
+plan-version: 1.1
 source: 2e5ec8302601301f284b063b1b8bdd6da52399bb
 reference: fc63ef9fc03a65a6cf740666341f5c5db5be926f
 source-worktree: /Users/oubiwann/lab/calyau/problemarium/.worktrees/release-2.0.x
-assignment: cc-prompt.md
+assignment: cc-prompt-iteration01.md
 
 ## Capability and authority
 
@@ -146,3 +146,26 @@ All eight rows independently accepted at2e5ec83 after native consumer, full
 real-engine interruption and80actual reader downloads; CC return/bubble-up and
 CDC retrospective reviewed. See cdc-verification.md. No source change or
 deferral. Existing Arc composition/Duncan gate remains separately pending.
+
+## Rust-first docs correction checkpoint — 2026-12-12
+
+Duncan explicitly requested reworking documentation for the new software. The
+focused correction belongs to S3 consumer handoff (S3-07/DOD) and Arc A1-07,
+not a new feature arc or Arc3 packaging dispatch. Current assignment:
+arc01-main-book/slice03-portable-main/cc-prompt-iteration01.md (Project3-relative),
+predecessor accepted cc-prompt.md. It changes only README/current product docs,
+adds an actual configuration reference and separately labelled Perl guide.
+Same CDC6.1SolHigh/CC6LunaHigh on release/2.0.x; no new model/agent/remote action.
+Runtime2e5/native/UI/consumer evidence is retained unchanged. Source docs get a
+new commit and independent executable-example/link/anchor/content review; docs
+acceptance is open until that correction passes. Exactcredits/teaching/history
+records remain protected. ArcDOD Duncan review remains pending, Arc2/M2 closed
+to execution. Ordinary source-build/compiled-runtime/development prerequisites
+are separated, with main-only unreleased product scope and no fake downloads.
+
+## Assignment history
+
+| Assignment | Date | Predecessor / reason | Disposition |
+| --- | --- | --- | --- |
+| cc-prompt.md | 2026-12-12 | Initial portable consumer evidence | Accepted at2e5ec83; original evidence retained |
+| cc-prompt-iteration01.md | 2026-12-12 | cc-prompt.md; explicit Duncan Rust-first docs request | Active docs correction; S3-07/DOD reopened |
