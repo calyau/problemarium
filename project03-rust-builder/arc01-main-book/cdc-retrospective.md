@@ -60,3 +60,12 @@ through the public pipeline repaired it without expanding into future TeX
 layout work. Keep source-readback and point-of-use examples together in this
 project; a passing API test does not establish that the primary docs teach it.
 No global methodology change or new investigation is proposed.
+
+## Rust-only docs correction — 2026-12-13
+
+The superseding owner decision is now implemented in current guidance rather
+than left as a future note. Exact retired-record witnesses preserve history;
+source census and selective executable proof kept the correction proportional.
+Future Arc2 owns both-parity fixture/CI replacement and conditional retirement,
+not another permission request or opportunistic feature arc. Current runtime
+and original consumer evidence retain their pins.

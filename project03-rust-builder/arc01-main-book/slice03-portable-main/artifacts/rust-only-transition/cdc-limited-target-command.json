@@ -1,0 +1,19 @@
+{
+  "runtime_pin": "9e5c26346af9ec19948403b9d37f0b3ef0e8ad8c",
+  "command": [
+    "cargo",
+    "test",
+    "--locked",
+    "--lib",
+    "--test",
+    "cli",
+    "--test",
+    "output"
+  ],
+  "source": "/var/folders/_j/0spgkqmj781_drg31_1tzgtr0000gn/T/problemarium-p3-cdc-docs-vhs5l4fr/mac/source",
+  "guarded_names": [
+    "perl",
+    "perl5.44.0"
+  ],
+  "guard_scope": "PATH-first named lookup only; source/process inspection supplements this; no physical absence or full-suite claim"
+}

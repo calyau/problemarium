@@ -131,3 +131,38 @@ record.
 ## CC iteration03 return — README wording
 
 Committed the one-row correction as `764e3bfdbc92365d9b5ad54727dec7f424436125` (`docs: clarify staged book contents`), parent `9e5c26346af9ec19948403b9d37f0b3ef0e8ad8c`. The `books/staged` row now reads “Templates and saved PDF/driver/inventory for candidate additions to the main collection.” The existing link resolves to `books/staged/`; the copyright/credits suffix is byte-identical to the parent. `git diff --check` passed and the source worktree is clean. This is a README-only documentation descendant; runtime gates were not rerun, and CDC's independent runtime verification remains attributed to `9e5c263`.
+
+
+## CC iteration04 — Rust-only active documentation (proposed return)
+
+The documentation candidate is committed as `6383dfbe942868a73f33643fa026afe98a95c7bc` (`docs: make active guidance Rust-only`), parent `764e3bfdbc92365d9b5ad54727dec7f424436125`, on `release/2.0.x`. The source worktree is clean. Exact scope is 12 updated active documentation/index files and four witness-verified Markdown deletions; no product code, tests, CI, teaching payload, saved products, raw import helper/manifest, or remote state changed. Runtime remains pinned to `9e5c263`; no full runtime matrix was repeated for this docs-only correction.
+
+| Reopened row | CC proposed evidence | State |
+| --- | --- | --- |
+| S3-07 | Active README, CLI/build/configuration guides, skill, setup and troubleshooting now describe the Rust main-only workflow and its real output/error/reader contracts. The test command is explicitly limited. Actual help, readiness, and generate-only examples passed. | Proposed done |
+| S3-DOD | Exact 16-path allowlist and all deletion witnesses verified; all 14 active Markdown files scanned, 62 local links/two anchors resolve, no retired active commands/links remain. The focused selected tests pass 43/43 with no ignored cases. | Awaiting CDC review |
+| A1-07 | Product-facing documentation describes the delivered Rust main builder and does not claim unsupported candidate generation or interpreter-independent full-suite acceptance. Existing source oracles and CI remain untouched under the conditional migration plan. | Proposed done for this documentation pass |
+| A1-08 | README copyright/credits body is byte-identical; only the two named utility examples were removed from its license paragraph. Confirmed people, attribution boundaries, correction facts, exact source-register labels, original notice conditions, and deferred owner decisions remain. | Proposed done |
+
+### Bubble-up to Arc 1
+
+The current product documentation now has one active Rust workflow. Historical publishing and teaching-correction facts remain in neutral, accurate summaries, while the four old command/import records are retained in Git history rather than redirected into a new current manual. The conditional migration evidence is deliberately separate: `docs/provenance/import_archive.py` and its test still refer to the removed generated import record, and the historical helper/manifest, code, source-comparison tests, CI and old payloads remain for the later replacement-coverage and retirement sequence. No old run is relabeled as Rust evidence.
+
+The main-book capability is documented as supported; candidate additions under `books/staged/` remain saved candidate material and are not represented as a second Rust workflow. Candidate PDF parity and fixture/coverage/CI replacement remain future Arc2/P3-21/22 conditions before the already-authorized retirement. This pass creates no runtime feature or additional arc scope.
+
+### Evidence inventory
+
+- Source commit: `6383dfbe942868a73f33643fa026afe98a95c7bc`; exact changed-path inventory is the commit diff.
+- Test and CLI results, active-Markdown scan, rights/history checks, retained conditional residuals, and source identity: [`artifacts/execution-log.md`](artifacts/execution-log.md).
+- Existing deletion witnesses: `artifacts/rust-only-transition/retired-doc-witnesses.json`.
+- Prior runtime, parity and reader evidence remains at its earlier pins; no new output bundle was created.
+
+CDC independent review and row disposition remain pending. No planning files were staged or committed by CC.
+
+## CDC iteration04 disposition — 2026-12-13
+
+Accepted6383dfb after independent final source/rights/history/nav/preservation
+review and selected43-test proof at unchanged9e. All reopened slice/arc technical
+rows are done; see [CDC verification](cdc-verification.md#rust-only-docs-correction--2026-12-13).
+CC proposed-return wording above remains historical attestation. Conditional
+P3-21/22 and existing ArcDOD Duncan judgment remain open at their proper scope.

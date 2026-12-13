@@ -2,7 +2,7 @@
 
 status: active
 created: 2026-11-30
-revised: 2026-12-12
+revised: 2026-12-13
 project: project03-rust-builder
 
 The [project plan](project-plan.md) defines scope and authority.
@@ -126,3 +126,14 @@ is not relabelled as complete retirement. P3-20 exact-byte wording is superseded
 only for language-specific active references, retaining people/rights/facts.
 Both-parity deletion is already conditionally authorized, not a new approval
 request. Current turn changes docs/plans only; actual code/oracles/CI stay.
+
+## Rust-only docs accepted — 2026-12-13
+
+Current active documentation is independently accepted at6383dfb, runtime9e
+unchanged. Main-book P3-15/17/20 portions include the current Rust-only guidance,
+limited-selector prerequisites, preserved people/rights/teaching facts and exact
+retired-record witnesses. All1936 protected files remain unchanged. Shared
+whole-project obligations stay open; P3-21/22 specifically remain open for
+both-parity fixture/CI migration and already-authorized retirement in future
+Arc2. P3-A1/A1-DOD await the existing Duncan composition review.26stable IDs
+remain; this correction closes no future/staged/package criterion.

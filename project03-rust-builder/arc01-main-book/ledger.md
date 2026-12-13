@@ -2,7 +2,8 @@
 
 status: engineering complete; pending Duncan composition review
 
-A1-01..06 remain done; A1-07/08 documentation/rights transition and A1-DOD Duncan review are open. See [arc plan](arc-plan.md) and the
+A1-01..08 are done after the independently accepted Rust-only docs correction;
+A1-DOD Duncan review remains open. See [arc plan](arc-plan.md) and the
 [project ledger](../ledger.md). Future evidence must name its source revision,
 runtime and scope, and distinguish implementation attestation from independent
 reproduction.
@@ -19,8 +20,8 @@ and accepted slice records govern.
 | A1-04 | All main figures and downloads remain correct. | Whole-main figure geometry/render review and every attachment path/role/hash; relocated reader actions. | serious | P3-09/10 | done | [Full main geometry/export proof](slice02-complete-main/cdc-verification.md); [80 actual reader downloads](slice03-portable-main/cdc-verification.md) | slice02-complete-main; slice03-portable-main |
 | A1-05 | All supported build failures and competing publications preserve inputs and outputs. | Failure injections, snapshots, source-change checks, cancellation and the inherited concurrent-publication cases on macOS/Linux. | serious | P3-11/12/13/14/18 | done | [S1 safety/failure matrix](slice01-first-pdf/cdc-verification.md); [unchanged 2e5 runtime gates](slice02-complete-main/cdc-verification.md); [real full-engine interruptions](slice03-portable-main/cdc-verification.md) | slice01-first-pdf; slice03-portable-main |
 | A1-06 | The complete main book works on both supported operating systems. | Independent actual macOS and strict case-sensitive Linux runs with exact-case TeX behavior and documented tool versions. | serious | P3-07/11/17 | done | [Independent native Mac/Linux consumer proof](slice03-portable-main/cdc-verification.md) | slice03-portable-main |
-| A1-07 | Machine output and source-facing documentation describe the delivered implementation. | CLI success/failure/format/help examples, JSON parsing, log isolation, inventories, Cargo/rustdoc gates, Rust/real-TeX CI alongside Perl, current build docs/LLM skill and docs readback. | serious | P3-15/17 | open | [Rust-first docs and current runtime independently verified](slice03-portable-main/cdc-verification.md#docs-and-approved-grammar-corrections); prior runtime proof retained. [CLI/docs/Cargo/CI review](slice02-complete-main/cdc-verification.md); [consumer workflow](slice03-portable-main/cdc-verification.md) | all slices |
-| A1-08 | Credits, content pin, and pending owner decisions remain accurate. | Scoped source diff, retained original refs/notices, exact README credits and About/history boundary, selected pin and any content-change rerun record. | serious | P3-20 | open | [Source/reference/credit review](slice02-complete-main/cdc-verification.md); [final consumer provenance](slice03-portable-main/cdc-verification.md) | all slices |
+| A1-07 | Machine output and source-facing documentation describe the delivered implementation. | CLI success/failure/format/help examples, JSON parsing, log isolation, inventories, Cargo/rustdoc gates, Rust/real-TeX CI alongside Perl, current build docs/LLM skill and docs readback. | serious | P3-15/17 | done | [Rust-only docs/rights independently accepted](slice03-portable-main/cdc-verification.md#rust-only-docs-correction--2026-12-13); original runtime/consumer proof retained | all slices |
+| A1-08 | Credits, content pin, and pending owner decisions remain accurate. | Scoped source diff, retained original refs/notices, exact README credits and About/history boundary, selected pin and any content-change rerun record. | serious | P3-20 | done | [Rust-only docs/rights independently accepted](slice03-portable-main/cdc-verification.md#rust-only-docs-correction--2026-12-13); original runtime/consumer proof retained | all slices |
 | A1-DOD | The slices compose into the full main Rust builder. | Independent integration-pin full run, all arc/project-row reconciliation, and Duncan review. | serious | P3-A1 | open | [Separate integrated composition passed](closing-report.md); Duncan review pending | arc composition |
 
 ## Repository refresh — 2026-12-08
@@ -84,3 +85,10 @@ Historical2e consumer/80UI proof and earlier checkpoints retain their pins.
 A1-07/08 reopened only for the explicitly changed active-doc/reference/rights
 policy. All source/native/reader proof remains pinned; conditional final purge
 belongs to P3-21/22 in future Arc2, not a current deletion or new approval gate.
+
+## Rust-only docs reclosure — 2026-12-13
+
+A1-07/08 are independently done at docs6383dfb/runtime9e; all eight technical
+rows done. Only A1-DOD remains open for the existing Duncan composition review.
+The14-file active-doc cleanup is complete; future P3-21/22 retirement and
+fixture/CI replacement remain open, without a new deletion permission gate.

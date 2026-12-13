@@ -1,0 +1,62 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.13s
+     Running unittests src/lib.rs (target/debug/deps/problemarium-086f112c79644260)
+
+running 8 tests
+test discovery::tests::template_expansion_reports_unavailable_capture ... ok
+test spawn::tests::child_directory_descriptor_is_owned_and_above_standard_streams ... ok
+test discovery::tests::template_expansion_does_not_reparse_capture_values ... ok
+test discovery::tests::filename_interpolation_still_rejects_paths ... ok
+test directory::tests::rejects_parent_and_absolute_relative_paths ... ok
+test directory::tests::low_level_component_rejects_slash_dot_and_symlink_paths ... ok
+test output::descriptor_publication_tests::destination_must_open_as_the_same_real_directory ... ok
+test directory::tests::parent_entry_must_still_name_the_held_directory ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/cli.rs (target/debug/deps/cli-092248f8e8cc2c59)
+
+running 20 tests
+test output_containment_resolves_symlinks_before_parent_components ... ok
+test missing_explicit_config_and_existing_output_have_structured_failures ... ok
+test local_builds_output_rejects_dotdot_and_source_directed_symlinks ... ok
+test clap_errors_keep_bootstrap_format_separate_from_argument_validity ... ok
+test local_output_cannot_overlap_selected_collection_or_template_roots ... ok
+test check_rejects_undefined_cp1252_header_bytes_before_tool_queries ... ok
+test generate_only_returns_the_original_flat_json_envelope ... ok
+test config_overlays_preserve_false_zero_empty_arrays_and_quoted_environment_text ... ok
+test unknown_configuration_names_fail_but_unrelated_non_utf8_environment_is_ignored ... ok
+test config_sources_overlay_in_order_with_cwd_file_and_source_anchored_paths ... ok
+test builds_subtree_is_the_only_allowed_physical_local_output ... ok
+test macos_bare_pdflatex_falls_back_after_path_search ... ok
+test check_reports_selected_source_changes_during_tool_probes ... ok
+test check_uses_path_candidate_and_names_packages_in_text_output ... ok
+test check_queries_readiness_without_publishing_or_mutating_selected_source ... ok
+test check_drains_large_stdout_and_stderr_while_returning_the_version_line ... ok
+test check_failures_keep_check_envelope_and_reject_build_only_arguments ... ok
+test check_names_missing_kpsewhich_and_nonzero_package_queries ... ok
+test check_shares_config_file_environment_and_cli_tool_precedence ... ok
+test check_int_and_term_stop_the_owned_query_process_group ... ok
+
+test result: ok. 20 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 5.98s
+
+     Running tests/output.rs (target/debug/deps/output-e1bc4f968298bfaa)
+
+running 15 tests
+test configured_inventory_collisions_fail_before_publication_but_renamed_paths_work ... ok
+test missing_output_parent_is_created_without_changing_the_caller_directory ... ok
+test source_change_during_snapshot_copy_is_reported_without_publication ... ok
+test source_change_during_render_is_reported_without_publication ... ok
+test output_parent_symlink_retarget_does_not_redirect_publication ... ok
+test distinct_writers_publish_one_complete_unmixed_winner ... ok
+test moved_stage_basename_replacement_never_publishes_or_writes_through_replacement ... ok
+test competing_builds_publish_at_most_one_complete_directory ... ok
+test late_empty_and_sentinel_destinations_keep_identity_and_bytes ... ok
+test broken_pipe_does_not_change_success_or_failure_status ... ok
+test nonzero_renderer_parent_cannot_leave_term_ignoring_descendant ... ok
+test interrupt_cancellation_kills_owned_group_and_returns_interrupt_status ... ok
+test cancellation_kills_term_ignoring_descendant_and_reaps_direct_renderer ... ok
+test sigint_and_sigterm_during_renderer_version_stop_the_owned_group ... ok
+test successful_renderer_passes_do_not_leave_owned_descendants ... ok
+
+test result: ok. 15 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 6.97s
+

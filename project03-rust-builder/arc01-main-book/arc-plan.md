@@ -4,7 +4,7 @@ arc: arc01-main-book
 project: project03-rust-builder
 status: engineering complete; proposed-done pending Duncan composition review
 created: 2026-11-30
-revised: 2026-12-12
+revised: 2026-12-13
 plan-version: 1.15
 source-reference: fc63ef9fc03a65a6cf740666341f5c5db5be926f
 planning-base: eb8f4bf
@@ -16,7 +16,8 @@ PDF, its generated inputs, inventory, geometry, and canonical downloads. The
 CLI reads TOML, reports machine results, preserves input, and publishes only
 a complete output to a destination it can atomically claim.
 
-The integration destination is release/2.0.x at2e5ec83. All three slices are
+The integration destination is release/2.0.x at6383dfb; runtime9e5c263 and
+original consumer/native/UI proof2e5ec83 retain their separate pins. All three slices are
 independently accepted; final Arc composition/Duncan review remains pending.
 
 ## Inputs and applicability
@@ -461,3 +462,16 @@ agents, push/tag/PR/protected merge/publication or M2 implementation.
 Version1.15 (2026-12-13), S3 iteration04: user explicitly replaces dual-workflow
 docs with Rust-only active guidance. Record conditional future retirement in
 project plan/ledger; no Arc2 implementation begins here.
+
+## Rust-only docs independently accepted — 2026-12-13
+
+Iteration04/source6383dfb is independently accepted; runtime9e and original
+native/consumer/UI2e evidence retain their pins. Active14-file docs cleanup,
+62links/2anchors,43limited tests and1936protected-file preservation pass; see
+[CDC verification](slice03-portable-main/cdc-verification.md#rust-only-docs-correction--2026-12-13).
+S3-07/DOD and A1-07/08 are reclosed; all three slices/eight arc technical rows
+are done. Only A1-DOD/P3-A1 Duncan composition review remains. P3-21/22 stay
+OPEN for future both-parity fixture/CI replacement and already-authorized
+whole-product retirement. Actual code/oracles/CI remain unchanged now; no new
+deletion gate, Arc2 runtime work or remote action. This acceptance supersedes
+earlier transition-pending checkpoints.

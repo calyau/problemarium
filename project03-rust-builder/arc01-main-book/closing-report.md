@@ -3,7 +3,7 @@
 status: engineering complete; proposed-done pending Duncan composition review
 assembler: CDC /root/project03_cdc, selected gpt-6.1-sol High
 implementer: CC /root/project03_cdc/cc_slice01, selected gpt-6-luna High
-final source: 764e3bfdbc92365d9b5ad54727dec7f424436125 on release/2.0.x
+final source: 6383dfbe942868a73f33643fa026afe98a95c7bc on release/2.0.x
 runtime implementation/proof: 9e5c26346af9ec19948403b9d37f0b3ef0e8ad8c
 Rust-first docs base: 95cdb17118ac2441c904acf238a0635b3c16279f
 teaching/reference: fc63ef9fc03a65a6cf740666341f5c5db5be926f
@@ -17,14 +17,15 @@ geometry and40canonical downloads. It exposes read-only discovery/validation
 and readiness, isolated machine results, coherent private snapshots and safe
 no-replace publication. Source/old-output preservation and real cancellation
 are independently evidenced on Mac/native Linux. Product docs now lead with
-the actual unreleased main-only Rust workflow and separate the maintained
-Perl main/candidate-additions and maintenance tools.
+the actual unreleased main-only Rust workflow; active README/docs/LLM/move-map
+contain no Perl or legacy-tool instructions/references. Actual code/oracles/CI
+remain deliberately intact pending future both-parity fixture/CI retirement.
 
 | Slice | Accepted result | Independent record |
 | --- | --- | --- |
 | S1 |13rows; two exact real specimens plus lifecycle/config/source/publication foundation; Duncan explicitly accepted. | [S1 verification](slice01-first-pdf/cdc-verification.md) |
 | S2 |10rows;213ordered problems/20topics/40exports/683pages; reconciled current-main readiness/local builds. | [S2 verification](slice02-complete-main/cdc-verification.md) |
-| S3 |8rows; actual native consumer workflows, real full-engine INT/TERM and80actual reader downloads at2e; authorized docs/grammar corrections independently accepted at9e/764e. | [S3 verification](slice03-portable-main/cdc-verification.md) |
+| S3 |8rows; actual native consumer workflows, real full-engine INT/TERM and80actual reader downloads at2e; authorized grammar at9e and Rust-only docs at6383dfb independently accepted. | [S3 verification](slice03-portable-main/cdc-verification.md) |
 
 A1-01..08 are done. A1-03 includes the repaired approved literal/{capture}/
 doubled-brace grammar, with inserted values appended once through both original
@@ -107,3 +108,19 @@ No additional reviewer context was commissioned; Duncan owns the recorded
 A1-DOD review gate. This corrected result is ready for his composition review.
 
 Operator composition review: PENDING (Duncan).
+
+## Current Rust-only docs disposition — 2026-12-13
+
+Docs6383dfb is independently accepted:14active Markdown files, zero retired-
+language/tool references,62local links/2anchors, exact people/rights/teaching
+review and1936protected entries unchanged. The newly documented limited43-test
+selector passed independently at unchanged runtime9e; it is not advertised as
+full migration/parity acceptance. [Current proof](slice03-portable-main/cdc-verification.md#rust-only-docs-correction--2026-12-13)
+keeps all prior complete native/PDF/80-reader evidence at its original pins.
+The durable2e consumer has not been edited or regenerated.
+
+S3/all8arc technical rows are done. P3-21/22 remain open for future both-book
+parity, captured-fixture/coverage/CI replacement and authorized whole-product
+retirement; code/tests/CI/raw metadata/old payloads were not deleted now. Arc2
+runtime implementation remains outside this turn. A1-DOD/P3-A1 still require
+Duncan's recorded composition review; no new approval gate or remote action.

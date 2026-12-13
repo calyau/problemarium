@@ -1,9 +1,9 @@
 # Slice3 — Portable main consumer and reader acceptance
 
-status: reopened for authorized Rust-only documentation transition
+status: independently closed after Rust-only documentation correction
 plan-version: 1.5
 original-consumer-source: 2e5ec8302601301f284b063b1b8bdd6da52399bb
-current-source: 764e3bfdbc92365d9b5ad54727dec7f424436125
+current-source: 6383dfbe942868a73f33643fa026afe98a95c7bc
 runtime-correction-source: 9e5c26346af9ec19948403b9d37f0b3ef0e8ad8c
 reference: fc63ef9fc03a65a6cf740666341f5c5db5be926f
 source-worktree: /Users/oubiwann/lab/calyau/problemarium/.worktrees/release-2.0.x
@@ -173,7 +173,7 @@ are separated, with main-only unreleased product scope and no fake downloads.
 | cc-prompt-iteration01.md | 2026-12-12 | cc-prompt.md; explicit Duncan Rust-first docs request | Accepted docs base95cdb17, incorporated and independently verified in final764e |
 | cc-prompt-iteration02.md | 2026-12-12 | cc-prompt-iteration01.md; restore explicit approved download grammar | Accepted runtime9e5c263 by independent CDC63/65 and public workflow proof |
 | cc-prompt-iteration03.md | 2026-12-12 | cc-prompt-iteration02.md; preserve Duncan candidate-additions wording | Accepted docs764e3bf by independent exact one-row/static review |
-| cc-prompt-iteration04.md | 2026-12-13 | cc-prompt-iteration03.md; explicit Rust-only product direction supersedes retained dual-workflow docs | Active docs-only cleanup; future retirement conditional |
+| cc-prompt-iteration04.md | 2026-12-13 | cc-prompt-iteration03.md; explicit Rust-only product direction supersedes retained dual-workflow docs | Accepted6383dfb; future retirement conditional |
 
 ## Approved-grammar correction checkpoint — 2026-12-12
 
@@ -258,3 +258,16 @@ and source/index ownership. Source baseline764e3bf/runtime9e; protectedfc63
 refs and unrelated Project1/2 dirt remain preserved. Current assignment:
 arc01-main-book/slice03-portable-main/cc-prompt-iteration04.md. No new models,
 agents, push/tag/PR/protected merge/publication or M2 implementation.
+
+## Rust-only docs independently accepted — 2026-12-13
+
+Iteration04/source6383dfb is independently accepted; runtime9e and original
+native/consumer/UI2e evidence retain their pins. Active14-file docs cleanup,
+62links/2anchors,43limited tests and1936protected-file preservation pass; see
+[CDC verification](cdc-verification.md#rust-only-docs-correction--2026-12-13).
+S3-07/DOD and A1-07/08 are reclosed; all three slices/eight arc technical rows
+are done. Only A1-DOD/P3-A1 Duncan composition review remains. P3-21/22 stay
+OPEN for future both-parity fixture/CI replacement and already-authorized
+whole-product retirement. Actual code/oracles/CI remain unchanged now; no new
+deletion gate, Arc2 runtime work or remote action. This acceptance supersedes
+earlier transition-pending checkpoints.

@@ -1,0 +1,31 @@
+{
+  "runtime_pin": "9e5c26346af9ec19948403b9d37f0b3ef0e8ad8c",
+  "targets": [
+    "lib",
+    "cli",
+    "output"
+  ],
+  "results": [
+    [
+      "ok",
+      "8",
+      "0",
+      "0"
+    ],
+    [
+      "ok",
+      "20",
+      "0",
+      "0"
+    ],
+    [
+      "ok",
+      "15",
+      "0",
+      "0"
+    ]
+  ],
+  "passed": 43,
+  "guard_invoked": false,
+  "full_migration_suite_claimed": false
+}

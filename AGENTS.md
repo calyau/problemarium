@@ -313,3 +313,16 @@ and source/index ownership. Source baseline764e3bf/runtime9e; protectedfc63
 refs and unrelated Project1/2 dirt remain preserved. Current assignment:
 arc01-main-book/slice03-portable-main/cc-prompt-iteration04.md. No new models,
 agents, push/tag/PR/protected merge/publication or M2 implementation.
+
+## Rust-only docs independently accepted — 2026-12-13
+
+Iteration04/source6383dfb is independently accepted; runtime9e and original
+native/consumer/UI2e evidence retain their pins. Active14-file docs cleanup,
+62links/2anchors,43limited tests and1936protected-file preservation pass; see
+[CDC verification](project03-rust-builder/arc01-main-book/slice03-portable-main/cdc-verification.md#rust-only-docs-correction--2026-12-13).
+S3-07/DOD and A1-07/08 are reclosed; all three slices/eight arc technical rows
+are done. Only A1-DOD/P3-A1 Duncan composition review remains. P3-21/22 stay
+OPEN for future both-parity fixture/CI replacement and already-authorized
+whole-product retirement. Actual code/oracles/CI remain unchanged now; no new
+deletion gate, Arc2 runtime work or remote action. This acceptance supersedes
+earlier transition-pending checkpoints.

@@ -52,3 +52,15 @@ through the public pipeline repaired it without expanding into future TeX
 layout work. Keep source-readback and point-of-use examples together in this
 project; a passing API test does not establish that the primary docs teach it.
 No global methodology change or new investigation is proposed.
+
+## Rust-only direction follow-through — 2026-12-13
+
+The new owner direction replaced the earlier dual-workflow retention policy.
+A narrow16-path docs correction removed current operational/historical command
+records without rewriting their evidence; exact Git/hash witnesses and retained
+teaching/rights summaries preserve truth. Current source/process inspection
+found the useful limited43-test selector's real MacTeX prerequisite, which now
+appears beside the command. Separate active-doc cleanliness from conditional
+whole-product retirement: retained executable oracles/CI cannot truthfully be
+called removed until both parities and their replacement coverage are proved.
+No new global method, investigation or permission gate is proposed.
