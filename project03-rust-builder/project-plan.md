@@ -5,7 +5,7 @@ project: project03-rust-builder
 status: active
 created: 2026-11-30
 revised: 2026-12-12
-plan-version: 1.14
+plan-version: 1.15
 owner: Duncan McGreggor
 content-owner: David Trumper
 target-version: 2.0.0
@@ -209,8 +209,8 @@ Project/arc composition rows remain open. Later arcs retain roadmap-level detail
 | Arc | Usable capability and intended destination | Required inputs |
 | --- | --- | --- |
 | arc01-main-book | Build the complete main PDF through the Rust CLI, including default TOML, inventory, attachments, JSON results, actual rendering, and safe publication. Deliver source, user docs, and tests on the eventual 2.0 development branch. | Reviewed design and ledger, selected source/content pin, selected dependency/toolchain versions, execution authority and contributor assignments. |
-| arc02-configured-collections | Build the staged collection through the same pipeline and build equivalent fixtures from substantially different configured directory layouts. Complete the layout contract across discovery, TeX, downloads, and output. Deliver on the same development branch. | Independently accepted Arc 1 pipeline and its default-layout comparison. |
-| arc03-distributable-builder | Provide locally built release binaries and install/use instructions for macOS and Linux. Demonstrate both complete books using those binaries in clean consumer locations and independently verify project composition. | Accepted Arc 1 and Arc 2 capabilities, selected target architectures, available real runtimes and pdflatex dependencies. |
+| arc02-configured-collections | Build the staged collection through the same pipeline and build equivalent fixtures from substantially different configured directory layouts. Complete the layout contract across discovery, TeX, downloads, and output. After both book parities and replacement-fixture/CI validation, execute the authorized whole-product Perl retirement (P3-21/22); deliver on the same development branch. | Independently accepted Arc 1 pipeline and its default-layout comparison. |
+| arc03-distributable-builder | Provide locally built release binaries and install/use instructions for macOS and Linux. Demonstrate both complete books using those binaries in clean consumer locations, verify product/package/test trees contain no Perl code or oracle references, and independently verify project composition. | Accepted Arc 1 and Arc 2 capabilities, selected target architectures, available real runtimes and pdflatex dependencies. |
 
 Arc 1 should be split into reviewable slices that each render a real, useful
 input population. Its first increment may be a small existing topic fixture
@@ -301,7 +301,9 @@ History/provenance belongs in docs/PROJECT-HISTORY.md and docs/provenance/;
 preserve copyright and credits exactly unless Duncan authorizes a change.
 Do not restore the removed personal friendship section. Rust usage should
 extend the existing build docs and LLM generation skill, with setup and
-troubleshooting kept consistent and Perl reference instructions still usable.
+troubleshooting kept consistent. The earlier requirement to keep Perl reference
+instructions usable in the active docs is superseded by the Dec13 Rust-only
+product direction below; exact prior evidence remains in history/planning.
 Use `PROB_OUTPUT` in new shell examples; it is a shell variable, not a Rust
 configuration environment key.
 
@@ -643,3 +645,94 @@ solely for the existing Duncan composition review of this assembled corrected
 result. No extra reviewer context was commissioned. Arc2/M2, packaging, remote
 actions and protected-branch changes remain unauthorized. Earlier pending-
 correction paragraphs are historical checkpoints, not current holds.
+
+## Rust-only product direction — 2026-12-13
+
+Duncan explicitly directed: “we're completely dropping Perl” and “nothing
+written in Perl, nothing referencing Perl”; actual code is deleted once PDF
+generation parity holds, with old branches available for reference. This
+supersedes earlier dual-workflow/reference-documentation retention policy.
+
+Immediate authorized work is current README/docs/LLM cleanup on release/2.0.x:
+remove even negative language mentions, legacy filenames/commands/crosslinks
+and the separate PERL guide; no replacement legacy manual elsewhere in the
+product tree. Retire exact dated command/import records from current docs,
+preserving their prior-branch/planning witnesses and truthful teaching/history/
+rights summaries. People, teaching facts, source terms and unresolved scientific
+questions remain; no new licensing conclusion. Exact prior README bytes are
+superseded only where removing the language-specific references requires it.
+
+Actual .pl/.pm/.t code, current CI, Rust comparison oracles, raw historical
+manifest/helper and old payloads remain unchanged in this turn. Main parity is
+verified; candidate-additions/staged parity remains open in Arc2. This turn
+authorizes no Arc2 runtime or fixture-migration implementation. Current full
+regression requirements remain truthful in planning, not falsely advertised as
+interpreter-independent in user/developer operational docs.
+
+Future Arc2 execution must establish both PDF parities, capture/review preserved
+content/hash/semantic fixtures and replace all retained acceptance/CI coverage,
+then execute the already-authorized whole-product retirement. No new deletion
+permission or David mathematical review is required. Existing substantive
+quality and composition gates remain; no disabled-test or dropped-coverage
+shortcut. Unique teaching material is not deleted merely because it is under
+old/. Git history/orphan planning evidence remains truthful and outside the
+product-tree purge. Arc3 verifies pure-Rust source/package/consumer delivery.
+
+Same selected CDC gpt-6.1-sol High and CC gpt-6-luna High, existing worktrees
+and source/index ownership. Source baseline764e3bf/runtime9e; protectedfc63
+refs and unrelated Project1/2 dirt remain preserved. Current assignment:
+arc01-main-book/slice03-portable-main/cc-prompt-iteration04.md. No new models,
+agents, push/tag/PR/protected merge/publication or M2 implementation.
+
+## Conditional retirement implementation boundary
+
+Arc2 sequence: retain the historical executable only while independently
+comparing both full books; capture and validate main/candidate reference content,
+ordered inventory/reference/solution states, driver/text/geometry/URI/export
+hashes and source identities. Convert Rust comparison tests to versioned
+teaching/content/hash/semantic fixtures whose exact historical provenance stays
+in prior branches/planning; do not relabel old generated evidence Rust-authored.
+Map every current test/CI obligation to equivalent Rust/fixture coverage. Builder
+and source-preservation guarantees may not disappear. Old maintenance/import
+capabilities not promised by Rust M1 retire explicitly with their tools/tests;
+this does not authorize inventing M2 replacement APIs to preserve an obsolete
+command. Any still-promised uncovered behavior keeps the quality gate open.
+
+After BOTH main and candidate full-PDF parity plus meaningful replacement
+fixture/CI validation, execute deletion under Duncan's existing conditional
+authorization, without another permission or mathematics gate. Keep alternate-
+layout acceptance obligations intact. Retirement is not limited to wrappers:
+
+- Inventory all tracked .pl/.pm/.t and extensionless/shebang helpers, including
+  root Archive/ArchiveNew/replacement programs, lib/Problemarium and old helpers.
+- Replace historical executable lookups/extractions/names/messages in Rust
+  tests/build.rs and shared fixtures with the captured data oracles; keep
+  positive/negative/source/race/cancellation/real-TeX coverage and denominators.
+- Remove obsolete CI interpreter installs, setup action, syntax/prove/generation
+  jobs and implicit test prerequisites only after replacement Rust+real-TeX CI
+  checks validate both corpora. Do not disable/ignore tests to make a green run.
+- Inspect old/Documentation .tex/PDF manuals, old generated logs/drivers/books,
+  docs references, source/template tool comments, archived metadata and nested
+  archives. Retire software/manual/reference payloads precisely; preserve unique
+  teaching data, source notices and relevant scientific/source-question records.
+- Retire the current raw import manifest and import helper/reference tests
+  (docs/provenance/archive-manifest.json, import_archive.py and
+  t/test_import_archive.py) or preserve only genuinely current, language-neutral
+  fixtures with reviewed scope. Original exact records stay in prior branches/
+  planning; do not rewrite their facts to fake an originally Rust-only import.
+- Scan the complete tracked product/package tree, documentation text and
+  relevant extracted PDF/archive text for actual language/code/oracle references.
+  Classify real references rather than deleting innocent words such as hyperlink
+  or entire old/ directories. Verify no residual code, commands, metadata links
+  or dependency lookup remains and both current Rust books/tests/CI still work.
+
+Arc3 then proves local packages/binaries and both full books from clean consumer
+locations with only documented Rust build/TeX runtime prerequisites; no retired
+interpreter/code/oracle is required by consumers or the complete validation
+suite. Installed OS tools are not claimed physically absent merely from PATH
+proof. No remote publishing action is implied by this roadmap change.
+
+Version1.15 (2026-12-13): direct Operator Rust-only direction, surfaced during
+Arc1 documentation handoff. Replaces dual-workflow active documentation now;
+adds conditional Arc2 retirement/P3-21/22 and Arc3 pure-Rust product checks.
+No current runtime/CI/code deletion or new execution arc is authorized.

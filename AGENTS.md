@@ -275,3 +275,41 @@ solely for the existing Duncan composition review of this assembled corrected
 result. No extra reviewer context was commissioned. Arc2/M2, packaging, remote
 actions and protected-branch changes remain unauthorized. Earlier pending-
 correction paragraphs are historical checkpoints, not current holds.
+
+## Rust-only product direction — 2026-12-13
+
+Duncan explicitly directed: “we're completely dropping Perl” and “nothing
+written in Perl, nothing referencing Perl”; actual code is deleted once PDF
+generation parity holds, with old branches available for reference. This
+supersedes earlier dual-workflow/reference-documentation retention policy.
+
+Immediate authorized work is current README/docs/LLM cleanup on release/2.0.x:
+remove even negative language mentions, legacy filenames/commands/crosslinks
+and the separate PERL guide; no replacement legacy manual elsewhere in the
+product tree. Retire exact dated command/import records from current docs,
+preserving their prior-branch/planning witnesses and truthful teaching/history/
+rights summaries. People, teaching facts, source terms and unresolved scientific
+questions remain; no new licensing conclusion. Exact prior README bytes are
+superseded only where removing the language-specific references requires it.
+
+Actual .pl/.pm/.t code, current CI, Rust comparison oracles, raw historical
+manifest/helper and old payloads remain unchanged in this turn. Main parity is
+verified; candidate-additions/staged parity remains open in Arc2. This turn
+authorizes no Arc2 runtime or fixture-migration implementation. Current full
+regression requirements remain truthful in planning, not falsely advertised as
+interpreter-independent in user/developer operational docs.
+
+Future Arc2 execution must establish both PDF parities, capture/review preserved
+content/hash/semantic fixtures and replace all retained acceptance/CI coverage,
+then execute the already-authorized whole-product retirement. No new deletion
+permission or David mathematical review is required. Existing substantive
+quality and composition gates remain; no disabled-test or dropped-coverage
+shortcut. Unique teaching material is not deleted merely because it is under
+old/. Git history/orphan planning evidence remains truthful and outside the
+product-tree purge. Arc3 verifies pure-Rust source/package/consumer delivery.
+
+Same selected CDC gpt-6.1-sol High and CC gpt-6-luna High, existing worktrees
+and source/index ownership. Source baseline764e3bf/runtime9e; protectedfc63
+refs and unrelated Project1/2 dirt remain preserved. Current assignment:
+arc01-main-book/slice03-portable-main/cc-prompt-iteration04.md. No new models,
+agents, push/tag/PR/protected merge/publication or M2 implementation.

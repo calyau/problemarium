@@ -1,13 +1,13 @@
 # Slice3 — Portable main consumer and reader acceptance
 
-status: closed
-plan-version: 1.4
+status: reopened for authorized Rust-only documentation transition
+plan-version: 1.5
 original-consumer-source: 2e5ec8302601301f284b063b1b8bdd6da52399bb
 current-source: 764e3bfdbc92365d9b5ad54727dec7f424436125
 runtime-correction-source: 9e5c26346af9ec19948403b9d37f0b3ef0e8ad8c
 reference: fc63ef9fc03a65a6cf740666341f5c5db5be926f
 source-worktree: /Users/oubiwann/lab/calyau/problemarium/.worktrees/release-2.0.x
-assignment: cc-prompt-iteration03.md
+assignment: cc-prompt-iteration04.md
 
 ## Capability and authority
 
@@ -173,6 +173,7 @@ are separated, with main-only unreleased product scope and no fake downloads.
 | cc-prompt-iteration01.md | 2026-12-12 | cc-prompt.md; explicit Duncan Rust-first docs request | Accepted docs base95cdb17, incorporated and independently verified in final764e |
 | cc-prompt-iteration02.md | 2026-12-12 | cc-prompt-iteration01.md; restore explicit approved download grammar | Accepted runtime9e5c263 by independent CDC63/65 and public workflow proof |
 | cc-prompt-iteration03.md | 2026-12-12 | cc-prompt-iteration02.md; preserve Duncan candidate-additions wording | Accepted docs764e3bf by independent exact one-row/static review |
+| cc-prompt-iteration04.md | 2026-12-13 | cc-prompt-iteration03.md; explicit Rust-only product direction supersedes retained dual-workflow docs | Active docs-only cleanup; future retirement conditional |
 
 ## Approved-grammar correction checkpoint — 2026-12-12
 
@@ -219,3 +220,41 @@ preserves exact credits/historical records while updating the current milestone.
 It does not prohibit the subsequently authorized corrections or silently drop
 source integrity. See cdc-verification.md#docs-and-approved-grammar-corrections.
 ArcDOD Duncan review remains pending; no next-arc or remote action.
+
+## Rust-only product direction — 2026-12-13
+
+Duncan explicitly directed: “we're completely dropping Perl” and “nothing
+written in Perl, nothing referencing Perl”; actual code is deleted once PDF
+generation parity holds, with old branches available for reference. This
+supersedes earlier dual-workflow/reference-documentation retention policy.
+
+Immediate authorized work is current README/docs/LLM cleanup on release/2.0.x:
+remove even negative language mentions, legacy filenames/commands/crosslinks
+and the separate PERL guide; no replacement legacy manual elsewhere in the
+product tree. Retire exact dated command/import records from current docs,
+preserving their prior-branch/planning witnesses and truthful teaching/history/
+rights summaries. People, teaching facts, source terms and unresolved scientific
+questions remain; no new licensing conclusion. Exact prior README bytes are
+superseded only where removing the language-specific references requires it.
+
+Actual .pl/.pm/.t code, current CI, Rust comparison oracles, raw historical
+manifest/helper and old payloads remain unchanged in this turn. Main parity is
+verified; candidate-additions/staged parity remains open in Arc2. This turn
+authorizes no Arc2 runtime or fixture-migration implementation. Current full
+regression requirements remain truthful in planning, not falsely advertised as
+interpreter-independent in user/developer operational docs.
+
+Future Arc2 execution must establish both PDF parities, capture/review preserved
+content/hash/semantic fixtures and replace all retained acceptance/CI coverage,
+then execute the already-authorized whole-product retirement. No new deletion
+permission or David mathematical review is required. Existing substantive
+quality and composition gates remain; no disabled-test or dropped-coverage
+shortcut. Unique teaching material is not deleted merely because it is under
+old/. Git history/orphan planning evidence remains truthful and outside the
+product-tree purge. Arc3 verifies pure-Rust source/package/consumer delivery.
+
+Same selected CDC gpt-6.1-sol High and CC gpt-6-luna High, existing worktrees
+and source/index ownership. Source baseline764e3bf/runtime9e; protectedfc63
+refs and unrelated Project1/2 dirt remain preserved. Current assignment:
+arc01-main-book/slice03-portable-main/cc-prompt-iteration04.md. No new models,
+agents, push/tag/PR/protected merge/publication or M2 implementation.

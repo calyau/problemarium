@@ -585,3 +585,16 @@ S2 ledger10 rows are open; current assignment is its cc-prompt.md. No new
 Operator gate is added for S2; independent CDC review closes it. Existing Arc1
 Duncan/composition gates remain. Full-main portability/reader composition is S3;
 Arc2/M2 and publication/protected-branch changes remain unauthorized.
+
+## Rust-only retirement transition — 2026-12-13
+
+Duncan's latest product direction supersedes retaining a live reference
+implementation or language-specific guide in the final product. Current
+retirement mechanics and complete conditional scan/coverage checklist are
+authoritative in project-plan.md, Conditional retirement implementation boundary.
+Before deleting executables, capture meaningful content/hash/semantic and real
+PDF fixtures at actual source/engine pins, independently verify them against
+both reference books, and migrate comparisons without dropping coverage or
+claiming captured historical output was produced by Rust. Preserve original
+provenance outside the product tree. The schema/library/CLI behavior is unchanged
+in this docs-only turn; no writer APIs, ID store or maintenance stub is added.

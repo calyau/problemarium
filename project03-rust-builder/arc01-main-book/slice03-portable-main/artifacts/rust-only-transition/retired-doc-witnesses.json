@@ -1,0 +1,42 @@
+{
+  "decision_date": "2026-12-13",
+  "source_pin": "764e3bfdbc92365d9b5ad54727dec7f424436125",
+  "records": [
+    {
+      "path": "docs/PERL.md",
+      "current_source": "764e3bfdbc92365d9b5ad54727dec7f424436125",
+      "git_blob": "4cd9d6d1b65e10043dd352f86ed99429d59db7cf",
+      "sha256": "4bd3db26b052e56965ebf3ee2ee7175e69190aed9664f738e4cc4625491384f2",
+      "bytes": 4467,
+      "identical_protected_1_1_witness": null,
+      "preservation": "Exact prior Git/planning history retained; no rewriting as Rust-authored evidence"
+    },
+    {
+      "path": "docs/provenance/IMPORT.md",
+      "current_source": "764e3bfdbc92365d9b5ad54727dec7f424436125",
+      "git_blob": "e053ea30e1e12c7f06e3c785be4e96407d64f646",
+      "sha256": "cccf7b704f7c09a4e94221449efe26ad97f425c67a084237cd593b9ef1d760ea",
+      "bytes": 5236,
+      "identical_protected_1_1_witness": "fc63ef9fc03a65a6cf740666341f5c5db5be926f",
+      "preservation": "Exact prior Git/planning history retained; no rewriting as Rust-authored evidence"
+    },
+    {
+      "path": "docs/changes/2026-11-04-editorial-corrections.md",
+      "current_source": "764e3bfdbc92365d9b5ad54727dec7f424436125",
+      "git_blob": "9c77d18a7f66136f7e55b68d6e9079a8770d687d",
+      "sha256": "f6a026f980747ba1eee9929de6a4dce4cd0b7ef95376d375097bb6a626a930fc",
+      "bytes": 9860,
+      "identical_protected_1_1_witness": "fc63ef9fc03a65a6cf740666341f5c5db5be926f",
+      "preservation": "Exact prior Git/planning history retained; no rewriting as Rust-authored evidence"
+    },
+    {
+      "path": "docs/changes/2026-11-05-diffeq1-corrections.md",
+      "current_source": "764e3bfdbc92365d9b5ad54727dec7f424436125",
+      "git_blob": "d107a7a377f04b7da6b944406f16c83e1788b49e",
+      "sha256": "09330639e6adf0a8e529d100f436511e5436765a242179732458a70d44d15f40",
+      "bytes": 6700,
+      "identical_protected_1_1_witness": "fc63ef9fc03a65a6cf740666341f5c5db5be926f",
+      "preservation": "Exact prior Git/planning history retained; no rewriting as Rust-authored evidence"
+    }
+  ]
+}
