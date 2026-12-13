@@ -21,3 +21,11 @@ issue. Disposable pinned-regex probe actually verifies present empty captures,
 normal/unprefixed/same-prefix/nonstandardnumeric-leading/short stems; its five
 results are recorded in slice plan/prompt, not claimed product acceptance.
 All8C1 and9A2 rows start open. No separate investigation or permission stop.
+
+CDC before-edit consumer correction: write_build_record explicitly lists
+collection fields; numbered iteration01 adds only its effective policy JSON
+member and corresponding generate-only assertions. Initial issued prompt is
+preserved; no executed refinement pass. The first independent protected census
+covered1937entries; authorized output.rs field changes are excluded explicitly
+from the current1936-entry comparator, not treated as source damage or silently
+replaced original evidence.

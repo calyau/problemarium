@@ -4,7 +4,7 @@ arc: arc02-configured-collections
 project: project03-rust-builder
 status: active
 created: 2026-12-13
-plan-version: 1.0
+plan-version: 1.1
 source-entry: 6383dfbe942868a73f33643fa026afe98a95c7bc
 reference: fc63ef9fc03a65a6cf740666341f5c5db5be926f
 source-branch: release/2.0.x
@@ -91,3 +91,7 @@ Arc3. Operator review never substitutes for missing engineering evidence.
 
 1.0 (2026-12-13): opens under explicit Duncan Arc1 acceptance/Arc2 direction;
 four usable increments preserve all project obligations and conditional purge.
+
+1.1 (2026-12-13), slice01 author consumer readback: include the effective
+identifier policy in the existing explicit build record; numbered unstarted
+prompt replacement, with no behavioral/API/lifecycle/quality change.

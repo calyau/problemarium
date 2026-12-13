@@ -2,10 +2,10 @@
 
 status: open; assigned to CC
 created: 2026-12-13
-plan-version: 1.0
+plan-version: 1.1
 source-entry: 6383dfbe942868a73f33643fa026afe98a95c7bc
 reference: fc63ef9fc03a65a6cf740666341f5c5db5be926f
-assignment: cc-prompt.md
+assignment: cc-prompt-iteration01.md
 
 ## Delivered increment
 
@@ -96,4 +96,15 @@ CC discretion. Existing substrate/verifiers suffice; no inquiry assignment.
 
 | Prompt | Date | Predecessor/reason | State |
 | --- | --- | --- | --- |
-| cc-prompt.md | 2026-12-13 | Initial Arc2 candidate capability after accepted Arc1 | Issued for implementation |
+| cc-prompt.md | 2026-12-13 | Initial Arc2 candidate capability after accepted Arc1 | Superseded before source edits by iteration01; no executed refinement |
+
+## Author consumer correction — 2026-12-13
+
+Current assignment cc-prompt-iteration01.md preserves the initial recipe and
+adds src/output.rs ONLY for write_build_record's explicit new policy field.
+The effective policy is reproduction-relevant; record it for main and staged
+and assert actual JSON values in the new candidate target. No snapshot/process/
+publication change. Allowlist14paths; version1.1. This is an unstarted prompt
+replacement, not a reset or consumed executed refinement pass.
+
+| cc-prompt-iteration01.md | 2026-12-13 | cc-prompt.md; author found explicit effective-config record consumer | Issued for implementation |
