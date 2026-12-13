@@ -31,9 +31,11 @@ and hash details remain available in prior repository history.
 
 The books are organized by purpose: `books/main/` contains the supported main
 book templates and saved products; `books/staged/` holds templates and saved
-products for candidate additions to the main collection. The latter is not a
-delivered second Rust build workflow. Fresh Rust main-book workspaces use
-`archive/`; earlier saved workspaces for candidate additions use the historical
+products for candidate additions to the main collection. Fresh Rust builds use
+the same pipeline for the main collection and candidate additions, selected
+with the `main` and `staged` keys. New workspaces default to `archive/Archive.pdf`
+for the main book and `archivenew/ArchiveNew.pdf` for candidate additions.
+Earlier saved workspaces for candidate additions use the historical
 `archivenew/` name. The source template lookup also accepts the earlier source
 layout. Saved inventories remain records of their original generated
 workspaces.
