@@ -1,10 +1,11 @@
 # Configure the Rust book builder
 
 The Rust builder uses one version-1 TOML schema for the `main` and `staged`
-collection profiles. Common embedded defaults are in
-[`config/default.toml`](../config/default.toml); the `staged` profile overlay
-is embedded from [`config/staged.toml`](../config/staged.toml). Select
-`staged` with `--collection staged`.
+collection profiles. Both complete collection definitions and common defaults
+are in [`config/default.toml`](../config/default.toml). The selected `staged`
+key adds only its candidate output defaults from
+[`config/staged.toml`](../config/staged.toml). Select it with
+`--collection staged`.
 
 ## Sources and precedence
 
@@ -32,11 +33,13 @@ generic arbitrary-environment import, XDG configuration search, automatic
 installation, or fallback that downloads a TeX engine. `PROB_OUTPUT` is only a
 shell variable; pass it explicitly with `--output "$PROB_OUTPUT"`.
 
-The selected key chooses embedded defaults; the identity namespace does not
-select a profile. Each profile overlay is merged over the common embedded
-defaults before user layers are applied. Values later supplied under
-`collections.main` do not become staged-profile overrides. The optional source-root file is
-`<source-root>/problemarium.toml`. A relative
+The selected key chooses its collection defaults; the identity namespace does
+not select a profile. Both complete shipped collection tables are present
+before user configuration is merged, so a partial override to an unselected
+profile is valid too. Profile values do not inherit from one another: values
+under `collections.main` do not override `collections.staged`, and vice versa.
+The `staged` key additionally overlays its output paths before user layers. The
+optional source-root file is `<source-root>/problemarium.toml`. A relative
 `--config` path is resolved from the caller's current working directory, as are
 relative `--source-root` and `--output` command-line paths. Relative collection
 and template paths in TOML resolve from the source root. Configured generated
@@ -91,9 +94,11 @@ directory_pattern = "^(?P<topic>(?P<topic_order>[0-9]{2})-(?P<topic_name>[^/]+))
 
 ## Staged profile
 
-The selected key `staged` has these embedded candidate defaults. Later config
-layers can override supported fields, including `enabled` and the validation
-boolean:
+The `collections.staged` table in `config/default.toml` holds the complete
+staged collection definition. When `staged` is selected, the output-only
+overlay in `config/staged.toml` supplies the candidate output paths shown
+below. Later config layers can override supported fields, including `enabled`
+and the validation boolean:
 
 | Field | Default | Meaning |
 | --- | --- | --- |

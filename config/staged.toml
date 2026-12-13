@@ -1,25 +1,3 @@
-[collections.staged]
-enabled = true
-validate_order_identifiers = false
-root = "ProblemsNew"
-identity_namespace = "ProblemsNew"
-directory_pattern = '^(?P<topic>(?P<topic_order>)(?P<topic_name>[^/]+))/(?P<problem>(?P<problem_order>(?:[0-9][^/]{0,3})?)(?P<stem>[^/]*))$'
-exclude_directory_pattern = '(^|/)(\.[^/]*|x[^/]*)(/|$)'
-primary_template = "{stem}.tex"
-solution_template = "{stem}-Solution.tex"
-encoding = "windows-1252"
-script_extensions = ["m"]
-movie_extensions = ["mov"]
-exclude_attachment_pattern = "(?i)^x"
-solution_script_pattern = '(?i)sol\.m$'
-template_dirs = ["books/staged", "archivenew"]
-header = "ArchiveNewHeader.tex"
-placeholder = "nosolution.tex"
-
-[collections.staged.topic_display]
-remove_order_prefix = false
-hyphens_to_spaces = true
-
 [output]
 book_dir = "archivenew"
 driver = "archivenew/ArchiveNew.tex"

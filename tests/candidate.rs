@@ -69,6 +69,76 @@ fn executable(path: &Path, script: &str) {
     }
 }
 
+fn cli_check(
+    root: &Path,
+    collection: &str,
+    config: Option<&Path>,
+    pdflatex: Option<&Path>,
+    call_marker: Option<&Path>,
+) -> std::process::Output {
+    let mut command = Command::new(env!("CARGO_BIN_EXE_problemarium"));
+    command
+        .args([
+            "--format=json",
+            "check",
+            "--collection",
+            collection,
+            "--source-root",
+        ])
+        .arg(root);
+    if let Some(config) = config {
+        command.arg("--config").arg(config);
+    }
+    if let Some(pdflatex) = pdflatex {
+        command.arg("--pdflatex").arg(pdflatex);
+    }
+    if let Some(marker) = call_marker {
+        command.env("CALL_MARKER", marker);
+    }
+    command.output().unwrap()
+}
+
+fn cli_generate_only(
+    root: &Path,
+    collection: &str,
+    config: Option<&Path>,
+    output: &Path,
+) -> std::process::Output {
+    let mut command = Command::new(env!("CARGO_BIN_EXE_problemarium"));
+    command
+        .args([
+            "--format=json",
+            "build",
+            "--collection",
+            collection,
+            "--source-root",
+        ])
+        .arg(root)
+        .arg("--output")
+        .arg(output)
+        .arg("--generate-only");
+    if let Some(config) = config {
+        command.arg("--config").arg(config);
+    }
+    command.output().unwrap()
+}
+
+fn json_document(output: &std::process::Output) -> Value {
+    serde_json::from_slice(&output.stdout).unwrap()
+}
+
+fn readiness_tools() -> (tempfile::TempDir, PathBuf) {
+    let tools = tempfile::tempdir().unwrap();
+    let pdflatex = tools.path().join("pdflatex");
+    let kpsewhich = tools.path().join("kpsewhich");
+    executable(
+        &pdflatex,
+        "#!/bin/sh\nprintf x >> \"$CALL_MARKER\"\nif [ \"$1\" = \"--version\" ]; then printf 'pdfTeX fixture 1.0\\n'; exit 0; fi\nexit 0\n",
+    );
+    executable(&kpsewhich, "#!/bin/sh\nprintf '/fixture/%s\\n' \"$1\"\n");
+    (tools, pdflatex)
+}
+
 fn generate(root: &Path, profile: &str, explicit_config: Option<PathBuf>, output: &Path) -> Value {
     let effective = load_profile(root, profile, explicit_config);
     let result = build(
@@ -626,6 +696,173 @@ fn staged_check_is_read_only_and_candidate_templates_fall_back_only_when_absent(
         let error = load_config(&request).unwrap_err();
         assert_eq!(error.code, problemarium::ErrorCode::Input);
     }
+}
+
+#[test]
+fn partial_overrides_for_unselected_shipped_profiles_remain_valid_and_strict() {
+    let disabled_staged = "[collections.staged]\nenabled = false\n";
+    let (tools, pdflatex) = readiness_tools();
+    let marker = tools.path().join("pdflatex-calls");
+
+    for explicit in [false, true] {
+        let (_fixture, root) = problemarium_test_fixture();
+        let explicit_dir = tempfile::tempdir().unwrap();
+        let config = if explicit {
+            let path = explicit_dir.path().join("partial.toml");
+            fs::write(&path, disabled_staged).unwrap();
+            Some(path)
+        } else {
+            fs::write(root.join("problemarium.toml"), disabled_staged).unwrap();
+            None
+        };
+        let before = source_census(&root);
+        fs::remove_file(&marker).ok();
+
+        let check = cli_check(
+            &root,
+            "main",
+            config.as_deref(),
+            Some(&pdflatex),
+            Some(&marker),
+        );
+        assert!(
+            check.status.success(),
+            "stdout={} stderr={}",
+            String::from_utf8_lossy(&check.stdout),
+            String::from_utf8_lossy(&check.stderr)
+        );
+        let checked = json_document(&check);
+        assert_eq!(checked["operation"], "check");
+        assert_eq!(checked["collection"], "main");
+        assert_eq!(checked["ready"], true);
+        assert!(checked["output"].is_null());
+        assert!(marker.is_file(), "readiness queries selected TeX tools");
+
+        let output = explicit_dir.path().join("main-output");
+        let build = cli_generate_only(&root, "main", config.as_deref(), &output);
+        assert!(
+            build.status.success(),
+            "{}",
+            String::from_utf8_lossy(&build.stderr)
+        );
+        let built = json_document(&build);
+        assert_eq!(built["collection"], "main");
+        assert_eq!(built["rendered"], false);
+        assert!(output.join("archive/Archive.tex").is_file());
+        assert!(!output.join("archive/Archive.pdf").exists());
+        assert!(!output.join("archivenew").exists());
+        let record: Value =
+            serde_json::from_slice(&fs::read(output.join("build-record.json")).unwrap()).unwrap();
+        assert_eq!(record["effective_config"]["output"]["book_dir"], "archive");
+        assert_eq!(
+            record["effective_config"]["output"]["driver"],
+            "archive/Archive.tex"
+        );
+        assert_eq!(before, source_census(&root));
+        assert!(!root.join("ProblemsNew").exists());
+        assert!(!root.join("books/staged").exists());
+    }
+
+    let (_candidate_fixture, staged_root) = candidate_fixture();
+    fs::write(staged_root.join("problemarium.toml"), disabled_staged).unwrap();
+    write_problem(&staged_root, "Topic", "Problem", "Problem", "Problem", "");
+    let staged_before = source_census(&staged_root);
+    fs::remove_file(&marker).ok();
+    let disabled = cli_check(&staged_root, "staged", None, Some(&pdflatex), Some(&marker));
+    assert_eq!(disabled.status.code(), Some(1));
+    let disabled_doc = json_document(&disabled);
+    assert_eq!(disabled_doc["operation"], "check");
+    assert_eq!(disabled_doc["diagnostic"]["code"], "E_INPUT");
+    assert!(
+        disabled_doc["diagnostic"]["message"]
+            .as_str()
+            .unwrap()
+            .contains("disabled")
+    );
+    assert!(disabled_doc["output"].is_null());
+    assert!(
+        !marker.exists(),
+        "disabled profile fails before TeX queries"
+    );
+    assert_eq!(staged_before, source_census(&staged_root));
+
+    let reenable_dir = tempfile::tempdir().unwrap();
+    let reenable = reenable_dir.path().join("reenable.toml");
+    fs::write(&reenable, "[collections.staged]\nenabled = true\n").unwrap();
+    let enabled = cli_check(
+        &staged_root,
+        "staged",
+        Some(&reenable),
+        Some(&pdflatex),
+        Some(&marker),
+    );
+    assert!(
+        enabled.status.success(),
+        "{}",
+        String::from_utf8_lossy(&enabled.stderr)
+    );
+    assert_eq!(json_document(&enabled)["ready"], true);
+    let staged_output = reenable_dir.path().join("staged-output");
+    let staged_build = cli_generate_only(&staged_root, "staged", Some(&reenable), &staged_output);
+    assert!(
+        staged_build.status.success(),
+        "{}",
+        String::from_utf8_lossy(&staged_build.stderr)
+    );
+    assert!(staged_output.join("archivenew/ArchiveNew.tex").is_file());
+
+    let (_staged_fixture, staged_only_root) = candidate_fixture();
+    write_problem(
+        &staged_only_root,
+        "Topic",
+        "Problem",
+        "Problem",
+        "Problem",
+        "",
+    );
+    let disable_main_dir = tempfile::tempdir().unwrap();
+    let disable_main = disable_main_dir.path().join("disable-main.toml");
+    fs::write(&disable_main, "[collections.main]\nenabled = false\n").unwrap();
+    let staged_works = cli_check(
+        &staged_only_root,
+        "staged",
+        Some(&disable_main),
+        Some(&pdflatex),
+        Some(&marker),
+    );
+    assert!(
+        staged_works.status.success(),
+        "stdout={} stderr={}",
+        String::from_utf8_lossy(&staged_works.stdout),
+        String::from_utf8_lossy(&staged_works.stderr)
+    );
+    assert_eq!(json_document(&staged_works)["ready"], true);
+    let output = disable_main_dir.path().join("staged-output");
+    let staged_build = cli_generate_only(&staged_only_root, "staged", Some(&disable_main), &output);
+    assert!(
+        staged_build.status.success(),
+        "{}",
+        String::from_utf8_lossy(&staged_build.stderr)
+    );
+    let staged_record: Value =
+        serde_json::from_slice(&fs::read(output.join("build-record.json")).unwrap()).unwrap();
+    assert_eq!(
+        staged_record["effective_config"]["output"]["book_dir"],
+        "archivenew"
+    );
+    assert!(output.join("archivenew/ArchiveNew.tex").is_file());
+
+    let unknown_dir = tempfile::tempdir().unwrap();
+    let unknown = unknown_dir.path().join("unknown-unused-profile.toml");
+    fs::write(
+        &unknown,
+        "[collections.staged]\nenabled = false\nnot_a_collection_field = true\n",
+    )
+    .unwrap();
+    let (_main_fixture, main_root) = problemarium_test_fixture();
+    let strict = cli_check(&main_root, "main", Some(&unknown), None, None);
+    assert_eq!(strict.status.code(), Some(1));
+    assert_eq!(json_document(&strict)["diagnostic"]["code"], "E_CONFIG");
 }
 
 #[test]
