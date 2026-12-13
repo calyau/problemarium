@@ -2,10 +2,10 @@
 
 status: open; assigned to CC
 created: 2026-12-13
-plan-version: 1.1
+plan-version: 1.2
 source-entry: 6383dfbe942868a73f33643fa026afe98a95c7bc
 reference: fc63ef9fc03a65a6cf740666341f5c5db5be926f
-assignment: cc-prompt-iteration01.md
+assignment: cc-prompt-iteration02.md
 
 ## Delivered increment
 
@@ -107,4 +107,34 @@ and assert actual JSON values in the new candidate target. No snapshot/process/
 publication change. Allowlist14paths; version1.1. This is an unstarted prompt
 replacement, not a reset or consumed executed refinement pass.
 
-| cc-prompt-iteration01.md | 2026-12-13 | cc-prompt.md; author found explicit effective-config record consumer | Issued for implementation |
+| cc-prompt-iteration01.md | 2026-12-13 | cc-prompt.md; author found explicit effective-config record consumer | Initial implementation compiled/default parity passed; superseded by iteration02 |
+
+## Open configured-layout finding — 2026-12-13
+
+CC's synthetic attachment/output case, independently reproduced by CDC on
+immutable pre-Arc2 runtime9e/frozenfc63, shows changing output.snapshot_root
+causes E_SOURCE_CHANGED at generation even though all2280reference source
+entries remain unchanged. Original attachment.source prefixes differ from the
+relocated snapshot's prefixes; inventory source provenance has the same mapping
+interaction. Exact reproduced command/config/error is in
+artifacts/snapshot-root-gap.json. This is a real OPEN A2-02/P3-05 obligation,
+owned by slice02-alternate-layouts, not intentional behavior or an accepted/
+deferred/ignored failure. Full configured-path obligations are unchanged.
+
+C1's output-override proof is explicitly non-snapshot paths in generate-only;
+its delivered increment remains default candidate parity, with full arbitrary
+snapshot/TeX mappings already owned by the next slice. Do not repair general
+snapshot logic here or claim this field works. Preserve the exact failed case
+in planning; next slice must turn it into a passing public positive regression.
+No existing source test is disabled/dropped. This clarifies the bounded C1
+verification projection and does not reduce any Arc2/project criterion.
+Current docs retain shipped snapshot_root and disclose the incomplete alternate-
+snapshot mapping. Full legacy-oracle commands/prerequisites stay planning-only;
+the documented lib/CLI/output selector excludes candidate/migration/PDF parity.
+No generic reference-interpreter advice in active Rust-only docs.
+
+Current assignment is cc-prompt-iteration02.md. The initial implementation under
+iteration01 compiled and default candidate PDF comparison passed; this is the
+first corrective assignment, with no reset of findings or refinement limits.
+
+| cc-prompt-iteration02.md | 2026-12-13 | iteration01; retain open snapshot-path reproducer and truthful docs scope | Issued corrective work |

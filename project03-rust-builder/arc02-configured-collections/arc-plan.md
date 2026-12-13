@@ -4,7 +4,7 @@ arc: arc02-configured-collections
 project: project03-rust-builder
 status: active
 created: 2026-12-13
-plan-version: 1.1
+plan-version: 1.2
 source-entry: 6383dfbe942868a73f33643fa026afe98a95c7bc
 reference: fc63ef9fc03a65a6cf740666341f5c5db5be926f
 source-branch: release/2.0.x
@@ -95,3 +95,16 @@ four usable increments preserve all project obligations and conditional purge.
 1.1 (2026-12-13), slice01 author consumer readback: include the effective
 identifier policy in the existing explicit build record; numbered unstarted
 prompt replacement, with no behavioral/API/lifecycle/quality change.
+
+## Configured-path source finding — 2026-12-13
+
+Slice01 exposed, and CDC independently reproduced at original9e/fc63, an
+existing output.snapshot_root+attachments failure: source-string relocation is
+misclassified as E_SOURCE_CHANGED despite unchanged source. It stays OPEN under
+A2-02/P3-05 for slice02, including original-source inventory provenance and full
+TeX/download mapping. Required exact positive regression is preserved in
+slice01-candidate-book/artifacts/snapshot-root-gap.json. C1 proves default
+candidate plus non-snapshot generate-only output overrides, never all arbitrary
+layouts. No source test was disabled, no project/arc scope reduced, no new
+Operator gate. Version1.2, child01: refine the next slice's complete-path recipe
+with this actual boundary rather than silently fixing outside current allowance.
