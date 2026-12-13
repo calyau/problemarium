@@ -615,3 +615,15 @@ are preserved; default candidate headers already match ProblemsNew/Auxfiles.
 Full separated-asset/nesting/TeX/output configuration lands in slice02, not
 inferred from default candidate parity. This is an implementation refinement
 of the approved Configuration contract, not M2/new public API/dependency/unsafe.
+
+### Candidate default registration correction — 2026-12-13
+
+The earlier Arc2 implementation refinement placed the full staged definition
+in a selected overlay. Independent C1 review proved that is incomplete for
+strict Config.collections whole-map deserialization: a valid partial override
+of unused staged settings breaks main. Superseding that location choice only,
+config/default.toml defines BOTH full shipped collection tables; the selected
+config/staged.toml overlay contains only candidate output defaults before all
+user layers. Unselected roots/templates remain uninspected, typed schema stays
+strict, and changing main settings does not mutate staged settings. C1's new
+bidirectional/unknown-field controls and fresh native proof govern acceptance.

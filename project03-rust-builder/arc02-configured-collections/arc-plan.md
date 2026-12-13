@@ -4,7 +4,7 @@ arc: arc02-configured-collections
 project: project03-rust-builder
 status: active
 created: 2026-12-13
-plan-version: 1.3
+plan-version: 1.4
 source-entry: 6383dfbe942868a73f33643fa026afe98a95c7bc
 reference: fc63ef9fc03a65a6cf740666341f5c5db5be926f
 source-branch: release/2.0.x
@@ -112,3 +112,9 @@ with this actual boundary rather than silently fixing outside current allowance.
 Version1.3 (2026-12-13), child01 independent committed review: update the active
 old/README move-map and precise diagnostic wording alongside current candidate
 delivery; retain runtime773independent68/70 proof. No runtime/scope/gate change.
+
+Version1.4 (2026-12-13), child01 independent configuration boundary: all shipped
+collection definitions are common defaults, selected overlay contains only
+profile output defaults. This repairs inactive candidate partial overrides
+breaking main under strict whole-map deserialization. C1-01 remains open until
+new proof; no scope/quality reduction or migration to the next slice.

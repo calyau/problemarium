@@ -7,7 +7,7 @@ All8rows start open. CC proposed results are attested; CDC reproduces acceptance
 
 | ID | Criterion | Verify | Origin | Status | Evidence |
 | --- | --- | --- | --- | --- | --- |
-| C1-01 | Selected embedded candidate defaults compose with existing precedence | staged check/gen/render works with no user config; explicit false/empty/disabled and non-snapshot generate-only output overrides preserved; main defaults unchanged. | A2-01/07 | open | Pending |
+| C1-01 | Shipped collection definitions and selected output defaults compose with existing precedence | staged check/gen/render works with no user config; explicit false/empty/disabled and non-snapshot generate-only output overrides preserved; main defaults unchanged. | A2-01/07 | open | Pending |
 | C1-02 | Candidate discovery and identities match intended profile | Current exact ordered records plus unprefixed/numeric-leading/same-prefix paths, topic display, all solution states/refs/roles and byte order; main duplicate-ID rejection intact. | A2-01/P3-02/04/06/08/16 | open | Pending |
 | C1-03 | Full real candidate PDF matches frozen reference on both OS | Fresh archivedfc63 vs exact committed Rust; driver/text/pages/geometry/refs/URI/inventory/export equality, selected visual review. | A2-01/06/P3-02/09/10 | open | Pending |
 | C1-04 | Candidate template selection and generation guards hold | Preferred complete dir/absence-only fallback, incomplete and symlink ancestor/header/placeholder rejection; honest no-TeX generate-only/noPDF and no-write readiness. | A2-01/03/P3-04/11/13 | open | Pending |

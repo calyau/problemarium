@@ -2,10 +2,10 @@
 
 status: open; assigned to CC
 created: 2026-12-13
-plan-version: 1.3
+plan-version: 1.4
 source-entry: 6383dfbe942868a73f33643fa026afe98a95c7bc
 reference: fc63ef9fc03a65a6cf740666341f5c5db5be926f
-assignment: cc-prompt-iteration03.md
+assignment: cc-prompt-iteration04.md
 
 ## Delivered increment
 
@@ -154,3 +154,26 @@ runtime matrix rerun solely for this prose. C1-06/DOD remain open pending review
 This is the second corrective assignment; findings/refinement count not reset.
 
 | cc-prompt-iteration03.md | 2026-12-13 | iteration02; active move-map and diagnostic accuracy | Issued docs-only correction |
+
+## Registered-profile correction — 2026-12-13
+
+Independent boundary testing on7731faa found a new C1-01 defect: a valid partial
+[collections.staged] enabled=false overlay makes selected main fail E_CONFIG
+(missing root), because complete candidate definitions were loaded only for a
+staged request while typed Config deserializes ALL collection tables. Exact
+failure is artifacts/unselected-profile-gap.json. This is an author recipe gap,
+not an intentional limitation or next-layout deferral; C1 remains open.
+
+Iteration04 moves the COMPLETE staged collection definition into common
+config/default.toml beside main, and leaves only candidate OUTPUT defaults in
+config/staged.toml selected before user layers. No duplicated authoritative
+collection defaults, lazy unselected parsing, weakened unknown-field checks,
+new schema/API/dependencies/unsafe or snapshot repair. Only selected physical
+roots/templates are inspected; unused missing candidate inputs must not break
+main. Add bidirectional partial-disable/reenable and strict unknown-field
+controls, update config-file locations in docs, then fresh native final gates
+and committed independent review. Earlier773/default PDF/gate observations
+stay pinned as pre-correction, not final acceptance. This is third corrective
+assignment after initial implementation; no reset of budget/findings.
+
+| cc-prompt-iteration04.md | 2026-12-13 | iteration03; independent inactive-known-profile overlay failure | Issued runtime correction |

@@ -1,0 +1,39 @@
+{
+  "runtime_pin": "7731faa799116f37c61dbb85ece3e582a0a5e5db",
+  "config": "[collections.staged]\nenabled = false\n",
+  "command": [
+    "/private/tmp/problemarium-a2-cdc-dqj7kp7x/mac/source/target/release/problemarium",
+    "--format=json",
+    "check",
+    "--collection",
+    "main",
+    "--source-root",
+    "/private/tmp/problemarium-a2-cdc-dqj7kp7x/mac/workflow-work/fc63",
+    "--config",
+    "/private/tmp/problemarium-a2-cdc-dqj7kp7x/disabled-candidate-profile.toml",
+    "--pdflatex",
+    "/Library/TeX/texbin/pdflatex"
+  ],
+  "exit": 1,
+  "result": {
+    "artifacts": [],
+    "collection": "main",
+    "counts": null,
+    "diagnostic": {
+      "cause": "failed to parse TOML: TOML parse error at line 25, column 1\n   |\n25 | [collections.staged]\n   | ^^^^^^^^^^^^^^^^^^^^\nmissing field `root`\n",
+      "code": "E_CONFIG",
+      "message": "configuration schema is invalid",
+      "path": null,
+      "path_bytes_hex": null,
+      "stage": "configuration"
+    },
+    "environment": null,
+    "operation": "check",
+    "outcome": "error",
+    "output": null,
+    "ready": false,
+    "rendered": null,
+    "retained_stage": null,
+    "schema_version": 1
+  }
+}
