@@ -102,7 +102,7 @@ to include when handing back a PDF.
 | `Problems/` | Main collection of problem statements, solutions, figures, and scripts. |
 | `ProblemsNew/` | Candidate additions, used by the maintained Perl staged-book workflow. |
 | [books/main](books/main/) | Main templates and saved PDF/driver/inventory/downloads. |
-| [books/staged](books/staged/) | Staged templates and saved PDF/driver/inventory for candidate additions. |
+| [books/staged](books/staged/) | Templates and saved PDF/driver/inventory for candidate additions to the main collection. |
 | [docs](docs/) | Current project documentation and usage guides. |
 | [old](old/README.md) | Historical manuals, unused material, and superseded products. |
 
